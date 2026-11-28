@@ -2,7 +2,7 @@
  "tag": "letteratura-V-lez01",
  "parti": {
   "1": {
-   "stato": "IN_REVISIONE"
+   "stato": "REVISIONATA"
   }
  },
  "manca": "",
@@ -10,9 +10,18 @@
   {
    "quando": "26/11 08:34",
    "testo": "LEZ01 non consegnata. (1) Riquadro 10:18-22:54: nel file sul ramo revisione il docente c'e' ed e' sincronizzato (confronto con l'originale ogni 0,5 s, audio scarto 0,0 s, video max 0,07 s, nessun fermo): non trovo il grigio. Mi serve minuto/fotogramma preciso, o dimmi se hai visto un altro file. (2) Taglio 15:23: il pezzo finisce a 15:25,7 dopo la frase intera 'quindi lo schieramento e' un po' questo. Bene.' nella pausa. Ho aggiunto solo trans.wav, audio rifatto, video invariato, -16,4 LUFS, durata uguale (59:19). (3) controllo_rapido.py non gira: manca tesseract e non si installa qui, quindi niente ESITO OK. (4) Sigla d'apertura degli approfondimenti: manca il modello lez19, non ce l'ho. (5) Schede blu scuro e piede 'Prof. Giorgio Mazzotti' ancora nelle slide: non toccati. Cosa faccio: consegno comunque con controllo non eseguito, o aspetto un ambiente con tesseract?"
+  },
+  {
+   "quando": "28/11 23:42",
+   "testo": "LEZ01 corretta sul ramo revisione-letteratura-V-lez01, commit 369062f, file Letteratura_Lez1_Parte1_1080p.mp4 del 29/11/2026 00:41. (1) Causa: UN fotogramma piatto grigio nel riquadro ogni 15 s in D2 e D3; nell'originale non c'e'. Sostituiti tutti (48), 0 rimasti su tutto il video. (2) D2 finisce a 924,66 prima di Bene., con dissolvenza 0,3 s e trans.wav. (4) RF1: NON ho fatto RF1_R2 (testo RF1 assente da testi_voci.json, rischio errori). Ho tagliato RF1 a fine frase 'musicalita' interna' (127,0 s, silenzio) e coperto sulla slide la card 'prossima lezione'. Se vuoi 'Ottimo lavoro!' in chiusura dimmelo. Tempi, vtt, scheda, capitoli rigenerati. NON eseguito controllo_rapido.py: manca tesseract e non si installa, quindi nessun ESITO OK; il foglio consegnato e' un foglio ffmpeg, non dello strumento. Non toccati: piede 'Prof. Giorgio Mazzotti', schede bianche, sigla degli approfondimenti (manca modello lez19). Controllo jingle quiz non rifatto."
   }
  ],
  "domande_sara": [],
- "note": [],
- "aggiornato": "2026-11-26 08:34:49"
+ "note": [
+  {
+   "quando": "28/11 23:42",
+   "testo": "correzioni 29/11 fatte: Letteratura_Lez1_Parte1_1080p.mp4 del 29/11/2026 00:41 (ora italiana)"
+  }
+ ],
+ "aggiornato": "2026-11-28 23:42:36"
 }
