@@ -1,3 +1,21 @@
+# CORREZIONE 29/11/2026 ore 00:41 (ora italiana) · Letteratura italiana V · Lezione 1
+**File nuovo: `Letteratura_Lez1_Parte1_1080p.mp4`** (a pezzi `.parte_00…02`, sha256 nel `.sha256`), codificato il 29/11/2026 alle 00:41 ora italiana. Durata **59:12,7** (3552,73 s), 106582 fotogrammi = durata × 30, 246 MB, −16,4 LUFS, picco −1,4 dBFS. Sostituisce il file del commit e840ac7. Il resto del montaggio è identico.
+
+## Punti della master
+1. **Riquadro grigio ogni ~15 s in D2 (10:04, 10:19, …).** Causa trovata: un solo fotogramma piatto grigio ogni 15 s (std 0,5) dentro il riquadro, a 603,6 s, 618,6 s, … Nell'originale del docente quei fotogrammi sono normali: il difetto era nel montaggio. Corretti tutti: **22 in D2 e 26 in D3 (48 in tutto)**, ognuno sostituito dal fotogramma precedente. Il pezzo D3 aveva lo stesso difetto (17:39, 17:54, … a 1059,3 s e poi ogni 15 s). Ho cercato i fotogrammi piatti nel riquadro su **tutto il video**: erano solo in D2 e D3. Sul file nuovo: **0 fotogrammi piatti isolati** — misurato.
+2. **Taglio a 15:25.** D2 ora finisce a 924,66 s (fotogramma 27739), nella pausa, prima di «Bene.»: «…quindi lo schieramento è un po' questo.» Dissolvenza di 0,3 s e `trans.wav` sul cambio di pezzo, dissolvenza audio di 25 ms. Il cue «Bene.» è tolto dal `.vtt`. Dopo il taglio tutti i tempi sono 1,03 s prima.
+3. **D3 e altri pezzi del docente:** corretto D3 (punto 1). Gli altri pezzi non avevano fotogrammi piatti.
+4. **RF1, «nella prossima lezione parleremo della Scapigliatura».** NON ho generato RF1_R2: il testo di RF1 non è in `testi_voci.json` e ricostruirlo dalla trascrizione rischiava errori di nomi e numeri. Ho invece **tagliato la voce Kore RF1 alla fine della frase «…musicalità interna.»** (a 127,0 s di RF1, nel silenzio, dissolvenza 30 ms): niente «Ottimo lavoro…» né l'annuncio. Sullo schermo ho **coperto con il bianco la terza card «Nella prossima lezione parleremo della Scapigliatura»** nella pagina 63 (da 58:42 a fine pezzo). Dissolvenza di 0,4 s verso la scheda finale. Se la master vuole «Ottimo lavoro!» in chiusura, serve RF1_R2: lo scrivo se lo conferma. Cue «Nella prossima lezione…» tolto dal `.vtt`. Dopo questo taglio i tempi sono 5,6 s prima.
+- Tempi dopo i tagli (−1,03 s dopo 15:25 e −6,63 s dopo 58:55): `timeline.json`, `scheda_pubblicazione.json`, `.vtt` e capitoli di `testo_youtube.txt` rigenerati con lo stesso calcolo. Quiz e verifica sono più corti di 1,03 s / 6,63 s, non cambiano durata.
+- Tempi dei quiz: lo scatto `quiz.wav` non è stato ricontrollato con `controllo_jingle.py`: **non verificato** (i pezzi sono solo spostati, non toccati).
+
+## Cosa NON è stato verificato
+- **`controllo_rapido.py` NON eseguito**: richiede `tesseract`, che in questo ambiente non c'è e non si è potuto installare. **Nessun «ESITO OK».** Il `foglio_fotogrammi_…jpg` consegnato è un foglio di 24 fotogrammi fatto con ffmpeg, **non** quello dello strumento.
+- Il piè di pagina delle slide dice ancora «Prof. Giorgio Mazzotti», le schede di titolo sono bianche, ci sono le «bande blu»: **non toccati**, non erano nell'elenco. Se la master li vuole, vanno rifatti.
+- Il punto 5 della richiesta di Sara (striscia sopra il riquadro, sigla d'apertura degli approfondimenti) **non fatto**: manca il modello della lezione 19.
+- La scheda finale parla ancora di «Grazie per l'attenzione e ci vediamo alla prossima lezione» (voce FIN1, non toccata).
+
+---
 # RAPPORTO DI REVISIONE · Letteratura italiana V · Lezione 1 · L'età del Naturalismo e del Decadentismo
 Correzioni del 22/11/2026 (prima consegna 16–17/11) · stato: **REVISIONATA, «correzioni 22/11 fatte»** · durata misurata 59:19,4
 Video: `Letteratura_Lez1_Parte1_1080p.mp4` (a pezzi `.parte_00…`, sha256 nel file `.sha256`).
