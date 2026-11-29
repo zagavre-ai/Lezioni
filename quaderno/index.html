@@ -258,7 +258,7 @@ async function consegna(id,btn){const l=SCELTE[id]||[],ris=BOZZE[id]||null;if(!l
   try{const foto=[];for(let i=0;i<l.length;i++){es.innerHTML=`<div class="msg ok">Invio della pagina ${i+1} di ${l.length}…</div>`;foto.push(await carica(l[i].blob,l[i].mime,id))}
     clearTimeout(BTIMER[id]);if(ris)try{await api('bozza_salva',{compito_id:id,risposte:ris})}catch(e){}
     await api('consegna',{compito_id:id,foto,testo:$('#nt_'+id).value,risposte:ris||undefined});delete SCELTE[id];await caricaCompiti();
-    vistaAlunno('<div class="msg ok"><b>Compito consegnato.</b> Il docente lo correggerà entro il giovedì.</div>');window.scrollTo(0,0);
+    vistaAlunno('<div class="msg ok"><b>Compito consegnato.</b> Il docente lo correggerà entro il primo martedì o venerdì.</div>');window.scrollTo(0,0);
   }catch(e){es.innerHTML=`<div class="msg no">Non è partito: ${esc(e.message)}. Controlla la connessione e riprova.</div>`;btn.disabled=false}
 }
 
