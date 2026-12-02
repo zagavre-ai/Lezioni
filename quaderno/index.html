@@ -541,22 +541,29 @@ async function vistaDispense(dove){
   const puo=IO.tipo!=='alunno';
   const mat=STAFF()?[...new Set(ALUNNI.flatMap(a=>a.materie).filter(m=>m!=='Tutte le materie'))].sort():(IO.materie||[]);
   $(dove).innerHTML=(puo?`<div class="card"><h3 style="margin:0 0 4px;font-size:16px">Carica una dispensa</h3>
-    <p class="note" style="margin:0">Le slide della lezione in PDF (da PowerPoint: File › Esporta › PDF). Le vedono gli alunni che hanno quella materia.</p>
+    <p class="note" style="margin:0">Le slide della lezione in PDF (da PowerPoint: File › Esporta › PDF). La vedono solo gli alunni che scegli qui sotto.</p>
     <div class="row"><div><label class="f">Materia</label><select class="t" id="dm">${mat.map(m=>`<option>${esc(m)}</option>`).join('')}</select></div>
     <div><label class="f">Data della lezione</label><input class="t" type="date" id="dd" value="${loc(new Date())}"></div></div>
     <label class="f">Titolo</label><input class="t" id="dt" placeholder="es. Slide · Giosuè Carducci">
     <label class="f">Lezione (facoltativo)</label><input class="t" id="dl" placeholder="es. Lezione 3 · Letteratura italiana V">
     <label class="f">File PDF (massimo 50 MB)</label><input type="file" id="df" accept="application/pdf">
+    <label class="f">Alunni <button class="esci" id="dtutti">seleziona tutti</button></label><div class="chk" id="dch"></div>
     <button class="btn big" id="dgo" style="margin-top:12px">Carica la dispensa</button><div id="des"></div></div>`:'')+'<div id="dlista"><div class="vuoto">Carico le dispense…</div></div>';
+  /* 02/12: la dispensa va solo agli alunni scelti (stessa «famiglia» di materia usata dalla funzione) */
+  const famD=m=>{const x=String(m||'').trim().toLowerCase();for(const[r,f]of[[/storia dell.arte|arte e immagine|arte e territorio/,'arte'],[/italian/,'italiano'],[/ingles/,'inglese'],[/frances/,'francese'],[/spagnol/,'spagnolo'],[/tedesc/,'tedesco'],[/latin/,'latino'],[/^storia/,'storia'],[/diritto/,'diritto'],[/scienze umane|psicolog/,'scienze umane'],[/scienze naturali|biologia|^scienze$/,'scienze'],[/^matematica/,'matematica'],[/^geografia/,'geografia'],[/^filosofia/,'filosofia'],[/^fisica/,'fisica']])if(r.test(x))return f;return x};
+  const alunniDisp=()=>{const m=$('#dm').value;$('#dch').innerHTML=ALUNNI.filter(a=>a.materie.includes('Tutte le materie')||a.materie.some(x=>famD(x)===famD(m))).map(a=>`<label><input type="checkbox" value="${a.id}"> <span>${esc(a.nome)}<br><small>${esc(a.indirizzo||'')}</small></span></label>`).join('')||'<span class="note">Nessun alunno ha questa materia.</span>'};
+  if(puo){$('#dm').onchange=alunniDisp;alunniDisp();$('#dtutti').onclick=e=>{e.preventDefault();$('#dch').querySelectorAll('input').forEach(i=>i.checked=true)}}
   if(puo)$('#dgo').onclick=async()=>{const es=$('#des'),f=$('#df').files[0],titolo=$('#dt').value.trim(),materia=$('#dm').value;
+    const sel=[...$('#dch').querySelectorAll('input:checked')].map(i=>i.value);
     if(!materia)return es.innerHTML='<div class="msg no">Scegli la materia.</div>';
+    if(!sel.length)return es.innerHTML='<div class="msg no">Scegli almeno un alunno.</div>';
     if(!titolo)return es.innerHTML='<div class="msg no">Manca il titolo.</div>';
     if(!f||f.type!=='application/pdf')return es.innerHTML='<div class="msg no">Scegli un file PDF.</div>';
     if(f.size>50*1024*1024)return es.innerHTML='<div class="msg no">Il file supera 50 MB: esportalo di nuovo con «dimensione ridotta».</div>';
     $('#dgo').disabled=true;es.innerHTML='<div class="msg ok">Carico il file… (con file grandi ci vuole un po\')</div>';
     try{const u=await api('dispensa_carica',{materia});const r=await fetch(u.url,{method:'PUT',headers:{'Content-Type':'application/pdf'},body:f});
       if(!r.ok)throw new Error('caricamento non riuscito ('+r.status+')');
-      await api('dispensa_salva',{materia,titolo,lezione:$('#dl').value.trim(),data:$('#dd').value||null,file:u.path});
+      await api('dispensa_salva',{materia,titolo,lezione:$('#dl').value.trim(),data:$('#dd').value||null,file:u.path,alunni:sel});
       DISPENSE=null;await vistaDispense(dove);$('#des').innerHTML='<div class="msg ok">Dispensa caricata.</div>'}
     catch(e){es.innerHTML=`<div class="msg no">Non caricata: ${esc(e.message)}</div>`;$('#dgo').disabled=false}};
   try{DISPENSE=(await api('dispense')).dispense}catch(e){$('#dlista').innerHTML=`<div class="msg no">${esc(e.message)}</div>`;return}
