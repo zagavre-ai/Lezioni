@@ -1,3 +1,27 @@
+# AGGIORNAMENTO 06/12/2026 ore 00:55 (ora italiana) · correzione richiesta dalla master (messaggio 05/12 23:23)
+
+**File nuovo (nome esatto):** `Letteratura_Lez20_Parte1_1080p_v2.mp4` (in tre parti `.parte_00`, `.parte_01`, `.parte_02`, più `.sha256`). Sostituisce `Letteratura_Lez20_Parte1_1080p.mp4` del commit ab0d328. Durata 47:46,6, video identico a prima (copiato, non ricodificato), solo l'audio è stato rifatto.
+
+## Punti corretti
+1. **Suono di transizione ripetuto** (richiesta 1): il suono suonava due volte, a 1,6 s di distanza, in due punti.
+   - **45:07** (fine mappa del prof, [MAPR] → Glossario): suoni a 45:07,3 e 45:08,9. Tolto il secondo (45:08,9), che veniva dall'audio vecchio all'inizio del Glossario. Resta quello a 45:07,3.
+   - **46:05** (fine Glossario → Ripasso): suoni a 46:05,1 e 46:06,7. Tolto il secondo (46:06,7), stessa causa. Resta quello a 46:05,1.
+   - Come: tolto dall'audio, per 0,8 s all'inizio di Glossario e Ripasso, il pezzetto di audio vecchio (silenzio + transizione), con dissolvenza di 20 ms. Dopo quei 0,8 s la voce non è toccata (la voce parte a 1,2 s e a 1,5 s dall'inizio della scheda). Verificato con la correlazione col file `trans.wav`: un solo suono in ciascun punto; nessun altro punto del video cambiato.
+2. **`t_verifica` nella scheda di pubblicazione:** `scheda_pubblicazione_Parte1.json` ora ha `t_verifica: 2841.533` (47:21,5, inizio della scheda «Verifica finale»), più `t_verifica_hms`.
+
+## Controllo rapido (`controllo_rapido.py`)
+File: `controllo_rapido_Letteratura_Lez20_Parte1_1080p_v2.json` e `foglio_fotogrammi_Letteratura_Lez20_Parte1_1080p_v2.jpg`. Esito dello strumento: **DA CORREGGERE**, per un solo errore (piè di pagina col nome del docente, vedi sotto), che la master mi ha detto di non toccare. Nessuna pausa muta, nessuna schermata ferma oltre 3 minuti, LUFS −16,6, picco −1,1 dBTP, copertina 3/3 parole. Ho guardato il foglio: coincide con quanto elencato sotto.
+
+## Visti ma non toccati
+- Piè di pagina con «Prof. Giorgio Mazzotti» su tutte le slide (186 fotogrammi, dal minuto 0:15), nel video e nel PDF delle slide.
+- Schede di titolo, quiz, ripasso, riepilogo, verifica e «Compiti» ancora bianche (non blu a tutto schermo): blu e lampi li fa la master.
+- Sigla iniziale (16,3 s) non è quella del kit da 15 s.
+- Compiti non letti con la voce COMPITI e nessuna spiegazione di «RAI» (voci R2 e COMPITI mai arrivate): la scheda finale dei compiti è muta. Richieste vecchie, sostituite dal messaggio del 05/12.
+- Testo di quiz e verifica: non controllato se dice «Rispondi · premi Controlla · poi Continua».
+- Non ho riascoltato il video dopo la modifica: ho controllato solo con la correlazione sull'audio e il controllo rapido.
+
+---
+
 # RAPPORTO REVISIONE · Letteratura italiana V · «Carlo Emilio Gadda» · CORREZIONI 22/11 (versione 3)
 Partenza: `revisione-letteratura-V-lez20` (v2 del 17/11). **Misurato** = misurato con uno strumento; **stima** = dedotto; **non verificato** = non ho potuto. Titolo esatto della lezione: «Carlo Emilio Gadda».
 
