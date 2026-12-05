@@ -69,3 +69,20 @@ Voci nuove M1–M5, A1, A3, A5, A7, P2 generate dalla master. **Trascritte e con
 - **Testa nel riquadro**: la webcam originale è 246×138 px (ingrandita 2,2×): immagine morbida; la testa è intera nei fotogrammi guardati.
 - Il PDF slide ha il testo selezionabile (testo vettoriale), identico alle slide del video **senza** i riquadri (63 slide distinte); le schede di servizio (titoli, ripassi, quiz, approfondimenti, mappa) non hanno numero di pagina.
 - **Dispensa**: copertina uguale alla copertina del video (con la card ARGOMENTI) e non «solo materia e titolo».
+
+---
+## Correzione del 05/12/2026 (ore 14:34, ora italiana) · solo Parte 2
+**File nuovo:** `Letteratura_Lez8_Parte2_1080p.mp4` (a pezzi `.parte_00` e `.parte_01`, sha256 nel file `.sha256`), consegnato il 05/12/2026 alle 14:34 ora italiana. Sostituisce quello del commit bc65bb2. **La Parte 1 non è stata toccata né riconsegnata.**
+
+**Punto corretto (messaggio della master del 05/12, 12:19):** a 30:21 il suono di transizione suonava due volte a 1,2 s di distanza.
+- Causa (misurata): a 30:20,5 c'era il `trans.wav` del montaggio, a 30:21,8 un secondo suono simile già presente all'inizio dell'audio della scheda «Glossario».
+- Correzione: **silenziato il secondo suono** (30:21,8–30:23,15), che finisce prima dell'inizio della voce (30:23,2); resta il primo, come in tutti gli altri stacchi. Misurato: il suono ora compare **una volta sola**.
+- Cosa ho ricodificato: solo la **traccia audio** della Parte 2, con lo stesso filtro e lo stesso codificatore di prima; il video è copiato **senza ricodifica**. Misurato: audio identico a prima fino al punto toccato (differenza 0,0 da 1:40 a 2:40); dopo il punto toccato la ricodifica AAC dà piccole differenze di quantizzazione (ampiezza massima 1309 su 32768 nel tratto 30:30–31:00), non udibili come difetto ma **non verificate all'ascolto**. Nient'altro è stato modificato.
+- `controllo_rapido.py`: **ESITO OK**, nessun errore (34,71 min, −16,8 LUFS, picco −3,0 dBTP, nessuna pausa muta, nessuna scheda con fasce, nessuna schermata ferma oltre 3 min). Foglio: `foglio_fotogrammi_Letteratura_Lez8_Parte2_1080p.jpg` (guardato).
+- Schede lasciate bianche.
+
+### Visti ma non toccati
+- Le pagine delle poesie («La sera fiesolana» a 15:11–19:31, «La pioggia nel pineto» a 20:58–25:18) hanno ancora il testo piccolo (richiesta del 25/11 non eseguita in questa versione: non nel messaggio del 05/12).
+- Slide ferma «La svolta politica e l'azione» 34:15–37:45 (già nota, vedi §1).
+- Possibile sovrapposizione grafica a 6:30 (dissolvenza tra due slide, titolo e card che si mescolano per circa 1 s) e frame a 26:45 (ripasso) con testo grigio chiaro: visibili nel foglio, non corretti.
+- Sottotitoli `.vtt` della Parte 2 non toccati (la durata del video non cambia).
