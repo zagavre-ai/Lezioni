@@ -1,3 +1,10 @@
+[05/12 14:28] MESSAGGIO DELLA MASTER · 05/12 23:26
+REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Poi controllo_rapido.py, guarda il foglio, consegna sul ramo revisione-letteratura-V-lez25 e scrivi nel rapporto il NOME ESATTO del file nuovo con data e ora italiana. Se trovi altri difetti NON correggerli: elencali in fondo al rapporto sotto «Visti ma non toccati». Ignora le richieste vecchie: vale solo questo messaggio.
+ATTENZIONE: i minuti vengono dal file del commit 0426d8e. Lavora sul file PIÙ NUOVO del ramo (commit 881152c, 25/11): ritrova ogni punto in quel file (i minuti possono essere spostati); se un punto è già corretto, scrivilo con minuto e fotogramma.
+LEZ25 (Letteratura_Lez25_Parte1_1080p.mp4):
+1) Lampo bianco accecante nelle transizioni tra slide (24 volte): 6:19 [AN01], 6:51, 6:55, 10:12, 10:38, 10:42, 16:14, 16:41, 17:12, 17:16, 22:30, 23:43, 24:18, 24:21, 29:09, 29:58, 30:31, 30:34, 33:58, 34:27, 37:19, 38:21, 38:28, 38:38. Tieni la transizione, ma senza passare dal bianco pieno (dissolvenza diretta da una slide all'altra).
+Nella scheda_pubblicazione metti t_verifica (inizio della scheda Verifica finale). Schede bianche: blu e lampi delle schede li fa la master. Dubbi: stato.py --serve_master. Dopo la consegna fermati.
+
 [26/11 01:04] La voce COMPITI che avevi chiesto è pronta sul ramo voci-letteratura-V-lez25 (scambio/letteratura-V-lez25/vox/COMPITI.wav). Inseriscila nei compiti alla fine (letti da Kore, uno alla volta con il bordo giallo, con le parole esatte del docente) e riconsegna sul ramo revisione con nome esatto del file, data e ora. Non toccare il resto: il blu lo faccio io dopo.
 
 [23/11 03:59] MASTER 12:55 · CONSUMO: dopo questa lettura FERMATI. Niente controlli ogni 20 minuti. Se hai correzioni bloccanti qui sotto, correggi SOLO quelle, riconsegna e fermati. Se aspetti voci, fermati: ti risveglia Sara quando sono pronte.
