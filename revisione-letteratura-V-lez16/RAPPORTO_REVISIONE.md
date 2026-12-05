@@ -39,3 +39,35 @@ Voce della mappa non riascoltata; sincronia di ogni ramo con la voce affidata al
 - Controllo rapido rifatto: foglio e json aggiornati. Unico errore: `pause_mute 53:30 (94,7 s)` = lettura dei compiti (voce COMPITI non ancora arrivata), già nota e fuori da questa correzione.
 - **Non toccato:** tutto il resto del video. Il PDF delle mappe e la dispensa non sono stati aggiornati (non richiesto): mostrano ancora la mappa precedente; pagina 82/83 della mappa e glossario a pagina 87 (numeri 84–86 non usati).
 - **Non verificato:** la sincronia di ogni riquadro con la voce è affidata ai tempi del video precedente (voce non riascoltata); «Opere» compare circa 1 s dopo la voce per tenere 4 s di mappa 1 ferma.
+
+## Correzione 05/12 (messaggio master 05/12 18:13) — 05/12/2026, ore 23:51 (Italia)
+**File nuovo: `Letteratura_Lez16_Parte1_1080p.mp4`** (a pezzi `.parte_00` e `.parte_01`, sha256 nel file `.sha256`: `906ae9a1…069a`; sostituisce quello del 26/11, commit 6a8be22, su cui ho lavorato). 99161 fotogrammi come prima, 1920×1080 30 fps, 175 MB, −16,6 LUFS, picco −1,4 dBTP.
+
+**1) Riquadro del docente grigio e vuoto — corretto.**
+- Causa: in 6 giunzioni del montaggio (codifica a gruppi) il fotogramma del webcam manca per 1–2 fotogrammi, e resta il segnaposto grigio. Il video prima e dopo è continuo (stessa posa).
+- Scansione di **tutti i 99161 fotogrammi** del riquadro (412×309): 10 fotogrammi grigi in 6 punti, nei minuti del messaggio: 4:36,47 (1 fotogramma, n. 8294) · 9:03,13 (2, n. 16294–16295) · 19:35,90 (2, n. 35277–35278) · 28:57,43 (2, n. 52123–52124) · 31:10,77 (1, n. 56123) · 35:37,43 (2, n. 64123–64124). Non ce ne sono altri.
+- Correzione: nel grigio ho rimesso il webcam del fotogramma vicino (prima per il primo, dopo per il secondo). Ricodificati solo 6 tratti da 8–17 s (x264 veryfast CRF 19, uguale all'originale); il resto del video è copiato senza ricodifica.
+- Ricontrollo fotogramma per fotogramma sul file nuovo: **0 fotogrammi grigi**; cambiati esattamente i 10 fotogrammi e nessun altro nel riquadro.
+
+**2) `trans.wav` ripetuto — corretto.** Trovati con correlazione sul suono del kit, con ampiezze e tempi misurati:
+| punto | prima | ora |
+|---|---|---|
+| 48:53 [Q4] | 48:53,33 e 48:56,13 (a 2,8 s) | resta solo quello di 48:56,13 (stacco verso la mappa) |
+| 49:42 | 49:42,37 e 49:44,17 | resta 49:44,17 |
+| 50:20 | 50:20,17 e 50:21,97 | resta 50:21,97 |
+| 50:49 | 50:49,27 e 50:51,07 | resta 50:51,07 |
+| 51:27 | 51:27,10 e 51:28,90 | resta 51:28,90 |
+| 51:52–51:53 | 51:51,57, 51:53,37 e 51:54,50 (tre) | resta solo 51:53,37 |
+Il suono doppio è stato sottratto dall'audio con la sua ampiezza misurata; l'audio intorno è intatto (ricontrollato: dove c'era il primo suono ora c'è silenzio). Ho rifatto la codifica **dell'intero flusso audio** (AAC 192k, 48 kHz) e ho abbassato tutto di 0,3 dB, perché la ricodifica aveva portato il picco a −0,8 dBTP (oltre −1): ora −1,4.
+
+**Scheda di pubblicazione:** `t_verifica` = 3199,333 s (inizio della scheda «Verifica finale», controllato sul fotogramma). Era già così e la durata non è cambiata: file invariato.
+
+## Controllo rapido (05/12, 23:51)
+ESITO: DA CORREGGERE, per due pause mute: **53:30 (94,7 s)** = lettura dei compiti, già nota e non in questo messaggio; **48:53 (2,9 s)** = **conseguenza della correzione 2**: tolto il primo suono del punto Q4, restano 2,9 s di silenzio tra il jingle del quiz e lo stacco (pausa non bloccante). Se la master preferisce, si può rimettere un suono diverso lì.
+
+## Visti ma non toccati
+- Il riquadro del docente manca ancora nelle slide con le card a tutta larghezza mentre il prof parla (per esempio 21:48, 24:06, 26:23, 37:52, 40:10, 42:27, 47:03 sul foglio dei fotogrammi): già segnalato il 25/11.
+- Compiti: lettura muta (voce Kore COMPITI sul ramo voci-, non inserita: il messaggio di oggi non la chiede).
+- Schede di ripasso, quiz, compiti e intro «Compiti» bianche: lasciate (blu e lampi li fa la master).
+- Il PDF delle mappe e la dispensa mostrano ancora la mappa precedente.
+- Picco audio del file del 26/11: −0,8 dBTP ricodificando; sistemato come scritto sopra.
