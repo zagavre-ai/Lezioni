@@ -52,3 +52,42 @@ Ascolto delle voci Kore (pronuncia); sottotitoli del prof non riletti per intero
 - **Quelle dentro la mappa (P1 51:05, 51:34, 52:06; P2 3:44, 4:14, 4:45) sono di 5,6–6,2 s: oltre i 5 s.** Per risolverle serve voce Kore nuova (o accorciare la mappa e rigenerare timeline/scheda/vtt): decide la master.
 - Gli altri controlli (formato 1920×1080 30 fps, LUFS −16,4/−16,1, picco −2,1 dB, piè di pagina, schede, titolo) senza errori. Foglio dei fotogrammi guardato (P2).
 - Non verificato: ascolto; foglio P1 non riaperto; tempi dei rami = quelli del video precedente (stimati dalle frasi); le mappe nel PDF A4 non sono state rifatte.
+
+---
+# Correzione 05/12/2026, ore 18:23 (Italia) — messaggio della master del 05/12 18:05
+**File di partenza:** consegna del 25/11, commit 0e72079 (sha256 verificato = quello del ramo: Parte 1 `71ad67ea…`, Parte 2 `0f6c8318…`).
+**File nuovi (nomi esatti):**
+- `Letteratura_Lez9_Parte1_1080p.mp4` — 96322 fotogrammi = 3210,733 s, 180 MB, sha256 `d36e7396c8ea…2f` (a pezzi `.parte_00…`, file `.sha256`)
+- `Letteratura_Lez9_Parte2_1080p.mp4` — 100642 fotogrammi = 3354,733 s, 210 MB, sha256 `c101cb06374c…a7`
+- `Letteratura_Lez9_Parte1.vtt`, `Letteratura_Lez9_Parte2.vtt`, `timeline_Parte1.json`, `timeline_Parte2.json`, `scheda_pubblicazione_Parte1.json`, `scheda_pubblicazione_Parte2.json` (con `t_verifica` e, in Parte 2, `t_compiti` aggiornati), fogli `foglio_fotogrammi_Letteratura_Lez9_Parte1_1080p.jpg` / `…Parte2…jpg`, json `controllo_rapido_…`, `jingle_P1.txt`, `jingle_P2.txt`.
+
+## 1. Voci rifatte («dieci agosto», «Mirìce»): pezzi rimontati
+Solo i pezzi che nel montaggio usano le 20 voci; voce nuova al posto della vecchia (stesso inizio, stesso volume misurato sul video), animazione ritemporizzata sulla voce nuova (allineamento frase per frase della vecchia con la nuova), tutto il resto copiato e spostato. Minuto = inizio nel video nuovo.
+| Parte | Minuto | Voce | Pezzo | Durata pezzo vecchia (s) | nuova (s) |
+|---|---|---|---|---|---|
+| 1 | 39:34 | P1_AN5 | AP_P1_AN5 | 83,43 | 83,57 |
+| 1 | 46:49 | P1_AN8 | AP_P1_AN8 | 83,93 | 87,20 |
+| 1 | 48:16 | P1_AN8b | AP_P1_AN8b | 74,43 | 73,13 |
+| 2 | 4:50 | R19 | INTRO (argomenti) | 18,87 | 18,50 |
+| 2 | 15:48 | P2_AN1 | AP_P2_AN1 | 102,67 | 103,13 |
+| 2 | 17:31 | P2_AN1b | AP_P2_AN1b | 79,47 | 92,80 |
+| 2 | 19:04 | S5 | S1 (riepilogo) | 27,50 | 28,67 |
+| 2 | 31:13 | P2_AN3 | AP_P2_AN3 | 57,27 | 55,53 |
+| 2 | 45:17 | P2_AN5 | AP_P2_AN5 | 79,87 | 79,07 |
+| 2 | 53:02 | P2_AN7b | AP_P2_AN7b | 51,63 | 52,10 |
+| 2 | 54:28 | GL2 | GL (glossario) | 27,73 | 31,47 |
+| 2 | 54:59 | RF2 | RF (ripasso finale) | 30,13 | 31,40 |
+- **Voci della lista non presenti nel montaggio (non usate):** INTRO2, R4, P1_AN9, P1_MF1, P2_AN2, P2_AN4, P2_MF2, R10 (cercate nell'audio dei video: nessuna corrispondenza).
+- Le durate cambiano: il video è più lungo di +2,10 s (P1) e +17,53 s (P2); timeline, scheda_pubblicazione e .vtt rigenerati (spostamento di tutto ciò che segue; sottotitoli dei pezzi rimontati riportati sulla voce nuova con lo stesso testo, «X Agosto» e «Myricae» invariati). Scatto dei quiz misurato con `controllo_jingle`: 8 quiz su 8 a +0,004…+0,006 s [misurato].
+- Audio: riassemblato e ricodificato una volta (AAC 192k, 48 kHz): −16,4 / −16,0 LUFS, picco −1,7 / −1,5 dB [misurato]. Il montaggio dei pezzi del docente non è stato toccato.
+## 2. Scheda ARGOMENTI
+- **Parte 2, 4:50–5:09 (compreso 5:00):** riquadro ridisegnato più alto, con tutte e quattro le voci dentro («I Poemetti e le ultime raccolte» non esce più); testo 29 px, stessa dissolvenza d'ingresso dell'originale.
+- **Parte 1 (0:15–0:43, controllato a 0:20, 0:30, 0:36, 0:40):** già corretta, le quattro voci stanno nel riquadro: **non toccata**.
+## controllo_rapido (su ogni Parte): ESITO «DA CORREGGERE» — NON OK
+- Unico errore: pause mute oltre 2,5 s, **le stesse della consegna del 25/11, solo spostate di minuto** (non toccate): P1 17:42, 23:01, 23:05, 42:55, 50:11, 51:07, 51:36, 52:08, 53:22; P2 0:26, 3:44, 4:14, 4:45, 19:35, 33:39, 48:37, 48:41, 54:25, 55:37, 55:46, 55:50. Nessuna pausa nuova. Formato, peso, LUFS, piè di pagina, titolo: nessun errore. Foglio della Parte 2 guardato.
+## Visti ma non toccati
+- Le pause mute sopra; 6 di esse, dentro la mappa (P1 51:07, 51:36, 52:08; P2 3:44, 4:14, 4:45), durano 5,6–6,2 s.
+- Schede bianche («Ripasso della Parte 1», quiz, ecc.): come richiesto, le fa la master.
+- Il testo della voce P2_AN1b dice «Il docente nota…» (compare «docente», non il nome).
+- Allineamento delle animazioni sulle voci nuove fatto per frasi (non per parola): nei pezzi più cambiati (P2 17:31 +13 s; P2 54:28 +3,7 s; P1 46:49 +3,3 s) può restare uno scarto di qualche decimo di secondo tra voce e animazione. **Non verificato** ascoltando; pronuncia di «dieci agosto» e «Mirìce» non ascoltata.
+- Strumenti usati in `correzione_05-12/`.
