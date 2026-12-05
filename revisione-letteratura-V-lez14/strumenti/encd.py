@@ -1,7 +1,7 @@
 import subprocess,os
-FC=("[1:v]crop=184:138:857:341,scale=412:309:flags=lanczos,hqdn3d=1.5:1.5:3:3,eq=contrast=1.04:saturation=1.03,cas=0.35,format=yuv420p[c];"
-    "[2:v]format=gray,scale=412:309[m];[c]format=yuva420p[c2];[c2][m]alphamerge[ca];"
-    "[0:v]format=yuv420p[bg];[bg][ca]overlay=1428:148:format=auto,format=yuv420p[v]")
+FC=("[1:v]setpts=PTS-STARTPTS,fps=30,crop=184:138:857:341,scale=412:309:flags=lanczos,hqdn3d=1.5:1.5:3:3,eq=contrast=1.04:saturation=1.03,cas=0.35,format=yuv420p[c];"
+    "[2:v]setpts=PTS-STARTPTS,format=gray,scale=412:309[m];[c]format=yuva420p[c2];[c2][m]alphamerge[ca];"
+    "[0:v]format=yuv420p[bg];[bg][ca]overlay=1428:148:format=auto:eof_action=repeat,format=yuv420p[v]")
 def encode(lst,s0,out,orig='/tmp/w14/Letteratura_Lez14.mp4',crf=19):
     parts=[];t=s0;base=out[:-4]
     for i,(nm,k) in enumerate(lst):
