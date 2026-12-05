@@ -1,3 +1,12 @@
+[05/12 09:13] MESSAGGIO DELLA MASTER · 05/12 18:12
+REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Poi controllo_rapido.py, guarda il foglio, consegna sul ramo revisione-letteratura-V-lez15 e scrivi nel rapporto il NOME ESATTO del file nuovo con data e ora italiana. Se trovi altri difetti NON correggerli: elencali in fondo al rapporto sotto «Visti ma non toccati». Ignora le richieste vecchie: vale solo questo messaggio.
+ATTENZIONE: i minuti vengono dal file del commit 05389cb. Lavora sul file PIÙ NUOVO del ramo (commit 7877025, 25/11): ritrova ogni punto in quel file (i minuti possono essere spostati); se un punto è già corretto, scrivilo con minuto e fotogramma.
+LEZ15 (Letteratura_Lez15_Parte1_1080p.mp4):
+1) RIQUADRO DEL DOCENTE grigio, bianco o vuoto per 1–3 fotogrammi mentre parla: D1 1:51, 3:18, 3:45, 4:44, 6:12, 7:41, 8:43 · D2 13:11, 13:23, 13:59, 14:09, 14:14 · D4 31:02, 31:13, 32:01, 33:44, 35:36, 36:42, 37:28, 39:20, 41:11. Trova la causa (probabilmente il confine dei pezzi del video del prof) e correggila su TUTTI i pezzi del docente; poi ricontrolla il riquadro fotogramma per fotogramma.
+2) 31:13 [D4] Fermo immagine nel riquadro del docente per 1,7 s: il prof non deve mai essere fermo (regola §2.3).
+3) Lampo bianco accecante nelle transizioni tra slide (12 volte): 11:40, 12:22, 12:26, 16:46, 17:38, 17:42, 29:33, 30:10, 30:14, 48:57, 49:46, 51:34. Tieni la transizione, ma senza passare dal bianco pieno.
+Nella scheda_pubblicazione metti t_verifica (inizio della scheda Verifica finale). Schede bianche: blu e lampi delle schede li fa la master. Dubbi: stato.py --serve_master. Dopo la consegna fermati.
+
 [23/11 03:57] MASTER 12:55 · CONSUMO: dopo questa lettura FERMATI. Niente controlli ogni 20 minuti. Se hai correzioni bloccanti qui sotto, correggi SOLO quelle, riconsegna e fermati. Se aspetti voci, fermati: ti risveglia Sara quando sono pronte.
 
 [23/11 03:46] MASTER: la tua lezione è APPROVATA e PUBBLICATA. FERMATI ADESSO: niente altre correzioni, niente controlli, niente messaggi. Grazie.
