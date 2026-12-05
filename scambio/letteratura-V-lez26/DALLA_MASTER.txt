@@ -1,3 +1,9 @@
+[05/12 14:28] MESSAGGIO DELLA MASTER · 05/12 23:26
+REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Poi controllo_rapido.py, guarda il foglio, consegna sul ramo revisione-letteratura-V-lez26 e scrivi nel rapporto il NOME ESATTO del file nuovo con data e ora italiana. Se trovi altri difetti NON correggerli: elencali in fondo al rapporto sotto «Visti ma non toccati». Ignora le richieste vecchie: vale solo questo messaggio.
+LEZ26 (Letteratura_Lez26_Parte1_1080p.mp4, commit 2bcd10d, è l’ultimo del ramo):
+1) Suono di transizione (trans.wav) ripetuto due volte di fila, a 1,4–2,7 s di distanza: 49:32 [MAP_1], 49:34, 51:25, 51:27. In ogni punto deve suonare una volta sola.
+Nella scheda_pubblicazione metti t_verifica (inizio della scheda Verifica finale). Schede bianche: blu e lampi delle schede li fa la master. Dubbi: stato.py --serve_master. Dopo la consegna fermati.
+
 [23/11 03:59] MASTER 12:55 · CONSUMO: dopo questa lettura FERMATI. Niente controlli ogni 20 minuti. Se hai correzioni bloccanti qui sotto, correggi SOLO quelle, riconsegna e fermati. Se aspetti voci, fermati: ti risveglia Sara quando sono pronte.
 
 [23/11 03:47] MASTER 23/11 12:50 · CONTROLLO ELASTICO (CLAUDE.md §12, fai git pull). Se la tua lezione è tornata indietro NON ricominciare da capo: correggi SOLO i difetti bloccanti elencati qui sotto, ricodifica e riconsegna subito. Difetti NON bloccanti (nome del prof nel piè di pagina, pause di 2,5-5 s, card sola, schermata ferma oltre 3 min, ripasso bianco, immagine piccola, foglio mancante): NON bloccano più, la master pubblica lo stesso. Velocità prima di tutto: Sara deve caricare le lezioni oggi.
