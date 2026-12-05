@@ -102,3 +102,21 @@ Video a pezzi da 90 MB + `.sha256`, `.vtt`, `timeline.json`, `scheda_pubblicazio
 - **Ricodifica:** rifatti solo i fotogrammi 91585–92971 (x264 veryfast CRF 19, stesse impostazioni), il resto del video è copiato senza ricodificare; audio identico (copiato). **Durata identica: 3177,267 s, 95318 fotogrammi.** Nuovo sha256 in `.sha256`; peso 247 MB.
 - **Controllo rapido** (`controllo_rapido.py`): formato, LUFS −15,8, picco −1,6 dBTP, nessuna pausa muta, nessuna schermata ferma, nessuna fascia, titolo 2/2: **tutto OK**. **ESITO complessivo: DA CORREGGERE** solo per «nome del docente nel piè di pagina» sulle slide col docente: difetto **già presente nella consegna precedente**, non bloccante (CLAUDE.md §12), non toccato perché la richiesta era un solo punto. Il foglio dei fotogrammi è consegnato accanto al video.
 - **Non verificato / da sapere:** il numero di pagina della scheda resta «Pagina 96» e la scheda dopo «Pagina 98» (le due pagine vecchie sono ora una). La dispensa `Letteratura_Lez11_slide.pdf` ha ancora le due slide vecchie del riepilogo: **non aggiornata**. `.vtt`, `timeline.json`, `scheda_pubblicazione.json` restano validi (tempi invariati). Controllo di un agente separato non fatto per il tempo (45 min).
+
+## Correzioni 05/12/2026 (messaggio della master 05/12 18:10)
+**File nuovo:** `Letteratura_Lez11_Parte1_1080p.mp4` (a pezzi `.parte_00`–`.parte_02`), consegnato il **05/12/2026 alle 23:30 (ora italiana)**. sha256 nel file `.sha256`: `4df5d7d1…302ac`. Lavorato sul file del commit 7292250 (25/11).
+
+**Punto 1 · trans.wav doppio a 29:30 [MPD] — CORRETTO (M).** Nel file c'erano due `trans.wav` identici (correlazione 0,99) a 1769,57 s (29:29) e 1771,57 s (29:31), a 2,0 s l'uno dall'altro, in silenzio sotto la mappa ferma. Ne ho tolto uno e ne ho lasciato uno solo, a 1771,00 s (29:31), mosso di 0,57 s per non creare una pausa muta oltre 2,5 s (altrimenti 2,8 s). Ora la ricerca trova un solo `trans.wav` in quel tratto. Audio ricodificato AAC 192k 48 kHz (solo l'audio); **video copiato senza ricodificare**, stessi 95318 fotogrammi, durata 3177,27 s. Voce e resto dell'audio non toccati.
+
+**Punto 2 · trans.wav doppio a 47:32 — NON CORRETTO, serve la master.** A 47:32 (2852,02 s) trovo **un solo** `trans.wav` (correlazione 0,83). Dopo, nella voce animata AN4, ci sono due suoni brevi e deboli (a ~2853,1 e ~2853,7 s, a −40 dB circa) che **non sono** `trans.wav` (nessuna corrispondenza a nessun guadagno); il primo c'è uguale anche in AN1 e AN2, il secondo solo in AN4. Non ho toccato niente: domanda inviata alla master con `stato.py --serve_master`.
+
+**`t_verifica`:** scritto in `scheda_pubblicazione.json` = **3095,58 s (51:35)**, inizio della scheda «Verifica finale» (dalla timeline, VF).
+
+**Controllo rapido (M):** 1920×1080 30 fps, 247 MB, −15,8 LUFS, picco −1,0 dBTP (era −1,6: la ricodifica AAC l'ha alzato, resta nel limite), nessuna pausa muta oltre 2,5 s, nessuna schermata ferma, titolo 2/2. ESITO «DA CORREGGERE» solo per il difetto già presente sotto. Foglio guardato: consegnato.
+**Non verificato:** ascolto umano; controllo di un agente separato non fatto.
+
+### Visti ma non toccati
+- Nome «Prof. Giorgio Mazzotti» nel piè di pagina delle slide col docente (132 fotogrammi nel controllo rapido): non bloccante, già noto.
+- Schede bianche (ripasso/riepilogo): lasciate come da regola 8.
+- Pagina 96 poi 98 nel video; la dispensa `Letteratura_Lez11_slide.pdf` ha ancora le due slide vecchie del riepilogo.
+- Picco a −1,0 dBTP (al limite).
