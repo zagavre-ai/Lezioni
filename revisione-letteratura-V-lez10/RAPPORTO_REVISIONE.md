@@ -105,3 +105,18 @@ Gli approfondimenti e i ripassi Kore sono a 40 px (non a 30) e a tre card per pa
 - **Compiti**: ora una card alla volta con bordo giallo, più la riga «Svolgi i compiti qui sotto e premi Consegna…». La voce unica `COMPITI` e le rifatte `P1_AN11b_R2`, `P1_AN5b_R2`, `RF_R2`, `GL_R2` (inizio/fine troncati nella trascrizione) sono **richieste nel ramo voci**: nel video ci sono ancora le voci provvisorie (4 voci R6_COMP1–4 in fila). Appena arrivano le sostituisco e riconsegno. `M6_R2` («Ecco le caratteristiche») è già nel video.
 - Falsi allarmi indicati dalla master («card sola» a 2:45 ecc.): non toccati.
 - Allegati: `foglio_fotogrammi_*.jpg` e `controllo_rapido_*.json`.
+
+## 11. Correzioni del 05/12 (messaggio della master 05/12 18:10, commit di partenza 2b601f4)
+**File nuovo: `Letteratura_Lez10_Parte1_1080p.mp4` (parti `.parte_00`–`.parte_03` + `.sha256`), consegnato il 05/12/2026 alle 23:35 (ora italiana).** Stessa durata 51:43,8 (3103,8 s), 93.114 fotogrammi, stessi secondi.
+1. **Lampo bianco nelle 5 transizioni (18:55, 34:01, 42:14, 50:25, 50:34)**: erano la dissolvenza da/verso bianco pieno attorno alle schede blu (titolo argomento 2, 3, 4, Verifica, intro Compiti). Corretto con una **dissolvenza diretta di 5 fotogrammi** dall'ultima immagine della scheda precedente (Quiz 1/2/3, Riepilogo, sigla finale) alla scheda nuova, senza passare dal bianco. Ricodificati solo T2, T3, T4, VER, CI e la fine di Q1, Q2, Q3, RF. Misurato: la luminosità media dei fotogrammi attorno alle 5 transizioni resta tra 14 e 34 su 255 (prima saliva al bianco).
+2. **41:26 [MAPPA] `trans.wav` doppio**: ora suona **una volta sola** (a 2:29 dentro la scheda, a 64,9 s dall'inizio della mappa); nessuna pausa mutata oltre 2,5 s (`controllo_rapido.py`).
+3. **`t_verifica`** nella `scheda_pubblicazione.json`: **3025,233 s** (inizio della scheda «Verifica finale»), accanto a `t_compiti` 3034,133. Durata 3103,8.
+- Schede lasciate come sono; non ho toccato altro. **`controllo_rapido.py`: ESITO OK**, nessun errore. Foglio dei fotogrammi guardato: piè di pagina solo «LETTERATURA ITALIANA V» e «Pagina N», fondo bianco, nessun lampo. File: `foglio_fotogrammi_Letteratura_Lez10_Parte1_1080p.jpg`, `controllo_rapido_Letteratura_Lez10_Parte1_1080p.json`.
+- Punti già corretti nel file: nessuno.
+
+### Visti ma non toccati
+- Compiti: nel video ci sono ancora le 4 voci provvisorie `R6_COMP1–4`, non la voce unica `COMPITI` (non arrivata).
+- Voci `AN11b`, `AN5b`, `RF`, `GL` con inizio/fine possibili troncati: le `_R2` non sono arrivate, restano le vecchie.
+- «Di cosa parliamo» (1:54–3:46) senza card accesa.
+- Foto di Gozzano ancora 632×850 (ingrandita 2×, non migliorata).
+- «Lezione 10» nei metadati (scheda, testo YouTube).
