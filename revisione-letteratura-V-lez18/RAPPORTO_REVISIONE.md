@@ -1,3 +1,22 @@
+# Riconsegna del 06/12/2026 ore 00:59 (ora italiana) — messaggio della master del 05/12 23:22
+**File nuovo:** `Letteratura_Lez18_Parte1_1080p.mp4` (a pezzi `.parte_00`, `.parte_01`, sha256 nel file `.sha256`), 49:57,9, 89 938 fotogrammi = durata × 30, 175,6 MB. Parte da dcc521e; audio, durate e tempi identici.
+
+## Punto 1 — scheda blu di 0,5–0,7 s tra due slide (15 volte): CORRETTO
+Nei 15 approfondimenti (AP) la scheda blu col titolo restava 0,5–0,7 s e faceva da lampo. **Tolta**: ora c'è la **dissolvenza diretta** dalla slide precedente alla prima slide dell'approfondimento, che resta senza card accesa fino all'attacco della voce (voce e tempi non spostati). Minuti nel video (vecchio = nuovo, la durata non cambia): 4:56 [AP1a], 5:42, 11:02, 11:40, 12:20, 25:32, 26:25, 27:20, 31:33, 32:16, 36:08, 37:12, 37:51, 43:20, 44:14. Verificato: in tutti e 15 i punti, a +0,4 / +0,9 / +1,5 s dall'inizio il fotogramma è bianco (luminanza 248–252), nessuna scheda scura. Ricodificati **solo** i 15 pezzi AP; il resto è copia dello stesso montaggio.
+
+## t_verifica
+In `scheda_pubblicazione_Parte1.json`: `t_verifica` = **2974,833 s** (49:34,8), inizio della scheda Verifica finale (`t_compiti` = 2991,633 s).
+
+## Controllo rapido (`controllo_rapido.py`): ESITO OK
+1920×1080 30 fps, −16,1 LUFS, picco −1,3 dBTP, nessuna pausa muta oltre 2,5 s, nessuna scheda con fasce. Foglio e json sul ramo: `foglio_fotogrammi_Letteratura_Lez18_Parte1_1080p.jpg`, `controllo_rapido_Letteratura_Lez18_Parte1_1080p.json` (guardato).
+
+## Visti ma non toccati
+- Schede bianche (titolo dei ripassi non-AP in alcuni punti): blu e lampi li fa la master.
+- PDF delle slide: le schede blu sono immagini (testo non selezionabile).
+- Restano gli altri punti del §6 della consegna precedente (voci non riascoltate, `controllo_severo` non lanciato, tratti lunghi senza card accesa).
+
+---
+
 # RAPPORTO REVISIONE · Letteratura italiana V · Lezione 18 · Eugenio Montale
 **Correzioni del 22/11/2026** (secondo giro, sopra la consegna del 17/11). Video: `Letteratura_Lez18_Parte1_1080p.mp4` (a pezzi `.parte_NN`, sha256 nel file `.sha256`).
 Etichette: **misurato** = con uno strumento; **stima** = dedotto; **non verificato** = non potuto.
