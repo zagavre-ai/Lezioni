@@ -73,3 +73,16 @@ Esito dell'ultima esecuzione: vedi la riga finale in `controllo_severo_esito.txt
 - Rigenerati: `.vtt` (cue compiti aggiunte e spostamenti), `timeline.json`, `scheda_pubblicazione.json` (`durata_s`, quiz e mappa spostati; `compiti_s`). Quiz e verifica non cambiano contenuto: **tempi spostati** di −2,0 s (Q2), −5,9 s (Q3, Q4, mappa, glossario, riepilogo).
 - **controllo_rapido.py:** ESITO «DA CORREGGERE» solo per il nome del docente nel piè di pagina (già c'era, non bloccante dal 23/11). Pause mute: nessuna; peso 245 MB; −16,6 LUFS; picco −1,6 dBTP; schede con fasce: nessuna.
 - **Non verificato:** ascolto della voce COMPITI e dei tagli; i 4 cambi scheda dei compiti sono stimati dalle pause del file audio, non da una trascrizione. Le schede blu dei ripassi (R1–R4), glossario e riepilogo sono quelle di prima (le rifà la master). Sincronia labbra/sottotitoli non rimisurate.
+
+## 8. Correzione del 05/12 (quarta versione)
+**File nuovo: `Letteratura_Lez3_Parte1_1080p.mp4` (3 pezzi `.parte_00…02` + `.sha256`), consegnato il 05/12/2026 alle 14:30 (ora italiana; 13:30 UTC).** sha256 `d4a24bcab5680d9871b7d13c5d3ce86814e286645a842d92eae89e003e5c5ea7`. Partito dal file del 26/11 (sha256 `7e0c169e…`, commit 031f5cc), come da precisazione della master.
+1. **Doppio trans.wav all'uscita dal Quiz 4 verso la mappa:** misurato sull'audio del file del 26/11: suoni a 61:25,2 e 61:26,2 (1,0 s di distanza). Tolto il **secondo** (61:26,2–61:26,9), azzerato nel silenzio digitale; resta solo quello a 61:25,2. Voce, jingle quiz (+0,5 s dall'inizio della scheda, 61:22,0) e voce «La mappa concettuale del professore.» (61:27,4) non toccati. Verificato dopo la codifica: 61:25,2–61:25,8 suono, 61:25,9–61:26,8 silenzio. Pausa muta risultante ≈1,4 s (sotto 2,5 s).
+- **Ricodificato solo l'audio** (AAC 192k); il video è copiato fotogramma per fotogramma. **Durata invariata: 3957,9 s = 65:57,9**, 118 736 fotogrammi; `timeline.json`, `.vtt`, `scheda_pubblicazione.json` invariati.
+- **controllo_rapido.py:** ESITO «DA CORREGGERE» solo per il nome del docente nel piè di pagina (già presente, non toccato, non bloccante dal 23/11). Pause mute: nessuna; peso 245 MB; −16,6 LUFS; picco −1,6 dBTP; schede con fasce: nessuna. Titolo copertina «0/1 parole»: dovuto al titolo passato al controllo; la copertina è invariata. Foglio guardato: coerente col precedente.
+- Schede bianche lasciate come sono (blu e lampi li fa la master).
+
+### Visti ma non toccati
+- «Prof. Giorgio Mazzotti» nel piè di pagina delle slide del video (non bloccante dal 23/11).
+- Ripasso 2: la scheda blu entra ancora sulle ultime parole del prof (vedi sezione 7).
+- Durata 65:57,9 (>65 min): decide la master se dividere.
+- Voce COMPITI e cambi scheda dei compiti non ascoltati; sincronia labbra/sottotitoli non rimisurate.
