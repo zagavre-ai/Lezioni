@@ -84,3 +84,17 @@ Nota: il ramo conteneva un commit della master «pillole inserite, tempi e sotto
 
 ## 8. Correzione del 23/11 14:10 (schede mute > 5 s)
 Aggiunti i jingle del kit alle schede finali: `quiz.wav` sulla Verifica, `finale.wav` sulla sigla finale, `repaso.wav` sui Compiti. Silenzi più lunghi rimasti (silencedetect −45 dB): 4,6 s, 3,5 s e 3,9 s: nessuno oltre 5 s (misurato). Solo audio cambiato: video, tempi, sottotitoli e scheda invariati.
+
+## 9. Correzione del 06/12/2026 (messaggio della master del 05/12 23:25)
+**File nuovo:** `Letteratura_Lez23_Parte1_1080p.mp4` (pezzi `.parte_00`–`.parte_03`, sha256 `629017d2670e2927bfcc05e169e8e853f23623aca0c370cb57a0f6d2e1f8cc5b` nel file `.sha256`), consegnato **06/12/2026 ore 00:56 (ora italiana)**. Parte dal commit 4d2ddc8; cambia solo l'audio, video, tempi, sottotitoli e PDF sono identici.
+
+**Punto corretto**
+- **48:53** (2933 s): `trans.wav` suonava due volte, a 2933,0 s e a 2933,9 s (0,9 s di distanza). Una era la mia, aggiunta alla fine del glossario; l'altra era già dentro l'audio dell'inizio del riepilogo finale. Tolta la mia: ora c'è un solo suono, a 48:53,9 (misurato per correlazione col file `trans.wav`: un solo picco a 2933,89 s).
+- `t_verifica` nella `scheda_pubblicazione.json`: **2990,704 s** (inizio della scheda Verifica finale, 49:50,7); `timeline.json` coerente.
+- `controllo_rapido.py` eseguito sul file nuovo; foglio guardato: `foglio_fotogrammi_Letteratura_Lez23_Parte1_1080p.jpg` e `controllo_rapido_Letteratura_Lez23_Parte1_1080p.json` nel ramo. Esito dello strumento: DA CORREGGERE, solo per i punti elencati qui sotto, che non ho toccato. Misure: 50,26 min, 1920x1080 30 fps, 301 MiB, −16,5 LUFS, picco −2,0 dBTP.
+
+## Visti ma non toccati
+- **Pause mute oltre 2,5 s** (controllo rapido): 45:07 (2,7 s), 45:51 (6,0 s), 46:35 (6,0 s), 47:16 (5,4 s), 48:05 (5,3 s), 49:47 (3,6 s), 49:52 (4,6 s), 50:06 (3,5 s), 50:11 (3,8 s): sono l'attesa di 4 s a fine di ognuna delle 4 schermate della mappa (prima della voce successiva) e le schede Quiz/Verifica/Compiti.
+- **Nome del docente nel piè di pagina** delle slide con il prof (60 fotogrammi, es. 3:15–6:00, 11:30–13:15): voluto dal modello (non blocca, messaggio master 23/11).
+- **Schede con fasce blu sopra e sotto** a 30:30, 45:00, 49:45, 50:00 (Quiz, Verifica, Compiti, intro Compiti): le fa la master.
+- Sigla finale 49:48 (non la scheda con l'avviso dei diritti): la scheda «Grazie per l'attenzione» è la mia, la sigla del kit viene dopo; non controllata nel foglio.
