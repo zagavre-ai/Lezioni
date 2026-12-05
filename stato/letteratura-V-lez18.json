@@ -2,7 +2,7 @@
  "tag": "letteratura-V-lez18",
  "parti": {
   "1": {
-   "stato": "IN_MONTAGGIO",
+   "stato": "REVISIONATA",
    "video": "Letteratura_Lez18_Parte1_1080p.mp4",
    "durata_s": 3031.1,
    "durata": "50:31.1",
@@ -115,7 +115,11 @@
   {
    "quando": "23/11 13:52",
    "testo": "REVISIONATA correzioni 22/11 fatte (riconsegna 23/11): schede titolo/quiz/ripasso/verifica/compiti in blu scuro animato, nessuna scheda muta (sottofondo), sigla finale kit + intro Compiti, taglio parlato sul montaggio 9:01-9:10. controllo_rapido ESITO OK, durata 49:57,9, -16,1 LUFS. Foglio e json sul ramo."
+  },
+  {
+   "quando": "05/12 23:59",
+   "testo": "Riconsegna 06/12 00:59 (ora italiana), commit 51cd1ee, file Letteratura_Lez18_Parte1_1080p.mp4: tolte le 15 schede blu di 0,5 s tra le slide (dissolvenza diretta, voce invariata), t_verifica=2974,833 nella scheda. controllo_rapido ESITO OK, foglio e json sul ramo."
   }
  ],
- "aggiornato": "2026-11-23 13:52:58"
+ "aggiornato": "2026-12-05 23:59:38"
 }
