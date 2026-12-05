@@ -80,3 +80,27 @@ Partiti dai video consegnati; audio copiato senza modifiche (stesse durate: P1 2
 - **P1 14:02 (842 s):** il riquadro bianco della slide restava sulla scheda scura durante la dissolvenza. Ora le slide nuove del prof si fermano prima della dissolvenza (0,8 s) e ripartono dopo (0,5 s); gli approfondimenti entrano e escono con dissolvenza di 0,3 s. Stessa correzione su tutti gli altri passaggi slide↔approfondimento della P1 (6:22, 10:28, 17:25, 29:53, 33:25, 44:35, 47:36). Guardati sul foglio e su fotogrammi a 841,5–842,6 s, 673,2–674,1 s, 453,7–454,2 s.
 - Schede di ripasso/glossario/riepilogo/compiti e bande blu: **non rifatte** (non toccate in questa correzione).
 - Controllo rapido P1: **ESITO OK** (−16,5 LUFS, picco −2,4 dBTP, 184 MB, durata invariata 2962,5 s). Restano brevi fantasmi delle vecchie schede (≈0,5 s) nelle dissolvenze originali slide↔approfondimento: non rimossi.
+
+## Correzione 05/12 (messaggio master 05/12 18:11) · consegna del 06/12/2026 00:11 (ora italiana)
+**File nuovo: `Letteratura_Lez13_Parte1_1080p.mp4`** (a pezzi `.parte_00–02` con `.sha256`), consegna del 06/12/2026 00:11. **La Parte 2 NON è cambiata**: file `Letteratura_Lez13_Parte2_1080p.mp4` della consegna del 25/11 (sha256 nel suo `.sha256`).
+Lavorato sui file più nuovi del ramo (commit e184dea). Durata P1 2961,9 s (−0,67 s per il punto 1: vtt, timeline, scheda e quiz_argomenti spostati di −0,667 s dopo 207,9 s).
+
+### Punti corretti
+1. **P1 3:28 (D0, «Allora.»)**: tolto «Allora.» e la pausa prima (taglio 207,23–207,90 s del file vecchio, 20 fotogrammi, in silenzio). Ora D0 finisce con «Partirei da qui.» (trascritto a 206,2–207,1 s; poi la scheda dell'argomento). Controllato con trascrizione sul file nuovo.
+4. **P1 salti di luminosità**: dissolvenza di 0,4 s (non più lampo) a **38:54** (2334 s, slide → scheda di ripasso, ora 38:53) e a **47:35** (2855 s, slide → approfondimento AN7b, ora 47:34); dissolvenza di 0,3 s tra i gruppi di card dentro gli approfondimenti **AN4b (33:40, 33:58, 34:09)** e **AN7b (47:54, 48:11, 48:17)**. Nessuna dissolvenza nelle schede bianche/blu della master. Fotogrammi 2333,40–2333,80 s e 2854,70–2855,10 s controllati a 30 fps: luminosità scende da 246 a 28 senza un fotogramma a salto.
+
+### Punti già corretti nel file (non toccati)
+2. **P1 6:00–21:08 (D1)**: dal 25/11 la slide unica è divisa in 11 slide che seguono le frasi del prof (card intere, max 3), tratti 4:32–6:22, 7:33–10:28, 11:13–14:02, 14:47–17:25, 18:13–21:08; dopo ogni approfondimento torna una slide diversa. Fotogrammi sul foglio: 5:08, 9:15, 11:18, 13:22, 15:25, 19:32.
+3. **P1 card vuote** (6:30, 6:54, 7:16, 10:36, 11:02, 14:11, 14:34, 17:34, 17:58, 30:04, 30:30, 33:33 e altri): dal 25/11 gli approfondimenti sono rifatti con card alte quanto il testo e piene della frase intera a 48 px. Verificato un fotogramma a ciascun minuto elencato: tutte le card hanno testo.
+5. **P1 46:44 (D3, «…stai violando. dogumi professionali ehm Perché lui, questo»)**: **nessun taglio in quel punto**: la voce prosegue continua oltre i 2803,8 s («Perché lui, questo paziente, è molto difficile, ha voluto boicottare la terapia.», parole a 2802,9–2805,9 s). Il pezzo del prof è contiguo nell'originale (2786,09 s di partenza). Non toccato.
+6. **P2 card vuote** (3:13, 3:40, 8:55, 9:22, 31:20, 31:45, 32:10, 45:31, 45:54, 46:19, 48:12, 48:33 e altri): come il punto 3, rifatte il 25/11; un fotogramma a ciascun minuto elencato verificato, tutte con testo.
+- **t_verifica**: già presente in `scheda_pubblicazione_Parte2.json` = 3259,533 s (la scheda «Verifica finale» parte a 54:19; controllato sul video).
+- Controllo rapido P1 **ESITO OK** (−16,6 LUFS, picco −2,1 dBTP, 184 MB); foglio guardato per intero. P2: ESITO OK del 25/11 (file invariato).
+
+### Visti ma non toccati
+- Altri salti di luminosità negli approfondimenti non elencati (cambi di gruppo di card, es. P1 6:34, 6:46, 7:15, 10:42, 10:55, 11:05, 14:14, 14:26, 14:35, 17:39, 17:55, 18:08, 30:07, 30:24, 30:38, 44:46, 45:05; e in P2 negli AN).
+- Le card di molti approfondimenti mostrano una o due frasi alla volta con molto spazio vuoto sotto.
+- P1: «Pagina 3» resta su tutte le slide nuove (11 slide) e il piè di pagina di alcune slide originali riporta ancora «Prof. Giorgio Mazzotti» fuori dai 2062–2124 s (coperti il 25/11).
+- `testo_youtube_P1.txt` e `sottotitoli_da_riascoltare.txt` hanno minuti vecchi (non rigenerati).
+- Dispensa PDF e PDF delle mappe non rigenerati (mostrano ancora vecchie slide e approfondimenti).
+- Voce COMPITI (messaggio del 26/11): non inserita, perché il messaggio del 05/12 dice di ignorare le richieste vecchie.
