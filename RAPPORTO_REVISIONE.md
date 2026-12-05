@@ -60,7 +60,7 @@ Controllato sulla trascrizione dell'originale [misurato].
 
 ## Correzione 05/12/2026 (messaggio della master del 05/12 12:18)
 - **File nuovo, nome esatto:** `Letteratura_Lez7_Parte1_1080p.mp4` (in due pezzi `.parte_00` e `.parte_01`, con `.sha256`), creato il 05/12/2026 alle 14:26 ora italiana. Partito dal file del commit bf8ecb1; il video non è stato ricodificato (solo la traccia audio), durata invariata 3082,67 s.
-- **Punto 1 · 47:56 [MAP]:** `trans.wav` suonava due volte, a 48:... cioè 2876,37 s e 2877,68 s (1,3 s di distanza). Tolto il primo suono sottraendolo dalla traccia; resta una sola volta, a 2877,68 s (47:57). Voce e costruzione della mappa non toccate. Misurato: il primo suono non c'è più (correlazione da 0,74 a 0,22 = residuo), il secondo è identico a prima; volume −16,1 LUFS, picco −1,2 dBTP.
+- **Punto 1 · 47:56 [MAP]:** `trans.wav` suonava due volte, a 47:56 (2876,37 s) e 2877,68 s (1,3 s di distanza). Tolto il primo suono sottraendolo dalla traccia; resta una sola volta, a 2877,68 s (47:57). Voce e costruzione della mappa non toccate. Misurato: il primo suono non c'è più (correlazione da 0,74 a 0,22 = residuo), il secondo è identico a prima; volume −16,1 LUFS, picco −1,2 dBTP.
 - Punti già corretti: nessuno da segnalare.
 - `controllo_rapido.py`: stesso esito di prima, solo la pausa muta 50:09 (73 s) dei compiti. Foglio dei fotogrammi e json consegnati.
 - Non verificato: l'ascolto del passaggio dopo la correzione.
