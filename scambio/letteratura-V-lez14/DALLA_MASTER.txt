@@ -1,3 +1,13 @@
+[05/12 09:12] MESSAGGIO DELLA MASTER · 05/12 18:12 · PARTE 1 e PARTE 2
+REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Poi controllo_rapido.py su ogni Parte, guarda il foglio, consegna sul ramo revisione-letteratura-V-lez14 e scrivi nel rapporto il NOME ESATTO dei file nuovi con data e ora italiana. Se trovi altri difetti NON correggerli: elencali in fondo al rapporto sotto «Visti ma non toccati». Ignora le richieste vecchie (anche la voce SPG_1 se non è già montata): vale solo questo messaggio.
+ATTENZIONE: i minuti vengono dai file del commit e37b0c3. Lavora sui file PIÙ NUOVI del ramo (commit 26f088e, 26/11): ritrova ogni punto in quei file (i minuti possono essere spostati); se un punto è già corretto, scrivilo con minuto e fotogramma.
+RIQUADRO DEL DOCENTE GRIGIO E VUOTO per un fotogramma mentre parla (cerca la causa, probabilmente il confine dei pezzi del video del prof, e correggila su TUTTI i pezzi del docente, poi ricontrolla fotogramma per fotogramma il riquadro):
+- P1: D0 2:42, 3:22 · D1 4:12, 4:36, 7:21, 9:49, 9:52, 14:28, 14:29, 14:46, 14:54, 15:31, 15:35, 15:42 e altri · D2 26:50, 26:54, 27:03 · D3 29:55, 34:24 · D4 37:57, 38:24, 38:56, 41:57.
+- P2: D2 5:09, 5:14, 8:16 · D3 9:58, 10:18, 11:27, 11:53 · D4 13:51, 14:54, 15:31, 15:52, 15:57, 16:54, 18:24 · D5 21:35, 23:05, 24:35, 25:33.
+P1 · 4:36–26:50 [D1]: la stessa slide resta a video 9,4 minuti in tutto, in 3 tratti: dopo ogni approfondimento torna sempre la stessa. Servono slide che seguano il discorso del prof (dal suo materiale, card = frasi intere), solo in quei tratti.
+SUONO DI TRANSIZIONE (trans.wav) ripetuto due volte di fila, a 1,6 s di distanza: P1 43:47 [Q4] e 44:36; P2 43:31 [R1] e 44:18. In ogni punto deve suonare una volta sola.
+Nella scheda_pubblicazione della Parte 2 metti t_verifica (inizio della scheda Verifica finale). Schede bianche: blu e lampi li fa la master. Se non chiudi in 2 ore e mezza, scrivilo SUBITO alla master con stato.py --serve_master. Dopo la consegna fermati.
+
 [26/11 06:47] Dalla master 26/11: la voce SPG_1 è già sul ramo voci-letteratura-V-lez14 (scambio/letteratura-V-lez14/vox/SPG_1.wav). Rimonta lo spiegone della Parte 2 e riconsegna subito.
 
 [26/11 00:46] LEZ14 — La voce SPG_1 è pronta sul ramo voci-letteratura-V-lez14 (scambio/letteratura-V-lez14/vox/SPG_1.wav). Monta subito lo spiegone della Parte 2 e riconsegna sul ramo revisione con nome esatto del file, data e ora. Non toccare il resto: il blu lo faccio io dopo.
