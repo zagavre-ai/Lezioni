@@ -1,3 +1,16 @@
+# CORREZIONE DEL 05/12/2026 (messaggio della master 05/12 12:14)
+**File nuovo: `Letteratura_Lez5_Parte1_1080p.mp4`** (ricomposto dai pezzi `.parte_00…04`, sha256 nel file `.sha256`: 8d… → nuovo valore nel file), consegnato il 05/12/2026 alle 14:32 (ora italiana). Parte dal commit 0837021 (stesso video, stesse immagini).
+- **Punto 1 (54:22, Q5): fatto.** Il suono `trans.wav` suonava due volte di fila a 2,7 s (una dentro la scheda quiz a 54:22,3 e una all'inizio della mappa a 54:25,0). Tolto quello all'inizio della mappa e spostato di poco quello della scheda quiz (ora a 54:23,4), così suona **una sola volta**. Il jingle `quiz.wav` resta a +0,5 s dall'inizio della scheda (non toccato). Cambiato solo l'audio da 54:22 a 54:27 (misurato: la differenza tra vecchio e nuovo audio è zero fuori da 54:25–54:27,5); video identico (stessi 106 796 fotogrammi, nessuna ricodifica del video).
+- `controllo_rapido.py`: **ESITO OK**, nessuna pausa muta oltre 2,5 s, −16,4 LUFS, picco −1,4 dBTP, 381 MB. Foglio guardato: identico al precedente (schede bianche lasciate come sono). Consegnati `foglio_fotogrammi_Letteratura_Lez5.jpg` e `controllo_rapido_Letteratura_Lez5.json`.
+- Punti già corretti nel file e non toccati: nessuno da segnalare oltre al punto 1.
+
+## Visti ma non toccati
+- Voce Kore dei compiti non presente (scheda compiti di 5 s senza voce).
+- Glossario su due pagine (4+4 righe).
+- Mappa costruita a gruppi di riquadri (alcuni passi accendono più riquadri insieme).
+- Bordo giallo delle card: abbinamento lessicale al parlato, da verificare.
+
+---
 # RAPPORTO REVISIONE · Letteratura V · Lezione 5 · Giovanni Verga — correzioni 22/11/2026
 Etichette: **M** misurato · **S** stima · **NV** non verificato. Video a pezzi `.parte_00…04` + `.sha256` (sha256 dei pezzi ricomposti verificato: M).
 
