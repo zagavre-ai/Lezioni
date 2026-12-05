@@ -67,3 +67,22 @@ Il controllo severo dà ancora **RESPINTA** solo per «card sola oltre 60 s» in
 - **Pausa muta finale:** il controllo rapido ha trovato 5,7 s di silenzio sull'ultima scheda dei compiti (52:54). Ho messo il jingle `finale.wav` del kit a 52:55: nessuna pausa muta oltre 2,5 s.
 - **Misure:** durata 3180,58 s, 95 417 fotogrammi (= durata × 30, come prima), 1920×1080 30 fps, 312 MB in 4 parti da 90 MB (sha256 nel file), −16,5 LUFS, picco −2,4 dBTP. Controllo rapido: **ESITO OK**, foglio dei fotogrammi guardato (ripassi 12:08, 29:49, 49:41 blu a tutto schermo con le card).
 - **Non verificato di nuovo:** tutto il resto del video è quello della consegna del 22/11, non rifatto. Le schede dei compiti (51:54) restano su fondo bianco come prima: se vanno blu è una modifica a parte.
+
+## Correzione del 05/12/2026 (messaggio della master del 05/12)
+**File nuovo:** `Letteratura_Lez15_Parte1_1080p.mp4` (4 parti `.parte_00`–`.parte_03` da 90 MB, con `.sha256`), consegnato il **05/12/2026 alle 23:37 (ora italiana)** sul ramo `revisione-letteratura-V-lez15`. Lavorato sul file più nuovo del ramo (commit 7877025); stessa durata 3180,58 s, 95 417 fotogrammi, 1920×1080 30 fps, 296 MB, −16,5 LUFS, picco −2,4 dBTP. **Controllo rapido: ESITO OK**, foglio dei fotogrammi guardato. Ricodificati solo 29 tratti di 2–5 s; audio e resto del video identici. `t_verifica` nella scheda di pubblicazione = 3090,133 s (51:30,1), invariato.
+
+### Punto 1 · riquadro del docente bianco/grigio/vuoto: FATTO
+Causa trovata sul file: in ogni punto elencato il riquadro (412×309 a x=1428, y=148) è **un fotogramma bianco puro** (luminosità 235) in mezzo a due fotogrammi normali, cioè il primo fotogramma di un pezzo del video del prof. A 31:13 sono 3 fotogrammi di fila. Non ho il video originale del prof su questa macchina, quindi **non ho potuto rifare i pezzi alla sorgente**: ho sostituito i fotogrammi difettosi con la media del fotogramma prima e di quello dopo, solo dentro il riquadro. Durata e sincronia non cambiano.
+Fotogrammi corretti (minuto · numero): D1 1:51,4 · 3342; 3:17,7 · 5931; 3:44,6 · 6738; 4:44,0 · 8520; 6:12,5 · 11175; 7:41,0 · 13830; 8:43,0 · 15690. D2 13:11,4 · 23742; 13:22,9 · 24087; 13:59,4 · 25182; 14:09,4 · 25482; 14:14,4 · 25632. D4 31:02,4 · 55872; 31:13,37–31:13,43 · 56201–56203; 32:00,7 · 57620; 33:43,5 · 60705; 35:35,8 · 64074; 36:42,4 · 66072; 37:28,1 · 67443; 39:20,4 · 70812; 41:10,6 · 74118. Dopo la correzione ho riletto il riquadro fotogramma per fotogramma su tutti e 4 i pezzi del prof (D1–D4): **0 fotogrammi anomali**.
+
+### Punto 2 · fermo immagine del prof a 31:13: NON RISOLTO
+Dopo i 3 fotogrammi bianchi (31:13,37–,43) il riquadro resta **identico per 51 fotogrammi (1,7 s), da 31:13,47 a 31:15,17**, mentre la voce parla per circa 1 s e poi c'è una pausa di 0,7 s. Il video del prof è fermo già nella sorgente. Senza il pezzo originale non posso rifarlo né inventare le labbra (regola: labbra e voce entro 0,04 s). **Serve alla master il video originale del prof intorno a 31:13** (D4, circa 1873–1875 s del video finale). Scritto alla master con `--serve_master`.
+
+### Punto 3 · lampo bianco nelle transizioni: FATTO (8) + 4 già corretti
+Tenuta la dissolvenza (11 fotogrammi) ma da blu a blu, senza passare dal bianco pieno. Rifatte: 12:21,83 · fotogramma 22255; 12:25,80 · 22374; 17:37,50 · 31725; 17:41,60 · 31848; 30:10,13 · 54304; 30:14,20 · 54426; 49:45,97 · 89579; 51:34,13 · 92824.
+**Già corretti nel file del 25/11 (non toccati):** 11:40 (fotogramma 21000), 16:46 (30174), 29:33 (53202), 48:57 (88120): nessun lampo, dissolvenza blu su blu. Verificato sulla luminosità.
+
+### Visti ma non toccati
+- Altri lampi bianchi dello stesso tipo (fotogramma bianco puro + dissolvenza da bianco) tra scheda blu e slide, **non nell'elenco**: 0:41,4 (1242), 9:20,0 (16800), 10:32,4 (18972), 12:29,4 (22482), 14:26,7 (26001), 15:45,1 (28353), 17:45,0 (31950), 26:16,1 (47283), 27:23,9 (49317), 28:31,9 (51357), 30:17,8 (54534), 43:06,8 (77604), 44:20,2 (79806), 45:30,4 (81912), 46:42,0 (84060), 49:50,1 (89704), 51:48,6 (93259).
+- Schede dei compiti (51:54 in poi) e glossario su fondo bianco: lasciate come sono.
+- Il riquadro del prof ha fermi di 0,5–0,8 s in molti punti (per esempio 5:34, 20:29, 30:20, 35:53, 36:44): non in elenco, non toccati.
