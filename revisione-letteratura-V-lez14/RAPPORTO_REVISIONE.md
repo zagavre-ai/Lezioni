@@ -9,7 +9,7 @@
 **Controllo fotogramma per fotogramma (misurato):** riquadro del docente 412×309 a x=1428,y=148: nei **tratti D del video finale** nessun fotogramma con riquadro vuoto (deviazione standard < 6): **Parte 1: 0 su 82 362 fotogrammi · Parte 2: 0 su 84 808**. Stessa misura sui 12 pezzi D da soli (117 mila fotogrammi): 0.
 **Punti della lista della master:** tutti i minuti elencati (P1 D0 2:42, 3:22; D1 4:12 … 15:42 e altri; D2 26:50, 26:54, 27:03; D3 29:55, 34:24; D4 37:57, 38:24, 38:56, 41:57; P2 D2 5:09 … D5 25:33) erano cambi di stato e sono ora corretti. Nessun punto era già corretto.
 **Altre misure (invariate, rimisurate sul nuovo file):** jingle Quiz a 0,0 s (Q1–Q4 e Q1–Q6 OK); volume −16,4 LUFS (P1) e −16,8 LUFS (P2); picco −2,9 e −2,3 dBTP; peso 306 MB e 316 MB.
-**controllo_rapido.py:** vedi «Visti ma non toccati».
+**controllo_rapido.py:** lanciato su entrambe le Parti il 05/12 alle 23:54 ora italiana, **non terminato dopo 30 minuti** (in questo ambiente supera l'ora): **niente foglio né json**. Controllo fatto al suo posto: scansione fotogramma per fotogramma del riquadro del docente (0 vuoti su 82 362 + 84 808 fotogrammi), jingle, volume.
 
 ## Visti ma non toccati (come da regola 5, non corretti)
 - Spiegone della Parte 2 **non montato** (ordine della master del 05/12: ignorare SPG_1; la voce `SPG_1.wav` è comunque ora sul ramo voci).
