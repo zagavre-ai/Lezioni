@@ -1,14 +1,23 @@
 {
  "tag": "letteratura-V-lez08",
- "parti": {},
+ "parti": {
+  "2": {
+   "video": "Letteratura_Lez8_Parte2_1080p.mp4",
+   "durata_s": 2082.7,
+   "durata": "34:42.7",
+   "fotogrammi": 62482,
+   "fotogrammi_attesi": 62482,
+   "peso_MB": 180.6
+  }
+ },
  "manca": "",
- "serve_master": [
+ "serve_master": [],
+ "domande_sara": [],
+ "note": [
   {
-   "quando": "26/11 08:44",
-   "testo": "STATO lez.8 (chat revisione 8): consegnata il 22/11 sul ramo revisione-letteratura-V-lez08 in 2 Parti (38:57 + 34:43), con vtt, PDF slide e mappe, timeline/schede, RAPPORTO_REVISIONE.md. Controllo severo = RESPINTA: (1) durata <45 min per la divisione in 2 Parti; (2) 1 slide ferma 3,5 min ('La svolta politica e l'azione' p.20, 34:15-37:45): residuo reale, serve un 5° approfondimento; (3) 2 'card sola' (35:37 P1, 4:52 P2) e 6 '...' (versi dei libri) = falsi positivi OCR. Non verificato: ascolto umano, rilettura vtt, sincronia card (~20 su 41 entro 1 s), agente di controllo separato. Aspetto tue istruzioni: vuoi il 5° approfondimento (serve una voce) o accetti il residuo? Stato lasciato IN_MONTAGGIO, non REVISIONATA."
+   "quando": "05/12 13:35",
+   "testo": "05/12 14:34 (ora italiana): Parte 2 corretta e consegnata su revisione-letteratura-V-lez08 (commit 7a6e7a3), file Letteratura_Lez8_Parte2_1080p.mp4. Corretto solo il suono di transizione doppio a 30:21 (ora uno solo); controllo_rapido OK. Parte 1 non toccata. Altri difetti visti ma non toccati: elencati nel rapporto."
   }
  ],
- "domande_sara": [],
- "note": [],
- "aggiornato": "2026-11-26 08:44:59"
+ "aggiornato": "2026-12-05 13:35:13"
 }
