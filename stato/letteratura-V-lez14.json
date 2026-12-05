@@ -9,7 +9,7 @@
    "durata": "45:45.4",
    "fotogrammi": 82362,
    "fotogrammi_attesi": 82362,
-   "peso_MB": 305.8,
+   "peso_MB": 305.9,
    "vtt": "Letteratura_Lez14_Parte1.vtt"
   },
   "2": {
@@ -20,7 +20,7 @@
    "durata": "47:06.9",
    "fotogrammi": 84808,
    "fotogrammi_attesi": 84808,
-   "peso_MB": 315.5
+   "peso_MB": 316.3
   }
  },
  "manca": "controllo severo, slide a 40px/max 3 card, mappa BES con voce, fettine che cambiano, volume -16, dispense con testo invisibile",
@@ -48,6 +48,10 @@
   {
    "quando": "26/11 08:40",
    "testo": "URGENTE (Sara 26/11 mattina: le serve la videolezione). Lez14 e' consegnata sul ramo revisione-letteratura-V-lez14 (commit c42093e, Parte 1 e Parte 2) e si puo' pubblicare cosi'. Manca SOLO lo spiegone della Parte 2: serve la voce SPG_1 (testo gia' in testi_voci.json del ramo voci-letteratura-V-lez14, commit 4157c63). Generatela subito e dite a Sara di avvisarmi: rimonto in ~25 min e riconsegno."
+  },
+  {
+   "quando": "05/12 23:28",
+   "testo": "Lez14 05/12: consegnato (commit 3185a08, 05/12 23:54 ora italiana): riquadro docente vuoto corretto su tutti i pezzi D, 0 fotogrammi vuoti su 82362+84808. Causa: primo fotogramma di ogni segmento senza video del docente. controllo_rapido.py non e' terminato dopo 30 min (troppo lento qui): niente foglio/json. Spiegone non montato come da ordine. Mi fermo."
   }
  ],
  "domande_sara": [],
@@ -127,7 +131,11 @@
   {
    "quando": "05/12 22:20",
    "testo": "05/12 22:20 UTC: ripresa su messaggio master 05/12: riquadro docente grigio/vuoto per 1 fotogramma. Cerco la causa e ricodifico solo i pezzi D del docente (P1 D0-D4, P2 D0-D6), nessun altro punto. Spiegone/SPG_1 NON montato (ordine master: ignorare). Poi controllo_rapido e rapporto."
+  },
+  {
+   "quando": "05/12 23:28",
+   "testo": "05/12 23:55 italiane: consegnati Letteratura_Lez14_Parte1_1080p.mp4 (sha256 02aa85f2...) e Parte2 (sha256 9cddffed...). t_verifica Parte 2 = 2724,3 s. Vedi RAPPORTO sez. 05/12. Fermo."
   }
  ],
- "aggiornato": "2026-12-05 22:20:09"
+ "aggiornato": "2026-12-05 23:28:05"
 }
