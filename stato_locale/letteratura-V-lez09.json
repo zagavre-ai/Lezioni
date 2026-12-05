@@ -2,7 +2,12 @@
  "tag": "letteratura-V-lez09",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "05/12 13:22",
+   "testo": "Sara mi ha detto di leggere un messaggio del 05/12, ma su voci-letteratura-V-lez09 l'ultimo messaggio in DALLA_MASTER.txt è del 27/11 09:30 (commit 12930ad): 20 voci rifatte (dieci agosto, Mirìce), scheda ARGOMENTI P2 a 5:00. Non c'è nessun messaggio del 05/12. Non ho toccato nulla. Mi confermi che vale quello del 27/11? Se sì, mi dici su quale file partire: consegna del 25/11 (commit 0e72079 su revisione-letteratura-V-lez09, che ha già mappa e testi ingranditi) o un altro? Aspetto la risposta."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "25/11 correzioni fatte: mappa ridisegnata e testi T2/L'assiuolo ingranditi, P1+P2 su revisione-letteratura-V-lez09. controllo_rapido = DA CORREGGERE solo per pause mute (le stesse di prima; 6 nella mappa di 5,6-6,2 s: serve voce o taglio, decide la master)."
   }
  ],
- "aggiornato": "2026-11-25 16:35:02"
+ "aggiornato": "2026-12-05 13:22:57"
 }
