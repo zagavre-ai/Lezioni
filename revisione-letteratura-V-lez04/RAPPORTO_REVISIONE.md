@@ -1,3 +1,30 @@
+# RAPPORTO · Letteratura V lez 4 · CORREZIONI DEL MESSAGGIO MASTER 05/12
+**File nuovo:** `Letteratura_Lez4_Parte1_1080p.mp4` (a pezzi `.parte_00`–`.parte_02`, sha256 `846b4747c46821e4ed50ed5f8f7cde516f4470c7ee5414a63bdfa22f1b5460e8`), ricodificato il **05/12/2026 alle 14:37 (ora italiana)**. Partito dal file più nuovo del ramo (commit 30426cc, 25/11, «finale rimontato»), non da cd4e6ab. Durata 49:53,2, 89796 fotogrammi = durata × 30, 202 MB. Audio, sottotitoli, timeline e scheda di pubblicazione **invariati** (durata e tempi identici).
+Ricodificati solo 3 tratti da 195 fotogrammi (6,5 s) ciascuno, da fotogramma chiave a fotogramma chiave; tutto il resto è copiato senza ricodifica.
+
+## Punto 1 · lampo bianco nelle transizioni
+Nel file 30426cc il lampo (luminosità media fino a 236/255, fotogramma bianco pieno) era ancora presente nei tratti del prof; nel finale rifatto il 25/11 non c'è.
+- **Corretti (3 su 5 del messaggio):** 12:17.23 (fotogramma 22117, scheda Quiz → titolo «Émile Zola…»), 23:18.57 (fotogramma 41957, Quiz → titolo «Il Verismo in Italia»), 39:58.10 (fotogramma 71943, Quiz → titolo «Flaubert e Madame Bovary»). Al posto della sequenza «scheda → bianco → scheda» (15 fotogrammi) c'è una **dissolvenza diretta** scheda → scheda della stessa durata. Misura sul file nuovo: luminosità massima nell'intorno 43/255 contro 236 prima; nessun picco sopra 215 in quei punti. Prova: `prove_punti_1_2_3.jpg` (prima riga, a metà dissolvenza).
+- **Già corretti:** 48:33 e 48:49 del file vecchio non esistono più: il finale (da 47:59,6) è quello rifatto il 25/11 e non passa dal bianco (nessun picco sopra 215; il massimo 211 è l'inizio della dissolvenza dal glossario bianco al riepilogo blu a 47:59,6, fotogramma 86388, dissolvenza diretta).
+
+## Punto 2 · frase «Nella prossima lezione parleremo di Giovanni Verga.»
+**Già corretto nel file 30426cc.** Voce `RF1` tagliata a 28,2 s, nel silenzio dopo «…il discorso indiretto libero.»: il riepilogo va da 47:59,6 a 48:30,0 (fine voce a 48:28,6). Prova a 48:25,00 (`prove_punti_1_2_3.jpg`, seconda riga: la quarta card è «Madame Bovary e il discorso indiretto libero.» e sullo schermo non c'è la riga su Verga). Nel `.vtt` la frase non c'è mai stata (il `.vtt` ha solo la voce del prof, ultima riga 46:41). Le due occorrenze di «prossima lezione» nel `.vtt` (23:36 e 45:09) sono parole del prof e non si toccano.
+
+## Punto 3 · ordine del finale
+**Già corretto nel file 30426cc.** Ordine misurato sul file: glossario 47:21,6 → riepilogo 47:59,6 → verifica 48:29,6 → sigla finale 48:42,2 → intro Compiti 48:46,8 → compiti (voce Kore) 48:50,0. La scheda bianca «Grazie per l'attenzione» (48:37/48:39 del vecchio file) non c'è più. Prova: `prove_punti_1_2_3.jpg` (seconda e terza riga, 48:05, 48:25, 48:35, 48:44, 48:48, 49:00) e foglio dei fotogrammi (48:50).
+**Mappa:** non c'è una mappa finale separata: il prof ha una sola mappa («Il Verismo»), già costruita a 38:27 nell'argomento 3; non rifatta.
+
+## Controllo rapido
+`controllo_rapido.py`: **ESITO OK**, ERRORI vuoto, nessuna pausa muta, −16,7 LUFS, picco −2,1 dBTP. Foglio guardato.
+
+## Visti ma non toccati
+- Lampo bianco **ancora presente in altri 4 punti** (stessa transizione, scheda titolo → prof): 0:50.40 (fotogramma 1512), 12:20.23 (22207), 23:21.57 (42047), 40:01.10 (72033). Non elencati nel messaggio, quindi non corretti: la master dica se vuole che li tratti allo stesso modo.
+- La sigla finale del kit (48:42,2, nera, con l'avviso dei diritti) contiene la scritta «GRAZIE PER L'ATTENZIONE»: è la sigla obbligatoria del kit, non la scheda bianca muta; lasciata.
+- Schede di ripasso bianche (es. 46:46) e glossario bianco (47:21): lasciate, come da istruzioni.
+- Le dissolvenze dirette quiz → titolo mostrano per mezzo secondo i due testi sovrapposti (effetto normale di una dissolvenza incrociata).
+- Voci `COMPITI` e `VERIF`: trascrizione automatica con errori sui nomi/numeri («Flabert», «Makar», «1 domande»), non ascoltate da una persona.
+
+---
 # RAPPORTO · Letteratura V lez 4 · CORREZIONE DEL FINALE (25/11/2026 21:26 UTC)
 **File nuovo:** `Letteratura_Lez4_Parte1_1080p.mp4` (a pezzi `.parte_00`–`.parte_02`, sha256 `90d414c4cdeb7a156bbe3854c2a9a4d3ac664d3c8a9adb004985c5d367976b2b`), ricodificato il 25/11/2026 alle 21:26 UTC. Durata 49:53,2 (2993,2 s), 89796 fotogrammi = durata × 30, 202 MB, 1920×1080.
 Rimontato SOLO il finale da 47:59 (inizio del riepilogo, 2879,6 s); testa del video **copiata senza ricodificare** (taglio su fotogramma chiave, nessuna parola del prof toccata, sottotitoli `.vtt` invariati).
