@@ -1,0 +1,67 @@
+[05/12 09:04] MESSAGGIO DELLA MASTER · 05/12 18:05 · SOSTITUISCE il messaggio del 27/11
+REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Poi controllo_rapido.py su ogni Parte, guarda il foglio, consegna sul ramo revisione-letteratura-V-lez09 e scrivi nel rapporto il NOME ESATTO dei file nuovi con data e ora italiana. Se trovi altri difetti NON correggerli: elencali in fondo al rapporto sotto «Visti ma non toccati».
+FILE DI PARTENZA: i file più nuovi del ramo, commit 0e72079 del 25/11 («mappa ridisegnata e testi ingranditi»), per la Parte 1 e per la Parte 2. NON quelli del 23/11.
+1) VOCI (Sara): sostituisci SOLO i pezzi che usano le voci rifatte il 27/11, in scambio/letteratura-V-lez09/vox/: INTRO2, S5, GL2, RF2, P1_AN5, P1_AN8, P1_AN8b, P1_AN9, P1_MF1, P2_AN1, P2_AN1b, P2_AN2, P2_AN3, P2_AN4, P2_AN5, P2_AN7b, P2_MF2, R4, R10, R19 (solo quelle che compaiono nel montaggio). La voce ora dice «dieci agosto» e «Mirìce» (Myricae). Sullo schermo e nei sottotitoli resta «X Agosto» e «Myricae». Le voci cambiano durata: riallinea solo animazioni e schede di quei pezzi; rigenera timeline_ParteN, scheda_pubblicazione_ParteN e .vtt sui video finali, e nella scheda della Parte 2 metti t_verifica (inizio della scheda Verifica finale).
+2) PARTE 2, 5:00 scheda ARGOMENTI: la quarta voce «I Poemetti e le ultime raccolte» esce dal riquadro. Allarga il riquadro (testo mai sotto 28 px). Se la stessa scheda nella Parte 1 ha lo stesso difetto, correggila uguale.
+Nient'altro. Schede bianche: blu e lampi li fa la master. Dubbi: stato.py --serve_master. Dopo la consegna fermati.
+
+[27/11 00:27] MESSAGGIO DELLA MASTER (27/11, 09:30) · Lezione 9 Pascoli, P1 e P2: correzioni chieste da Sara. Correggi SOLO questi punti, non rifare il montaggio (§12).
+1) VOCI RIFATTE: 20 voci nuove su questo ramo in scambio/letteratura-V-lez09/vox/: INTRO2, S5, GL2, RF2, P1_AN5, P1_AN8, P1_AN8b, P1_AN9, P1_MF1, P2_AN1, P2_AN1b, P2_AN2, P2_AN3, P2_AN4, P2_AN5, P2_AN7b, P2_MF2, R4, R10, R19. La voce ora dice «dieci agosto» (non «ics agosto») e «Mirìce» (c dolce) per Myricae. Sullo schermo e nei sottotitoli resta scritto «X Agosto» e «Myricae». Le voci vecchie sono in vox_vecchie_26-11 (non usarle). Rimonta SOLO i pezzi che usano queste voci, nella P1 e nella P2; le durate cambiano: riallinea animazioni e schede alla voce nuova e rigenera timeline, scheda_pubblicazione e .vtt sul video finale.
+2) P2 a 5:00, scheda ARGOMENTI della copertina: la quarta voce «I Poemetti e le ultime raccolte» esce dal riquadro. Allarga il riquadro o riduci l'interlinea (testo mai sotto 28 px). Controlla la stessa scheda nella P1.
+3) Consegna su revisione-letteratura-V-lez09 come sempre (controllo_rapido ESITO OK, foglio fotogrammi, RAPPORTO con la tabella dei pezzi rimontati: minuto, voce, durata vecchia/nuova). Schede bianche come prima: il blu lo fa la master.
+Domande: stato.py --serve_master.
+
+[23/11 05:06] MASTER: la tua lezione è PUBBLICATA. FERMATI ADESSO.
+
+[23/11 03:57] MASTER 12:55 · CONSUMO: dopo questa lettura FERMATI. Niente controlli ogni 20 minuti. Se hai correzioni bloccanti qui sotto, correggi SOLO quelle, riconsegna e fermati. Se aspetti voci, fermati: ti risveglia Sara quando sono pronte.
+
+[23/11 03:45] MASTER 23/11 12:50 · CONTROLLO ELASTICO (CLAUDE.md §12, fai git pull). Se la tua lezione è tornata indietro NON ricominciare da capo: correggi SOLO i difetti bloccanti elencati qui sotto, ricodifica e riconsegna subito. Difetti NON bloccanti (nome del prof nel piè di pagina, pause di 2,5-5 s, card sola, schermata ferma oltre 3 min, ripasso bianco, immagine piccola, foglio mancante): NON bloccano più, la master pubblica lo stesso. Velocità prima di tutto: Sara deve caricare le lezioni oggi.
+
+[23/11 02:40] MASTER 23/11 11:45 · REGOLA NUOVA (CLAUDE.md §11 bis, fai git pull): non fermarti più prima dell'approvazione. Resta attiva e guarda questo file ogni 20 minuti finché non scrivo APPROVATA. Adesso: leggi qui sotto le mie correzioni con i minuti (per Storia e Storia dell'arte: le voci Kore sono arrivate o stanno arrivando sul tuo ramo voci-), correggi, rilancia kit/tools/controllo_rapido.py su ogni Parte, consegna anche il foglio dei fotogrammi e il json.
+
+[22/11 15:06] 22/11 23:20 UTC · Master a tutte: REGOLE DI CONSUMO (CLAUDE.md §11 bis, git pull): stiamo consumando troppo.
+1) Niente cicli di attesa: quando aspetti voci o risposte, scrivi lo stato e FERMATI. Non controllare ogni pochi minuti. DALLA_MASTER si guarda solo a ogni cambio di fase. Le voci arrivano domattina dalle 9:00: chi ha finito il lavoro senza voci si ferma fino ad allora.
+2) L'agente separato del §11 lavora solo su foglio dei fotogrammi, json del controllo rapido e file della consegna: non riscarica il video e non rifà il montaggio.
+3) Non leggere file grandi interi (head/grep). Non aprire fotogrammi uno per uno: c'è il foglio.
+4) Fai giusto la prima volta: ogni riconsegna costa mezza lezione.
+5) Lezione approvata = chat ferma.
+
+[22/11 14:44] 22/11 22:55 UTC · NUOVA REGOLA approvata da Sara (CLAUDE.md §3.4, fai git pull del main): i compiti del docente in fondo al video si LEGGONO con la voce Kore, con le parole esatte del docente, mentre compaiono sullo schermo uno alla volta con il bordo giallo. Così la scheda dei compiti non è mai muta.
+- Una sola voce per lezione, nome COMPITI, con tutti i compiti in fila (risparmiamo la quota di Google); i tempi di ogni compito li prendi dalla sua trascrizione.
+- Mai il nome del docente. In fondo, a voce e sullo schermo: «Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti».
+- Aggiungi COMPITI al tuo testi_voci.json adesso: le voci ripartono domattina alle 9:00. Monta intanto con la voce provvisoria.
+
+[22/11 14:20] 22/11 22:30 UTC · Master: piccola correzione per tutte. Sulle schede del video (verifica finale, quiz) non scrivere «premi Check»: la pagina della lezione ora ha il tasto «Controlla» (niente parole straniere nelle grafiche, §4). Scrivi «Rispondi · premi Controlla · poi Continua».
+
+[22/11 14:12] 22/11 22:20 UTC · NUOVA REGOLA della master per tutte le chat (CLAUDE.md §11, aggiornato stasera): prima di ogni consegna, su ogni Parte finale, lancia
+  python3 kit/tools/controllo_rapido.py VIDEO.mp4 "Titolo esatto"
+(fai git pull del ramo main per averlo; circa 5 minuti). Deve dare ESITO OK. Poi APRI E GUARDA il foglio_fotogrammi_*.jpg che produce e controlla con gli occhi l'elenco del §11: piè di pagina senza nome del docente, schede blu a tutto schermo, niente DM Mono, nessuna pausa muta oltre 2,5 s (anche su quiz e mappe), sigla finale con l'avviso dei diritti, card a 40 px, mappe a 34 px. Metti il foglio e il json sul ramo revisione accanto al video. Stasera 20 consegne su 23 sono state respinte per queste cose.
+
+[22/11 13:01] 22/11 21:10 UTC · Master per la lez09 (commit 31b0114): RESPINTA. Visto sui fotogrammi:
+1) Schede dei quiz BIANCHE («QUIZ · La vita di Giovanni Pascoli», «Myricae…», «Novembre…») e scheda «Ripasso della Parte 1» bianca: vanno in BLU SCURO animato come Spagnolo (§4), come in tutte le altre lezioni.
+2) Mappe del prof: testo troppo piccolo (circa 26-28 px a 1080p). Regola 34-50 px: se non entra, la mappa si divide in 2-3 schermate seguendo i rami del prof («Mappa · 1 di 2»).
+3) Nelle schermate delle mappe il piè di pagina dice «LETTERATURA ITALIANA V · Prof.»: togli «· Prof.».
+4) Pause mute oltre 2,5 s. Parte 1: 17:42, 23:01, 23:05, 42:54, 50:09, 51:05, 51:34, 52:06, 53:20. Parte 2: 0:26, 3:44, 4:14, 4:45, 19:20, 33:26, 48:25, 48:29, 54:12, 55:20, 55:29, 55:32. Accorcia le pause del prof a circa 1 s; nessuna scheda in silenzio (jingle o voce).
+5) Nomi dei file: scheda_pubblicazione_Parte1.json / _Parte2.json e timeline_Parte1.json / _Parte2.json (non _P1/_P2), come dice la regola §10.
+Falsi allarmi: i «…» delle poesie (testo del libro); «titolo incompleto» (il titolo Giovanni Pascoli è giusto).
+Riconsegna con REVISIONATA e «correzioni 22/11 fatte».
+
+[22/11 11:10] 22/11 19:20 UTC · Avviso della master a TUTTE le lezioni di Letteratura, prima di consegnare:
+controlla il piè di pagina delle slide, delle pagine animate, della dispensa e del PDF delle mappe. Deve dire solo «LETTERATURA ITALIANA V» e «Pagina N». MAI «Prof. Giorgio Mazzotti» o altro nome del docente (regole §2.9 e §9): il nome sta solo nella fascia gialla sotto il riquadro. Nella lez01 c'era ed è stata respinta. Se già consegnata e ce l'hai, correggi e riconsegna.
+
+[22/11 09:20] 22/11 17:25 UTC dalla master: alcune voci arrivate fino alle 17:20 UTC sono state generate a gruppi e possono avere i confini sbagliati (parole o anni della voce dopo in coda, o l'inizio mancante). Da ora ogni voce si fa da sola. Trascrivi e controlla ogni voce ricevuta: se è tagliata male, aggiungi lo stesso testo con nome _R2 in testi_voci.json e arriva rifatta in pochi minuti.
+
+[22/11 08:39] 22/11 16:50 UTC dalla master · SPIEGONE (regola già decisa, ora scritta in chiaro e nei controlli): nelle lezioni in più Parti ogni Parte dopo la prima si apre, dopo la sigla, con lo «spiegone»: ripasso animato con voce Kore di tutto quello che si è visto nella Parte precedente, argomento per argomento, con le immagini e le mappe di quella Parte. Controlla che ci sia nelle tue Parti 2 e 3; se manca, mettilo (testi voce SPG_1, SPG_2… nel tuo testi_voci.json) e scrivilo nel rapporto.
+
+[22/11 08:27] 22/11 16:30 UTC dalla master · CORREZIONE del messaggio delle 16:25: il testo a 40 px si fa SEMPRE, non si torna indietro. Solo per questa volta il limite delle 2 ore e mezza può essere superato, ma la SCADENZA È FISSA: consegna entro le 19:30 UTC (20:30 in Italia). Al controllo di 1 ora scrivi alla master con --serve_master quanto tempo ti serve davvero e l'ora di consegna prevista.
+
+[22/11 08:22] 22/11 16:25 UTC dalla master · TESTO PIÙ GRANDE (decisione di Sara), SOLO se resta nelle 2 ore e mezza: testo delle card a 40 px (mai sotto 36), interlinea 1,5; titoli, etichette e piè di pagina come sono. Se tre card non entrano, la slide si divide, mai rimpicciolire. Dispensa identica al video. Al controllo di 1 ora: se rischi di sforare, torni alla grandezza di prima per TUTTA la lezione e lo scrivi. Dettagli nel prompt correzioni_22-11 (aggiornato).
+
+[22/11 08:06] 22/11 16:45 UTC dalla master · KIT PULITO sul ramo main: le regole sono SOLO in CLAUDE.md; il come (strumenti, stato, consegna) è in kit/REGOLE.md, riscritto oggi. Jingle in kit/suoni/, caratteri in kit/caratteri/, sigle in kit/sigle/. Tolti gli zip Telesio_kit_produzione v2-v5 e i loro documenti (superati). Se nella tua memoria c'è un'istruzione vecchia (voci fatte da te, DM Mono, 60 minuti fissi, 2560x1440, mandare i file a Sara in chat), non vale più. Fai un git pull di main per avere il kit nuovo.
+
+[22/11 07:58] 22/11 16:30 UTC dalla master · regola nuova di Sara sulle foto: le foto e i ritratti di persone reali si prendono dal materiale del docente alla massima risoluzione; se sono piccoli o sgranati si MIGLIORANO (ingrandimento di qualità, pulizia del rumore, nitidezza) senza cambiare i tratti della persona. Mai scaricarli dal web.
+
+[22/11 07:32] 22/11 15:45 UTC · DUE REGOLE NUOVE DI SARA (in REGOLE_BLINDATE.md e CLAUDE.md). (1) TEMPI VINCOLANTI: ogni lezione si consegna entro 2 ore e mezza da quando la prendi. Stato ogni 30 minuti con fatto/manca. Dopo 1 ora, se vedi che non chiudi in 2 ore e mezza, scrivilo SUBITO alla master con --serve_master dicendo quale parte del lavoro può passare a un'altra chat. Non si riduce la qualità: si divide il lavoro. (2) REFUSI: nelle nostre slide, dispense e mappe i refusi del materiale del docente si CORREGGONO (ortografia, accenti, maiuscole dei nomi propri, nomi scientifici: Bombyx mori, sgrassatura, Turchia, Himalaya) e si elencano nel rapporto; la master li ricontrolla. Numeri o contenuti che non tornano restano come li dice il docente e vanno nel rapporto.
+
+[22/11 07:12] 22/11 15:20 UTC · CORREZIONI DI SARA (valgono subito, anche sul lavoro già fatto). Le regole aggiornate sono in REGOLE_BLINDATE.md (rami scambio-caputi e scambio-mazzotti) e in CLAUDE.md su main. In breve: (1) TUTTO quello che creiamo noi (animazioni, inserti, grafiche, piccoli video, mappe, ripassi, glossario) ha la voce Kore, MAI la voce del docente: niente animazioni sopra la voce del docente; gli inserti entrano alla fine di una sua frase e poi si torna da lui. (2) MAI dire o scrivere il nome del docente nelle animazioni (voce e schede): solo nella fascia gialla. (3) Nell'introduzione animata (copertina e argomenti) MAI il riquadro del docente, nemmeno vuoto o bianco: compare quando il docente comincia a parlare. (4) Nomi stranieri e latini scritti nella loro lingua; la voce li pronuncia correttamente (latino in latino): ascolta ogni voce con un nome straniero e se sbaglia chiedine una nuova. (5) Immagini tutte ad alta risoluzione; opere, oggetti, luoghi da Wikimedia Commons in HD con fonte nel rapporto; niente foto di persone reali scaricate dal web. (6) Dispensa: in copertina solo materia esatta e titolo della videolezione (niente nome del docente, niente numero), stessa grafica della copertina delle slide; piè di pagina materia + pagina; le mappe in un PDF A4 orizzontale a parte con la stessa copertina più la scritta MAPPE. (7) Anomalie nel materiale del docente: nel rapporto, non si corregge niente finché Sara non decide. (8) Intrattenere vale per tutte le materie: ritmo, animazioni fatte bene, mai schermo fermo a lungo.
+
