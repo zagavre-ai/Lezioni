@@ -67,3 +67,29 @@ Audio: lo stesso del video approvato (voci Kore e prof già a −16 LUFS), con l
 
 ## File consegnati
 `Letteratura_Lez26_Parte1_1080p.mp4.parte_00..02` + `.sha256` · `Letteratura_Lez26_Parte1.vtt` · `Letteratura_Lez26_slide.pdf` · `Letteratura_Lez26_mappe.pdf` · `Quiz_Letteratura_Lez26.txt` · `quiz_argomenti.json` · `Verifica_finale_Letteratura_Lez26.xlsx` · `compiti.json` · `scheda_pubblicazione.json` · `testo_youtube.txt` · `controllo_minuti.jpg` (1 fotogramma ogni 30 s). Ricomporre: `cat Letteratura_Lez26_Parte1_1080p.mp4.parte_* > Letteratura_Lez26_Parte1_1080p.mp4 && sha256sum -c Letteratura_Lez26_Parte1_1080p.mp4.sha256`.
+
+---
+# CORREZIONE del 06/12/2026 ore 00:51 (ora italiana) · messaggio della master 05/12 23:26
+**File nuovo: `Letteratura_Lez26_Parte1_1080p.mp4`** (a pezzi `.parte_00..02`, sha256 nel `.sha256`), consegnato il 06/12/2026 alle 00:51 (ora italiana). Partito dal video del commit 2bcd10d (sha256 d745ba7e…): video copiato senza ricodifica (stessi 95.486 fotogrammi, stessa durata 3182,9 s), ricodificato solo l'audio (AAC 192k, 48 kHz).
+
+## Punti corretti
+| Minuto | Difetto | Correzione |
+|---|---|---|
+| 49:32 (MAP_1) e 49:34 | `trans.wav` due volte, a 1,4 s | tolto il primo (49:32,17); l'altro resta e, per non lasciare una pausa mute di 2,5 s, è stato anticipato di 0,3 s (ora a 49:33,24, prima del passaggio al glossario) |
+| 51:25 e 51:27 | `trans.wav` due volte, a 2,5 s | tolti entrambi e rimesso uno solo a 51:25,70, che finisce proprio all'attacco dell'intro «Compiti» (altrimenti restava una pausa mute di 3,4 s) |
+Rimossi per sottrazione esatta del suono (residuo < −90 dB). Controllo: dopo la correzione ci sono solo `trans.wav` a 49:33,24 · 51:21,40 · 51:25,70 · 51:30,13; nessuna doppia.
+
+## Scheda di pubblicazione
+Aggiunto `t_verifica` = 3081,9 s (inizio della scheda «Verifica finale», 51:21,9) in `scheda_pubblicazione.json` e `scheda_pubblicazione_Parte1.json`. Durata invariata: `timeline_Parte1.json` e `.vtt` non cambiano.
+
+## Controllo rapido (`controllo_rapido.py`) e foglio dei fotogrammi
+Durata 53:03, 1920×1080 30 fps, 190 MB, −16,0 LUFS, nessuna pausa muta oltre 2,5 s, nessuna schermata ferma oltre 3 min, titolo in copertina 2/2 parole. **ESITO: DA CORREGGERE per un solo errore, già presente e non toccato** (nome del docente nel piè di pagina, vedi sotto). Foglio e json consegnati: `foglio_fotogrammi_Letteratura_Lez26_Parte1_1080p.jpg`, `controllo_rapido_Letteratura_Lez26_Parte1_1080p.json`. Foglio guardato.
+
+## Visti ma non toccati
+1. **Piè di pagina con «Prof. Giorgio Mazzotti»** su tutte le slide (198 fotogrammi, es. 0:15, 1:06, 49:43); il rapporto del 22/11 dichiarava la correzione, ma il video nel commit 2bcd10d ce l'ha ancora. Anche nelle dispense?: non controllato.
+2. **38:12** (voce R4, «Ripassiamo il secondo Calvino e le città invisibili»): in coda un «Ripassiamo» tagliato (0,4 s, taglio netto). Appartiene a R5.
+3. **46:17** (voce R5): parte senza «Ripassiamo», inizio tagliato. Richiesta `R5_R2` già scritta in `testi_voci.json` sul ramo voci-letteratura-V-lez26.
+4. Mappa a 47:31 e schede di verifica/compiti: fondo bianco o blu e lampi li fa la master, non verificati.
+5. Anomalie del 22/11 già elencate sopra (anno morte 1983/1985, frase AN4c a ≈38:23, voci M2/M3).
+## Cosa NON ho verificato
+Ascolto reale dell'audio: ho controllato le posizioni dei suoni con la correlazione sul file e le pause con `controllo_rapido`; non ho riascoltato.
