@@ -98,7 +98,7 @@ Lavorato sui file più nuovi del ramo (commit e184dea). Durata P1 2961,9 s (−0
 - Controllo rapido P1 **ESITO OK** (−16,6 LUFS, picco −2,1 dBTP, 184 MB); foglio guardato per intero. P2: ESITO OK del 25/11 (file invariato).
 
 ### Visti ma non toccati
-- Altri salti di luminosità negli approfondimenti non elencati (cambi di gruppo di card, es. P1 6:34, 6:46, 7:15, 10:42, 10:55, 11:05, 14:14, 14:26, 14:35, 17:39, 17:55, 18:08, 30:07, 30:24, 30:38, 44:46, 45:05; e in P2 negli AN).
+- Altri salti di luminosità negli approfondimenti non elencati (cambi di gruppo di card, es. P1 6:34, 6:46, 7:15, 10:42, 10:55, 11:05, 14:14, 14:26, 14:35, 17:39, 17:55, 18:08, 30:07, 30:24, 30:38, 44:46, 45:05; in P2 non misurati).
 - Le card di molti approfondimenti mostrano una o due frasi alla volta con molto spazio vuoto sotto.
 - P1: «Pagina 3» resta su tutte le slide nuove (11 slide) e il piè di pagina di alcune slide originali riporta ancora «Prof. Giorgio Mazzotti» fuori dai 2062–2124 s (coperti il 25/11).
 - `testo_youtube_P1.txt` e `sottotitoli_da_riascoltare.txt` hanno minuti vecchi (non rigenerati).
