@@ -6,13 +6,22 @@
   }
  },
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "05/12 22:26",
+   "testo": "Lez11, punto 2 (47:32): nel file 7292250 trovo UN SOLO trans.wav, a 47:32,02 (2852,02 s). Subito dopo, nella voce animata AN4 (2853,1 e 2853,7 s), ci sono due suoni brevi e deboli che NON sono trans.wav (correlazione nulla); il primo c'è uguale anche in AN1 e AN2, il secondo solo in AN4. Non ho toccato niente a 47:32. Dimmi se devo togliere uno di quei due suoni deboli. Punto 1 (29:30) corretto: tolto il trans doppio, ne resta uno."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
    "quando": "25/11 16:06",
    "testo": "Correzione riepilogo I quattro argomenti consegnata (4 frasi 42 px). Controllo rapido: solo difetto preesistente non bloccante (nome docente nel piè di pagina)"
+  },
+  {
+   "quando": "05/12 22:29",
+   "testo": "05/12 23:30: punto 1 (trans doppio 29:30) corretto; punto 2 (47:32) un solo trans trovato, domanda alla master; t_verifica scritto"
   }
  ],
- "aggiornato": "2026-11-25 16:06:00"
+ "aggiornato": "2026-12-05 22:29:25"
 }
