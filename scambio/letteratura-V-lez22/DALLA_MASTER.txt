@@ -1,3 +1,10 @@
+[05/12 14:27] MESSAGGIO DELLA MASTER · 05/12 23:25
+REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Poi controllo_rapido.py, guarda il foglio, consegna sul ramo revisione-letteratura-V-lez22 e scrivi nel rapporto il NOME ESATTO del file nuovo con data e ora italiana. Se trovi altri difetti NON correggerli: elencali in fondo al rapporto sotto «Visti ma non toccati». Ignora le richieste vecchie: vale solo questo messaggio.
+LEZ22 (Letteratura_Lez22_Parte1_1080p.mp4, commit 59355fc, è l’ultimo del ramo):
+1) Suono di transizione (trans.wav) ripetuto due volte di fila, a 1,0–2,0 s di distanza, in 14 punti: 9:48 [AP1c], 10:05, 16:37, 19:29, 26:42, 30:08, 30:25, 35:35, 39:10, 42:27, 45:18, 47:14, 47:16, 47:46. In ogni punto deve suonare una volta sola.
+2) Testo troppo piccolo (23 px, sotto il minimo) nelle schede di ripasso: R1 9:58, R2 19:21, R3 30:17, R4 39:01, R5 44:42. Porta il testo ad almeno 28–30 px; se non entra, dividi la scheda. Solo queste schede.
+Nella scheda_pubblicazione metti t_verifica (inizio della scheda Verifica finale). Schede bianche: blu e lampi delle schede li fa la master. Dubbi: stato.py --serve_master. Dopo la consegna fermati.
+
 [23/11 03:58] MASTER 12:55 · CONSUMO: dopo questa lettura FERMATI. Niente controlli ogni 20 minuti. Se hai correzioni bloccanti qui sotto, correggi SOLO quelle, riconsegna e fermati. Se aspetti voci, fermati: ti risveglia Sara quando sono pronte.
 
 [23/11 03:47] MASTER: la tua lezione è APPROVATA e PUBBLICATA. FERMATI ADESSO: niente altre correzioni, niente controlli, niente messaggi. Grazie.
