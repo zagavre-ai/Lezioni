@@ -1,3 +1,11 @@
+[05/12 09:13] MESSAGGIO DELLA MASTER · 05/12 18:13
+REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Poi controllo_rapido.py, guarda il foglio, consegna sul ramo revisione-letteratura-V-lez16 e scrivi nel rapporto il NOME ESATTO del file nuovo con data e ora italiana. Se trovi altri difetti NON correggerli: elencali in fondo al rapporto sotto «Visti ma non toccati». Ignora le richieste vecchie: vale solo questo messaggio.
+ATTENZIONE: i minuti vengono dal file del commit da6b743. Lavora sul file PIÙ NUOVO del ramo (commit 6a8be22, 26/11): ritrova ogni punto in quel file (i minuti possono essere spostati); se un punto è già corretto, scrivilo con minuto e fotogramma.
+LEZ16 (Letteratura_Lez16_Parte1_1080p.mp4):
+1) RIQUADRO DEL DOCENTE grigio e vuoto per 1–2 fotogrammi mentre parla: D_2 4:36, 9:03 · D_6 19:36 · D_8 28:57, 31:11, 35:37. Trova la causa e correggila su TUTTI i pezzi del docente; poi ricontrolla il riquadro fotogramma per fotogramma.
+2) Suono di transizione (trans.wav) ripetuto due volte di fila, a 1,1–2,8 s di distanza, in 7 punti: 48:53 [Q4], 49:42, 50:20, 50:49, 51:27, 51:52, 51:53. In ogni punto deve suonare una volta sola.
+Nella scheda_pubblicazione metti t_verifica (inizio della scheda Verifica finale). Schede bianche: blu e lampi li fa la master. Dubbi: stato.py --serve_master. Dopo la consegna fermati.
+
 [26/11 01:04] La voce COMPITI che avevi chiesto è pronta sul ramo voci-letteratura-V-lez16 (scambio/letteratura-V-lez16/vox/COMPITI.wav). Inseriscila nei compiti alla fine (letti da Kore, uno alla volta con il bordo giallo, con le parole esatte del docente) e riconsegna sul ramo revisione con nome esatto del file, data e ora. Non toccare il resto: il blu lo faccio io dopo.
 
 [25/11 13:00] URGENTE (Sara, 25/11 sera): la direzione sta guardando le lezioni. Correggi SUBITO e SOLO i punti del messaggio precedente, senza rifare il montaggio. Consegna entro 1 ora e mezza. Se non ce la fai, scrivilo subito alla master con stato.py --serve_master, dicendo cosa manca.
