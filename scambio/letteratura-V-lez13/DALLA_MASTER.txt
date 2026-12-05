@@ -1,3 +1,16 @@
+[05/12 09:12] MESSAGGIO DELLA MASTER · 05/12 18:11 · PARTE 1 e PARTE 2
+REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Poi controllo_rapido.py su ogni Parte, guarda il foglio, consegna sul ramo revisione-letteratura-V-lez13 e scrivi nel rapporto il NOME ESATTO dei file nuovi con data e ora italiana. Se trovi altri difetti NON correggerli: elencali in fondo al rapporto sotto «Visti ma non toccati». Ignora le richieste vecchie: vale solo questo messaggio.
+ATTENZIONE: i minuti vengono dai file del commit cd53fa9 (23/11). Lavora sui file PIÙ NUOVI del ramo (commit e184dea, 2026-11-25 rapporto: elenco minuti): ritrova ogni punto in quei file (i minuti possono essere spostati); se un punto è già corretto, scrivilo con minuto e fotogramma.
+PARTE 1 (Letteratura_Lez13_Parte1_1080p.mp4):
+1) 3:28 [D0] D0 finisce con «Allora.» e il taglio cade sulla voce: «...si chiamava davvero Italo Svevo? Partirei da qui. Allora.». Taglia prima di «Allora.» (nel file vecchio 3:27, 207,28 s, fotogramma 6218), nella pausa.
+2) 6:00–21:08 [D1] La stessa slide resta a video 11,7 minuti in tutto, in 5 tratti: dopo ogni approfondimento torna sempre la stessa. Servono slide che seguano il discorso del prof (prese dal suo materiale, card = frasi intere), solo in quei tratti.
+3) [D1 e altri] Card grandi e vuote (solo titolo, il resto bianco) per 268 s in 17 tratti: 6:30, 6:54, 7:16, 10:36, 11:02, 14:11, 14:34, 17:34, 17:58, 30:04, 30:30, 33:33 e altri. Le card devono essere alte quanto il loro testo e piene della frase del prof.
+4) Salti bruschi di luminosità (BES): 33:50 [D2], 38:54 [D_3], 47:35 [D_5], 47:54 [AN7b]. Metti una dissolvenza di 0,3–1 s, mai un lampo.
+5) 46:44 [D3] Docente tagliato a metà frase: «...stai violando. dogumi professionali ehm Perché lui, questo». Il taglio va nella pausa, a fine frase intera (controlla sulla trascrizione).
+PARTE 2 (Letteratura_Lez13_Parte2_1080p.mp4):
+6) Card grandi e vuote (solo titolo, il resto bianco) per 261 s in 16 tratti: 3:13 [AN1], 3:40, 8:55, 9:22, 31:20, 31:45, 32:10, 45:31, 45:54, 46:19, 48:12, 48:33 e altri. Come al punto 3.
+Nelle schede_pubblicazione metti t_verifica (inizio della scheda Verifica finale) nell'ultima Parte. Schede bianche: blu e lampi delle schede li fa la master. Se non chiudi in 2 ore e mezza, scrivilo SUBITO alla master con stato.py --serve_master. Dopo la consegna fermati.
+
 [26/11 01:04] La voce COMPITI che avevi chiesto è pronta sul ramo voci-letteratura-V-lez13 (scambio/letteratura-V-lez13/vox/COMPITI.wav). Inseriscila nei compiti alla fine (letti da Kore, uno alla volta con il bordo giallo, con le parole esatte del docente) e riconsegna sul ramo revisione con nome esatto del file, data e ora. Non toccare il resto: il blu lo faccio io dopo.
 
 [25/11 13:00] URGENTE (Sara, 25/11 sera): la direzione sta guardando le lezioni. Correggi SUBITO e SOLO i punti del messaggio precedente, senza rifare il montaggio. Consegna entro 1 ora e mezza. Se non ce la fai, scrivilo subito alla master con stato.py --serve_master, dicendo cosa manca.
