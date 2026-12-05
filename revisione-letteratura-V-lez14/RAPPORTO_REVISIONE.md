@@ -1,3 +1,27 @@
+# CORREZIONE 05/12/2026 (consegna del 05/12/2026 ore 23:54 italiane) · riquadro del docente vuoto
+**File nuovi (nomi esatti, a pezzi da 90 MB con sha256), consegnati il 05/12/2026 alle 23:54 ora italiana (22:54 UTC):**
+- `Letteratura_Lez14_Parte1_1080p.mp4` — sha256 `02aa85f2e75f4f8870400a0afc29c5dd21e183ea4c6bc0a95fd4f90904d00c0b`
+- `Letteratura_Lez14_Parte2_1080p.mp4` — sha256 `9cddffed9da18779dfc9be9be2a3a0c4930edf959ba93fa209094d44ffaba6f5`
+(Il lavoro è partito dai file più nuovi del ramo, commit `26f088e`/`c42093e`. Durate e fotogrammi **identici**: 82 362 e 84 808 fotogrammi, quindi `.vtt`, `timeline_parte*.json` e `scheda_pubblicazione_parte*.json` restano validi; nella scheda della Parte 2 `t_verifica` = **2724,3 s** (inizio della scheda «Verifica finale»), `t_compiti` = 2745,4 s.)
+
+**Causa (misurata):** ogni volta che la slide cambia stato (card gialla che si accende, cambio slide) il pezzo del docente viene codificato a segmenti; nel **primo fotogramma di ogni segmento** il video del docente non era ancora disponibile e restava il riquadro grigio vuoto. Misurato sul vecchio file: es. Parte 2 D2 fotogrammi vuoti a 0,0 · 18,27 · 23,27 · 205,27 s del pezzo; Parte 1 D0 a 0,0 · 110,0 · 150,0 s. I minuti elencati dalla master coincidono con questi cambi di stato.
+**Correzione:** il video del docente ora parte allineato a zero in ogni segmento (`setpts=PTS-STARTPTS`), ricodificati **tutti e soli i pezzi del docente**: Parte 1 D0–D4, Parte 2 D0–D6 (nient'altro rifatto). Montaggio, voci, schede, jingle, volume non toccati.
+**Controllo fotogramma per fotogramma (misurato):** riquadro del docente 412×309 a x=1428,y=148: nei **tratti D del video finale** nessun fotogramma con riquadro vuoto (deviazione standard < 6): **Parte 1: 0 su 82 362 fotogrammi · Parte 2: 0 su 84 808**. Stessa misura sui 12 pezzi D da soli (117 mila fotogrammi): 0.
+**Punti della lista della master:** tutti i minuti elencati (P1 D0 2:42, 3:22; D1 4:12 … 15:42 e altri; D2 26:50, 26:54, 27:03; D3 29:55, 34:24; D4 37:57, 38:24, 38:56, 41:57; P2 D2 5:09 … D5 25:33) erano cambi di stato e sono ora corretti. Nessun punto era già corretto.
+**Altre misure (invariate, rimisurate sul nuovo file):** jingle Quiz a 0,0 s (Q1–Q4 e Q1–Q6 OK); volume −16,4 LUFS (P1) e −16,8 LUFS (P2); picco −2,9 e −2,3 dBTP; peso 306 MB e 316 MB.
+**controllo_rapido.py:** vedi «Visti ma non toccati».
+
+## Visti ma non toccati (come da regola 5, non corretti)
+- Spiegone della Parte 2 **non montato** (ordine della master del 05/12: ignorare SPG_1; la voce `SPG_1.wav` è comunque ora sul ramo voci).
+- Mappa: caselle a 30–34 px, non tutte a 34 px; voce R1 con anni in cifre, non ascoltata.
+- Voci COMPITI, VER14, R1 non ascoltate.
+- Pagine delle novelle: in alcuni punti la prima o l'ultima riga della fettina è tagliata a metà.
+- Parte 1: 4 tratti di schermata identica oltre 3 minuti (massimo 6,1 min circa a 20:42); un'unica card per tutto il tratto di argomento 2.
+- Silenzi 4,2 s all'inizio della scheda Verifica e 4,4 s dopo la mappa; 2,8 e 2,55 s a fine pillola P1.
+- PDF delle slide senza le pagine nuove di compiti e mappa.
+- Le schede di ripasso, glossario, riepilogo e compiti sono già in blu scuro (consegna del 25/11, su richiesta di allora): lasciate come sono.
+
+---
 # CORREZIONE URGENTE 25/11/2026 (consegna ~22:00 UTC)
 **File nuovi (nomi esatti, a pezzi da 90 MB con sha256):**
 - `Letteratura_Lez14_Parte1_1080p.mp4` (sha256 `657fceb7e9bffd1bc321e260506a8f68939b0b0127c7ca75c7c74f4457b6120d`)
