@@ -1,3 +1,42 @@
+# RAPPORTO CORREZIONE · Letteratura italiana V · Lezione 22 · 06/12/2026 ore 01:18 (ora italiana)
+**File nuovo (nome esatto):** `Letteratura_Lez22_Parte1_1080p.mp4` — sha256 `bda177b9e6fb124ec3f5541d98dcec24ec8a0d018c71bb48feefe8c23b05e979` (a pezzi `.parte_00…02`; ricomponi con `cat Letteratura_Lez22_Parte1_1080p.mp4.parte_* > Letteratura_Lez22_Parte1_1080p.mp4`). Il file vecchio (commit 59355fc) aveva sha256 `a84f91f7…8f1c`.
+Corretto solo quanto scritto nel messaggio della master del 05/12 23:25. Montaggio non rifatto: video copiato bit per bit fuori dai 5 tratti ricodificati; 87.812 fotogrammi come prima. Audio: ricodificato AAC 192k 48 kHz con le sole correzioni sotto. Durata 2927,08 s.
+
+## Punti corretti
+**1) trans.wav doppio.** In ogni punto ho trovato il trans.wav «buono» (allineato all'inizio della dissolvenza) e una copia a +1,05 s esatti; ho tolto la copia con una sottrazione del jingle (stessa posizione al campione, guadagno misurato), residuo a livello del fondo (0,04–0,13 contro 0,54). Dopo la correzione, nel file finale: trans a +1,05 s = 0,00–0,002 in tutti i punti, trans buono intatto (0,298).
+| Punto (vecchio) | Copia tolta a | Esito |
+|---|---|---|
+| 9:48 [AP1c] | 9:49,30 | corretto |
+| 10:05 | 10:06,50 | corretto |
+| 16:37 | 16:38,00 | corretto |
+| 19:29 | 19:30,10 | corretto |
+| 26:42 | 26:42,97 | corretto |
+| 30:08 | 30:08,70 | corretto |
+| 30:25 | 30:25,90 | corretto |
+| 35:35 | 35:35,57 | corretto |
+| 39:10 | 39:11,33 | corretto |
+| 42:27 | 42:27,60 | corretto |
+| 45:18 | 45:19,03 | corretto |
+| 47:14 | tolto il trans a 47:14,33 (nella tenuta della mappa) | corretto, vedi nota |
+| 47:16 | tolta la copia a 47:17,43; resta il trans a 47:16,38 (cambio verso il glossario) | corretto |
+| 47:46 | 47:47,30 | corretto |
+**Nota 47:14:** i tre suoni erano 47:14,3 / 47:16,4 / 47:17,4; ne resta uno solo, quello sul cambio scheda. Conseguenza: ora c'è silenzio da 47:13,6 a 47:16,3 (**2,8 s**), che il controllo rapido segnala. Non l'ho riempito per non aggiungere suoni; se la master preferisce un'altra scelta (per esempio tenere il trans a 47:14,3 e togliere quello a 47:16,4) lo dica e ricodifico solo l'audio.
+
+**2) Testo piccolo nelle schede di ripasso R1 9:58, R2 19:21, R3 30:17, R4 39:01, R5 44:42.** Il testo principale delle cinque schede era già di circa 58 px (misurato sul fotogramma). I testi piccoli erano il titoletto dell'argomento (≈24 px, es. «01 · LA VITA E LA FORMAZIONE») e l'etichetta «RIPASSO» (≈17 px): li ho portati a **30 px** (titoletto) e **28 px** (etichetta), Figtree Bold, stessi colori. Niente da dividere: tutto entra. Tratti ricodificati (x264 veryfast CRF 19, fotogrammi 30 fps): 587,7–608,5 s · 1150,3–1172,1 s · 1807,4–1827,9 s · 2329,2–2353,3 s · 2672,4–2693,1 s. Nelle dissolvenze il titoletto cambia misura in 0,2 s a metà dissolvenza, l'etichetta segue la dissolvenza. Controllato sui fotogrammi nuovi (R1–R5 più dissolvenze di R1). **Non corretto di proposito:** il piè di pagina (≈21 px, uguale in tutte le slide) e l'etichetta «SCHEDA» delle altre slide; la misura «23 px» del messaggio non corrisponde al testo principale, quindi ho dedotto che parlasse del titoletto: se intendeva altro, scrivere.
+
+## Pubblicazione
+`scheda_pubblicazione.json`: `t_verifica` = **2900,667 s** (inizio della scheda Verifica finale, = scatto quiz.wav 2901,17 − 0,5), già presente; `t_compiti` 2922,867; durata aggiornata a 2927,08.
+
+## Controllo rapido (`controllo_rapido.py`, sul file nuovo)
+Formato 1920×1080 30 fps; 265 MB; −16,4 LUFS; picco −1,5 dBTP; nome del docente nel piè di pagina: nessuno; nessuna schermata ferma oltre 3 min; titolo in copertina 2/2 parole. **ESITO: DA CORREGGERE per un solo errore: pausa muta 47:13 (2,8 s)**, causata dal punto 1 (nota sopra). Foglio guardato: nessun altro difetto nuovo. Non verificato: ascolto umano dei 14 punti (verificato con correlazione sul file finale, non con l'orecchio).
+
+## Visti ma non toccati
+- Schede bianche di ripasso/titolo/schermate «SCHEDA» (blu e lampi: li fa la master).
+- Titoletto e piè di pagina piccoli (≈24 e ≈21 px) in tutte le altre slide, non solo nei ripassi.
+- Altri trans a 0:14,75, 6:41, 19:11, 38:51 e 44:33 (correlazione debole, tra i 5 non nella lista della master): non toccati e non verificati se doppi.
+
+---
+# Rapporto precedente (22–23/11), invariato
 # RAPPORTO REVISIONE · Letteratura italiana V · Lezione 22 · Elsa Morante · correzioni del 22/11
 Video: `Letteratura_Lez22_Parte1_1080p.mp4` (a pezzi da 90 MB `.parte_00…02`, sha256 nel file `.sha256`; ricomponi con `cat Letteratura_Lez22_Parte1_1080p.mp4.parte_* > Letteratura_Lez22_Parte1_1080p.mp4`).
 Etichette: **misurato** = misurato con uno strumento · **stima** = dedotto · **non verificato** = non ho potuto.
