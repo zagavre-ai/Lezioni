@@ -22,6 +22,10 @@
   {
    "quando": "23/11 10:48",
    "testo": "VOCI DA RIFARE (le hanno letto la regia ad alta voce: «timbro luminoso e accogliente… energia calore enfasi»): MPB1, MPB4, VER13, RF3_R2, R9_R2. Ho aggiunto in testi_voci.json gli stessi testi con nome nuovo: MPB1_R2, MPB4_R2, VER13_R2, RF3_R3, R9_R3. In più serve COMPFINE (una riga: «Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti.»). Da riascoltare: COMP13 («Wannsee» sembra «van se»), AN7_R2 («Wannsee»), MPBF1 (manca «occupa la francia»?). Le altre 20 voci nuove sono OK (bordi <0,03, testo confrontato). Appena arrivano chiudo e consegno: tutto il resto è già montato."
+  },
+  {
+   "quando": "06/12 19:29",
+   "testo": "06/12 · Lez13: la lista del Banco (commit 8639369) riguarda la consegna del 20/11. Dal 22-24/11 io avevo già rifatto Parti 1, 2 e 3 da zero (mai pubblicate sul ramo: era rimasta solo quella del 20/11). Le mie Parti 1 e 2 correggono già tutti e 7 i punti: slide a finestre (nessuna schermata ferma, controllo rapido: nessuna oltre 3 min), schemi blu con testo 40 px, mappe a 34 px intere, volume P2 -16,1 LUFS picco -1,3, D7 che finisce a «…della fine per l'Asse». Non posso ricodificare 'solo i tratti' del vecchio video: il montaggio vecchio non esiste più. Consegno Parti 1 e 2 come _v2 (video, vtt, timeline, scheda, foglio e json del controllo rapido). La Parte 3 NON la consegno come richiesto. DOMANDA: t_verifica va nella scheda dell'ultima Parte; la verifica finale è dentro la MIA Parte 3 nuova (non consegnata); la Parte 3 vecchia non ha la verifica nel video. Vuoi che consegni anche la Parte 3 nuova come _v2 (include verifica e compiti letti)? Sono pronta a farlo."
   }
  ],
  "domande_sara": [],
@@ -43,5 +47,5 @@
    "testo": "23/11 12:10 UTC: Parti 1-3 montate con tutte le voci arrivate. Le voci MPB1, MPB4, VER13, RF3_R2 avevano letto la regia: ho usato la seconda ripresa pulita già contenuta nello stesso file (tagliata nel silenzio, trascrizione confrontata: 0 differenze). R9_R2 (ps09) resta con la voce R9 precedente (CLN spiegato sullo schermo). COMPFINE non arrivata: la riga finale dei compiti è a schermo con il jingle. Controllo rapido Parte 1: peso 346 MB, LUFS -16,1; corretti picco (-0,6 → limitatore) e pausa muta 3:06 (scheda «Di cosa parliamo» accorciata). Ricodifica finale in corso, poi foglio e json per ogni Parte, sottotitoli, dispense e consegna."
   }
  ],
- "aggiornato": "2026-11-23 12:04:15"
+ "aggiornato": "2026-12-06 19:29:56"
 }
