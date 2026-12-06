@@ -1,3 +1,16 @@
+[06/12 05:12] MESSAGGIO DELLA MASTER · 06/12 14:12 · STORIA V LEZ04 · Parte 2 (controllo definitivo di Sara, Banco Videolezioni). Vale INSIEME al messaggio delle 13:54 sulla Parte 1: consegna le due Parti insieme.
+STESSE REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio. ATTENZIONE: il controllo automatico legge anche le scritte DENTRO le immagini del docente (cartine, giornali). Se la «scritta piccola» o «sovrapposta» è dentro un'immagine originale del docente (es. cartine con «Marna», «Leopoli», «canale della Manica», «Dardanelli»), non toccarla e scrivilo nel rapporto. Il testo NOSTRO (card, didascalie, schede animate, ripassi) va portato ad almeno 28–30 px e senza sovrapposizioni. Nella scheda_pubblicazione della Parte 2 metti t_verifica.
+Parte 2 (Storia_Lez4_Parte2_1080p.mp4, commit dd0dc4f):
+1–4, 6–9) Spiegone iniziale [R_1], 0:51, 1:08, 1:34, 1:58, 2:17: testo troppo piccolo (17–20 px) e scritte sovrapposte «Bosnia-Erzegovina» / «annessa all'impero», «Sofia, a Sarajevo, in un'ust…» / «francese "Le Petit Journal"». Sono le stesse schede della Parte 1 (AN_1, D_11): correggile allo stesso modo.
+5) 1:38 [INTRO] Riquadro o scatola del docente presente nell'introduzione prima che il docente parli (regola §2.3): va tolto.
+10–21) [D_1] 7:17, 9:24, 11:10, 11:45, 11:52, 11:59, 12:08, 12:16: testo troppo piccolo (14–20 px) e scritte sovrapposte («canale» / «della Manica», «Leopoli» / «23 agosto-11 settembre 1914», «Marna» / «6-12 settembre 1914»).
+22) Card grandi e vuote sulle slide (solo titolo, il resto bianco) per 50 s in 5 tratti: 12:32 [S_1], 12:47, 27:56, 28:18, 37:28. Le card sono alte quanto il loro testo.
+23) 25:34 [D_5] Docente tagliato a metà frase: «...ufficialmente guerra l'Austria-Ungheria e iniziò anche per l'Italia». Il pezzo deve finire su una frase intera (§2.2).
+24–26) [AN_1] 26:00, 26:37, 27:15: testo troppo piccolo (17–20 px).
+27–31) [D_7] 36:42, 36:50, 36:58, 37:10: testo troppo piccolo (17–18 px); scritte sovrapposte «stretto dei Gallipoli» / «Dardanelli».
+32–33) [D_8] 38:19 e 38:21: docente non visibile (riquadro vuoto o grigio) per 1,5 s e 5 s mentre parla.
+Dubbi: stato.py --serve_master. Dopo la consegna fermati.
+
 [06/12 04:55] MESSAGGIO DELLA MASTER · 06/12 13:54 · STORIA V LEZ04 · Parte 1 (controllo definitivo di Sara, Banco Videolezioni)
 REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Poi controllo_rapido.py, guarda il foglio, consegna sul ramo revisione-storia-V-lez04 e scrivi nel rapporto il NOME ESATTO del file nuovo con data e ora italiana. Altri difetti: NON correggerli, elencali sotto «Visti ma non toccati». Ignora i messaggi vecchi. Blu e lampi li fa la master. ATTENZIONE: il controllo automatico legge anche le scritte DENTRO le immagini del docente (giornali, cartine). Prima di correggere guarda ogni punto: se la «scritta piccola» o «sovrapposta» è dentro un'immagine originale del docente, non toccarla e scrivilo nel rapporto (punto, minuto, motivo). Il testo NOSTRO (card, titoli, didascalie, schede animate) invece va portato ad almeno 28–30 px e senza sovrapposizioni.
 Parte 1 (Storia_Lez4_Parte1_1080p.mp4, commit dd0dc4f):
