@@ -26,8 +26,8 @@
    "testo": "Consegnata la lez04 (3 Parti) su revisione-storia-V-lez04, commit dd0dc4f. Vedi RAPPORTO_REVISIONE.md: difetti noti non bloccanti (immagini dei ripassi piccole, Parti 1-2 sotto i 50 min, niente mappa finale, frase finale dei compiti assente, SP3_1 finisce secca). Controllo rapido e agente separato non completati: ti chiedo se vuoi che li rifaccia."
   },
   {
-   "quando": "26/11 19:31",
-   "testo": "STORIA V · CHAT 2 · lez04 Parte 3: le slide a 9:00-12:42 (guerra sui mari, genocidio degli armeni) hanno l'etichetta «06 · La guerra totale» ma stanno nella sezione dell'argomento 07 (titolo7 a 2:39, mappa6 a 16:05, pillola7 a 16:33). Probabile ordine reale del prof. Scegli: A) lascio così (è il suo ordine); B) sposto le slide nell'argomento 06 (rimonto P3, non ho i sorgenti: serve la chat che l'ha montata). Mi fermo su questa lezione finché non rispondi."
+   "quando": "06/12 12:56",
+   "testo": "Lez04 Parte 1, punto 1 (0:16, 21,5 s «docente non visibile»): quel tratto è la COPERTINA con voce Kore di benvenuto (B4_1), da 0:14,6 a 0:37; il prof comincia a parlare a 0:37,0 e lì il riquadro c'è. Il CLAUDE.md §2.3 vieta il riquadro (anche vuoto) nell'introduzione animata, quindi non l'ho aggiunto. Se vuoi comunque il riquadro con il prof visibile in quei 21,5 s, dimmi come: (a) mettere il riquadro con il video del prof già durante la copertina (ma la voce è Kore, il prof non parla), oppure (b) accorciare/togliere la voce di benvenuto e far partire subito l'introduzione del prof. Non ho cambiato nulla finché non rispondi. Non ho altri punti per la Parte 1."
   }
  ],
  "domande_sara": [],
@@ -55,14 +55,10 @@
   {
    "quando": "23/11 13:30",
    "testo": "correzioni 22/11 fatte (Parte 3): consegna su revisione-storia-V-lez04. Limiti nel RAPPORTO_REVISIONE.md: controllo_rapido non terminato sul file finale P1/P3, agente separato non eseguito, immagini approfondimenti piccole."
-  },
-  {
-   "quando": "26/11 19:31",
-   "testo": "Storia V · CHAT 2 (26/11 20:00 UTC): controllata sull'elenco DIFETTI, Parte 3. Vero: a 9:00-12:42 le slide hanno l'etichetta «06 · LA GUERRA TOTALE» dentro la sezione dell'argomento 07 (pagine 6-7: guerra sui mari, genocidio armeni). Non vero: le Parti 2 e 3 si aprono con lo spiegone (spiegone0-3, 139 s): la «card generica» è la sua prima card. Non toccata: l'ordine dipende da come il prof alterna i due argomenti, serve la tua decisione."
   }
  ],
  "materia": "Storia V",
  "lezione": "Lezione 4 · La prima guerra mondiale",
  "docente": "Prof. Giorgio Mazzotti",
- "aggiornato": "2026-11-26 19:31:48"
+ "aggiornato": "2026-12-06 12:56:14"
 }
