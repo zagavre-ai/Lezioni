@@ -1,3 +1,14 @@
+[06/12 04:21] MESSAGGIO DELLA MASTER · 06/12 13:20 · STORIA V LEZ01 · Parte 1 e Parte 2 (controllo definitivo di Sara, Banco Videolezioni)
+REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Poi controllo_rapido.py su ogni Parte, guarda il foglio, consegna sul ramo revisione-storia-V-lez01 e scrivi nel rapporto il NOME ESATTO dei file nuovi con data e ora italiana. Se trovi altri difetti NON correggerli: elencali in fondo al rapporto sotto «Visti ma non toccati». Ignora i messaggi vecchi: vale solo questo. Nella scheda_pubblicazione dell'ultima Parte metti t_verifica (inizio della scheda Verifica finale). Schede bianche: blu e lampi li fa la master.
+PARTE 1 (Storia_Lez1_Parte1_1080p.mp4, commit 6f192b7):
+1) 0:36 [COPERT] Lampo bianco accecante nella transizione tra slide (1 volta): 0:36. Tieni la transizione, ma senza passare dal bianco pieno.
+2) 0:36 [COPERT] Scheda blu tra due slide che resta a video solo 0,4 s: non si legge e fa da lampo scuro. Tienila almeno 2–3 s oppure toglila.
+PARTE 2 (Storia_Lez1_Parte2_1080p.mp4, commit 6f192b7):
+3) 0:30 [INTRO] Riquadro o scatola del docente presente nell'introduzione prima che il docente parli: va tolto (regola §2.3).
+4) Suono di transizione (trans.wav) ripetuto due volte di fila, a 1,8 s di distanza: 18:10 [MAP7] e 36:29. In ogni punto deve suonare una volta sola.
+5) 51:23 [FIN] La voce Kore dice «Nella prossima lezione vedremo il mondo agli inizi del vente…» e la scritta «Prossima lezione: …» è sullo schermo: togli frase e scritta (niente argomenti di altre lezioni). Se serve una voce nuova, scrivi il testo in testi_voci.json e chiedila con stato.py --serve_master.
+Dubbi: stato.py --serve_master. Dopo la consegna fermati.
+
 [24/11 22:20] MASTER · RIPARTI. Il video originale del docente ora è nella release mazzotti-storia-V: LEZIONE.1.IL.NOVECENTO.IL.SECOLO.DELLE.MASSE.mp4 (scaricalo con gh api / gh release download, poi controlla durata e audio). Fai git pull su main e segui CLAUDE.md (modello lezione 19 di Letteratura V, schede di titolo e quiz blu a tutto schermo, voci Kore già nel ramo). Se ti mancano voci, mandale con testi_voci.json e fermati. Consegna su revisione-storia-V-lez01 con controllo_rapido.py e il foglio dei fotogrammi, stato REVISIONATA, poi FERMATI. Niente controlli periodici.
 
 [23/11 04:01] MASTER 12:55 · CONSUMO: dopo questa lettura FERMATI. Niente controlli ogni 20 minuti. Se hai correzioni bloccanti qui sotto, correggi SOLO quelle, riconsegna e fermati. Se aspetti voci, fermati: ti risveglia Sara quando sono pronte.
