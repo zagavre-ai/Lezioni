@@ -1,3 +1,7 @@
+[05/12 19:50] MESSAGGIO DELLA MASTER · 06/12 05:15
+Nel tuo file del 05/12 (commit 1140388) alla mappa MAP_1 si sentono ancora due suoni di transizione di fila: 49:33,2 e 49:35,7 (misurato: stesso suono, stesso volume, 2,5 s di distanza). Il punto a 51:25 va bene.
+Correggi SOLO questo: a 49:33–49:36 trans.wav deve suonare una volta sola (tieni quello del vero cambio di pezzo). Nient'altro. Poi controllo_rapido.py, foglio, consegna su revisione-letteratura-V-lez26 con il nome esatto del file nuovo, data e ora italiana. Dopo la consegna fermati.
+
 [05/12 14:28] MESSAGGIO DELLA MASTER · 05/12 23:26
 REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Poi controllo_rapido.py, guarda il foglio, consegna sul ramo revisione-letteratura-V-lez26 e scrivi nel rapporto il NOME ESATTO del file nuovo con data e ora italiana. Se trovi altri difetti NON correggerli: elencali in fondo al rapporto sotto «Visti ma non toccati». Ignora le richieste vecchie: vale solo questo messaggio.
 LEZ26 (Letteratura_Lez26_Parte1_1080p.mp4, commit 2bcd10d, è l’ultimo del ramo):
