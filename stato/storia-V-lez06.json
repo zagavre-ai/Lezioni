@@ -533,6 +533,10 @@
   {
    "quando": "06/12 16:42",
    "testo": "Voce COMPITI: il testo esatto è GIÀ in scambio/storia-V-lez06/testi_voci.json sul ramo voci-storia-V-lez06, chiave COMPITI (parole del docente, numeri in lettere, niente nome del docente, chiusura 'Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti.'). Il montaggio provvisorio usa 4 compiti + chiusura: tempi voce 1,4-16,3 / 17,2-37,7 / 38,6-56,0 / 57,0-72,6 / 73,6-78,9 s; la scheda compiti dura 79,6 s (se la nuova voce è più lunga, serve rimontare). Consegna _v2 fatta su revisione-storia-V-lez06 (commit d6f6cde): Storia_Lez06_Parte1_1080p_v2.mp4 in 3 pezzi, nessun file eliminato. Da notare: nella cover la voce Kore (BEN) dice 'Il professor Giorgio Mazzotti ci guida' = nome del docente nella voce Kore (bloccante §12): va rigenerata senza il nome. Il vtt _v2 è il vecchio spostato nei nuovi tempi, da rigenerare sul video finale."
+  },
+  {
+   "quando": "06/12 18:01",
+   "testo": "Lez06 _v3 consegnata su revisione-storia-V-lez06 (commit ed78137): Storia_Lez06_Parte1_1080p_v3.mp4 (BEN e COMPITI nuove, vtt/timeline/scheda/foglio/json rigenerati, niente cancellato). controllo_rapido: ESITO DA CORREGGERE solo per voci fuori elenco: 35 pause 2,5-4,2 s (nessuna >5 s; una nuova a 0:38 = 2,5 s perché BEN nuova è più corta: si toglie spostandola di 0,5 s, solo audio), schermata ferma 8:00, titolo copertina senza (1919-1925). Dimmi se vuoi che le tolga e rifaccio _v4."
   }
  ],
  "domande_sara": [],
@@ -570,5 +574,5 @@
    "testo": "nome video _v2"
   }
  ],
- "aggiornato": "2026-12-06 16:43:02"
+ "aggiornato": "2026-12-06 18:01:50"
 }
