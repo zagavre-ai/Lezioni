@@ -78,9 +78,9 @@ APPROF_TRIGGER = {  # frase della voce da cui compare ogni punto (indice di fras
 def approfondimento(k, immagine=None):
     v = voce.get(f'A{k}_APPROF'); titolo_s, punti = C.APPROF_SCHERMO[k]; nf = len(v['frasi'])
     lab, _, _ = el(f'AP{k}_lab', '<div class="d-lab">Approfondimento</div>')
-    tit, _, ht = el(f'AP{k}_tit', f'<div class="d-tit" style="font-size:72px;width:{1000 if immagine else 1500}px">{E(titolo_s)}</div>')
+    tit, _, ht = el(f'AP{k}_tit', f'<div class="d-tit" style="font-size:72px;width:{800 if immagine else 1500}px">{E(titolo_s)}</div>')
     els = [dict(png=lab, x=100, y=170, t0=0.1, d=0.4), dict(png=tit, x=100, y=225, t0=0.3, d=0.5, slide=30)]
-    y = 225 + ht + 50; w_p = 1000 if immagine else 1600
+    y = 225 + ht + 50; w_p = 800 if immagine else 1600
     # punti: legati alle frasi della voce, distribuiti
     n = len(punti)
     for i, p in enumerate(punti):
@@ -89,9 +89,11 @@ def approfondimento(k, immagine=None):
         png, w, h = el(f'AP{k}_p{i}', f'<div style="display:flex;gap:22px;align-items:flex-start;width:{w_p}px"><div style="flex:none;width:18px;height:18px;margin-top:20px;border-radius:50%;background:{rend.GIALLO}"></div><div class="d-line" style="font-size:42px">{E(p)}</div></div>')
         els.append(dict(png=png, x=100, y=y, t0=t0, d=0.5, slide=26)); y += h + 22
     if immagine:
-        hi = slide.immagine_alta(immagine); im = Image.open(hi); r = min(740 / im.width, 640 / im.height); w, h = int(im.width * r), int(im.height * r)
+        hi = slide.immagine_ritagliata(immagine); im = Image.open(hi); r = min(900 / im.width, 560 / im.height); w, h = int(im.width * r), int(im.height * r)
         png, ww, hh = el(f'AP{k}_img', f'<div style="background:#fff;border-radius:22px;padding:14px;box-shadow:0 14px 40px rgba(0,0,0,.45)"><img src="file://{hi}" style="width:{w}px;height:{h}px;display:block;border-radius:10px"></div>')
-        els.append(dict(png=png, x=1100, y=300, t0=1.5, d=0.8, slide=30))
+        els.append(dict(png=png, x=940, y=210, t0=1.5, d=0.8, slide=30))
+        cp, _, _ = el(f'AP{k}_cap', f'<div style="width:900px;font:600 32px/1.3 Figtree;color:#fff">{E(slide.CAP_AP[immagine])}</div>')
+        els.append(dict(png=cp, x=940, y=210 + hh + 24, t0=2.0, d=0.6))
     dur = 0.8 + v['durata'] + 0.9
     return compone(f'app{k}', dur, base_scura(), els, [(v['wav'], 0.8, 1.0, v['durata'])])
 
@@ -364,15 +366,17 @@ def spiegone():
     els = []
     def scheda(nome, lab_t, tit_t, punti, img=None):
         lab, _, _ = el(f'{nome}_l', f'<div class="d-lab">{E(lab_t)}</div>')
-        tit, _, ht = el(f'{nome}_t', f'<div class="d-tit" style="font-size:66px;width:{1000 if img else 1650}px">{E(tit_t)}</div>')
+        tit, _, ht = el(f'{nome}_t', f'<div class="d-tit" style="font-size:66px;width:{800 if img else 1650}px">{E(tit_t)}</div>')
         L = [(lab, 100, 150), (tit, 100, 205)]; y = 205 + ht + 40
         for i, p in enumerate(punti):
-            png, w, h = el(f'{nome}_p{i}', f'<div style="display:flex;gap:22px;width:{1000 if img else 1650}px"><div style="flex:none;width:18px;height:18px;margin-top:20px;border-radius:50%;background:{rend.GIALLO}"></div><div class="d-line" style="font-size:42px">{E(p)}</div></div>')
+            png, w, h = el(f'{nome}_p{i}', f'<div style="display:flex;gap:22px;width:{800 if img else 1650}px"><div style="flex:none;width:18px;height:18px;margin-top:20px;border-radius:50%;background:{rend.GIALLO}"></div><div class="d-line" style="font-size:42px">{E(p)}</div></div>')
             L.append((png, 100, y)); y += h + 20
         if img:
-            hi = slide.immagine_alta(img); im = Image.open(hi); r = min(740 / im.width, 640 / im.height); w, h = int(im.width * r), int(im.height * r)
-            png, _, _ = el(f'{nome}_i', f'<div style="background:#fff;border-radius:22px;padding:14px;box-shadow:0 14px 40px rgba(0,0,0,.45)"><img src="file://{hi}" style="width:{w}px;height:{h}px;display:block;border-radius:10px"></div>')
-            L.append((png, 1100, 300))
+            hi = slide.immagine_ritagliata(img); im = Image.open(hi); r = min(900 / im.width, 560 / im.height); w, h = int(im.width * r), int(im.height * r)
+            png, _, hh = el(f'{nome}_i', f'<div style="background:#fff;border-radius:22px;padding:14px;box-shadow:0 14px 40px rgba(0,0,0,.45)"><img src="file://{hi}" style="width:{w}px;height:{h}px;display:block;border-radius:10px"></div>')
+            L.append((png, 940, 210))
+            cp, _, _ = el(f'{nome}_cap', f'<div style="width:900px;font:600 32px/1.3 Figtree;color:#fff">{E(slide.CAP_AP[img])}</div>')
+            L.append((cp, 940, 210 + hh + 24))
         return L
     G = {
      0: [(el('SP_t', '<div class="d-tit" style="font-size:90px;width:1500px">Ripasso della Parte precedente</div>')[0], 160, 420)],

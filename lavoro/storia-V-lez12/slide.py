@@ -19,6 +19,23 @@ def immagine_alta(chiave):
         im.save(out)
     return out
 
+CROP = {'asia': (12, 34, 474, 502), 'spagna': (10, 36, 610, 448), 'europa': (12, 38, 560, 394)}
+CAP_AP = {'asia': "Percorso della marcia · territorio cinese nel 1934",
+          'spagna': "Territori dei nazionalisti: dicembre 1936, dicembre 1937, dicembre 1938, febbraio 1939, marzo 1939",
+          'europa': "Slovacchia indipendente sotto la protezione del Reich (marzo 1939)"}
+def immagine_ritagliata(chiave):
+    """solo la carta, senza le didascalie minuscole del libro (pannello di testo, legenda, QR): le frasi stanno in card e in didascalia grande"""
+    out = f'{W}/img/crop_{chiave}.png'
+    if not os.path.exists(out):
+        src = {'asia': 'p-005.jpg', 'franco': 'p-008.jpg', 'spagna': 'p-011.jpg', 'europa': 'p-014.jpg'}[chiave]
+        im = Image.open(f'{W}/img/{src}').convert('RGB').crop(CROP[chiave])
+        if chiave == 'spagna':   # copre la legenda minuscola (la frase è nella didascalia grande)
+            from PIL import ImageDraw
+            c = im.getpixel((300, 360)); d = ImageDraw.Draw(im); d.rectangle((0, 8, 150, 260), fill=im.getpixel((200, 330)))
+        im = im.filter(ImageFilter.MedianFilter(3)).resize((im.width * 4, im.height * 4), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2.5, percent=90, threshold=2))
+        im.save(out)
+    return out
+
 _alt = {}
 def altezza(ref):
     if ref not in _alt:
