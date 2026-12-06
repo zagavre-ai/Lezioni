@@ -3,6 +3,9 @@
  "parti": {
   "1": {
    "stato": "REVISIONATA"
+  },
+  "2": {
+   "stato": "REVISIONATA"
   }
  },
  "manca": "",
@@ -12,7 +15,11 @@
   {
    "quando": "06/12 12:58",
    "testo": "06/12 13:55 correzione definitiva: tolta la didascalia sovrapposta a 39:40 e 39:51 (solo tratto A4_2). File Storia_Lez3_Parte1_1080p.mp4, commit 3902485 su revisione-storia-V-lez03, sha256 0143be83. Audio identico, controllo rapido OK. t_verifica null in Parte 1 (la Verifica e in Parte 2). Visti ma non toccati: doppia virgola card INA a 44:20."
+  },
+  {
+   "quando": "06/12 14:34",
+   "testo": "06/12 15:35 Parte 2 corretta: tolta la didascalia sovrapposta a 1:54 dello spiegone (solo quel tratto). File Storia_Lez3_Parte2_1080p.mp4 su revisione-storia-V-lez03, sha256 c023b6ab. Audio identico, controllo rapido OK, t_verifica 3142.033. Visti ma non toccati: doppia virgola INA nello spiegone, infografica piccola a 30:06."
   }
  ],
- "aggiornato": "2026-12-06 12:58:31"
+ "aggiornato": "2026-12-06 14:34:29"
 }
