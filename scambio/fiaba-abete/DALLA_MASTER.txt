@@ -1,0 +1,8 @@
+[06/12 06:27] MESSAGGIO DELLA MASTER · 06/12 · FIABA ABETE
+Voci consegnate sul ramo voci-fiaba-abete, cartella scambio/fiaba-abete/vox/ (commit 440ba70):
+- 7 battute del NARRATORE, voce Kore, tono da fiaba della buonanotte: ABETE_E1_S1…S7_NARRATORE.wav.
+- PROVA abete (maschile giovane): PROVA_ABETE_Puck, PROVA_ABETE_Fenrir, PROVA_ABETE_Achird.
+- PROVA giardiniere (maschile maturo): PROVA_GIARDINIERE_Gacrux, PROVA_GIARDINIERE_Algenib, PROVA_GIARDINIERE_Charon.
+Tutte trascritte e confrontate parola per parola: testo identico. 0,1 s di silenzio all'inizio e alla fine di ogni file. Il tono delle voci di prova viene dalla voce scelta, non da indicazioni di regia (il motore le leggeva ad alta voce).
+Quando Sara sceglie le due voci, scrivimelo con stato.py --serve_master: genero le battute _ABETE e _COMPAGNI da testi_tutti_i_ruoli.json.
+
