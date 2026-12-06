@@ -1,3 +1,16 @@
+[06/12 11:26] MESSAGGIO DELLA MASTER · 06/12 · STORIA V LEZ13 · Parti 1 e 2 (controllo definitivo di Sara, Banco Videolezioni). Ignora i messaggi vecchi.
+REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Consegna i file nuovi con nome _v2 senza cancellare i vecchi. Poi controllo_rapido.py su ogni Parte, guarda il foglio, consegna sul ramo revisione-storia-V-lez13 con i NOMI ESATTI, data e ora italiana. Altri difetti: NON correggerli, elencali sotto «Visti ma non toccati». La Parte 3 non è stata controllata dal Banco: non toccarla.
+Parte 1 (Storia_Lez13_Parte1_1080p.mp4, commit 8639369):
+1) 3:14 [D1] Schermata identica per 11,1 minuti (massimo 3 minuti, §4): dividi le card del docente in più slide (al massimo 3 card per slide, card che si accende quando il docente comincia la frase).
+2) 20:56 [SCHEMA_01] e 38:46 [SCHEMA_02]: testo a 23,5 px, portalo ad almeno 28 px.
+3) 46:46 [MAPPA1] scritte della mappa troppo piccole (circa 26 px): almeno 34 px (§6).
+Parte 2 (Storia_Lez13_Parte2_1080p.mp4, commit 8639369):
+4) Volume complessivo −17,5 LUFS: deve essere −16 ±1 (picco ≤ −1 dBTP).
+5) 13:36 [SCHEMA_04] e 49:00 [SCHEMA_07]: testo a 23,5 px, almeno 28 px.
+6) Mappe tagliate lungo il bordo sinistro o superiore e scritte troppo piccole (23–26 px): 22:10 [MAPPA2], 34:28 [MAPPA3], 48:23 [MAPPA4]. Intere nello schermo con margine, scritte ad almeno 34 px.
+7) 46:16 [D7] Docente tagliato a metà frase: «...Decisivo però della guerra. Inizio. Della fine per». Il pezzo deve finire su una frase intera (§2.2).
+Nella scheda_pubblicazione dell'ultima Parte metti t_verifica. Dubbi: stato.py --serve_master. Dopo la consegna fermati.
+
 [23/11 04:02] MASTER 12:55 · CONSUMO: dopo questa lettura FERMATI. Niente controlli ogni 20 minuti. Se hai correzioni bloccanti qui sotto, correggi SOLO quelle, riconsegna e fermati. Se aspetti voci, fermati: ti risveglia Sara quando sono pronte.
 
 [23/11 03:52] MASTER 23/11 12:50 · CONTROLLO ELASTICO (CLAUDE.md §12, fai git pull). Se la tua lezione è tornata indietro NON ricominciare da capo: correggi SOLO i difetti bloccanti elencati qui sotto, ricodifica e riconsegna subito. Difetti NON bloccanti (nome del prof nel piè di pagina, pause di 2,5-5 s, card sola, schermata ferma oltre 3 min, ripasso bianco, immagine piccola, foglio mancante): NON bloccano più, la master pubblica lo stesso. Velocità prima di tutto: Sara deve caricare le lezioni oggi.
