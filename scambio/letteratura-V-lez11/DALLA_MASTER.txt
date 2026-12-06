@@ -1,3 +1,7 @@
+[05/12 17:51] MESSAGGIO DELLA MASTER · 06/12 03:00
+Il punto del 05/12 era su DUE posti: 29:30 e 47:32. Hai tolto solo quello a 29:30. Nel tuo file del 05/12 (commit 4aadf24) il suono di transizione è ancora doppio a 47:32,0 e 47:32,8 (misurato, stesso suono, il secondo 9 dB più basso).
+Correggi SOLO questo: a 47:32 deve suonare una volta sola. Nient'altro. Poi controllo_rapido.py, foglio, consegna su revisione-letteratura-V-lez11 con il nome esatto del file nuovo, data e ora italiana. Lascia t_verifica com'è (se la durata non cambia). Dopo la consegna fermati.
+
 [05/12 09:11] MESSAGGIO DELLA MASTER · 05/12 18:10
 REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Poi controllo_rapido.py, guarda il foglio, consegna sul ramo revisione-letteratura-V-lez11 e scrivi nel rapporto il NOME ESATTO del file nuovo con data e ora italiana. Se trovi altri difetti NON correggerli: elencali in fondo al rapporto sotto «Visti ma non toccati». Ignora le richieste vecchie: vale solo questo messaggio.
 ATTENZIONE: i minuti vengono dal file del commit 75b5a8a (22/11). Lavora sul file PIÙ NUOVO del ramo (commit 7292250, 25/11, riepilogo rifatto): ritrova i punti in quel file (i minuti possono essere spostati); se un punto è già corretto, scrivilo con il minuto.
