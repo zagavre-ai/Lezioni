@@ -1,0 +1,27 @@
+{
+ "tag": "letteratura-V-lez22",
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
+ "manca": "",
+ "serve_master": [
+  {
+   "quando": "06/12 00:20",
+   "testo": "Lez22: consegnata. (a) 47:14 erano 3 trans (47:14,3/47:16,4/47:17,4): ne ho lasciato uno, resta 2,8 s di silenzio a 47:13; se preferisci altra scelta dimmelo, ricodifico solo l'audio. (b) Ripassi: il testo principale era gia 58 px; ho ingrandito titoletto (30 px) ed etichetta RIPASSO (28 px). Se i 23 px erano altro, scrivi."
+  }
+ ],
+ "domande_sara": [],
+ "note": [
+  {
+   "quando": "05/12 23:50",
+   "testo": "presa correzione 05/12: trans doppio + testo schede ripasso; da claude/focused-dirac-t9uibk"
+  },
+  {
+   "quando": "06/12 00:20",
+   "testo": "correzione 05/12 consegnata 06/12 01:2x su revisione-: trans doppio tolto (14 punti), testo schede ripasso 30/28 px, t_verifica 2900.667. File Letteratura_Lez22_Parte1_1080p.mp4 sha256 bda177b9. Resta pausa muta 47:13 (2,8 s) causata dal punto 1: vedi rapporto"
+  }
+ ],
+ "aggiornato": "2026-12-06 00:20:20"
+}
