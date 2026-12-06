@@ -8,7 +8,7 @@
    "durata": "55:20.6",
    "fotogrammi": 99617,
    "fotogrammi_attesi": 99617,
-   "peso_MB": 199.8
+   "peso_MB": 199.7
   }
  },
  "manca": "",
@@ -123,7 +123,11 @@
   {
    "quando": "06/12 00:11",
    "testo": "lez21 riconsegna 06/12 ore 01:15 (ora italiana): file Letteratura_Lez21_Parte1_1080p.mp4 (pezzi .parte_00-02, sha256 5e3cc3df...). Corretto solo il suono doppio a 52:54 (ora un solo suono a 52:56); t_verifica 3308,753 nella scheda. Controllo rapido: unico errore residuo = nome docente nel piè di pagina delle slide col prof (non richiesto, elencato in Visti ma non toccati)."
+  },
+  {
+   "quando": "06/12 10:44",
+   "testo": "lez21 riconsegna 06/12 (ora italiana): file Letteratura_Lez21_Parte1_1080p.mp4 (pezzi .parte_00-02, sha256 980b056b...). Tolto solo il suono a 52:56,2; tenuto 52:59,1. Il controllo rapido ora segnala pausa muta 5,2 s a 52:53 (conseguenza) + nome docente nel piè di pagina (non toccato). Mi fermo."
   }
  ],
- "aggiornato": "2026-12-06 00:11:26"
+ "aggiornato": "2026-12-06 10:44:57"
 }
