@@ -1,23 +1,23 @@
 {
  "tag": "storia-V-lez17",
  "parti": {
-  "2": {
+  "3": {
    "stato": "REVISIONATA"
   }
  },
  "manca": "",
  "serve_master": [
   {
-   "quando": "06/12 21:35",
-   "testo": "06/12 22:35 correzione consegnata (ff9005a). P2: miniatura mappa coperta nello spiegone, file _v2. P1: mappa1 a 23:50 è intera (misurato), non riproducibile: quale fotogramma ha visto Sara? P2 1:46: nessun riquadro del docente prima di D4 (2:08), non riproducibile. P2 non ha mappa finale. Controllo rapido OK su entrambe."
+   "quando": "06/12 22:10",
+   "testo": "06/12 aggiunta P3 consegnata (a0ef622). Corretti: etichette vs pillola (appr./pillola 6-7-8), avviso diritti tolto dalla copertina P3, doppio trans a 638,35 e anche a 1930,21 (stesso difetto in mappa3). Mappe 10:24/31:53 non riproducibili. L'avviso diritti è ancora sulle copertine di P1 e P2: lo tolgo anch'io? Parte 1 video invariato, non ricopiato come _v2. Controllo rapido OK su P1, P2v2, P3v2."
   }
  ],
  "domande_sara": [],
  "note": [
   {
-   "quando": "06/12 21:35",
-   "testo": "correzione 06/12 consegnata su revisione-storia-V-lez17 (ff9005a): Parte 2 v2, Parte 1 invariata. Vedi RAPPORTO_CORREZIONE_06-12.md"
+   "quando": "06/12 22:10",
+   "testo": "correzione 06/12 aggiunta Parte 3 consegnata (a0ef622): Parte3_v2, scheda con t_verifica. Parte 1 invariata, nessun _v2 del video."
   }
  ],
- "aggiornato": "2026-12-06 21:35:03"
+ "aggiornato": "2026-12-06 22:10:48"
 }
