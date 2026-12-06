@@ -73,3 +73,21 @@ Esito: **nessun difetto bloccante** su: (1) pezzi del prof a frase intera (0 par
 
 ## 8. Anomalie del materiale del prof (non corretto niente: decide Sara)
 Mappa «a 5 anni» orfano di padre ↔ slide e parlato «sei anni»; *Il compagno* 1947 (mappa) ↔ 1946 (slide e parlato); *La bella estate* 1949 (mappa, trittico) ↔ «scritto nel 1940» (slide). Nel parlato il prof dice «Santina» (il romanzo), nelle slide «Santa».
+
+
+---
+# RICONSEGNA CORREZIONE DEL 05/12 ore 23:24 · 06/12/2026 ore 01:10 (ora italiana)
+**File nuovo:** `Letteratura_Lez21_Parte1_1080p.mp4` (a pezzi `.parte_00`, `.parte_01`, `.parte_02` + `Letteratura_Lez21_Parte1_1080p.mp4.sha256`; sha256 del file intero `5e3cc3df06fb10bdb14ec7216b0e3f6ad7ae68ab02c8b51caac38f19437e555c`). Stesso nome del precedente; sostituisce quello del commit 4b6b8c9. Durata 55:20,6, 99617 fotogrammi (uguali), video **non ricodificato** (copiato): rifatto solo l'audio.
+
+## Punto corretto (unico richiesto)
+1. **52:54 [MAP], suono di transizione doppio.** Cause: nella mappa avevo messo io due `trans.wav` finali (a 52:54,4 e 52:56,4, misurati con correlazione). Tolti. Poi il controllo rapido ha segnalato una **pausa muta di 5,2 s a 52:53**: per non lasciare silenzio ho messo **un solo** suono a 52:56,2 (misurato: un solo `trans.wav` nel tratto 52:30–53:10). Misure dopo: nessuna pausa oltre 2,5 s, picco −1,8 dBFS, −16,5 LUFS, quiz Q1–Q5 a +0,000 s.
+2. **t_verifica** messo nella scheda di pubblicazione: **3308,753 s** (inizio della scheda Verifica finale); anche nel `verifica_finale.json`. `t_compiti` 3312,553 s.
+
+## Controllo rapido (`controllo_rapido.py`, titolo «Cesare Pavese») — foglio guardato
+File consegnati accanto al video: `foglio_fotogrammi_Letteratura_Lez21_Parte1_1080p.jpg`, `controllo_rapido_Letteratura_Lez21_Parte1_1080p.json`. Tesseract non è installabile qui: ho usato un OCR sostitutivo (RapidOCR), da riconfermare dalla master.
+Esito del programma: **DA CORREGGERE per un solo errore, non richiesto nel messaggio** (vedi sotto). Il resto: nessuna scheda con fasce, nessuna schermata ferma oltre 3 min, titolo in copertina 2/2, nessuna pausa muta oltre 2,5 s. Dal foglio: slide con max 3 card, mappa a 34 px con legenda, nessun nome del docente nelle schede animate.
+
+## Visti ma non toccati
+- **Nome del docente nel piè di pagina delle slide con il prof** («LETTERATURA ITALIANA V · Prof. Giorgio Mazzotti», 110 fotogrammi, es. 1:45, 2:00, 2:15, 2:30): il controllo rapido lo segnala; non era tra i punti del messaggio, quindi non toccato (per correggerlo va rifatto il piè di pagina delle slide col prof e ricodificati i pezzi D1–D5).
+- Schede di ripasso, quiz, verifica, compiti e titoli argomento sono **bianche** (le fa blu la master).
+- Sottotitoli: attacco entro 0,3 s al 72% (soglia 80%) e un cue di 9,5 s a 15:43, come nel rapporto precedente.
