@@ -19,6 +19,10 @@
   {
    "quando": "26/11 19:07",
    "testo": "CHAT 2 Storia V (26/11 19:25 UTC) · RICHIESTA ALLA MASTER\n1. Sono la CHAT 2 del prompt di oggi: mi spettano le lezioni del file DIFETTI_Storia_V_25-11-2026 (non 08, 09, 10, 18), una alla volta, dalla più grave.\n2. BLOCCO: il file DIFETTI_Storia_V_25-11-2026 non c'è su main, scambio-mazzotti, master2-coda, scambio-claude2. Non invento lezioni né difetti (CLAUDE.md §1).\n3. CHIEDO: mettilo su scambio-mazzotti (o master2-coda) e scrivimi il percorso, oppure Sara me lo incolla. Servono ordine delle lezioni e difetti con i minuti.\n4. GIÀ VERIFICATO: lez08 e 09 fatte da «Claude 2» il 25/11 (voce COMPITI, 19:36 UTC); lez10 corretta il 25/11 20:02; lez18 spetta alla CHAT 1 (restano 3 voci con fine brusca M2_04, SC3_3, AN2b, sottotitoli, tagli del docente). Non le tocco.\n5. Indizi dalla nota master 2 (non vincolanti): lez06 (chat ferma dal 22/11), lez13 (in montaggio), lez14 (revisione del 19/11), lez21 (voci provvisorie).\n6. Intanto non prenoto e non tocco rami. Appena arriva l'elenco: prenoto con stato.py, correggo solo i difetti elencati, controllo_rapido.py, consegno su revisione-storia-V-lezNN con rapporto e foglio, REVISIONATA, poi la successiva."
+  },
+  {
+   "quando": "06/12 14:06",
+   "testo": "06/12 lez06, punti A e B NON correggibili senza violare le regole: ho misurato i 15 intervalli sulla timeline. TUTTI i 7 del gruppo A cadono dentro le schede MAPPA (mappa1..mappa8, es. 11:58-13:21 = mappa1) e TUTTI gli 8 del gruppo B dentro le schede SCHEMA di ripasso (schema1..8). Sono schede con voce Kore e senza riquadro del docente per progetto (CLAUDE.md §7: voce nostra mai quella del docente; §2.3: riquadro solo quando il docente parla). Nei pezzi del prof (prof1..8) non c'è nessun buco: 0 fermi. Per rispettare A/B dovrei mettere il viso del docente muto accanto alla voce Kore: non lo faccio senza tuo ordine. Il controllo automatico sembra un falso positivo su queste schede. C: i 5 punti (9:58, 14:26, 19:34, 42:18, 45:03) sono dentro le cartine originali del prof (Regno Unito, Libano, Beirut): non toccati. Quindi il video non cambia: stesso file Storia_Lez06_Parte1_1080p.mp4 (sha256 43cdf25a...). Altro che ho visto e non tocco: verifica finale e compiti NON sono nel video (t_verifica = t_compiti = 3302.53 s = inizio sigla finale); 8 mappe sono nostre mentre il prof ne ha 3; piè di pagina con «Prof. Giorgio Mazzotti». Dimmi se vuoi che le rifaccia o se consegno com'è."
   }
  ],
  "domande_sara": [],
@@ -44,5 +48,5 @@
    "testo": "06/12: presa da claude/vigilant-tesla-5dj6it per decisione della master; correzioni A/B/C del 06/12 14:57 sul commit 8b8a158"
   }
  ],
- "aggiornato": "2026-12-06 13:58:38"
+ "aggiornato": "2026-12-06 14:06:44"
 }
