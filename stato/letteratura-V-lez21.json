@@ -119,7 +119,11 @@
   {
    "quando": "26/11 08:43",
    "testo": "STATO lez21 (chat revisione): REVISIONATA, correzioni 22/11 fatte. Ramo revisione-letteratura-V-lez21 (ultimo commit 4b6b8c9): 55:20,6, 99617 fotogrammi, controllo_severo OK (OCR sostitutivo: serve riconferma col tesseract della master), picco -1,8 dBFS, quiz +0,000 s, sync prof 0,015 s, controllo indipendente senza difetti bloccanti. Aperti: sottotitoli attacco 72% (sotto 80%) e un cue lungo 9,5 s a 15:43; voci non ascoltate da umano. Niente in sospeso da parte mia."
+  },
+  {
+   "quando": "06/12 00:11",
+   "testo": "lez21 riconsegna 06/12 ore 01:15 (ora italiana): file Letteratura_Lez21_Parte1_1080p.mp4 (pezzi .parte_00-02, sha256 5e3cc3df...). Corretto solo il suono doppio a 52:54 (ora un solo suono a 52:56); t_verifica 3308,753 nella scheda. Controllo rapido: unico errore residuo = nome docente nel piè di pagina delle slide col prof (non richiesto, elencato in Visti ma non toccati)."
   }
  ],
- "aggiornato": "2026-11-26 08:43:08"
+ "aggiornato": "2026-12-06 00:11:26"
 }
