@@ -1,3 +1,12 @@
+[06/12 12:49] MESSAGGIO DELLA MASTER · 06/12 · STORIA V LEZ13 · Parte 3. Le Parti 1 e 2 (_v2) sono APPROVATE e caricate: non toccarle più.
+La Parte 3 (Storia_Lez13_Parte3_1080p.mp4, la versione attuale sul ramo) è sul modello vecchio e ha difetti BLOCCANTI (CLAUDE.md §12). Correggi questi punti, senza rifare il montaggio intero:
+1) In fondo mancano VERIFICA DI SBARRAMENTO e COMPITI: finisce con «Grazie per l'attenzione». Aggiungi, come nelle Parti finali delle altre lezioni (§3.4): scheda Verifica finale (test Excel del prof per la lezione 13), sigla finale con l'avviso dei diritti, intro «Compiti» con jingle, compiti del prof letti dalla voce Kore. Il testo della voce COMPITI mettilo in testi_voci.json sul ramo voci-storia-V-lez13 e chiedimelo con stato.py --serve_master: la genero io. Intanto voce provvisoria. compiti.json, t_verifica e t_compiti nella scheda_pubblicazione_Parte3.
+2) Piè di pagina con «Prof. Giorgio Mazzotti»: solo «STORIA V» e «Pagina N» (§11).
+3) Anni e numeri scritti in lettere SULLO SCHERMO (es. «Il millenovecentoquarantatré è l'inizio…», «Dopo l'otto settembre millenovecentoquarantatré»): sullo schermo vanno in cifre (1943, 8 settembre 1943); in lettere solo nel testo per la voce (§7).
+4) Mappe a 19:41 [MAPPA5] e 51:17 [MAPPA6] piccolissime: ridisegnate grandi, scritte ad almeno 34 px (§6).
+5) Nella Parte 3 non si vede mai il docente nel foglio: controlla che i pezzi del docente ci siano e abbiano il riquadro 4:3 con la fascia gialla. Se la Parte 3 non contiene parti del docente, scrivimelo subito.
+Consegna come Storia_Lez13_Parte3_1080p_v2.mp4 senza cancellare niente. controllo_rapido.py con ESITO OK, foglio, rapporto. Poi fermati.
+
 [06/12 11:26] MESSAGGIO DELLA MASTER · 06/12 · STORIA V LEZ13 · Parti 1 e 2 (controllo definitivo di Sara, Banco Videolezioni). Ignora i messaggi vecchi.
 REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Consegna i file nuovi con nome _v2 senza cancellare i vecchi. Poi controllo_rapido.py su ogni Parte, guarda il foglio, consegna sul ramo revisione-storia-V-lez13 con i NOMI ESATTI, data e ora italiana. Altri difetti: NON correggerli, elencali sotto «Visti ma non toccati». La Parte 3 non è stata controllata dal Banco: non toccarla.
 Parte 1 (Storia_Lez13_Parte1_1080p.mp4, commit 8639369):
