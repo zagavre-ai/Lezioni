@@ -4,16 +4,16 @@
   "1": {
    "stato": "REVISIONATA",
    "voci": "kore",
-   "video": "Storia_Lez06_Parte1_1080p_v2.mp4",
-   "durata_s": 3116.6,
-   "durata": "51:56.6",
-   "fotogrammi": 93497,
-   "fotogrammi_attesi": 93497,
+   "video": "Storia_Lez06_Parte1_1080p_v3.mp4",
+   "durata_s": 3120.8,
+   "durata": "52:00.8",
+   "fotogrammi": 93625,
+   "fotogrammi_attesi": 93625,
    "peso_MB": 265.5,
    "scheda": {
     "materia": "Storia",
     "titolo": "Storia V · Lezione 6 · Il primo dopoguerra (1919-1925)",
-    "durata_s": 3116.57,
+    "durata_s": 3120.83,
     "argomenti": [
      {
       "n": 1,
@@ -572,7 +572,11 @@
   {
    "quando": "06/12 16:43",
    "testo": "nome video _v2"
+  },
+  {
+   "quando": "06/12 18:01",
+   "testo": "_v3 consegnata (commit ed78137)"
   }
  ],
- "aggiornato": "2026-12-06 18:01:50"
+ "aggiornato": "2026-12-06 18:01:52"
 }
