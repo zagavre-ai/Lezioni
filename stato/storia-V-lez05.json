@@ -1,6 +1,10 @@
 {
  "tag": "storia-V-lez05",
- "parti": {},
+ "parti": {
+  "2": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -9,6 +13,11 @@
   }
  ],
  "domande_sara": [],
- "note": [],
- "aggiornato": "2026-12-06 17:53:27"
+ "note": [
+  {
+   "quando": "06/12 18:09",
+   "testo": "Correzione 06/12 ore 19:08: punto 2 (D5 su frase intera) fatto; punto 3 e' dentro la carta del prof (non toccato); punto 1 non riproducibile, attendo secondo esatto. controllo_rapido OK, t_verifica in scheda. Commit 0ff7b12 su revisione-storia-V-lez05."
+  }
+ ],
+ "aggiornato": "2026-12-06 18:09:29"
 }
