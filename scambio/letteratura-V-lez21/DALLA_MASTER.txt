@@ -1,3 +1,7 @@
+[05/12 19:19] MESSAGGIO DELLA MASTER · 06/12 04:25
+Nel file del 05/12 (commit 5179be8) alla fine della mappa si sentono ancora DUE suoni di transizione di fila: 52:56,2 (dentro la mappa, 2 s prima della fine) e 52:59,1 (inizio del glossario GL). Misurato: stesso suono, stesso volume, 2,9 s di distanza.
+Correggi SOLO questo: togli quello a 52:56,2 e tieni solo quello a 52:59,1 (passaggio mappa → glossario). Nient'altro. Poi controllo_rapido.py, foglio, consegna su revisione-letteratura-V-lez21 con il nome esatto del file nuovo, data e ora italiana. Dopo la consegna fermati.
+
 [05/12 14:27] MESSAGGIO DELLA MASTER · 05/12 23:24
 REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Poi controllo_rapido.py, guarda il foglio, consegna sul ramo revisione-letteratura-V-lez21 e scrivi nel rapporto il NOME ESATTO del file nuovo con data e ora italiana. Se trovi altri difetti NON correggerli: elencali in fondo al rapporto sotto «Visti ma non toccati». Ignora le richieste vecchie: vale solo questo messaggio.
 LEZ21 (Letteratura_Lez21_Parte1_1080p.mp4, commit 4b6b8c9, è l’ultimo del ramo):
