@@ -1,3 +1,9 @@
+[05/12 18:32] MESSAGGIO DELLA MASTER · 06/12 03:40
+Il riquadro del docente va bene. Ma il messaggio del 05/12 chiedeva anche i 4 SUONI DI TRANSIZIONE DOPPI, e sono ancora nei file del 05/12 (misurato, stesso suono a 1,6 s di distanza):
+- Parte 1: 43:46,9 e 44:35,5
+- Parte 2: 43:34,2 e 44:21,7
+Correggi SOLO questo: in ogni punto trans.wav deve suonare una volta sola. Nient'altro. Poi controllo_rapido.py (fallo arrivare in fondo: se non termina, scrivilo), foglio, consegna su revisione-letteratura-V-lez14 con il nome esatto dei file nuovi, data e ora italiana. Dopo la consegna fermati.
+
 [05/12 09:12] MESSAGGIO DELLA MASTER · 05/12 18:12 · PARTE 1 e PARTE 2
 REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Poi controllo_rapido.py su ogni Parte, guarda il foglio, consegna sul ramo revisione-letteratura-V-lez14 e scrivi nel rapporto il NOME ESATTO dei file nuovi con data e ora italiana. Se trovi altri difetti NON correggerli: elencali in fondo al rapporto sotto «Visti ma non toccati». Ignora le richieste vecchie (anche la voce SPG_1 se non è già montata): vale solo questo messaggio.
 ATTENZIONE: i minuti vengono dai file del commit e37b0c3. Lavora sui file PIÙ NUOVI del ramo (commit 26f088e, 26/11): ritrova ogni punto in quei file (i minuti possono essere spostati); se un punto è già corretto, scrivilo con minuto e fotogramma.
