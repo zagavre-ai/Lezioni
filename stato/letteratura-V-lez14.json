@@ -9,7 +9,7 @@
    "durata": "45:45.4",
    "fotogrammi": 82362,
    "fotogrammi_attesi": 82362,
-   "peso_MB": 305.9,
+   "peso_MB": 305.8,
    "vtt": "Letteratura_Lez14_Parte1.vtt"
   },
   "2": {
@@ -139,7 +139,11 @@
   {
    "quando": "06/12 10:37",
    "testo": "06/12 10:50 UTC: ripresa su messaggio master 06/12 03:40: 4 suoni di transizione doppi (GL1 e RF1 in P1 e P2). Causa: il pezzo vecchio parte gia' con trans.wav e io ne avevo aggiunto un altro nel gap (1,6 s prima). Tolgo il mio nei 4 punti (e il secondo suono vecchio nel GL1 di P1). Riassemblo solo l'audio, poi controllo_rapido fino in fondo e consegna."
+  },
+  {
+   "quando": "06/12 10:56",
+   "testo": "06/12 11:55 italiane: 4 suoni di transizione doppi corretti (Glossario e Riepilogo, P1 e P2): ora un solo trans.wav. File: Letteratura_Lez14_Parte1_1080p.mp4 (sha256 3c395b01...) e Parte2 (sha256 d6daf878...), commit dc01350 su revisione-letteratura-V-lez14. controllo_rapido eseguito su entrambe le Parti con foglio e json sul ramo (ESITO DA CORREGGERE per punti non richiesti, elencati in 'Visti ma non toccati'). t_verifica P2 = 2724,3 s. Fermo."
   }
  ],
- "aggiornato": "2026-12-06 10:37:16"
+ "aggiornato": "2026-12-06 10:56:48"
 }
