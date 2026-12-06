@@ -23,7 +23,7 @@ html,body{margin:0;width:1920px;height:1080px;background:#fff;overflow:hidden}
 #leg span{display:flex;align-items:center;gap:6px}
 #leg i{display:inline-block;width:22px;height:16px;border-radius:4px;border:3px solid}
 .hl{box-shadow:0 0 0 9px #FFE600,0 10px 24px rgba(11,21,48,.18)}
-.lb{position:absolute;font:600 34px Fig;color:#0B1530;white-space:nowrap}
+.lb{position:absolute;font:600 36px Fig;color:#0B1530;white-space:nowrap}
 svg{position:absolute;left:0;top:0}
 """
 LEG='<div id="leg"><span><i style="background:#FFDCC6;border-color:#C2410C"></i>concetto centrale</span><span><i style="background:#DCEEFB;border-color:#1D4ED8"></i>date e sequenze</span><span><i style="background:#FFF3BF;border-color:#A16207"></i>parole chiave</span><span><i style="background:#DDF3E4;border-color:#15803D"></i>esempi e opere</span><span><i style="background:#EBE3F7;border-color:#6D28D9"></i>conseguenze</span></div>'
@@ -62,7 +62,7 @@ MAPS['M4']=dict(voce='MP4',q="Su che cosa si basa il totalitarismo di Stalin?",n
  order=[('C',None,"il totalitarismo di Stalin"),('V','AV',"un uso spietato della violenza"),('K','AK',"l'organizzazione del consenso"),('V1','A1',"i rivali politici"),('V3','A3',"le purghe"),
   ('V2','A2',"i cittadini comuni"),('V4','A4',"deportati nei Gulag"),('K1','B1',"delle attività associative"),('K2','B2',"della scuola e della gioventù"),('K3','B3',"della cultura e delle arti")])
 def html_map(M):
-    h=f'<div id=k>MAPPA</div>{LEG}<div id=line></div><div id=q>{M["q"]}</div><div id=f>STORIA V</div>'
+    h=f'<div id=w style="position:absolute;left:0;top:0;width:1920px;height:1080px;transform:scale(.95);transform-origin:50% 50%"><div id=k>MAPPA</div>{LEG}<div id=line></div><div id=q>{M["q"]}</div><div id=f>STORIA V</div>'
     h+='<svg width="1920" height="1080"><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="34" markerHeight="34" refX="17" refY="17" orient="auto"><path d="M0,3 L30,17 L0,31 z" fill="#0B1530"/></marker></defs>'
     for a,((x1,y1),(x2,y2),lab,ex) in M['arrows'].items():
         h+=f'<g id="{a}" opacity=0><line x1="{x1}" y1="{y1}" x2="{x2-0}" y2="{y2}" stroke="#0B1530" stroke-width="7" {'' if ex else 'marker-end="url(#ah)"'}/>'
@@ -70,11 +70,11 @@ def html_map(M):
         h+='</g>'
     h+='</svg>'
     for a,((x1,y1),(x2,y2),lab,ex) in M['arrows'].items():
-        if lab: h+=f'<div class=lb id="L{a}" style="left:{x1+22}px;top:{(y1+y2)//2-22}px;opacity:0">{lab}</div>'
+        if lab: h+=f'<div class=lb id="L{a}" style="left:{x1+22}px;top:{(y1+24) if a=='B1' else (y1+y2)//2-22}px;opacity:0">{lab}</div>'
     for b,(x,y,w,hh,c,t) in M['boxes'].items():
         h+=f'<div class="b {c}" id="{b}" style="left:{x}px;top:{y}px;width:{w}px;height:{hh}px;opacity:0">{t}</div>'
     if M.get('note'): h+=f'<div id=note>{M["note"]}</div>'
-    return h
+    return h+'</div>'
 def times(M,lead=0.3):
     """tempi di comparsa delle caselle dalla voce (ASR se c'è, altrimenti proporzionale al testo)"""
     n=M['voce'];txt=TXT[n].lower();p=vpath(n);d=dur(p)

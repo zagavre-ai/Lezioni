@@ -62,7 +62,7 @@ for n,t,l in D:
 say('nessuno [misurato]' if not fz else f'DA GUARDARE {fz}')
 # tabella fine di ogni pezzo
 W_=words_prof();say("\n## Fine di ogni pezzo del docente\n| pezzo | minuto video (fine) | ultime parole (orig.) | frase finita |\n|---|---|---|---|")
-BND={'D0':(0,57.6),'D1':(57.6,357.35),'D2':(357.35,471.7),'D3':(471.7,874.25),'D4':(874.25,1022.85),'D5':(1022.85,1145.55),'D6a':(1145.55,1322.3),'D6b':(1322.3,1413.8),'D6c':(1413.8,1506.13)}
+BND={'D0':(0,57.6),'D1':(57.6,357.35),'D2':(357.35,471.7),'D3':(471.7,871.70),'D4':(874.25,1022.85),'D5':(1022.85,1145.55),'D6a':(1145.55,1322.3),'D6b':(1322.3,1413.8),'D6c':(1413.8,1506.13)}
 for n,t,l in D:
     a,b=BND[n];ws=[(tt,w) for tt,w in W_ if w and tt<b][-8:];tail=' '.join(w for _,w in ws)
     last=[w for tt,w in ws][-1] if ws else ''

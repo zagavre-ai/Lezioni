@@ -84,7 +84,7 @@ def assemble(L,out_v,out_a,tl_out,trans_gain=0.0):
         if i<len(names)-1:
             f=int(D[i]*SR);a[-f:]*=np.linspace(1,0,f,dtype=np.float32)[:,None]
         M.add(starts[i],a,0,0.0)
-        if i>0: M.add(starts[i],tr,trans_gain,0.0)
+        if i>0: M.add(starts[i]+(0.3 if names[i] in ('AN_T3','AN_T5') else 0.0),tr,trans_gain,0.0)
     M.a=M.a[:int(total*SR)]
     M.save(out_a)
     tl=[[n,round(starts[i],3),round(dur[i],3)] for i,(n,_) in enumerate(L)]
