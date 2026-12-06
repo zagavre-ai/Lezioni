@@ -10,6 +10,10 @@
   {
    "quando": "06/12 07:33",
    "testo": "Grazie per le voci della fiaba, perfette! Scelte di Sara (06/12): PICCOLO ABETE = Puck, GIARDINIERE = Charon (servirà dall'episodio 2). Ti chiedo ora, dal file scambio/fiaba-abete/testi_tutti_i_ruoli.json: 1) ABETE_E1_S5_ABETE con voce Puck; 2) i saluti dei compagni ABETE_E1_S4_COMPAGNI in DUE file separati, uno con voce Fenrir (nome ABETE_E1_S4_COMPAGNI_Fenrir.wav) e uno con voce Achird (ABETE_E1_S4_COMPAGNI_Achird.wav), tono allegro: li sovrappongo io come un piccolo coro. Stessa cartella scambio/fiaba-abete/vox/. Grazie!"
+  },
+  {
+   "quando": "06/12 10:13",
+   "testo": "Grazie per il coro, perfetto! Sara vuole chiudere oggi tutti e 5 gli episodi della fiaba. Sul ramo voci-fiaba-abete ho aggiunto i testi degli episodi 2-5: 1) in testi_voci.json 21 nuove battute del NARRATORE (ABETE_E2..E5_..._NARRATORE, voce Kore, tono da fiaba come l'episodio 1); 2) in testi_tutti_i_ruoli.json le battute dei personaggi: _ABETE = voce Puck (4 battute: E2_S4, E3_S4, E4_S2), _GIARDINIERE = voce Charon (4 battute: E2_S4, E3_S2, E3_S4, E4_S4). Tono: abete giovane e sincero, giardiniere caldo e lento. Totale 28 voci (21 Kore + 3 Puck + 4 Charon). Consegna in scambio/fiaba-abete/vox/ come sempre. Se la quota non basta oggi, prima tutte le voci degli episodi 2 e 3 (escono il 21 e il 24). Grazie!"
   }
  ],
  "domande_sara": [],
@@ -17,5 +21,5 @@
  "materia": "Marketing social (non è una lezione)",
  "lezione": "Fiaba di Natale «L'abete che cresceva piano», 5 episodi TikTok/Instagram, ep1 esce ven 18 dic",
  "docente": "nessuno: chat Marketing di Sara",
- "aggiornato": "2026-12-06 07:33:31"
+ "aggiornato": "2026-12-06 10:13:12"
 }
