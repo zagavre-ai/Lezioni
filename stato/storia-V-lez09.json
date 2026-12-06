@@ -1,6 +1,10 @@
 {
  "tag": "storia-V-lez09",
- "parti": {},
+ "parti": {
+  "2": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -9,6 +13,11 @@
   }
  ],
  "domande_sara": [],
- "note": [],
- "aggiornato": "2026-12-06 16:45:25"
+ "note": [
+  {
+   "quando": "06/12 21:10",
+   "testo": "06/12 22:08 correzioni consegnate come _v2 su revisione-storia-V-lez09 (Parte1 e Parte2), vedi RAPPORTO_REVISIONE_v2.md; controllo_rapido: DA CORREGGERE solo per pause mute preesistenti e picco misurato prima del ritocco"
+  }
+ ],
+ "aggiornato": "2026-12-06 21:10:36"
 }
