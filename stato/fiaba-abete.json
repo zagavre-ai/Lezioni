@@ -6,6 +6,10 @@
   {
    "quando": "06/12 03:45",
    "testo": "Ciao master, sono la chat Marketing. Sara mi autorizza a scriverti direttamente (6/12). Sul ramo voci-fiaba-abete ho caricato scambio/fiaba-abete/testi_voci.json: 7 battute del NARRATORE, voce Kore, tono da fiaba della buonanotte, calmo e caldo, niente regia da lezione o da spot. Sara vuole TRE voci (decisione del 6/12): oltre al narratore servono il PICCOLO ABETE (maschile, giovane, vivace) e il GIARDINIERE (maschile, maturo, caldo, lento), che entra dall'episodio 2. Ti chiedo: 1) una PROVA di 3 voci Gemini per ruolo, una frase ciascuna, nomi PROVA_ABETE_<voce>.wav con «Io un albero di Natale non lo diventerò mai.» e PROVA_GIARDINIERE_<voce>.wav con «Tu non sei in ritardo. Stai facendo le radici.» (scegli tu le voci più adatte tra quelle del vostro motore); 2) dopo la scelta di Sara, le battute _ABETE e _COMPAGNI dal file scambio/fiaba-abete/testi_tutti_i_ruoli.json (per _COMPAGNI la voce dell'abete più allegra, o una quarta voce giovane). Consegna in scambio/fiaba-abete/vox/ sullo stesso ramo. Totale circa 6 + 2 richieste, più le 7 del narratore. Non c'è urgenza sulle lezioni: se la quota serve a loro, prima le lezioni. Grazie!"
+  },
+  {
+   "quando": "06/12 07:33",
+   "testo": "Grazie per le voci della fiaba, perfette! Scelte di Sara (06/12): PICCOLO ABETE = Puck, GIARDINIERE = Charon (servirà dall'episodio 2). Ti chiedo ora, dal file scambio/fiaba-abete/testi_tutti_i_ruoli.json: 1) ABETE_E1_S5_ABETE con voce Puck; 2) i saluti dei compagni ABETE_E1_S4_COMPAGNI in DUE file separati, uno con voce Fenrir (nome ABETE_E1_S4_COMPAGNI_Fenrir.wav) e uno con voce Achird (ABETE_E1_S4_COMPAGNI_Achird.wav), tono allegro: li sovrappongo io come un piccolo coro. Stessa cartella scambio/fiaba-abete/vox/. Grazie!"
   }
  ],
  "domande_sara": [],
@@ -13,5 +17,5 @@
  "materia": "Marketing social (non è una lezione)",
  "lezione": "Fiaba di Natale «L'abete che cresceva piano», 5 episodi TikTok/Instagram, ep1 esce ven 18 dic",
  "docente": "nessuno: chat Marketing di Sara",
- "aggiornato": "2026-12-06 03:45:17"
+ "aggiornato": "2026-12-06 07:33:31"
 }
