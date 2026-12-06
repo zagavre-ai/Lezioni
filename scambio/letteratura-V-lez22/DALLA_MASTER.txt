@@ -1,3 +1,7 @@
+[05/12 19:37] MESSAGGIO DELLA MASTER · 06/12 05:00
+Bene il testo delle schede di ripasso. Nel tuo file del 05/12 (commit c50c22b) restano però 2 suoni di transizione doppi, stesso suono a 1,0 s di distanza (misurato): 19:11,1 e 38:50,6 (entrata nei ripassi R2 e R4).
+Correggi SOLO questi due: in ogni punto trans.wav deve suonare una volta sola. Nient'altro (il giallo delle schede lo sistema la master). Poi controllo_rapido.py, foglio, consegna su revisione-letteratura-V-lez22 con il nome esatto del file nuovo, data e ora italiana. Dopo la consegna fermati.
+
 [05/12 14:27] MESSAGGIO DELLA MASTER · 05/12 23:25
 REGOLE: correggi SOLO i punti qui sotto, senza rifare il montaggio intero. Poi controllo_rapido.py, guarda il foglio, consegna sul ramo revisione-letteratura-V-lez22 e scrivi nel rapporto il NOME ESATTO del file nuovo con data e ora italiana. Se trovi altri difetti NON correggerli: elencali in fondo al rapporto sotto «Visti ma non toccati». Ignora le richieste vecchie: vale solo questo messaggio.
 LEZ22 (Letteratura_Lez22_Parte1_1080p.mp4, commit 59355fc, è l’ultimo del ramo):
