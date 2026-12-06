@@ -9,7 +9,12 @@
   }
  },
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "06/12 16:57",
+   "testo": "Correzione 06/12 17:54 consegnata su revisione-storia-V-lez08 (0a5eb94): Parti 1 e 2, file Storia_Lez8_Parte1_1080p.mp4 e Parte2 (stessi nomi, pezzi .parte_NN nuovi, sha256 nel rapporto). Fatti tutti i punti; didascalie P1 (16:56, 23:04) NON toccate perche dentro foto del docente. Il controllo_rapido dice ancora DA CORREGGERE per difetti vecchi non toccati (pause mute, copertina 3,2 min, altre transizioni): elencati nel rapporto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -25,5 +30,5 @@
    "testo": "correzione 06/12 17:54 consegnata su revisione-storia-V-lez08 commit 0a5eb94"
   }
  ],
- "aggiornato": "2026-12-06 16:57:56"
+ "aggiornato": "2026-12-06 16:57:58"
 }
