@@ -55,7 +55,7 @@ def pagine_prof(k, pag0):
 def crea(parte, topics, finali):
     base = {}; p = 3
     for k in range(1, 7): base[k] = p; p += len({w['id'] for *_, w, a in slide.segmenti(k)}) + 2
-    c = canvas.Canvas(f'{R}/Storia_Lez12_Parte{parte}_dispensa.pdf', pagesize=landscape(A4))
+    c = canvas.Canvas(f'{R}/Storia_Lez12_Parte{parte}_dispensa_v2.pdf', pagesize=landscape(A4))
     c.setTitle(f"Storia · {C.TITOLO}"); c.setAuthor('Centro Studi Telesio')
     pagina_pdf(c, cover(), ['STORIA · VIDEOLEZIONE', C.TITOLO_MAIUSC])
     for k in topics:
@@ -68,7 +68,7 @@ def crea(parte, topics, finali):
     c.save()
 
 def mappe():
-    c = canvas.Canvas(f'{R}/Storia_Lez12_mappe.pdf', pagesize=landscape(A4)); c.setTitle('Storia · Mappe')
+    c = canvas.Canvas(f'{R}/Storia_Lez12_mappe_v2.pdf', pagesize=landscape(A4)); c.setTitle('Storia · Mappe')
     pagina_pdf(c, cover(True), ['MAPPE', 'STORIA · VIDEOLEZIONE', C.TITOLO_MAIUSC])
     for k in (2, 4, 6):
         m = I.MAPPE[k]; testi = [m['titolo']] + [' / '.join(n[1]) for n in m['nodi']] + [x[2] for x in m['archi'] if x[2]] + ([m['nota']] if m['nota'] else [])
