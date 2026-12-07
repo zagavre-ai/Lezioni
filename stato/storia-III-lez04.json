@@ -2,7 +2,12 @@
  "tag": "storia-III-lez04",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "07/12 23:24",
+   "testo": "voci pronte da generare: ramo voci-storia-III-lez04, scambio/storia-III-lez04/testi_voci.json (73 voci Kore, nessun nome del docente). Nomi stranieri da pronunciare bene: León, Castiglia, Manzikert, Al-Andalus, Las Navas de Tolosa, Almohad, Barbastro, taifas, dhimmi. Quiz proposto (5 domande per argomento, 6 argomenti) in quiz_proposto.json: da approvare. Lezione: una sola Parte (~55 min)."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "presa"
   }
  ],
- "aggiornato": "2026-12-07 23:08:24"
+ "aggiornato": "2026-12-07 23:24:40"
 }
