@@ -2,7 +2,12 @@
  "tag": "storia-III-lez03",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "07/12 22:46",
+   "testo": "voci pronte da generare: scambio/storia-III-lez03/testi_voci.json sul ramo voci-storia-III-lez03 (29 voci, nomi nuovi: INTRO, AN1-7, PIL1-7, MAP1-3, MAPFIN, GLOSS, RIPFIN, VER, SPG0-6). Formato: lista di oggetti nome/testo/lingua (il vecchio file era un dizionario: le voci vecchie in vox/ restano, riuso solo FIN1). Dopo i tempi reali delle voci rifaccio il montaggio. Nota: la release non contiene i compiti del docente: me li passa?"
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "presa, rifacimento completo"
   }
  ],
- "aggiornato": "2026-12-07 22:30:58"
+ "aggiornato": "2026-12-07 22:46:22"
 }
