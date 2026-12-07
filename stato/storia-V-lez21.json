@@ -1,135 +1,14 @@
 {
  "tag": "storia-V-lez21",
- "parti": {
-  "1": {
-   "stato": "REVISIONATA",
-   "voci": "kore",
-   "quiz_ok": "si",
-   "fermi_ok": "si",
-   "sub_ok": "si",
-   "video": "Storia_Lez21_Parte1_1080p.mp4",
-   "durata_s": 2582.8,
-   "durata": "43:02.8",
-   "fotogrammi": 77485,
-   "fotogrammi_attesi": 77485,
-   "peso_MB": 238.8,
-   "vtt": "Storia_Lez21_Parte1.vtt"
-  },
-  "2": {
-   "stato": "REVISIONATA",
-   "voci": "kore",
-   "quiz_ok": "si",
-   "fermi_ok": "si",
-   "sub_ok": "si",
-   "video": "Storia_Lez21_Parte2_1080p.mp4",
-   "durata_s": 3130.0,
-   "durata": "52:10.0",
-   "fotogrammi": 93901,
-   "fotogrammi_attesi": 93901,
-   "peso_MB": 333.1,
-   "vtt": "Storia_Lez21_Parte2.vtt"
-  }
- },
- "manca": "voci Kore nuove (COMPITI, mappe MA*/MB*, BEN1_R4, BEN2_R4, SP_*, MF_0, FZ1_R3 e le _R2)",
- "serve_master": [
-  {
-   "quando": "22/11 18:39",
-   "testo": "Voci Kore lez 21 su voci-storia-V-lez21 (testi_voci.json): 41 testi NUOVI, ordine di priorita: MA1_0..MA7_4 e MB1_0..MB4_4 (mappe del prof, un riquadro per voce), BEN1_R2 e BEN2_R2 (intro SENZA nome del prof, rifanno BEN1/BEN2), SP_0..SP_4 (spiegone Parte 2), MF_0 (mappa finale). Le voci vecchie restano. Dubbio: AN*, COMPI, FIN1, GL1, MAP*, R1-6, RF1 sono wav senza testo nel json: se contengono il nome del prof vanno rifatte, le trascrivo io appena posso. Ho montato con voci provvisorie."
-  },
-  {
-   "quando": "22/11 18:47",
-   "testo": "Voci lez 21: altri 14 testi su voci-storia-V-lez21: AP3_0_R2, AP3_1_R2, AP3_3_R2, AP5_1_R2 (le vecchie dicono 'il prof': rifatte), SC3_1_R2..SC3_4_R2 (le vecchie SC3 iniziano con 'Quarto'), SP_4B (spiegone: Parte 1 = argomenti 1-4), RP_1..RP_7 (ripasso finale). Struttura: Parte 1 = argomenti 1-4, Parte 2 = argomenti 5-7 + fine."
-  },
-  {
-   "quando": "22/11 19:19",
-   "testo": "Controllo voci gia' arrivate (ASR): vanno rifatte LG1 (manca il 2001), SC7_2 (nel wav c'e' anche 'Terzo,' in coda), PI1 (pronuncia di 'Gli USA' dubbia). Nuovi testi *_R2 gia' su voci-storia-V-lez21. Elenco completo delle voci nuove da generare: BEN1_R2, BEN2_R2, MA1_0..MA1_2, MA2_0..MA2_6, MA3_0..MA3_4, MA4_0..MA4_3, MB1_1..MB1_3, MB4_0..MB4_4, SP_0..SP_4B, MF_0, CP_1..CP_4, FZ1_R2, AP3_0_R2, AP3_1_R2, AP3_3_R2, AP5_1_R2, SC3_1_R2..SC3_4_R2, LG1_R2, SC7_2_R2, PI1_R2. NON servono: MA7_*, MB1_0, RP_*."
-  },
-  {
-   "quando": "22/11 19:20",
-   "testo": "Correzione voci lez 21: la Parte 1 ha 4 argomenti (USA, Medio Oriente, Obama/Trump, mondo multipolare). Usate BEN1_R3 e BEN2_R3 (NON BEN1_R2/BEN2_R2); SP_0 e SP_4 hanno il testo aggiornato (non ancora generati). Le voci con nome del prof (BEN1, BEN2, BENV1) non vanno usate."
-  },
-  {
-   "quando": "22/11 19:48",
-   "testo": "Cambio struttura lez 21 per le durate: Parte 1 = argomenti 1-3 (circa 41 min), Parte 2 = argomenti 4-7 + fine (circa 54 min). Voci da usare: BEN1_R4, BEN2_R4, FZ1_R3 (NON BEN1_R2/R3, BEN2_R2/R3, FZ1_R2); SP_0 e SP_4 aggiornati; SP_4B non serve piu'."
-  },
-  {
-   "quando": "23/11 02:31",
-   "testo": "Aggiunto COMPITI su voci-storia-V-lez21 (una voce: i 4 compiti del prof in fila + frase finale; CP_1..CP_4 non servono piu'). Voci gia' richieste in totale: vedi testi_voci.json; PI1_R2 ora spiega USA. Rifaccio il montaggio con le voci provvisorie e mi fermo fino alle 9:00."
-  },
-  {
-   "quando": "23/11 08:07",
-   "testo": "08:07 UTC: lez 21 pronta con voci provvisorie, aspetto solo le voci Kore (lista in testi_voci.json su voci-storia-V-lez21). Dopo l'arrivo servono circa 75 minuti (schede con voce, codifica, sottotitoli, controllo rapido): per consegnare entro le 11:00 italiane (10:00 UTC) le voci devono arrivare entro le 8:30 UTC (9:30 italiane). Priorita': BEN1_R4, BEN2_R4, COMPITI, SP_0-SP_3, MA*/MB* (mappe), FZ1_R3, MF_0, poi le _R2. Se qualche voce non arriva monto con quella vecchia o provvisoria e lo scrivo nel rapporto."
-  },
-  {
-   "quando": "23/11 09:11",
-   "testo": "09:11 UTC (10:11 italiane): lez 21 PRONTA salvo le voci Kore, che non sono ancora su voci-storia-V-lez21 (95 wav, tutti vecchi). Non consegno con le voci provvisorie robotiche. Appena arrivano lancio rebuild_voci.sh (circa 75 minuti: schede con voce, codifica, sottotitoli, controllo rapido) e consegno su revisione-storia-V-lez21. Scrivi sul ramo voci-storia-V-lez21 quando le voci sono pronte: mi risvegliera' il vostro messaggio."
-  },
-  {
-   "quando": "23/11 10:45",
-   "testo": "Voci lez 21 controllate con trascrizione: DA RIFARE MA3_4 (dice «lo Stato italiano» e poi LEGGE le istruzioni di stile: «cristallina, timbro luminoso...»), MA2_6 (pronuncia russa, «Судафрика»), MA2_1 (Brasile: pronuncia dubbia), MB4_0 (la trascrizione sente solo «Italia» dopo «Riparti dai paesi in difficoltà maggiore»: controllare), MA4_2 (Portogallo → «Portallo»?). Mancano ancora: COMPITI, BEN1_R4, BEN2_R4, FZ1_R3, LG1_R2, SC7_2_R2, PI1_R2. Monto ora con quelle che ci sono; per le difettose uso la provvisoria e lo scrivo nel rapporto."
-  },
-  {
-   "quando": "23/11 13:04",
-   "testo": "lez 21 CONSEGNATA su revisione-storia-V-lez21 (P1 43:01 OK, P2 52:19, foglio+json controllo rapido per ogni Parte, rapporto con sezione 7 bis). Per sostituire le voci mancanti/difettose (COMPITI, BEN1_R4, BEN2_R4, FZ1_R3, LG1_R2, SC7_2_R2, PI1_R2, MA3_4, MA2_6) basta farmi ripartire da Sara quando sono su voci-storia-V-lez21: rifaccio solo le schede con voce e ricodifico."
-  },
-  {
-   "quando": "24/11 15:45",
-   "testo": "lez 21 RICONSEGNATA su revisione-storia-V-lez21 (P1 43:03, P2 52:10, controllo rapido OK su entrambe, foglio+json, rapporto 7 bis). Restano 2 voci di mappa PROVVISORIE brevi: MA3_4 (testi *_R2 gia' su voci-storia-V-lez21) e MA2_6; da ascoltare MA2_1, MA4_2, MB4_0. Se la master le rigenera, scrivete e ripartiro' solo per queste schede."
-  }
- ],
+ "parti": {},
+ "manca": "",
+ "serve_master": [],
  "domande_sara": [],
  "note": [
   {
-   "quando": "22/11 18:36",
-   "testo": "correzioni 22/11: presa da claude/blissful-bell-9eelfr"
-  },
-  {
-   "quando": "22/11 18:47",
-   "testo": "trascrizione prof fatta, struttura argomenti definita, in costruzione slide/mappe con voci provvisorie"
-  },
-  {
-   "quando": "22/11 18:50",
-   "testo": "stato 30 min: scaricati materiali, trascritto il prof, scaletta: Parte 1 = arg 1-4, Parte 2 = arg 5-7+fine. In corso: riquadro 4:3, slide, mappe del prof, schede animate. Voci provvisorie (espeak) fino alle voci Kore."
-  },
-  {
-   "quando": "22/11 19:15",
-   "testo": "stato: pipeline pronta (slide a finestra, mappe del prof con domanda-titolo, schede animate). Parti in rendering con voci provvisorie. Seguo risposta master: niente mappe inventate (arg 1,5,7 chiudono con la pillola)."
-  },
-  {
-   "quando": "22/11 21:23",
-   "testo": "21:30 UTC: Parti montate con voci provvisorie (P1 43 min 237 MB, P2 50 min 332 MB, -16 LUFS). In corso: sottotitoli e controllo severo. Alle voci Kore (08:00 UTC) rifaccio le schede con voce e ricodifico."
-  },
-  {
-   "quando": "23/11 01:05",
-   "testo": "01:05 UTC: risolti difetti del controllo severo (slide a finestra ora cambiano ogni <3 min, ticchettio nei quiz, code silenziose accorciate). Rifaccio le due Parti con voci provvisorie; alle voci Kore (08:00 UTC) ricodifico. Nota durate: Parte 1 circa 43 min, Parte 2 circa 50 min."
-  },
-  {
-   "quando": "23/11 04:10",
-   "testo": "04:20 UTC: lavoro senza voci FINITO. Parti con voci provvisorie: P1 42:43 (237 MB), P2 52:00 (333 MB), -16 LUFS, controllo severo e controllo rapido OK tranne durata P1 (<45 min, materiale solo del prof) e una pausa muta nella mappa finale (corretta). Dispense e PDF mappe pronti. Mi fermo fino alle voci Kore (9:00 italiane): poi sostituisco le voci, ricodifico e consegno entro le 11:00."
-  },
-  {
-   "quando": "23/11 09:11",
-   "testo": "FERMA in attesa voci Kore. Tutto il resto fatto: Parti P1 42:43 / P2 52:00 con voci provvisorie, controllo rapido OK, dispense e PDF mappe pronti."
-  },
-  {
-   "quando": "23/11 13:04",
-   "testo": "correzioni 22/11 fatte (Parte 1). Controllo rapido OK. Voci Kore non ancora arrivate: BEN1_R4, BEN2_R4, COMPITI, FZ1_R3, LG1_R2, SC7_2_R2, PI1_R2 (nel video provvisorie o vecchie); MA3_4 e MA2_6 difettose (provvisorie). Dettagli nel rapporto, sezione 7 bis."
-  },
-  {
-   "quando": "23/11 13:04",
-   "testo": "correzioni 22/11 fatte (Parte 2). Controllo rapido: 1 pausa muta 3,1 s a 47:25 (non bloccante). Parte 1 dura 43 min, Parte 2 52 min (solo materiale del prof)."
-  },
-  {
-   "quando": "24/11 15:45",
-   "testo": "correzioni 22/11 fatte (riconsegna 24/11). Controllo rapido OK. Voci Kore montate: BEN1_R4, BEN2_R4, COMPITI, FZ1_R3, LG1_R2, SC7_2_R2, PI1_R2."
-  },
-  {
-   "quando": "24/11 15:45",
-   "testo": "correzioni 22/11 fatte (riconsegna 24/11): compiti letti da COMPITI, mappa finale senza pausa muta, picco audio <= -1 dBTP. Controllo rapido OK."
+   "quando": "07/12 00:43",
+   "testo": "Correzioni 06/12 consegnate su revisione-storia-V-lez21 (commit 3cdd1ba): file _v2 Parti 1 e 2, controllo rapido OK. Glossario gia' presente nella Parte 2. Vedi RAPPORTO_REVISIONE_v2.md"
   }
  ],
- "materia": "Storia V",
- "lezione": "Lezione 21 · Il mondo dal 2001 ad oggi",
- "docente": "Prof. Giorgio Mazzotti",
- "aggiornato": "2026-11-24 15:45:13"
+ "aggiornato": "2026-12-07 00:43:12"
 }
