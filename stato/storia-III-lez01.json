@@ -1,6 +1,10 @@
 {
  "tag": "storia-III-lez01",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -13,7 +17,11 @@
   {
    "quando": "07/12 22:29",
    "testo": "presa, rifacimento completo"
+  },
+  {
+   "quando": "07/12 22:56",
+   "testo": "trascrizione fatta, piano 8 argomenti (Parte 1 = arg 1-4, Parte 2 = arg 5-8), montaggio in corso con voci provvisorie. testi_voci.json aggiornato (v2, 107 voci)."
   }
  ],
- "aggiornato": "2026-12-07 22:46:16"
+ "aggiornato": "2026-12-07 22:56:45"
 }
