@@ -2,7 +2,12 @@
  "tag": "storia-III-lez01",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "07/12 22:46",
+   "testo": "voci pronte da generare: scambio/storia-III-lez01/testi_voci.json sul ramo voci-storia-III-lez01 (105 voci, nomi NUOVI: AP*, PI*, SC*, M1_*, M2_*, LG*, RV*, RFV1, MF_0, SP_*, BEN1/2, FZ1, FINV1, COMPI). Le voci vecchie nella cartella vox (AN*, R1-8, GL*, FIN1...) NON vanno usate. Mancano i COMPITI del docente: non sono nella release storia-III-lez01 (solo video, PDF slide, DOMANDE.xlsx): mi serve il testo dei compiti, oppure l'ordine di non metterli. Titolo copertina: uso quello del PDF del docente (LE FORME DEL POTERE TRA IL X E L'XI SECOLO E LA RINASCITA DEL SACRO ROMANO IMPERO); il nome del video e' diverso. Intanto monto con voci provvisorie."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "presa, rifacimento completo"
   }
  ],
- "aggiornato": "2026-12-07 22:29:54"
+ "aggiornato": "2026-12-07 22:46:16"
 }
