@@ -13,6 +13,22 @@ def slice_frames(frames,t0,t1):
         lo=max(s0,t0);hi=min(s1,t1)
         if hi>lo+1e-6: out.append((im,hi-lo))
     return out
+def bg_encode(dd,tt,outv):
+    L=open(f'{dd}/list.txt').read().split('\n');items=[];i=0
+    while i<len(L):
+        if L[i].startswith('file ') and i+1<len(L) and L[i+1].startswith('duration '):
+            items.append((L[i][6:-1],float(L[i+1].split()[1])));i+=2
+        else: i+=1
+    segs=[];tot=0
+    for k,(f,du) in enumerate(items):
+        n=int(round(du*FPS))
+        if k==len(items)-1: n=tt-tot
+        if n<=0: continue
+        sg=f'{dd}/s{k:03d}.mp4'
+        sh(['ffmpeg','-v','error','-y','-loop','1','-framerate','30','-i',f,'-frames:v',str(n),'-vf','format=yuv420p','-c:v','libx264','-preset','ultrafast','-crf','10','-g','30','-r','30','-an',sg])
+        segs.append(sg);tot+=n
+    open(f'{dd}/seg.txt','w').write(''.join(f"file '{x}'\n" for x in segs))
+    sh(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{dd}/seg.txt','-c','copy',outv])
 def p_teacher(name,a,b,frames_rel,CH=5400):
     d=b-a;tot=nfr(d)
     chunks=[(s,min(tot,s+CH)) for s in range(0,tot,CH)]
@@ -25,11 +41,13 @@ def p_teacher(name,a,b,frames_rel,CH=5400):
         if ci==0: fds.append("fade=t=in:st=0:d=0.4")
         if ci==len(chunks)-1: fds.append(f"fade=t=out:st={tt/FPS-0.4:.3f}:d=0.4")
         fade=','.join(fds) if fds else 'null'
-        fc=("[0:v]format=yuv420p[bg];[1:v]crop=182:137:859:344,scale=412:309:flags=lanczos,fps=30,eq=contrast=1.04:saturation=1.06,format=yuv420p[cam];"
-            f"[bg][cam]overlay=1428:148:shortest=1,fps=30,{fade}[o]")
+        bgv=f'{PC}/{name}_c{ci}.bg.mp4'
+        bg_encode(dd,tt,bgv)
+        fc=f"[0:v][1:v]overlay=1428:148:shortest=1,{fade}[o]"
         out=f'{PC}/{name}_c{ci}.v.mp4'
-        sh(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{dd}/list.txt','-ss',f'{a+t0:.3f}','-t',f'{L+0.5:.3f}','-i',ORIG,
+        sh(['ffmpeg','-v','error','-y','-i',bgv,'-ss',f'{a+t0:.3f}','-t',f'{L+0.5:.3f}','-i','/tmp/w/cam_all.mp4',
             '-filter_complex',fc,'-map','[o]','-frames:v',str(tt),'-c:v','libx264','-preset','veryfast','-crf','19','-pix_fmt','yuv420p','-r','30','-an',out])
+        os.remove(bgv)
         shutil.rmtree(dd,ignore_errors=True);outs.append(out)
     out=f'{PC}/{name}.v.mp4'
     lst=f'{PC}/{name}.clist.txt';open(lst,'w').write(''.join(f"file '{o}'\n" for o in outs))
@@ -47,7 +65,7 @@ def group_pages(pk,title=''):
     if cur: pages.append(cur)
     return pages
 SI='/tmp/w/simg/'
-WIN={1:[(770,1282,'i-002.png',(8,30,772,580),"Gli imperi coloniali all'inizio del XX secolo")],
+WIN={1:[(600,1282,'i-002.png',(8,30,772,580),"Gli imperi coloniali all'inizio del XX secolo")],
      2:[(1801,1858,'i-007.png',None,"Dove si trova: il Sudafrica")],
      3:[(2316,2362,'i-010.png',None,"Dove si trova: Fashoda")],
      6:[(3238,3322,'i-016.png',None,"La guerra tra Russia e Giappone (1904-1905)"),(3326,3400,'i-018.png',None,"La Domenica di sangue (1905)")],
@@ -220,7 +238,7 @@ def p_map(name,mid,voice,hold=4.0,lead=1.0):
         fr.append((draw_map(m,L,list(shown),nid),max(0.05,e-s)))
     fr.append((draw_map(m,L,list(shown),None),hold))
     tot=sum(d for _,d in fr)
-    audio=[(TRANS,0.0,-8,'fx'),(vpath(voice),lead,vgain(vpath(voice)),'voice'),(TRANS,lead+vdur+0.6,-8,'fx')]
+    audio=[(TRANS,0.0,-8,'fx'),(vpath(voice),lead,vgain(vpath(voice)),'voice'),(TRANS,lead+vdur+0.6,-8,'fx'),(TRANS,lead+vdur+2.4,-14,'fx')]
     pc=piece(name,fr,total,audio);pc['cues']=[(lead+al[0][0],lead+al[0][1],m['title'])]+[(lead+al[i+1][0],lead+al[i+1][1],L[n]['text'].capitalize() if n=='c' else L[n]['text']) for i,n in enumerate(m['order'])]
     return pc,ratio,draw_map(m,L,list(m['order']),None)
 def p_media(name,src,kind='sigla'):

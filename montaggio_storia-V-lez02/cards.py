@@ -97,7 +97,7 @@ if __name__=='__main__':
 import math
 SPAR={int(k):v for k,v in json.load(open('/tmp/w/slide_par.json')).items()}
 def _stems(t): return {w[:6] for w in norm(t) if len(w)>=5}
-OVR={6:[2923.4,3045,3074,3238,3325],9:[4043.4,4067,4090,4150]}
+OVR={2:[1289.4,1421,1550,1690,1801],6:[2923.4,3045,3074,3238,3325],9:[4043.4,4067,4090,4150]}
 def slide_pick(a,b,n,mingap=18.0):
     ps=SPAR[n];K=len(ps)
     segs=[s for s in SEG if a-1<=s['inizio']<b-3]

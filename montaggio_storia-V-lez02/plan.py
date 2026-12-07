@@ -95,7 +95,7 @@ def comp_piece(name):
      "Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti."]
     disp=[f'Compito {i+1}. '+t for i,t in enumerate(pdf[:4])]+[pdf[4]]
     starts=[al[0][0],al[2][0],al[4][0],al[6][0],al[8][0]]
-    lead=1.0;tail=2.0;total=lead+vdur+tail
+    lead=1.0;tail=1.0;total=lead+vdur+tail
     fr=[(cards_state(0,'Compiti','I compiti di questa lezione',disp,-1,44,1780,False,1),lead+starts[0])]
     for i in range(5):
         s=lead+starts[i];e=lead+(starts[i+1] if i<4 else vdur+tail)
