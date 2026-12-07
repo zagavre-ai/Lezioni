@@ -2,7 +2,12 @@
  "tag": "storia-III-lez08",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "07/12 23:20",
+   "testo": "voci pronte da generare: ramo voci-storia-III-lez08, scambio/storia-III-lez08/testi_voci.json (24 voci, nomi BENVENUTO,T1-3,A1-3,M1-3,R1-3,QV1-3,GLOSSARIO,RF0-3,MF,VER,COMPITI). Ci sono anche i quiz da approvare (quiz_argomenti.json, 3 argomenti x 5 domande). Lezione unica Parte 1, circa 55 min. Note per la master: (1) mappa 1 del docente contiene 'sul quale sorge un castello' (nodo 'castello'): lo riporto com'e' e lo segnalo nel rapporto; (2) mappa 3 senza domanda come titolo: uso 'Quali sono gli effetti della peste?' con le sue parole; (3) mappa finale: propongo la catena dei tre nodi centrali delle sue mappe (La crisi del Trecento, L'epidemia di peste, Gli effetti della peste), niente parole mie: dimmi se preferisci altro; (4) Excel verifica 'STORIA III/DOMANDE LEZIONE 8' ok, 10 domande."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "presa"
   }
  ],
- "aggiornato": "2026-12-07 23:08:57"
+ "aggiornato": "2026-12-07 23:20:46"
 }
