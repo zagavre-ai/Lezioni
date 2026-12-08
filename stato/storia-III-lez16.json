@@ -1,6 +1,10 @@
 {
  "tag": "storia-III-lez16",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -13,7 +17,11 @@
   {
    "quando": "08/12 17:22",
    "testo": "presa"
+  },
+  {
+   "quando": "08/12 17:38",
+   "testo": "trascrizione fatta, piano argomenti pronto (7 argomenti), testi voci inviati; ora montaggio con voci provvisorie"
   }
  ],
- "aggiornato": "2026-12-08 17:30:11"
+ "aggiornato": "2026-12-08 17:38:25"
 }
