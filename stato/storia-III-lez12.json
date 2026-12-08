@@ -2,7 +2,12 @@
  "tag": "storia-III-lez12",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "08/12 10:07",
+   "testo": "voci pronte da generare: 23 voci (1340 parole) in scambio/storia-III-lez12/testi_voci.json sul ramo voci-storia-III-lez12; quiz 5x5 in quiz_argomenti.json da approvare. Lezione in una sola Parte (~40 min). La mappa 3 del docente non ha titolo: uso «Quali civiltà abitavano il continente americano?»"
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -14,5 +19,5 @@
    "testo": "materiali scaricati, trascrizione in corso; lezione in una sola Parte (circa 29 min di docente)"
   }
  ],
- "aggiornato": "2026-12-08 10:01:17"
+ "aggiornato": "2026-12-08 10:07:58"
 }
