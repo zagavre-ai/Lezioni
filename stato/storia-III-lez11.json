@@ -1,6 +1,10 @@
 {
  "tag": "storia-III-lez11",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -13,7 +17,11 @@
   {
    "quando": "08/12 04:51",
    "testo": "presa"
+  },
+  {
+   "quando": "08/12 05:29",
+   "testo": "pronto: trascrizione, tagli, slide-card, mappa, schede. In corso montaggio con voci segnaposto; attendo le 26 voci Kore (ramo voci-storia-III-lez11)."
   }
  ],
- "aggiornato": "2026-12-08 05:05:25"
+ "aggiornato": "2026-12-08 05:29:12"
 }
