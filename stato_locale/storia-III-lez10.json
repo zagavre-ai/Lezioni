@@ -1,6 +1,13 @@
 {
  "tag": "storia-III-lez10",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  },
+  "2": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -14,6 +21,10 @@
   {
    "quando": "08/12 05:24",
    "testo": "aggiornato testi_voci.json sul ramo voci: aggiunta voce MAPF, tolta VER (19 -> 18 voci, stesso numero). Il resto invariato."
+  },
+  {
+   "quando": "08/12 09:47",
+   "testo": "Consegnata (2 Parti). Controllo rapido: DA CORREGGERE solo per difetti non bloccanti: schermate uguali oltre 3 min in Parte 1 (docente su una card sola), pause 3,6 s a fine mappe. Da guardare: la mappa 2 e divisa in due schermate, confrontarla con la mappa del docente. Wikimedia non raggiungibile: nessuna immagine aggiunta. Dettagli in RAPPORTO_REVISIONE.md."
   }
  ],
  "domande_sara": [],
@@ -29,7 +40,15 @@
   {
    "quando": "08/12 05:27",
    "testo": "pezzi docente D0,D1 pronti, D2/D3 in codifica; grafiche, mappe, quiz pronti; voci Kore in attesa della master; sto montando le scene"
+  },
+  {
+   "quando": "08/12 09:47",
+   "testo": "consegna su revisione-storia-III-lez10 (consegna-storia-III-lez10/): 62,9 min, 268 MB, -16,1 LUFS. Vedi RAPPORTO_REVISIONE.md: difetti solo non bloccanti"
+  },
+  {
+   "quando": "08/12 09:47",
+   "testo": "35,4 min, 162 MB, -16,1 LUFS; verifica e compiti dentro. Non bloccanti nel rapporto"
   }
  ],
- "aggiornato": "2026-12-08 05:27:57"
+ "aggiornato": "2026-12-08 09:47:16"
 }
