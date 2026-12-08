@@ -6,6 +6,10 @@
   {
    "quando": "08/12 17:33",
    "testo": "voci pronte da generare: ramo voci-storia-III-lez21, scambio/storia-III-lez21/testi_voci.json (24 voci, 1500 parole). Nota: BEN1/BEN2/FZ1 senza nome del docente; nomi stranieri (Habeas Corpus, Ship Money, New Model Army, Bill of Rights, Mayflower, Wisselbank, John Locke, Rump Parliament) da pronunciare in inglese/olandese. Intanto monto con voci segnaposto."
+  },
+  {
+   "quando": "08/12 17:45",
+   "testo": "testi_voci.json aggiornato (struttura a 5 argomenti): NUOVE voci AP1_0, PI1A, PI1B, BEN1_R2, RF_R2. NON generare le vecchie BEN1, PI1, RF (sostituite). Le altre restano identiche."
   }
  ],
  "domande_sara": [],
@@ -19,5 +23,5 @@
    "testo": "in lavorazione: trascrizione e piano; voci richieste"
   }
  ],
- "aggiornato": "2026-12-08 17:33:45"
+ "aggiornato": "2026-12-08 17:45:29"
 }
