@@ -1,6 +1,10 @@
 {
  "tag": "storia-III-lez03",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -37,7 +41,11 @@
   {
    "quando": "07/12 23:23",
    "testo": "compiti e verifica ricevuti; aggiunta voce COMPITI a testi_voci.json (30 voci) su voci-storia-III-lez03; scene approfondimenti pronte; in montaggio Parte 1"
+  },
+  {
+   "quando": "08/12 02:05",
+   "testo": "voci ricevute; docente D0-D7 in codifica, pezzi Kore in montaggio; Parte 1 = argomenti 1-5 (~55 min); poi Parte 2"
   }
  ],
- "aggiornato": "2026-12-07 23:23:00"
+ "aggiornato": "2026-12-08 02:05:37"
 }
