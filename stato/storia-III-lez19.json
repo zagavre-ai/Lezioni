@@ -1,14 +1,22 @@
 {
  "tag": "storia-III-lez19",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
- "serve_master": [
+ "serve_master": [],
+ "domande_sara": [],
+ "note": [
   {
-   "quando": "08/12 17:45",
-   "testo": "voci pronte da generare: scambio/storia-III-lez19/testi_voci.json (21 voci, circa 1280 parole, ramo voci-storia-III-lez19) e quiz_argomenti.json (3x5, da approvare). Struttura: 2 Parti (P1 sigla+Francia; P2 spiegone+Spagna/Italia+Guerra+fine). Nota: Wikimedia Commons non raggiungibile da questa sessione (403): uso solo immagini del PDF del docente."
+   "quando": "08/12 17:22",
+   "testo": "presa"
+  },
+  {
+   "quando": "08/12 19:13",
+   "testo": "pronta, attende voci Kore. Montate P1 (48,0 min) e P2 (40,4 min) con voci segnaposto; resta: voci vere, rimontaggio, controllo rapido, sottotitoli, dispensa, consegna. Parti sotto 50 min: materiale della lezione corto (77 min grezzi)."
   }
  ],
- "domande_sara": [],
- "note": [],
- "aggiornato": "2026-12-08 17:45:01"
+ "aggiornato": "2026-12-08 19:13:39"
 }
