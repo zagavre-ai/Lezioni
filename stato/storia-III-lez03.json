@@ -349,6 +349,174 @@
      3.6
     ]
    ]
+  },
+  "2": {
+   "stato": "REVISIONATA",
+   "video": "Storia_III_Lez3_Parte2_1080p.mp4",
+   "durata_s": 1504.9,
+   "durata": "25:04.9",
+   "fotogrammi": 45146,
+   "fotogrammi_attesi": 45146,
+   "peso_MB": 226.0,
+   "vtt": "P2.vtt",
+   "scheda": {
+    "materia": "Storia III",
+    "titolo": "L'Occidente in espansione · Parte 2",
+    "durata_s": 1504.87,
+    "argomenti": [
+     {
+      "n": 6,
+      "titolo": "La rivoluzione commerciale e le città marinare",
+      "inizio_s": 177.267,
+      "quiz_s": 516.5
+     },
+     {
+      "n": 7,
+      "titolo": "Vie del commercio, fiere e strumenti finanziari",
+      "inizio_s": 521.2,
+      "quiz_s": 1232.8
+     }
+    ],
+    "quiz": {
+     "Q6": {
+      "title": "Quiz 6 · La rivoluzione commerciale e le città marinare",
+      "items": [
+       {
+        "p": "Che cosa innesca la rivoluzione commerciale?",
+        "a": "L'aumento demografico e agricolo",
+        "w": [
+         "Le invasioni",
+         "La peste",
+         "La chiusura dei porti"
+        ],
+        "e": "Rinascono i commerci a lungo raggio."
+       },
+       {
+        "p": "Quali sono le città marinare italiane?",
+        "a": "Venezia, Amalfi, Genova e Pisa",
+        "w": [
+         "Roma, Milano, Napoli e Torino",
+         "Firenze, Siena, Lucca e Pavia",
+         "Palermo, Bari, Ancona e Trieste"
+        ],
+        "e": "Godono di autonomia politica e basi marittime."
+       },
+       {
+        "p": "Che cosa crea Amalfi?",
+        "a": "Le Tavole amalfitane",
+        "w": [
+         "Il fiorino",
+         "La Lega Anseatica",
+         "Le fiere"
+        ],
+        "e": "È il primo codice di diritto marittimo."
+       },
+       {
+        "p": "Che cosa ottiene Venezia dall'Impero Bizantino?",
+        "a": "Enormi privilegi commerciali",
+        "w": [
+         "Un esercito",
+         "Il titolo imperiale",
+         "Nulla"
+        ],
+        "e": "Domina i mercati orientali."
+       },
+       {
+        "p": "Quando Genova vince la Meloria?",
+        "a": "Nel 1284",
+        "w": [
+         "Nel 1088",
+         "Nel 962",
+         "Nel 1130"
+        ],
+        "e": "La vittoria chiude la rivalità con Pisa."
+       }
+      ]
+     },
+     "Q7": {
+      "title": "Quiz 7 · Vie del commercio, fiere e strumenti finanziari",
+      "items": [
+       {
+        "p": "Quali sono i tre poli commerciali?",
+        "a": "Italia del Nord, Fiandre e Germania del Nord",
+        "w": [
+         "Spagna, Francia e Inghilterra",
+         "Roma, Parigi e Londra",
+         "Africa, Asia e Americhe"
+        ],
+        "e": "La Germania del Nord forma la Lega Anseatica."
+       },
+       {
+        "p": "Dove si tengono le fiere più importanti?",
+        "a": "In Champagne, nel Nord della Francia",
+        "w": [
+         "A Venezia",
+         "A Bologna",
+         "In Sicilia"
+        ],
+        "e": "Vi si incontrano mercanti del Nord e del Sud."
+       },
+       {
+        "p": "Quale è un bene di lusso?",
+        "a": "La seta",
+        "w": [
+         "Il grano",
+         "Il vino",
+         "Il legname"
+        ],
+        "e": "Anche spezie e metalli preziosi."
+       },
+       {
+        "p": "Che cos'è la commenda?",
+        "a": "Un investitore finanzia un mercante e si dividono i guadagni",
+        "w": [
+         "Un tipo di moneta",
+         "Una corporazione",
+         "Un tribunale"
+        ],
+        "e": "Si usava soprattutto per i viaggi per mare."
+       },
+       {
+        "p": "A che serve la lettera di cambio?",
+        "a": "A trasferire denaro senza portare contanti",
+        "w": [
+         "A comprare terre",
+         "A pagare le tasse al re",
+         "A fondare un'università"
+        ],
+        "e": "È l'antenata dell'assegno."
+       }
+      ]
+     }
+    }
+   },
+   "timeline": [
+    [
+     "T6",
+     177.267,
+     3.6
+    ],
+    [
+     "T7",
+     521.2,
+     3.6
+    ],
+    [
+     "GL",
+     1237.5,
+     70.833
+    ],
+    [
+     "RF",
+     1309.033,
+     59.1
+    ],
+    [
+     "FIN",
+     1412.533,
+     5.0
+    ]
+   ]
   }
  },
  "manca": "",
@@ -395,7 +563,11 @@
   {
    "quando": "08/12 03:25",
    "testo": "Parte 1 consegnata su revisione-storia-III-lez03 (52,6 min, controllo rapido OK, -16.1 LUFS). Parte 2 in codifica."
+  },
+  {
+   "quando": "08/12 03:42",
+   "testo": "Parte 2 consegnata su revisione-storia-III-lez03 (25,1 min, piu' corta di 50 per scelta: la lezione si divide alla fine dell'argomento 5, nessun riempitivo). Controllo rapido ESITO OK, -16,1 LUFS, picco -1,3 dBTP, jingle quiz +0,002 s. Rapporto unico per le due Parti con le cose NON verificate."
   }
  ],
- "aggiornato": "2026-12-08 03:25:08"
+ "aggiornato": "2026-12-08 03:42:55"
 }
