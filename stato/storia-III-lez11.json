@@ -2,7 +2,12 @@
  "tag": "storia-III-lez11",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "08/12 05:05",
+   "testo": "voci pronte da generare (26 voci, scambio/storia-III-lez11/testi_voci.json sul ramo voci-storia-III-lez11) + quiz da approvare (quiz_argomenti.json, 4x5). Lezione da 25,4 min, una sola Parte, 4 argomenti, mappa unica del docente (resta unica, in mappa finale). Wikimedia bloccato dalla rete: animazioni senza immagini d'archivio, salvo diverso avviso."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "presa"
   }
  ],
- "aggiornato": "2026-12-08 04:51:00"
+ "aggiornato": "2026-12-08 05:05:25"
 }
