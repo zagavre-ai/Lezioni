@@ -1,6 +1,10 @@
 {
  "tag": "storia-III-lez05",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -17,7 +21,11 @@
   {
    "quando": "09/12 11:52",
    "testo": "stato 13:xx: materiali letti, trascrizione fatta, grafica/mappa pronte, voci richieste; ora montaggio con voci provvisorie"
+  },
+  {
+   "quando": "09/12 12:36",
+   "testo": "12:36 UTC: montaggio completo (47 min) con voci Kore provvisorie mute; docente, slide, mappa, quiz, dispensa, vtt pronti. Mi serve solo vox/*.wav delle 12 voci per chiudere (mezz'ora di lavoro dopo l'arrivo)."
   }
  ],
- "aggiornato": "2026-12-09 11:52:53"
+ "aggiornato": "2026-12-09 12:36:13"
 }
