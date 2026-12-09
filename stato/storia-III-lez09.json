@@ -1,6 +1,10 @@
 {
  "tag": "storia-III-lez09",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -13,7 +17,11 @@
   {
    "quando": "09/12 11:37",
    "testo": "presa"
+  },
+  {
+   "quando": "09/12 12:52",
+   "testo": "Parte 1 montata (circa 60 min) con voci provvisorie"
   }
  ],
- "aggiornato": "2026-12-09 11:58:17"
+ "aggiornato": "2026-12-09 12:52:47"
 }
