@@ -604,7 +604,9 @@ async function vistaMappe(dove,alunno,modifica){
 function svgMappa(d,z){
   /* 17/11 sera (alunni BES): carattere grande e fisso, i riquadri crescono con il testo, nessuna sovrapposizione, la mappa si allarga da sola */
   const R=d.rami||[],n=Math.max(R.length,1);
-  const wrap=(t,m)=>{const w=String(t||'').split(/\s+/).filter(Boolean);const o=[];let c='';w.forEach(x=>{while(x.length>m){if(c){o.push(c);c=''}o.push(x.slice(0,m));x=x.slice(m)}if((c+' '+x).trim().length>m){if(c)o.push(c);c=x}else c=(c+' '+x).trim()});if(c)o.push(c);return o.length?o:['']};
+  /* 09/12: rispetta gli a capo scritti dall'alunno (elenchi con - o •) */
+  const wrap=(t,m)=>{const R=String(t||'').split(/\r?\n/).map(x=>x.trim()).filter(Boolean);if(R.length>1)return [].concat(...R.map(x=>wrap1(x,m)));return wrap1(R[0]||'',m)};
+  const wrap1=(t,m)=>{const w=String(t||'').split(/\s+/).filter(Boolean);const o=[];let c='';w.forEach(x=>{while(x.length>m){if(c){o.push(c);c=''}o.push(x.slice(0,m));x=x.slice(m)}if((c+' '+x).trim().length>m){if(c)o.push(c);c=x}else c=(c+' '+x).trim()});if(c)o.push(c);return o.length?o:['']};
   const linee=(t,bw,sz)=>wrap(t,Math.max(6,Math.floor(bw/(sz*0.6))));
   const txt=(x,y,L,sz,col,b)=>L.map((r,i,a)=>`<text x="${x}" y="${y+(i-(a.length-1)/2)*sz*1.25}" text-anchor="middle" dominant-baseline="middle" font-size="${sz}" font-family="Verdana,Arial" ${b?'font-weight="bold"':''} fill="${col}">${esc(r)}</text>`).join('');
   const SW=240,SF=20,BW=290,BT=24,BK=19,BE=18,CW=280,CF=30,GAP=16;
@@ -619,8 +621,8 @@ function svgMappa(d,z){
     const rel=[[-BW/2,-bh/2,BW/2,bh/2]].concat(F.map(x=>[x.dx-SW/2,x.dy-x.h/2,x.dx+SW/2,x.dy+x.h/2]));
     const gb=[Math.min(...rel.map(q=>q[0])),Math.min(...rel.map(q=>q[1])),Math.max(...rel.map(q=>q[2])),Math.max(...rel.map(q=>q[3]))];
     let rad=200,x=0,y=0;for(let k=0;k<200;k++){x=rad*Math.cos(a);y=rad*0.82*Math.sin(a);const B=[gb[0]+x-12,gb[1]+y-12,gb[2]+x+12,gb[3]+y+12];if(!fatti.some(A=>urta(A,B))){fatti.push(B);break}rad+=15}
-    g+=`<line x1="0" y1="0" x2="${x}" y2="${y}" stroke="#0B1530" stroke-width="4"/>`;
-    F.forEach(s=>{const sx=x+s.dx,sy=y+s.dy;g+=`<line x1="${x}" y1="${y}" x2="${sx}" y2="${sy}" stroke="#0B1530" stroke-width="2.5"/>`;
+    {const k=Math.min(x?(BW/2+4)/Math.abs(x):9,y?(bh/2+4)/Math.abs(y):9,1);g+=`<line x1="0" y1="0" x2="${x*(1-k)}" y2="${y*(1-k)}" stroke="#0B1530" stroke-width="4" marker-end="url(#mfr)"/>`}
+    F.forEach(s=>{const sx=x+s.dx,sy=y+s.dy,k=Math.min(s.dx?(SW/2+3)/Math.abs(s.dx):9,s.dy?(s.h/2+3)/Math.abs(s.dy):9,1);g+=`<line x1="${x}" y1="${y}" x2="${sx-s.dx*k}" y2="${sy-s.dy*k}" stroke="#0B1530" stroke-width="2.5" marker-end="url(#mfr)"/>`;
       sotto+=`<rect x="${sx-SW/2}" y="${sy-s.h/2}" width="${SW}" height="${s.h}" rx="10" fill="${K.f}" stroke="${c}" stroke-width="2.5"/>`+txt(sx,sy,s.L,SF,'#0B1530')});
     let yy=y-bh/2+14;sotto+=`<rect x="${x-BW/2}" y="${y-bh/2}" width="${BW}" height="${bh}" rx="14" fill="${K.f}" stroke="${c}" stroke-width="4"/>`;
     sotto+=txt(x,yy+hT/2,Lt,BT,'#0B1530',1);yy+=hT+6;if(Lk.length){sotto+=txt(x,yy+hK/2,Lk,BK,'#0B1530');yy+=hK+6}if(Le.length)sotto+=txt(x,yy+hE/2,Le,BE,'#0B1530')});
@@ -630,7 +632,7 @@ function svgMappa(d,z){
   const usati=[0,...new Set(R.map(r=>1+((+r.c||0)%4+4)%4))].sort(),LW=250,LH=34+usati.length*30,lx=x0+W-LW-10,ly=y0+10;
   const leg=`<g aria-label="Legenda"><rect x="${lx}" y="${ly}" width="${LW}" height="${LH}" rx="10" fill="#fff" stroke="#c9d1db"/><text x="${lx+14}" y="${ly+24}" font-size="17" font-weight="bold" font-family="Verdana,Arial" fill="#0B1530">Legenda</text>`+usati.map((k,i)=>`<rect x="${lx+14}" y="${ly+38+i*30}" width="26" height="20" rx="5" fill="${BES[k].f}" stroke="${BES[k].b}" stroke-width="2.5"/><text x="${lx+50}" y="${ly+53+i*30}" font-size="16" font-family="Verdana,Arial" fill="#0B1530">${BES[k].n}</text>`).join('')+'</g>';
   g+=leg;
-  return `<svg viewBox="${x0} ${y0} ${W} ${H}" width="${Math.round(W*z)}" height="${Math.round(H*z)}" style="max-width:none" role="img" aria-label="Mappa: ${esc(d.centro||'')}">${g}</svg>`;
+  return `<svg viewBox="${x0} ${y0} ${W} ${H}" width="${Math.round(W*z)}" height="${Math.round(H*z)}" style="max-width:none" role="img" aria-label="Mappa: ${esc(d.centro||'')}"><defs><marker id="mfr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0B1530"/></marker></defs>${g}</svg>`;
 }
 function editorMappa(m,dove,alunno){MAPPA=m;MZOOM=1;clearInterval(MSYNC);
   const form=()=>{const d=MAPPA.dati;return `<div class="mp-form"><label class="f">Argomento (al centro)</label><textarea class="t mpt" rows="1" data-k="centro">${esc(d.centro)}</textarea>
