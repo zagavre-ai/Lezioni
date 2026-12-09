@@ -1,6 +1,10 @@
 {
  "tag": "storia-III-lez06",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -17,7 +21,11 @@
   {
    "quando": "09/12 11:36",
    "testo": "presa"
+  },
+  {
+   "quando": "09/12 12:43",
+   "testo": "Montaggio completo con voci provvisorie (P1 ~58 min, P2 ~26 min). Attendo le voci Kore dalla master: poi rimonto solo i pezzi con voce, codifico, controllo rapido e consegno."
   }
  ],
- "aggiornato": "2026-12-09 11:57:31"
+ "aggiornato": "2026-12-09 12:43:06"
 }
