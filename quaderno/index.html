@@ -136,10 +136,10 @@ const API='https://tsguzxawpywxrydazhrc.supabase.co/functions/v1/quaderno';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const STATI={assegnato:'Da consegnare',consegnato:'Da correggere',da_rifare:'Da rifare',corretto:'Corretto',verificato:'Verificato',segnalato:'Segnalato',storico:'Storico'};
-const dl=s=>s?new Date(s).toLocaleDateString('it-IT',{weekday:'short',day:'numeric',month:'short'}):'';
-const dlo=s=>s?new Date(s).toLocaleString('it-IT',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';
-const loc=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
-const dd=s=>s?new Date(s+'T12:00').toLocaleDateString('it-IT',{weekday:'short',day:'numeric',month:'short'}):'';
+const dl=s=>s?new Date(s).toLocaleDateString('it-IT',{timeZone:'Europe/Rome',weekday:'short',day:'numeric',month:'short'}):'';
+const dlo=s=>s?new Date(s).toLocaleString('it-IT',{timeZone:'Europe/Rome',weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';
+const loc=d=>d.toLocaleDateString('en-CA',{timeZone:'Europe/Rome'}); /* 09/12: date sempre in ora italiana */
+const dd=s=>s?new Date(s+'T12:00Z').toLocaleDateString('it-IT',{timeZone:'Europe/Rome',weekday:'short',day:'numeric',month:'short'}):'';
 let ALTAB='compiti',DISPENSE=null;
 let CODICE='',IO=null,COMPITI=[],ALUNNI=[],NOMI={},TAB='',F={alunno:'',materia:'',stato:'',cerca:''};
 
@@ -283,7 +283,7 @@ async function preparaScritto(c){if(!scritto(c))return;
   document.querySelectorAll(`[data-risp="${c.id}"]`).forEach(t=>{t.value=BOZZE[c.id][+t.dataset.i];cresci(t);
     t.onfocus=()=>{ULTIMA_RISP=t};
     t.oninput=()=>{cresci(t);BOZZE[c.id][+t.dataset.i]=t.value;abilita(c.id);const s=$('#bs_'+c.id);if(s)s.textContent='Salvataggio…';
-      clearTimeout(BTIMER[c.id]);BTIMER[c.id]=setTimeout(async()=>{try{await api('bozza_salva',{compito_id:c.id,risposte:BOZZE[c.id]});if(s)s.textContent='Salvato alle '+new Date().toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'})+'. Puoi continuare anche più tardi.'}catch(e){if(s)s.textContent='Non salvato: controlla la connessione. Il testo resta qui.'}},1200)}});
+      clearTimeout(BTIMER[c.id]);BTIMER[c.id]=setTimeout(async()=>{try{await api('bozza_salva',{compito_id:c.id,risposte:BOZZE[c.id]});if(s)s.textContent='Salvato alle '+new Date().toLocaleTimeString('it-IT',{timeZone:'Europe/Rome',hour:'2-digit',minute:'2-digit'})+'. Puoi continuare anche più tardi.'}catch(e){if(s)s.textContent='Non salvato: controlla la connessione. Il testo resta qui.'}},1200)}});
   collegaTasti(`[data-id="${c.id}"]`);abilita(c.id)}
 function abilita(id){const btn=document.querySelector(`[data-consegna="${id}"]`);if(!btn)return;const c=COMPITI.find(x=>x.id===id);
   const foto=(SCELTE[id]||[]).length,testo=(BOZZE[id]||[]).some(t=>String(t).trim());btn.disabled=c&&c.modo==='scritto'?!testo:!(foto||testo)}
@@ -421,7 +421,7 @@ function tabEsporta(){
   $('#tab').innerHTML=`<div class="card"><p style="margin-top:0">Scarica tutti i compiti in un file che si apre con Excel. È la base per il report del venerdì.</p>
   <div class="row"><div><label class="f">Dal giorno</label><input class="t" type="date" id="ed"></div><div><label class="f">Al giorno</label><input class="t" type="date" id="ea"></div></div>
   <button class="btn big" id="ego" style="margin-top:12px">Scarica il file (CSV per Excel)</button></div>`;
-  const oggi=new Date(),lun=new Date(oggi);lun.setDate(oggi.getDate()-((oggi.getDay()+6)%7)-7);const dom=new Date(lun);dom.setDate(lun.getDate()+6);
+  const oggi=new Date(loc(new Date())+'T12:00Z'),lun=new Date(oggi);lun.setUTCDate(oggi.getUTCDate()-((oggi.getUTCDay()+6)%7)-7);const dom=new Date(lun);dom.setUTCDate(lun.getUTCDate()+6);
   $('#ed').value=loc(lun);$('#ea').value=loc(dom);
   $('#ego').onclick=()=>{const da=$('#ed').value||'0000',a=($('#ea').value||'9999')+'T23:59:59';
     const l=COMPITI.filter(c=>{const ev=c.eventi.map(e=>e.il);const t=[c.assegnato_il,...ev];return t.some(x=>x>=da&&x<=a)});
@@ -652,7 +652,7 @@ function editorMappa(m,dove,alunno){MAPPA=m;MZOOM=1;clearInterval(MSYNC);
     if(MTIMER||Date.now()-MTOCCO<4000)return;
     try{const x=(await api('mappe',{id:MAPPA.id,con_dati:true,alunno_id:alunno||undefined})).mappe[0];if(!x||!x.aggiornata||x.aggiornata<=(MAPPA.aggiornata||''))return;
       if(MTIMER||Date.now()-MTOCCO<4000)return;if(JSON.stringify(x.dati)===JSON.stringify(MAPPA.dati)){MAPPA.aggiornata=x.aggiornata;return}const fo=document.activeElement;if(fo&&fo.closest&&fo.closest('.mp-form'))return;/* 17/11: mai mentre si scrive */MAPPA.dati=x.dati;MAPPA.aggiornata=x.aggiornata;tutto();
-      $('#mps').textContent='Aggiornata da '+(x.modificata_da||'')+' alle '+new Date(x.aggiornata).toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'})}catch(e){}};
+      $('#mps').textContent='Aggiornata da '+(x.modificata_da||'')+' alle '+new Date(x.aggiornata).toLocaleTimeString('it-IT',{timeZone:'Europe/Rome',hour:'2-digit',minute:'2-digit'})}catch(e){}};
   MSYNC=setInterval(sincronizza,4000);
   let PANNELLO=window.innerWidth>760;
   const tutto=()=>{const sc=$('#mpp2')?.scrollTop||0;$(dove).innerHTML=`<div class="mp-full" role="dialog" aria-label="Mappa"><div class="mp-bar"><button class="btn sec" id="mpb">← Mappe</button><button class="btn ${PANNELLO?'':'sec'}" id="mpt" aria-pressed="${PANNELLO}">✎ Scrivi i testi</button><button class="btn sec" id="mpz1" aria-label="Più piccola">A−</button><button class="btn sec" id="mpz2" aria-label="Più grande">A+</button><button class="btn sec" id="mpad">Mappa intera</button><button class="btn sec" onclick="print()">Stampa / PDF</button><span class="note" id="mps"></span></div>
