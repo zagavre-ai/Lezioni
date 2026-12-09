@@ -1,81 +1,14 @@
 {
  "tag": "storia-arte-V-lez02",
- "parti": {
-  "1": {
-   "stato": "IN_REVISIONE",
-   "voci": "segnaposto",
-   "video": "Storia_arte_V_Lez2_Parte1_1080p.mp4",
-   "durata_s": 3648.8,
-   "durata": "60:48.8",
-   "fotogrammi": 109464,
-   "fotogrammi_attesi": 109464,
-   "peso_MB": 337.5,
-   "vtt": "Storia_arte_V_Lez2_Parte1.vtt"
-  },
-  "2": {
-   "stato": "IN_REVISIONE",
-   "voci": "segnaposto",
-   "video": "Storia_arte_V_Lez2_Parte2_1080p.mp4",
-   "durata_s": 860.6,
-   "durata": "14:20.6",
-   "fotogrammi": 25817,
-   "fotogrammi_attesi": 25817,
-   "peso_MB": 92.0,
-   "vtt": "Storia_arte_V_Lez2_Parte2.vtt"
-  }
- },
- "manca": "voci Kore (non arrivate alle 11:00), compiti (PDF sbagliato), 2 opere Commons",
- "serve_master": [
-  {
-   "quando": "22/11 22:47",
-   "testo": "storia arte lez02: (1) la chiave /LEZIONE 2.pdf dello zip 20261114T223357Z dà un PDF di LETTERATURA (Scapigliatura, 4 domande): NON sono i compiti di Storia dell'arte. Uso le slide vere (SLIDE/LEZIONE 2.pdf, 34 pagine). Compiti del docente: non ci sono per questa lezione, scrivo compiti.json vuoto salvo vostra indicazione. (2) Wikimedia bloccato dalla rete (403): le opere le prendo dal PDF del prof (circa 400-900 px) e le ingrandisco con EDSR x4. (3) mappa del prof ha il marchio 'MAPPE per la SCUOLA': nella nostra ridisegnata lo tolgo. (4) video del prof 1092x614, 60 min: il riquadro 4:3 sarà un ingrandimento della webcam piccola. Mando testi_voci.json appena definiti i testi."
-  },
-  {
-   "quando": "22/11 22:58",
-   "testo": "storia arte lez02: testi_voci.json (67 voci) pronto su voci-storia-arte-V-lez02. ATTENZIONE compiti: il PDF da 1 pagina «LEZIONE 2.pdf» contiene 4 domande sulla SCAPIGLIATURA e su Boito (Letteratura), non sul Romanticismo artistico: non lo posso leggere come compiti di questa lezione. Vi serve il file giusto o mi dite voi: nel frattempo metto la voce COMPITI solo quando mi confermate il testo. Durata: prof 60 min + parti nostre circa 10 = circa 70 min; propongo UNA Parte da circa 66 min tagliando tutte le pause e tenendo le aggiunte minime, oppure 2 Parti (A1-A3 / A4-A5). Rispondete in DALLA_MASTER.txt."
-  },
-  {
-   "quando": "23/11 00:00",
-   "testo": "storia arte lez02 OPERE da procurare (alta risoluzione, Commons): 1) Johann Heinrich Füssli, L'incubo (Der Nachtmahr), 1781, Detroit Institute of Arts: il prof lo nomina (min 1671) ma nelle slide non c'è l'immagine. 2) William Turner, Il naufragio del negriero (The Slave Ship), 1840, Museum of Fine Arts Boston: sta nella mappa del prof, nel PDF è solo una miniatura. Tutto il resto (28 opere) viene dalle slide del prof, ingrandite con EDSR. Ripeto il punto compiti: il PDF da 1 pagina «LEZIONE 2.pdf» è su Scapigliatura/Boito (Letteratura), non su Storia dell'arte: mi serve il file giusto o un vostro ok a non mettere compiti. Stato: pezzi del prof montati, schede Kore con voci provvisorie fatte; dopo le voci delle 9:00 rimonto e consegno."
-  },
-  {
-   "quando": "23/11 09:00",
-   "testo": "storia arte lez02, ore 10:00: voci Kore non ancora arrivate (nessun file in scambio/storia-arte-V-lez02/vox), nessuna risposta su compiti e opere (Füssli L'incubo, Turner Slave Ship). Tutto il resto è pronto: dopo le voci servono circa 90 minuti (rendering schede, montaggio, controllo rapido, sottotitoli, consegna). Senza le voci entro le 11:30 non arrivo alle 13:00 con voci vere. NON consegno con voci provvisorie (stato PRONTA impossibile) salvo vostra conferma scritta. Ricontrollo alle 11:00."
-  },
-  {
-   "quando": "23/11 11:40",
-   "testo": "storia arte lez02 12:40: montaggio 2 Parti fatto con le 13 voci Kore arrivate (le altre 59 ancora provvisorie: ne servono ancora 59 su 72, arrivano a gruppi). Controllo rapido e sottotitoli in corso, consegna provvisoria sul ramo revisione entro 20 minuti; riconsegna appena arrivano le voci mancanti (rimonto solo le schede interessate, circa 40 minuti). Parte 1 = 60,8 min (A1-A4), Parte 2 = 14,3 min (spiegone + A5 + fine). Compiti: ancora senza testo giusto."
-  }
- ],
+ "parti": {},
+ "manca": "",
+ "serve_master": [],
  "domande_sara": [],
  "note": [
   {
-   "quando": "22/11 22:42",
-   "testo": "storia arte 22/11: presa da claude/serene-ramanujan-dlnr70"
-  },
-  {
-   "quando": "22/11 22:58",
-   "testo": "testi_voci.json (67 voci) inviato su voci-storia-arte-V-lez02. Piano: 5 argomenti. Durata totale stimata ~70 min: da decidere tra 1 Parte o 2."
-  },
-  {
-   "quando": "23/11 01:30",
-   "testo": "storia arte 22/11: montaggio provvisorio pronto, peso 338+93 MB, controllo rapido: solo picco audio da correggere (fatto). Divisione in 2 Parti proposta: totale 72 min > 65."
-  },
-  {
-   "quando": "23/11 10:00",
-   "testo": "11:00: ancora nessuna voce. Pronto per ripartire appena arrivano: servono ~90 min. Ricontrollo alle 11:45."
-  },
-  {
-   "quando": "23/11 12:02",
-   "testo": "consegna PROVVISORIA su revisione-storia-arte-V-lez02: foglio+json controllo rapido (ESITO OK entrambe le Parti), dispense, vtt, rapporto. Video a pezzi NON ancora caricati (13/72 voci Kore reali, compiti mancanti): li carico alla consegna finale."
-  },
-  {
-   "quando": "23/11 12:23",
-   "testo": "12:25 UTC: letto DALLA_MASTER (FERMATI). Nessuna correzione bloccante per lez02. In attesa delle voci Kore (13/72) e dei compiti: mi riattiva Sara. Consegna provvisoria già sul ramo revisione-storia-arte-V-lez02 (video a pezzi da caricare alla consegna finale)."
+   "quando": "09/12 20:29",
+   "testo": "ripresa, rifacimento con modello approvato"
   }
  ],
- "materia": "Storia dell'arte V",
- "lezione": "Lezione 2 · Il Romanticismo",
- "docente": "Prof. Giorgio Mazzotti",
- "aggiornato": "2026-11-23 12:23:49"
+ "aggiornato": "2026-12-09 20:29:34"
 }
