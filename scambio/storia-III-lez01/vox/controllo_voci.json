@@ -1,0 +1,604 @@
+{
+ "PI7": {
+  "somiglianza": 1.0,
+  "durata_s": 7.91,
+  "bordo_fine": 0.0,
+  "trascrizione": "Facciamo un riepilogo di quello che hai appena visto. La strategia dei vescovi conti. Guarda lo schema e ripeti ad alta voce.",
+  "gruppo": true
+ },
+ "PI1": {
+  "somiglianza": 0.952,
+  "durata_s": 9.28,
+  "bordo_fine": 0.0,
+  "trascrizione": "Facciamo un riepilogo di quello che è appena visto, la frammentazione del potere. Guarda lo schema e ripeti ad alta voce.",
+  "gruppo": true
+ },
+ "SC2_1": {
+  "somiglianza": 0.947,
+  "durata_s": 9.14,
+  "bordo_fine": 0.0,
+  "trascrizione": "I, sotto Carlo Magno il vassallo riceve un territorio in beneficio, da sfruttare economicamente, in cambio di sostegno militare.",
+  "gruppo": true
+ },
+ "PI2": {
+  "somiglianza": 0.95,
+  "durata_s": 8.43,
+  "bordo_fine": 0.0,
+  "trascrizione": "Facciamo un riepilogo di quello che è appena visto. Vassalli e feudo. Guarda lo schema e ripeti ad alta voce.",
+  "gruppo": true
+ },
+ "PI8": {
+  "somiglianza": 1.0,
+  "durata_s": 8.52,
+  "bordo_fine": 0.0,
+  "trascrizione": "Facciamo un riepilogo di quello che hai appena visto. Ottone terzo e la fine della dinastia. Guarda lo schema e ripeti ad alta voce.",
+  "gruppo": true
+ },
+ "SC2_2": {
+  "somiglianza": 1.0,
+  "durata_s": 8.12,
+  "bordo_fine": 0.0,
+  "trascrizione": "Secondo, alla morte del vassallo la Terra tornava al re, ma con il tempo questo meccanismo si rompe.",
+  "gruppo": true
+ },
+ "PI3": {
+  "somiglianza": 1.0,
+  "durata_s": 9.31,
+  "bordo_fine": 0.0,
+  "trascrizione": "Facciamo un riepilogo di quello che hai appena visto. Le nuove invasioni e l'incastellamento. Guarda lo schema e ripeti ad alta voce.",
+  "gruppo": true
+ },
+ "SC1_1": {
+  "somiglianza": 0.938,
+  "durata_s": 7.79,
+  "bordo_fine": 0.0,
+  "trascrizione": "Primo, tra il X e l'undicesimo secolo, l'Europa occidentale vive una profonda trasformazione politica.",
+  "gruppo": true
+ },
+ "SC2_3": {
+  "somiglianza": 0.824,
+  "durata_s": 8.23,
+  "bordo_fine": 0.0,
+  "trascrizione": "Terzo, nel 877, il capitolare di Quierisi rende ereditarie le cariche e i benefici dei grandi feudatari.",
+  "gruppo": true
+ },
+ "PI4": {
+  "somiglianza": 1.0,
+  "durata_s": 9.51,
+  "bordo_fine": 0.0,
+  "trascrizione": "Facciamo un riepilogo di quello che hai appena visto, i poteri di banno e la rete di relazioni. Guarda lo schema e ripeti ad alta voce.",
+  "gruppo": true
+ },
+ "SC1_2": {
+  "somiglianza": 1.0,
+  "durata_s": 7.63,
+  "bordo_fine": 0.0,
+  "trascrizione": "Secondo, dopo la fine dell'impero carolingio, il territorio si divide nei regni di Francia, Germania e Italia.",
+  "gruppo": true
+ },
+ "PI5": {
+  "somiglianza": 0.923,
+  "durata_s": 8.23,
+  "bordo_fine": 0.0,
+  "trascrizione": "Facciamo un riepilogo di quello che hai appisto, Francia e Italia. Guarda lo schema e ripeti ad alta voce.",
+  "gruppo": true
+ },
+ "SC2_4": {
+  "somiglianza": 0.8,
+  "durata_s": 9.01,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quarto, nel 137, la Costituio De Feudis estende l'ereditarietà ai feudatari minori, i valvasori.",
+  "gruppo": true
+ },
+ "SC1_3": {
+  "somiglianza": 1.0,
+  "durata_s": 4.78,
+  "bordo_fine": 0.0,
+  "trascrizione": "Terzo, il potere dei sovrani si indebolisce drasticamente.",
+  "gruppo": true
+ },
+ "PI6": {
+  "somiglianza": 0.809,
+  "durata_s": 9.2,
+  "bordo_fine": 0.0,
+  "trascrizione": "Facciamo un riepilogo di quello che è appisto. Ottone I è il Sacro Romano Impero. Guarda lo schema e ripeti ad alta voce.",
+  "gruppo": true
+ },
+ "SC2_5": {
+  "somiglianza": 1.0,
+  "durata_s": 6.4,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quinto. Il termine germanico feudo sostituisce beneficio e nasce il sistema feudale.",
+  "gruppo": true
+ },
+ "SC1_4": {
+  "somiglianza": 0.909,
+  "durata_s": 9.14,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quarto, le grandi famiglie aristocratiche governano in modo autonomo, in un mosaico di contee, marchesati, educati.",
+  "gruppo": true
+ },
+ "SC3_1": {
+  "somiglianza": 0.938,
+  "durata_s": 6.68,
+  "bordo_fine": 0.0,
+  "trascrizione": "Primo, la debolezza dei poteri centrali lascia l'Europa esposta a una nuova onda di attacchi.",
+  "gruppo": true
+ },
+ "SC5_4": {
+  "somiglianza": 1.0,
+  "durata_s": 9.45,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quarto, al centro c'è lo Stato della Chiesa. Il sud è diviso tra domini longobardi, territori bizantini e la Sicilia conquistata dagli arabi.",
+  "gruppo": true
+ },
+ "SC3_2": {
+  "somiglianza": 1.0,
+  "durata_s": 9.12,
+  "bordo_fine": 0.0,
+  "trascrizione": "Secondo, i saraceni sono pirati musulmani dall'Africa del Nord e dalla Sicilia. Gli ungari sono una popolazione asiatica.",
+  "gruppo": true
+ },
+ "SC4_3": {
+  "somiglianza": 0.929,
+  "durata_s": 7.08,
+  "bordo_fine": 0.0,
+  "trascrizione": "Terzo. Le corvée sono giornate di lavoro obbligatorie e gratuite da parte dei contadini.",
+  "gruppo": true
+ },
+ "SC6_1": {
+  "somiglianza": 0.811,
+  "durata_s": 7.01,
+  "bordo_fine": 0.0,
+  "trascrizione": "Primo in Germania la svolta arriva con la dinastia di Sassonia, Enrico I lucellatore e poi Ottone I.",
+  "gruppo": true
+ },
+ "SC3_3": {
+  "somiglianza": 1.0,
+  "durata_s": 8.13,
+  "bordo_fine": 0.0,
+  "trascrizione": "Terzo, i Normanni, o vichinghi, sono navigatori della Scandinavia e si stabiliscono in zone come la Normandia.",
+  "gruppo": true
+ },
+ "SC4_4": {
+  "somiglianza": 1.0,
+  "durata_s": 6.46,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quarto, gli storici moderni hanno superato l'idea classica della piramide feudale.",
+  "gruppo": true
+ },
+ "SC3_4": {
+  "somiglianza": 0.941,
+  "durata_s": 8.82,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quarto, i signori locali fortificano i villaggi con pallizzate, fossati e castelli di pietra. È l'incastellamento.",
+  "gruppo": true
+ },
+ "SC6_3": {
+  "somiglianza": 0.865,
+  "durata_s": 8.55,
+  "bordo_fine": 0.0,
+  "trascrizione": "Nel 962 è incoronato imperatore a Roma da Papa Giovanni XII e nasce il Sacro Romano Impero Germanico.",
+  "gruppo": true
+ },
+ "SC4_5": {
+  "somiglianza": 1.0,
+  "durata_s": 7.48,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quinto, la realtà era una complessa rete di relazioni con frequenti conflitti di interesse e guerre locali.",
+  "gruppo": true
+ },
+ "SC6_4": {
+  "somiglianza": 1.0,
+  "durata_s": 6.12,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quarto. Il nuovo impero esclude la Francia ed è incentrato sulla Germania e sull'Italia.",
+  "gruppo": true
+ },
+ "SC3_5": {
+  "somiglianza": 1.0,
+  "durata_s": 8.2,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quinto, i castelli diventano microcosmi autosufficienti e rafforzano il controllo del Signore sul territorio.",
+  "gruppo": true
+ },
+ "SC5_1": {
+  "somiglianza": 0.85,
+  "durata_s": 9.1,
+  "bordo_fine": 0.0,
+  "trascrizione": "I, in Francia la frammentazione porta all'ascesa dei capetingi nel 987, con l'elezione al re di Ugo Capeto.",
+  "gruppo": true
+ },
+ "SC6_5": {
+  "somiglianza": 0.828,
+  "durata_s": 6.27,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quinto, con il privilegium o tonis, l'elezione del Papa richiede il consens dell'Imperatore.",
+  "gruppo": true
+ },
+ "SC4_1": {
+  "somiglianza": 1.0,
+  "durata_s": 5.5,
+  "bordo_fine": 0.0,
+  "trascrizione": "Primo, con l'indebolimento del re, i signori locali si appropriano dei poteri di banno.",
+  "gruppo": true
+ },
+ "SC5_2": {
+  "somiglianza": 1.0,
+  "durata_s": 5.52,
+  "bordo_fine": 0.0,
+  "trascrizione": "Secondo, il loro potere effettivo è limitato alla regione tra Parigi e Orléans.",
+  "gruppo": true
+ },
+ "SC4_2": {
+  "somiglianza": 0.923,
+  "durata_s": 8.1,
+  "bordo_fine": 0.0,
+  "trascrizione": "Secondo, sono diritti originariamente regi, difesa militare, giustizia, riscossione delle tasse e corvet.",
+  "gruppo": true
+ },
+ "SC5_3": {
+  "somiglianza": 1.0,
+  "durata_s": 8.11,
+  "bordo_fine": 0.0,
+  "trascrizione": "Terzo, in Italia il nord e il centro fanno parte del regno d'Italia, conteso tra grandi famiglie aristocratiche.",
+  "gruppo": true
+ },
+ "SC7_1": {
+  "somiglianza": 0.889,
+  "durata_s": 7.5,
+  "bordo_fine": 0.0,
+  "trascrizione": "I, per contrastare l'ereditarietà dei feudi, Ottone I affida i poteri pubblici e i territori ai vescovi.",
+  "gruppo": true
+ },
+ "M1_3": {
+  "somiglianza": 1.0,
+  "durata_s": 1.95,
+  "bordo_fine": 0.0,
+  "trascrizione": "Sul quale sorge un castello.",
+  "gruppo": true
+ },
+ "SC8_3": {
+  "somiglianza": 0.842,
+  "durata_s": 4.84,
+  "bordo_fine": 0.0,
+  "trascrizione": "Stringe un forte legame con il Papa Silvestro II.",
+  "gruppo": true
+ },
+ "SC8_4": {
+  "somiglianza": 1.0,
+  "durata_s": 6.21,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quarto, i suoi piani falliscono a causa delle rivolte dell'aristocrazia romana.",
+  "gruppo": true
+ },
+ "SC7_2": {
+  "somiglianza": 0.929,
+  "durata_s": 5.7,
+  "bordo_fine": 0.0,
+  "trascrizione": "Secondo, i vescovi hanno l'bligo del celibato e non possono avere figli legittimi.",
+  "gruppo": true
+ },
+ "M1_4": {
+  "somiglianza": 1.0,
+  "durata_s": 3.38,
+  "bordo_fine": 0.0,
+  "trascrizione": "I vassalli che conquistano autonomia.",
+  "gruppo": true
+ },
+ "SC8_5": {
+  "somiglianza": 0.875,
+  "durata_s": 7.07,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quinto. Con la sua morte prematura nel 1200 senza eredi, si estingue la dinastia degli attoni.",
+  "gruppo": true
+ },
+ "SC7_3": {
+  "somiglianza": 1.0,
+  "durata_s": 6.89,
+  "bordo_fine": 0.0,
+  "trascrizione": "Terzo, alla loro morte i feudi tornano automaticamente nelle mani del sovrano, che può riassegnarli.",
+  "gruppo": true
+ },
+ "M1_5": {
+  "somiglianza": 1.0,
+  "durata_s": 2.61,
+  "bordo_fine": 0.0,
+  "trascrizione": "e creano propri vassalli.",
+  "gruppo": true
+ },
+ "M1_0": {
+  "somiglianza": 1.0,
+  "durata_s": 5.84,
+  "bordo_fine": 0.0,
+  "trascrizione": "Costruiamo la mappa. Che cos'è il sistema feudale? Partiamo dai sovrani.",
+  "gruppo": true
+ },
+ "SC7_4": {
+  "somiglianza": 1.0,
+  "durata_s": 3.06,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quarto, è la strategia dei vescovi conti.",
+  "gruppo": true
+ },
+ "M2_0": {
+  "somiglianza": 0.941,
+  "durata_s": 9.49,
+  "bordo_fine": 0.0,
+  "trascrizione": "Costruiamo la mappa. Quali sono le principali realtà politiche intorno all'anno 1000? Le formazioni statali europee.",
+  "gruppo": true
+ },
+ "M1_1": {
+  "somiglianza": 1.0,
+  "durata_s": 3.03,
+  "bordo_fine": 0.0,
+  "trascrizione": "I sovrani concedono ai loro vassalli.",
+  "gruppo": true
+ },
+ "SC8_1": {
+  "somiglianza": 0.923,
+  "durata_s": 5.04,
+  "bordo_fine": 0.0,
+  "trascrizione": "Primo, i successori di Ottone I cercano di portare avanti i suoi progetti.",
+  "gruppo": true
+ },
+ "M2_1": {
+  "somiglianza": 1.0,
+  "durata_s": 1.29,
+  "bordo_fine": 0.0,
+  "trascrizione": "Sono la Francia.",
+  "gruppo": true
+ },
+ "M1_2": {
+  "somiglianza": 1.0,
+  "durata_s": 0.85,
+  "bordo_fine": 0.0,
+  "trascrizione": "Un feudo.",
+  "gruppo": true
+ },
+ "SC8_2": {
+  "somiglianza": 0.9,
+  "durata_s": 9.33,
+  "bordo_fine": 0.0,
+  "trascrizione": "Secondo, Ottone II sogna la Renovatio Imperi, la rinascita dell'antico impero romano, e trasferisce la sua corte a Roma.",
+  "gruppo": true
+ },
+ "M2_2": {
+  "somiglianza": 1.0,
+  "durata_s": 0.98,
+  "bordo_fine": 0.0,
+  "trascrizione": "E l'Italia.",
+  "gruppo": true
+ },
+ "M2_3": {
+  "somiglianza": 1.0,
+  "durata_s": 1.24,
+  "bordo_fine": 0.0,
+  "trascrizione": "E la Germania?",
+  "gruppo": true
+ },
+ "M2_9": {
+  "somiglianza": 1.0,
+  "durata_s": 2.75,
+  "bordo_fine": 0.0,
+  "trascrizione": "che fonda il Sacro Romano Impero Germanico.",
+  "gruppo": true
+ },
+ "LG4": {
+  "somiglianza": 0.923,
+  "durata_s": 6.4,
+  "bordo_fine": 0.0,
+  "trascrizione": "Valvassori, i feudatari minori a cui la Costitutio de feudis estende l'ereditarietà.",
+  "gruppo": true
+ },
+ "M2_4": {
+  "somiglianza": 1.0,
+  "durata_s": 1.84,
+  "bordo_fine": 0.0,
+  "trascrizione": "E i domini normanni.",
+  "gruppo": true
+ },
+ "M2_10": {
+  "somiglianza": 1.0,
+  "durata_s": 7.07,
+  "bordo_fine": 0.0,
+  "trascrizione": "I domini normanni comprendono il Ducato di Normandia, il Regno d'Inghilterra e il Regno di Sicilia.",
+  "gruppo": true
+ },
+ "LG5": {
+  "somiglianza": 0.85,
+  "durata_s": 9.78,
+  "bordo_fine": 0.0,
+  "trascrizione": "Capitolare di Querzi, emanato nel 877 da Carlo il Calvo, rende ereditarie le cariche e i benefici dei grandi feudatari.",
+  "gruppo": true
+ },
+ "M2_5": {
+  "somiglianza": 1.0,
+  "durata_s": 3.84,
+  "bordo_fine": 0.0,
+  "trascrizione": "La Francia è frammentata in domini feudali.",
+  "gruppo": true
+ },
+ "LG0": {
+  "somiglianza": 1.0,
+  "durata_s": 3.5,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo le parole chiave della lezione.",
+  "gruppo": true
+ },
+ "LG6": {
+  "somiglianza": 0.812,
+  "durata_s": 9.62,
+  "bordo_fine": 0.0,
+  "trascrizione": "Costituzio De Feudis, emanata nel 1037 dall'imperatore Corrado II, estende l'ereditarietà ai feudatari minori.",
+  "gruppo": true
+ },
+ "M2_6": {
+  "somiglianza": 1.0,
+  "durata_s": 2.78,
+  "bordo_fine": 0.0,
+  "trascrizione": "E dove sale al trono la famiglia dei capetingi.",
+  "gruppo": true
+ },
+ "LG1": {
+  "somiglianza": 1.0,
+  "durata_s": 6.14,
+  "bordo_fine": 0.0,
+  "trascrizione": "Vassallo, il fedele del sovrano, che riceve un territorio in cambio di sostegno militare.",
+  "gruppo": true
+ },
+ "M2_7": {
+  "somiglianza": 1.0,
+  "durata_s": 8.16,
+  "bordo_fine": 0.0,
+  "trascrizione": "L'Italia è divisa in Regno d'Italia, Stato della Chiesa, Domini Longobardi, Arabi e Bizantini.",
+  "gruppo": true
+ },
+ "LG7": {
+  "somiglianza": 0.865,
+  "durata_s": 9.47,
+  "bordo_fine": 0.0,
+  "trascrizione": "In castellamento, il fenomeno per cui i signori locali fortificano i villaggi con pallizzate, fossati e castelli di pietra.",
+  "gruppo": true
+ },
+ "LG2": {
+  "somiglianza": 1.0,
+  "durata_s": 7.4,
+  "bordo_fine": 0.0,
+  "trascrizione": "Beneficio. Il territorio concesso al vassallo da sfruttare economicamente. In latino beneficium.",
+  "gruppo": true
+ },
+ "LG8": {
+  "somiglianza": 0.929,
+  "durata_s": 9.1,
+  "bordo_fine": 0.0,
+  "trascrizione": "Poteri di banno, diritti originariamente regi, difesa militare, giustizia, riscossione delle tasse e corvée.",
+  "gruppo": true
+ },
+ "M2_8": {
+  "somiglianza": 0.857,
+  "durata_s": 3.18,
+  "bordo_fine": 0.0,
+  "trascrizione": "La Germania è governata da Ottone I.",
+  "gruppo": true
+ },
+ "LG3": {
+  "somiglianza": 1.0,
+  "durata_s": 7.83,
+  "bordo_fine": 0.0,
+  "trascrizione": "Feudo, il termine germanico che sostituisce progressivamente beneficio, e dà il nome al sistema feudale.",
+  "gruppo": true
+ },
+ "LG9": {
+  "somiglianza": 0.909,
+  "durata_s": 5.22,
+  "bordo_fine": 0.0,
+  "trascrizione": "Corvée, giornate di lavoro obbligatorie e gratuite da parte dei contadini.",
+  "gruppo": true
+ },
+ "LG10": {
+  "somiglianza": 0.952,
+  "durata_s": 8.08,
+  "bordo_fine": 0.0,
+  "trascrizione": "Vescovi Conti. I Vescovi a cui Ottone I affida i poteri pubblici e i territori, perché non possono avere figli legittimi.",
+  "gruppo": true
+ },
+ "RV3": {
+  "somiglianza": 0.909,
+  "durata_s": 12.07,
+  "bordo_fine": 0.0,
+  "trascrizione": "Argomento 3. Saraceni, ungari e normanni attaccano l'Europa. I signori locali rispondono con l'intastellamento. Palizzate, fossati e castelli di pietra.",
+  "gruppo": true
+ },
+ "RV8": {
+  "somiglianza": 0.818,
+  "durata_s": 10.15,
+  "bordo_fine": 0.0,
+  "trascrizione": "Argomento 8. Ottone II sogna la Renovatio Imperi, ma i suoi piani falliscono, e nel 1200 la dinastia degli Ottoni si estingue.",
+  "gruppo": true
+ },
+ "RV4": {
+  "somiglianza": 0.957,
+  "durata_s": 10.56,
+  "bordo_fine": 0.0,
+  "trascrizione": "Argomento 4. I signori locali si appropriano dei poteri di banno, più che una piramide feudale, c'è una complessa rete di relazioni.",
+  "gruppo": true
+ },
+ "LG11": {
+  "somiglianza": 0.882,
+  "durata_s": 8.86,
+  "bordo_fine": 0.0,
+  "trascrizione": "Privilegium otonis, il documento del 962, per cui l'elezione del Papa richiede il consenso dell'imperatore.",
+  "gruppo": true
+ },
+ "RV5": {
+  "somiglianza": 0.923,
+  "durata_s": 11.54,
+  "bordo_fine": 0.0,
+  "trascrizione": "Argomento 5. In Francia salgono al trono i capetingi. L'Italia è frammentata tra Regno d'Italia, Stato della Chiesa, e domini longomardi bizantini e arabi.",
+  "gruppo": true
+ },
+ "MF_0": {
+  "somiglianza": 0.939,
+  "durata_s": 13.45,
+  "bordo_fine": 0.0,
+  "trascrizione": "La map finale della lezione. Rivediamo una dopo l'altra le due mappe che hai costruito. Che cos'è il sistema feudale, e quali sono le principali realtà politiche intorno all'anno 1000?",
+  "gruppo": true
+ },
+ "LG12": {
+  "somiglianza": 0.846,
+  "durata_s": 7.57,
+  "bordo_fine": 0.0,
+  "trascrizione": "Renovatio Imperi, il sogno di Ottone II, la rinascita dell'antico impero romano.",
+  "gruppo": true
+ },
+ "SP_0": {
+  "somiglianza": 1.0,
+  "durata_s": 14.8,
+  "bordo_fine": 0.0,
+  "trascrizione": "Prima di cominciare la seconda parte, ripassiamo insieme la prima. Quattro argomenti. La frammentazione del potere, i vassalli e il feudo, le nuove invasioni e l'incastellamento, i poteri di banno e la rete di relazioni.",
+  "gruppo": true
+ },
+ "RFV1": {
+  "somiglianza": 0.8,
+  "durata_s": 2.83,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripasso finale. Argom per argomento.",
+  "gruppo": true
+ },
+ "RV7": {
+  "somiglianza": 0.95,
+  "durata_s": 9.09,
+  "bordo_fine": 0.0,
+  "trascrizione": "Argomento 7. Con la strategia dei vescovi conti, i feudi tornano al sovrano, perché i vescovi non hanno figli legittimi.",
+  "gruppo": true
+ },
+ "SP_3": {
+  "somiglianza": 0.97,
+  "durata_s": 16.09,
+  "bordo_fine": 0.0,
+  "trascrizione": "Terzo argomento. Saraceni, ungari e normanni attaccano l'Europa. I signori locali, senza aspettare il re, costruiscono pallizzate, fossati e castelli di pietra. È l'incastellamento che consolida il loro controllo sul territorio.",
+  "gruppo": true
+ },
+ "RV1": {
+  "somiglianza": 0.97,
+  "durata_s": 12.89,
+  "bordo_fine": 0.0,
+  "trascrizione": "Argomento 1. Dopo la fine dell'impero carolingio, l'Europa si divide nei regni di Francia, Germania e Italia. Il potere dei sovrani si indebolisce e le grandi famiglie aristocratiche governano in autonomia.",
+  "gruppo": true
+ },
+ "FINV1": {
+  "somiglianza": 0.938,
+  "durata_s": 14.49,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ricapitoliamo questa seconda parte. Francia e Italia, Ottone I e il Sacro Romano Impero, la strategia dei vescovi conti, Ottone II e la fine della dinastia. Con questo si chiude la lezione.",
+  "gruppo": true
+ },
+ "COMPI": {
+  "somiglianza": 1.0,
+  "durata_s": 0.73,
+  "bordo_fine": 0.0,
+  "trascrizione": "Compiti",
+  "gruppo": true
+ }
+}
