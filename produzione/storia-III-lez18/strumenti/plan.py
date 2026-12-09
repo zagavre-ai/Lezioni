@@ -1,0 +1,61 @@
+# Piano della lezione 18 · Storia III · Il Seicento: argomenti, card (testo delle slide del prof), tempi originali (s), approfondimenti
+import json
+SEGS=json.load(open('/home/user/w/asr/trasc_prof.json'))
+MATERIA='STORIA III'
+TITOLO='Il Seicento, un secolo di crisi e trasformazioni'
+TITOLO_BREVE='Il Seicento'
+CAP={}
+ARG=[
+ dict(n=1,tit="La crisi del Seicento: clima, agricoltura e popolazione",slide="Il Seicento: clima, agricoltura e demografia",
+      kw=["piccola era glaciale","carestie","mortalità","matrimoni tardivi"],
+      segs=[(34,77)],
+      cards=[("**Un'epoca di grandi contrasti:** il XVII secolo è un periodo di grave difficoltà ma anche di importanti trasformazioni e innovazioni.",208.6),
+             ("**I fattori negativi:** caratterizzato da cambiamenti climatici, carestie, guerre continue e il ritorno della peste.",219.2),
+             ("**I fattori positivi:** avvio di una profonda transizione economica, ascesa di nuove potenze globali e nascita della scienza moderna.",233.3),
+             ("**La piccola era glaciale:** brusco calo delle temperature e aumento delle piogge estive con conseguente rovina dei raccolti.",276.7),
+             ("**Crisi dei suoli:** l'eccessivo sfruttamento agricolo del Cinquecento impoverisce i terreni, riducendo la disponibilità di cibo.",359.0),
+             ("**Crollo demografico:** la malnutrizione aumenta la mortalità; l'incertezza economica spinge a matrimoni tardivi, bloccando le nascite.",411.8)],
+      photos=[],ap=[('AP1',358.0)]),
+ dict(n=2,tit="La peste, la guerra e le trasformazioni economiche",slide="La peste, la guerra e l'economia del Seicento",
+      kw=["peste","Guerra dei Trent'anni","rivolte popolari","industria a domicilio"],
+      segs=[(78,113)],
+      cards=[("**Diffusione del contagio:** la peste colpisce tutta Europa a partire dagli anni Venti del Seicento, decimando le grandi città (Milano perde metà degli abitanti).",422.8),
+             ("**Il ruolo degli eserciti:** i soldati della Guerra dei Trent'anni, spostandosi continuamente in ambienti malsani, agiscono da principale veicolo di contagio.",441.5),
+             ("**Impatto psicologico:** il ritorno della paura alimenta superstizioni, processioni religiose (che aumentano i contagi) e la ricerca di capri espiatori.",472.1),
+             ("**Povertà e rivolte urbane:** il calo dei salari, i licenziamenti e l'aumento delle tasse sulla farina scatenano violente sommosse popolari.",492.2),
+             ("**Riconversione agricola:** il calo della domanda di cereali spinge i proprietari a diversificare, ampliando i terreni per il pascolo e l'allevamento più redditizi.",546.3),
+             ("**Industria a domicilio:** per integrare i redditi insufficienti, intere famiglie contadine lavorano i tessuti nelle proprie abitazioni per conto di mercanti imprenditori.",592.4)],
+      photos=[],ap=[('AP2',471.0)]),
+ dict(n=3,tit="I nuovi equilibri mondiali e il declino italiano",slide="I nuovi equilibri mondiali e il declino italiano",
+      kw=["potenze atlantiche","declino della Spagna","dominio spagnolo","corporazioni"],
+      segs=[(114,124)],
+      cards=[("**Il crollo della Spagna:** perde la sua centralità a causa di guerre continue, bancarotte e una gestione politica fallimentare.",662.8),
+             ("**Il declino italiano:** la penisola soffre la concorrenza straniera e le fortissime tasse imposte dal dominio spagnolo, perdendo il primato nei commerci mediterranei.",670.6),
+             ("**L'ascesa delle potenze atlantiche:** Province Unite (Olanda), Inghilterra e Francia dominano le rotte oceaniche verso America e Asia.",687.6)],
+      photos=[],ap=[('AP3',717.0)]),
+ dict(n=4,tit="Il controllo sociale e la caccia alle streghe",slide="Il controllo sociale e la caccia alle streghe",
+      kw=["Controriforma","clausura","ghetti","caccia alle streghe"],
+      segs=[(125,157)],
+      cards=[("**Disciplinamento delle vite:** le istituzioni ecclesiastiche (sia cattoliche che protestanti) impongono rigide norme di comportamento su azioni e coscienze.",718.1),
+             ("**Istituzionalizzazione della clausura:** le donne nobili non destinate al matrimonio vengono forzate a entrare nei monasteri per preservare i patrimoni familiari.",763.4),
+             ("**Demonizzazione e intolleranza:** migliaia di donne (soprattutto povere, sole o emarginate) vengono accusate di patti con il demonio e stregoneria.",827.8),
+             ("**Processi e torture:** l'Inquisizione e i tribunali protestanti usano torture dolorose per estorcere confessioni, concludendo i processi con il rogo.",848.4),
+             ("**Inasprimento delle persecuzioni:** forte repressione contro le minoranze etniche, i poveri e le comunità ebraiche, costrette a vivere nei ghetti urbani.",881.4),
+             ("**Un fenomeno misogino:** testi dell'epoca (come il *Malleus Maleficarum*) teorizzano una presunta inferiorità e debolezza della fede femminile.",926.4)],
+      photos=[],ap=[('AP4',948.0)]),
+ dict(n=5,tit="La rivoluzione scientifica e la cultura barocca",slide="La rivoluzione scientifica e la cultura barocca",
+      kw=["metodo sperimentale","Galileo Galilei","Newton","Cartesio","accademie"],
+      segs=[(158,236)],
+      cards=[("**Un nuovo approccio mentale:** superamento del sapere tradizionale basato sull'autorità religiosa e sui testi antichi.",950.1),
+             ("**Il metodo sperimentale:** la scienza si fonda ora sull'osservazione diretta della natura, sulla raccolta di dati empirici e su verifiche di laboratorio.",991.2),
+             ("**I nuovi strumenti scientifici:** l'invenzione e il perfezionamento del microscopio e del cannocchiale permettono di esplorare l'infinitamente piccolo e l'infinitamente grande.",1038.2),
+             ("**Galileo Galilei:** applica il cannocchiale all'astronomia, dimostra la validità della teoria copernicana (eliocentrismo) e viene condannato per eresia dall'Inquisizione.",1042.5),
+             ("**Isaac Newton:** porta al massimo rigore il metodo scientifico formulando nel 1687 la legge della gravitazione universale.",1151.0),
+             ("**René Descartes (Cartesio):** introduce il razionalismo filosofico e il dubbio sistematico come base di ogni conoscenza (*Cogito, ergo sum*).",1174.2),
+             ("**Le Accademie:** nascono libere associazioni di intellettuali (come i Lincei a Roma o la Crusca a Firenze) esterne alle università per favorire lo scambio scientifico e letterario.",1213.2),
+             ("**Il controllo degli Stati:** le monarchie nazionali (es. in Francia) finanziano e proteggono le accademie per utilizzarle a fini di propaganda culturale.",1235.8),
+             ("**L'Arte Barocca:** stile grandioso e bizzarro che esalta lo stupore e la teatralità, riflettendo le profonde inquietudini e le contraddizioni di un secolo tormentato.",1271.3)],
+      photos=[],ap=[('AP5',1108.0),('AP6',1270.0)]),
+]
+DROP_TXT={'Um','Uh','Okay.','Mm-hmm.','La','Quindi.','Uh ','Um '}
+DROP_IDX={11,20,35,126,151,163,174,182,211,230}
