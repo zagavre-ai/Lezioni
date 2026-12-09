@@ -2,7 +2,506 @@
  "tag": "storia-III-lez16",
  "parti": {
   "1": {
-   "stato": "IN_MONTAGGIO"
+   "stato": "IN_MONTAGGIO",
+   "titolo": "L'EUROPA DEL CINQUECENTO: ECONOMIA E SOCIETÀ",
+   "quiz_ok": "si",
+   "fermi_ok": "si",
+   "sub_ok": "si",
+   "video": "Storia_Lez16_Parte1_1080p.mp4",
+   "durata_s": 3986.2,
+   "durata": "66:26.2",
+   "fotogrammi": 119585,
+   "fotogrammi_attesi": 119585,
+   "peso_MB": 346.9,
+   "vtt": "Storia_Lez16_Parte1.vtt",
+   "scheda": {
+    "materia": "Storia",
+    "titolo": "L'EUROPA DEL CINQUECENTO: ECONOMIA E SOCIETÀ · Parte 1",
+    "durata_s": 3986.17,
+    "argomenti": [
+     {
+      "n": 1,
+      "titolo": "La rinascita demografica e urbana",
+      "inizio_s": 210.317,
+      "quiz_s": 945.848
+     },
+     {
+      "n": 2,
+      "titolo": "Le trasformazioni agricole e il ritorno alla terra",
+      "inizio_s": 1015.181,
+      "quiz_s": 1203.313
+     },
+     {
+      "n": 3,
+      "titolo": "Il caso inglese: le «enclosures»",
+      "inizio_s": 1272.646,
+      "quiz_s": 1797.677
+     },
+     {
+      "n": 4,
+      "titolo": "La rivoluzione dei prezzi e l'inflazione",
+      "inizio_s": 1867.01,
+      "quiz_s": 2211.674
+     },
+     {
+      "n": 5,
+      "titolo": "Verso un'economia-mondo e il proto-capitalismo",
+      "inizio_s": 2281.007,
+      "quiz_s": 2798.972
+     },
+     {
+      "n": 6,
+      "titolo": "Società del Cinquecento: famiglia e condizione femminile",
+      "inizio_s": 2868.305,
+      "quiz_s": 3093.837
+     },
+     {
+      "n": 7,
+      "titolo": "Assistenza, povertà e il controllo sociale",
+      "inizio_s": 3163.17,
+      "quiz_s": 3363.768
+     }
+    ],
+    "quiz": {
+     "Q1": {
+      "title": "Quiz 1 · La rinascita demografica e urbana",
+      "items": [
+       {
+        "p": "Quanti abitanti ha circa l'Europa nel 1600?",
+        "a": "Circa 90 milioni",
+        "w": [
+         "Circa 45 milioni",
+         "Circa 60 milioni",
+         "Circa 120 milioni"
+        ],
+        "e": "La popolazione europea passa da 45 milioni (anno 1400) a circa 90 milioni nel 1600."
+       },
+       {
+        "p": "Dopo quali eventi comincia il boom della popolazione?",
+        "a": "Dopo le pesti del Trecento",
+        "w": [
+         "Dopo le guerre di religione",
+         "Dopo la scoperta dell'America",
+         "Dopo la Riforma protestante"
+        ],
+        "e": "Il boom della popolazione arriva dopo le pesti del Trecento."
+       },
+       {
+        "p": "Quale di queste è una causa della crescita demografica?",
+        "a": "La diminuzione delle carestie",
+        "w": [
+         "L'aumento delle epidemie",
+         "Il calo dei raccolti",
+         "La chiusura delle città"
+        ],
+        "e": "Le cause: diminuzione delle carestie, attenuazione delle epidemie e miglioramento delle condizioni di vita."
+       },
+       {
+        "p": "Quale città supera i 200.000 abitanti?",
+        "a": "Napoli",
+        "w": [
+         "Parigi",
+         "Madrid",
+         "Roma"
+        ],
+        "e": "Napoli supera i 200.000 abitanti, mentre Londra quadruplica la sua popolazione."
+       },
+       {
+        "p": "Dove vive ancora la maggioranza degli europei?",
+        "a": "In villaggi rurali",
+        "w": [
+         "Nelle grandi capitali",
+         "Nei porti atlantici",
+         "Nelle città universitarie"
+        ],
+        "e": "Nonostante l'inurbamento, la campagna resiste: la maggioranza vive in villaggi rurali."
+       }
+      ]
+     },
+     "Q2": {
+      "title": "Quiz 2 · Le trasformazioni agricole e il ritorno alla terra",
+      "items": [
+       {
+        "p": "Che cos'è la cerealizzazione?",
+        "a": "La riduzione delle colture diversificate a favore dei cereali",
+        "w": [
+         "La vendita dei cereali all'estero",
+         "La fine della coltivazione del grano",
+         "L'abolizione delle terre comuni"
+        ],
+        "e": "I cereali sono la base alimentare della popolazione e permettono ai proprietari di massimizzare i profitti."
+       },
+       {
+        "p": "Quali opere si attuano per rispondere alla crescita della domanda di cibo?",
+        "a": "Disboscamento e bonifica dei terreni abbandonati",
+        "w": [
+         "Costruzione di nuove cattedrali",
+         "Chiusura dei mercati",
+         "Abbandono delle campagne"
+        ],
+        "e": "L'aumento della popolazione richiede più cibo: si disbosca e si bonificano i terreni abbandonati."
+       },
+       {
+        "p": "Che cosa succede nell'Europa centro-orientale?",
+        "a": "I nobili aumentano il controllo sui contadini",
+        "w": [
+         "La terra diventa un investimento per i mercanti",
+         "I contadini ottengono più libertà",
+         "Spariscono i nobili"
+        ],
+        "e": "Si parla di «rifeudalizzazione»: condizioni più dure per i contadini."
+       },
+       {
+        "p": "Che cosa succede nell'Europa occidentale?",
+        "a": "La terra diventa un investimento sicuro per mercanti e banchieri urbani",
+        "w": [
+         "La terra viene abbandonata",
+         "I nobili impongono la rifeudalizzazione",
+         "I contadini diventano nobili"
+        ],
+        "e": "La terra è gestita con spirito imprenditoriale."
+       },
+       {
+        "p": "Che cosa significa «rifeudalizzazione»?",
+        "a": "Condizioni più dure per i contadini",
+        "w": [
+         "Il ritorno dei mercanti in campagna",
+         "La fine del feudalesimo",
+         "La nascita delle banche"
+        ],
+        "e": "I nobili introducono condizioni più dure per i contadini."
+       }
+      ]
+     },
+     "Q3": {
+      "title": "Quiz 3 · Il caso inglese: le «enclosures»",
+      "items": [
+       {
+        "p": "Che cosa sono le enclosures?",
+        "a": "Le recinzioni dei campi aperti e delle terre comuni",
+        "w": [
+         "Le leggi sul commercio della lana",
+         "Le mura delle grandi città",
+         "I mercati dei villaggi"
+        ],
+        "e": "Sono la privatizzazione di campi aperti (open fields) e di terre comuni gestite dai villaggi."
+       },
+       {
+        "p": "In quale paese avviene il caso delle enclosures?",
+        "a": "In Inghilterra",
+        "w": [
+         "In Francia",
+         "In Spagna",
+         "In Italia"
+        ],
+        "e": "Il caso inglese: le «enclosures»."
+       },
+       {
+        "p": "Che cosa spinge a trasformare i campi in pascoli per gli ovini?",
+        "a": "L'altissima richiesta di lana del settore tessile",
+        "w": [
+         "La mancanza di cereali",
+         "Il calo della popolazione",
+         "Le tasse sulle città"
+        ],
+        "e": "La spinta della lana guida la trasformazione agricola."
+       },
+       {
+        "p": "Che cosa succede ai piccoli contadini?",
+        "a": "Scompaiono",
+        "w": [
+         "Diventano grandi proprietari",
+         "Ottengono nuove terre comuni",
+         "Entrano nelle compagnie commerciali"
+        ],
+        "e": "Scompaiono i piccoli contadini e i villaggi si trasformano."
+       },
+       {
+        "p": "Che cosa devono scegliere i contadini poveri privati dei diritti comuni?",
+        "a": "Il bracciantato o l'emigrazione verso le città",
+        "w": [
+         "Il commercio o la guerra",
+         "La vita monastica o la corte",
+         "L'esercito o il clero"
+        ],
+        "e": "Una massa di contadini poveri è costretta a scegliere tra il bracciantato e l'emigrazione disperata verso le città."
+       }
+      ]
+     },
+     "Q4": {
+      "title": "Quiz 4 · La rivoluzione dei prezzi e l'inflazione",
+      "items": [
+       {
+        "p": "Che cos'è la rivoluzione dei prezzi?",
+        "a": "Un fortissimo rincaro delle merci di prima necessità, in particolare del grano",
+        "w": [
+         "Un calo generale dei prezzi",
+         "L'abolizione delle tasse",
+         "Una rivolta dei mercanti"
+        ],
+        "e": "Nel XVI secolo si registra un progressivo e fortissimo rincaro."
+       },
+       {
+        "p": "Qual è la tesi tradizionale sulle cause?",
+        "a": "L'afflusso di oro e argento dalle miniere americane svaluta la moneta",
+        "w": [
+         "L'aumento della popolazione",
+         "Le guerre di religione",
+         "Le recinzioni inglesi"
+        ],
+        "e": "Un esempio di miniera è Potosí."
+       },
+       {
+        "p": "Qual è la tesi moderna sulle cause?",
+        "a": "L'aumento della domanda dovuto alla crescita demografica, con una produzione limitata",
+        "w": [
+         "L'invenzione della stampa",
+         "La chiusura dei porti",
+         "La fine delle epidemie"
+        ],
+        "e": "La causa principale è la domanda cresciuta rispetto a una produzione limitata."
+       },
+       {
+        "p": "Chi viene danneggiato dall'inflazione?",
+        "a": "Lavoratori dipendenti e braccianti",
+        "w": [
+         "Banchieri",
+         "Grandi commercianti",
+         "Proprietari terrieri"
+        ],
+        "e": "I salari non crescono al passo dei prezzi."
+       },
+       {
+        "p": "Chi è favorito dall'inflazione?",
+        "a": "Banchieri, grandi commercianti e proprietari terrieri",
+        "w": [
+         "I braccianti",
+         "I ceti più deboli",
+         "I lavoratori dipendenti"
+        ],
+        "e": "Vendono i prodotti a prezzi maggiorati."
+       }
+      ]
+     },
+     "Q5": {
+      "title": "Quiz 5 · Verso un'economia-mondo e il proto-capitalismo",
+      "items": [
+       {
+        "p": "Che cosa perde la sua centralità?",
+        "a": "Il Mediterraneo",
+        "w": [
+         "L'Atlantico",
+         "Il Mar Baltico",
+         "L'Oceano Indiano"
+        ],
+        "e": "Le rotte oceaniche dell'Atlantico diventano più importanti."
+       },
+       {
+        "p": "Quali paesi guidano l'economia-mondo?",
+        "a": "Inghilterra, Paesi Bassi e Francia",
+        "w": [
+         "Italia, Spagna e Portogallo",
+         "Russia, Polonia e Svezia",
+         "Germania, Austria e Svizzera"
+        ],
+        "e": "Sono i paesi dell'Europa atlantica."
+       },
+       {
+        "p": "Che cosa fanno i paesi del centro rispetto alle periferie?",
+        "a": "Importano materie prime ed esportano manufatti",
+        "w": [
+         "Esportano materie prime",
+         "Non commerciano",
+         "Importano solo manufatti"
+        ],
+        "e": "È la struttura «centro-periferia»."
+       },
+       {
+        "p": "Che cosa sono le Compagnie commerciali?",
+        "a": "Le prime grandi società per azioni, con monopoli di stato",
+        "w": [
+         "Associazioni di contadini",
+         "Banche senza clienti",
+         "Ordini religiosi"
+        ],
+        "e": "Un esempio è la Compagnia delle Indie orientali."
+       },
+       {
+        "p": "Su che cosa si basa il proto-capitalismo?",
+        "a": "Sulla ricerca del profitto da reinvestire continuamente",
+        "w": [
+         "Sul baratto",
+         "Sul lavoro gratuito",
+         "Sul divieto di commercio"
+        ],
+        "e": "Si sviluppano filiali bancarie, lettere di cambio e Borse, come Anversa nel 1551."
+       }
+      ]
+     },
+     "Q6": {
+      "title": "Quiz 6 · Società del Cinquecento: famiglia e condizione femminile",
+      "items": [
+       {
+        "p": "Che cosa significa che la famiglia è patriarcale?",
+        "a": "Il padre ha un potere assoluto su moglie e figli",
+        "w": [
+         "La madre decide ogni cosa",
+         "I figli governano la casa",
+         "Tutti decidono insieme"
+        ],
+        "e": "Il padre decide matrimoni o carriere monastiche."
+       },
+       {
+        "p": "Come sono considerate le donne dal sistema giuridico?",
+        "a": "Equiparate a minori o malati di mente",
+        "w": [
+         "Uguali agli uomini",
+         "Superiori ai figli",
+         "Capi di famiglia"
+        ],
+        "e": "Le donne sono escluse dal sistema giuridico."
+       },
+       {
+        "p": "A che cosa è legata la subordinazione economica delle donne?",
+        "a": "Alla dote",
+        "w": [
+         "Alle tasse",
+         "Al commercio",
+         "Al servizio militare"
+        ],
+        "e": "È una condizione di subordinazione legata alla dote."
+       },
+       {
+        "p": "Che cosa affrontano le donne del popolo?",
+        "a": "Doppi ritmi di lavoro a salari inferiori",
+        "w": [
+         "Un solo lavoro ben pagato",
+         "Nessun lavoro",
+         "Solo il lavoro in casa senza fatica"
+        ],
+        "e": "Lavorano in casa, nei campi o nella manifattura a domicilio."
+       },
+       {
+        "p": "Quale di queste è una via di sopravvivenza per le donne separate o non sposate?",
+        "a": "Il rientro forzato nella famiglia d'origine",
+        "w": [
+         "La carriera politica",
+         "Il commercio internazionale",
+         "L'università"
+        ],
+        "e": "Le altre vie: concubinato e istituti di accoglienza o prostituzione."
+       }
+      ]
+     },
+     "Q7": {
+      "title": "Quiz 7 · Assistenza, povertà e il controllo sociale",
+      "items": [
+       {
+        "p": "Che cosa fa aumentare la povertà nelle città?",
+        "a": "L'inflazione e le recinzioni agricole",
+        "w": [
+         "La fine delle pesti",
+         "La crescita dei salari",
+         "Il calo dei prezzi"
+        ],
+        "e": "Aumentano mendicanti, vagabondi, malati e orfani."
+       },
+       {
+        "p": "Come vede la povertà il mondo protestante?",
+        "a": "Spesso come una colpa morale",
+        "w": [
+         "Come un'opera di carità",
+         "Come un dono",
+         "Come una festa"
+        ],
+        "e": "Il successo economico è invece segno del benvolere divino (etica calvinista)."
+       },
+       {
+        "p": "Come vede l'assistenza il mondo cattolico sotto la Controriforma?",
+        "a": "Come un'opera di carità fondamentale",
+        "w": [
+         "Come una colpa",
+         "Come un inutile spreco",
+         "Come un compito del solo Stato"
+        ],
+        "e": "È finanziata da ricchi e istituzioni religiose."
+       },
+       {
+        "p": "A che cosa servono i grandi ospedali?",
+        "a": "A curare, ma anche a isolare e controllare i soggetti «problematici»",
+        "w": [
+         "Solo a insegnare",
+         "Solo a ospitare i mercanti",
+         "A coltivare i campi"
+        ],
+        "e": "Servono alla disciplina e al controllo sociale."
+       },
+       {
+        "p": "Quale malattia è citata tra quelle incurabili?",
+        "a": "La sifilide",
+        "w": [
+         "La peste",
+         "Il colera",
+         "Il vaiolo"
+        ],
+        "e": "I sifilitici sono tra i malati incurabili isolati negli ospedali."
+       }
+      ]
+     }
+    }
+   },
+   "timeline": [
+    [
+     "T1",
+     210.317,
+     3.7
+    ],
+    [
+     "Q1",
+     945.848,
+     67.3
+    ],
+    [
+     "T2",
+     1015.181,
+     3.7
+    ],
+    [
+     "T3",
+     1272.646,
+     3.7
+    ],
+    [
+     "T4",
+     1867.01,
+     3.7
+    ],
+    [
+     "T5",
+     2281.007,
+     3.7
+    ],
+    [
+     "T6",
+     2868.305,
+     3.7
+    ],
+    [
+     "T7",
+     3163.17,
+     3.7
+    ],
+    [
+     "GL",
+     3433.101,
+     35.567
+    ],
+    [
+     "GL",
+     3470.701,
+     41.633
+    ]
+   ]
   }
  },
  "manca": "",
@@ -25,7 +524,15 @@
   {
    "quando": "08/12 18:25",
    "testo": "Montaggio completo fatto con voci provvisorie (55 pezzi, circa 65 min, una sola Parte). Aspetto le voci Kore dal ramo voci-storia-III-lez16 (23 testi). Quiz scritti da me dalle slide: da approvare. Appena arrivano le voci: controllo, rimontaggio, controllo rapido, consegna."
+  },
+  {
+   "quando": "09/12 09:59",
+   "testo": "controllo_finale: ESITO: DA SISTEMARE: quiz"
+  },
+  {
+   "quando": "09/12 10:03",
+   "testo": "controllo_finale: ESITO: TUTTO OK"
   }
  ],
- "aggiornato": "2026-12-08 18:25:03"
+ "aggiornato": "2026-12-09 10:03:49"
 }
