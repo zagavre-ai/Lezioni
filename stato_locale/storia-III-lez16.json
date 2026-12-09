@@ -2,22 +2,22 @@
  "tag": "storia-III-lez16",
  "parti": {
   "1": {
-   "stato": "IN_MONTAGGIO",
+   "stato": "REVISIONATA",
    "titolo": "L'EUROPA DEL CINQUECENTO: ECONOMIA E SOCIETÀ",
    "quiz_ok": "si",
    "fermi_ok": "si",
-   "sub_ok": "si",
+   "sub_ok": "no",
    "video": "Storia_Lez16_Parte1_1080p.mp4",
-   "durata_s": 3986.2,
-   "durata": "66:26.2",
-   "fotogrammi": 119585,
-   "fotogrammi_attesi": 119585,
-   "peso_MB": 346.9,
+   "durata_s": 3981.0,
+   "durata": "66:21.0",
+   "fotogrammi": 119429,
+   "fotogrammi_attesi": 119429,
+   "peso_MB": 347.8,
    "vtt": "Storia_Lez16_Parte1.vtt",
    "scheda": {
     "materia": "Storia",
     "titolo": "L'EUROPA DEL CINQUECENTO: ECONOMIA E SOCIETÀ · Parte 1",
-    "durata_s": 3986.17,
+    "durata_s": 3980.97,
     "argomenti": [
      {
       "n": 1,
@@ -532,7 +532,15 @@
   {
    "quando": "09/12 10:03",
    "testo": "controllo_finale: ESITO: TUTTO OK"
+  },
+  {
+   "quando": "09/12 12:43",
+   "testo": "controllo_finale: ESITO: DA SISTEMARE: sottotitoli"
+  },
+  {
+   "quando": "09/12 12:49",
+   "testo": "Consegna sul ramo revisione-storia-III-lez16: video 66:21 (347,8 MB, CRF 21, -16,0 LUFS), vtt, timeline, scheda, compiti.json, dispensa, mappe, foglio e controllo rapido ESITO OK, rapporto. DA DECIDERE: durata 66:21 in una sola Parte; titolo completo delle slide; quiz scritti da me da approvare; mappa unica con titolo scritto da me. Miglioria non bloccante: argomento 3, pezzo D3_2 (circa 5 min) su una sola slide con una card accesa. Dettagli nel RAPPORTO_REVISIONE.md."
   }
  ],
- "aggiornato": "2026-12-09 10:03:49"
+ "aggiornato": "2026-12-09 12:49:14"
 }
