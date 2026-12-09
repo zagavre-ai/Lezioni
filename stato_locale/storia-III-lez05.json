@@ -1,0 +1,39 @@
+{
+ "tag": "storia-III-lez05",
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
+ "manca": "",
+ "serve_master": [
+  {
+   "quando": "09/12 11:44",
+   "testo": "voci pronte da generare: ramo voci-storia-III-lez05, scambio/storia-III-lez05/testi_voci.json (12 voci, 822 parole). Nota: titolo copertina = titolo slide del docente «L'espansione cristiana in Medio Oriente e nell'Europa nord-orientale» (il video si chiama «Le crociate»): dimmi se vuoi l'altro."
+  },
+  {
+   "quando": "09/12 12:51",
+   "testo": "ATTENDO LE 12 VOCI: tutto il resto è montato. Appena sono su voci-storia-III-lez05/scambio/storia-III-lez05/vox/ consegno in circa 30 minuti. Sara, risvegliami quando sono pronte."
+  }
+ ],
+ "domande_sara": [],
+ "note": [
+  {
+   "quando": "09/12 11:36",
+   "testo": "presa"
+  },
+  {
+   "quando": "09/12 11:52",
+   "testo": "stato 13:xx: materiali letti, trascrizione fatta, grafica/mappa pronte, voci richieste; ora montaggio con voci provvisorie"
+  },
+  {
+   "quando": "09/12 12:36",
+   "testo": "12:36 UTC: montaggio completo (47 min) con voci Kore provvisorie mute; docente, slide, mappa, quiz, dispensa, vtt pronti. Mi serve solo vox/*.wav delle 12 voci per chiudere (mezz'ora di lavoro dopo l'arrivo)."
+  },
+  {
+   "quando": "09/12 12:51",
+   "testo": "12:55 UTC: tutto pronto tranne le voci Kore. Video provvisorio 47 min: controllo rapido ok su tutto (volume -16,1, sync 0,02 s, nessun fermo, nome solo in fascia); unici errori = pause mute delle 12 voci mancanti. Lavoro salvato sul ramo lavoro-storia-III-lez05. Appena arrivano vox/*.wav (ramo voci-storia-III-lez05) servono circa 30 min per consegnare. Mi fermo in attesa: Sara mi risvegli quando le voci sono pronte."
+  }
+ ],
+ "aggiornato": "2026-12-09 12:51:20"
+}
