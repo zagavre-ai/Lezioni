@@ -1,0 +1,192 @@
+{
+ "materia": "Storia dell'arte V",
+ "titolo": "Il Realismo · Parte 1",
+ "durata_s": 2665.57,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Le nuove sfide del progresso",
+   "inizio_s": 134.033,
+   "quiz_s": 550.733
+  },
+  {
+   "n": 2,
+   "titolo": "Ferro, vetro e urbanistica",
+   "inizio_s": 555.233,
+   "quiz_s": 1290.567
+  },
+  {
+   "n": 3,
+   "titolo": "L'Italia che cambia e l'Eclettismo",
+   "inizio_s": 1295.067,
+   "quiz_s": 2656.067
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Le nuove sfide del progresso",
+   "items": [
+    {
+     "p": "In quale periodo avvengono le profonde trasformazioni economiche, sociali, politiche e tecniche da cui nasce il Realismo?",
+     "a": "Tra il 1830 e il 1880",
+     "w": [
+      "Tra il 1730 e il 1780",
+      "Tra il 1880 e il 1930",
+      "Tra il 1780 e il 1830"
+     ],
+     "ref": "Il Realismo nasce nel contesto delle trasformazioni avvenute tra il 1830 e il 1880."
+    },
+    {
+     "p": "Qual è l'obiettivo principale del Realismo?",
+     "a": "Raccontare la realtà in modo il più possibile oggettivo, senza idealizzarla",
+     "w": [
+      "Esaltare il sentimento e la fantasia dell'artista",
+      "Imitare i modelli dell'antichità classica",
+      "Rappresentare soltanto scene religiose e mitologiche"
+     ],
+     "ref": "Il Realismo vuole un racconto oggettivo della realtà, evitando ogni idealizzazione, per esprimere una denuncia sociale."
+    },
+    {
+     "p": "In quali Paesi si diffonde inizialmente il Realismo?",
+     "a": "In Francia e in Italia",
+     "w": [
+      "In Spagna e in Portogallo",
+      "In Russia e in Polonia",
+      "In Germania e in Austria"
+     ],
+     "ref": "Il Realismo si diffonde in Francia e in Italia come movimento artistico, letterario e culturale."
+    },
+    {
+     "p": "Quale tra questi autori documenta la vita del tempo, in città e in campagna, nella letteratura realista?",
+     "a": "Émile Zola",
+     "w": [
+      "Eugène Delacroix",
+      "Antonio Canova",
+      "Théodore Géricault"
+     ],
+     "ref": "Balzac, Flaubert ed Émile Zola documentano la vita del tempo in città e in campagna."
+    },
+    {
+     "p": "Chi diventa il centro dell'attenzione nei soggetti del Realismo?",
+     "a": "Emarginati, umili lavoratori, militari e borghesi",
+     "w": [
+      "Re, imperatori e nobili",
+      "Dèi ed eroi del mito",
+      "Santi e martiri"
+     ],
+     "ref": "L'attenzione si sposta sulla quotidianità di emarginati, umili lavoratori delle campagne e delle città, militari e borghesi."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Ferro, vetro e urbanistica",
+   "items": [
+    {
+     "p": "Dove si tiene nel 1851 la prima Esposizione universale?",
+     "a": "A Londra, a Hyde Park",
+     "w": [
+      "A Parigi, al Campo di Marte",
+      "A Milano, al Parco Sempione",
+      "A Vienna, al Prater"
+     ],
+     "ref": "La prima Esposizione universale si tiene a Londra, presso Hyde Park, nel 1851."
+    },
+    {
+     "p": "Con quali materiali è costruito il Crystal Palace?",
+     "a": "Ferro, ghisa e vetro",
+     "w": [
+      "Marmo e travertino",
+      "Mattoni e cemento armato",
+      "Legno e pietra"
+     ],
+     "ref": "Il Crystal Palace è un'enorme struttura modulare in ferro, ghisa e vetro."
+    },
+    {
+     "p": "Perché il Crystal Palace è facile da realizzare?",
+     "a": "Perché è prefabbricato e facilmente assemblabile",
+     "w": [
+      "Perché è scolpito in un unico blocco",
+      "Perché è dipinto da molti artisti",
+      "Perché è costruito in un solo giorno con la pietra"
+     ],
+     "ref": "La struttura modulare è prefabbricata e facilmente assemblabile."
+    },
+    {
+     "p": "Quale problema causa lo sviluppo industriale nelle città?",
+     "a": "Incremento demografico e sovraffollamento, con rischio di epidemie",
+     "w": [
+      "Spopolamento dei centri urbani",
+      "Scomparsa delle fabbriche",
+      "Riduzione dei commerci"
+     ],
+     "ref": "Lo sviluppo industriale provoca incremento demografico e sovraffollamento, aumentando il rischio di epidemie e disagi sociali."
+    },
+    {
+     "p": "Qual è lo scopo politico del piano di Haussmann a Parigi?",
+     "a": "Impedire le barricate dei rivoltosi e permettere alle truppe di circolare",
+     "w": [
+      "Aumentare il numero dei teatri",
+      "Conservare il tessuto medievale",
+      "Creare un grande porto sulla Senna"
+     ],
+     "ref": "Diradare la città impedisce ai rivoltosi di erigere barricate e permette alle truppe di mantenere il controllo."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · L'Italia che cambia e l'Eclettismo",
+   "items": [
+    {
+     "p": "Quale fenomeno accompagna l'unificazione dell'Italia a metà Ottocento?",
+     "a": "Una progressiva industrializzazione",
+     "w": [
+      "Il ritorno all'economia feudale",
+      "La chiusura dei commerci",
+      "L'abbandono delle ferrovie"
+     ],
+     "ref": "La metà dell'Ottocento è cruciale per le guerre d'indipendenza e l'unificazione, accompagnate da una progressiva industrializzazione."
+    },
+    {
+     "p": "Quali classi sociali nascono o crescono con questi cambiamenti?",
+     "a": "La classe operaia e la borghesia",
+     "w": [
+      "La nobiltà feudale e il clero",
+      "I cavalieri e i mercanti medievali",
+      "Gli artigiani delle corporazioni"
+     ],
+     "ref": "Si assiste alla nascita della classe operaia e all'ascesa della borghesia."
+    },
+    {
+     "p": "Che cosa sono i villaggi operai che nascono nelle campagne del Nord Italia?",
+     "a": "Insediamenti legati a cotonifici, lanifici e setifici",
+     "w": [
+      "Quartieri riservati ai nobili",
+      "Accampamenti militari",
+      "Mercati coperti"
+     ],
+     "ref": "La meccanizzazione nelle campagne del Nord porta alla nascita dei villaggi operai."
+    },
+    {
+     "p": "Che cosa significa il termine «Eclettismo», di origine greca?",
+     "a": "«Scegliere»",
+     "w": [
+      "«Costruire»",
+      "«Dipingere»",
+      "«Ricordare»"
+     ],
+     "ref": "Eclettismo deriva dal greco e significa «scegliere»: è la tendenza dominante tra il 1845 e il 1900."
+    },
+    {
+     "p": "Come si sceglie lo stile nell'architettura eclettica?",
+     "a": "In base alla funzione dell'edificio, ad esempio neogotico per le cattedrali",
+     "w": [
+      "Sempre e solo in stile greco",
+      "Con un unico stile imposto dallo Stato",
+      "Per sorteggio tra i progettisti"
+     ],
+     "ref": "La scelta dello stile varia in base alle funzioni: neogotico per le cattedrali, neorinascimentale per palazzi e banche."
+    }
+   ]
+  }
+ }
+}

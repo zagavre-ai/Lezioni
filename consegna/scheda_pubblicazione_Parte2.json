@@ -1,0 +1,131 @@
+{
+ "materia": "Storia dell'arte V",
+ "titolo": "Il Realismo · Parte 2",
+ "durata_s": 2110.2,
+ "argomenti": [
+  {
+   "n": 4,
+   "titolo": "Barbizon, Millet e Courbet",
+   "inizio_s": 101.733,
+   "quiz_s": 1095.067
+  },
+  {
+   "n": 5,
+   "titolo": "Daumier e i Macchiaioli",
+   "inizio_s": 1099.567,
+   "quiz_s": 1911.633
+  }
+ ],
+ "quiz": {
+  "Q4": {
+   "title": "Quiz 4 · Barbizon, Millet e Courbet",
+   "items": [
+    {
+     "p": "Che cosa significa dipingere «en plein air»?",
+     "a": "Dipingere il paesaggio all'aperto",
+     "w": [
+      "Dipingere in uno studio illuminato a candela",
+      "Dipingere copiando i maestri antichi",
+      "Dipingere su grandi pareti di edifici"
+     ],
+     "ref": "La pittura en plein air è la pittura di paesaggio eseguita all'aperto, nata dal desiderio di una verità espressiva."
+    },
+    {
+     "p": "A quali paesaggisti si ispirano i pittori francesi della Scuola di Barbizon?",
+     "a": "Ai paesaggisti inglesi, in particolare a Constable",
+     "w": [
+      "Ai pittori fiamminghi del Seicento",
+      "Ai maestri del Rinascimento italiano",
+      "Agli artisti neoclassici"
+     ],
+     "ref": "I precursori sono i paesaggisti inglesi, in particolare Constable."
+    },
+    {
+     "p": "Dove si stabilisce il gruppo di artisti della Scuola di Barbizon?",
+     "a": "In un villaggio vicino alla foresta di Fontainebleau",
+     "w": [
+      "In una grande città industriale",
+      "Sulle rive del Tamigi",
+      "A Firenze, in un caffè"
+     ],
+     "ref": "Rousseau, Millet e Corot si stabiliscono nel villaggio di Barbizon, vicino alla foresta di Fontainebleau."
+    },
+    {
+     "p": "Che cosa ritrae Millet nelle sue opere come Le spigolatrici e L'Angelus?",
+     "a": "Contadini con gesti ripetitivi, in un'atmosfera di silenziosa dignità",
+     "w": [
+      "Battaglie napoleoniche",
+      "Scene mitologiche",
+      "Ritratti di nobili"
+     ],
+     "ref": "Millet descrive i contadini con gesti ripetitivi e immutabili, in un'atmosfera di silenziosa dignità."
+    },
+    {
+     "p": "Come è definito L'atelier del pittore di Courbet?",
+     "a": "Una «allegoria reale»",
+     "w": [
+      "Una natura morta",
+      "Un ritratto di corte",
+      "Una veduta di Parigi"
+     ],
+     "ref": "È un'opera monumentale che raccoglie nello studio i personaggi della società del tempo, divisi tra chi vive della vita e chi vive della morte."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Daumier e i Macchiaioli",
+   "items": [
+    {
+     "p": "Quale strumento usa Daumier per la sua critica politica e sociale?",
+     "a": "Disegni satirici e caricature sui giornali",
+     "w": [
+      "Grandi pale d'altare",
+      "Sculture in marmo",
+      "Affreschi nei palazzi"
+     ],
+     "ref": "Daumier utilizza disegni satirici e caricature sui giornali dell'epoca come strumento di forte critica."
+    },
+    {
+     "p": "Che cosa documenta il Realismo italiano a partire dagli anni Cinquanta dell'Ottocento?",
+     "a": "Le precarie condizioni di vita delle periferie urbane e delle classi più povere",
+     "w": [
+      "Le feste della corte",
+      "Le battaglie dell'antica Roma",
+      "I miti dell'antichità"
+     ],
+     "ref": "Il Realismo in Italia documenta le precarie condizioni di vita delle periferie urbane e delle classi più povere."
+    },
+    {
+     "p": "Che cosa rifiutano i Macchiaioli?",
+     "a": "Il disegno accademico e il chiaroscuro tradizionale",
+     "w": [
+      "L'uso del colore",
+      "La pittura di paesaggio",
+      "Ogni soggetto della vita quotidiana"
+     ],
+     "ref": "Rifiutano il disegno accademico e il chiaroscuro tradizionale."
+    },
+    {
+     "p": "Come costruiscono le immagini i Macchiaioli?",
+     "a": "Con accostamenti di macchie di colore e contrasti di luce e ombra",
+     "w": [
+      "Con linee di contorno nere e nette",
+      "Con piccoli puntini di colore",
+      "Con velature trasparenti e sfumate"
+     ],
+     "ref": "Le immagini nascono dall'accostamento di macchie di colore e da contrasti di luce e ombra."
+    },
+    {
+     "p": "Quale pittore dei Macchiaioli dipinge In vedetta, una visione della guerra priva di retorica eroica?",
+     "a": "Giovanni Fattori",
+     "w": [
+      "Silvestro Lega",
+      "Telemaco Signorini",
+      "Honoré Daumier"
+     ],
+     "ref": "Tra le opere di Fattori ci sono La rotonda dei bagni Palmieri e In vedetta, visione della guerra priva di retorica eroica."
+    }
+   ]
+  }
+ }
+}
