@@ -1,7 +1,11 @@
 {
  "tag": "storia-III-lez15",
- "parti": {},
- "manca": "voci Kore dalla master; montaggio non ancora iniziato (fatti: download materiale, trascrizione, testi voci)",
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
+ "manca": "codifica dei pezzi del docente in corso (circa 40 min), poi codifica finale, controllo rapido, rapporto. Lezione in una sola Parte (circa 60 min).",
  "serve_master": [
   {
    "quando": "09/12 15:34",
@@ -21,7 +25,11 @@
   {
    "quando": "09/12 15:40",
    "testo": "in attesa voci"
+  },
+  {
+   "quando": "10/12 09:03",
+   "testo": "voci importate; A2_PILL ripete 'Ripasso del secondo argomento' all'inizio: tagliato il doppione; vedi rapporto"
   }
  ],
- "aggiornato": "2026-12-09 15:40:39"
+ "aggiornato": "2026-12-10 09:03:52"
 }
