@@ -63,7 +63,20 @@ def compiti(ctx):
     out=f'{OUTD}/p{ctx.part}_compiti.mkv';png=f'{SL}/compiti.png'
     q=json.load(open(f'{W}/compiti_prof.json'))
     p,d,txt,_=voce('COMPITI')
-    f,tm=tempi_frasi('COMPITI',txt,d)
+    tp=json.load(open(f'{W}/vox/COMPITI_tempi.json'))
+    tm=[(x['inizio_s'],x['fine_s']) for x in tp[:4]]
+    # ultima riga («Svolgi i compiti…»): dalla parola «Svolgi» nella trascrizione della voce, altrimenti ultimi 6 s
+    ta=0
+    try:
+        ja=json.load(open(f'{W}/voci_asr/COMPITI.json'));off=ja['ts'][0]-0.08
+        acc='';
+        for t_,x_ in zip(ja['ts'],ja['tokens']):
+            acc+=x_
+            if 'svolgi' in acc.lower().replace('▁',''):
+                ta=max(tm[3][0]+8,t_-off);break
+    except Exception: pass
+    if not ta: ta=max(tm[3][0]+8,tm[3][1]-6)
+    tm[3]=(tm[3][0],ta-0.1);tm.append((ta,d))
     cards=[f'<b>Compito {k+1}:</b> {esc(q[k])}' for k in range(4)]+['<b>Svolgi i compiti qui sotto e premi Consegna:</b> arrivano al docente nel tuo quaderno dei compiti.']
     items=[dict(id='k',html='<div class=k2>Compiti</div>',x=120,y=50,t_in=0.3,w=1700)];act=[];lead=0.8
     for i_,c_ in enumerate(cards):
