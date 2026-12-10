@@ -81,10 +81,10 @@ def compiti(ctx):
     items=[dict(id='k',html='<div class=k2>Compiti</div>',x=120,y=50,t_in=0.3,w=1700)];act=[];lead=0.8
     for i_,c_ in enumerate(cards):
         a_,b_=tm[min(i_,len(tm)-1)]
-        items.append(dict(id=f'L{i_}',html=f'<div class=line style="font-size:36px;line-height:1.38;padding:12px 30px 12px 62px"><span class=dot style="top:24px"></span>{c_}</div>',x=120,y=0,w=1690,t_in=lead+a_-0.15))
+        items.append(dict(id=f'L{i_}',html=f'<div class=line style="font-size:31px;line-height:1.32;padding:8px 30px 8px 62px"><span class=dot style="top:20px"></span>{c_}</div>',x=120,y=0,w=1690,t_in=lead+a_-0.15))
         act.append((f'L{i_}',lead+a_-0.15,lead+b_+0.2))
     tot=lead+d+1.5
-    js='var yy=110;for(var i=0;i<%d;i++){var e=document.getElementById("L"+i);e.style.top=yy+"px";yy+=e.offsetHeight+14;}'%len(cards)
+    js='var yy=100;for(var i=0;i<%d;i++){var e=document.getElementById("L"+i);e.style.top=yy+"px";yy+=e.offsetHeight+10;}'%len(cards)
     h=dark_page(items,extra_js=act_js(act)).replace('function render(t){',f'function render(t){{{js}',1)
     if not os.path.exists(out): still(R_,h,tot,png);run_scene(R_,h,tot,[(p,lead,0)],out)
     elif not os.path.exists(png): still(R_,h,tot,png)
