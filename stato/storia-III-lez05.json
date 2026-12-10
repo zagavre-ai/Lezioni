@@ -2,7 +2,7 @@
  "tag": "storia-III-lez05",
  "parti": {
   "1": {
-   "stato": "IN_MONTAGGIO"
+   "stato": "REVISIONATA"
   }
  },
  "manca": "",
@@ -33,7 +33,11 @@
   {
    "quando": "09/12 12:51",
    "testo": "12:55 UTC: tutto pronto tranne le voci Kore. Video provvisorio 47 min: controllo rapido ok su tutto (volume -16,1, sync 0,02 s, nessun fermo, nome solo in fascia); unici errori = pause mute delle 12 voci mancanti. Lavoro salvato sul ramo lavoro-storia-III-lez05. Appena arrivano vox/*.wav (ramo voci-storia-III-lez05) servono circa 30 min per consegnare. Mi fermo in attesa: Sara mi risvegli quando le voci sono pronte."
+  },
+  {
+   "quando": "10/12 09:09",
+   "testo": "Consegna su revisione-storia-III-lez05: Parte 1 (48,3 min, 379 MiB, 5 pezzi + sha256), controllo rapido ESITO OK, foglio fotogrammi, vtt, timeline, scheda, compiti.json, dispensa e mappe PDF, rapporto. Da portare a Sara: titolo copertina = titolo slide; slide 'Pietro l'Eremita' vs Excel 'Pietro d'Amiens'; slip orali del docente (Eugenio II, Innocente II, Luigi Nono, 1887, 96) non toccati; immagine Venedi piccola ingrandita."
   }
  ],
- "aggiornato": "2026-12-09 12:51:20"
+ "aggiornato": "2026-12-10 09:09:34"
 }
