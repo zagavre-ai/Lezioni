@@ -14,6 +14,10 @@
   {
    "quando": "09/12 15:40",
    "testo": "voci pronte da generare (13 testi su ramo voci-storia-III-lez15: BENV, 4 APPROF, 4 PILL, GLOSS, RIPFIN, SPIEGONE, COMPITI). Nessuna MAPPA: il docente non ha mappe nelle slide. Faranno 2 Parti. Nota: nel video originale il docente è in una finestrella 270x140 px in 1092x614: il riquadro 4:3 sarà ingrandito e sgranato."
+  },
+  {
+   "quando": "10/12 10:47",
+   "testo": "Repo oltre quota: non posso pushare revisione-storia-III-lez15. Dimmi dove consegnare (release? repo nuovo?). Dettagli nel RAPPORTO_REVISIONE.md pronto in locale. Rigenerare voce A2_PILL."
   }
  ],
  "domande_sara": [],
@@ -29,7 +33,11 @@
   {
    "quando": "10/12 09:03",
    "testo": "voci importate; A2_PILL ripete 'Ripasso del secondo argomento' all'inizio: tagliato il doppione; vedi rapporto"
+  },
+  {
+   "quando": "10/12 10:47",
+   "testo": "Lezione pronta (59,4 min, 325 MB), ma NON riesco a consegnare: il repository e oltre la quota (pre-receive hook declined) e nessun push passa. Servono: liberare spazio o altra via per il video. Pronto in locale: video a pezzi+sha256, vtt, timeline, scheda, compiti, quiz, verifica, dispensa, controllo rapido, rapporto. Controllo rapido: unico difetto schermata uguale 3:30 per 4,5 min (non bloccante)."
   }
  ],
- "aggiornato": "2026-12-10 09:03:52"
+ "aggiornato": "2026-12-10 10:47:15"
 }
