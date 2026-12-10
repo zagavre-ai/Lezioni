@@ -2,7 +2,10 @@
  "tag": "storia-III-lez19",
  "parti": {
   "1": {
-   "stato": "IN_MONTAGGIO"
+   "stato": "REVISIONATA"
+  },
+  "2": {
+   "stato": "REVISIONATA"
   }
  },
  "manca": "",
@@ -14,6 +17,10 @@
   {
    "quando": "09/12 09:28",
    "testo": "Montato con le 20 voci. Aspetto QV (domani dopo le 9): poi rifaccio i 3 quiz, ricontrollo e consegno su revisione-storia-III-lez19. Quiz_argomenti.json ancora da approvare."
+  },
+  {
+   "quando": "10/12 10:17",
+   "testo": "Consegnata (Parti 1 e 2) su revisione-storia-III-lez19. Punti da vedere nel rapporto: fine del pezzo D5 a 29:51 Parte 2 (ultima sillaba di Westfalia, margine 0,01 s), titolo mappa 3 scritto da me, nome materia 'STORIA III' nel piè di pagina, quiz da approvare, controllo dell'agente separato non fatto."
   }
  ],
  "domande_sara": [],
@@ -29,7 +36,15 @@
   {
    "quando": "09/12 09:28",
    "testo": "Parti 1 e 2 montate con 20 voci Kore (bordi 0.0). Controllo rapido: unico difetto = pause mute su schede Quiz (attende QV) e 2,7 s sulla mappa finale. Domani dopo QV: rifaccio Q1-Q3, ricodifica, controlli, consegna."
+  },
+  {
+   "quando": "10/12 10:17",
+   "testo": "Consegna su revisione-storia-III-lez19. controllo_rapido ESITO OK. Vedi RAPPORTO_REVISIONE.md: da riascoltare fine D5 (P2 29:51); quiz_argomenti da approvare; agente separato §11 non fatto."
+  },
+  {
+   "quando": "10/12 10:17",
+   "testo": "Consegna su revisione-storia-III-lez19. controllo_rapido ESITO OK. Vedi RAPPORTO_REVISIONE.md: da riascoltare fine D5 (P2 29:51); quiz_argomenti da approvare; agente separato §11 non fatto."
   }
  ],
- "aggiornato": "2026-12-09 09:28:54"
+ "aggiornato": "2026-12-10 10:17:58"
 }
