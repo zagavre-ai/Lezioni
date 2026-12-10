@@ -2,10 +2,10 @@
  "tag": "storia-III-lez09",
  "parti": {
   "1": {
-   "stato": "IN_MONTAGGIO"
+   "stato": "REVISIONATA"
   },
   "2": {
-   "stato": "IN_MONTAGGIO"
+   "stato": "REVISIONATA"
   }
  },
  "manca": "",
@@ -17,6 +17,10 @@
   {
    "quando": "10/12 08:35",
    "testo": "Controllo voci con ASR: 26 su 28 vanno bene. Da rifare 2 (ho aggiunto AP1_2_R2 e PI3_R2 in testi_voci.json, stesso testo): AP1_2 dice «milletrecentodue» due volte invece di «milletrecentotré» e ripete «Bonifacio Ottavo»; PI3 dice mille quattrocento ottantacinque al posto di mille quattrocento sessantanove (Spagna) e «Enrico Ottavo» al posto di «Settimo». Intanto monto con le voci attuali e rimonto solo quelle due schede quando arrivano."
+  },
+  {
+   "quando": "10/12 09:44",
+   "testo": "Consegna pronta su revisione-storia-III-lez09 (2 Parti). Per ricambiare solo 2 schede servono AP1_2_R2 e PI3_R2 (errori su date/nome, vedi RAPPORTO punto 1). Il quiz è scritto da noi: da approvare."
   }
  ],
  "domande_sara": [],
@@ -32,7 +36,19 @@
   {
    "quando": "09/12 12:52",
    "testo": "Parte 2 montata (circa 31 min) con voci provvisorie. FERMA in attesa delle 28 voci Kore (ramo voci-storia-III-lez09): poi le controllo, ricodifico, sottotitoli, controllo rapido e consegno. Codice e piano sul ramo lavoro-storia-III-lez09."
+  },
+  {
+   "quando": "10/12 09:44",
+   "testo": "Parte 1 consegnata su revisione-storia-III-lez09; controllo rapido OK; vedi RAPPORTO (voci AP1_2 e PI3 da rigenerare)"
+  },
+  {
+   "quando": "10/12 09:44",
+   "testo": "Parte 2 consegnata su revisione-storia-III-lez09; controllo rapido OK; vedi RAPPORTO (voci AP1_2 e PI3 da rigenerare)"
+  },
+  {
+   "quando": "10/12 09:44",
+   "testo": "consegnata"
   }
  ],
- "aggiornato": "2026-12-10 08:35:03"
+ "aggiornato": "2026-12-10 09:44:27"
 }
