@@ -1,0 +1,110 @@
+[
+ {
+  "nome": "INTRO_BENVENUTO",
+  "testo": "Benvenuta, benvenuto alla lezione sulla filatura. Vedremo come si ottiene un filato, i filatoi, la torsione, la titolazione, i controlli di qualità e la sicurezza sul lavoro. Prima ascoltiamo la professoressa."
+ },
+ {
+  "nome": "RITORNO",
+  "testo": "Torniamo dalla professoressa."
+ },
+ {
+  "nome": "QUIZ_INTRO",
+  "testo": "Mettiti alla prova con il quiz: cinque domande. Per continuare serve almeno l'ottanta per cento di risposte giuste."
+ },
+ {
+  "nome": "VERIFICA_INTRO",
+  "testo": "Verifica finale: diciotto domande. Per superarla serve almeno l'ottanta per cento di risposte giuste."
+ },
+ {
+  "nome": "A1_APPROF",
+  "testo": "Sai perché il filato si chiama semilavorato? La filatura trasforma un ammasso di fibre disordinate in un prodotto con struttura ben definita e lunghezza indefinita, ma il suo ciclo di produzione non è ancora finito: i filati sono venduti alle aziende tessili, dove proseguono le lavorazioni verso il capo finito. Il cuore del processo è la torcitura, che avviene nei filatoi e tiene unite le fibre. Le fibre più corte seguono il ciclo cardato, basato sulla carda. Quelle più lunghe seguono il ciclo pettinato, che passa anche dalla pettinatrice. Le fibre più corte, scartate dalla pettinatura, vengono recuperate e rimandate alla cardatura."
+ },
+ {
+  "nome": "A2_APPROF",
+  "testo": "Quale filatoio è il più veloce? Il filatoio Open End, nato negli anni sessanta, arriva a circa duecento metri al minuto, ma la sua torsione è meno regolare. Il filatoio self-acting, introdotto da James Hargreaves nel millesettecentosessantacinque e migliorato da Samuel Crompton nel millesettecentosettantanove, produce da dodici a quindici metri al minuto, ma dà un prodotto di ottima fattura. Il filatoio ad anello, il più comune, arriva da diciotto a quaranta metri al minuto. Quello a getto d'aria usa un vortice d'aria controllato, e quello a condensazione aggiunge un sistema di aspirazione, per un filato con scarsa pelosità."
+ },
+ {
+  "nome": "A3_APPROF",
+  "testo": "Che differenza c'è tra un filato cardato e uno pettinato? Il cardato ha fibre scarsamente orientate: è morbido e caldo alla mano, ma peloso e gonfio, e produce pilling. Il pettinato ha fibre ben ritorte e orientate: è liscio, omogeneo e compatto, con una mano sostenuta, scattante e secca, e resiste di più all'usura. Il semipettinato sta nel mezzo. Dopo la filatura il filato può essere roccato, controllato dalla stribbia, paraffinato, aspato, dipanato e ritorto. Poi arrivano la gasatura, il vaporissaggio e la condizionatura, e infine il confezionamento in spolette, coni, gomitoli, matasse e rocche."
+ },
+ {
+  "nome": "A4_APPROF",
+  "testo": "Perché esistono due sensi di torsione? La torsione dà alle fibre una disposizione elicoidale: le spire creano una pressione radiale che aumenta l'adesione tra le fibre e ne frena lo scorrimento. Per convenzione, dal tratto mediano di queste due lettere, la torsione verso sinistra si chiama S e quella verso destra si chiama Z. Un filato a torsione S ha mano morbida e vaporosa, mentre un filato a torsione Z ha maggiore resistenza e mano secca e sostenuta. Con un numero elevato di spire il filato diventa più fine e più resistente, e il pilling si riduce."
+ },
+ {
+  "nome": "A5_APPROF",
+  "testo": "Come si riconosce un filato a fantasia da torsione? È un ritorto di due o più filati, torti tra loro in modo originale. L'anima è lo scheletro, lunga quanto il ritorto. I filati a effetto si attorcigliano attorno all'anima e formano riccioli o ingrossamenti, e sono molto più lunghi. La legatura, poco più lunga dell'anima, dà stabilità agli effetti. Così nascono l'ondulato, l'arricciato, l'anellato o bouclé, lo strappato, il vrille, l'annodato e la ciniglia. Le fantasie da colore sono invece il mélange, il bottonato, il brinato, il mouliné, il jaspé, il marezzato, il fiammato, il glacé, il lamé e lo stampato."
+ },
+ {
+  "nome": "A6_APPROF",
+  "testo": "Perché per cucire si preferisce il cotone? Perché il filo scorre ad alta velocità nell'ago: il cotone è resistente e non rischia di fondere per il calore dello sfregamento. I cucirini sono ritorti semplici, lisci, resistenti, rigidi e privi di peluria, di solito con torsione elevata a Z. Fa eccezione il filo per imbastire, con torsione debole a S, per essere rimosso senza danneggiare il tessuto. Per la maglieria serve invece un filato molto morbido, poco ritorto e coprente, di lana o misto lana, con torsione debole, di solito a S. Nei filati da ricamo conta soprattutto la regolarità di sezione."
+ },
+ {
+  "nome": "A7_APPROF",
+  "testo": "Perché non si misura il filo con il diametro? Perché le fibre sono deformabili e la sezione è irregolare. Si usa allora la titolazione, basata sul rapporto tra lunghezza e peso del filato. Nei sistemi diretti, come Tex, decitex e denari, il titolo cresce quando il filato è più grosso: centotrentadue Tex indica un filato più grosso di diciotto Tex. Nei sistemi indiretti, come l'Inglese Cotone, vale il contrario: un filato Ne settantadue è molto più sottile di un filato Ne ventisei. Tex indica il peso in grammi di mille metri di filato."
+ },
+ {
+  "nome": "A8_APPROF",
+  "testo": "Come si controlla la regolarità di un filato? Un tempo si avvolgeva il filato su una tavoletta di colore contrastante e si guardava a occhio. Oggi si usa il regolarimetro Uster, che registra la variazione percentuale di massa, detta U per cento: un valore di nove indica un filato regolare, quattordici è già irregolare. Altre prove: il torsiometro misura il grado di torsione, il dinamometro misura resistenza, allungamento a rottura ed elasticità, e per l'umidità legale il filato si essicca in stufa: per la lana pettinata è il diciotto virgola venticinque per cento."
+ },
+ {
+  "nome": "A9_APPROF",
+  "testo": "Qual è il rischio nascosto in un reparto di filatura? La polvere tessile. Può causare fastidi respiratori e, accumulandosi sui motori elettrici, può surriscaldarli o generare elettricità statica e scintille, con rischio di incendio. Altri rischi maggiori vengono dal contatto con le parti in movimento dei macchinari. La direttiva macchine, in vigore dal dicembre duemilanove, fissa i requisiti essenziali di sicurezza per ottenere il marchio CE. I lavoratori usano i dispositivi di protezione individuale: mascherine, tappi e cuffie, elmetti e scarpe di sicurezza. In un filatoio si sconsiglia l'estintore ad acqua: meglio quelli a polvere e ad anidride carbonica."
+ },
+ {
+  "nome": "A10_APPROF",
+  "testo": "Come scelgono i filati i maglifici? Guardando i campionari: listelle, listini singoli, roselline, nappine e raccoglitori a fisarmonica. Sull'etichetta di un rocchetto si leggono il codice colore, il titolo del filato, la marca, la lunghezza del filo, la composizione fibrosa e l'origine geografica. E quando un tessuto mostra difetti? Nei laboratori specializzati, come il laboratorio LART, si controllano le torsioni su un tratto di venti, trenta centimetri e la voluminosità del filo: la causa può essere una distribuzione non uniforme della torsione."
+ },
+ {
+  "nome": "A1_PILLOLA",
+  "testo": "La filatura trasforma fibre disordinate in un filato. La torcitura, nei filatoi, tiene unite le fibre. Il ciclo cardato è per le fibre più corte. Il ciclo pettinato è per quelle più lunghe. Il filato è un semilavorato."
+ },
+ {
+  "nome": "A2_PILLOLA",
+  "testo": "Il self-acting è il più antico: dodici, quindici metri al minuto. Il filatoio ad anello è il più comune: da diciotto a quaranta metri al minuto. L'Open End arriva a duecento metri al minuto. Il getto d'aria usa un vortice d'aria. La condensazione aspira le fibre."
+ },
+ {
+  "nome": "A3_PILLOLA",
+  "testo": "I filati sono puri o misti. I cardati sono morbidi, pelosi e gonfi. I pettinati sono lisci e resistenti. La stribbia elimina i difetti del filato. Gasatura, vaporissaggio e condizionatura rifiniscono il filato."
+ },
+ {
+  "nome": "A4_PILLOLA",
+  "testo": "La torsione è il movimento a spire dato alle fibre. Il grado si misura in giri al metro o in giri al pollice. La torsione verso sinistra è S, quella verso destra è Z. S dà mano morbida, Z dà mano secca. Il ritorto composto ha almeno tre capi."
+ },
+ {
+  "nome": "A5_PILLOLA",
+  "testo": "Le fantasie sono di due gruppi: da torsione e da colore. L'anima è lo scheletro del ritorto. Il filato a effetto forma riccioli e ingrossamenti. La legatura stabilizza gli effetti. Mélange, bottonato e jaspé sono fantasie da colore."
+ },
+ {
+  "nome": "A6_PILLOLA",
+  "testo": "La maglieria vuole filati morbidi e poco ritorti. I cucirini sono lisci, resistenti e di solito a torsione Z. Il cotone non fonde per lo sfregamento dell'ago. Il filo da imbastire ha torsione debole a S. Per il ricamo conta la regolarità di sezione."
+ },
+ {
+  "nome": "A7_PILLOLA",
+  "testo": "La titolazione misura il rapporto tra lunghezza e peso. Nei sistemi diretti il titolo cresce con lo spessore. Tex è il peso in grammi di mille metri. Nei sistemi indiretti il titolo cresce con la finezza. Un filato Ne settantadue è più sottile di un Ne ventisei."
+ },
+ {
+  "nome": "A8_PILLOLA",
+  "testo": "Il torsiometro misura il grado di torsione. Il dinamometro misura resistenza ed elasticità. L'umidità legale della lana pettinata è il diciotto virgola venticinque per cento. Il titolo si determina con aspino e bilancia. Il regolarimetro Uster misura la regolarità."
+ },
+ {
+  "nome": "A9_PILLOLA",
+  "testo": "I rischi maggiori sono le parti in movimento e le polveri tessili. La direttiva macchine fissa i requisiti per il marchio CE. I dispositivi di protezione individuale proteggono il lavoratore. La prevenzione incendi riduce il carico d'incendio. In filatura meglio estintori a polvere o ad anidride carbonica."
+ },
+ {
+  "nome": "A10_PILLOLA",
+  "testo": "I campionari presentano i filati ai maglifici. Listelle, roselline e nappine sono tipi di campione. L'etichetta riporta colore, titolo, marca, lunghezza, composizione e origine. Il laboratorio LART analizza i difetti. La causa può essere una torsione non uniforme."
+ },
+ {
+  "nome": "SPIEGONE_P2",
+  "testo": "Ripassiamo quello che hai visto nella prima parte. Primo: la filatura trasforma fibre disordinate in un filato, con la torcitura nei filatoi. Le fibre corte seguono il ciclo cardato, quelle lunghe il ciclo pettinato. Secondo: i filatoi. Il self-acting, il filatoio ad anello, l'Open End, il getto d'aria e la condensazione, con rese da dodici a duecento metri al minuto. Terzo: i filati puri e misti, cardati e pettinati, e le lavorazioni dopo la filatura, dalla roccatura al confezionamento. Quarto: la torsione, con il grado in giri al metro e il senso S o Z. Quinto: i filati a fantasia, da torsione e da colore. Ora ripartiamo con i filati per maglieria, cucirini e ricamo."
+ },
+ {
+  "nome": "GLOSSARIO",
+  "testo": "Glossario. Filato: prodotto con struttura definita e lunghezza indefinita. Torcitura: operazione che tiene unite le fibre. Carda: macchina che apre e districa le fibre. Stiratoio: macchina con cilindri rotanti che assottiglia le fibre. Stoppino: semilavorato privo di torsione. Rocca: supporto tronco-conico su cui si avvolge il filato. Torsione: movimento a spire dato alle fibre. Ritorto: filato formato da più capi uniti con una nuova torsione. Pilling: formazione di piccoli grumi di fibre. Neps: groviglietti fibrosi nel filato. Titolo: rapporto tra lunghezza e peso del filato. Tex: peso in grammi di mille metri di filato."
+ },
+ {
+  "nome": "RIPASSO_FINALE",
+  "testo": "Ripasso finale. La filatura trasforma fibre disordinate in filato. I filatoi danno la torsione. I filati sono cardati o pettinati, puri o misti. La torsione si misura in giri e può essere S o Z. Le fantasie sono da torsione o da colore. Maglieria, cucirini e ricamo vogliono filati diversi. La titolazione misura lunghezza e peso. I controlli di laboratorio verificano il filato. La sicurezza protegge chi lavora in filatura. I campionari presentano i filati ai clienti."
+ }
+]
