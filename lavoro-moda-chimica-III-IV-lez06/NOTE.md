@@ -1,0 +1,2 @@
+Lez06 Chimica (ripresa 11/12). Fatto: trascrizione (trasc.json), allineamento frasi PDF->tempi (align3.json, 147/192 frasi con >=40% parole, ASR scadente sui termini tecnici), cerchio webcam: centro (810,437) r=31 nel video 852x480, scala max ~2x.
+Struttura: 4 argomenti = 4 mappe della prof (1.png..4.png): 1 origine e produzione (0-~330s), 2 cellulosiche (~330-2300s), 3 alginiche/proteiche/minerali (~2300-3530s), 4 analisi (~3530-3855s). Da montare: tondo ripulito, card dalle frasi PDF, inserti Kore, mappe BES, pillole, quiz, glossario, verifica, compiti.
