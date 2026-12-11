@@ -2,7 +2,12 @@
  "tag": "moda-chimica-III-IV-lez04",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "11/12 22:02",
+   "testo": "voci e immagini da generare: ramo voci-moda-chimica-III-IV-lez04, testi_voci.json (nuove: A1-A6, SPIEGONE, COMPITI; le altre sono già fatte il 22/11 e le riuso) e immagini.json (6 acquerelli)"
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -14,5 +19,5 @@
    "testo": "30 min: scaricato tutto, trascritto (54 min), allineato PDF-voce, topic: 1=0:40, 2=10:33, 3=19:53, 4=27:56, 5=35:22. Ora scene Gonna e testi voci."
   }
  ],
- "aggiornato": "2026-12-11 22:01:30"
+ "aggiornato": "2026-12-11 22:02:43"
 }
