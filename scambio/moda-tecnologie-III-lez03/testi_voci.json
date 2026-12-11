@@ -4,10 +4,6 @@
   "testo": "Benvenuta, benvenuto alla lezione sulla filatura. Vedremo come si ottiene un filato, i filatoi, la torsione, la titolazione, i controlli di qualità e la sicurezza sul lavoro. Prima ascoltiamo la professoressa."
  },
  {
-  "nome": "RITORNO",
-  "testo": "Torniamo dalla professoressa."
- },
- {
   "nome": "QUIZ_INTRO",
   "testo": "Mettiti alla prova con il quiz: cinque domande. Per continuare serve almeno l'ottanta per cento di risposte giuste."
  },
@@ -41,7 +37,7 @@
  },
  {
   "nome": "A7_APPROF",
-  "testo": "Perché non si misura il filo con il diametro? Perché le fibre sono deformabili e la sezione è irregolare. Si usa allora la titolazione, basata sul rapporto tra lunghezza e peso del filato. Nei sistemi diretti, come Tex, decitex e denari, il titolo cresce quando il filato è più grosso: centotrentadue Tex indica un filato più grosso di diciotto Tex. Nei sistemi indiretti, come l'Inglese Cotone, vale il contrario: un filato Ne settantadue è molto più sottile di un filato Ne ventisei. Tex indica il peso in grammi di mille metri di filato."
+  "testo": "Perché non si misura il filo con il diametro? Perché le fibre sono deformabili e la sezione è irregolare. Si usa allora la titolazione, basata sul rapporto tra lunghezza e peso del filato. Nei sistemi diretti, come Tex, decitex e denari, il titolo cresce quando il filato è più grosso: centotrentadue Tex indica un filato più grosso di diciotto Tex. Nei sistemi indiretti, come l'Inglese Cotone, vale il contrario: un filato Ne settantadue, cioè numero Inglese Cotone settantadue, è molto più sottile di un filato Ne ventisei. Tex indica il peso in grammi di mille metri di filato."
  },
  {
   "nome": "A8_APPROF",
@@ -49,11 +45,11 @@
  },
  {
   "nome": "A9_APPROF",
-  "testo": "Qual è il rischio nascosto in un reparto di filatura? La polvere tessile. Può causare fastidi respiratori e, accumulandosi sui motori elettrici, può surriscaldarli o generare elettricità statica e scintille, con rischio di incendio. Altri rischi maggiori vengono dal contatto con le parti in movimento dei macchinari. La direttiva macchine, in vigore dal dicembre duemilanove, fissa i requisiti essenziali di sicurezza per ottenere il marchio CE. I lavoratori usano i dispositivi di protezione individuale: mascherine, tappi e cuffie, elmetti e scarpe di sicurezza. In un filatoio si sconsiglia l'estintore ad acqua: meglio quelli a polvere e ad anidride carbonica."
+  "testo": "Qual è il rischio nascosto in un reparto di filatura? La polvere tessile. Può causare fastidi respiratori e, accumulandosi sui motori elettrici, può surriscaldarli o generare elettricità statica e scintille, con rischio di incendio. Altri rischi maggiori vengono dal contatto con le parti in movimento dei macchinari. La direttiva macchine, in vigore dal dicembre duemilanove, fissa i requisiti essenziali di sicurezza per ottenere il marchio CE, cioè il marchio che attesta la conformità ai requisiti di sicurezza. I lavoratori usano i dispositivi di protezione individuale: mascherine, tappi e cuffie, elmetti e scarpe di sicurezza. In un filatoio si sconsiglia l'estintore ad acqua: meglio quelli a polvere e ad anidride carbonica."
  },
  {
   "nome": "A10_APPROF",
-  "testo": "Come scelgono i filati i maglifici? Guardando i campionari: listelle, listini singoli, roselline, nappine e raccoglitori a fisarmonica. Sull'etichetta di un rocchetto si leggono il codice colore, il titolo del filato, la marca, la lunghezza del filo, la composizione fibrosa e l'origine geografica. E quando un tessuto mostra difetti? Nei laboratori specializzati, come il laboratorio LART, si controllano le torsioni su un tratto di venti, trenta centimetri e la voluminosità del filo: la causa può essere una distribuzione non uniforme della torsione."
+  "testo": "Come scelgono i filati i maglifici? Guardando i campionari: listelle, listini singoli, roselline, nappine e raccoglitori a fisarmonica. Sull'etichetta di un rocchetto si leggono il codice colore, il titolo del filato, la marca, la lunghezza del filo, la composizione fibrosa e l'origine geografica. E quando un tessuto mostra difetti? Nei laboratori specializzati, come il laboratorio specializzato LART, si controllano le torsioni su un tratto di venti, trenta centimetri e la voluminosità del filo: la causa può essere una distribuzione non uniforme della torsione."
  },
  {
   "nome": "A1_PILLOLA",
@@ -81,7 +77,7 @@
  },
  {
   "nome": "A7_PILLOLA",
-  "testo": "La titolazione misura il rapporto tra lunghezza e peso. Nei sistemi diretti il titolo cresce con lo spessore. Tex è il peso in grammi di mille metri. Nei sistemi indiretti il titolo cresce con la finezza. Un filato Ne settantadue è più sottile di un Ne ventisei."
+  "testo": "La titolazione misura il rapporto tra lunghezza e peso. Nei sistemi diretti il titolo cresce con lo spessore. Tex è il peso in grammi di mille metri. Nei sistemi indiretti il titolo cresce con la finezza. Un filato Ne settantadue, cioè numero Inglese Cotone settantadue, è più sottile di un Ne ventisei."
  },
  {
   "nome": "A8_PILLOLA",
@@ -89,7 +85,7 @@
  },
  {
   "nome": "A9_PILLOLA",
-  "testo": "I rischi maggiori sono le parti in movimento e le polveri tessili. La direttiva macchine fissa i requisiti per il marchio CE. I dispositivi di protezione individuale proteggono il lavoratore. La prevenzione incendi riduce il carico d'incendio. In filatura meglio estintori a polvere o ad anidride carbonica."
+  "testo": "I rischi maggiori sono le parti in movimento e le polveri tessili. La direttiva macchine fissa i requisiti per il marchio CE, che attesta la conformità alla sicurezza. I dispositivi di protezione individuale proteggono il lavoratore. La prevenzione incendi riduce il carico d'incendio. In filatura meglio estintori a polvere o ad anidride carbonica."
  },
  {
   "nome": "A10_PILLOLA",
