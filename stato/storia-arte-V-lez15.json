@@ -10,6 +10,10 @@
   {
    "quando": "11/12 18:14",
    "testo": "voci pronte da generare: sul ramo voci-storia-arte-V-lez15, testi_voci.json, SOLO le NUOVE (le altre INTRO,S1-S6,GL,RF le riuso): PILL_1..PILL_6, MAP1, MAP2, MAP3, MAPF, QUIZ_INTRO, VERIFICA_INTRO, COMPITI, S1_R2 (S1 rifatta con la sigla INA-Casa spiegata). Ignora R1-R6 e FIN (non servono)."
+  },
+  {
+   "quando": "11/12 18:19",
+   "testo": "aggiungi alle voci nuove anche S2_R2 e GL_R2 (stessi testi di S2 e GL): la trascrizione di S2 salta «poi rompe» e «forme plastiche», in GL manca «Cretti». Se all'ascolto S2 e GL sono giuste, ignorale."
   }
  ],
  "domande_sara": [],
@@ -19,5 +23,5 @@
    "testo": "ripresa, rifacimento con modello approvato"
   }
  ],
- "aggiornato": "2026-12-11 18:14:26"
+ "aggiornato": "2026-12-11 18:19:22"
 }
