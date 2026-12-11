@@ -1,7 +1,7 @@
 {
  "tag": "storia-arte-V-lez02",
  "parti": {},
- "manca": "",
+ "manca": "controllo della master",
  "serve_master": [
   {
    "quando": "09/12 20:32",
@@ -21,7 +21,11 @@
   {
    "quando": "09/12 20:29",
    "testo": "ripresa, rifacimento con modello approvato"
+  },
+  {
+   "quando": "11/12 09:56",
+   "testo": "Consegna v2 su revisione-storia-arte-V-lez02: Parte1 61,2 min 371 MB, Parte2 16,6 min 156 MB, controllo rapido OK su entrambe. Corretto in corsa: tagli D0-D4 anticipati di 0,7-2,5 s (rifatti, scarto -0,03 s) e card unica al posto dell'elenco nella slide argomenti/spiegone/dispensa. Da vedere: 5 voci Kore con bordo >0,03 (GL4, R1b, R1f, R5a, R5b), nomi stranieri delle voci non ascoltati, due opere mancanti (L'incubo di Fussli, Il naufragio del negriero di Turner), Pagina 0 negli approfondimenti, Parte 2 da 16,6 min da confermare. Dettagli in RAPPORTO_REVISIONE.md."
   }
  ],
- "aggiornato": "2026-12-09 23:33:01"
+ "aggiornato": "2026-12-11 09:56:43"
 }
