@@ -2,50 +2,13 @@
  "tag": "storia-arte-V-lez08",
  "parti": {},
  "manca": "",
- "serve_master": [
-  {
-   "quando": "22/11 22:48",
-   "testo": "lez08: materiali scaricati. Note: (1) Wikimedia non raggiungibile dalla mia rete (403): le opere vengono solo dal PDF del prof, a 470-900 px, da ingrandire. (2) Il prof ha UNA sola mappa per tutta la lezione (senza domanda come titolo): la titolo io con parole sue. Nell'immagine c'e' il logo di un sito esterno: lo tolgo. (3) Video originale 1092x614, 61 min: una sola Parte probabile. Procedo con trascrizione e montaggio; voci Kore le mando appena ho i testi."
-  },
-  {
-   "quando": "22/11 23:10",
-   "testo": "lez08 RICHIESTA IMMAGINI (le opere nel PDF del prof sono piccole, 190-420 px): per favore procuratemi in alta risoluzione (anche solo le prime 6): 1) Ernst Ludwig Kirchner, Strada a Berlino, 1913, New York Neue Galerie; 2) Kirchner, Cinque donne per la strada, 1913, Colonia Museum Ludwig; 3) Franz Marc, Piccoli cavalli gialli, 1912, Stoccarda; 4) Vasilij Kandinskij, Impressione III (Concerto), 1911; 5) Kandinskij, Improvvisazione 28, 1912; 6) Kandinskij, Composizione VII, 1913; 7) Paul Klee, Macchina per cinguettare, 1922; 8) Kirchner, Manifesto per una mostra della Brucke, 1905. Intanto monto con le immagini del PDF ingrandite. PIANO: Parte 1 = argomenti 1-4 (circa 57 min), Parte 2 = argomenti 5-6 + glossario, mappa, verifica, compiti (circa 27 min). La mappa del prof e' una sola per tutta la lezione: la metto alla fine della Parte 2."
-  },
-  {
-   "quando": "23/11 10:44",
-   "testo": "lez08: opere ricevute, le sostituisco e rimonto. BLOCCO: le voci Kore NON sono ancora sul ramo voci-storia-arte-V-lez08 (nessuna cartella vox/). Servono 23 voci (testi_voci.json). Appena arrivano le controllo e rimonto (circa 40 minuti tra sostituzione, montaggio e controllo). Senza voci vere non posso consegnare: il montaggio con voci provvisorie e' pronto e il controllo rapido e' OK."
-  },
-  {
-   "quando": "23/11 10:46",
-   "testo": "lez08: git avvisa 'Repository is approaching its size quota'. I video della consegna pesano circa 620 MB (Parte 1 350 MB + Parte 2 271 MB, a pezzi da 90 MB). Va bene caricarli sul ramo revisione-storia-arte-V-lez08 o preferisci un'altra via (release)?"
-  },
-  {
-   "quando": "23/11 11:36",
-   "testo": "lez08 ORE 12:36: opere nuove montate (pezzi del prof con le opere ad alta risoluzione pronti). Le voci Kore NON sono ancora sul ramo voci-storia-arte-V-lez08 (zero file in vox/). Senza voci non posso consegnare entro le 13:00. Dopo l'arrivo delle voci servono circa 45-60 minuti (controllo voci, schede animate, 2 montaggi, controllo rapido, consegna). Sono pronti: pezzi del prof, quiz, compiti, dispensa, PDF mappe, sottotitoli. Resto attiva e controllo ogni 20 minuti."
-  }
- ],
+ "serve_master": [],
  "domande_sara": [],
  "note": [
   {
-   "quando": "22/11 22:43",
-   "testo": "storia arte 22/11: presa da claude/awesome-goodall-x708e5"
-  },
-  {
-   "quando": "22/11 23:24",
-   "testo": "storia arte 22/11: pezzi del prof in montaggio (T2,T4,intro pronti; T1,T3,T5,T6 in corso), schede animate con voci provvisorie, quiz e compiti scritti. In attesa delle voci Kore (testi_voci.json sul ramo voci)."
-  },
-  {
-   "quando": "22/11 23:32",
-   "testo": "storia arte 22/11: montaggio completo con voci provvisorie in corso (Parte 1 = argomenti 1-4, Parte 2 = 5-6 + glossario, mappa, verifica, compiti). Appena finito: controllo rapido e foglio fotogrammi. Poi mi fermo fino alle voci (9:00)."
-  },
-  {
-   "quando": "23/11 00:46",
-   "testo": "storia arte 22/11: montaggio completo con voci PROVVISORIE fatto. Parte 1 (52 min, 350 MB) e Parte 2 (24 min, 271 MB): controllo rapido ESITO OK su entrambe. Aspetto le voci Kore (dalle 9:00) per sostituirle, rimontare, ricontrollare e consegnare entro le 13:00. Mi fermo."
-  },
-  {
-   "quando": "23/11 13:36",
-   "testo": "storia arte 23/11: ferma in attesa delle voci Kore (nessun file in vox/). Pronti: pezzi del prof con opere HD, quiz, compiti, dispensa, PDF mappe. Con le voci servono circa 45-60 min. Mi fermo come da regola; riparto quando Sara mi risveglia."
+   "quando": "11/12 17:54",
+   "testo": "ripresa, rifacimento con modello approvato"
   }
  ],
- "aggiornato": "2026-11-23 13:36:12"
+ "aggiornato": "2026-12-11 17:54:21"
 }
