@@ -2,6 +2,13 @@
 
 Consegna sul ramo `revisione-storia-arte-V-lez03`, cartella `consegna/`. File nuovi con `_v2` dove ne esistevano di vecchi (bozza del 23/11: foglio, json e dispensa/mappe provvisori, ora tolti). Video a pezzi da 90 MB (`.part00`, `.part01`…): si ricompongono con `cat StoriaArte_Lez3_Parte1_1080p.mp4.part* > StoriaArte_Lez3_Parte1_1080p.mp4` e si controllano con il `.sha256` (il primo hash è quello del file intero).
 
+## Versione v3 (correzioni della master, 11/12 22:41)
+Corretti solo i punti elencati; il resto è invariato (solo ricodificato).
+1. **Mappe** (Francia, Italia, mappa finale): titolo-domanda intero sotto il logo (46 px), legenda BES in alto a destra a 28 px (prima 21), mappa spostata sotto il titolo; testo dei riquadri e delle didascalie sempre a 34 px o più (nessuna scritta sotto i 34 px); il piè di pagina è stato abbassato per far entrare tutto. Le mappe si costruiscono ancora ramo per ramo e restano intere a fine voce.
+2. **Schede blu** (pillole P1 8:38, 21:00, 43:38; P2 17:18, 31:21; schede dei quiz e della verifica): titolo, filetto giallo e sottotitolo ora sono in un unico blocco in fila; il filetto sta sotto l'ultima riga del titolo, anche con 2 o 3 righe, e il sottotitolo sotto il filetto.
+3. **Approfondimenti**: l'immagine sta dentro un pannello con margine di 18 px, non tocca più il bordo (Crystal Palace, Macchiaioli e le altre).
+Audio della Parte 2: stesso limitatore di picco della v2 (−16,4 LUFS, −1,9 dBTP). Controllo rapido rifatto: ESITO OK per entrambe le Parti, nessuna schermata uguale oltre 3 minuti. Dispense e PDF delle mappe rigenerati con le stesse correzioni (`_v3`). Verificato a vista sui fotogrammi delle pillole, dei quiz, delle mappe e degli approfondimenti; non rivisti uno per uno tutti gli altri minuti.
+
 ## Struttura
 Due Parti. **Parte 1** = argomenti 1–3 (44:31). **Parte 2** = argomenti 4–5 (35:14), si apre con lo spiegone della Parte 1 (voce SPIE) dopo la sigla; glossario, ripasso finale, mappa finale, verifica di sbarramento (10 domande dall'Excel del docente, soglia 80%, identiche a `verifica_finale.json`), sigla finale, intro «Compiti» e compiti (voce COMPITI) sono solo in fondo alla Parte 2.
 In ogni argomento: scheda titolo + jingle, docente (riquadro 4:3 con fascia gialla) con slide sincronizzate, approfondimento animato con voce Kore e immagini HD, pillola con jingle, quiz da 5 domande. Mappe del docente ridisegnate in vettoriale, costruite ramo per ramo con la voce, solo per gli argomenti 4 (Francia) e 5 (Italia): per gli argomenti 1, 2, 3 il docente non ha fatto mappe e si chiudono con la pillola.
@@ -14,7 +21,7 @@ Nell'argomento 1 l'approfondimento è inserito a metà della spiegazione del doc
 | Durata | 44:30,9 (2670,90 s) | 35:13,9 (2113,87 s) |
 | Fotogrammi / durata×30 | 80127 / 80127 | 63416 / 63416 |
 | Formato | 1920×1080, 30 fps, x264 veryfast, AAC 48 kHz ~190 kb/s | idem |
-| Peso | 381,0 MB (CRF 22) | 291,8 MB (CRF 22) |
+| Peso | 380,4 MB (CRF 22) | 291,5 MB (CRF 22) |
 | Volume | −16,2 LUFS, picco −2,3 dBTP | −16,4 LUFS, picco −1,9 dBTP |
 | Pause mute oltre 2,5 s | 0 | 0 |
 | Timbre (>4 kHz meno >100 Hz) | originale −17,3 dB, finale −17,7 dB | originale −17,9 dB, finale −16,3 dB |
