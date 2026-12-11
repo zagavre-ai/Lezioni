@@ -1,0 +1,684 @@
+{
+ "intro": [
+  [
+   {
+    "t": 1.4,
+    "txt": "Per terminare la produzione di un prodotto tessile si ricorre a diverse rifiniture di estetica come l’utilizzo di coloranti, tinture o stampe.",
+    "tp": 0.14
+   }
+  ]
+ ],
+ "A1": [
+  [
+   {
+    "t": 44.04,
+    "txt": "La luce può essere considerata come un insieme di particelle, denominate ⟦fotoni⟧ o ⟦quanti di luce⟧, che si muovono ad altissima velocità seguendo un percorso rettilineo; questa interpretazione corpuscolare spiega i fenomeni della ⟦riflessione⟧ e della ⟦rifrazione⟧.",
+    "tp": 2.55
+   },
+   {
+    "t": 73.14,
+    "txt": "Altri fenomeni si spiegano invece attribuendo alla luce una natura ondulatoria, ovvero considerando che si propaghi per onde: tra questi figurano l'⟦interferenza⟧ e la ⟦diffrazione⟧.",
+    "tp": 31.65
+   },
+   {
+    "t": 110.52,
+    "txt": "La luce si propaga anche nel vuoto a una velocità di circa 300.000 km/s, che rappresenta la più alta velocità osservabile in natura.",
+    "tp": 69.03
+   }
+  ],
+  [
+   {
+    "t": 124.77,
+    "txt": "Le grandezze che descrivono l'onda luminosa sono l'⟦ampiezza⟧, la ⟦lunghezza d'onda⟧ (λ, distanza tra due massimi o due minimi), la ⟦frequenza⟧ (ν, numero di onde in un tempo prefissato) e il ⟦numero d'onda⟧ (ν~, numero di onde in un centimetro).",
+    "tp": 83.28
+   },
+   {
+    "t": 134.05,
+    "txt": "L'energia di un raggio luminoso è direttamente proporzionale alla sua frequenza secondo la legge di ⟦Planck⟧ (E=hν); pertanto, un raggio ultravioletto ha un'energia maggiore rispetto a un raggio infrarosso.",
+    "tp": 91.88
+   }
+  ],
+  [
+   {
+    "t": 167.75,
+    "txt": "L'occhio umano è sensibile solo a una piccola porzione delle radiazioni elettromagnetiche, definita ⟦spettro della luce visibile⟧, compresa tra le lunghezze d'onda di 4000 Å (angstrom) e 7000 Å. Questo intervallo si suddivide nei sette colori dell'iride: ⟦viola⟧, ⟦indaco⟧, ⟦blu⟧, ⟦verde⟧, ⟦giallo⟧, ⟦arancio⟧ e ⟦rosso⟧.",
+    "tp": 125.58
+   },
+   {
+    "t": 213.99,
+    "txt": "Il colore di una sostanza dipende dal suo comportamento verso la luce bianca: se la sostanza non assorbe alcuna radiazione appare bianca; se le assorbe tutte appare nera; se ne assorbe solo alcune appare colorata della miscela delle radiazioni riflesse.",
+    "tp": 170.92
+   }
+  ],
+  [
+   {
+    "t": 259.19,
+    "txt": "Ad esempio, se assorbe la radiazione corrispondente al rosso, la sostanza apparirà ⟦blu-verde⟧.",
+    "tp": 216.12
+   },
+   {
+    "t": 291.99,
+    "txt": "Il vedere un oggetto più o meno chiaro dipende dalla ⟦saturazione⟧ del colore, definita dalla proporzione tra il bianco e il colore contenuto nel fascio riflesso; un colore è saturo quando la percentuale di bianco è zero.",
+    "tp": 248.28
+   },
+   {
+    "t": 328.87,
+    "txt": "Se un corpo colorato riflette meno del 20% della luce, l'occhio non riesce a distinguerne le diverse lunghezze d'onda e l'oggetto appare grigio o nero.",
+    "tp": 285.16
+   }
+  ],
+  [
+   {
+    "t": 350.82,
+    "txt": "L'essenza dei colori si basa sulla ⟦tricromia⟧: mescolando tre colori fondamentali — ⟦rosso magenta⟧, ⟦giallo⟧ e ⟦blu-ciano⟧ — si possono ottenere tutti i colori esistenti (teoria formulata da ⟦Tommaso Young⟧ all'inizio del XIX secolo).",
+    "tp": 307.11
+   },
+   {
+    "t": 393.88,
+    "txt": "La percezione avviene tramite le cellule della retina: i ⟦coni⟧, che funzionano ad alta intensità luminosa e permettono la visione dei colori, e i ⟦bastoncelli⟧, che entrano in funzione con scarsa illuminazione fornendo una visione acromatica (bianco, nero e grigio).",
+    "tp": 349.55
+   }
+  ],
+  [
+   {
+    "t": 437.14,
+    "txt": "Per definire i colori in modo oggettivo, la ⟦C.I.E.⟧ (Commissione Internazionale per l'Illuminazione) ha fissato tre sorgenti luminose standard: ⟦A⟧ (radiazione solare o lampada a incandescenza), ⟦B⟧ (non dettagliata nella fonte ma parte degli standard) e ⟦C⟧ (luce del cielo diurno).",
+    "tp": 392.81
+   },
+   {
+    "t": 477.73,
+    "txt": "Attraverso procedimenti matematici si arriva a stabilire per ogni colore le tre ⟦coordinate tricromatiche X, Y e Z⟧, che rappresentate in un diagramma cartesiano formano il ⟦triangolo del colore⟧.",
+    "tp": 433.4
+   }
+  ]
+ ],
+ "A2": [
+  [
+   {
+    "t": 508.3,
+    "txt": "Le sostanze per colorare un materiale si dividono in due tipi: i ⟦pigmenti⟧, polveri insolubili usate per vernici e smalti, e i ⟦coloranti⟧, sostanze di origine organica solubili che si legano stabilmente alle fibre tessili o alle materie plastiche.",
+    "tp": 0.17
+   },
+   {
+    "t": 559.46,
+    "txt": "I ⟦coloranti⟧ vengono classificati in base alla ⟦costituzione chimica⟧, all'⟦origine⟧ o all'⟦impiego tintoriale⟧.",
+    "tp": 51.33
+   }
+  ],
+  [
+   {
+    "t": 569.14,
+    "txt": "La loro struttura chimica è caratterizzata da ⟦gruppi cromofori⟧, funzioni organiche con doppi o tripli legami (come ⟦alcene⟧, ⟦alchino⟧, ⟦chinone⟧, ⟦fenile⟧, ⟦azo⟧, ⟦nitro⟧, ⟦carbonile⟧, ⟦nitrile⟧, ⟦immino⟧) capaci di assorbire radiazioni luminose, e da ⟦gruppi auxocromi⟧, che ne intensificano il colore e ne permettono il fissaggio (come i gruppi ⟦amminici⟧, ⟦ossidrile⟧ o ⟦solfonico⟧).",
+    "tp": 61.01
+   },
+   {
+    "t": 601.5,
+    "txt": "Le molecole che contengono gruppi cromofori sono dette ⟦cromogene⟧.",
+    "tp": 92.71
+   }
+  ],
+  [
+   {
+    "t": 610.1,
+    "txt": "Secondo l'origine, i coloranti si dividono in ⟦naturali⟧ (animali o vegetali) e ⟦sintetici⟧ (derivati dall'industria chimica a partire da materie prime come ⟦anilina⟧, ⟦antracene⟧, ⟦xilene⟧, ⟦naftalene⟧ o ⟦toluene⟧).",
+    "tp": 100.09
+   },
+   {
+    "t": 634.89,
+    "txt": "In base all'applicazione tintoriale, i principali gruppi includono:",
+    "tp": 124.88
+   },
+   {
+    "t": 640.5,
+    "txt": "⟦coloranti basici (o cationici)⟧: tingono direttamente le fibre animali e, con mordenti, quelle vegetali; offrono grande brillantezza ma scarsa solidità alla luce.",
+    "tp": 130.49
+   }
+  ],
+  [
+   {
+    "t": 673.0,
+    "txt": "⟦coloranti acidi (o anionici)⟧: indicati per fibre proteiche (lana, seta) e poliammidiche; sono solubili e resistenti al lavaggio.",
+    "tp": 162.99
+   },
+   {
+    "t": 695.86,
+    "txt": "⟦coloranti sostantivi o diretti⟧: si fissano per semplice immersione su fibre animali e vegetali.",
+    "tp": 185.03
+   },
+   {
+    "t": 706.9,
+    "txt": "⟦coloranti a sviluppo⟧: si formano direttamente sulla fibra tramite reazioni di ⟦diazotazione⟧ e ⟦copulazione⟧.",
+    "tp": 196.07
+   }
+  ],
+  [
+   {
+    "t": 717.14,
+    "txt": "⟦coloranti a mordente⟧: richiedono un trattamento preliminare con sali metallici (⟦mordenzatura⟧) per fissarsi alla fibra.",
+    "tp": 206.31
+   },
+   {
+    "t": 738.29,
+    "txt": "⟦coloranti al tino⟧: insolubili, vengono applicati dopo una riduzione a ⟦forma leuco⟧ solubile e poi riossidati sulla fibra; includono l'⟦indaco⟧.",
+    "tp": 227.46
+   },
+   {
+    "t": 753.81,
+    "txt": "⟦coloranti allo zolfo⟧: simili a quelli al tino, economici e usati soprattutto per il cotone.",
+    "tp": 242.98
+   }
+  ],
+  [
+   {
+    "t": 766.04,
+    "txt": "⟦coloranti fluorescenti⟧: riemettono luce a lunghezze d'onda maggiori di quella assorbita (usati anche come ⟦azzurranti ottici⟧).",
+    "tp": 255.21
+   },
+   {
+    "t": 786.65,
+    "txt": "⟦coloranti reattivi⟧: formano legami covalenti molto stabili con le fibre cellulosiche.",
+    "tp": 275.82
+   },
+   {
+    "t": 807.29,
+    "txt": "⟦coloranti premetallizzati⟧: contengono un metallo (⟦cromo⟧, ⟦cobalto⟧, ⟦nichel⟧) già legato alla molecola, migliorando la solidità.",
+    "tp": 296.46
+   }
+  ],
+  [
+   {
+    "t": 822.49,
+    "txt": "⟦coloranti dispersi⟧: insolubili ma dispersi in acqua tramite tensioattivi, specifici per fibre sintetiche idrofobe come il poliestere.",
+    "tp": 311.66
+   },
+   {
+    "t": 849.1,
+    "txt": "Le proprietà salienti dei coloranti includono:",
+    "tp": 338.27
+   },
+   {
+    "t": 851.5,
+    "txt": "Affinità: misura la spontaneità con cui un colorante si fissa alla fibra.",
+    "tp": 340.67
+   }
+  ],
+  [
+   {
+    "t": 862.0,
+    "txt": "Potere coprente: rappresenta la quantità di materiale tessile che si riesce a tingere con una dose unitaria di colorante.",
+    "tp": 351.17
+   },
+   {
+    "t": 872.5,
+    "txt": "Solidità: la resistenza della tinta ad agenti chimici e fisici come acqua, detersivi, luce e calore.",
+    "tp": 361.67
+   },
+   {
+    "t": 894.5,
+    "txt": "Potere egualizzante: indica la capacità di ottenere una tintura uniforme senza aloni.",
+    "tp": 383.67
+   }
+  ],
+  [
+   {
+    "t": 903.0,
+    "txt": "Sostantività: specifica per i coloranti diretti, definisce la quantità di colore che rimane fissata alla fibra dopo il risciacquo.",
+    "tp": 392.17
+   }
+  ]
+ ],
+ "A3": [
+  [
+   {
+    "t": 926.13,
+    "txt": "I ⟦coloranti naturali⟧ si dividono in base alla loro provenienza in animali e vegetali.",
+    "tp": 10.31
+   },
+   {
+    "t": 934.76,
+    "txt": "Tra i ⟦coloranti di origine animale⟧ si distinguono:",
+    "tp": 18.94
+   },
+   {
+    "t": 937.16,
+    "txt": "⟦rosso porpora⟧ o ⟦porpora di Tiro⟧: secreto dalla ghiandola ipobranchiale di molluschi come il ⟦Murex brandaris⟧, il ⟦Murex trunculus⟧ e il ⟦Murex erinaceus⟧; è un ⟦bromoindaco⟧ che diventa rosso-viola per azione della luce e del calore e storicamente era riservato alle classi sociali più elevate.",
+    "tp": 21.34
+   }
+  ],
+  [
+   {
+    "t": 984.07,
+    "txt": "⟦cocciniglia⟧: ottenuta dall'insetto ⟦Coccus cacti⟧, il cui principio colorante è l'⟦acido carminico⟧ (derivato dell'⟦antrachinone⟧); produce tinte scarlatte solide se fissata con sali di ⟦stagno⟧ o ⟦alluminio⟧.",
+    "tp": 68.25
+   },
+   {
+    "t": 1009.96,
+    "txt": "⟦chermes⟧: ricavato dall'insetto ⟦Chermes ilicis⟧ o ⟦Coccus ilicis⟧, contenente ⟦acido chermessico⟧; ha un potere coprente inferiore alla cocciniglia ma offre tinte più solide e durature.",
+    "tp": 94.14
+   },
+   {
+    "t": 1037.16,
+    "txt": "Tra i ⟦coloranti di origine vegetale⟧ si trovano:",
+    "tp": 121.34
+   }
+  ],
+  [
+   {
+    "t": 1039.56,
+    "txt": "⟦estratti dal legno⟧: come la ⟦brasileina⟧ (dal ⟦legno del Brasile⟧ o ⟦Caesalpinia⟧), usata per toni rosso-blu e violetto; l'⟦emateina⟧ (dal ⟦legno di campeggio⟧ o ⟦Haematoxylon campechianum⟧), impiegata con mordenti per ottenere neri su lana, seta e fibre sintetiche; e la ⟦morina⟧ (da specie arboree a legno giallo), che dà tonalità dal bruno al giallo-verde.",
+    "tp": 123.74
+   },
+   {
+    "t": 1065.08,
+    "txt": "⟦estratti dalla corteccia⟧: come la ⟦quercetina⟧ ricavata dalla ⟦Quercus tinctoria⟧, un ⟦glucoside⟧ che con l'⟦allumina⟧ forma una lacca giallo-aranciata.",
+    "tp": 148.6
+   }
+  ],
+  [
+   {
+    "t": 1080.31,
+    "txt": "⟦estratti dalle radici⟧: tra cui l'⟦alizarina naturale⟧ (dalla ⟦robbia⟧ o ⟦Rubia tinctorum⟧), chimicamente un ⟦ossiantrachinone⟧ usato storicamente per il ⟦rosso turco⟧ tramite mordenzatura con ⟦alluminio⟧.",
+    "tp": 163.83
+   },
+   {
+    "t": 1097.22,
+    "txt": "⟦estratti dal fusto e dalle foglie⟧: come l'⟦indaco naturale⟧ (dalle piante del genere ⟦Indigofera⟧), contenuto come ⟦glucoside⟧ e trasformato per fermentazione in ⟦indigotina⟧; la ⟦rutina⟧ (dal ⟦grano saraceno⟧), che dà toni giallo-limone; e l'⟦henné⟧ (dalla ⟦Lawsonia inermis⟧), un ⟦ossinaftochinone⟧ usato per tingere capelli e alimenti con sfumature dal bruno al giallo-oro.",
+    "tp": 180.14
+   }
+  ],
+  [
+   {
+    "t": 1130.93,
+    "txt": "⟦estratti da fiori e frutti⟧: come la ⟦crocina⟧ (dallo ⟦zafferano⟧ o ⟦Crocus sativus⟧), impiegata come aromatizzante e per tinte gialle; e la ⟦bixina⟧ (dall'⟦oriana⟧ o ⟦Bixa orellana⟧), usata per tinte giallo-arancio o rosse; -I ⟦coloranti estratti dai cloroplasti⟧: ovvero le ⟦porfirine⟧ come la ⟦clorofilla⟧ (nelle forme ⟦clorofilla α⟧ e ⟦clorofilla β⟧), usate in cosmetica e per tute militari mimetiche.",
+    "tp": 213.85
+   },
+   {
+    "t": 1163.03,
+    "txt": "Si estraggono anche i ⟦carotenoidi⟧ come il ⟦carotene⟧, usato per vitamine e colorazione di oli, e la ⟦curcumina⟧ (dalla ⟦curcuma⟧), un ⟦dichetone⟧ che tinge seta e misti di un giallo oro brillante.",
+    "tp": 245.95
+   }
+  ],
+  [
+   {
+    "t": 1191.27,
+    "txt": "I ⟦coloranti sintetici⟧ includono diverse classi basate sull'applicazione tintoriale:",
+    "tp": 273.33
+   },
+   {
+    "t": 1199.19,
+    "txt": "⟦coloranti basici (o cationici)⟧: come la ⟦moveina⟧ o ⟦porpora d'anilina⟧ scoperta da ⟦Perkin⟧, sono sali di ammonio contenenti gruppi ⟦amminici⟧ (⟦—NH2⟧) responsabili della basicità; includono ⟦coloranti azoici⟧, ⟦acridine⟧, ⟦azine⟧ e ⟦tiazine⟧, sono brillanti sulla seta ma hanno scarsa solidità alla luce.",
+    "tp": 281.25
+   }
+  ],
+  [
+   {
+    "t": 1225.78,
+    "txt": "⟦coloranti acidi (o anionici)⟧: contengono gruppi ⟦ossidrile⟧, ⟦carbossilico⟧ o ⟦solfonico⟧ e sono molto affini alle fibre proteiche (lana, seta) e poliammidiche; le classi principali sono gli ⟦azoici acidi⟧ (es. ⟦fucsina acida⟧, ⟦rodamina⟧) e gli ⟦antrachinonici acidi⟧.",
+    "tp": 307.84
+   },
+   {
+    "t": 1254.15,
+    "txt": "⟦coloranti diretti (o sostantivi)⟧: sono solubili e si fissano per immersione su fibre cellulosiche tramite legami a ponte di idrogeno; tra i primi sintetizzati figura il ⟦rosso congo⟧.",
+    "tp": 336.21
+   }
+  ],
+  [
+   {
+    "t": 1277.67,
+    "txt": "⟦coloranti a sviluppo⟧: si formano direttamente sulla fibra tramite ⟦diazotazione⟧ con ⟦acido nitroso⟧ e successiva ⟦copulazione⟧ con ⟦naftolo⟧ o ⟦resorcina⟧; includono i ⟦coloranti al ghiaccio⟧, molto solidi ai lavaggi.",
+    "tp": 359.11
+   },
+   {
+    "t": 1303.49,
+    "txt": "⟦coloranti a mordente⟧: richiedono una ⟦mordenzatura⟧ preliminare con sali di ⟦ferro⟧, ⟦alluminio⟧, ⟦cromo⟧ o ⟦cobalto⟧ per formare un ⟦complesso chelato⟧ stabile; includono l'⟦alizarina sintetica⟧ e l'⟦antragallolo⟧.",
+    "tp": 384.93
+   }
+  ],
+  [
+   {
+    "t": 1332.33,
+    "txt": "⟦coloranti al tino⟧: come l'⟦indaco sintetico⟧ (ottenuto da ⟦fenilglicina⟧ e ⟦sodioammide⟧), sono insolubili e vengono applicati riducendoli a ⟦forma leuco⟧ solubile con ⟦idrosolfito di sodio⟧; i ⟦coloranti al tino solubili⟧ o ⟦indigosoli⟧ sono esteri solforici dei leuco-derivati.",
+    "tp": 413.77
+   },
+   {
+    "t": 1362.58,
+    "txt": "⟦coloranti allo zolfo⟧: sono prodotti economici derivati dalle ⟦politiazine⟧, ridotti con ⟦solfuro di sodio (Na2S)⟧ e usati per tingere il cotone in toni scuri.",
+    "tp": 444.02
+   }
+  ],
+  [
+   {
+    "t": 1377.19,
+    "txt": "⟦coloranti fluorescenti⟧: come la ⟦fluoresceina⟧, la ⟦rodamina⟧ e la ⟦flavina⟧, riemettono luce a frequenze minori dell'irraggiamento e sono usati come ⟦azzurranti ottici⟧ per mascherare l'ingiallimento.",
+    "tp": 458.63
+   },
+   {
+    "t": 1396.31,
+    "txt": "⟦coloranti reattivi⟧: formano legami covalenti con la cellulosa; includono quelli che reagiscono per ⟦sostituzione⟧ (⟦triclorotriazina⟧, ⟦diclorotriazina⟧) e quelli per ⟦addizione⟧ (β-solfato-etilsolfammide).",
+    "tp": 477.75
+   }
+  ],
+  [
+   {
+    "t": 1410.44,
+    "txt": "⟦coloranti premetallizzati⟧: contengono già un atomo di ⟦cromo⟧, ⟦cobalto⟧ o ⟦nichel⟧ legato alla molecola; si dividono in ⟦premetallizzati 1:1⟧ e ⟦premetallizzati 1:2⟧, usati per tingere lana e poliammidi con buona solidità.",
+    "tp": 491.88
+   },
+   {
+    "t": 1437.41,
+    "txt": "⟦coloranti dispersi⟧: sono molecole piccole e idrofobe, disperse in acqua con tensioattivi e specifiche per ⟦poliestere⟧, ⟦acetati⟧ e ⟦poliammidi⟧; richiedono l'uso di ⟦carriers⟧ (come derivati del ⟦benzene⟧ o della ⟦naftalina⟧) per favorire la penetrazione nella fibra.",
+    "tp": 518.85
+   }
+  ]
+ ],
+ "A4": [
+  [
+   {
+    "t": 1474.47,
+    "txt": "La tintura è l'operazione di nobilitazione che trasforma il materiale tessile grezzo (fibra, filato, tessuto o capo finito) in un prodotto colorato, aumentandone il valore commerciale.",
+    "tp": 2.42
+   },
+   {
+    "t": 1488.89,
+    "txt": "Il processo può avvenire secondo due modalità principali:",
+    "tp": 16.84
+   },
+   {
+    "t": 1493.49,
+    "txt": "⟦a esaurimento di bagno⟧: il materiale resta immerso nel bagno di tintura finché il colorante passa dalla soluzione alla fibra raggiungendo un equilibrio.",
+    "tp": 21.44
+   }
+  ],
+  [
+   {
+    "t": 1513.01,
+    "txt": "⟦foulardaggio⟧: il materiale viene impregnato con il bagno di tintura e successivamente il colore viene fissato tramite calore o vapore.",
+    "tp": 40.96
+   },
+   {
+    "t": 1539.75,
+    "txt": "L'efficienza del processo dipende dal ⟦rapporto di bagno⟧, ovvero il rapporto tra il peso della merce e il volume del liquido impiegato (es. 1:10).",
+    "tp": 65.96
+   },
+   {
+    "t": 1557.61,
+    "txt": "La tintura può essere effettuata in diverse fasi: ⟦in massa⟧ (prima dell'estrusione delle tecnofibre), ⟦in fiocco⟧ o ⟦nastro⟧ (top), ⟦in filo⟧ (rocche o matasse), ⟦in pezza⟧ (tessuto) o ⟦in capo⟧ (prodotto finito).",
+    "tp": 83.82
+   }
+  ],
+  [
+   {
+    "t": 1585.25,
+    "txt": "La ⟦stampa⟧ differisce dalla tintura perché non colora il materiale in modo uniforme, ma applica motivi decorativi localizzati.",
+    "tp": 110.46
+   },
+   {
+    "t": 1613.59,
+    "txt": "Le principali tecnologie includono:",
+    "tp": 138.8
+   },
+   {
+    "t": 1616.39,
+    "txt": "⟦stampa diretta⟧: applicazione del motivo su fondo bianco o già tinto.",
+    "tp": 141.6
+   }
+  ],
+  [
+   {
+    "t": 1624.26,
+    "txt": "⟦stampa per corrosione⟧: si stampa su un fondo scuro un prodotto chimico che distrugge il colore originale nei punti desiderati.",
+    "tp": 149.47
+   },
+   {
+    "t": 1636.65,
+    "txt": "⟦stampa a riserva⟧: si proteggono alcune aree con cere o ausiliari prima della tintura per mantenerle bianche.",
+    "tp": 161.86
+   },
+   {
+    "t": 1654.29,
+    "txt": "⟦stampa a floccaggio⟧: si distribuiscono microfibre (flock) su una resina adesiva per creare un effetto vellutato.",
+    "tp": 179.5
+   }
+  ],
+  [
+   {
+    "t": 1665.51,
+    "txt": "⟦stampa transfer⟧: il disegno viene trasferito da carta al tessuto tramite calore.",
+    "tp": 190.72
+   },
+   {
+    "t": 1676.71,
+    "txt": "⟦stampa ink-jet⟧: tecnologia digitale a getto d'inchiostro per campionature o piccoli lotti.",
+    "tp": 201.92
+   },
+   {
+    "t": 1687.43,
+    "txt": "Le tecniche manuali o meccaniche prevedono l'uso di ⟦stampa a mano⟧ (blocchi in rilievo), ⟦stampa a quadro o alla lionese⟧ (quadri serigrafici piani o rotativi) e ⟦stampa a cilindro⟧ (cilindri incisi).",
+    "tp": 212.64
+   }
+  ],
+  [
+   {
+    "t": 1717.61,
+    "txt": "Per le procedure specifiche di tintura vi sono:",
+    "tp": 242.82
+   },
+   {
+    "t": 1727.77,
+    "txt": "⟦lana con coloranti acidi⟧: eseguita in bagno acido (acido solforico o formico) o neutro (acetato d'ammonio) con l'aggiunta di ⟦egualizzanti⟧ per evitare aloni.",
+    "tp": 252.98
+   },
+   {
+    "t": 1755.3,
+    "txt": "Gli ⟦egualizzanti anionici⟧ (gruppi solfonici) competono con il colorante per i siti della fibra, mentre quelli ⟦cationici⟧ (ammonio quaternario) si legano al colorante rallentandone l'assorbimento.",
+    "tp": 279.75
+   }
+  ],
+  [
+   {
+    "t": 1777.24,
+    "txt": "⟦lana con coloranti al cromo⟧: prevede una ⟦post-cromatazione⟧ con ⟦bicromato di potassio⟧ per fissare i gruppi ossidrilici e fenolici del colorante, garantendo alta solidità.",
+    "tp": 301.69
+   },
+   {
+    "t": 1798.95,
+    "txt": "⟦lana con coloranti premetallizzati⟧: si usano complessi 1:2 in bagno leggermente acido (pH 4,5-5) vicino al punto isoelettrico della lana.",
+    "tp": 323.4
+   }
+  ],
+  [
+   {
+    "t": 1815.67,
+    "txt": "⟦lana con coloranti al tino⟧: si prepara un ⟦tino madre⟧ dove il colorante è ridotto a ⟦forma leuco⟧ solubile con ⟦idrosolfito di sodio⟧ e ⟦ammoniaca⟧; dopo l'immersione, il colore originale viene ripristinato per ossidazione all'aria.",
+    "tp": 340.12
+   },
+   {
+    "t": 1844.21,
+    "txt": "⟦seta con coloranti acidi⟧: richiede bagni resi acidi con acidi organici e l'uso di sostanze che stabilizzano la dispersione colloidale del colorante.",
+    "tp": 368.66
+   }
+  ],
+  [
+   {
+    "t": 1858.44,
+    "txt": "⟦cotone con coloranti diretti⟧: il fissaggio avviene per immersione in acqua calda (80-90 °C) sfruttando legami a idrogeno e forze di ⟦Van der Waals⟧; si aggiunge ⟦solfato di sodio⟧ per favorire l'esaurimento del bagno.",
+    "tp": 382.89
+   },
+   {
+    "t": 1874.69,
+    "txt": "⟦cotone con coloranti reattivi⟧: i tipi ⟦Procion⟧ reagiscono a freddo (pH 10-11), mentre i ⟦Reakton⟧ o ⟦Remazol⟧ richiedono calore (60-70 °C) per formare legami covalenti stabili.",
+    "tp": 398.14
+   }
+  ],
+  [
+   {
+    "t": 1907.77,
+    "txt": "⟦acetato e Triacetato⟧: richiedono ⟦coloranti dispersi⟧ applicati a temperature inferiori a 80 °C per l'acetato (per evitarne l'idrolisi) e sotto pressione per il triacetato.",
+    "tp": 431.22
+   },
+   {
+    "t": 1923.56,
+    "txt": "⟦poliesteri e poliammidi⟧: il poliestere, essendo idrofobo, viene tinto con ⟦coloranti dispersi⟧ e l'uso di ⟦carriers⟧ (derivati del benzene o naftalina) che rigonfiano la fibra permettendo l'ingresso del colore; in alternativa si opera ad alta temperatura (120-125 °C).",
+    "tp": 447.01
+   },
+   {
+    "t": 1962.65,
+    "txt": "Le poliammidi hanno affinità sia per i coloranti acidi che per quelli dispersi.",
+    "tp": 486.1
+   }
+  ]
+ ],
+ "A5": [
+  [
+   {
+    "t": 1988.26,
+    "txt": "L'analisi qualitativa mira a identificare la classe chimica e tintoriale del colorante tramite saggi di solubilità e ricerca di gruppi funzionali.",
+    "tp": 2.39
+   },
+   {
+    "t": 2011.96,
+    "txt": "⟦Saggi di solubilità⟧ (suddivisione in classi):",
+    "tp": 26.09
+   },
+   {
+    "t": 2017.4,
+    "txt": "⟦1ª Classe⟧: idrocarburi alifatici o aromatici insolubili in ⟦acido solforico⟧ concentrato.",
+    "tp": 31.53
+   }
+  ],
+  [
+   {
+    "t": 2026.65,
+    "txt": "⟦2ª Classe⟧: composti ad alto peso molecolare solubili solo in ⟦acido solforico⟧ (es. chetoni, alcoli, eteri).",
+    "tp": 40.78
+   },
+   {
+    "t": 2037.17,
+    "txt": "⟦3ª Classe⟧: composti basici solubili in ⟦acido cloridrico⟧ al 10% (es. ammine).",
+    "tp": 51.3
+   },
+   {
+    "t": 2046.74,
+    "txt": "⟦4ª Classe⟧: acidi deboli solubili in ⟦soda caustica⟧ ma non in bicarbonato (es. fenoli, amminoacidi).",
+    "tp": 60.87
+   }
+  ],
+  [
+   {
+    "t": 2056.25,
+    "txt": "⟦5ª Classe⟧: acidi forti (carbossilici e solfonici) solubili sia in ⟦soda caustica⟧ che in ⟦bicarbonato di sodio⟧.",
+    "tp": 70.38
+   },
+   {
+    "t": 2065.53,
+    "txt": "⟦6ª Classe⟧: composti polifunzionali neutri solubili in acqua ma non in etere (es. ⟦glicerina⟧, ⟦glucosio⟧).",
+    "tp": 79.66
+   },
+   {
+    "t": 2075.14,
+    "txt": "⟦7ª Classe⟧: composti solubili sia in acqua che in etere (es. alcoli semplici, ammine).",
+    "tp": 89.27
+   }
+  ],
+  [
+   {
+    "t": 2085.99,
+    "txt": "Per determinare con precisione la classe chimica di appartenenza di un colorante, si procede alla ricerca dei gruppi funzionali attraverso saggi specifici, come descritto di seguito:",
+    "tp": 100.12
+   },
+   {
+    "t": 2101.72,
+    "txt": "⟦Alcoli⟧: la ricerca dei gruppi alcolici primari e secondari si effettua trattandoli con ⟦idrossido di potassio⟧ e ⟦solfuro di carbonio⟧ in ambiente anidro; la reazione porta alla formazione di un ⟦precipitato rosso⟧.",
+    "tp": 115.85
+   }
+  ],
+  [
+   {
+    "t": 2123.56,
+    "txt": "⟦Fenoli⟧: si riconoscono mediante la reazione con ⟦cloruro ferrico⟧ in soluzione acquosa, che genera colorazioni caratteristiche dovute alla formazione di sali ferrici complessi (es. azzurro-violetto per il fenolo, verde per la pirocatechina), oppure tramite la ⟦reazione di Liebermann⟧.",
+    "tp": 136.35
+   },
+   {
+    "t": 2143.0,
+    "txt": "⟦Aldeidi e chetoni⟧: le aldeidi si identificano con il ⟦saggio di Tollens⟧ (specchio d'argento) o il ⟦saggio di Schiff⟧ (colorazione viola); entrambi reagiscono con la ⟦2,4-dinitrofenilidrazina⟧ formando fenilidrazoni con punti di fusione caratteristici.",
+    "tp": 155.79
+   }
+  ],
+  [
+   {
+    "t": 2169.56,
+    "txt": "⟦Ammine⟧: si riconoscono facendole reagire con ⟦cloroformio⟧ e ⟦idrossido di potassio⟧, che porta alla formazione dei nitrili corrispondenti dall'odore sgradevole; le ammine primarie alifatiche possono essere identificate anche con il ⟦metodo di Van Slyke⟧, misurando l'azoto liberato dopo la reazione con acido nitroso.",
+    "tp": 182.35
+   },
+   {
+    "t": 2199.59,
+    "txt": "⟦Acidi carbossilici⟧: la loro presenza è confermata dalla reazione con ⟦carbonato di sodio⟧, che provoca un'effervescenza dovuta allo sviluppo di ⟦anidride carbonica⟧.",
+    "tp": 212.38
+   }
+  ],
+  [
+   {
+    "t": 2212.93,
+    "txt": "⟦Doppi legami⟧: vengono evidenziati tramite l'⟦idrogenazione catalitica⟧ in presenza di platino in polvere, misurando il volume di idrogeno consumato.",
+    "tp": 225.72
+   },
+   {
+    "t": 2237.21,
+    "txt": "L'analisi prosegue con la ⟦ricerca del carattere tintoriale⟧ effettuata su provini di tessuto per osservare il comportamento del colorante (diretto, con mordenti, ecc.).",
+    "tp": 249.18
+   }
+  ],
+  [
+   {
+    "t": 2256.71,
+    "txt": "Per valutare la ⟦purezza⟧, si utilizzano l'⟦analisi microscopica⟧ per distinguere i grani, il ⟦saggio di solubilizzazione su carta⟧ (che rivela aloni di colori diversi in caso di miscele) e la ⟦cromatografia su striscia⟧ per separare i componenti della miscela in base alla loro velocità di risalita capillare.",
+    "tp": 267.7
+   }
+  ],
+  [
+   {
+    "t": 2311.46,
+    "txt": "Infine, l'⟦analisi quantitativa⟧ determina la concentrazione del prodotto: la ⟦concentrazione assoluta⟧ si ottiene tramite titolazioni ossidoriduttive con ⟦tricloruro di titanio (TiCl3)⟧, mentre la ⟦concentrazione relativa⟧ viene stabilita per via ⟦colorimetrica o spettrofotometrica⟧ confrontando il campione con uno standard al 100%.",
+    "tp": 320.99
+   }
+  ]
+ ],
+ "concl": [
+  [
+   {
+    "t": 2349.9,
+    "txt": "Ripeto, sono altre situazioni chimiche che sono molto importanti per riuscire ad ottenere la resa definitiva del nostro capo, in modo tale che, come abbiamo già detto, possa riscontrare un determinato valore in commercio o meno.",
+    "tp": 0.16
+   },
+   {
+    "t": 2371.6,
+    "txt": "Durante il processo di nobilitazione dedicato al prodotto finito ovviamente determinerà anche un certo livello di resistenza o non resistenza a quelli che possono essere gli agenti atmosferici e i procedimenti di lavaggio di un capo.",
+    "tp": 21.86
+   }
+  ],
+  [
+   {
+    "t": 2389.5,
+    "txt": "Infatti in questo caso è importante anche capire quanto elevata sia la resistenza di un colore.",
+    "tp": 39.76
+   },
+   {
+    "t": 2443.9,
+    "txt": "Quindi, in definitiva, quali sono le cose per noi importanti?",
+    "tp": 94.16
+   },
+   {
+    "t": 2448.1,
+    "txt": "Tutti questi processi chimici che possono avvenire dalla struttura insita della fibra che noi andiamo a ricavare, fino a tutti i suoi processi di pulizia, quindi di trasformazione iniziale, fino ad arrivare ad essere filato, tessuto e infine prodotto finito.",
+    "tp": 98.36
+   }
+  ],
+  [
+   {
+    "t": 2490.1,
+    "txt": "Quindi non sono delle nozioni a sé stanti, non sono delle sezioni da prendere e mettere da parte, ma sono delle nozioni che devono portarci a un filo conduttore finale.",
+    "tp": 140.36
+   }
+  ]
+ ]
+}

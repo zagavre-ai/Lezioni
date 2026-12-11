@@ -1,0 +1,277 @@
+{
+ "Q1": {
+  "title": "Quiz 1 · La luce e il colore",
+  "items": [
+   {
+    "p": "A quale velocità si propaga la luce anche nel vuoto?",
+    "a": "Circa 300.000 km/s",
+    "w": [
+     "Circa 3.000 km/s",
+     "Circa 30.000 km/s",
+     "Circa 3.000.000 km/s"
+    ],
+    "ref": "La luce si propaga anche nel vuoto a una velocità di circa 300.000 km/s."
+   },
+   {
+    "p": "Che cosa dice la legge di Planck sull'energia di un raggio luminoso?",
+    "a": "È direttamente proporzionale alla sua frequenza",
+    "w": [
+     "È inversamente proporzionale alla sua frequenza",
+     "Dipende solo dall'ampiezza",
+     "Non dipende dalla frequenza"
+    ],
+    "ref": "L'energia di un raggio luminoso è direttamente proporzionale alla sua frequenza secondo la legge di Planck."
+   },
+   {
+    "p": "Come appare una sostanza che assorbe tutte le radiazioni della luce bianca?",
+    "a": "Nera",
+    "w": [
+     "Bianca",
+     "Blu-verde",
+     "Grigia"
+    ],
+    "ref": "Se la sostanza non assorbe alcuna radiazione appare bianca; se le assorbe tutte appare nera."
+   },
+   {
+    "p": "Quale teoria dice che con tre colori fondamentali si possono ottenere tutti i colori?",
+    "a": "La tricromia",
+    "w": [
+     "La legge di Planck",
+     "La saturazione",
+     "La diffrazione"
+    ],
+    "ref": "L'essenza dei colori si basa sulla tricromia: mescolando tre colori fondamentali si possono ottenere tutti i colori esistenti."
+   },
+   {
+    "p": "Quali cellule della retina permettono la visione dei colori?",
+    "a": "I coni",
+    "w": [
+     "I bastoncelli",
+     "Le cellule dell'iride",
+     "Le fibre ottiche"
+    ],
+    "ref": "I coni funzionano ad alta intensità luminosa e permettono la visione dei colori."
+   }
+  ]
+ },
+ "Q2": {
+  "title": "Quiz 2 · Coloranti: struttura e classificazione",
+  "items": [
+   {
+    "p": "Che cosa sono i pigmenti?",
+    "a": "Polveri insolubili usate per vernici e smalti",
+    "w": [
+     "Sostanze organiche solubili che si legano alle fibre",
+     "Gruppi di atomi che intensificano il colore",
+     "Sali metallici per la mordenzatura"
+    ],
+    "ref": "I pigmenti sono polveri insolubili usate per vernici e smalti."
+   },
+   {
+    "p": "Che cosa sono i gruppi auxocromi?",
+    "a": "Gruppi che intensificano il colore e ne permettono il fissaggio",
+    "w": [
+     "Gruppi che assorbono le radiazioni luminose",
+     "Funzioni organiche con doppi o tripli legami",
+     "Molecole insolubili in acqua"
+    ],
+    "ref": "Gruppi auxocromi: ne intensificano il colore e ne permettono il fissaggio."
+   },
+   {
+    "p": "Come si chiamano le molecole che contengono gruppi cromofori?",
+    "a": "Cromogene",
+    "w": [
+     "Auxocrome",
+     "Leuco",
+     "Sostantive"
+    ],
+    "ref": "Le molecole che contengono gruppi cromofori sono dette cromogene."
+   },
+   {
+    "p": "I coloranti dispersi per quali fibre sono specifici?",
+    "a": "Le fibre sintetiche idrofobe, come il poliestere",
+    "w": [
+     "Le fibre proteiche, come lana e seta",
+     "Le fibre cellulosiche",
+     "Solo il cotone"
+    ],
+    "ref": "Coloranti dispersi: specifici per fibre sintetiche idrofobe come il poliestere."
+   },
+   {
+    "p": "Che cos'è la solidità di un colorante?",
+    "a": "La resistenza della tinta ad agenti chimici e fisici come acqua, detersivi, luce e calore",
+    "w": [
+     "La spontaneità con cui si fissa alla fibra",
+     "La capacità di ottenere una tintura uniforme",
+     "La quantità di materiale tessile che si riesce a tingere con una dose unitaria"
+    ],
+    "ref": "La solidità è la resistenza della tinta ad agenti chimici e fisici come acqua, detersivi, luce e calore."
+   }
+  ]
+ },
+ "Q3": {
+  "title": "Quiz 3 · Coloranti naturali e sintetici",
+  "items": [
+   {
+    "p": "Da quale organismo si ricava la porpora di Tiro?",
+    "a": "Da molluschi come il Murex brandaris",
+    "w": [
+     "Dall'insetto Coccus cacti",
+     "Dall'insetto Chermes ilicis",
+     "Dalla pianta Rubia tinctorum"
+    ],
+    "ref": "Rosso porpora o porpora di Tiro: secreto dalla ghiandola ipobranchiale di molluschi come il Murex brandaris."
+   },
+   {
+    "p": "Qual è il principio colorante della cocciniglia?",
+    "a": "L'acido carminico",
+    "w": [
+     "L'acido chermessico",
+     "La brasileina",
+     "L'indigotina"
+    ],
+    "ref": "Cocciniglia: il cui principio colorante è l'acido carminico."
+   },
+   {
+    "p": "Da quale pianta si ottiene l'alizarina naturale?",
+    "a": "Dalla robbia (Rubia tinctorum)",
+    "w": [
+     "Dall'indaco (genere Indigofera)",
+     "Dallo zafferano (Crocus sativus)",
+     "Dalla curcuma"
+    ],
+    "ref": "L'alizarina naturale (dalla robbia o Rubia tinctorum)."
+   },
+   {
+    "p": "Come vengono applicati i coloranti al tino?",
+    "a": "Dopo una riduzione a forma leuco solubile, poi riossidati sulla fibra",
+    "w": [
+     "Per semplice immersione in acqua fredda",
+     "Con un trattamento preliminare di mordenzatura",
+     "Dispersi in acqua con tensioattivi"
+    ],
+    "ref": "Coloranti al tino: insolubili, vengono applicati dopo una riduzione a forma leuco solubile e poi riossidati sulla fibra."
+   },
+   {
+    "p": "Che tipo di legami formano i coloranti reattivi con la cellulosa?",
+    "a": "Legami covalenti",
+    "w": [
+     "Legami a ponte di idrogeno",
+     "Legami con un metallo già presente nella molecola",
+     "Nessun legame stabile"
+    ],
+    "ref": "Coloranti reattivi: formano legami covalenti con la cellulosa."
+   }
+  ]
+ },
+ "Q4": {
+  "title": "Quiz 4 · Tintura e stampa tessile",
+  "items": [
+   {
+    "p": "Che cos'è il rapporto di bagno?",
+    "a": "Il rapporto tra il peso della merce e il volume del liquido impiegato",
+    "w": [
+     "Il rapporto tra colorante e acqua distillata",
+     "La temperatura del bagno di tintura",
+     "Il tempo di immersione del tessuto"
+    ],
+    "ref": "Rapporto di bagno: il rapporto tra il peso della merce e il volume del liquido impiegato (es. 1:10)."
+   },
+   {
+    "p": "Nel foulardaggio come si fissa il colore?",
+    "a": "Il materiale viene impregnato con il bagno di tintura e il colore si fissa con calore o vapore",
+    "w": [
+     "Il materiale resta immerso finché il colorante passa alla fibra",
+     "Con una resina adesiva e microfibre",
+     "Con la riduzione a forma leuco"
+    ],
+    "ref": "Foulardaggio: il materiale viene impregnato con il bagno di tintura e successivamente il colore viene fissato tramite calore o vapore."
+   },
+   {
+    "p": "Che cosa significa tingere «in massa»?",
+    "a": "Tingere prima dell'estrusione delle tecnofibre",
+    "w": [
+     "Tingere il tessuto già finito",
+     "Tingere il prodotto finito",
+     "Tingere le matasse o le rocche"
+    ],
+    "ref": "La tintura può essere effettuata in massa (prima dell'estrusione delle tecnofibre)."
+   },
+   {
+    "p": "In che cosa la stampa differisce dalla tintura?",
+    "a": "Applica motivi decorativi localizzati invece di colorare in modo uniforme",
+    "w": [
+     "Colora tutto il materiale in modo uniforme",
+     "Si fa solo su fibre naturali",
+     "Si fa solo prima della filatura"
+    ],
+    "ref": "La stampa non colora il materiale in modo uniforme, ma applica motivi decorativi localizzati."
+   },
+   {
+    "p": "Che effetto dà la stampa a floccaggio?",
+    "a": "Un effetto vellutato",
+    "w": [
+     "Un effetto trasparente",
+     "Aree che restano bianche",
+     "Un disegno trasferito dalla carta"
+    ],
+    "ref": "Stampa a floccaggio: si distribuiscono microfibre su una resina adesiva per creare un effetto vellutato."
+   }
+  ]
+ },
+ "Q5": {
+  "title": "Quiz 5 · Analisi dei coloranti",
+  "items": [
+   {
+    "p": "A che cosa serve l'analisi qualitativa di un colorante?",
+    "a": "A identificare la classe chimica e tintoriale del colorante",
+    "w": [
+     "A misurare la concentrazione del prodotto",
+     "A valutare solo la purezza",
+     "A scegliere il rapporto di bagno"
+    ],
+    "ref": "L'analisi qualitativa mira a identificare la classe chimica e tintoriale del colorante."
+   },
+   {
+    "p": "In quante classi si dividono i composti con i saggi di solubilità?",
+    "a": "Sette",
+    "w": [
+     "Tre",
+     "Cinque",
+     "Dieci"
+    ],
+    "ref": "Saggi di solubilità (suddivisione in classi): dalla 1ª alla 7ª classe."
+   },
+   {
+    "p": "Come si conferma la presenza di acidi carbossilici?",
+    "a": "Con il carbonato di sodio, che provoca un'effervescenza",
+    "w": [
+     "Con il saggio di Tollens",
+     "Con il cloruro ferrico",
+     "Con l'idrogenazione catalitica"
+    ],
+    "ref": "Acidi carbossilici: la loro presenza è confermata dalla reazione con carbonato di sodio, che provoca un'effervescenza."
+   },
+   {
+    "p": "Che cosa fa la cromatografia su striscia?",
+    "a": "Separa i componenti della miscela in base alla loro velocità di risalita capillare",
+    "w": [
+     "Distingue i grani al microscopio",
+     "Rivela aloni di colori diversi su carta",
+     "Misura la concentrazione con il tricloruro di titanio"
+    ],
+    "ref": "La cromatografia su striscia separa i componenti della miscela in base alla loro velocità di risalita capillare."
+   },
+   {
+    "p": "Come si ottiene la concentrazione assoluta?",
+    "a": "Con titolazioni ossidoriduttive con tricloruro di titanio (TiCl3)",
+    "w": [
+     "Per via colorimetrica",
+     "Per via spettrofotometrica",
+     "Con l'analisi microscopica"
+    ],
+    "ref": "La concentrazione assoluta si ottiene tramite titolazioni ossidoriduttive con tricloruro di titanio (TiCl3)."
+   }
+  ]
+ }
+}
