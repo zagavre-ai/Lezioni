@@ -6,7 +6,12 @@
   }
  },
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "11/12 20:06",
+   "testo": "lez12 consegnata. DA DECIDERE/ASCOLTARE: (1) voce AN2B della master contiene una nota di stile letta ad alta voce + testo ripetuto: ho tenuto solo la lettura intera (da 20,2 s); se vuoi rigenero con AN2B_R2. (2) ascoltare la pronuncia di M5, MF, AN4B, PILL4, GLOSS (nomi francesi/latini, il mio ASR li sbaglia). (3) Opere: Wikimedia bloccata e autori protetti: uso le immagini del docente ritagliate e ingrandite 2-4x (Lanczos, EDSR non utilizzabile): un po' morbide, didascalie piccole. (4) tesseract non installabile: controllo_rapido fatto con riconoscitore equivalente. Dettagli nel RAPPORTO."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -18,5 +23,5 @@
    "testo": "consegna su revisione-storia-arte-V-lez12 (cartella revisione-storia-arte-V-lez12/): 64,2 min, 370 MB, -16,0 LUFS, controllo_rapido ESITO OK, quiz 0,000 s, sincronia 0,006 s. Una Parte."
   }
  ],
- "aggiornato": "2026-12-11 20:06:56"
+ "aggiornato": "2026-12-11 20:06:58"
 }
