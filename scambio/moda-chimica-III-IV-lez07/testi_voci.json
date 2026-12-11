@@ -1,129 +1,209 @@
 {
- "R1": [
-  "Ripassiamo le resine sintetiche e la polimerizzazione. Guarda la mappa."
+ "INTRO": [
+  "Benvenuto alla videolezione sulle fibre sintetiche.",
+  "Prima vediamo che cosa sono i polimeri e come si ottengono le fibre sintetiche.",
+  "Poi conosciamo le poliolefine e le poliviniliche.",
+  "Vediamo anche le fibre acriliche, i poliesteri e le poliammidi.",
+  "Infine impariamo ad analizzare e a riconoscere le fibre sintetiche.",
+  "Ascolta la professoressa, e buon lavoro!"
  ],
- "R2": [
-  "Ripassiamo le fibre poliolefiniche. Osserva la mappa."
+ "AP1": [
+  "Le fibre sintetiche nascono dai polimeri.",
+  "Un polimero è una lunga catena, formata da molecole semplici chiamate monomeri, unite da legami covalenti.",
+  "Nella poliaddizione a catena la crescita avviene in tre fasi rapide.",
+  "Prima fase: l'inizio. Un iniziatore, o catalizzatore, reagisce con il monomero e crea una specie reattiva.",
+  "Seconda fase: la propagazione. Il monomero si aggiunge in modo continuo alla catena in accrescimento.",
+  "Terza fase: la terminazione. La crescita si interrompe.",
+  "Nella poliaddizione non c'è perdita di atomi dei monomeri, e la catena principale è fatta di soli atomi di carbonio."
  ],
- "R3": [
-  "Ripassiamo le fibre poliviniliche e fluorurate. Guarda la mappa."
+ "AP2a": [
+  "Il polipropilene si ottiene dalla polimerizzazione del propilene e può avere tre configurazioni spaziali.",
+  "Atattico: le catene sono disordinate, il polimero è amorfo e rammollisce a bassa temperatura.",
+  "Sindiotattico: le catene sono ordinate e i gruppi metile si alternano regolarmente.",
+  "Isotattico: i gruppi metile sono tutti dalla stessa parte rispetto all'asse della catena.",
+  "È la forma di maggiore interesse tessile: ha struttura cristallina e fonde a centosettantaquattro gradi centigradi.",
+  "Fu sintetizzata grazie agli studi di Natta, nel millenovecentocinquantaquattro."
  ],
- "R4": [
-  "Ripassiamo alcol polivinilico, polivinilacetato e polistirene. Osserva la mappa."
+ "AP2b": [
+  "Il PVC, cioè il polivinilcloruro, si ottiene dal cloruro di vinile, polimerizzato in blocco in autoclave.",
+  "È una polvere bianca amorfa: rammollisce tra ottanta e ottantacinque gradi centigradi, diventa lavorabile a centoquarantacinque e fonde a centottanta.",
+  "La prima fibra ottenuta dal PVC è il Movil: è ininfiammabile e resiste agli acidi e alle basi concentrate, ma si accorcia già a sessantacinque gradi.",
+  "Per risolvere il problema nasce il Movil T, termoretratto: dopo lo stiro e la stabilizzazione termica a cento gradi resiste fino a centoventi gradi."
  ],
- "R5": [
-  "Ripassiamo le fibre acriliche e modacriliche. Guarda la mappa."
+ "AP2c": [
+  "Il politetrafluoroetilene non si può filare con i metodi convenzionali.",
+  "La miscela viene estrusa attraverso le filiere e coagula in una soluzione di acqua e acido cloridrico.",
+  "Il filamento è ancora amorfo e molle, e per questo serve la sinterizzazione: pressione e temperatura elevate, circa trecentonovanta gradi, per tempi molto brevi.",
+  "Le particelle non fondono del tutto, ma si saldano tra loro e danno alla fibra la sua struttura definitiva.",
+  "Il Teflon resiste da meno settanta a più duecentottanta gradi ed è chimicamente inerte: per questo si usa anche per le tute degli astronauti."
  ],
- "R6": [
-  "Ripassiamo i poliesteri e le altre resine di policondensazione. Osserva la mappa."
+ "AP2d": [
+  "L'alcol polivinilico non si ottiene direttamente, perché il suo monomero, l'alcol vinilico, non è mai stato isolato.",
+  "Si parte dal polivinilacetato e lo si trasforma per idrolisi.",
+  "La bava coagula in un bagno di solfato di sodio e riceve un trattamento termico a duecentoquaranta gradi, che riordina le catene con legami a idrogeno.",
+  "Poi la formalizzazione crea ponti chimici tra le catene e rende la fibra resistente all'acqua bollente.",
+  "Così nasce il Kuralon, usato per tendaggi, tappeti e tessuti per arredamento."
  ],
- "R7": [
-  "Ripassiamo poliammidi, poliuretani e altre resine. Guarda la mappa."
+ "AP3a": [
+  "Le fibre acriliche derivano dall'acrilonitrile, che si scioglie in dimetilformammide e poi si fila a secco o a umido.",
+  "Quello che le distingue è la percentuale di acrilonitrile nel polimero.",
+  "Sopra l'ottantacinque per cento sono acriliche propriamente dette.",
+  "Tra il trentacinque e l'ottantacinque per cento sono modacriliche.",
+  "L'Orlon fu la prima fibra acrilica; il Verel e il Dynel sono modacriliche."
  ],
- "R8": [
-  "Ripassiamo il riconoscimento e l'analisi delle fibre sintetiche. Osserva la mappa prima del quiz."
+ "AP3b": [
+  "I poliesteri si ottengono dalla condensazione dell'acido tereftalico e del glicole etilenico, con eliminazione di acqua.",
+  "Il risultato è il PET, cioè il polietilentereftalato, noto come Terital, Dacron e Terylene.",
+  "La produzione può essere discontinua, con granuli chiamati chips, oppure continua, con il filamento estratto direttamente dai reattori.",
+  "La polimerizzazione finale avviene in autoclave, sotto vuoto, a circa trecento gradi.",
+  "Il poliestere è tenace, assorbe al massimo lo zero virgola quattro per cento di umidità e fonde a duecentosessanta gradi, ma può formare il pilling."
  ],
- "M1": [
-  "Mappa concettuale: le resine sintetiche e la polimerizzazione.",
-  "Le fibre sintetiche derivano da polimeri ottenuti da composti organici del petrolio, e sono nate negli anni trenta e quaranta.",
-  "Dagli stessi polimeri si ottengono anche le materie plastiche.",
-  "Hanno basso costo e grande resistenza, ma non sono biodegradabili e sono infiammabili.",
-  "Le termoplastiche si rammolliscono più volte, le termoindurenti no.",
-  "La poliaddizione non perde atomi e procede in tre fasi: inizio, propagazione e terminazione.",
-  "La policondensazione libera sottoprodotti come acqua."
+ "AP3c": [
+  "Il nylon sei virgola sei fu sintetizzato da Carothers nel millenovecentotrentacinque: è la prima fibra sintetica mai prodotta.",
+  "Si parte dal benzene per ottenere l'acido adipico e l'esametilendiammina.",
+  "I due componenti formano il sale sei virgola sei, che viene riscaldato in autoclave tra duecentodieci e duecentoquaranta gradi centigradi.",
+  "Si elimina acqua e si formano legami peptidici: le catene sono lineari e ordinate, stabilizzate da legami a ponte di idrogeno.",
+  "Il nylon sei virgola sei fonde tra duecentocinquanta e duecentosessanta gradi ed è molto resistente all'abrasione."
  ],
- "M2": [
-  "Mappa concettuale: le fibre poliolefiniche.",
-  "Le poliolefine derivano da idrocarburi con almeno un doppio legame.",
-  "Il polietilene, commercializzato come Courlene, fonde a centoventi gradi.",
-  "Il polipropilene isotattico, sintetizzato da Natta, è il più interessante per il tessile.",
-  "Il Meraklon è leggerissimo, tenace e quasi privo di igroscopicità.",
-  "Il poliisobutilene, il Vistanex, è un eccellente isolante elettrico.",
-  "Le poliolefine sono inerti verso quasi tutti i solventi."
+ "AP4": [
+  "Al microscopio le fibre sintetiche si assomigliano: filamenti regolari, tubolari e cilindrici.",
+  "Le acriliche sono spesso ritorte, con puntinature evidenti, e non cambiano colore con il cloruro di zinco.",
+  "Le viniliche hanno un filamento piatto, con sottili striature longitudinali.",
+  "I poliesteri sono filamenti molto fini e con il cloruro di zinco diventano di un giallo tenue.",
+  "Le poliammidi sono regolari e sottili e con il cloruro di zinco diventano giallo-oro."
  ],
- "M3": [
-  "Mappa concettuale: fibre poliviniliche e fluorurate.",
-  "Il PVC si ottiene polimerizzando il cloruro di vinile.",
-  "Il Movil è ininfiammabile ma poco resistente al calore.",
-  "Il Leavin è più tenace e più stabile al calore del Movil.",
-  "Vinyon, Saran e Vinyon N sono copolimeri vinilici.",
-  "Il Teflon si ottiene per sinterizzazione a circa trecentonovanta gradi.",
-  "Il Teflon resiste da meno settanta a più duecentottanta gradi ed è chimicamente inerte."
+ "MAP1": [
+  "Mappa concettuale: Che cosa sono le fibre sintetiche e come si ottengono i polimeri?",
+  "Al centro: polimeri e fibre sintetiche.",
+  "Terminologia.",
+  "Le resine sintetiche comprendono fibre e materie plastiche.",
+  "Mezzi operativi.",
+  "La polimerizzazione può avvenire in blocco, in soluzione, in emulsione e in sospensione.",
+  "Fibre sintetiche.",
+  "Compaiono tra gli anni trenta e quaranta e derivano da polimeri sintetici ottenuti dal petrolio.",
+  "Polimerizzazione.",
+  "Omopolimerizzazione, con monomeri uguali; copolimerizzazione, con monomeri diversi.",
+  "Modalità di concatenazione.",
+  "La poliaddizione non perde atomi e dà catene di carbonio. La policondensazione produce sottoprodotti e ha ossigeno e azoto nella catena."
  ],
- "M4": [
-  "Mappa concettuale: alcol polivinilico, polivinilacetato e polistirene.",
-  "L'alcol polivinilico si ottiene per idrolisi del polivinilacetato.",
-  "Il Kuralon è reso insolubile con la formaldeide ed è molto tenace.",
-  "I gruppi ossidrilici gli danno una buona igroscopicità, circa il cinque per cento.",
-  "Il polivinilacetato, il Vinavil, serve come adesivo e appretto.",
-  "Il polistirene è alla base della gomma Buna S e del polistirene espanso.",
-  "Si usa anche per resine a scambio ionico e imballaggi."
+ "MAP2": [
+  "Mappa concettuale: Quali sono le fibre poliolefiniche e poliviniliche?",
+  "Al centro: poliolefine e poliviniliche.",
+  "Alcol polivinilico, Kuralon.",
+  "È idrofilo, facilmente tingibile e usato in mischia con cotone e lino.",
+  "Poliolefine.",
+  "Polietilene, o politene: parzialmente cristallino, inerte e resistente agli acidi. Polipropilene: atattico, sindiotattico e isotattico, il Meraklon e il Moplen. Caratteristiche: leggero, idrorepellente e molto tenace. Poliisobutilene, il Vistanex: proprietà elastiche e isolante elettrico.",
+  "Fibre poliviniliche.",
+  "Sono basate sul radicale vinile. Il PVC, cioè il polivinilcloruro, comprende il Movil e il Leavin. I copolimeri sono il Vinyon, il Saran e il Vinyon N.",
+  "Polifluoroetilene.",
+  "Teflon e Algoflon: inerte chimicamente, ininfiammabile, resistente da meno settanta a più duecentottanta gradi."
  ],
- "M5": [
-  "Mappa concettuale: le fibre acriliche e modacriliche.",
-  "L'acrilonitrile è il componente base delle fibre acriliche.",
-  "Il poliacrilonitrile si scioglie in dimetilformammide e si fila a secco o a umido.",
-  "Sopra l'ottantacinque per cento di acrilonitrile sono acriliche, tra trentacinque e ottantacinque modacriliche.",
-  "L'Orlon fu la prima fibra acrilica; il Leacril è simile alla lana.",
-  "Verel e Dynel sono modacriliche, poco infiammabili.",
-  "Poliacrilati e polimetacrilati servono come ausiliari, il Plexiglas è una resina trasparente."
+ "MAP3": [
+  "Mappa concettuale: Quali sono le fibre acriliche, i poliesteri e le poliammidi?",
+  "Al centro: acriliche, poliesteri e poliammidi.",
+  "Altre resine.",
+  "Poliuretaniche, epossidiche e policarbonati.",
+  "Arammidi.",
+  "Kevlar e Nomex: resistenza meccanica elevatissima e ininfiammabilità.",
+  "Fibre acriliche.",
+  "Il monomero base è l'acrilonitrile. Le acriliche hanno più dell'ottantacinque per cento di acrilonitrile, le modacriliche tra il trentacinque e l'ottantacinque. Sono simili alla lana, resistenti agli agenti atmosferici e solubili in dimetilformammide calda.",
+  "Poliesteri, o PET, cioè polietilentereftalato.",
+  "Si producono da acido tereftalico e glicole etilenico. I marchi sono Terital, Dacron e Terylene. Hanno alta tenacità e bassa igroscopicità, formano pilling e sono spesso testurizzati.",
+  "Poliammidi, o nylon.",
+  "Il nylon sei virgola sei si ottiene da acido adipico ed esametilendiammina. Il nylon sei si ottiene da caprolattame. Le caratteristiche sono elevata resistenza e ottima resistenza all'abrasione."
  ],
- "M6": [
-  "Mappa concettuale: i poliesteri e le altre resine di policondensazione.",
-  "I poliesteri derivano dall'acido tereftalico e dal glicole etilenico e danno il PET.",
-  "Si produce con chips o in continuo, a circa trecento gradi sotto vuoto.",
-  "Il poliestere è tenace, poco igroscopico e fonde a duecentosessanta gradi.",
-  "Può formare pilling; la testurizzazione aumenta il potere coibente.",
-  "Le resine fenoliche e ureiche si ottengono con la formaldeide.",
-  "Le resine melamminiche sono usate per i laminati noti come Formica."
+ "MAP4": [
+  "Mappa concettuale: Come si analizzano e si riconoscono le fibre sintetiche?",
+  "Al centro: analisi e riconoscimento delle fibre sintetiche.",
+  "Analisi microscopica.",
+  "Le acriliche sono spesso ritorte, con puntinature evidenti. I poliesteri hanno filamenti molto fini e diventano gialli con il cloruro di zinco. Le poliammidi sono regolari e sottili e diventano giallo-oro con il cloruro di zinco.",
+  "Analisi qualitative.",
+  "Il saggio alla fiamma: una fiamma verde-azzurra indica la presenza di cloro. Il saggio dell'acrilonitrile dà un precipitato rosso-arancio. Il punto di fusione è di duecentoquindici gradi per il nylon sei e di duecentocinquanta per il nylon sei virgola sei.",
+  "Analisi quantitative.",
+  "Si basano sulla solubilità selettiva. La dimetilformammide calda scioglie acriliche e modacriliche. L'acido acetico glaciale scioglie poliammidi, acetato e poliuretaniche. L'acido solforico al settantacinque per cento scioglie fibre cellulosiche e poliammidiche. Il solfuro di carbonio con acetone scioglie le poliviniliche."
  ],
- "M7": [
-  "Mappa concettuale: poliammidi, poliuretani e altre resine.",
-  "Il nylon sei virgola sei, sintetizzato da Carothers nel millenovecentotrentacinque, è la prima fibra sintetica.",
-  "Il nylon sei si ottiene dal caprolattame, per poliaddizione.",
-  "Il nylon undici, il Rilsan, viene dall'olio di ricino.",
-  "Le arammidi, Kevlar e Nomex, sono poliammidi aromatiche.",
-  "I poliuretani si formano da glicoli e diisocianati.",
-  "Le resine epossidiche sono adesivi, i policarbonati sono resistenti agli urti."
+ "RIP1": [
+  "Ripasso: polimeri e fibre sintetiche.",
+  "Le fibre sintetiche derivano da polimeri ottenuti dal petrolio e nascono negli anni trenta e quaranta.",
+  "Le resine sintetiche comprendono fibre e materie plastiche.",
+  "Le termoplastiche si rammolliscono più volte; le termoindurenti no.",
+  "La poliaddizione non perde atomi: inizio, propagazione, terminazione.",
+  "La policondensazione elimina sottoprodotti come acqua o acido cloridrico.",
+  "La reazione può avvenire in blocco, in soluzione, in emulsione o in sospensione."
  ],
- "M8": [
-  "Mappa concettuale: il riconoscimento delle fibre sintetiche.",
-  "Al microscopio le sintetiche sono molto simili tra loro.",
-  "Le poliviniliche si riconoscono dal cloro, con fiamma verde-azzurra.",
-  "Le acriliche si sciolgono in dimetilformammide e danno un precipitato rosso-arancio.",
-  "Le poliammidi si sciolgono in acido formico e si distinguono dal punto di fusione.",
-  "I poliesteri resistono all'acido formico.",
-  "Il dosaggio nelle mischie usa acido solforico al settantacinque per cento, DMF o acido acetico."
+ "RIP2": [
+  "Ripasso: poliolefine e poliviniliche.",
+  "Polietilene e polipropilene sono inerti e non igroscopici.",
+  "Il polipropilene isotattico, il Meraklon, è leggero e molto tenace.",
+  "Il PVC, cioè il polivinilcloruro, dà il Movil e il Leavin; Vinyon e Saran sono copolimeri.",
+  "Il Teflon è inerte e resiste da meno settanta a più duecentottanta gradi.",
+  "Il Kuralon si ottiene dall'alcol polivinilico, per idrolisi del polivinilacetato.",
+  "Il polistirene espanso è leggero e si usa per gli imballaggi."
  ],
- "MF": [
-  "Mappa finale della lezione: le fibre sintetiche.",
-  "Le poliolefine sono inerti e leggere.",
-  "Le poliviniliche e le fluorurate hanno grande resistenza chimica.",
-  "Le acriliche somigliano alla lana.",
-  "Poliesteri e poliammidi sono le fibre sintetiche più diffuse.",
-  "Il riconoscimento si basa su solubilità e saggi specifici."
+ "RIP3": [
+  "Ripasso: acriliche, poliesteri e poliammidi.",
+  "Acriliche: più dell'ottantacinque per cento di acrilonitrile; modacriliche: tra trentacinque e ottantacinque.",
+  "Il Leacril somiglia alla lana; il Plexiglas è una resina trasparente.",
+  "Poliesteri: acido tereftalico e glicole etilenico, alta tenacità, fusione a duecentosessanta gradi, pilling.",
+  "Nylon sei virgola sei: acido adipico ed esametilendiammina, fonde tra duecentocinquanta e duecentosessanta gradi.",
+  "Nylon sei: da caprolattame, fonde a duecentoquindici gradi.",
+  "Poliuretaniche, epossidiche e policarbonati; arammidi come Kevlar e Nomex."
  ],
- "GL1": [
-  "Le parole chiave della lezione.",
-  "Resine sintetiche: Fibre e materie plastiche ottenute da polimeri sintetici.",
-  "Termoplastica: Resina che si può rammollire e foggiare a caldo più volte.",
-  "Poliaddizione: Polimerizzazione senza perdita di atomi dei monomeri.",
-  "Policondensazione: Polimerizzazione con perdita di sottoprodotti come acqua.",
-  "Poliolefine: Polimeri delle olefine, come il polietilene e il polipropilene.",
-  "Politetrafluoroetilene: Il Teflon: inerte e resistente da meno 70 a più 280 gradi.",
-  "Fibre acriliche: Fibre con più dell'85% di acrilonitrile.",
-  "Poliestere: Fibra da acido tereftalico e glicole etilenico, come il PET.",
-  "Nylon: Poliammide: la prima fibra sintetica, di Carothers, 1935."
+ "RIP4": [
+  "Ripasso: analisi e riconoscimento.",
+  "Al microscopio le sintetiche sono simili: filamenti regolari e cilindrici.",
+  "Il saggio alla fiamma, con fiamma verde-azzurra, rivela il cloro delle poliviniliche.",
+  "Un precipitato rosso-arancio conferma l'acrilonitrile.",
+  "Il punto di fusione distingue il nylon sei dal nylon sei virgola sei.",
+  "La dimetilformammide calda scioglie le acriliche; l'acido formico e l'acido acetico glaciale sciolgono le poliammidi."
  ],
- "RF1": [
-  "Ricapitoliamo la lezione.",
-  "Le fibre sintetiche derivano da polimeri ottenuti dal petrolio, per poliaddizione o policondensazione.",
-  "Poliolefine, poliviniliche, fluorurate e acriliche sono polimeri di poliaddizione, con grande resistenza chimica.",
-  "Poliesteri e poliammidi sono polimeri di policondensazione: sono le fibre sintetiche più diffuse, tenaci e resistenti.",
-  "Alcol polivinilico, polistirene, poliuretani e altre resine completano il quadro dei materiali sintetici.",
-  "Il riconoscimento delle sintetiche si basa su saggi di solubilità e prove specifiche, anche per dosarle nelle mischie."
+ "SPIEGONE": [
+  "Ripassiamo quello che hai visto nella prima parte.",
+  "Primo argomento: polimeri e fibre sintetiche.",
+  "Le fibre sintetiche derivano da polimeri ottenuti dal petrolio, intorno agli anni trenta e quaranta.",
+  "I monomeri si uniscono in catene per poliaddizione, senza perdere atomi, oppure per policondensazione, con sottoprodotti come l'acqua.",
+  "La polimerizzazione può avvenire in blocco, in soluzione, in emulsione o in sospensione.",
+  "Secondo argomento: poliolefine e poliviniliche.",
+  "Polietilene e polipropilene sono inerti e non igroscopici; il polipropilene isotattico, il Meraklon, è leggero e tenace.",
+  "Dal PVC, cioè il polivinilcloruro, nascono il Movil e il Leavin; il Vinyon e il Saran sono copolimeri.",
+  "Il Teflon resiste da meno settanta a più duecentottanta gradi.",
+  "Il Kuralon deriva dall'alcol polivinilico, ottenuto per idrolisi del polivinilacetato.",
+  "Ora continuiamo con le fibre acriliche, i poliesteri e le poliammidi."
  ],
- "FIN1": [
-  "Fine della lezione. Hai ripassato gli otto argomenti: dalle resine sintetiche al riconoscimento delle fibre. Buono studio!"
+ "GLOSS": [
+  "Il glossario: le parole chiave della lezione.",
+  "Monomero: la molecola semplice che si concatena per formare il polimero.",
+  "Polimero: la catena formata da molti monomeri uniti da legami covalenti.",
+  "Poliaddizione: polimerizzazione senza perdita di atomi dei monomeri.",
+  "Policondensazione: polimerizzazione con perdita di sottoprodotti, come l'acqua.",
+  "Termoplastica: resina che si può rammollire e foggiare a caldo più volte.",
+  "Sinterizzazione: saldatura delle particelle di polimero con pressione e alta temperatura.",
+  "Igroscopicità: la capacità di assorbire umidità.",
+  "Pilling: la formazione di piccole palline di fibre sulla superficie del tessuto.",
+  "Acrilonitrile: il componente base delle fibre acriliche.",
+  "Poliammide: fibra ottenuta da un acido bicarbossilico e una diammina; il nylon è una poliammide.",
+  "Saggio alla fiamma: la prova che rivela il cloro con una fiamma verde-azzurra."
+ ],
+ "RIPFIN": [
+  "Ripasso finale, argomento per argomento.",
+  "Primo: le fibre sintetiche derivano da polimeri ottenuti per poliaddizione o per policondensazione.",
+  "Secondo: poliolefine, poliviniliche, Teflon, Kuralon e polistirene hanno grande resistenza chimica.",
+  "Terzo: acriliche, poliesteri e poliammidi sono le famiglie più importanti per il tessile.",
+  "Quarto: microscopio, saggi qualitativi e solubilità permettono di riconoscere e dosare le fibre."
+ ],
+ "MAPFIN": [
+  "Le mappe della lezione.",
+  "Polimeri e fibre sintetiche.",
+  "Poliolefine e poliviniliche.",
+  "Acriliche, poliesteri e poliammidi.",
+  "Analisi e riconoscimento delle fibre sintetiche."
+ ],
+ "COMPITI": [
+  "Rispondi alle seguenti domande.",
+  "Che cosa sono le fibre sintetiche e quali differenze presentano rispetto alle fibre naturali e artificiali? Spiega inoltre la distinzione tra resine termoplastiche e termoindurenti e tra poliaddizione e policondensazione.",
+  "Descrivi le principali caratteristiche delle fibre poliolefiniche (polietilene e polipropilene), evidenziandone proprietà, vantaggi e principali impieghi industriali.",
+  "Confronta le principali famiglie di fibre sintetiche: acriliche e modacriliche; poliesteri; poliammidi (nylon). Per ciascuna indica caratteristiche, proprietà e utilizzi.",
+  "Quali sono le principali tecniche utilizzate per il riconoscimento e l'analisi delle fibre sintetiche? Descrivi i metodi impiegati per identificare e distinguere fibre poliviniliche, acriliche, poliesteri e poliammidi.",
+  "Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti."
  ]
 }
