@@ -1,0 +1,141 @@
+{
+ "materia": "",
+ "titolo": "Oltre l’Impressionismo",
+ "durata_s": 1088.87,
+ "argomenti": [
+  {
+   "n": 5,
+   "titolo": "Paul Cézanne e la scomposizione geometrica",
+   "inizio_s": 72.83,
+   "quiz_s": 514.37
+  },
+  {
+   "n": 6,
+   "titolo": "Rodin e Rosso: il rinnovamento della scultura",
+   "inizio_s": 523.87,
+   "quiz_s": 820.43
+  }
+ ],
+ "quiz": {
+  "Q5": {
+   "title": "Quiz 5 · Paul Cézanne e la scomposizione geometrica",
+   "items": [
+    {
+     "p": "Dove vive isolato Cézanne?",
+     "a": "Ad Aix-en-Provence",
+     "w": [
+      "A Parigi",
+      "A Montmartre",
+      "A Tahiti"
+     ],
+     "e": "Cézanne è isolato nella sua città natale, Aix-en-Provence.",
+     "ref": "Cézanne è isolato nella sua città natale, Aix-en-Provence."
+    },
+    {
+     "p": "A quali forme pure riduce la realtà naturale?",
+     "a": "Il cilindro, la sfera e il cono",
+     "w": [
+      "Il quadrato e il triangolo",
+      "Il cerchio e la spirale",
+      "Il cubo e la piramide"
+     ],
+     "e": "Sostiene che la natura si riduca al cilindro, alla sfera e al cono.",
+     "ref": "Sostiene che la natura si riduca al cilindro, alla sfera e al cono."
+    },
+    {
+     "p": "Come costruisce volumi e profondità?",
+     "a": "Solo con la stesura del colore",
+     "w": [
+      "Con la prospettiva geometrica del Rinascimento",
+      "Con linee di contorno nere",
+      "Con un lungo disegno preparatorio"
+     ],
+     "e": "Rifiuta la prospettiva tradizionale: volumi e profondità nascono solo dal colore.",
+     "ref": "Rifiuta la prospettiva tradizionale: volumi e profondità nascono solo dal colore."
+    },
+    {
+     "p": "Che cosa fanno i toni caldi nei suoi dipinti?",
+     "a": "Avanzano verso lo spettatore",
+     "w": [
+      "Indietreggiano",
+      "Restano sul piano",
+      "Spariscono"
+     ],
+     "e": "I toni caldi avanzano verso lo spettatore, quelli freddi indietreggiano.",
+     "ref": "I toni caldi avanzano verso lo spettatore, quelli freddi indietreggiano."
+    },
+    {
+     "p": "Che cosa divide in modo simmetrico lo spazio nei Giocatori di carte?",
+     "a": "La bottiglia di vino al centro del tavolo",
+     "w": [
+      "Un grande albero",
+      "Una finestra",
+      "Un tendaggio rosso"
+     ],
+     "e": "L'asse centrale del dipinto è la bottiglia di vino posta sul tavolo.",
+     "ref": "L'asse centrale del dipinto è la bottiglia di vino posta sul tavolo."
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · Rodin e Rosso: il rinnovamento della scultura",
+   "items": [
+    {
+     "p": "Con quale scultura rompe Rodin?",
+     "a": "Con quella accademica dell'Ottocento",
+     "w": [
+      "Con quella greca",
+      "Con quella romana",
+      "Con quella egizia"
+     ],
+     "e": "Rodin rompe con la rigidità della scultura accademica dell'Ottocento.",
+     "ref": "Rodin rompe con la rigidità della scultura accademica dell'Ottocento."
+    },
+    {
+     "p": "Da quale artista è fortemente ispirato Rodin?",
+     "a": "Michelangelo",
+     "w": [
+      "Donatello",
+      "Canova",
+      "Bernini"
+     ],
+     "e": "La sua scultura è fortemente ispirata a Michelangelo.",
+     "ref": "La sua scultura è fortemente ispirata a Michelangelo."
+    },
+    {
+     "p": "Che cosa significa «non finito»?",
+     "a": "Parti della figura lasciate abbozzate nella materia grezza",
+     "w": [
+      "Un'opera distrutta",
+      "Un'opera senza titolo",
+      "Una copia"
+     ],
+     "e": "Rodin lascia parti delle figure abbozzate e fuse con il blocco di materia grezza.",
+     "ref": "Rodin lascia parti delle figure abbozzate e fuse con il blocco di materia grezza."
+    },
+    {
+     "p": "Quale materiale usa Medardo Rosso?",
+     "a": "La cera applicata sul gesso",
+     "w": [
+      "Il marmo di Carrara",
+      "Il bronzo fuso",
+      "La terracotta"
+     ],
+     "e": "Rosso usa materiali duttili come la cera applicata sul gesso.",
+     "ref": "Rosso usa materiali duttili come la cera applicata sul gesso."
+    },
+    {
+     "p": "Quali principi dell'Impressionismo applica Rosso alla scultura?",
+     "a": "La luce e l'atmosfera",
+     "w": [
+      "La geometria",
+      "Il non colore",
+      "La prospettiva rinascimentale"
+     ],
+     "e": "Applica alla scultura i principi della luce e dell'atmosfera tipici dell'Impressionismo.",
+     "ref": "Applica alla scultura i principi della luce e dell'atmosfera tipici dell'Impressionismo."
+    }
+   ]
+  }
+ }
+}
