@@ -61,7 +61,7 @@ def pillola_scene(rend,n,tit,vox_intro,vox_lines,out,png=None):
         act.append((f'L{k}',t-0.15,t+d+0.2));specs.append((p,t,0));texts.append((shown,t,d));t+=d+0.6
     tot=t+1.1
     # posizioni verticali: dopo il rendering misuro le altezze
-    js=('var yy=150;for(var i=0;i<%d;i++){var e=document.getElementById("L"+i);e.style.top=yy+"px";yy+=e.offsetHeight+16;}'%len(vox_lines))
+    js=('var fs=[40,36,33,30],yy;for(var q=0;q<fs.length;q++){yy=150;for(var i=0;i<%d;i++){var e=document.getElementById("L"+i);e.querySelector(".line").style.fontSize=fs[q]+"px";e.style.top=yy+"px";yy+=e.offsetHeight+(q==0?16:10);}if(yy<1050)break;}'%len(vox_lines))
     h=dark_page(items,extra_js=act_js(act)).replace('function render(t){',f'function render(t){{{js}',1)
     if png: still(rend,h,tot,png)
     return run_scene(rend,h,tot,specs,out)

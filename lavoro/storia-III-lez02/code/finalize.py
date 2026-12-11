@@ -30,11 +30,11 @@ def master(ctx):
     if r.returncode: raise SystemExit(r.stderr[-600:])
     return m,tl
 def loud(m):
-    r=sh(['ffmpeg','-v','info','-i',m,'-af','loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json','-f','null','-'])
+    r=sh(['ffmpeg','-v','info','-i',m,'-af','loudnorm=I=-16:TP=-2.2:LRA=11:print_format=json','-f','null','-'])
     j=json.loads(r.stderr[r.stderr.rfind('{'):r.stderr.rfind('}')+1]);return j
 def encode(m,out,crf=19):
     j=loud(m)
-    af=(f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true,aresample=48000")
+    af=(f"loudnorm=I=-16:TP=-2.2:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true,aresample=48000")
     r=sh(['ffmpeg','-v','error','-y','-i',m,'-c:v','libx264','-preset','veryfast','-crf',str(crf),'-r','30','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-ar','48000','-af',af,'-movflags','+faststart',out])
     if r.returncode: raise SystemExit(r.stderr[-800:])
     return j

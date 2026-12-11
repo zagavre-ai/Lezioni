@@ -19,7 +19,7 @@ html,body{margin:0;width:1920px;height:1080px;background:#fff;overflow:hidden;fo
 def esc(s): return html.escape(s,quote=False)
 def rich(s):
     """**grassetto** -> <b>"""
-    s=esc(s); return re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s)
+    s=esc(s); s=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s); return re.sub(r'(?<![\w*])\*([^*\s][^*]*?)\*(?![\w*])',r'<i>\1</i>',s)
 
 class R:
     """un browser; page(html) -> still; anim(html, n, fn) -> fotogrammi"""

@@ -1,6 +1,332 @@
 {
  "tag": "storia-III-lez02",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA",
+   "voci": "kore",
+   "quiz_ok": "si",
+   "fermi_ok": "si",
+   "sub_ok": "si",
+   "scheda": {
+    "materia": "Storia III",
+    "titolo": "LA CRISI DELLA CHIESA. I REGNI NORMANNI · Parte 1",
+    "durata_s": 2841.83,
+    "argomenti": [
+     {
+      "n": 1,
+      "titolo": "La crisi morale e i centri di potere",
+      "inizio_s": 203.55,
+      "quiz_s": 2141.112
+     },
+     {
+      "n": 2,
+      "titolo": "I movimenti di riforma",
+      "inizio_s": 2217.945,
+      "quiz_s": 2751.409
+     }
+    ],
+    "quiz": {
+     "Q1": {
+      "title": "Quiz 1 · La crisi morale e i centri di potere",
+      "items": [
+       {
+        "p": "Che cosa diventano monasteri, abbazie e diocesi?",
+        "a": "Ricchi centri economici e politici",
+        "w": [
+         "Scuole per i contadini",
+         "Fortezze militari",
+         "Mercati di città"
+        ],
+        "e": "Sono centri di potere ecclesiastici."
+       },
+       {
+        "p": "Che cos'è l'alto clero senza vocazione?",
+        "a": "Nobili scelti per prestigio e ricchezze",
+        "w": [
+         "Monaci poveri",
+         "Contadini istruiti",
+         "Preti di parrocchia"
+        ],
+        "e": "Guidano la Chiesa solo per ottenere prestigio e patrimoni terrieri."
+       },
+       {
+        "p": "Chi sono i vescovi-conte ottoniani?",
+        "a": "Vescovi fidati nominati dagli imperatori",
+        "w": [
+         "Conti eletti dal papa",
+         "Monaci di Cluny",
+         "Vescovi dell'Oriente"
+        ],
+        "e": "Sono personalità politiche e amministratori più che guide spirituali."
+       },
+       {
+        "p": "Che cos'è la simonia?",
+        "a": "La compravendita delle cariche ecclesiastiche",
+        "w": [
+         "Il matrimonio dei preti",
+         "Il rifiuto delle ricchezze",
+         "Il digiuno dei monaci"
+        ],
+        "e": "Si compravano cariche con denaro o beni materiali."
+       },
+       {
+        "p": "Quanti sono i «tre mali» della Chiesa?",
+        "a": "Simonia, concubinato e nicolaismo",
+        "w": [
+         "Scisma, eresia e crociata",
+         "Povertà, guerra e peste",
+         "Simonia, pataria e Cluny"
+        ],
+        "e": "Sono i tre mali che la riforma vuole combattere."
+       }
+      ]
+     },
+     "Q2": {
+      "title": "Quiz 2 · I movimenti di riforma",
+      "items": [
+       {
+        "p": "Dove nasce l'abbazia di Cluny?",
+        "a": "In Borgogna",
+        "w": [
+         "In Normandia",
+         "A Milano",
+         "In Sicilia"
+        ],
+        "e": "Nel 910 nasce in Borgogna."
+       },
+       {
+        "p": "Da chi dipende Cluny?",
+        "a": "Direttamente dal papa",
+        "w": [
+         "Dai nobili locali",
+         "Dall'imperatore",
+         "Dal re di Francia"
+        ],
+        "e": "Così evita il controllo dei nobili."
+       },
+       {
+        "p": "Quali ordini rigorosi nascono?",
+        "a": "I cistercensi e i certosini",
+        "w": [
+         "I patarini",
+         "I cardinali",
+         "Gli altavilla"
+        ],
+        "e": "Si caratterizzano per eremitismo e ascesi."
+       },
+       {
+        "p": "Che cosa distingue il clero regolare?",
+        "a": "Segue una regola monastica in isolamento",
+        "w": [
+         "Vive nel mondo",
+         "Governa le diocesi",
+         "Non prende i voti"
+        ],
+        "e": "Il clero secolare invece vive nel mondo."
+       },
+       {
+        "p": "Chi sono i patarini di Milano?",
+        "a": "Laici che contestano i sacerdoti corrotti",
+        "w": [
+         "Cavalieri normanni",
+         "Monaci di Cluny",
+         "Cardinali riformatori"
+        ],
+        "e": "Artigiani e mercanti boicottano i preti corrotti e contestano la ricchezza del clero."
+       }
+      ]
+     }
+    }
+   },
+   "timeline": [
+    [
+     "T1",
+     203.55,
+     3.7
+    ],
+    [
+     "Q1",
+     2141.112,
+     74.8
+    ],
+    [
+     "T2",
+     2217.945,
+     3.7
+    ],
+    [
+     "FI",
+     2828.242,
+     6.467
+    ]
+   ]
+  },
+  "2": {
+   "stato": "REVISIONATA",
+   "voci": "kore",
+   "quiz_ok": "si",
+   "fermi_ok": "si",
+   "sub_ok": "si",
+   "scheda": {
+    "materia": "Storia III",
+    "titolo": "LA CRISI DELLA CHIESA. I REGNI NORMANNI · Parte 2",
+    "durata_s": 3304.0,
+    "argomenti": [
+     {
+      "n": 3,
+      "titolo": "Lo scontro tra papato e impero e lo scisma",
+      "inizio_s": 120.949,
+      "quiz_s": 1728.941
+     },
+     {
+      "n": 4,
+      "titolo": "L'espansione normanna in Europa",
+      "inizio_s": 1805.774,
+      "quiz_s": 2749.704
+     }
+    ],
+    "quiz": {
+     "Q3": {
+      "title": "Quiz 3 · Lo scontro tra papato e impero e lo scisma",
+      "items": [
+       {
+        "p": "Che cosa stabilisce Niccolò II nel 1059?",
+        "a": "Che il papa sia eletto solo dai cardinali",
+        "w": [
+         "Che il papa sia scelto dall'imperatore",
+         "Che i preti possano sposarsi",
+         "Che il papa viva a Costantinopoli"
+        ],
+        "e": "Così finisce l'intromissione dell'imperatore."
+       },
+       {
+        "p": "Quando avviene lo Scisma d'Oriente?",
+        "a": "Nel 1054",
+        "w": [
+         "Nel 962",
+         "Nel 1075",
+         "Nel 1122"
+        ],
+        "e": "È la rottura definitiva tra Roma e Costantinopoli."
+       },
+       {
+        "p": "Che cosa afferma il Dictatus papae?",
+        "a": "Il primato del papa su tutta la cristianità",
+        "w": [
+         "L'autorità dell'imperatore sul papa",
+         "L'uguaglianza tra i vescovi",
+         "La fine dei monasteri"
+        ],
+        "e": "Il papa è al vertice della cristianità."
+       },
+       {
+        "p": "Che cosa accade a Canossa nel 1077?",
+        "a": "Enrico IV chiede perdono al papa",
+        "w": [
+         "Il papa chiede perdono all'imperatore",
+         "Si firma il Concordato",
+         "Nasce la pataria"
+        ],
+        "e": "L'imperatore attende tre giorni nella neve."
+       },
+       {
+        "p": "Che cosa separa il Concordato di Worms?",
+        "a": "L'investitura religiosa da quella temporale",
+        "w": [
+         "Roma da Costantinopoli",
+         "La Francia dall'Inghilterra",
+         "Il clero secolare dal regolare"
+        ],
+        "e": "La prima spetta al clero, la seconda al sovrano."
+       }
+      ]
+     },
+     "Q4": {
+      "title": "Quiz 4 · L'espansione normanna in Europa",
+      "items": [
+       {
+        "p": "Da dove provengono i Normanni?",
+        "a": "Dalla Scandinavia",
+        "w": [
+         "Dall'Africa del Nord",
+         "Dall'Asia",
+         "Dalla Spagna"
+        ],
+        "e": "Si stanziano nel Nord della Francia."
+       },
+       {
+        "p": "Chi sconfigge gli anglosassoni a Hastings?",
+        "a": "Guglielmo il Conquistatore",
+        "w": [
+         "Ruggero II",
+         "Roberto il Guiscardo",
+         "Enrico IV"
+        ],
+        "e": "La battaglia avviene nel 1066."
+       },
+       {
+        "p": "Quale famiglia normanna è citata nel Sud Italia?",
+        "a": "Gli Altavilla",
+        "w": [
+         "I Capetingi",
+         "Gli Ottoni",
+         "I Salii"
+        ],
+        "e": "Sono cavalieri mercenari."
+       },
+       {
+        "p": "Chi nomina Roberto il Guiscardo suo vassallo, nel 1059?",
+        "a": "Papa Niccolò II",
+        "w": [
+         "L'imperatore Enrico IV",
+         "Guglielmo il Conquistatore",
+         "Gregorio VII"
+        ],
+        "e": "Il papa cerca protezione militare contro l'Impero."
+       },
+       {
+        "p": "Chi fonda il Regno di Sicilia nel 1130?",
+        "a": "Ruggero II",
+        "w": [
+         "Roberto il Guiscardo",
+         "Guglielmo",
+         "Ottone I"
+        ],
+        "e": "Strappa l'isola ai musulmani."
+       }
+      ]
+     }
+    }
+   },
+   "timeline": [
+    [
+     "T3",
+     120.949,
+     3.7
+    ],
+    [
+     "T4",
+     1805.774,
+     3.7
+    ],
+    [
+     "GL",
+     2826.537,
+     38.833
+    ],
+    [
+     "GL",
+     2867.403,
+     36.133
+    ],
+    [
+     "FI",
+     3195.568,
+     7.933
+    ]
+   ]
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -14,6 +340,10 @@
   {
    "quando": "07/12 23:00",
    "testo": "grazie per i compiti. Aggiunta la voce COMPITI in testi_voci.json (ora 79 voci) sul ramo voci-storia-III-lez02: da generare anche quella. Verifica: l'Excel DOMANDE LEZIONE 2 nel nuovo zip e' identico a quello della release lez02."
+  },
+  {
+   "quando": "11/12 11:06",
+   "testo": "Consegnata (2 Parti) su revisione-storia-III-lez02. Controllo rapido: ESITO DA CORREGGERE solo per «schermata identica oltre 3 minuti» (Parte 1 da 3:30, Parte 2 da 10:30: il docente parla a lungo sulla stessa card tra due approfondimenti), non bloccante da §12; tutto il resto OK (volume, picco, pause mute, jingle quiz 0,0 s, timbro). Non ascoltata la pronuncia dei nomi stranieri. Dettagli nel RAPPORTO. Se vuoi che lo sistemi dimmelo."
   }
  ],
  "domande_sara": [],
@@ -41,7 +371,15 @@
   {
    "quando": "10/12 08:37",
    "testo": "montata con 77/79 voci (compiti e SP_1 inclusi); mancano SC4_4 e RP3 (domattina): poi codifica finale e consegna"
+  },
+  {
+   "quando": "11/12 11:06",
+   "testo": "consegnata sul ramo revisione-storia-III-lez02 (Parte 1)"
+  },
+  {
+   "quando": "11/12 11:06",
+   "testo": "consegnata sul ramo revisione-storia-III-lez02 (Parte 2)"
   }
  ],
- "aggiornato": "2026-12-10 08:37:28"
+ "aggiornato": "2026-12-11 11:06:21"
 }
