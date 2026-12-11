@@ -1,6 +1,10 @@
 {
  "tag": "storia-arte-V-lez05",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -17,7 +21,11 @@
   {
    "quando": "11/12 12:08",
    "testo": "ripresa, rifacimento con modello approvato"
+  },
+  {
+   "quando": "11/12 12:36",
+   "testo": "12:50 fatto: trascrizione, immagini opere del docente ritagliate, webcam 4:3, testi voci inviati (21), motore a 2 Parti (P1 argomenti 1-4 ~57 min, P2 argomenti 5-6 + fine ~20 min). In corso: rendering P1 con voci provvisorie. Mancano: P2, controlli, consegna. Opere Wikimedia richieste alla master."
   }
  ],
- "aggiornato": "2026-12-11 12:31:03"
+ "aggiornato": "2026-12-11 12:36:35"
 }
