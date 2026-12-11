@@ -69,3 +69,9 @@ Voci esistenti sul ramo `voci-`: BENVENUTO, ARGOMENTI, APPROF_1…4 + APPROF_3B,
 
 ## Difetti trovati e corretti in lavorazione
 Card troppo alte per il testo (stima larghezza), titolo del ripasso tagliato, compiti con riga finale sovrapposta al piè di pagina, mappa 1 e 2 con riquadri fuori pagina e freccia che attraversava un riquadro, bug SVG che nascondeva frecce: tutti corretti e ricontrollati nel video finale.
+
+## Note del controllo separato
+- Agente separato (sul foglio, sui json e sul rapporto): nessun difetto bloccante. Riserve già dichiarate sopra (copertina con BENVENUTO provvisoria, immagini piccole, controlli non fatti).
+- Il foglio dei 24 fotogrammi si ferma a 61:59: le schede Q1–Q5, la sigla finale, «Compiti» e i compiti con bordo giallo sono stati guardati da me su fotogrammi mirati (non consegnati); i jingle dei quiz sono misurati (scarto ≤ 0,005 s).
+- Tabella tagli, DT2: la coda «violenza cinetica. del movimento.» è un doppione della trascrizione automatica; da riascoltare. «I paraghi che fanno un ritorno sono qui» (DT1) è un errore di trascrizione, non una parola cambiata.
+- La didascalia sotto «Forme uniche della continuità nello spazio» è piccola (immagine d'origine piccola).
