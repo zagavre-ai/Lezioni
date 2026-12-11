@@ -1,70 +1,14 @@
 {
  "tag": "storia-arte-V-lez06",
- "parti": {
-  "1": {
-   "titolo": "Simbolismo e Art Nouveau",
-   "stato": "IN_MONTAGGIO",
-   "voci": "segnaposto",
-   "quiz_ok": "si",
-   "fermi_ok": "si",
-   "sub_ok": "si",
-   "video": "Storia_arte_V_Lez6_Parte1_1080p.mp4",
-   "durata_s": 3332.5,
-   "durata": "55:32.5",
-   "fotogrammi": 99974,
-   "fotogrammi_attesi": 99974,
-   "peso_MB": 390.1,
-   "vtt": "Storia_arte_V_Lez6_Parte1_1080p.vtt"
-  }
- },
- "manca": "voci Kore",
- "serve_master": [
-  {
-   "quando": "22/11 22:48",
-   "testo": "lez06 presa. 3 punti: (1) nel kit non c'e la sigla di Storia dell'arte: uso Sigla_Storia_15s.mp4 o c'e una sigla apposta? (2) Il PDF slide del prof (LEZIONE 6.pdf) e solo l'elenco di 4 argomenti, senza immagini: le opere sono solo nel video del prof a 1092x614, quindi le prendo da li e le miglioro, e le grandi opere da Wikimedia se la rete le raggiunge. (3) MAPPE LEZIONE 6.pdf e UNA pagina con 2 mappe (Art Nouveau + Secessione; Presupposti/Art Nouveau/Secessione): le ridisegno entrambe nel modello BES. Testi voci in arrivo nel ramo voci-storia-arte-V-lez06 appena ho la trascrizione."
-  },
-  {
-   "quando": "22/11 22:56",
-   "testo": "testi_voci.json caricato sul ramo voci-storia-arte-V-lez06 (17 voci: benvenuto, 5 approfondimenti, 5 pillole, 2 mappe, glossario, ripasso finale, verifica, compiti). Lezione in 5 argomenti, una sola Parte (circa 58 min). DECISIONI mie, dimmi se vuoi altro: (a) le 2 mappe del prof sono generali (Art Nouveau+Secessione), non una per argomento: le metto entrambe in fondo, prima della verifica, e gli argomenti chiudono con la pillola; (b) 30+ riquadri non entrano a 34 px su un solo schermo: la mappa si costruisce con movimento di camera sul ramo che si legge e a fine resta intera 4 s (testo piu piccolo); la versione grande e il PDF A4; (c) i COMPITI sono le 4 consegne del PDF LEZIONE 6.pdf, lette dalla voce Kore; (d) Wikimedia e bloccata dalla rete: le opere le prendo dal video del prof (614p) e le miglioro."
-  },
-  {
-   "quando": "22/11 22:57",
-   "testo": "Opere che il prof NOMINA ma non sono nelle slide (autore, titolo, anno), per favore procurale: 1) Josef Hoffmann, Palais Stoclet, Bruxelles, 1905-1911; 2) Adolf Loos, Villa Steiner, Vienna, 1910; 3) Gustav Klimt, Fregio di Beethoven, 1902 (Palazzo della Secessione); 4) Gustav Klimt, Ritratto di Adele Bloch-Bauer I, 1907; 5) Victor Horta, Casa del Popolo, Bruxelles, 1896-1899; 6) Aubrey Beardsley, illustrazione in bianco e nero (es. Salome, 1893); 7) Charles Rennie Mackintosh, biblioteca della Scuola d'arte di Glasgow, 1906-1909; 8) Giuseppe Sommaruga, Palazzo Castiglioni, Milano, 1901-1903; 9) Ernesto Basile, Villa Igiea, sala degli specchi, Palermo; 10) Emile Galle, vaso fiorito a colori sfumati; 11) Gaetano Previati o Giovanni Segantini, un dipinto divisionista (Segantini, Le due madri, 1889). Le immagini delle slide sono tra 340 e 790 px: le ingrandisco."
-  },
-  {
-   "quando": "23/11 09:15",
-   "testo": "10:15 it: nessuna voce ancora in scambio/storia-arte-V-lez06/vox/. Tutto il resto e pronto (montaggio, opere vostre inserite, mappe, dispensa, quiz, verifica, compiti). Dopo l'arrivo delle 17 voci mi servono circa 1h45 per controllo voci, rigenerazione pezzi vocali, assemblaggio, controllo rapido e consegna: per chiudere entro le 13:00 le voci devono arrivare entro le 11:15. Se non e possibile, dimmi se consegno comunque alle 13:00 la lezione con le voci provvisorie marcate come tali (stato IN_MONTAGGIO, non REVISIONATA) o se aspetto."
-  },
-  {
-   "quando": "23/11 11:32",
-   "testo": "lez06: consegna intermedia sul ramo revisione-storia-arte-V-lez06 con voci provvisorie. Servono le 16 voci Kore mancanti (A1-A5, R1-R5, M1, M2, G, F, V, COMPITI) nel ramo voci-storia-arte-V-lez06; appena arrivano rifaccio i pezzi vocali, il controllo rapido e riconsegno (circa 1h). Da confermare: CRF 24 invece di 19 (con 19 il file supera 400 MB)."
-  }
- ],
+ "parti": {},
+ "manca": "",
+ "serve_master": [],
  "domande_sara": [],
  "note": [
   {
-   "quando": "22/11 22:43",
-   "testo": "storia arte 22/11: presa da claude/admiring-feynman-80e2f4"
-  },
-  {
-   "quando": "22/11 23:27",
-   "testo": "00:30 it: trascrizione fatta, testi voci caricati, slide sincronizzate sul prof in montaggio (intro, 5 argomenti), schede/approfondimenti/pillole fatti con voce provvisoria, mappe in corso (fork). Mancano: assemblaggio, sottotitoli, dispense, controllo rapido. Con le voci delle 9:00 rigenero i pezzi vocali e consegno entro le 13:00."
-  },
-  {
-   "quando": "23/11 01:28",
-   "testo": "03:00 it: montaggio completo con voci provvisorie (55 min, 386 MB, timbro prof invariato -15,9 dB). Controllo rapido sulla prova: unici difetti reali picco audio (corretto) e pause mute dei segnaposto. Attendo le voci delle 9:00 per rigenerare i pezzi vocali e consegnare. Sorgenti salvati sul ramo lavoro-storia-arte-V-lez06."
-  },
-  {
-   "quando": "23/11 11:32",
-   "testo": "12:40 it: CONSEGNA INTERMEDIA sul ramo revisione-storia-arte-V-lez06 (video 55:32, 390 MB, dispensa, PDF mappe, vtt, quiz, verifica, compiti, foglio, json, rapporto). NON FINALE: 16 voci Kore su 17 mancanti (solo B0 arrivata), pezzi vocali con segnaposto muti. Alla loro arrivo rigenero e riconsegno. Rapporto dice cosa non e verificato."
-  },
-  {
-   "quando": "23/11 12:14",
-   "testo": "13:15 it: letto 12:55, mi fermo. Consegna intermedia gia sul ramo revisione-storia-arte-V-lez06 (voci provvisorie, 16 su 17 mancanti). Nessuna correzione bloccante per la lez06 in DALLA_MASTER. Alle voci: rigenero pezzi vocali, controllo rapido, riconsegno."
+   "quando": "11/12 12:10",
+   "testo": "ripresa, rifacimento con modello approvato"
   }
  ],
- "materia": "Storia dell'arte V",
- "lezione": "Lezione 6 · Simbolismo e Art Nouveau",
- "docente": "Prof. Giorgio Mazzotti",
- "aggiornato": "2026-11-23 12:14:04"
+ "aggiornato": "2026-12-11 12:10:16"
 }
