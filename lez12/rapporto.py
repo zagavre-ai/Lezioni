@@ -50,8 +50,8 @@ Tutti i tagli cadono nelle pause, 0,15 s prima della frase che segue; nessun tag
 Note: D2c termina con «…Ecco, successivamente. A partire dal 1924.» (frase finita, ponte verso il Surrealismo); da D3a è stato tolto il riempitivo «Come appunto.» a fine pezzo (1883 s dell'originale).
 
 ## 4. Audio e video del docente
-- File originale del docente non modificato. Riquadro 4:3 412×309 a x=1428, y=148, ombra grigia, fascia gialla con nome e materia; ritaglio 4:3 dalla webcam originale (nel video originale la webcam è piccola, 246×138 px, quindi è ingrandita circa 2,2×: resa un po' morbida, limite noto). Posizione della webcam seguita nei tre punti in cui cambia (a 1226 s, 1922 s e 2880 s dell'originale). Correzione colore leggera (contrasto 1,04, saturazione 1,03, `hqdn3d 1,5:1,5:3:3`, `cas 0,35`), nessuna sfocatura dello sfondo.
-- Audio: filtro dei bassi 80 Hz, riduzione leggera del rumore (`afftdn` 8 dB), −16 LUFS, picco ≤ −1,5 dBFS, nessun `arnndn`. La pulizia ritarda l'audio di 30 ms: compensato nel montaggio.
+- File originale del docente non modificato. Riquadro 4:3 412×309 a x=1428, y=148, ombra grigia, fascia gialla con nome e materia; ritaglio 4:3 dalla webcam originale (nel video originale la webcam è piccola, 246×138 px, quindi è ingrandita circa 2,2×: resa un po' morbida, limite noto). Posizione della webcam (riuso della misura del 22/11, controllata sul foglio) seguita nei tre punti in cui cambia (a 1226 s, 1922 s e 2880 s dell'originale). Correzione colore leggera (contrasto 1,04, saturazione 1,03, `hqdn3d 1,5:1,5:3:3`, `cas 0,35`), nessuna sfocatura dello sfondo.
+- Audio: filtro dei bassi 80 Hz, riduzione leggera del rumore (`afftdn` 6 dB), −16 LUFS, picco ≤ −1 dBFS, nessun `arnndn`. La pulizia ritarda l'audio di 30 ms: compensato nel montaggio.
 - Fermi: nessun fermo immagine del docente di 1 s o più (al massimo 0,35 s a inizio e fine pezzo, dentro la dissolvenza).
 
 ## 5. Refusi corretti (nelle nostre slide, mappe e dispensa; elencati per la ricontrollo della master)
@@ -75,7 +75,7 @@ Note: D2c termina con «…Ecco, successivamente. A partire dal 1924.» (frase f
 - Dubbi sulla trascrizione ({len(dub)}), controllati sul contesto e non sull'audio: """ + '; '.join(f"{d['minuto']} {d['problema']}" for d in dub[:25]) + """
 
 ## 7. Immagini
-- Tutte le opere vengono dal PDF del docente (nessuna immagine dal web: Wikimedia Commons non è raggiungibile da questa rete). Estratte con `pdfimages`, ritagliate una per una e ingrandite ×4 con una rete di super-risoluzione (EDSR) senza cambiare l'opera; dimensioni finali 968–3432 px sul lato lungo. Le immagini originali erano piccole (da 242 a 875 px).
+- Tutte le opere vengono dal PDF del docente (nessuna immagine dal web: Wikimedia Commons non è raggiungibile da questa rete). Estratte con `pdfimages`, ritagliate una per una e ingrandite 2–4× con ricampionamento Lanczos e nitidezza leggera (la rete di super-risoluzione non era utilizzabile in questa macchina), senza cambiare l'opera; dimensioni finali circa 1000–1750 px sul lato lungo, quindi un po' morbide a schermo intero (limite noto, scritto qui). Autori ancora protetti (Duchamp, Dalí, Ernst, Miró, Magritte, Oppenheim): su Commons non ci sarebbero comunque. Le immagini originali erano piccole (da 242 a 875 px).
 - Nessun ritratto di persone reali.
 
 ## 8. Voci e controlli sulle voci
