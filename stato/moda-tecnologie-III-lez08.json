@@ -2,7 +2,12 @@
  "tag": "moda-tecnologie-III-lez08",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "11/12 22:00",
+   "testo": "lez08 Tecnologie: nel PDF e nel video della prof NON ci sono mappe concettuali (solo testo e campioni di tessuto). Per CLAUDE.md §6 non le invento: ogni argomento chiude con pillola di ripasso (uso le voci R1-R7 già fatte), niente voci M1-M7. Per la «mappa finale» uso il ripasso finale (L8_RFIN) con riepilogo a schede, non una mappa. Se vuoi diversamente, scrivilo in DALLA_MASTER.txt. Servono voci nuove: 7 approfondimenti animati (circa 45 s l'uno), titoli e invio a breve su voci-moda-tecnologie-III-lez08 con testi_voci.json; per la Parte 2 anche lo spiegone."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "ripresa 11/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-11 21:57:18"
+ "aggiornato": "2026-12-11 22:00:32"
 }
