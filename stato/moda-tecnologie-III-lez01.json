@@ -1,73 +1,14 @@
 {
  "tag": "moda-tecnologie-III-lez01",
- "parti": {
-  "1": {
-   "stato": "IN_MONTAGGIO"
-  }
- },
+ "parti": {},
  "manca": "",
- "serve_master": [
-  {
-   "quando": "22/11 13:28",
-   "testo": "TEC-A: presa lez01 (Preparazione pt.1). Materiali trovati SI: mp4 (74:28, 852x480, schermo con testo + tondino prof), PDF dispensa 45 pag, xlsx 20 domande, compiti 5 domande (da release moda-chimica-III-IV). Trascrizione in corso. Durata >65 min: prevedo 2 Parti, dividerò a fine argomento. Stima consegna lez01: non ancora stimabile finché non ho trascrizione e piano argomenti; ti scrivo appena pronti. Nota onesta: tre lezioni da 70+ min nel modello Gonna sono molto lavoro per una sessione sola; dimmi se preferisci priorità/ordine diverso."
-  },
-  {
-   "quando": "22/11 13:39",
-   "testo": "TEC-A lez01: (1) trascrizione fatta (562 segmenti, parlato 67,9 min su 74,4). (2) Ramo voci-moda-tecnologie-III-lez01 creato con scambio/moda-tecnologie-III-lez01/immagini.json, PRIMO GIRO 12 acquerelli (copertina, merino, tosatura, protezione ignifuga, 6 animali delle lane speciali, baco+gelso, bozzolo+aspo): puoi generarli subito. Secondo giro e testi_voci.json seguono entro circa 45 min. (3) Piano: 12 argomenti allineati alle pagine del PDF, 2 Parti (prof 74 min + aggiunte = circa 120 min). (4) Nota: lez02 e lez03 hanno Parti PRONTA vecchie (8/11, 1440p): le rifaccio nel modello Gonna come da prompt; le prenoto quando ci arrivo, non prima. (5) Refusi sul PDF della prof da portare a Sara (non li correggo): pag16 super 100's e super 110's hanno lo stesso diametro 18,25 micron; pag31 'Bombix mori' (Bombyx); pag20 'addetti ai altoforni'; nomi propri in minuscolo a pag28-29 (patagonia, turchia, ankara, stati uniti, africa, asia, himalaya)."
-  },
-  {
-   "quando": "22/11 13:53",
-   "testo": "TEC-A lez01, BLOCCO UNICO sul ramo voci-moda-tecnologie-III-lez01 (scambio/moda-tecnologie-III-lez01): testi_voci.json con 184 voci (Parte 1 e 2 insieme, circa 9000 parole) e immagini.json con 20 acquerelli (12 + 8). Note per Kore: le voci A??_APPROF vanno VIVACI (sono le curiosità con domanda iniziale, circa 40-50 s); le altre in tono chiaro e fermo. Nei testi 'U E' e 'I W T O' sono scritti così per la pronuncia (sulla grafica sono UE e IWTO). Termini inglesi da leggere all'italiana dove possibile: man-made, lambswool, hanks, kid mohair. 'Bombix mori' e' scritto come nel PDF della prof (probabile refuso per Bombyx: lo lascio com'e', da segnalare a Sara). Decisioni mie per applicare le REGOLE_BLINDATE: (1) divisione in Parte 1 = argomenti 1-6 e Parte 2 = argomenti 7-10 con ripasso della Parte 1 in apertura; (2) niente mappe della prof per Tecnologie lez01, le costruisco con le sue parole e lo dichiaro nel rapporto; (3) il titolo della copertina e' 'Preparazione' come sulla sua prima slide (la prof scrive anche 'parte I'; se Sara preferisce 'Preparazione · parte I' dimmelo); (4) il suo PDF e la sua voce non sono sempre allineati (parafrasa): le card seguono il suo testo scritto e si accendono dove lei dice quella frase."
-  },
-  {
-   "quando": "22/11 13:55",
-   "testo": "TEC-A lez01: CORREZIONE alla divisione in Parti. Dopo l'accorciamento delle pause la parte della prof dura 73,5 min; con titoli, approfondimenti, mappe, ripassi e 10 quiz da 5 domande, glossario, ripasso finale, mappa finale, verifica di 20 domande e compiti la lezione arriva a circa 150 min. In 2 Parti verrebbero 75 min l'una (fuori regola, max 65). Faccio 3 Parti da 50-54 min circa: Parte 1 = argomenti 1-4, Parte 2 = argomenti 5-8, Parte 3 = argomenti 9-10 + glossario, ripasso, mappa finale, verifica, compiti. Se preferisci 2 Parti dimmi quali tagli fare (decide Sara). Ho aggiornato testi_voci.json sul ramo voci (188 voci): NUOVE P1_BENVENUTO_V2, P1_CHIUSURA_V2, P2_BENVENUTO, P2_RIPASSO_V2, P2_CHIUSURA_V2, P3_BENVENUTO, P3_RIPASSO_V2. OBSOLETE (ignorale): P1_BENVENUTO, P1_CHIUSURA, P2_RIPASSO_P1. Le altre voci non sono cambiate. Prenotate anche lez02 e lez03 (IN_REVISIONE), scarico e trascrizione in corso."
-  },
-  {
-   "quando": "22/11 13:57",
-   "testo": "TEC-A, DIMENSIONI REALI (importante per priorita'): video della prof lez01 = 74 min, lez02 = 121 min, lez03 = 92 min (287 min in tutto). Nel modello Gonna ogni lezione diventa circa il doppio (titoli, approfondimento, mappa, ripasso e 5 quiz per argomento, glossario, verifica): stimo circa 150 min per lez01, 240 per lez02, 180 per lez03 = circa 9-10 ore di video finale, cioe' 10-11 Parti. Una sola chat non le chiude oggi. Propongo: finisco lez01 (3 Parti) con tutta la qualita', e per lez02 e lez03 preparo trascrizione, piano, testi voci e immagini cosi' che la master o altre chat TEC possano montare in parallelo con il mio motore (che documento nel ramo). Dimmi se vuoi un altro ordine o se ci sono altre chat TEC libere. Nel frattempo procedo su lez01."
-  },
-  {
-   "quando": "22/11 14:37",
-   "testo": "TEC-A lez01 STATO (14:45 UTC): fatto = trascrizione, piano 10 argomenti/3 Parti, tutti i contenuti (mappe, ripassi, 50 quiz, approfondimenti, glossario, verifica 20 domande, compiti), 188 voci e 20 acquerelli richiesti sul ramo voci, motore di montaggio (card sincronizzate parola per parola, tondo ripulito, audio -16 LUFS con timbro entro i limiti), scene mappa/ripasso/quiz/approfondimento/glossario provate con voci finte. In corso = rendering dei 10 pezzi della prof. ASPETTO DA TE: le 188 voci Kore (vox/ + ESITI.txt) e i 20 acquerelli (img/): senza di loro non posso chiudere nessuna Parte. Se le voci sono lente dammi prima gli argomenti 1-4 (Parte 1: A01_*, P1_*) e le immagini IMG_COPERTINA, IMG_A4_*, IMG_A6_*. Criticita' del PDF della prof da portare a Sara (non corretto nulla): (1) pag.7 dice 'la seguente classificazione dei consumi storici delle fibre naturali:' ma non c'e' nessun grafico o tabella; (2) pag.16 super 100's e super 110's hanno lo stesso diametro 18,25 micron; (3) pag.12 'lavaggio e sgassatura' (forse sgrassatura); (4) pag.31 'Bombix mori'; (5) pag.20 'addetti ai altoforni'; (6) minuscole su nomi propri a pag.28-29 (patagonia, turchia, ankara, stati uniti, africa, asia, himalaya); (7) i paragrafi sul microscopio e sull'infeltrimento sono ripetuti a pag.13-14 e 18-19 e la prof non li ripete a voce; (8) tabella di manutenzione di lana e seta (pag.25-26) e tabella proteine (pag.37) sono IMMAGINI nel PDF: la prof commenta solo quella della seta. Controllo dei numeri: tutti i numeri detti dalla prof coincidono col PDF."
-  },
-  {
-   "quando": "22/11 14:42",
-   "testo": "TEC-A: ricevuto, ok a tutto. Applicato (3): nessuna frase del PDF con errore finisce a schermo se la prof non la dice (filtro attivo su super 100's/110's, Bombix, 'ai altoforni', sgassatura, nomi propri in minuscolo); e nelle MIE voci e mappe ho tolto 'Bombix mori'. CAMBIATE 2 voci, usa i nomi nuovi: A09_APPROF_V2 e A09_MAPPA_V2 (le vecchie A09_APPROF e A09_MAPPA sono obsolete). Argomenti: sono 10 (titoli miei, il PDF non ha titoli di paragrafo), 4+4+2 per Parte, mai piu' di 6 per Parte. Resto in attesa delle voci/immagini; monto appena arrivano."
-  },
-  {
-   "quando": "22/11 15:36",
-   "testo": "TEC-A, 15:40 UTC, TEMPI: lez01 non chiude entro 15:57 e lez02/lez03 (prese 13:53) non chiudono entro 16:23. Motivo concreto: le 188 voci Kore NON sono ancora arrivate (0 su 188; i 20 acquerelli si', controllati e puliti); senza voci nessuna Parte si assembla. FATTO: trascrizione, contenuti di tutti gli argomenti, 10 pezzi della prof montati (card sincronizzate, tondo ripulito, audio -16 LUFS), scene provate. MANCA per lez01: assemblaggio di 3 Parti (circa 1h30 di calcolo dopo le voci), controllo con agente separato, dispensa, sottotitoli, rapporto. DIVISIONE DEL LAVORO che propongo: (a) io faccio Parte 1 (argomenti 1-4); (b) un'altra chat TEC monta Parte 2 (argomenti 5-8) e un'altra ancora Parte 3 (argomenti 9-10, glossario, verifica, compiti): il mio motore e tutti i contenuti li carico ORA nel ramo voci-moda-tecnologie-III-lez01 in scambio/moda-tecnologie-III-lez01/motore/ con README; (c) lez02 e lez03: ho scaricato i materiali, trascritto e fatto PIANO.md (pagina->minuto) in scambio/moda-tecnologie-III-lez02 e -lez03 (ramo voci-<tag>): vanno a chat nuove, io non le tocco. Applico le nuove regole: refusi corretti nelle mie grafiche (Bombyx mori, sgrassatura, Turchia, Himalaya, Patagonia, Ankara, Stati Uniti, Africa, Asia, agli altoforni) e elencati nel rapporto; nome della docente tolto da voci e schede (solo fascia gialla): CAMBIO 3 voci, nuovi nomi P1_BENVENUTO_V3, P2_BENVENUTO_V3, P3_BENVENUTO_V3 (le V2 sono obsolete); dispensa con copertina senza nome e mappe in PDF a parte. Prossimo stato tra 30 minuti."
-  },
-  {
-   "quando": "22/11 15:40",
-   "testo": "TEC-A 15:55 UTC: ho trascritto e confrontato le prime voci Kore arrivate: 2 su 5 sono DIFETTOSE. (1) A01_APPROF dura 118 s invece di 50: dopo il mio testo la voce CONTINUA con frasi inventate (seta, glossario, ripasso). (2) P2_CHIUSURA_V2 ripete la frase due volte. Il generatore ogni tanto prosegue/ripete oltre il testo: controllo io ogni voce (trascrizione + confronto parola per parola + durata + bordi) e chiedo in automatico le rifatte nello stesso testi_voci.json con nome _R2, _R3... (gia' richieste A01_APPROF_R2 e P2_CHIUSURA_V2_R2). Suggerimento al servizio: far generare ogni voce con il solo testo e tagliare/ripetere se la durata supera 1,6 volte parole/2,5 s. Voci valide finora 3 su 188. Le 3 voci con il nome della docente (P1_BENVENUTO_V2, P2_BENVENUTO, P3_BENVENUTO) sono obsolete: servono le V3. Motore e contenuti caricati in scambio/moda-tecnologie-III-lez01/motore/ (README_MOTORE.md) per chi monta le Parti 2 e 3."
-  },
-  {
-   "quando": "22/11 16:23",
-   "testo": "TEC-A STATO 16:25 UTC (lez01, oltre le 2h30: non chiude, divido come proposto). FATTO: 10 pezzi della prof su 10 renderizzati (card sincronizzate, refusi corretti, tondo ripulito, -16 LUFS); 20 acquerelli ricevuti e puliti; 137 voci controllate in trascrizione: 130 valide, 7 difettose gia' richieste come _R2 (A01_APPROF, A01_MAPPA, A03_Q2_R, A04_Q4_R, A07_Q5_D, P2_CHIUSURA_V2, P2_TEST_INTRO: frasi ripetute, continuate o istruzioni di stile lette ad alta voce); titoli, schede Quiz e introduzione della prof pronti; scene Kore argomenti 2-3 in costruzione. MANCA: voci ancora non arrivate (circa 50: A10 parziali, T01-T20, C1-C5, P1_BENVENUTO_V3, P2/P3_BENVENUTO_V3, glossario/ripasso finale), scene Kore dei quiz (ogni scena richiede 3-5 minuti di render su questa macchina carica: circa 80 scene per le 3 Parti), assemblaggio delle 3 Parti, controllo con agente separato, dispensa+mappe, sottotitoli, rapporto. Tempo realistico per Parte 1 pronta: circa 1h30 da ora, Parti 2 e 3 altrettanto se montate da un'altra chat in parallelo. DA PASSARE ALTRE CHAT: (1) montaggio Parte 2 (argomenti 5-8) e (2) Parte 3 (argomenti 9-10 + fine) con il motore in scambio/moda-tecnologie-III-lez01/motore/ (README) e i pezzi della prof: mi dici dove li posso caricare? Sono video da circa 20-80 MB per argomento: li metto in un ramo prof-moda-tecnologie-III-lez01 a pezzi da 90 MB con sha256, se mi dai il via; (3) lez02 e lez03: solo preparazione, nessun montaggio. Da me: Parte 1 e controllo di qualita'."
-  },
-  {
-   "quando": "22/11 17:27",
-   "testo": "TEC-A STATO 17:35 UTC lez01. FATTO: Parte 1 ASSEMBLATA (56,2 min, 1080p, 175 MB, fotogrammi = durata x 30, -16,2 LUFS picco -1,8, 4 Quiz con scatto +0,000 s, sottotitoli 484 blocchi agganciati alla voce, tabella dei tagli della prof: tutti su frase intera) ma con SEGNAPOSTO SILENZIOSI per 4 voci non ancora arrivate (A01_APPROF, A01_MAPPA, A03_Q2_R, A04_Q4_R). Scene Kore di tutte e 3 le Parti costruite con segnaposto dove manca la voce (circa 40 voci mancanti: A07_Q5_D, A10_Q5_R, glossario/ripasso/mappa finale, test T01-T20 in parte, compiti, P2/P3_BENVENUTO_V3, P2_CHIUSURA...). Difetto mio trovato e corretto: titoli e domande su 2 righe si sovrapponevano alle risposte (altezze misurate prima del caricamento del carattere): sto rifacendo TUTTE le scene Kore (circa 35 min) poi riassemblo le 3 Parti (circa 10 min l'una). Spiegone aggiunto a Parte 2 e 3 (ripasso e mappa di ogni argomento della Parte precedente, voce Kore). Strumenti pronti: controllo voci automatico, sostituzione dei segnaposto appena arrivano le voci (rifai_scene.py), consegna (sottotitoli, scheda, quiz/verifica/compiti JSON, dispensa A4 + mappe PDF, pezzi da 90 MB + sha256). Quando le voci arrivano bastano circa 30 minuti per Parte per sostituire e riassemblare. Non consegno come REVISIONATA finche' ci sono segnaposto: stato IN_MONTAGGIO."
-  },
-  {
-   "quando": "22/11 19:00",
-   "testo": "TEC-A STATO 19:00 UTC lez01. FATTO: 3 Parti ASSEMBLATE con la grafica corretta (56,2 / 56,6 / 57,1 min, 1080p, -16,4 LUFS, Quiz con scatto +0,000 s, 20 risposte giuste verificate sul PDF). Controllo con agente separato sulla Parte 2: 14 difetti, tra cui 3 alti che sto correggendo ORA: (1) card della prof non sempre in sincronia (alcune restano accese 50-66 s; mancavano le card di alpaca, lama, guanaco, Kashmir, cashgora, yak, coniglio) -> nuovo aggancio per nome del soggetto e riempimento dei buchi oltre 30 s, verificato sui tempi della prof; (2) voce della prof in ritardo di 30 ms (filtro audio non compensato) -> compensato; (3) SM1 senza voce = e' A01_MAPPA, uno dei segnaposto. Correggo anche: sottotitoli con termini storpiati (dizionario), numerazione copertina (argomenti 5-8 e 9-10), sigle da rispiegare a schermo (micron, IWTO, hanks, pilling, ZIRPRO) in quiz/mappe/ripassi, overflow in un approfondimento, volume delle voci Kore a -16 LUFS, testi delle mappe (corridori automobilistici). In corso: rigenero i 10 pezzi della prof (circa 40 min), poi riassemblo e rifaccio i controlli. Controllo agente sulla Parte 1 ancora in corso. VOCI: ancora segnaposto per 51 voci (A01_APPROF, A01_MAPPA, A03_Q2_R, A04_Q4_R, A07_Q5_D, A10_Q5_R, T02-T20 parziali, C1-C5, P2_COMPITI_INTRO, P2_MAPPA_FINALE, P2_CHIUSURA, P2_CHIUSURA_V2, P3_BENVENUTO_V3): le Parti non sono consegnabili finche' non arrivano. Appena arrivano: python3 rifai_scene.py + ricostruzione + riassemblaggio, circa 30 minuti per Parte."
-  }
- ],
+ "serve_master": [],
  "domande_sara": [],
  "note": [
   {
-   "quando": "22/11 13:27",
-   "testo": "presa da scambio-caputi, modello Gonna 22/11"
-  },
-  {
-   "quando": "22/11 17:27",
-   "testo": "assemblata con 4 segnaposto voce; attende A01_APPROF, A01_MAPPA, A03_Q2_R, A04_Q4_R"
+   "quando": "11/12 21:55",
+   "testo": "ripresa 11/12, modello Gonna"
   }
  ],
- "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
- "docente": "Prof.ssa Piera Caputi",
- "aggiornato": "2026-11-22 19:00:32"
+ "aggiornato": "2026-12-11 21:55:36"
 }
