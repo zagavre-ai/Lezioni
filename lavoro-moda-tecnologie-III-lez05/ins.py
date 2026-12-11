@@ -1,0 +1,9 @@
+# approfondimenti: immagini e riquadri (testo a schermo con cifre; i riquadri compaiono man mano che la voce procede)
+INS={
+1:dict(imgs=["IMG_treccia","IMG_rete"],q="Cosa serve per fare una treccia?",chips=["Almeno 3 fili d'ordito, intrecciati a zig-zag","Resistenza superiore alla somma dei singoli fili","Piatta: nastri e cappelli · Tubolare: cordoncini, stoppini, lacci","Rete: telai Raschel · Tulle: abiti da sposa e tutù"]),
+2:dict(imgs=["IMG_feltro","IMG_tnt"],q="Perché il feltro è il non tessuto più antico?",chips=["Umidità, calore e pressione fanno infeltrire la lana","Cardatura, materassini, cilindri, sapone, martelli da 5 a 30 minuti","TNT (tessuto non tessuto): diffuso dagli anni 1940","Veli uniti con colla, calore, aghi o getti d'acqua (spunlacing, 1973)"]),
+3:dict(imgs=["IMG_accoppiati"],q="Come si uniscono due tessuti in uno solo?",chips=["Tessitura, cucitura, fusione o adesivi","Doubleface: due tessuti, filato di collegamento nascosto","Imbottito: velo di fibre · Laminato: pellicola sottile","Scoppiato: l'adesivo si scioglie al lavaggio"]),
+4:dict(imgs=["IMG_specula","IMG_misure"],q="Chi controlla un tessuto, e come?",chips=["Prima il tessitore, poi il confezionista","Specula (tribunale): tavolo luminoso inclinabile","Lentino contafili: fili in 1 cm²","Dischetto di 1 dm² (Ø 11,3 cm) × 100 = peso in g/m²"]),
+5:dict(imgs=["IMG_rumore"],q="Quanto è rumoroso un reparto di tessitura?",chips=["Oltre 90 dB: tappi auricolari o cuffie","Udito: da 20 a 20.000 Hz · dolore a circa 130 dB","80 / 85 / 87 dB(A) con picco 135 / 137 / 140 dB(A)","Umidità sopra il 65% e temperatura sopra i 20 °C"]),
+6:dict(imgs=["IMG_maglia","IMG_stabilita"],q="Navetta o maglia?",chips=["Navetta: facile da confezionare, si stropiccia","Maglia: elastica e comoda, si smaglia","Maglia in catena: indemagliabile","LART (Laboratorio Analisi e Ricerca Tessile): proprietà dei campioni"]),
+}

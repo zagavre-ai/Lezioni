@@ -1,0 +1,21 @@
+@font-face{font-family:Fig;src:url(file:///root/.fonts/Figtree-Regular.ttf)}
+@font-face{font-family:FigS;src:url(file:///root/.fonts/Figtree-SemiBold.ttf)}
+@font-face{font-family:FigB;src:url(file:///root/.fonts/Figtree-Bold.ttf)}
+@font-face{font-family:Bri;src:url(file:///root/.fonts/BricolageGrotesque-ExtraBold.ttf)}
+*{box-sizing:border-box}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#fff;color:#0B1530;font-family:Fig}
+.k{position:absolute;left:60px;top:34px;font:700 24px FigB;letter-spacing:.14em;color:#2060AF}
+.rule{position:absolute;left:60px;right:60px;top:80px;height:2px;background:#CBD5E1}
+.foot{position:absolute;left:60px;bottom:22px;right:60px;display:flex;justify-content:space-between;font:700 20px FigB;color:#2060AF;letter-spacing:.04em}
+.tt{position:absolute;left:60px;top:104px;width:1320px;font:800 64px/1.05 Bri;color:#2060AF}
+.card{position:absolute;left:60px;width:1320px;padding:20px 32px 20px 56px;border-radius:18px;background:#F4F6FA;border:4px solid #CBD5E1;font:400 40px/1.32 Fig;color:#0B1530;box-shadow:0 6px 18px rgba(80,90,110,.18);opacity:.55}
+.card.on{border-color:#FFE600;box-shadow:0 0 0 6px #FFE600,0 8px 22px rgba(80,90,110,.25);opacity:1;background:#fff}
+.card.on:before{content:"";position:absolute;left:20px;top:30px;width:18px;height:18px;border-radius:50%;background:#FFE600;box-shadow:0 0 0 3px #0B1530}
+.card b{font-family:FigB}
+.col{position:absolute;left:1480px;width:380px}
+.ring{position:absolute;left:1604px;top:108px;width:152px;height:152px;border-radius:50%;background:#fff;box-shadow:0 6px 20px rgba(80,90,110,.35);border:4px solid #fff}
+.band{position:absolute;left:1480px;top:290px;width:380px;padding:12px 14px;background:#FFE600;color:#0B1530;text-align:center;border-radius:6px;box-shadow:0 4px 12px rgba(80,90,110,.3)}
+.band .n{font:700 30px FigB}.band .m{font:600 20px/1.25 FigS;margin-top:6px}
+.pc{position:absolute;left:1480px;top:520px;width:380px}
+.pc h4{margin:0 0 12px;font:700 20px FigB;letter-spacing:.14em;color:#2060AF}
+.pc span{display:inline-block;margin:0 8px 10px 0;padding:6px 14px;border-radius:10px;background:#F4F6FA;border:2px solid #CBD5E1;font:600 26px FigS}
