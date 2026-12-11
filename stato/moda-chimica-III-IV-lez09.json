@@ -2,7 +2,12 @@
  "tag": "moda-chimica-III-IV-lez09",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "11/12 22:02",
+   "testo": "voci e immagini da generare: ramo voci-moda-chimica-III-IV-lez09, scambio/moda-chimica-III-IV-lez09/testi_voci.json (18 voci, circa 1300 parole, voce Kore) e immagini.json (10 acquerelli). SCALA: video prof 60,7 min, 5 argomenti con 5 mappe, 13 domande test, 4 compiti. Stima lezione finita ~95 min: propongo 2 Parti (Parte 1 = intro + argomenti 1-3, circa 50 min; Parte 2 = spiegone + argomenti 4-5 + fine, circa 60 min). Il montaggio e la codifica completi di 2 Parti 1080p non entrano in 2 ore e mezza in una sola chat (2 CPU): la Parte 2 puo passare a un'altra chat. Dimmi se confermi la divisione. Non esiste la mappa finale unica del docente: non la invento (solo ripasso finale)."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -14,5 +19,5 @@
    "testo": "11/12: materiali scaricati (video 60 min 852x480, PDF 23 pp, xlsx 13 domande, compiti 4, 5 mappe docente, 5 argomenti). Trascrizione in corso. Nessun ramo voci-/revisione- precedente trovato: riparto da zero col modello Gonna. Strumenti pronti (chromium, font, ffmpeg)."
   }
  ],
- "aggiornato": "2026-12-11 21:55:57"
+ "aggiornato": "2026-12-11 22:02:05"
 }
