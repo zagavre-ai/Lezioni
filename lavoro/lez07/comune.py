@@ -18,7 +18,7 @@ TERMINI=[('Poliaddizione','poliaddizion\\w*'),('Policondensazione','policondensa
 ('Meraklon','Meraklon'),('Courlene','Courlene'),('Vistanex','Vistanex'),('PVC · polivinilcloruro','PVC|polivinilcloruro'),('Movil','Movil'),('Leavin','Leavin'),('Vinyon','Vinyon'),('Saran','Saran'),('Teflon','Teflon'),('Kuralon','Kuralon'),
 ('Alcol polivinilico','alcol polivinilico'),('Polivinilacetato','polivinilacetato'),('Polistirene','polistiren\\w*'),('Acriliche','acriliche|acrilici'),('Modacriliche','modacriliche'),('Acrilonitrile','acrilonitrile'),('Orlon','Orlon'),('Leacril','Leacril'),('Verel','Verel'),('Dynel','Dynel'),('Plexiglas','Plexiglas'),
 ('Poliesteri','poliesteri|poliestere'),('Pilling','pilling'),('Poliammidi','poliammid\\w*'),('Nylon','nylon'),('Aramidi','aramidi'),('Kevlar','Kevlar'),('Perlon','Perlon'),('Sinterizzazione','sinterizzazion\\w*'),
-('Dimetilformammide','dimetilformammide'),('Cloruro di zinco','cloruro di zinco'),('Saggio alla fiamma','fiamma'),('Punto di fusione','punto di fusione'),('Acido solforico','acido solforico'),('Acido formico','acido formico'),('Acido acetico glaciale','acido acetico glaciale'),
+('Dimetilformammide','dimetilformammide'),('Cloruro di zinco','cloruro di zinco'),('Saggio alla fiamma',r'\bfiamma\b'),('Punto di fusione','punto di fusione'),('Acido solforico','acido solforico'),('Acido formico','acido formico'),('Acido acetico glaciale','acido acetico glaciale'),
 ('Poliolefine','poliolefin\\w*'),('Polimerizzazione','polimerizzazion\\w*'),('Resine sintetiche','resine sintetiche'),('Igroscopicità','igroscopicit\\w*'),('Testurizzazione','testurizzazion\\w*|crettatura'),('Idrolisi','idrolisi'),('Fluoroetilene','fluoroetilen\\w*')]
 def chiavi(testo,n=5):
     r=[]
