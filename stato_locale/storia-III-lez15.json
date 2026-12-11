@@ -2,7 +2,13 @@
  "tag": "storia-III-lez15",
  "parti": {
   "1": {
-   "stato": "IN_MONTAGGIO"
+   "stato": "REVISIONATA",
+   "video": "Storia_Lez15_Parte1_1080p.mp4",
+   "durata_s": 3566.0,
+   "durata": "59:26.0",
+   "fotogrammi": 106979,
+   "fotogrammi_attesi": 106979,
+   "peso_MB": 325.0
   }
  },
  "manca": "codifica dei pezzi del docente in corso (circa 40 min), poi codifica finale, controllo rapido, rapporto. Lezione in una sola Parte (circa 60 min).",
@@ -18,6 +24,10 @@
   {
    "quando": "10/12 10:47",
    "testo": "Repo oltre quota: non posso pushare revisione-storia-III-lez15. Dimmi dove consegnare (release? repo nuovo?). Dettagli nel RAPPORTO_REVISIONE.md pronto in locale. Rigenerare voce A2_PILL."
+  },
+  {
+   "quando": "11/12 08:04",
+   "testo": "Consegna pronta su revisione-storia-III-lez15. Punti da controllare nel rapporto: A2_PILL da rigenerare, nomi stranieri nelle voci, nessuna mappa nelle slide."
   }
  ],
  "domande_sara": [],
@@ -37,7 +47,11 @@
   {
    "quando": "10/12 10:47",
    "testo": "Lezione pronta (59,4 min, 325 MB), ma NON riesco a consegnare: il repository e oltre la quota (pre-receive hook declined) e nessun push passa. Servono: liberare spazio o altra via per il video. Pronto in locale: video a pezzi+sha256, vtt, timeline, scheda, compiti, quiz, verifica, dispensa, controllo rapido, rapporto. Controllo rapido: unico difetto schermata uguale 3:30 per 4,5 min (non bloccante)."
+  },
+  {
+   "quando": "11/12 08:04",
+   "testo": "Consegnata su revisione-storia-III-lez15. Controllo rapido: unico difetto schermata uguale 3:30 per 4,5 min (non bloccante). Voci Kore non ascoltate; rigenerare A2_PILL. Nessuna mappa del docente. Dettagli in RAPPORTO_REVISIONE.md"
   }
  ],
- "aggiornato": "2026-12-10 10:47:15"
+ "aggiornato": "2026-12-11 08:04:00"
 }
