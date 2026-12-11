@@ -1,8 +1,9 @@
-# RAPPORTO DI REVISIONE · Storia dell'arte V · «Il Romanticismo» (Prof. Giorgio Mazzotti) · consegna v2 FINALE
+# RAPPORTO DI REVISIONE · Storia dell'arte V · «Il Romanticismo» (Prof. Giorgio Mazzotti) · consegna v3 (correzioni della master)
 Ramo `revisione-storia-arte-V-lez02`. Etichette: **M** = misurato, **S** = visto sul foglio dei fotogrammi, **NV** = non verificato.
-File video: `Storia_arte_V_Lez2_Parte1_1080p_v2.mp4` e `…Parte2…`, a pezzi da 90 MB (`.partNN`), sha256 in `SHA256_video_v2.txt`; si ricompongono con `cat file.mp4.part* > file.mp4`.
+File video: `Storia_arte_V_Lez2_Parte1_1080p_v3.mp4` e `…Parte2…`, a pezzi da 90 MB (`.partNN`), sha256 in `SHA256_video_v3.txt`; si ricompongono con `cat file.mp4.part* > file.mp4`.
 
 ## 0. Stato
+- **Correzioni v3 (richieste dalla master l'11/12), tutte fatte:** (1) schede di approfondimento e di spiegone tagliate a sinistra: causa un ingrandimento lento (zoom) applicato a tutta la pagina; tolto, ora la pagina è intera con margine sinistro 80 px (S, fotogrammi guardati: titolo, occhiello e didascalia interi). (2) Mappa ridisegnata: margini destro e sinistro 80 px, titolo-domanda intero, legenda BES in alto a destra dentro lo schermo, scritte 34–54 px (prima 34–54 ma fino al bordo, 30–40 px di margine), costruita ramo per ramo con le stesse voci; restano 50 px di margine in basso e il piè di pagina tolto dalla mappa per fare spazio (la mappa ha troppo testo per 80 px anche in basso: segnalato). Rifatto anche il PDF delle mappe. (3) «Pagina 0»: tolto il numero dalle schede senza pagina (approfondimenti, spiegone). Rifatti AP1–AP5, SPIEGONE, MAPPA; il resto del video non è cambiato (stessa timeline, stesse durate); ricodificate le due Parti, controllo rapido **ESITO OK** su entrambe, scatto quiz OK.
 - **Voci Kore: tutte reali** (72 + COMPITI della master). Nessuna voce provvisoria nel video finale (M).
 - **Compiti:** i 4 compiti del docente sono dentro la Parte 2 (intro «Compiti» di 3,5 s con jingle, poi scheda con un compito alla volta e bordo giallo, letti dalla voce COMPITI, riga finale «Svolgi i compiti qui sotto e premi Consegna…»). Tempi di ogni compito presi dalla trascrizione della voce (M). `compiti.json` nel formato richiesto.
 - **Difetto trovato e corretto prima di consegnare:** i pezzi D0–D4 erano stati tagliati con un metodo che partiva dal fotogramma chiave precedente (voce e immagine in anticipo di 0,7–2,5 s, e «tutt'altro» tagliato a fine D1). Rifatti con taglio esatto: scarto misurato per correlazione del parlato con l'originale **−0,03 s** su D0–D4, **−0,03 s** su D5 (limite 0,04; M). Il montaggio (Parte 1) è stato ricodificato e il controllo rapido ripetuto sul file finale.
@@ -19,7 +20,7 @@ Il solo prof dura circa 60 min, totale con tutto il materiale circa 78 min → o
 | Formato | 1920×1080, 30 fps | 1920×1080, 30 fps |
 | Durata | 61,21 min (3672,57 s) | 16,59 min (995,57 s) |
 | Fotogrammi | 110 177 = durata × 30 | 29 867 = durata × 30 |
-| Peso | 371 MB | 156 MB |
+| Peso | 359 MB | 146 MB |
 | Volume | −16,4 LUFS | −16,3 LUFS |
 | Picco | −1,5 dBTP | −1,6 dBTP |
 | Pause mute > 2,5 s | nessuna | nessuna |
@@ -67,7 +68,6 @@ Tutte le opere vengono dal **PDF delle slide del prof** (`pdfimages -all`): riso
 Sigla (kit `Sigla_Storia_arte_15s`) → copertina animata con voce (senza riquadro del prof) → introduzione del prof → per ogni argomento: titolo con jingle, prof con slide, approfondimento (48–61 s), pillola con jingle `repaso`, quiz da 5 domande → (Parte 2) spiegone, argomento 5 → glossario (8 voci), ripasso finale, mappa finale, verifica di sbarramento (10 domande dell'Excel del prof, soglia 80%, `verifica_finale.json`), sigla finale con avviso diritti, intro «Compiti» e compiti. Transizioni con `trans.wav` e dissolvenza a ogni cambio di pezzo. Quiz scritti da me dal materiale del prof (`quiz_argomenti.json`): **da approvare dalla master**.
 
 ## 10. Difetti minori noti (non bloccanti, §12)
-- Negli approfondimenti e nelle schede dello spiegone il piè di pagina dice «Pagina 0» (S).
 - Sulla scheda «Ripasso finale» la riga piccola «STORIA DELL'ARTE V · IL ROMANTICISMO» finisce sotto le card (S).
 - Sulla scheda dei compiti la riga in alto si sovrappone al logo (S).
 - Ritratti degli alienati (Géricault, min 49:43 Parte 1) piccoli e con residui di testo del PDF; ritratto di Hayez slavato: sono le immagini del prof, ingrandite al massimo (§7).
