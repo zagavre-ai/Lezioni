@@ -1,0 +1,45 @@
+{
+ "topics": [
+  {
+   "n": 1,
+   "titolo": "Gli ausiliari tessili",
+   "a": 6,
+   "b": 144
+  },
+  {
+   "n": 2,
+   "titolo": "Oleanti, imbozzimatura e apprettatura",
+   "a": 145,
+   "b": 181
+  },
+  {
+   "n": 3,
+   "titolo": "Detergenti e tensioattivi",
+   "a": 182,
+   "b": 299
+  },
+  {
+   "n": 4,
+   "titolo": "Candeggio e azzurranti ottici",
+   "a": 300,
+   "b": 377
+  },
+  {
+   "n": 5,
+   "titolo": "Analisi chimica degli ausiliari",
+   "a": 378,
+   "b": 457
+  }
+ ],
+ "intro": [
+  0,
+  5
+ ],
+ "ins": {
+  "A1": 94,
+  "A2": 179,
+  "A3": 201,
+  "A4": 377,
+  "A5": 407
+ }
+}

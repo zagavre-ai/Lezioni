@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#q{position:absolute;left:60px;top:100px;width:1800px;font:400 56px/1.1 Bri;color:#2060AF}
+#im{position:absolute;left:60px;top:250px;width:760px;height:740px;border-radius:20px;box-shadow:0 10px 26px rgba(100,116,139,.3);background:#fff;overflow:hidden}
+#im img{width:100%;height:100%;object-fit:contain}
+.c2{position:absolute;box-sizing:border-box;padding:18px 28px;border-radius:16px;background:#F4F6FA;border:3px solid #CBD5E1;font:400 38px/1.4 Fig;opacity:0;box-shadow:0 6px 18px rgba(100,116,139,.18)}
+.c2.on{border-color:#2060AF;box-shadow:0 0 0 7px #FFE600}
+.tag{position:absolute;left:60px;top:36px}
+</style></head><body><div class="k" id="k"></div><div class="rule"></div><div id="q"></div><div id="im"></div><div id="cs"></div>
+<div class="foot"><span>CHIMICA APPLICATA E NOBILITAZIONE DEI MATERIALI PER I PRODOTTI DELLA MODA</span><span id="pg"></span></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};let D=null,E=[],H=[];
+function init(d){D=d;document.getElementById('k').textContent=d.label;document.getElementById('q').textContent=d.q;document.getElementById('pg').textContent=(d.page?'Pagina '+d.page:'');
+ const hasimg=!!(d.img||(d.imgs&&d.imgs.length));const im=document.getElementById('im');if(d.imgs){im.innerHTML=d.imgs.map(o=>'<img style="position:absolute;left:0;top:0;opacity:0" src="file://'+o.src+'">').join('')}else if(hasimg)im.innerHTML='<img src="file://'+d.img+'">';else im.style.display='none';
+ const x=hasimg?880:60,w=hasimg?980:1800;const cs=document.getElementById('cs');
+ d.cards.forEach(c=>{const e=document.createElement('div');e.className='c2';e.style.left=x+'px';e.style.width=w+'px';e.innerHTML=c.html;cs.appendChild(e);E.push(e);H.push(e.offsetHeight)});render(0)}
+function render(t){if(!D)return;if(D.imgs){const ims=document.querySelectorAll('#im img');let k=-1;D.imgs.forEach((o,i)=>{if(t>=o.t)k=i});ims.forEach((e,i)=>{e.style.opacity=i==k?ease((t-D.imgs[i].t)/0.6):0})}let cur=-1;D.cards.forEach((c,i)=>{if(t>=c.t)cur=i});
+ let top=250;const vis=[];for(let i=Math.max(0,cur-2);i<=cur;i++)vis.push(i);
+ E.forEach((e,i)=>{if(!vis.includes(i)){e.style.opacity=0;return}});
+ vis.forEach(i=>{const e=E[i],c=D.cards[i];const p=ease((t-c.t)/0.5);e.style.top=top+'px';top+=H[i]+22;e.style.opacity=p*(i==cur?1:0.65);e.style.transform='translateY('+(14*(1-p))+'px)';e.classList.toggle('on',i==cur)})}
+</script></body></html>

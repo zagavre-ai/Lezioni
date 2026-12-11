@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.n{position:absolute;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;padding:10px 20px;border-radius:16px;font:400 34px/1.28 Fig;color:#0B1530;opacity:0;text-align:left}
+.n.c{align-items:center;text-align:center}.n b{font-family:FigB;font-weight:700}
+.n.hl{box-shadow:0 0 0 9px #FFE600}
+.n.pes{background:#FFDCC6;border:5px solid #C2410C;font:400 46px/1.15 Bri}
+.n.cel{background:#DCEEFB;border:4px solid #1D4ED8}.n.pag{background:#FFF3BF;border:4px solid #A16207}
+.n.men{background:#DDF3E4;border:4px solid #15803D}.n.lil{background:#E9DDF8;border:4px solid #7E22CE}
+.leg{position:absolute;right:60px;top:26px;display:flex;gap:16px;font:700 18px FigB}.leg span{display:flex;align-items:center;gap:6px}.leg i{display:inline-block;width:22px;height:16px;border-radius:4px;border:3px solid}
+#q{position:absolute;left:60px;top:96px;width:1800px;font:400 46px/1.1 Bri;color:#2060AF}
+svg{position:absolute;left:0;top:0}
+</style></head><body><div class="k" id="k"></div><div class="rule"></div>
+<div class="leg"><span><i style="background:#FFDCC6;border-color:#C2410C"></i>concetto centrale</span><span><i style="background:#DCEEFB;border-color:#1D4ED8"></i>date e sequenze</span><span><i style="background:#FFF3BF;border-color:#A16207"></i>parole chiave</span><span><i style="background:#DDF3E4;border-color:#15803D"></i>esempi e opere</span><span><i style="background:#E9DDF8;border-color:#7E22CE"></i>conseguenze</span></div>
+<div id="q"></div><svg width="1920" height="1080" id="sv"></svg><div id="nodes"></div><div class="foot"><span>CHIMICA APPLICATA E NOBILITAZIONE DEI MATERIALI PER I PRODOTTI DELLA MODA</span><span id="pg"></span></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};let D=null,E={};
+function init(d){D=d;document.getElementById('k').textContent=d.label;document.getElementById('q').textContent=d.q;document.getElementById('pg').textContent='Pagina '+d.page;
+ const box=document.getElementById('nodes'),sv=document.getElementById('sv');
+ d.nodes.forEach(n=>{const e=document.createElement('div');e.className='n '+n.c+(n.c=='pes'?' c':'');e.style.cssText+=`left:${n.x}px;top:${n.y}px;width:${n.w}px;min-height:${n.h}px`;e.innerHTML=n.html;box.appendChild(e);E[n.id]=e});
+ d.edges.forEach((g,i)=>{const a0=d.nodes.find(n=>n.id==g[0]),b0=d.nodes.find(n=>n.id==g[1]);const a={x:a0.x,y:a0.y,w:a0.w,h:E[a0.id].offsetHeight},b={x:b0.x,y:b0.y,w:b0.w,h:E[b0.id].offsetHeight};const p=document.createElementNS('http://www.w3.org/2000/svg','polyline');
+   const ax=a.x+a.w/2,ay=a.y+a.h,bx=b.x+b.w/2,by=b.y; const my=(ay+by)/2; let pts;
+   if(g[2]=='h'){pts=`${a.x+a.w},${a.y+a.h/2} ${b.x},${b.y+b.h/2}`} else pts=`${ax},${ay} ${ax},${my} ${bx},${my} ${bx},${by}`;
+   p.setAttribute('points',pts);p.setAttribute('fill','none');p.setAttribute('stroke','#0B1530');p.setAttribute('stroke-width','5');p.id='L'+i;sv.appendChild(p)});
+ render(0)}
+function render(t){if(!D)return;D.nodes.forEach((n,i)=>{const e=E[n.id];const nx=D.nodes.filter(m=>m.t>n.t).map(m=>m.t).sort((a,b)=>a-b)[0]||1e9;
+  const p=ease((t-n.t)/0.5);e.style.opacity=p;e.style.transform=`translateY(${14*(1-p)}px)`;e.classList.toggle('hl',t>=n.t&&t<(n.t2||nx))});
+  D.edges.forEach((g,i)=>{const b=D.nodes.find(n=>n.id==g[1]);document.getElementById('L'+i).style.opacity=ease((t-b.t+0.15)/0.4)})}
+</script></body></html>

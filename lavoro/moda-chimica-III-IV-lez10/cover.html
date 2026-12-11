@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#mat{position:absolute;left:100px;top:150px;width:1250px;font:700 28px/1.3 FigB;letter-spacing:.12em;color:#2060AF}
+#ti{position:absolute;left:100px;top:262px;font:400 190px/1 Bri;color:#0B1530}
+#sub{position:absolute;left:100px;top:490px;width:1250px;font:600 34px/1.3 FigS;color:#2060AF}
+.it{position:absolute;left:100px;display:flex;align-items:center;gap:22px;font:400 44px/1.2 Fig;opacity:0;width:1250px}
+.it i{flex:none;width:58px;height:58px;border-radius:50%;border:4px solid #0B1530;font:700 32px/50px FigB;text-align:center;font-style:normal}
+.it.on i{background:#FFE600}
+#im{position:absolute;left:1420px;top:90px;width:440px;height:900px}#im img{width:100%;height:100%;object-fit:contain}
+</style></head><body><div id="mat"></div><div id="ti"></div><div id="sub"></div><div id="its"></div><div id="im"></div>
+<div class="ring" style="display:none"></div><div class="band" style="display:none"><b>Prof.ssa Piera Caputi</b><span>Chimica applicata e nobilitazione dei materiali per i prodotti della moda</span></div>
+<div class="foot"><span>CHIMICA APPLICATA E NOBILITAZIONE DEI MATERIALI PER I PRODOTTI DELLA MODA</span><span>Pagina 1</span></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};let D=null,E=[];
+function init(d){D=d;document.getElementById('mat').textContent=d.mat;document.getElementById('ti').textContent=d.title;document.getElementById('sub').textContent=d.sub;
+ let top=620;const its=document.getElementById('its');d.items.forEach((h,i)=>{const e=document.createElement('div');e.className='it';e.style.top=top+'px';e.innerHTML='<i>'+(i+1)+'</i><span>'+h+'</span>';its.appendChild(e);E.push(e);top+=72});
+ const im=document.getElementById('im');if(d.prof){im.style.display='none';document.querySelector('.ring').style.display='block';document.querySelector('.band').style.display='block'}else if(d.img){im.innerHTML='<img src="file://'+d.img+'">'}else im.style.display='none';
+ render(0)}
+function render(t){if(!D)return;E.forEach((e,i)=>{const ts=D.prof?-1:D.times[i];const p=ease((t-ts)/0.5);e.style.opacity=D.prof?1:p;e.style.transform='translateY('+(14*(1-p))+'px)';const nx=i+1<E.length?D.times[i+1]:ts+3;e.classList.toggle('on',!D.prof&&t>=ts&&t<nx)})}
+</script></body></html>

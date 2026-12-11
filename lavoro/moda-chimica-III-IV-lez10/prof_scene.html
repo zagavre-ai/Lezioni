@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#tt{position:absolute;left:60px;top:104px;width:1340px;font:400 54px/1.1 Bri;color:#0B1530}
+</style></head><body>
+<div class="k" id="lab"></div><div class="rule"></div><div id="tt"></div>
+<div class="ring"></div>
+<div class="band"><b>Prof.ssa Piera Caputi</b><span>Chimica applicata e nobilitazione dei materiali per i prodotti della moda</span></div>
+<div class="foot"><span>CHIMICA APPLICATA E NOBILITAZIONE DEI MATERIALI PER I PRODOTTI DELLA MODA</span><span id="pg"></span></div>
+<div id="cards"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+let D=null,SL=[];
+function init(d){D=d;if(d.noprof){document.querySelector('.ring').style.display='none';document.querySelector('.band').style.display='none';document.querySelectorAll('.card').forEach(e=>e.style.width='1800px')}document.getElementById('lab').textContent=d.label;document.getElementById('tt').textContent=d.titolo;
+ const top0=document.getElementById('tt').offsetHeight>70?290:240; const BUD=1000-top0-20;
+ const box=document.getElementById('cards');
+ const els=d.cards.map(c=>{const e=document.createElement('div');e.className='card';if(d.noprof)e.style.width='1800px';e.innerHTML=c.html+(c.gl?'<div class="gl">'+c.gl+'</div>':'');box.appendChild(e);return e});
+ els.forEach(e=>{e.style.opacity=0;e.style.visibility='hidden'});
+ const meas=els.map(e=>{e.style.visibility='hidden';e.style.fontSize='40px';let h=e.offsetHeight;if(h>BUD){e.style.fontSize='34px';h=e.offsetHeight}if(h>BUD){e.style.fontSize='30px';h=e.offsetHeight}return h});
+ let cur=null;
+ d.cards.forEach((c,i)=>{ if(!cur||cur.idx.length>=3||cur.h+24+meas[i]>BUD){cur={idx:[],h:-24,top:[]};SL.push(cur)}
+   cur.top.push(top0+cur.h+24);cur.h+=24+meas[i];cur.idx.push(i)});
+ SL.forEach(s=>{s.t0=d.cards[s.idx[0]].t});
+ SL.forEach((s,si)=>{s.t1=si+1<SL.length?SL[si+1].t0:1e9;s.idx.forEach((ci,k)=>{els[ci].style.top=s.top[k]+'px'})});
+ window.els=els;window.SLN=SL.length;window.SLINFO=SL.map(s=>[s.t0,s.t1]);
+ render(0)}
+function render(t){ if(!D)return; document.getElementById('pg').textContent='Pagina '+(D.base+Math.max(0,SL.findIndex(s=>t>=s.t0&&t<s.t1)));
+ const si=SL.findIndex(s=>t>=s.t0&&t<s.t1);
+ els.forEach(e=>{e.style.visibility='hidden';e.style.opacity=0;e.classList.remove('on')});
+ if(si<0)return; const s=SL[si];
+ s.idx.forEach((ci,k)=>{const c=D.cards[ci],e=els[ci];if(t<c.t)return;
+   const nxt=k+1<s.idx.length?D.cards[s.idx[k+1]].t:1e9; const active=t<nxt;
+   e.style.visibility='visible';e.style.opacity=ease((t-c.t)/0.5)*(active?1:0.6);e.style.transform='translateY('+(14*(1-ease((t-c.t)/0.5)))+'px)';e.classList.toggle('on',active)})}
+</script></body></html>

@@ -1,0 +1,16 @@
+@font-face{font-family:Fig;src:url(file:///root/.fonts/Figtree-Regular.ttf)}
+@font-face{font-family:FigS;src:url(file:///root/.fonts/Figtree-SemiBold.ttf)}
+@font-face{font-family:FigB;src:url(file:///root/.fonts/Figtree-Bold.ttf)}
+@font-face{font-family:Bri;src:url(file:///root/.fonts/BricolageGrotesque-ExtraBold.ttf)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#fff;color:#0B1530}
+.k{position:absolute;left:60px;top:36px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF}
+.rule{position:absolute;left:60px;right:60px;top:78px;height:2px;background:#CBD5E1}
+.foot{position:absolute;left:60px;right:60px;bottom:24px;font:700 20px FigB;color:#2060AF;letter-spacing:.05em;display:flex;justify-content:space-between}
+.card{position:absolute;left:60px;width:1340px;box-sizing:border-box;padding:20px 30px;border-radius:16px;background:#F4F6FA;border:3px solid #CBD5E1;font:400 40px/1.45 Fig;color:#0B1530;opacity:0;box-shadow:0 6px 18px rgba(100,116,139,.18)}
+.card .gl{margin-top:8px;font:700 30px FigB;color:#2060AF}
+.card.on{border-color:#2060AF;box-shadow:0 0 0 7px #FFE600}
+.card.on:before{content:"";position:absolute;left:-30px;top:50%;margin-top:-9px;width:18px;height:18px;border-radius:50%;background:#FFE600;border:3px solid #2060AF;box-sizing:border-box}
+.band{position:absolute;left:1455px;width:370px;top:372px;padding:10px 12px;text-align:center;background:#FFE600;color:#0B1530;transform:rotate(-2deg);border-radius:4px;box-shadow:0 8px 16px rgba(100,116,139,.3)}
+.band b{display:block;font:700 30px FigB}.band span{display:block;font:600 20px/1.25 FigS;color:#0B1530;margin-top:3px}
+.ring{position:absolute;left:1570px;top:185px;width:140px;height:140px;border-radius:50%;background:#e5e9f0;box-shadow:0 8px 18px rgba(100,116,139,.35);box-sizing:border-box;border:6px solid #FFE600}
+.t{font-family:Bri;color:#0B1530}
