@@ -1,0 +1,27 @@
+{
+ "tag": "moda-tecnologie-III-lez08",
+ "parti": {},
+ "manca": "",
+ "serve_master": [
+  {
+   "quando": "11/12 22:00",
+   "testo": "lez08 Tecnologie: nel PDF e nel video della prof NON ci sono mappe concettuali (solo testo e campioni di tessuto). Per CLAUDE.md §6 non le invento: ogni argomento chiude con pillola di ripasso (uso le voci R1-R7 già fatte), niente voci M1-M7. Per la «mappa finale» uso il ripasso finale (L8_RFIN) con riepilogo a schede, non una mappa. Se vuoi diversamente, scrivilo in DALLA_MASTER.txt. Servono voci nuove: 7 approfondimenti animati (circa 45 s l'uno), titoli e invio a breve su voci-moda-tecnologie-III-lez08 con testi_voci.json; per la Parte 2 anche lo spiegone."
+  },
+  {
+   "quando": "11/12 22:03",
+   "testo": "voci e immagini da generare: su voci-moda-tecnologie-III-lez08 ho aggiunto in testi_voci.json le 7 voci nuove L8_A1..L8_A7 (approfondimenti, ~45 s l'una; le 20 voci vecchie L8_* ci sono già, NON rigenerarle) e immagini.json con 7 acquerelli IMG_L8_A1..A7. Lo spiegone Parte 2 ti dico dopo se serve (stimo una sola Parte ~65 min)."
+  }
+ ],
+ "domande_sara": [],
+ "note": [
+  {
+   "quando": "11/12 21:57",
+   "testo": "ripresa 11/12, modello Gonna"
+  },
+  {
+   "quando": "11/12 22:25",
+   "testo": "12 pezzi della prof con tondo+card in codifica, schede blu (titoli, pillole, quiz, glossario, ripasso, verifica) in codifica. Mancano solo le 7 voci L8_A1-A7 e i 7 acquerelli per gli approfondimenti. Stimo una sola Parte ~62 min."
+  }
+ ],
+ "aggiornato": "2026-12-11 22:25:42"
+}
