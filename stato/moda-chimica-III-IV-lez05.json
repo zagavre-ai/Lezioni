@@ -2,7 +2,12 @@
  "tag": "moda-chimica-III-IV-lez05",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "11/12 21:57",
+   "testo": "voci da generare: MAPA, MAPB, MAPC, MAPD (4 mappe della prof, una voce ciascuna), COMPITI, VER (verifica, 10 domande in fila), FIN2 (sette argomenti, FIN1 dice sei). Testi nuovi in testi_voci.json sul ramo voci-. Tutte le altre voci del 22/11 le riuso. Acquerelli IMG_A0-A7 gia' ricevuti, nessuna richiesta nuova. Forse tra poco aggiungo SPG (spiegone Parte 2) se la lezione supera 65 minuti."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "ripresa 11/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-11 21:53:29"
+ "aggiornato": "2026-12-11 21:57:59"
 }
