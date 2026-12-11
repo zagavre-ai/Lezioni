@@ -1,6 +1,10 @@
 {
  "tag": "storia-arte-V-lez11",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -13,7 +17,11 @@
   {
    "quando": "11/12 17:54",
    "testo": "ripresa, rifacimento con modello approvato"
+  },
+  {
+   "quando": "11/12 18:17",
+   "testo": "30 min: materiale scaricato, trascrizione fatta, voci controllate (4 da rifare, richieste alla master), piano e schede pronti, render dei clip in corso. Manca: montaggio finale, sottotitoli, controllo rapido, dispensa e consegna."
   }
  ],
- "aggiornato": "2026-12-11 18:09:22"
+ "aggiornato": "2026-12-11 18:17:49"
 }
