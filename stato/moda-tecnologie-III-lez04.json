@@ -2,7 +2,12 @@
  "tag": "moda-tecnologie-III-lez04",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "11/12 21:57",
+   "testo": "Presa lez04 Tecnologie (Tessitura pt.1, video 59 min, 852x480 con tondo prof di ~60 px: cleanup limitato dalla risoluzione). Dal 22/11 non c'e' nulla da riusare (nessun ramo voci/revisione, solo stato). Materiale PDF 32 pagine, xlsx 33 domande, nessun compito. Sto trascrivendo (modello ASR in download). Stima: montaggio completo 59 min con render HTML a 30fps su 4 CPU e' a rischio sulle 2h30; se serve, dividere: (a) io faccio testi_voci.json, immagini.json, trascrizione e proposta tagli; (b) altra chat renderizza meta' degli argomenti. Dimmi se preferisci la divisione."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "ripresa 11/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-11 21:56:06"
+ "aggiornato": "2026-12-11 21:57:07"
 }
