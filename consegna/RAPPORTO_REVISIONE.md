@@ -3,7 +3,7 @@
 Consegna sul ramo `revisione-storia-arte-V-lez03`, cartella `consegna/`. File nuovi con `_v2` dove ne esistevano di vecchi (bozza del 23/11: foglio, json e dispensa/mappe provvisori, ora tolti). Video a pezzi da 90 MB (`.part00`, `.part01`…): si ricompongono con `cat StoriaArte_Lez3_Parte1_1080p.mp4.part* > StoriaArte_Lez3_Parte1_1080p.mp4` e si controllano con il `.sha256` (il primo hash è quello del file intero).
 
 ## Struttura
-Due Parti. **Parte 1** = argomenti 1–3 (44:26). **Parte 2** = argomenti 4–5 (35:10), si apre con lo spiegone della Parte 1 (voce SPIE) dopo la sigla; glossario, ripasso finale, mappa finale, verifica di sbarramento (10 domande dall'Excel del docente, soglia 80%, identiche a `verifica_finale.json`), sigla finale, intro «Compiti» e compiti (voce COMPITI) sono solo in fondo alla Parte 2.
+Due Parti. **Parte 1** = argomenti 1–3 (44:31). **Parte 2** = argomenti 4–5 (35:14), si apre con lo spiegone della Parte 1 (voce SPIE) dopo la sigla; glossario, ripasso finale, mappa finale, verifica di sbarramento (10 domande dall'Excel del docente, soglia 80%, identiche a `verifica_finale.json`), sigla finale, intro «Compiti» e compiti (voce COMPITI) sono solo in fondo alla Parte 2.
 In ogni argomento: scheda titolo + jingle, docente (riquadro 4:3 con fascia gialla) con slide sincronizzate, approfondimento animato con voce Kore e immagini HD, pillola con jingle, quiz da 5 domande. Mappe del docente ridisegnate in vettoriale, costruite ramo per ramo con la voce, solo per gli argomenti 4 (Francia) e 5 (Italia): per gli argomenti 1, 2, 3 il docente non ha fatto mappe e si chiudono con la pillola.
 Copertina con voce INTRO senza riquadro del docente; introduzione del docente 1:11 (limite 3 min).
 Nell'argomento 1 l'approfondimento è inserito a metà della spiegazione del docente (dopo «…nel corso del lungo secolo diciannovesimo.»), per non avere la stessa schermata oltre 3 minuti: il docente è comunque tagliato solo tra due frasi.
@@ -11,16 +11,17 @@ Nell'argomento 1 l'approfondimento è inserito a metà della spiegazione del doc
 ## Misure sui video finali
 | | Parte 1 | Parte 2 |
 |---|---|---|
-| Durata | 44:25,6 (2665,57 s) | 35:10,2 (2110,20 s) |
-| Fotogrammi / durata×30 | 79967 / 79967 | 63306 / 63306 |
+| Durata | 44:30,9 (2670,90 s) | 35:13,9 (2113,87 s) |
+| Fotogrammi / durata×30 | 80127 / 80127 | 63416 / 63416 |
 | Formato | 1920×1080, 30 fps, x264 veryfast, AAC 48 kHz ~190 kb/s | idem |
-| Peso | 380,8 MB (CRF 22) | 290,1 MB (CRF 22) |
-| Volume | −16,2 LUFS, picco −1,7 dBTP | −16,2 LUFS, picco −2,2 dBTP |
+| Peso | 381,0 MB (CRF 22) | 291,8 MB (CRF 22) |
+| Volume | −16,2 LUFS, picco −2,3 dBTP | −16,4 LUFS, picco −1,9 dBTP |
 | Pause mute oltre 2,5 s | 0 | 0 |
-| Timbre (>4 kHz meno >100 Hz) | originale −17,3 dB, finale −17,7 dB | originale −17,9 dB, finale −17,1 dB |
-| Scarto labbra/voce (inviluppo, 6 s) | max 0,010 s | max 0,013 s |
-| Scatto jingle quiz | 0,000 s su Q1–Q3 | 0,000 s su Q4, Q5, Verifica |
+| Timbre (>4 kHz meno >100 Hz) | originale −17,3 dB, finale −17,7 dB | originale −17,9 dB, finale −16,3 dB |
+| Scarto labbra/voce (inviluppo, 6 s) | max 0,010 s | max 0,012 s |
+| Scatto jingle quiz | 0,000 s su Q1–Q3 | +0,005 s su Q4, Q5, Verifica |
 | Controllo rapido | ESITO OK | ESITO OK |
+Con le voci nuove la Parte 2 usciva a +1,9 dBTP di picco vero (dopo l'AAC): ho rifatto solo l'audio dal file prima della codifica con un limitatore di picco (0,72) e +0,9 dB di guadagno, e l'ho rimontato sul video senza ricodificarlo (−16,4 LUFS, −1,9 dBTP).
 Nota: la Parte 1 a CRF 20 pesava 477 MB (oltre i 400): entrambe le Parti sono codificate a CRF 22 (non 19: con 19 la Parte 1 supera i 400 MB). Dopo il primo controllo ho ricodificato la Parte 1 (approfondimento 1 a metà argomento, per evitare una schermata uguale oltre 3 minuti) e la Parte 2 (tolta la scritta «MAPPA DEL PROFESSORE» dal piè di pagina delle mappe: ora solo la materia); i file consegnati sono questi ultimi, controllati dopo l'ultima codifica. Le Parti durano meno di 50 minuti: con il solo materiale del docente (video di 79 min complessivi, tagliati i vuoti) non si allunga né si inventa (CLAUDE.md §3.6); la lezione non entra in una sola Parte (>65 min), quindi due Parti da 44 e 35 minuti.
 
 ## Tagli del docente: fine e inizio di ogni pezzo
@@ -45,7 +46,7 @@ Le frasi sono quelle della trascrizione automatica (VAD): «sì» significa che 
 Card accesa entro ±1 s dall'inizio della frase del docente in tutti i 10 punti campionati (scarti da +0,05 s a −0,85 s: la card si accende leggermente prima della frase).
 
 ## Voci Kore (della master)
-Le voci sono quelle già presenti nel ramo `voci-storia-arte-V-lez03` (27 wav), nessun nuovo testo richiesto. Controllo mio (trascrizione automatica e bordi): bordi iniziali e finali sempre sotto 0,03 (massimo 0,033 sull'attacco di R2: 3 ms sopra, dissolvenza di 20–40 ms applicata nel montaggio). Numeri e anni scritti in lettere nei testi.
+Montaggio rifatto con le voci rigenerate dalla master l'11/12 (ramo `voci-storia-arte-V-lez03`, 26 wav, stessi testi). Controllo mio (trascrizione automatica e bordi): bordi iniziali e finali 0,000 su tutte le voci (limite 0,03), trascrizione coerente con i testi (somiglianza 0,80–1,00; la più bassa, R5 e S5, per i nomi stranieri trascritti male dal riconoscitore). Numeri e anni scritti in lettere nei testi.
 **Non verificato:** la pronuncia dei nomi stranieri (Millet, Daumier, Courbet, Barbizon, Haussmann, boulevards, plein air, Garnier, Honoré, Jean-François, Fontainebleau…) perché il riconoscimento automatico li trascrive in modo approssimativo: serve l'ascolto della master. Nei sottotitoli e sullo schermo i nomi sono scritti nella forma corretta.
 
 ## Immagini e fonti
