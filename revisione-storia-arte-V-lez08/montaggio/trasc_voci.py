@@ -3,7 +3,7 @@ import numpy as np, sherpa_onnx
 D='/tmp/asr'; M='sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8'; P=f'{D}/{M}/'
 rec = sherpa_onnx.OfflineRecognizer.from_transducer(encoder=P+'encoder.int8.onnx', decoder=P+'decoder.int8.onnx', joiner=P+'joiner.int8.onnx', tokens=P+'tokens.txt', model_type='nemo_transducer', num_threads=2)
 out=json.load(open('/tmp/w/voci_trasc.json'))
-for f in sorted(glob.glob('/home/user/Lezioni/scambio/storia-arte-V-lez08/vox/*_R2.wav')):
+for f in sorted(glob.glob('/tmp/w/voxr/*_R2.wav')):
     a=subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','16000','-f','s16le','-'],capture_output=True,check=True).stdout
     x=np.frombuffer(a,np.int16).astype(np.float32)/32768
     res=[]

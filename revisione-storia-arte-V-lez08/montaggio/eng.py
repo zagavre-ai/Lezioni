@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw
 FPS = 30
 B = '/tmp/w/build/'
 os.makedirs(B, exist_ok=True)
-VOX = '/home/user/Lezioni/scambio/storia-arte-V-lez08/vox/'
+VOX = '/tmp/w/voxr/'
 VOXR = '/tmp/w/voxr/'      # voci R2 (se presenti)
 SUONI = '/home/user/Lezioni/kit/suoni/'
 SIGLE = '/home/user/Lezioni/kit/sigle/'
@@ -67,7 +67,7 @@ def _vt():
             if os.path.exists(p): _VT.update(json.load(open(p)))
     return _VT
 def _norm(s): return re.sub(r'[^a-z0-9]', '', s.lower())
-TESTI = {x['nome']: x['testo'] for x in json.load(open('/home/user/Lezioni/scambio/storia-arte-V-lez08/testi_voci.json'))}
+TESTI = {x['nome']: x['testo'] for x in json.load(open('/tmp/w/testi_voci.json'))}
 def voce_tempi(nome, sub, dopo=0):
     """tempo (s, nella voce) in cui la voce dice `sub` (posizione nel testo, rifinita sui token ASR)"""
     testo = TESTI[nome]; i = testo.find(sub, dopo)
