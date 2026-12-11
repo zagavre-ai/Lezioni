@@ -1,0 +1,859 @@
+[
+ {
+  "id": 1,
+  "kicker": "MAPPA · FIBRE SINTETICHE",
+  "domanda": "Che cosa sono le fibre sintetiche e come si ottengono i polimeri?",
+  "nodi": [
+   {
+    "id": "c",
+    "k": "c",
+    "col": "pesca",
+    "x": 560,
+    "y": 450,
+    "w": 800,
+    "h": 110,
+    "t": "POLIMERI E FIBRE SINTETICHE"
+   },
+   {
+    "id": "t",
+    "k": "h",
+    "col": "pag",
+    "x": 60,
+    "y": 170,
+    "w": 420,
+    "h": 70,
+    "t": "TERMINOLOGIA",
+    "da": "c"
+   },
+   {
+    "id": "t2",
+    "col": "men",
+    "x": 60,
+    "y": 290,
+    "w": 700,
+    "t": "Le «resine sintetiche» comprendono fibre e materie plastiche",
+    "da": "t"
+   },
+   {
+    "id": "m",
+    "k": "h",
+    "col": "pag",
+    "x": 1090,
+    "y": 170,
+    "w": 520,
+    "h": 70,
+    "t": "MEZZI OPERATIVI",
+    "da": "c"
+   },
+   {
+    "id": "m2",
+    "col": "men",
+    "x": 1090,
+    "y": 300,
+    "w": 420,
+    "t": [
+     [
+      "i",
+      "In blocco"
+     ],
+     [
+      "i",
+      "In soluzione"
+     ],
+     [
+      "i",
+      "In emulsione"
+     ],
+     [
+      "i",
+      "In sospensione"
+     ]
+    ],
+    "da": "m"
+   },
+   {
+    "id": "f",
+    "k": "h",
+    "col": "pag",
+    "x": 60,
+    "y": 640,
+    "w": 480,
+    "h": 70,
+    "t": "FIBRE SINTETICHE",
+    "da": "c"
+   },
+   {
+    "id": "f2",
+    "col": "cel",
+    "x": 60,
+    "y": 730,
+    "w": 520,
+    "t": [
+     [
+      "i",
+      "Compaiono tra anni ’30 e ’40"
+     ],
+     [
+      "i",
+      "Derivano da polimeri sintetici ottenuti dal petrolio"
+     ]
+    ],
+    "da": "f"
+   },
+   {
+    "id": "p",
+    "k": "h",
+    "col": "pag",
+    "x": 690,
+    "y": 640,
+    "w": 520,
+    "h": 70,
+    "t": "POLIMERIZZAZIONE",
+    "da": "c"
+   },
+   {
+    "id": "p2",
+    "col": "men",
+    "x": 640,
+    "y": 730,
+    "w": 560,
+    "t": [
+     [
+      "i",
+      "Omopolimerizzazione"
+     ],
+     [
+      "i",
+      "Monomeri uguali"
+     ],
+     [
+      "i",
+      "Copolimerizzazione"
+     ],
+     [
+      "i",
+      "Monomeri diversi"
+     ]
+    ],
+    "da": "p"
+   },
+   {
+    "id": "o",
+    "k": "h",
+    "col": "pag",
+    "x": 1300,
+    "y": 640,
+    "w": 560,
+    "h": 70,
+    "t": "MODALITÀ DI CONCATENAZIONE",
+    "da": "c"
+   },
+   {
+    "id": "o2",
+    "col": "lil",
+    "x": 1250,
+    "y": 730,
+    "w": 610,
+    "t": [
+     [
+      "s",
+      "Poliaddizione"
+     ],
+     [
+      "i",
+      "Nessuna perdita di atomi"
+     ],
+     [
+      "i",
+      "Catene di carbonio"
+     ],
+     [
+      "s",
+      "Policondensazione"
+     ],
+     [
+      "i",
+      "Produzione di sottoprodotti"
+     ],
+     [
+      "i",
+      "Presenza di O e N nella catena"
+     ]
+    ],
+    "da": "o"
+   }
+  ],
+  "materia": "Chimica applicata e nobilitazione dei materiali per i prodotti della moda",
+  "pagina": 1
+ },
+ {
+  "id": 2,
+  "kicker": "MAPPA · POLIOLEFINE E POLIVINILICHE",
+  "domanda": "Quali sono le fibre poliolefiniche e poliviniliche?",
+  "nodi": [
+   {
+    "id": "c",
+    "k": "c",
+    "col": "pesca",
+    "x": 260,
+    "y": 160,
+    "w": 800,
+    "h": 100,
+    "t": "POLIOLEFINE E POLIVINILICHE"
+   },
+   {
+    "id": "a",
+    "k": "h",
+    "col": "pag",
+    "x": 1160,
+    "y": 150,
+    "w": 700,
+    "h": 70,
+    "t": "ALCOL POLIVINILICO (KURALON)",
+    "da": "c",
+    "lato": 1
+   },
+   {
+    "id": "a2",
+    "col": "lil",
+    "x": 1160,
+    "y": 245,
+    "w": 700,
+    "t": [
+     [
+      "i",
+      "Idrofilo"
+     ],
+     [
+      "i",
+      "Facilmente tingibile"
+     ],
+     [
+      "i",
+      "Utilizzato in mischia con cotone e lino"
+     ]
+    ],
+    "da": "a"
+   },
+   {
+    "id": "o",
+    "k": "h",
+    "col": "pag",
+    "x": 60,
+    "y": 420,
+    "w": 420,
+    "h": 56,
+    "t": "POLIOLEFINE",
+    "da": "c"
+   },
+   {
+    "id": "o2",
+    "col": "cel",
+    "x": 60,
+    "y": 500,
+    "w": 880,
+    "t": {
+     "cols": [
+      [
+       [
+        "s",
+        "Polietilene (Politene)"
+       ],
+       [
+        "i",
+        "Parzialmente cristallino"
+       ],
+       [
+        "i",
+        "Inerte"
+       ],
+       [
+        "i",
+        "Resistente agli acidi"
+       ],
+       [
+        "s",
+        "Polipropilene"
+       ],
+       [
+        "i",
+        "Atattico"
+       ],
+       [
+        "i",
+        "Sindiotattico"
+       ],
+       [
+        "i",
+        "Isotattico (Meraklon, Moplen)"
+       ]
+      ],
+      [
+       [
+        "s",
+        "Caratteristiche"
+       ],
+       [
+        "i",
+        "Leggero"
+       ],
+       [
+        "i",
+        "Idrorepellente"
+       ],
+       [
+        "i",
+        "Molto tenace"
+       ],
+       [
+        "s",
+        "Poliisobutilene (Vistanex)"
+       ],
+       [
+        "i",
+        "Proprietà elastiche"
+       ],
+       [
+        "i",
+        "Isolante elettrico"
+       ]
+      ]
+     ]
+    },
+    "da": "o"
+   },
+   {
+    "id": "v",
+    "k": "h",
+    "col": "pag",
+    "x": 970,
+    "y": 420,
+    "w": 470,
+    "h": 56,
+    "t": "FIBRE POLIVINILICHE",
+    "da": "c"
+   },
+   {
+    "id": "v2",
+    "col": "men",
+    "x": 970,
+    "y": 500,
+    "w": 470,
+    "t": [
+     [
+      "i",
+      "Basate sul radicale vinile (CH₂=CH-)"
+     ],
+     [
+      "s",
+      "PVC"
+     ],
+     [
+      "i",
+      "Movil"
+     ],
+     [
+      "i",
+      "Leavin"
+     ],
+     [
+      "s",
+      "Copolimeri"
+     ],
+     [
+      "i",
+      "Vinyon"
+     ],
+     [
+      "i",
+      "Saran"
+     ],
+     [
+      "i",
+      "Vinyon N"
+     ]
+    ],
+    "da": "v"
+   },
+   {
+    "id": "f",
+    "k": "h",
+    "col": "pag",
+    "x": 1470,
+    "y": 420,
+    "w": 390,
+    "h": 56,
+    "t": "POLIFLUOROETILENE",
+    "da": "c"
+   },
+   {
+    "id": "f2",
+    "col": "men",
+    "x": 1470,
+    "y": 500,
+    "w": 390,
+    "t": [
+     [
+      "s",
+      "(Teflon / Algoflon)"
+     ],
+     [
+      "i",
+      "Inerte chimicamente"
+     ],
+     [
+      "i",
+      "Ininfiammabile"
+     ],
+     [
+      "i",
+      "Resistente da -70°C a +280°C"
+     ]
+    ],
+    "da": "f"
+   }
+  ],
+  "materia": "Chimica applicata e nobilitazione dei materiali per i prodotti della moda",
+  "pagina": 2
+ },
+ {
+  "id": 3,
+  "kicker": "MAPPA · ACRILICHE, POLIESTERI E POLIAMMIDI",
+  "domanda": "Quali sono le fibre acriliche, i poliesteri e le poliammidi?",
+  "nodi": [
+   {
+    "id": "c",
+    "k": "c",
+    "col": "pesca",
+    "x": 500,
+    "y": 150,
+    "w": 730,
+    "h": 120,
+    "t": "ACRILICHE, POLIESTERI E POLIAMMIDI"
+   },
+   {
+    "id": "r",
+    "k": "h",
+    "col": "pag",
+    "x": 60,
+    "y": 150,
+    "w": 380,
+    "h": 58,
+    "t": "ALTRE RESINE",
+    "da": "c",
+    "lato": 1
+   },
+   {
+    "id": "r2",
+    "col": "men",
+    "x": 60,
+    "y": 230,
+    "w": 380,
+    "t": [
+     [
+      "i",
+      "Poliuretaniche"
+     ],
+     [
+      "i",
+      "Epossidiche"
+     ],
+     [
+      "i",
+      "Policarbonati"
+     ]
+    ],
+    "da": "r"
+   },
+   {
+    "id": "r_",
+    "k": "h",
+    "col": "pag",
+    "x": 1300,
+    "y": 150,
+    "w": 380,
+    "h": 58,
+    "t": "ARAMMIDI",
+    "da": "c",
+    "lato": 1
+   },
+   {
+    "id": "r_2",
+    "col": "lil",
+    "x": 1210,
+    "y": 230,
+    "w": 650,
+    "t": [
+     [
+      "i",
+      "Kevlar · Nomex"
+     ],
+     [
+      "s",
+      "Proprietà"
+     ],
+     [
+      "i",
+      "Resistenza meccanica elevatissima"
+     ],
+     [
+      "i",
+      "Ininfiammabilità"
+     ]
+    ],
+    "da": "r_"
+   },
+   {
+    "id": "a",
+    "k": "h",
+    "col": "pag",
+    "x": 60,
+    "y": 440,
+    "w": 560,
+    "h": 56,
+    "t": "FIBRE ACRILICHE",
+    "da": "c"
+   },
+   {
+    "id": "a2",
+    "col": "cel",
+    "x": 60,
+    "y": 516,
+    "w": 660,
+    "t": [
+     [
+      "s",
+      "Monomero base"
+     ],
+     [
+      "i",
+      "Acrilonitrile"
+     ],
+     [
+      "s",
+      "Classificazione"
+     ],
+     [
+      "i",
+      "Acriliche (>85% acrilonitrile)"
+     ],
+     [
+      "i",
+      "Modacriliche (35-85% acrilonitrile)"
+     ],
+     [
+      "s",
+      "Proprietà"
+     ],
+     [
+      "i",
+      "Simili alla lana"
+     ],
+     [
+      "i",
+      "Resistenti agli agenti atmosferici"
+     ],
+     [
+      "i",
+      "Solubili in dimetilformammide calda"
+     ]
+    ],
+    "da": "a"
+   },
+   {
+    "id": "e",
+    "k": "h",
+    "col": "pag",
+    "x": 750,
+    "y": 440,
+    "w": 500,
+    "h": 56,
+    "t": "POLIESTERI (PET)",
+    "da": "c"
+   },
+   {
+    "id": "e2",
+    "col": "men",
+    "x": 750,
+    "y": 516,
+    "w": 500,
+    "t": [
+     [
+      "s",
+      "Produzione"
+     ],
+     [
+      "i",
+      "Acido tereftalico"
+     ],
+     [
+      "i",
+      "Glicole etilenico"
+     ],
+     [
+      "s",
+      "Marchi"
+     ],
+     [
+      "i",
+      "Terital · Dacron · Terylene"
+     ],
+     [
+      "s",
+      "Caratteristiche"
+     ],
+     [
+      "i",
+      "Alta tenacità"
+     ],
+     [
+      "i",
+      "Bassa igroscopicità"
+     ],
+     [
+      "i",
+      "Pilling"
+     ],
+     [
+      "i",
+      "Testurizzazione frequente"
+     ]
+    ],
+    "da": "e"
+   },
+   {
+    "id": "n",
+    "k": "h",
+    "col": "pag",
+    "x": 1280,
+    "y": 440,
+    "w": 580,
+    "h": 56,
+    "t": "POLIAMMIDI (NYLON)",
+    "da": "c"
+   },
+   {
+    "id": "n2",
+    "col": "lil",
+    "x": 1280,
+    "y": 516,
+    "w": 580,
+    "t": [
+     [
+      "s",
+      "Nylon 6,6"
+     ],
+     [
+      "i",
+      "Acido adipico + esametilendiammina"
+     ],
+     [
+      "s",
+      "Nylon 6"
+     ],
+     [
+      "i",
+      "Da caprolattame"
+     ],
+     [
+      "s",
+      "Caratteristiche"
+     ],
+     [
+      "i",
+      "Elevata resistenza"
+     ],
+     [
+      "i",
+      "Ottima abrasione"
+     ]
+    ],
+    "da": "n"
+   }
+  ],
+  "materia": "Chimica applicata e nobilitazione dei materiali per i prodotti della moda",
+  "pagina": 3
+ },
+ {
+  "id": 4,
+  "kicker": "MAPPA · ANALISI E RICONOSCIMENTO",
+  "domanda": "Come si analizzano e si riconoscono le fibre sintetiche?",
+  "nodi": [
+   {
+    "id": "c",
+    "k": "c",
+    "col": "pesca",
+    "x": 260,
+    "y": 150,
+    "w": 1400,
+    "h": 80,
+    "t": "ANALISI E RICONOSCIMENTO DELLE FIBRE SINTETICHE"
+   },
+   {
+    "id": "m",
+    "k": "h",
+    "col": "pag",
+    "x": 60,
+    "y": 300,
+    "w": 560,
+    "h": 56,
+    "t": "ANALISI MICROSCOPICA",
+    "da": "c"
+   },
+   {
+    "id": "m2",
+    "col": "cel",
+    "x": 60,
+    "y": 376,
+    "w": 560,
+    "t": [
+     [
+      "s",
+      "Acriliche"
+     ],
+     [
+      "i",
+      "Fibre spesso ritorte"
+     ],
+     [
+      "i",
+      "Puntinature evidenti"
+     ],
+     [
+      "s",
+      "Poliesteri"
+     ],
+     [
+      "i",
+      "Filamenti molto fini"
+     ],
+     [
+      "i",
+      "Gialli con ZnCl₂"
+     ],
+     [
+      "s",
+      "Poliammidi"
+     ],
+     [
+      "i",
+      "Regolari e sottili"
+     ],
+     [
+      "i",
+      "Colore giallo-oro con ZnCl₂"
+     ]
+    ],
+    "da": "m"
+   },
+   {
+    "id": "q",
+    "k": "h",
+    "col": "pag",
+    "x": 650,
+    "y": 300,
+    "w": 520,
+    "h": 56,
+    "t": "ANALISI QUALITATIVE",
+    "da": "c"
+   },
+   {
+    "id": "q2",
+    "col": "men",
+    "x": 650,
+    "y": 376,
+    "w": 530,
+    "t": [
+     [
+      "s",
+      "Saggio alla fiamma"
+     ],
+     [
+      "i",
+      "Fiamma verde-azzurra → presenza di cloro"
+     ],
+     [
+      "s",
+      "Saggio acrilonitrile"
+     ],
+     [
+      "i",
+      "Precipitato rosso-arancio"
+     ],
+     [
+      "s",
+      "Punto di fusione"
+     ],
+     [
+      "i",
+      "Nylon 6 → 215°C"
+     ],
+     [
+      "i",
+      "Nylon 6,6 → 250°C"
+     ]
+    ],
+    "da": "q"
+   },
+   {
+    "id": "z",
+    "k": "h",
+    "col": "pag",
+    "x": 1210,
+    "y": 300,
+    "w": 650,
+    "h": 56,
+    "t": "ANALISI QUANTITATIVE",
+    "da": "c"
+   },
+   {
+    "id": "z2",
+    "col": "lil",
+    "x": 1210,
+    "y": 376,
+    "w": 650,
+    "t": [
+     [
+      "s",
+      "(solubilità selettiva)"
+     ],
+     [
+      "s",
+      "Dimetilformammide calda"
+     ],
+     [
+      "i",
+      "Scioglie acriliche e modacriliche"
+     ],
+     [
+      "s",
+      "Acido acetico glaciale"
+     ],
+     [
+      "i",
+      "Scioglie poliammidi, acetato e poliuretaniche"
+     ],
+     [
+      "s",
+      "Acido solforico 75%"
+     ],
+     [
+      "i",
+      "Scioglie fibre cellulosiche e poliammidiche"
+     ],
+     [
+      "s",
+      "Solfuro di carbonio + acetone"
+     ],
+     [
+      "i",
+      "Scioglie le poliviniliche"
+     ]
+    ],
+    "da": "z"
+   }
+  ],
+  "materia": "Chimica applicata e nobilitazione dei materiali per i prodotti della moda",
+  "pagina": 4
+ }
+]

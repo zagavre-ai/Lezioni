@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.n{position:absolute;box-sizing:border-box;padding:8px 18px;border-radius:16px;font:400 34px/1.2 Fig;color:#0B1530;opacity:0;border:4px solid}
+.n b{font-family:FigB;font-weight:700}.n.hl{box-shadow:0 0 0 8px #FFE600}
+.n.c{font:400 50px/1.1 Bri;text-align:center;display:flex;align-items:center;justify-content:center}
+.n.h{font:400 38px/1.1 Bri;text-align:center;display:flex;align-items:center;justify-content:center;letter-spacing:.01em}
+.n div.s{font-family:FigB;font-weight:700;margin-top:4px}.n div.s:first-child{margin-top:0}
+.n div.i{padding-left:34px;text-indent:-24px}.n div.i::before{content:"•";display:inline-block;width:24px;text-indent:0}
+.n div.p{display:inline-block}
+.pesca{background:#FFDCC6;border-color:#C2410C}.cel{background:#DCEEFB;border-color:#1D4ED8}.pag{background:#FFF3BF;border-color:#A16207}.men{background:#DDF3E4;border-color:#15803D}.lil{background:#EADCF8;border-color:#7E22CE}
+#dom{position:absolute;left:60px;top:92px;font:400 38px Bri;color:#2060AF}
+svg{position:absolute;left:0;top:0}
+</style></head><body><div class="k" id="kk"></div><div class="rule"></div>
+<div class="leg" id="leg"><span><i style="background:#FFDCC6;border-color:#C2410C"></i>concetto centrale</span><span><i style="background:#DCEEFB;border-color:#1D4ED8"></i>date e sequenze</span><span><i style="background:#FFF3BF;border-color:#A16207"></i>parole chiave</span><span><i style="background:#DDF3E4;border-color:#15803D"></i>esempi e opere</span><span><i style="background:#EADCF8;border-color:#7E22CE"></i>conseguenze</span></div>
+<div id="dom"></div><svg width="1920" height="1080"><g id="sv" stroke="#0B1530" stroke-width="5" fill="none" stroke-linejoin="round"></g></svg><div id="nodi"></div><div class="foot" id="ft"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+let M=null,P={};
+function body(it){if(typeof it==='string')return it;if(it.cols)return '<div style="display:flex;gap:26px">'+it.cols.map(c=>'<div style="flex:1">'+body(c)+'</div>').join('')+'</div>';return it.map(r=>r[0]=='s'?'<div class="s">'+r[1]+'</div>':'<div class="i">'+r[1]+'</div>').join('')}
+function setMap(m){M=m;document.getElementById('kk').textContent=m.kicker;document.getElementById('ft').textContent=m.materia+' · Pagina '+m.pagina;document.getElementById('dom').textContent=m.domanda;
+ const nd=document.getElementById('nodi');nd.innerHTML='';m.nodi.forEach(n=>{const e=document.createElement('div');e.className='n '+n.col+' '+(n.k||'');e.id='N'+n.id;e.style.left=n.x+'px';e.style.top=n.y+'px';e.style.width=n.w+'px';if(n.h)e.style.height=n.h+'px';e.innerHTML=body(n.t);nd.appendChild(e)});
+ const sv=document.getElementById('sv');sv.innerHTML='';
+ m.nodi.forEach(n=>{if(!n.da)return;const a=document.getElementById('N'+n.da).getBoundingClientRect(),b=document.getElementById('N'+n.id).getBoundingClientRect();let d;
+  const ax=(a.left+a.right)/2,bx=(b.left+b.right)/2;
+  if(n.lato){ if(b.left>a.right){d=`M${a.right} ${(a.top+a.bottom)/2}H${(a.right+b.left)/2}V${(b.top+b.bottom)/2}H${b.left}`}else{d=`M${a.left} ${(a.top+a.bottom)/2}H${(a.left+b.right)/2}V${(b.top+b.bottom)/2}H${b.right}`}}
+  else if(b.top>=a.bottom-2){const ym=b.top-Math.min(30,(b.top-a.bottom)/2);d=`M${ax} ${a.bottom}V${ym}H${bx}V${b.top}`}
+  else{const ym=b.bottom+Math.min(30,(a.top-b.bottom)/2);d=`M${ax} ${a.top}V${ym}H${bx}V${b.bottom}`}
+  const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',d);p.setAttribute('pathLength','1');p.id='L'+n.id;p.style.strokeDasharray='1';p.style.strokeDashoffset='1';sv.appendChild(p)});
+ // frecce: punta sul figlio
+ return m.nodi.map(n=>{const r=document.getElementById('N'+n.id).getBoundingClientRect();return [n.id,r.left,r.top,r.right,r.bottom]})}
+function render(t,steps){ // steps: [[t0,dur]] nell'ordine dei nodi
+ M.nodi.forEach((n,i)=>{const s=steps[i];const e=document.getElementById('N'+n.id);const L=document.getElementById('L'+n.id);
+  const p=s?ease((t-s[0]+0.15)/0.5):1;e.style.opacity=p;e.style.transform=`translateY(${14*(1-p)}px)`;
+  e.classList.toggle('hl',!!s&&t>=s[0]-0.1&&t<s[0]+s[1]+0.2);
+  if(L)L.style.strokeDashoffset=1-(s?ease((t-s[0]+0.45)/0.5):1)})}
+</script></body></html>
