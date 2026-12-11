@@ -2,7 +2,12 @@
  "tag": "storia-arte-V-lez14",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "11/12 18:16",
+   "testo": "Storia arte lez14: voci Kore ricevute e controllate (trascritte): tutte ok tranne APPR_5, che finisce troncato (ampiezza 0,32 negli ultimi 50 ms). Ho aggiunto APPR_5_R2 (stesso testo) a testi_voci.json sul ramo voci-storia-arte-V-lez14: voci pronte da generare. Intanto monto con APPR_5 e dissolvenza; sostituisco quando arriva."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "ripresa 11/12, rifacimento con modello approvato; voci Kore gia' sul ramo voci-"
   }
  ],
- "aggiornato": "2026-12-11 18:08:06"
+ "aggiornato": "2026-12-11 18:16:33"
 }
