@@ -2,7 +2,12 @@
  "tag": "moda-chimica-III-IV-lez01",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "11/12 21:56",
+   "testo": "voci e immagini da generare: ramo voci-moda-chimica-III-IV-lez01, nuovi blocchi INTRO2 (benvenuto senza nome della prof: la vecchia INTRO1 la nominava), MAP1-MAP4 (letture delle 4 mappe della prof, parole sue), COMPITI; immagini.json con 4 acquerelli. Riuso AN1-7, S1-5, R1-5, GL1, RF1, MF, FIN1 gia' presenti. Intanto monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "ripresa 11/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-11 21:52:11"
+ "aggiornato": "2026-12-11 21:56:16"
 }
