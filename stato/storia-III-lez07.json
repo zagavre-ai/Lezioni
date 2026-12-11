@@ -1,6 +1,10 @@
 {
  "tag": "storia-III-lez07",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -10,6 +14,10 @@
   {
    "quando": "09/12 16:43",
    "testo": "Dopo 1 ora: pronti slide, copertina, schede, pezzi del docente (ricodifica in corso, 25 min). Mancano: voci Kore (le aspetto), pezzi animati, montaggio e codifica di 2 Parti (~2 h tra montaggio, trascrizione sottotitoli, controlli). Rischio: NON chiudo entro le 2h30 (18:02). Posso consegnare la Parte 1 per prima appena arrivano le voci; la Parte 2 (argomenti 3-4, glossario, verifica, compiti) potrebbe passare a un'altra chat se vuoi: dimmelo. Non riduco la qualita'."
+  },
+  {
+   "quando": "10/12 10:50",
+   "testo": "CONSEGNA PRONTA MA NON POSSO PUSHARE: il repository ha superato la quota (GitHub: 'Repository is above its size quota', pre-receive hook declined) su ogni push, anche senza i video. La consegna (2 Parti 354+276 MB, vtt, dispense, rapporto, json) e' in locale nel contenitore, ramo revisione-storia-III-lez07 gia' committato. Servono: liberare spazio nel repository (rami/release vecchi) oppure indicarmi un altro posto dove caricare i video. Controllo rapido: Parte 2 ESITO OK; Parte 1 solo 'schermata identica oltre 3 min' (3 casi, non bloccante §12)."
   }
  ],
  "domande_sara": [],
@@ -29,7 +37,11 @@
   {
    "quando": "10/12 09:57",
    "testo": "Voci ricevute e montate. Parte 1 (54 min) e Parte 2 (31 min) in codifica finale; poi controllo rapido, sottotitoli, dispense e consegna."
+  },
+  {
+   "quando": "11/12 08:05",
+   "testo": "Parte 1 consegnata su revisione-storia-III-lez07 (54 min, 354 MB). Controllo rapido: solo schermata identica oltre 3 min (non bloccante)."
   }
  ],
- "aggiornato": "2026-12-10 09:57:16"
+ "aggiornato": "2026-12-11 08:05:00"
 }
