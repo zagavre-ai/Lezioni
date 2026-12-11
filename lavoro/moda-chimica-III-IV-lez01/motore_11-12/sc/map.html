@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Fig;src:url(file:///root/.fonts/Figtree-Regular.ttf)}
+@font-face{font-family:FigS;src:url(file:///root/.fonts/Figtree-SemiBold.ttf)}
+@font-face{font-family:FigB;src:url(file:///root/.fonts/Figtree-Bold.ttf)}
+@font-face{font-family:Bri;src:url(file:///root/.fonts/BricolageGrotesque-ExtraBold.ttf)}
+*{box-sizing:border-box}html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#fff;color:#0B1530}
+#svg{position:absolute;left:0;top:0}
+.n{position:absolute;border:4px solid;border-radius:14px;padding:10px 16px;font:400 34px/42px Fig;opacity:0;box-shadow:0 5px 14px rgba(30,41,59,.12)}
+.n.h{font:800 34px/40px Bri;text-align:center;padding:8px 14px}
+.n.r{font:800 44px/50px Bri;text-align:center;padding:14px 20px}
+.n.on{background:#FFE600!important;border-color:#0B1530!important}
+.n b{font-family:FigB;font-weight:700}
+.cl{display:flex;gap:28px}.cl>div{flex:1}
+.row{opacity:0;transition:none}.row{position:relative}.row.bu{padding-left:26px}.row.i{margin-left:26px}.row.bu:before{content:"•";position:absolute;left:4px}
+#leg{position:absolute;right:50px;top:22px;display:flex;gap:18px;font:600 22px FigS}
+#leg span{display:flex;align-items:center;gap:8px}#leg i{display:inline-block;width:30px;height:20px;border-radius:5px;border:3px solid}
+#k{position:absolute;left:60px;top:26px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF}
+</style></head><body><div id="k"></div><div id="leg"></div><svg id="svg" width="1920" height="1080"></svg><div id="nodes"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+const COL={pesca:['#FBD3B0','#E8873A'],celeste:['#CDE8F7','#3E96C9'],paglierino:['#FFF3B0','#D4A800'],menta:['#CFEFD9','#2E9A5E'],lilla:['#E6D4F5','#8A58C4']};
+const LEG=[['pesca','concetto centrale'],['celeste','date e sequenze'],['paglierino','parole chiave'],['menta','esempi e opere'],['lilla','conseguenze']];
+document.getElementById('k').textContent=P.k||'MAPPA';
+LEG.forEach(([c,t])=>{const s=document.createElement('span');s.innerHTML=`<i style="background:${COL[c][0]};border-color:${COL[c][1]}"></i>${t}`;document.getElementById('leg').appendChild(s)});
+const N={};const T=P.T; // T[s]=[inizio,fine] di ogni frase
+P.nodes.forEach(n=>{const d=document.createElement('div');d.className='n'+(n.t=='h'?' h':n.t=='r'?' r':'');d.style.left=n.x+'px';d.style.width=n.w+'px';
+ d.style.background=COL[n.k][0];d.style.borderColor=COL[n.k][1];
+ const rows=[];const mk=(r)=>{const e=document.createElement('div');e.className='row'+(r.i?' i':'')+(r.bu?' bu':'');e.innerHTML=r.x;e.dataset.s=r.s;rows.push(e);return e};
+ if(n.cols){const cl=document.createElement('div');cl.className='cl';for(let c=0;c<n.cols;c++){const cd=document.createElement('div');n.lines.filter(r=>(r.c||0)==c).forEach(r=>cd.appendChild(mk(r)));cl.appendChild(cd)}d.appendChild(cl)}
+ else n.lines.forEach(r=>d.appendChild(mk(r)));
+ document.getElementById('nodes').appendChild(d);n.el=d;n.rows=rows;N[n.id]=n;
+ n.ss=[...new Set(n.lines.map(r=>r.s))];n.s0=Math.min(...n.ss)});
+P.nodes.forEach(n=>{if(n.below){const p=N[n.below];n.y=p.el.offsetTop+p.el.offsetHeight+(n.gap??50)}n.el.style.top=n.y+'px'});
+const sv=document.getElementById('svg');
+function edge(a,b){const A=N[a].el,B=N[b].el;const x1=A.offsetLeft+A.offsetWidth/2,y1=A.offsetTop+A.offsetHeight,x2=B.offsetLeft+B.offsetWidth/2,y2=B.offsetTop;
+ let d;if(y2>=y1){const m=(y1+y2)/2;d=`M${x1} ${y1}V${m}H${x2}V${y2}`}else{const y1b=A.offsetTop,y2b=B.offsetTop+B.offsetHeight,m=(y1b+y2b)/2;d=`M${x1} ${y1b}V${m}H${x2}V${y2b}`}
+ const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',d);p.setAttribute('fill','none');p.setAttribute('stroke','#0B1530');p.setAttribute('stroke-width','4');sv.appendChild(p);
+ const L=p.getTotalLength();p.style.strokeDasharray=L;return [p,L]}
+const E=P.edges.map(([a,b])=>({a,b,pl:edge(a,b)}));
+function render(t){
+ const s=T.findIndex(x=>t>=x[0]&&t<x[1]);const cur=s;
+ P.nodes.forEach(n=>{const t0=T[n.s0][0];const r=ease((t-t0)/0.4);n.el.style.opacity=r;n.el.style.transform=`translateY(${12*(1-r)}px)`;
+  n.rows.forEach(e=>{const ts=T[+e.dataset.s][0];e.style.opacity=ease((t-ts)/0.3)});
+  n.el.classList.toggle('on',cur>=0&&n.ss.includes(cur)&&!(n.t=='h'&&false))});
+ E.forEach(e=>{const t0=Math.max(T[N[e.a].s0][0],T[N[e.b].s0][0])-0.1;const r=ease((t-t0)/0.4);e.pl[0].style.strokeDashoffset=e.pl[1]*(1-r)});
+}
+</script></body></html>
