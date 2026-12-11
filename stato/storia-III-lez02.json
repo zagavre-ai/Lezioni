@@ -160,6 +160,171 @@
      6.467
     ]
    ]
+  },
+  "2": {
+   "stato": "REVISIONATA",
+   "voci": "kore",
+   "quiz_ok": "si",
+   "fermi_ok": "si",
+   "sub_ok": "si",
+   "scheda": {
+    "materia": "Storia III",
+    "titolo": "LA CRISI DELLA CHIESA. I REGNI NORMANNI · Parte 2",
+    "durata_s": 3304.0,
+    "argomenti": [
+     {
+      "n": 3,
+      "titolo": "Lo scontro tra papato e impero e lo scisma",
+      "inizio_s": 120.949,
+      "quiz_s": 1728.941
+     },
+     {
+      "n": 4,
+      "titolo": "L'espansione normanna in Europa",
+      "inizio_s": 1805.774,
+      "quiz_s": 2749.704
+     }
+    ],
+    "quiz": {
+     "Q3": {
+      "title": "Quiz 3 · Lo scontro tra papato e impero e lo scisma",
+      "items": [
+       {
+        "p": "Che cosa stabilisce Niccolò II nel 1059?",
+        "a": "Che il papa sia eletto solo dai cardinali",
+        "w": [
+         "Che il papa sia scelto dall'imperatore",
+         "Che i preti possano sposarsi",
+         "Che il papa viva a Costantinopoli"
+        ],
+        "e": "Così finisce l'intromissione dell'imperatore."
+       },
+       {
+        "p": "Quando avviene lo Scisma d'Oriente?",
+        "a": "Nel 1054",
+        "w": [
+         "Nel 962",
+         "Nel 1075",
+         "Nel 1122"
+        ],
+        "e": "È la rottura definitiva tra Roma e Costantinopoli."
+       },
+       {
+        "p": "Che cosa afferma il Dictatus papae?",
+        "a": "Il primato del papa su tutta la cristianità",
+        "w": [
+         "L'autorità dell'imperatore sul papa",
+         "L'uguaglianza tra i vescovi",
+         "La fine dei monasteri"
+        ],
+        "e": "Il papa è al vertice della cristianità."
+       },
+       {
+        "p": "Che cosa accade a Canossa nel 1077?",
+        "a": "Enrico IV chiede perdono al papa",
+        "w": [
+         "Il papa chiede perdono all'imperatore",
+         "Si firma il Concordato",
+         "Nasce la pataria"
+        ],
+        "e": "L'imperatore attende tre giorni nella neve."
+       },
+       {
+        "p": "Che cosa separa il Concordato di Worms?",
+        "a": "L'investitura religiosa da quella temporale",
+        "w": [
+         "Roma da Costantinopoli",
+         "La Francia dall'Inghilterra",
+         "Il clero secolare dal regolare"
+        ],
+        "e": "La prima spetta al clero, la seconda al sovrano."
+       }
+      ]
+     },
+     "Q4": {
+      "title": "Quiz 4 · L'espansione normanna in Europa",
+      "items": [
+       {
+        "p": "Da dove provengono i Normanni?",
+        "a": "Dalla Scandinavia",
+        "w": [
+         "Dall'Africa del Nord",
+         "Dall'Asia",
+         "Dalla Spagna"
+        ],
+        "e": "Si stanziano nel Nord della Francia."
+       },
+       {
+        "p": "Chi sconfigge gli anglosassoni a Hastings?",
+        "a": "Guglielmo il Conquistatore",
+        "w": [
+         "Ruggero II",
+         "Roberto il Guiscardo",
+         "Enrico IV"
+        ],
+        "e": "La battaglia avviene nel 1066."
+       },
+       {
+        "p": "Quale famiglia normanna è citata nel Sud Italia?",
+        "a": "Gli Altavilla",
+        "w": [
+         "I Capetingi",
+         "Gli Ottoni",
+         "I Salii"
+        ],
+        "e": "Sono cavalieri mercenari."
+       },
+       {
+        "p": "Chi nomina Roberto il Guiscardo suo vassallo, nel 1059?",
+        "a": "Papa Niccolò II",
+        "w": [
+         "L'imperatore Enrico IV",
+         "Guglielmo il Conquistatore",
+         "Gregorio VII"
+        ],
+        "e": "Il papa cerca protezione militare contro l'Impero."
+       },
+       {
+        "p": "Chi fonda il Regno di Sicilia nel 1130?",
+        "a": "Ruggero II",
+        "w": [
+         "Roberto il Guiscardo",
+         "Guglielmo",
+         "Ottone I"
+        ],
+        "e": "Strappa l'isola ai musulmani."
+       }
+      ]
+     }
+    }
+   },
+   "timeline": [
+    [
+     "T3",
+     120.949,
+     3.7
+    ],
+    [
+     "T4",
+     1805.774,
+     3.7
+    ],
+    [
+     "GL",
+     2826.537,
+     38.833
+    ],
+    [
+     "GL",
+     2867.403,
+     36.133
+    ],
+    [
+     "FI",
+     3195.568,
+     7.933
+    ]
+   ]
   }
  },
  "manca": "",
@@ -206,7 +371,11 @@
   {
    "quando": "11/12 11:06",
    "testo": "consegnata sul ramo revisione-storia-III-lez02 (Parte 1)"
+  },
+  {
+   "quando": "11/12 11:06",
+   "testo": "consegnata sul ramo revisione-storia-III-lez02 (Parte 2)"
   }
  ],
- "aggiornato": "2026-12-11 11:06:16"
+ "aggiornato": "2026-12-11 11:06:19"
 }
