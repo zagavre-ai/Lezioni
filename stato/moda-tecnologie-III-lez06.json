@@ -2,7 +2,12 @@
  "tag": "moda-tecnologie-III-lez06",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "11/12 21:58",
+   "testo": "voci e immagini da generare: 8 acquerelli in immagini.json sul ramo voci-. Voci: riuso quelle gia' fatte (AN, SC, R, BEN, GL, RF, RP, INTRO_P2), nessuna nuova per ora. Il PDF della prof NON ha mappe: per CLAUDE.md 6 non le invento, ogni argomento chiude con pillola (voci R/SC). Divisione in 2 Parti (arg 1-4 e 5-7), video originale 57 min a 480p."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "ripresa 11/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-11 21:56:59"
+ "aggiornato": "2026-12-11 21:58:11"
 }
