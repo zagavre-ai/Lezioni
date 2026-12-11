@@ -1,119 +1,14 @@
 {
  "tag": "storia-arte-V-lez12",
  "parti": {},
- "manca": "voci Kore non arrivate; scadenza 12:00 UTC a rischio",
- "serve_master": [
-  {
-   "quando": "22/11 23:09",
-   "testo": "Lez12: testi_voci.json (22 voci) pushato su voci-storia-arte-V-lez12, include COMPITI. Domande non bloccanti: (1) sigla di Storia dell'arte: uso kit/sigle/Sigla_Storia_15s.mp4, ok? (2) Il prof ha UNA sola mappa (Dadaismo): la metto dopo l'argomento 2 e la mappa finale della lezione sarebbe la stessa: la rifaccio solo come schermata fissa 4 s nel ripasso finale, ok? (3) Titolo-domanda della mappa scritto da me con le parole del prof: «Che cos'è il Dadaismo?». Nota: l'audio del prof non ha pause oltre 2,5 s; 49,5 min, quindi con le aggiunte punto a una sola Parte sotto 65 min."
-  },
-  {
-   "quando": "23/11 08:03",
-   "testo": "lez12: le voci Kore non sono ancora sul ramo voci-storia-arte-V-lez12 (testi_voci.json, 22 voci incluso COMPITI). Dopo l'arrivo mi servono circa 2 ore per controllo, rimontaggio, controlli e consegna: se arrivano dopo le 9:30 UTC (11:30 italiane) rischio di non chiudere entro le 13:00."
-  },
-  {
-   "quando": "23/11 09:30",
-   "testo": "lez12: sono le 11:30 italiane e le 22 voci Kore di scambio/storia-arte-V-lez12/testi_voci.json non sono ancora su voci-storia-arte-V-lez12 (nessun vox/). Il video è pronto con voci provvisorie (60 min, controllo_rapido OK): non lo consegno così. Servono circa 2 ore dall'arrivo delle voci: la consegna alle 13:00 è a rischio. Se la quota non basta per tutte, le priorità sono: COMPITI, V0_BENVENUTO, AN1A..AN4B, PILL1..4, M0..M6, GLOSS, RF. Dimmi come procedere o se la scadenza si sposta."
-  },
-  {
-   "quando": "23/11 11:16",
-   "testo": "lez12: letto il tuo messaggio. Ho aggiunto a testi_voci.json la voce MF (mappa del Dadaismo intera nel ripasso finale, 4 s ferma con la voce): 23 voci in tutto. Le voci Kore non sono ancora sul ramo (nessun vox/). Intanto consegno foglio e json della versione con voci provvisorie (ESITO OK)."
-  }
- ],
+ "manca": "",
+ "serve_master": [],
  "domande_sara": [],
  "note": [
   {
-   "quando": "22/11 22:47",
-   "testo": "storia arte 22/11: presa da claude/elegant-shannon-iof7o7"
-  },
-  {
-   "quando": "22/11 23:30",
-   "testo": "22/11 23:40: materiali pronti, trascrizione fatta, 4 argomenti, dispensa e PDF mappe generati, montaggio in corso"
-  },
-  {
-   "quando": "23/11 00:40",
-   "testo": "23/11 00:55: prima codifica di prova 60,2 min / 324 MB; controllo rapido ha trovato 4 difetti, tutti già corretti nel montaggio in corso"
-  },
-  {
-   "quando": "23/11 01:43",
-   "testo": "23/11 02:50: montaggio completo con voci provvisorie 60,2 min; controllo_rapido ESITO OK; sincronia 0,02 s; quiz a 0,0 s; timbro -15,6/-17,3 dB. Dispense e PDF mappe pronti."
-  },
-  {
-   "quando": "23/11 02:15",
-   "testo": "23/11 02:15 UTC: montaggio completo con voci provvisorie, sigla Storia dell'arte applicata; nessuna voce ancora sul ramo"
-  },
-  {
-   "quando": "23/11 02:47",
-   "testo": "23/11 02:47 UTC: montaggio con voci provvisorie pronto; nessuna voce ancora"
-  },
-  {
-   "quando": "23/11 03:18",
-   "testo": "23/11 03:19 UTC: montaggio con voci provvisorie pronto; nessuna voce ancora"
-  },
-  {
-   "quando": "23/11 03:50",
-   "testo": "23/11 03:51 UTC: montaggio con voci provvisorie pronto; nessuna voce ancora"
-  },
-  {
-   "quando": "23/11 04:22",
-   "testo": "23/11 04:22 UTC: montaggio con voci provvisorie pronto; nessuna voce ancora"
-  },
-  {
-   "quando": "23/11 04:53",
-   "testo": "23/11 04:54 UTC: montaggio con voci provvisorie pronto; nessuna voce ancora"
-  },
-  {
-   "quando": "23/11 05:24",
-   "testo": "23/11 05:25 UTC: montaggio con voci provvisorie pronto; nessuna voce ancora"
-  },
-  {
-   "quando": "23/11 05:56",
-   "testo": "23/11 05:57 UTC: montaggio con voci provvisorie pronto; nessuna voce ancora"
-  },
-  {
-   "quando": "23/11 06:27",
-   "testo": "23/11 06:28 UTC: montaggio con voci provvisorie pronto; nessuna voce ancora"
-  },
-  {
-   "quando": "23/11 06:58",
-   "testo": "23/11 06:59 UTC: montaggio con voci provvisorie pronto; nessuna voce ancora"
-  },
-  {
-   "quando": "23/11 07:30",
-   "testo": "23/11 07:30 UTC: montaggio con voci provvisorie pronto; nessuna voce ancora"
-  },
-  {
-   "quando": "23/11 08:03",
-   "testo": "23/11 08:03 UTC: montaggio con voci provvisorie pronto; voci non ancora sul ramo. Scadenza 12:00 UTC: servono le voci entro circa le 9:30 UTC"
-  },
-  {
-   "quando": "23/11 08:24",
-   "testo": "23/11 08:25 UTC: montaggio con voci provvisorie pronto; voci non ancora sul ramo"
-  },
-  {
-   "quando": "23/11 08:46",
-   "testo": "23/11 08:46 UTC: montaggio con voci provvisorie pronto; voci non ancora sul ramo"
-  },
-  {
-   "quando": "23/11 09:08",
-   "testo": "23/11 09:08 UTC: montaggio con voci provvisorie pronto; voci non ancora sul ramo"
-  },
-  {
-   "quando": "23/11 09:30",
-   "testo": "23/11 09:30 UTC: montaggio completo con voci provvisorie, pronto a rimontare in circa 2 ore dall'arrivo delle voci"
-  },
-  {
-   "quando": "23/11 09:46",
-   "testo": "23/11 09:47 UTC: montaggio con voci provvisorie pronto; voci non ancora sul ramo"
-  },
-  {
-   "quando": "23/11 10:02",
-   "testo": "23/11 10:03 UTC: montaggio con voci provvisorie pronto; voci non ancora sul ramo"
-  },
-  {
-   "quando": "23/11 10:19",
-   "testo": "23/11 10:19 UTC: montaggio con voci provvisorie pronto; voci non ancora sul ramo"
+   "quando": "11/12 17:56",
+   "testo": "ripresa, rifacimento con modello approvato"
   }
  ],
- "aggiornato": "2026-11-23 11:16:11"
+ "aggiornato": "2026-12-11 17:56:36"
 }
