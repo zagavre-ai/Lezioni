@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.leg{position:absolute;right:60px;top:26px;display:flex;gap:16px;font:600 19px FigS;color:#0B1530}
+.leg span{display:flex;align-items:center;gap:7px}.leg i{display:inline-block;width:24px;height:17px;border-radius:4px;border:3px solid}
+.n{position:absolute;box-sizing:border-box;border-radius:16px;border:4px solid;padding:10px 18px;color:#0B1530;opacity:0;display:flex;flex-direction:column;justify-content:center;font:400 34px/1.28 Fig}
+.n.head{font:800 40px/1.15 Bri;text-align:center;align-items:center}
+.n.cen{font:800 50px/1.15 Bri;text-align:center;align-items:center}
+.n div{margin:2px 0}.n div.sub{margin-left:26px}.n div.lab{font-weight:700;font-family:FigB}
+.n div.li::before{content:'•';margin-right:10px}.n div.sub::before{content:'–';margin-right:10px}
+.n.on{background:#FFE600!important;border-color:#0B1530!important;box-shadow:0 0 0 6px rgba(255,230,0,.55)}
+.p{background:#FFD9C2;border-color:#E07B39}.c{background:#D3E8FB;border-color:#2E86DE}.y{background:#FFF3B0;border-color:#C9A800}.m{background:#D5F5E3;border-color:#27AE60}.l{background:#E6D9F7;border-color:#8E5BC9}
+svg{position:absolute;left:0;top:0}
+</style></head><body><div class="k" id="k"></div>
+<div class="leg"><span><i style="background:#FFD9C2;border-color:#E07B39"></i>concetto centrale</span><span><i style="background:#D3E8FB;border-color:#2E86DE"></i>date e sequenze</span><span><i style="background:#FFF3B0;border-color:#C9A800"></i>parole chiave</span><span><i style="background:#D5F5E3;border-color:#27AE60"></i>esempi e opere</span><span><i style="background:#E6D9F7;border-color:#8E5BC9"></i>conseguenze</span></div>
+<div class="rule"></div><svg width="1920" height="1080" id="sv"><defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="22" refX="20" refY="11" orient="auto"><path d="M0,1 L22,11 L0,21 z" fill="#0B1530"/></marker></defs></svg>
+<div class="foot" id="foot"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+let D,S=[],NB={};
+function init(d){D=d;S=d.steps;k.textContent=d.kicker;foot.textContent=d.foot;
+ d.nodes.forEach(n=>{const e=document.createElement('div');e.className='n '+n.col+(n.role?' '+n.role:'');e.id='n_'+n.id;
+  e.style.cssText=`left:${n.x}px;top:${n.y}px;width:${n.w}px;height:${n.h}px`;
+  e.innerHTML=n.lines.map(l=>{let c='';if(typeof l!=='string'){c=l[0];l=l[1]}return `<div class="${c}">${l}</div>`}).join('');document.body.appendChild(e);NB[n.id]=n});
+ d.edges.forEach((e,i)=>{const a=NB[e[0]],b=NB[e[1]];let x1,y1,x2,y2;
+  if(b.y>a.y+a.h*0.5){x1=a.x+a.w/2;y1=a.y+a.h;x2=b.x+b.w/2;y2=b.y}else{x1=a.x+a.w/2;y1=a.y;x2=b.x+b.w/2;y2=b.y+b.h}
+  const l=document.createElementNS('http://www.w3.org/2000/svg','line');l.setAttribute('x1',x1);l.setAttribute('y1',y1);l.setAttribute('x2',x2);l.setAttribute('y2',y2);
+  l.setAttribute('stroke','#0B1530');l.setAttribute('stroke-width','4');l.setAttribute('marker-end','url(#ar)');l.id='e'+i;l.style.opacity=0;sv.appendChild(l)})}
+function render(t){
+ const lastEnd=S.length?S[S.length-1][0]+S[S.length-1][1]:0;
+ D.nodes.forEach(n=>{const e=document.getElementById('n_'+n.id);const st=S[n.step];if(!st){e.style.opacity=1;return}
+  const a=st[0]+(n.delay||0);const p=ease((t-a+0.05)/0.45);e.style.opacity=p;e.style.transform=`scale(${0.94+0.06*p})`;
+  e.classList.toggle('on',t>=a&&t<st[0]+st[1]+0.1&&t<lastEnd+0.1)});
+ D.edges.forEach((ed,i)=>{const n=NB[ed[1]];const st=S[n.step];const a=st?st[0]+(n.delay||0)-0.25:0;document.getElementById('e'+i).style.opacity=ease((t-a)/0.4)})}
+</script></body></html>

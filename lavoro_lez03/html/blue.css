@@ -1,0 +1,8 @@
+@font-face{font-family:Fig;src:url(file:///root/.fonts/Figtree-Regular.ttf)}
+@font-face{font-family:FigS;src:url(file:///root/.fonts/Figtree-SemiBold.ttf)}
+@font-face{font-family:FigB;src:url(file:///root/.fonts/Figtree-Bold.ttf)}
+@font-face{font-family:Bri;src:url(file:///root/.fonts/BricolageGrotesque-ExtraBold.ttf)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#0B1530;color:#fff}
+#bg{position:absolute;inset:0}
+.k{position:absolute;left:140px;top:96px;font:700 28px FigB;letter-spacing:.16em;color:#FFE600}
+.bar{position:absolute;left:140px;height:8px;background:#FFE600;border-radius:4px}

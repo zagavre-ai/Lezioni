@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="blue.css"><style>
+#n{position:absolute;left:140px;top:300px;font:700 34px FigB;letter-spacing:.2em;color:#FFE600;opacity:0}
+#t{position:absolute;left:140px;top:360px;width:1500px;font:800 104px/1.08 Bri;color:#fff;opacity:0}
+#b{top:700px;width:0}
+#s{position:absolute;left:140px;top:740px;font:600 34px FigS;color:#BFD3F2;opacity:0}
+</style></head><body><div id="bg"></div><div class="k">VIDEOLEZIONE · SETA</div><div id="n"></div><div id="t"></div><div class="bar" id="b"></div><div id="s"></div>
+<script src="blue.js"></script><script>
+let D;function init(d){D=d;n.textContent=d.kicker;t.innerHTML=d.title;s.textContent=d.sub||''}
+function render(t0){bg(t0);const p=ease((t0-0.15)/0.6);n.style.opacity=p;n.style.transform=`translateY(${20*(1-p)}px)`;
+ const q=ease((t0-0.35)/0.7);t.style.opacity=q;t.style.transform=`translateY(${30*(1-q)}px)`;
+ b.style.width=(420*ease((t0-0.7)/0.9))+'px';s.style.opacity=ease((t0-1.1)/0.6)}
+</script></body></html>

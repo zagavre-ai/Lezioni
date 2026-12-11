@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="blue.css"><style>
+#n{position:absolute;left:140px;top:210px;font:700 34px FigB;letter-spacing:.03em;color:#FFE600;opacity:0}
+#t{position:absolute;left:140px;top:270px;width:1000px;font:800 150px/1.05 Bri;color:#fff;opacity:0}
+#b{top:470px;width:0}
+#l{position:absolute;left:140px;top:530px;width:1050px;font:600 40px/1.35 FigS;color:#fff}
+#l div{margin-bottom:18px;opacity:0;padding-left:34px;position:relative}
+#l div:before{content:'';position:absolute;left:0;top:16px;width:16px;height:16px;border-radius:8px;background:#FFE600}
+#nome{position:absolute;left:1455px;top:500px;width:370px;padding:10px 0;text-align:center;background:#FFE600;color:#0B1530;font:700 30px FigB;transform:rotate(-3deg);border-radius:4px;display:none}
+#ruolo{position:absolute;left:1440px;top:566px;width:400px;text-align:center;font:600 22px/1.25 FigS;color:#BFD3F2;display:none}</style></head><body><div id="bg"></div><div class="k">VIDEOLEZIONE · CHIMICA APPLICATA</div><div id="n"></div><div id="t"></div><div class="bar" id="b"></div><div id="l"></div><div id="nome">Prof.ssa Piera Caputi</div><div id="ruolo">Chimica applicata e nobilitazione dei materiali per i prodotti della moda</div>
+<script src="blue.js"></script><script>
+let D;function init(d){D=d;n.textContent=d.kicker;t.innerHTML=d.title;l.innerHTML=d.args.map(a=>`<div>${a}</div>`).join('');if(d.noargs){l.style.display='none'};if(d.strip){nome.style.display='block';ruolo.style.display='block'}}
+function render(t0){t0+=(D.off||0);bg(t0);const p=ease((t0-0.15)/0.6);n.style.opacity=p;
+ const q=ease((t0-0.35)/0.7);t.style.opacity=q;t.style.transform=`translateY(${30*(1-q)}px)`;
+ b.style.width=(420*ease((t0-0.7)/0.9))+'px';
+ [...l.children].forEach((c,i)=>{const r=ease((t0-(1.2+0.5*i))/0.5);c.style.opacity=r;c.style.transform=`translateX(${-30*(1-r)}px)`})}
+</script></body></html>

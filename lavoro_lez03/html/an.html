@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#tt{position:absolute;left:60px;top:100px;width:900px;font:800 56px/1.1 Bri;color:#2060AF}
+#card{position:absolute;left:60px;top:300px;width:880px;box-sizing:border-box;padding:30px 36px;border-radius:20px;background:#F4F6FA;border:3px solid #2060AF;box-shadow:0 0 0 8px #FFE600;font:400 46px/1.35 Fig;color:#0B1530;opacity:0}
+#card.rec{background:#FFF9C4;box-shadow:0 0 0 8px #FFE600}
+#lab{position:absolute;left:60px;top:250px;font:700 24px FigB;letter-spacing:.14em;color:#2060AF}
+#dots{position:absolute;left:60px;top:930px;display:flex;gap:14px}
+#dots i{display:block;width:18px;height:18px;border-radius:50%;background:#CBD5E1}
+#dots i.on{background:#2060AF}
+#img{position:absolute;left:1000px;top:110px;width:860px;height:830px;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(100,116,139,.28)}
+#img div{position:absolute;inset:0;background-size:contain;background-repeat:no-repeat;background-position:center;opacity:0}
+#ph{position:absolute;left:1000px;top:110px;width:860px;height:830px;border-radius:24px;display:none;align-items:center;justify-content:center;font:700 36px FigB;color:#94A3B8;background:#F1F5F9;border:3px dashed #CBD5E1}
+</style></head><body>
+<div class="k" id="k">APPROFONDIMENTO</div><div class="rule"></div><div id="tt"></div><div id="lab"></div><div id="card"></div><div id="dots"></div>
+<div id="img"></div><div id="ph">IMMAGINE IN ARRIVO</div><div class="foot" id="foot"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+let D,S=[];
+function init(d){D=d;S=d.steps;tt.innerHTML=d.title;foot.textContent=d.foot||'';
+ dots.innerHTML=d.texts.map(()=>'<i></i>').join('');
+ img.innerHTML=d.imgs.map((x,i)=>`<div id="im${i}" style="background-image:url('file://${x.src}')"></div>`).join('');
+ if(!d.imgs.length||d.ph){ph.style.display='flex';img.style.display='none'}
+ if(d.kick)k.textContent=d.kick;if(d.wide){card.style.width='1800px';card.style.left='60px';card.style.top='260px';card.style.fontSize='52px';img.style.display='none';ph.style.display='none'}}
+let last=-1;
+function render(t){let cur=-1;for(let i=0;i<S.length;i++){if(t>=S[i][0]-0.05)cur=i}
+ const card=document.getElementById('card');
+ if(cur>=0){ if(cur!=last){card.innerHTML=D.texts[cur];last=cur}
+  const s=S[cur];const p=ease((t-s[0]+0.05)/0.4);card.style.opacity=p;card.style.transform=`translateY(${18*(1-p)}px)`;
+  const rec=D.texts[cur].startsWith('Ricordiamo');card.classList.toggle('rec',rec);lab.textContent=rec?'DA RICORDARE':''}
+ else card.style.opacity=0;
+ document.querySelectorAll('#dots i').forEach((e,i)=>e.classList.toggle('on',i==cur));
+ // immagini: ognuna entra al suo indice
+ D.imgs.forEach((x,i)=>{const e=document.getElementById('im'+i);const a=S[Math.min(x.from,S.length-1)][0]-0.3;const nx=D.imgs[i+1];const b=nx?S[Math.min(nx.from,S.length-1)][0]-0.3:1e9;
+  let o=ease((t-a)/0.8);if(nx)o*=1-ease((t-b)/0.8);e.style.opacity=o;const z=1+0.05*Math.min(1,Math.max(0,(t-a)/12));e.style.transform=`scale(${z})`})}
+</script></body></html>
