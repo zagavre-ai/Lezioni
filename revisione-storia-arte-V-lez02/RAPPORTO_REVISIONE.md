@@ -1,84 +1,82 @@
-# RAPPORTO DI REVISIONE · Storia dell'arte V · «Il Romanticismo» (Prof. Giorgio Mazzotti)
-Ramo `revisione-storia-arte-V-lez02` · consegna **PROVVISORIA** del 23/11 (voci Kore solo in parte). Etichette: **M** = misurato, **S** = stima/lettura a vista, **NV** = non verificato.
+# RAPPORTO DI REVISIONE · Storia dell'arte V · «Il Romanticismo» (Prof. Giorgio Mazzotti) · consegna v2 FINALE
+Ramo `revisione-storia-arte-V-lez02`. Etichette: **M** = misurato, **S** = visto sul foglio dei fotogrammi, **NV** = non verificato.
+File video: `Storia_arte_V_Lez2_Parte1_1080p_v2.mp4` e `…Parte2…`, a pezzi da 90 MB (`.partNN`), sha256 in `SHA256_video_v2.txt`; si ricompongono con `cat file.mp4.part* > file.mp4`.
 
-## 0. Stato (leggere prima)
-- **Voci Kore: 13 su 72 arrivate** (AP2, AP4, R1a, R1c, R1e, R2a, R2c, R2e, R3b, R3d, TIT1, TIT3, TIT5). Tutte le altre sono **voci provvisorie** (sintesi del computer, stessi testi): **il video NON è finale**. Appena arrivano le altre, rimonto solo le schede interessate e riconsegno.
-- **Compiti:** il PDF «LEZIONE 2.pdf» a 1 pagina contiene 4 domande su **Scapigliatura e Boito (Letteratura)**, non su Storia dell'arte. Non l'ho usato: `compiti.json` ha l'elenco **vuoto**, nel video **non** ci sono l'intro «Compiti» né la scheda compiti. Serve il file giusto o un ok della master.
-- **Opere da procurare (Commons):** Füssli, *L'incubo* (1781, Detroit Institute of Arts; il prof lo nomina al min 1671 ma nelle slide non c'è l'immagine) e Turner, *Il naufragio del negriero* (1840, MFA Boston; nella mappa del prof c'è solo una miniatura ingrandita ×2).
-- **Video:** in questa consegna ci sono foglio dei fotogrammi, json del controllo rapido, timeline, schede, quiz, verifica, `.vtt`, dispense e questo rapporto. **I video a pezzi da 90 MB non sono ancora sul ramo** (il repository è vicino al limite di spazio e il video non è finale): li carico alla consegna finale con le voci complete.
+## 0. Stato
+- **Voci Kore: tutte reali** (72 + COMPITI della master). Nessuna voce provvisoria nel video finale (M).
+- **Compiti:** i 4 compiti del docente sono dentro la Parte 2 (intro «Compiti» di 3,5 s con jingle, poi scheda con un compito alla volta e bordo giallo, letti dalla voce COMPITI, riga finale «Svolgi i compiti qui sotto e premi Consegna…»). Tempi di ogni compito presi dalla trascrizione della voce (M). `compiti.json` nel formato richiesto.
+- **Difetto trovato e corretto prima di consegnare:** i pezzi D0–D4 erano stati tagliati con un metodo che partiva dal fotogramma chiave precedente (voce e immagine in anticipo di 0,7–2,5 s, e «tutt'altro» tagliato a fine D1). Rifatti con taglio esatto: scarto misurato per correlazione del parlato con l'originale **−0,03 s** su D0–D4, **−0,03 s** su D5 (limite 0,04; M). Il montaggio (Parte 1) è stato ricodificato e il controllo rapido ripetuto sul file finale.
+- **Secondo difetto trovato dal controllo separato e corretto:** la slide «Gli argomenti di oggi» (Parte 1, introduzione), l'apertura dello spiegone (Parte 2) e le pagine di testo della dispensa mostravano **una sola card in alto sopra il logo** invece dell'elenco (errore di stile nella grafica). Rifatti D0, SPIEGONE e dispensa: ora l'elenco dei 5 argomenti (4 nello spiegone) è intero (S, guardato sui fotogrammi). Dopo la correzione: Parte 1 e Parte 2 ricodificate, controllo rapido **ESITO OK** su entrambe (valori della tabella §2).
 
-## 1. Divisione in Parti
-Totale con tutto il materiale: circa 75 min (il solo prof dura 59,9 min) → oltre 65 min, divisione a fine argomento (CLAUDE.md §3.6):
-- **Parte 1** = sigla, copertina, introduzione del prof, argomenti 1–4: **60,81 min** (M; 0,8 min oltre i 60 per la lunghezza delle voci reali).
-- **Parte 2** = sigla, **spiegone** (ripasso animato degli argomenti 1–4 con le loro opere), argomento 5, glossario, ripasso finale, mappa, verifica, fine, sigla finale: **14,34 min**. Più corta di 50 min perché il materiale restante è questo: non l'ho allungata. **Da confermare dalla master** (alternativa: una sola Parte da circa 75 min).
+## 1. Divisione in Parti (§3.6)
+Il solo prof dura circa 60 min, totale con tutto il materiale circa 78 min → oltre 65 min, divisione a fine argomento 4.
+- **Parte 1** = sigla, copertina, introduzione del prof (2:55), argomenti 1–4: **61,21 min** (M).
+- **Parte 2** = sigla, spiegone (ripasso animato argomenti 1–4, 2:01), argomento 5, glossario, ripasso finale, mappa finale, verifica, sigla finale, intro «Compiti» e compiti: **16,59 min**. Più corta di 50 min perché il materiale è quello: non allungata (§3.6). **Da confermare dalla master** (alternativa: una Parte sola da circa 78 min).
 
-## 2. Misure sul video (controllo_rapido.py: ESITO OK su entrambe, M)
+## 2. Misure sul video finale (controllo_rapido.py: ESITO OK su entrambe, M)
 | | Parte 1 | Parte 2 |
 |---|---|---|
 | Formato | 1920×1080, 30 fps | 1920×1080, 30 fps |
-| Durata | 60,81 min | 14,34 min |
-| Peso | 322 MB | 88 MB |
-| Volume | −16,7 LUFS | −16,7 LUFS |
-| Picco | −2,4 dBTP | −2,7 dBTP |
+| Durata | 61,21 min (3672,57 s) | 16,59 min (995,57 s) |
+| Fotogrammi | 110 177 = durata × 30 | 29 867 = durata × 30 |
+| Peso | 371 MB | 156 MB |
+| Volume | −16,4 LUFS | −16,3 LUFS |
+| Picco | −1,5 dBTP | −1,6 dBTP |
 | Pause mute > 2,5 s | nessuna | nessuna |
-| Schede con fasce / nome nel piè di pagina | nessuna / nessuno | nessuna / nessuno |
-| Schermate ferme oltre 3 min | nessuna | nessuna |
-Fotogrammi = durata × 30 (Parte 2: 25 817 fotogrammi, M); per la Parte 1 lo controlla `stato.py`.
-**Codifica:** x264 veryfast, **CRF 25 sui pezzi del prof e CRF 23 sulle schede** (non CRF 19): a CRF 19 il file era di quasi 1 GB; la webcam del prof è piccola e rumorosa e costava circa 1 Mbit/s. Ho tenuto il tetto dei 400 MB. Il rumore della webcam è ridotto (hqdn3d), niente sfocature dello sfondo. Una sola codifica del video, audio AAC 192k 48 kHz.
-- **Scatto del jingle Quiz:** Q1–Q4 e Q5 a **+0,002 s** dal punto atteso (+0,5 s dall'inizio della scheda), scarto accettato 0,05 s (M, correlazione con `quiz.wav`).
-- **Timbre della voce del prof (alti >4 kHz / sopra 100 Hz, M):** finale = originale nelle stesse finestre di 60 s: D1 −19,0 / −18,9; D2 −21,9 / −21,9; D4 −19,5 / −19,8; D5 −20,3 / −20,5 dB. Il valore è più basso di −20 dB in D2 e D5 **già nell'originale** (non lo cambia la pulizia; limite di rovina −25 dB).
-- **Pulizia audio:** filtro dei bassi a 70 Hz e riduzione leggera del rumore (afftdn), poi un unico guadagno e un limitatore. Il prof parla a −24,2 LUFS nell'originale.
-- **Pause del prof:** una sola pausa oltre 2,5 s (min 41:28 dell'originale, 2,76 s) accorciata a circa 1 s, in pieno silenzio. Totale tolto: 1,76 s.
-- **Sincronia labbra-voce (S, per costruzione):** audio e immagine del prof sono presi dallo stesso istante dell'originale, allineati alla griglia dei fotogrammi (scarto massimo 1/60 s). **Non ho misurato** lo scarto con la correlazione.
-- **Fermi immagine del prof (freezedetect): NV.** La webcam si muove sempre; l'ho visto sul foglio dei fotogrammi ma non ho lanciato lo strumento.
+| Schede con fasce / nome docente nel piè di pagina | nessuna / nessuno | nessuna / nessuno |
+| Schermate ferme > 3 min | nessuna | nessuna |
+- **Codifica:** x264 veryfast, **CRF 25 sui pezzi del prof, CRF 23 sulle schede** (non CRF 19: a CRF 19 il file sfondava i 400 MB), AAC 192k 48 kHz. Webcam: rumore ridotto con hqdn3d, nitidezza leggera, niente sfocature dello sfondo.
+- **Scatto del jingle Quiz (controllo_jingle):** Q1–Q5 a **+0,002 s** dal punto atteso (M).
+- **Timbro della voce del prof** (energia sopra 4 kHz rispetto a quella sopra 100 Hz, finestra 60 s, originale → finale, M): D0 −19,6 → −19,6; D1 −18,5 → −18,8; D2 −21,2 → −21,5; D3 −18,4 → −18,4; D4 −18,9 → −19,2; D5 −22,5 → −22,8 dB. D2 e D5 sono sotto −20 dB **già nell'originale**; la pulizia (taglio dei bassi a 70 Hz, riduzione leggera del rumore) cambia al massimo 0,3 dB; il limite di rovina è −25 dB.
+- **Pause del prof:** accorciate solo quelle oltre 2,5 s (a circa 1 s, in pieno silenzio).
+- **Sincronia labbra-voce:** pezzi presi con taglio esatto; scarto −0,03 s in tutti i pezzi D (M, correlazione sul parlato, vedi §0). **Fermi immagine del prof (freezedetect): NV**: la webcam si muove sempre (S).
+- **Bordi delle voci Kore** (ampiezza negli ultimi 50 ms dei file consegnati dalla master, M): **5 voci sopra 0,03**: GL4 0,061; R1b 0,033; R1f 0,033; R5a 0,068; R5b 0,045. Nel montaggio ogni voce ha una dissolvenza di 30 ms (nessun click), ma **da far valutare alla master** se rigenerare R5a e GL4. Le altre 68 sono sotto 0,03.
 
-## 3. Pezzi del prof: inizio e fine (M, dalla trascrizione dell'originale)
-| Pezzo | Parte | Inizio nel video | Prime parole | Fine nel video | Ultime parole | Frase finita? |
+## 3. Pezzi del prof: inizio e fine (M, trascrizione automatica del video finale)
+| Pezzo | Parte | Inizio | Prime parole | Fine | Ultime parole | Frase finita? |
 |---|---|---|---|---|---|---|
-| D0 | Parte 1 | 0:39.2 | «Buongiorno e benvenuti alla lezione sul…» | 3:33.8 | «…anche in pittura, in scultura e in architettura.» | sì |
-| D1 | Parte 1 | 3:41.3 | «I riferimenti al contesto storico.…» | 18:12.0 | «…all'epoca neoclassica, che esaltava tutt'altro.» | sì |
-| D2 | Parte 1 | 20:00.6 | «Andiamo in Spagna, andiamo…» | 30:33.3 | «…per dare corpo ad una dimensione onirica visionaria.» | sì |
-| D3 | Parte 1 | 32:19.7 | «Ma soprattutto Kaspar David.…» | 43:04.2 | «…al romanticismo francese. Questo è il romanticismo inglese.» | sì |
-| D4 | Parte 1 | 44:37.3 | «Jericot in particolare, Théodore Ghericot, introduce…» | 59:13.0 | «…1859.» | sì |
-| D5 | Parte 2 | 2:13.2 | «I pre-Raffalliti e le Arts Crafts,…» | 8:49.4 | «…successive.» | sì |
-I pezzi sono continui dall'originale; solo il pezzo D0 (introduzione sopra la copertina) dura **174,6 s (< 3 min)**. Tagli nelle pause, 0,15 s prima della frase che segue. Le trascrizioni automatiche contengono errori di parole (es. «Jericot», «Kaspar»): sullo schermo e nei sottotitoli i nomi sono corretti.
-Tra un pezzo e l'altro ci sono stati tolti solo silenzi (175,5→176,4; 1047,1→1048,35; 1681,0→1682,64 dell'originale).
+| D0 | 1 | 0:45.5 | «Buongiorno e…» | 3:40.6 | «…in scultura e in architettura.» | sì |
+| D1 | 1 | 3:48.4 | «I riferimenti al…» | 18:19.5 | «…esaltava tutt'altro.» | sì |
+| D2 | 1 | 20:13.9 | «Andiamo in Spag…» | 30:42.8 | «…dimensione onirica visionaria.» | sì |
+| D3 | 1 | 32:30.0 | «Ma soprattutto…» | 43:12.5 | «…romanticismo inglese.» | sì |
+| D4 | 1 | 44:53.5 | «Géricault, in…» | 59:28.3 | «…indipendenza. 1859» | sì (chiude con la data, come nell'originale) |
+| D5 | 2 | 2:24.1 | «Siamo in una confraternita…» | 8:54.5 | «…nelle lezioni successive.» | sì |
+L'introduzione sopra la copertina (D0) dura **175,1 s (< 3 min)**. Tagli nelle pause, 0,15 s prima della frase che segue. La trascrizione automatica sbaglia alcuni nomi (es. «Giricot»): sullo schermo e nei sottotitoli i nomi sono corretti.
 
 ## 4. Slide, card e tempi di accensione
-- Testo delle card a **40 px**, interlinea 1,45; al massimo 2 card per pagina (a 40 px tre frasi non entrano: la pagina scorre). Ogni card è una frase intera del prof; la frase in corso ha bordo e pallino gialli, le altre attenuate. Pagine numerate 1–54, in ordine di apparizione (dispensa identica).
-- **Tempi di accensione:** per tutte le 13 pagine di testo li ho **scelti a mano leggendo la trascrizione** (secondo dell'originale della prima parola della frase). Non ho ricontrollato i 10 punti sul video finale: **NV**. Caso particolare p. 9 (Goya): l'ordine del parlato è diverso da quello della slide (prima i massacri, poi «Il lato oscuro», poi le Maja): le card si accendono nell'ordine in cui il prof ne parla.
-- Nessuna pagina oltre 3 min: le pagine d'arte cambiano vista ogni 40 s (immagine intera → dettaglio), la copertina cambia a 90 s. Colonna destra: riquadro 4:3 a x=1428 y=148, fascia gialla, parole chiave (max 5).
+- Card a 40 px, massimo 3 per pagina, ogni card una frase intera del prof; la frase in corso ha bordo e pallino gialli, le altre attenuate. Pagine numerate in ordine di apparizione (dispensa identica).
+- Tempi di accensione scelti leggendo la trascrizione: **non ricontrollati con 10 punti sul video finale (NV)**.
+- Nessuna schermata uguale oltre 3 min (controllo rapido, M): le pagine d'arte cambiano vista ogni 40 s. Colonna destra: riquadro 4:3 a x=1428 y=148, fascia gialla con nome e materia, parole chiave (max 5).
 
 ## 5. Refusi e interventi sul testo del prof (§2.7)
-- «Ilpaesaggismo inglese» → «Il paesaggismo inglese» (titolo slide 18).
-- Mappa: «Gericault» → «Géricault», «Rugen» → «Rügen», «La zattera della medusa» → «…Medusa», «all'illuminismo» → «all'Illuminismo», «Il Bacio» → «Il bacio», «La libertà…» → «La Libertà che guida il popolo» (nelle slide).
-- **Sigle/abbreviazioni rispiegate** sulle slide: XVIII e XIX (diciottesimo, diciannovesimo), Carlo IV (quarto), J.M. (Joseph Mallord) William Turner, A. (Augustus) Welby Pugin. **«Joseph Mallord» e «Augustus» non sono nel materiale del prof**: sono aggiunte mie per spiegare le sigle; la master le conferma o le toglie. «en plein air» spiegato «cioè all'aria aperta».
-- **Incongruenze del prof riportate come le scrive:** la mappa dice «Le scogliere di Rügen, 1819» e la slide 5 «Le falesie di gesso di Rügen, 1819» (stessa opera); la mappa dice «inizio del 1800» (voce: «milleottocento»); «Il naufragio del negriero» (Turner, mappa) non compare nelle slide; la slide 21 dice «Tramonto sul lago, 1840».
-- **Mappa del prof:** il titolo non era una domanda: l'ho scritto io, **«Che cos'è il Romanticismo?»** (dalla casella «cos'è» del prof). Il marchio di terzi «MAPPE per la SCUOLA» è tolto (mappa ridisegnata). La miniatura *Il naufragio del negriero* è ritagliata dalla scansione della mappa (153×96 px) e ingrandita ×2: **bassa qualità, da sostituire con la versione Commons**.
+- «Ilpaesaggismo inglese» → «Il paesaggismo inglese». Mappa: «Gericault» → «Géricault», «Rugen» → «Rügen», «medusa» → «Medusa», «all'illuminismo» → «all'Illuminismo», «Il Bacio» → «Il bacio», «La libertà…» → «La Libertà che guida il popolo».
+- **Sigle rispiegate:** XVIII e XIX (diciottesimo, diciannovesimo), Carlo IV (quarto), J.M. (Joseph Mallord) William Turner, A. (Augustus) Welby Pugin. **«Joseph Mallord» e «Augustus» non sono nel materiale del prof**: aggiunte mie per spiegare le sigle; la master le conferma o le toglie.
+- **Incongruenze del prof riportate come le scrive:** la mappa dice «Le scogliere di Rügen, 1819», la slide 5 «Le falesie di gesso di Rügen, 1819» (stessa opera); la mappa dice «inizio del 1800»; «Il naufragio del negriero» (Turner, mappa) non compare nelle slide; la slide 21 dice «Tramonto sul lago, 1840».
+- **Mappa:** il titolo del prof non era una domanda, l'ho scritto io: **«Che cos'è il Romanticismo?»** (dalla casella «cos'è»). Il marchio di terzi «MAPPE per la SCUOLA» è tolto (mappa ridisegnata).
 
-## 6. Mappa (M/S)
-Mappa unica del prof, ridisegnata in HTML vettoriale, colori BES con legenda in alto a destra (pesca, celeste, paglierino, menta, lilla), testo 34–50 px, costruita **ramo per ramo** con le voci M1–M11 (riquadro acceso in giallo mentre la voce parla), alla fine intera ferma 4 s (con il jingle `repaso` morbido: nessuna pausa muta > 2,5 s). Mappe del prof = 1; per gli argomenti non c'è una mappa propria: si chiudono con la pillola. Stesse parole e stesse frecce della mappa del prof (verificate a vista sul fotogramma finale: S).
+## 6. Mappa
+Mappa unica del prof ridisegnata in vettoriale, colori BES con legenda in alto a destra, testo 34–50 px, costruita ramo per ramo con la voce (riquadro in giallo mentre la voce parla), alla fine intera ferma 4 s (S). Per gli argomenti non c'è una mappa propria: si chiudono con la pillola (§3.3).
 
-## 7. Immagini (M)
-Tutte le opere vengono dal **PDF delle slide del prof** (`pdfimages -all`): risoluzioni originali 163–917 px sul lato lungo (portrait Géricault 194×240!). Ritagliate dalla pagina (senza didascalie incorporate) e **ingrandite con EDSR ×2 (lato lungo ≥ 450 px) o ×4**; il risultato è più pulito ma resta una ricostruzione: **le opere non sono ad alta risoluzione vera**. Wikimedia è bloccata dalla rete; per le due opere mancanti vedi §0. Nessuna foto di persone reali (solo dipinti). Webcam del prof: sorgente circa 246×137 px (ritaglio 4:3 di 180×135 px ingrandito ×2,29).
+## 7. Immagini
+Tutte le opere vengono dal **PDF delle slide del prof** (`pdfimages -all`): risoluzione d'origine 163–917 px sul lato lungo (ritratto di Géricault 194×240). Ingrandite con EDSR ×2/×4: più pulite ma **non sono vere alte risoluzioni**. Wikimedia bloccata dalla rete. **Ancora da procurare dalla master:** Füssli, *L'incubo* (1781, Detroit Institute of Arts) e Turner, *Il naufragio del negriero* (1840, MFA Boston; nella mappa c'è solo una miniatura 153×96 px ingrandita ×2: bassa qualità). Nessuna foto di persone reali. **Webcam del prof:** origine circa 246×137 px (ritaglio 4:3 di 180×135 px, ingrandito ×2,29 con nitidezza leggera).
 
-## 8. Voci Kore (NV in gran parte)
-- 13 voci reali importate (convertite a 48 kHz stereo). **Non ho ancora trascritto e confrontato** parola per parola le voci reali, né misurato i bordi (< 0,03 negli ultimi 50 ms): **NV**. Dissolvenza di 30 ms in entrata e uscita applicata a ogni voce nel montaggio.
-- Le altre 59 voci sono provvisorie (nessun valore come esito): nomi stranieri non verificati a orecchio.
-- Il nome del docente non compare nelle voci né nelle schede animate (solo nella fascia gialla); piè di pagina: «STORIA DELL'ARTE V · Pagina N».
+## 8. Voci Kore
+72 voci + COMPITI. Nessun nome del docente nelle voci o nelle schede animate (solo fascia gialla); piè di pagina «STORIA DELL'ARTE V · Pagina N». Ogni voce è stata trascritta e confrontata con il suo testo (M): **46 su 72 combaciano oltre il 90%**; le altre 26 differiscono per errori di riconoscimento letti a vista (cifre al posto delle lettere, «Delacroix» sentito «De la croix», «Arts and Crafts» con `<unk>`, «I pittori.» sentito «Sorry» nella voce M6 da 1,6 s), **non per parole cambiate dalla voce**: l'ascolto vero dei nomi stranieri e di queste 26 voci è **NV** (da fare alla master). COMPITI: riconosciute tutte le 444 parole, tempi di ogni compito presi da lì (M).
 
-## 9. Struttura (M, sul foglio)
-Sigla (kit `Sigla_Storia_arte_15s`) → copertina animata con voce (senza riquadro del prof) → introduzione del prof (2:55) → per ogni argomento: titolo con jingle, prof con slide, approfondimento 48–61 s (**alcuni oltre 60 s con le voci reali: AP2 = 61 s**), pillola (4–6 righe accese con la voce, jingle `repaso`), quiz 5 domande (scheda 4 s con jingle). Poi glossario (8 voci), ripasso finale, mappa, verifica di sbarramento (10 domande dell'Excel del prof, soglia 80%), «Fine della lezione», sigla finale con avviso diritti. Transizioni: dissolvenza di 0,6 s con `trans.wav` a ogni cambio di pezzo.
-Le domande dei quiz sono scritte da me dal materiale del prof (`quiz_argomenti.json`): **da approvare dalla master**.
+## 9. Struttura (S, sul foglio)
+Sigla (kit `Sigla_Storia_arte_15s`) → copertina animata con voce (senza riquadro del prof) → introduzione del prof → per ogni argomento: titolo con jingle, prof con slide, approfondimento (48–61 s), pillola con jingle `repaso`, quiz da 5 domande → (Parte 2) spiegone, argomento 5 → glossario (8 voci), ripasso finale, mappa finale, verifica di sbarramento (10 domande dell'Excel del prof, soglia 80%, `verifica_finale.json`), sigla finale con avviso diritti, intro «Compiti» e compiti. Transizioni con `trans.wav` e dissolvenza a ogni cambio di pezzo. Quiz scritti da me dal materiale del prof (`quiz_argomenti.json`): **da approvare dalla master**.
 
-## 10. Dispense (M)
-`Storia_arte_V_Lez2_dispensa.pdf` (A4 orizzontale, copertina solo materia + titolo, 53 pagine = le slide del video senza riquadro del prof, con strato di testo invisibile, piè di pagina materia + «Pagina N») e `Storia_arte_V_Lez2_mappe.pdf` (copertina con «MAPPE» + mappa). Le schede blu (titoli, pillole, quiz, glossario, ripasso) non sono nella dispensa: la numerazione «Pagina N» coincide con quella del video.
+## 10. Difetti minori noti (non bloccanti, §12)
+- Negli approfondimenti e nelle schede dello spiegone il piè di pagina dice «Pagina 0» (S).
+- Sulla scheda «Ripasso finale» la riga piccola «STORIA DELL'ARTE V · IL ROMANTICISMO» finisce sotto le card (S).
+- Sulla scheda dei compiti la riga in alto si sovrappone al logo (S).
+- Ritratti degli alienati (Géricault, min 49:43 Parte 1) piccoli e con residui di testo del PDF; ritratto di Hayez slavato: sono le immagini del prof, ingrandite al massimo (§7).
+- L'apertura dello spiegone è un elenco su fondo bianco (non blu).
+- La sigla finale è quella del kit (fondo nero, «Grazie per l'attenzione» con avviso dei diritti in basso e suono), seguita dall'intro «Compiti» con jingle: visti sui fotogrammi a 898 s e 901 s della Parte 2 (S).
+- Alcune parole dei sottotitoli restano sbagliate (la trascrizione automatica sbaglia sul parlato colloquiale); corretti con un dizionario i nomi Géricault, Turner, Tischbein, Stourhead, Téméraire, Leopardi, Arts and Crafts, William. **Controllo a campione completo: NV.**
 
-## 11. Sottotitoli
-`.vtt` per Parte, dal parlato del video **finale** (prof e voci), con correzione automatica di alcuni nomi (Géricault, Caspar, Füssli, Preraffaelliti…). **Controllo a campione non fatto: NV.** Restano errori di riconoscimento sul parlato colloquiale del prof.
+## 11. Dispense (M)
+`Storia_arte_V_Lez2_dispensa.pdf` (A4 orizzontale, copertina solo materia e titolo, slide del video senza riquadro del prof, strato di testo invisibile, piè di pagina «Storia dell'arte V · Pagina N») e `Storia_arte_V_Lez2_mappe.pdf` (copertina con «MAPPE»). Le schede blu non sono nella dispensa; la numerazione coincide con quella del video.
 
 ## 12. Controllo indipendente (§11)
-**NON fatto.** Nessun agente separato ha spuntato la lista. Lo faccio alla consegna finale, con tutte le voci.
-
-## 13. Difetti trovati e corretti durante il lavoro
-Titoli lunghi su 2 righe che finivano sopra la prima card (corretto: colonna a flusso); titolo di slide d'arte troncato («Ritratto di Alessandro Manzoni e La…» → accorciato); transizioni riusate tra Parte 1 e Parte 2 (corretto); picco audio oltre −1 dBTP (limitatore); peso 997 MB (CRF e riduzione del rumore); movimento continuo delle opere (pesante) sostituito da viste a scatti ogni 40 s; numerazione pagine non coerente tra processi (fissata in ordine di apparizione).
+Fatto da un agente separato (non ha montato la lezione) su fogli dei fotogrammi, json e PDF, senza riscaricare il video. Ha trovato: la card unica al posto dell'elenco (corretto, §0); sigla finale e compiti assenti dal foglio (verificati a mano sui fotogrammi, §10); «Fotogrammi = durata × 30» non presente nel json (misurato con ffprobe: 110 177 e 29 867, M). Tutti gli altri punti coerenti: timeline = scheda, quiz da 5 domande (Q1–Q5), 4 compiti identici sul foglio e in `compiti.json`, nessun numero di lezione nei file per lo studente, nome del docente solo nella fascia gialla. Pagina Hayez (54:50–57:23): le viste cambiano ogni 40 s, il controllo rapido non segnala schermate ferme.

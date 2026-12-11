@@ -1,13 +1,13 @@
 {
  "materia": "Storia dell'arte V",
- "titolo": "Storia dell'arte V · Lezione 2 · Il Romanticismo · Parte 2",
- "durata_s": 860.57,
+ "titolo": "Storia dell'arte V · Il Romanticismo · Parte 2",
+ "durata_s": 995.57,
  "argomenti": [
   {
    "n": 5,
    "titolo": "Preraffaelliti, Arts and Crafts e Neogotico",
-   "inizio_s": 125.7,
-   "quiz_s": 615.733
+   "inizio_s": 135.767,
+   "quiz_s": 624.7
   }
  ],
  "quiz": {
@@ -66,5 +66,10 @@
     }
    ]
   }
- }
+ },
+ "spiegone_s": 15.0,
+ "verifica_s": 887.5,
+ "compiti_s": 900.667,
+ "compiti": "compiti.json",
+ "verifica": "verifica_finale.json"
 }
