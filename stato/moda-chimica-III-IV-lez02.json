@@ -6,6 +6,10 @@
   {
    "quando": "11/12 22:05",
    "testo": "Trovate sul ramo voci- le voci del 22/11 (INTRO1,S1-S4,M1-M4,MF,GL1,RF1,FIN1): le riuso (S=pillole). INTRO1 nomina la professoressa col nome: la rifaccio come INTRO1_R2. Nuove da generare, testi_voci.json sul ramo voci: INTRO1_R2, A2_ARRICCIATURA, A3_SCALDA, A5_AUTOACCENSIONE, A6_FIBRE_NOBILI, V_VERIFICA, COMPITI (circa 460 parole). Acquerelli: immagini.json (5). Quiz (20 domande) da approvare: quiz_argomenti.json sullo stesso ramo. Monto con segnaposto."
+  },
+  {
+   "quando": "11/12 22:23",
+   "testo": "Stato 22:25: trascrizione, tagli del docente (8 pezzi, 43,7 min), slide con card, quiz, compiti, verifica, audio pulito fatti. In corso il rendering dei pezzi del docente (CPU a 4 core, lento). Mancano mappe, pillole, quiz, glossario, approfondimenti con le voci nuove, montaggio, dispensa. Rischio sulle 2 ore e mezza: se serve, mappe e dispensa possono passare a un'altra chat. Voci nuove e immagini sono già sul ramo voci."
   }
  ],
  "domande_sara": [],
@@ -19,5 +23,5 @@
    "testo": "materiali scaricati (video 852x480 44min, PDF, xlsx 5 domande, 4 mappe png). Rami voci-/consegna- vecchi NON esistono sul remoto: riparto da zero. In corso: trascrizione."
   }
  ],
- "aggiornato": "2026-12-11 22:05:45"
+ "aggiornato": "2026-12-11 22:23:37"
 }
