@@ -1,6 +1,10 @@
 {
  "tag": "moda-chimica-III-IV-lez03",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -21,7 +25,11 @@
   {
    "quando": "11/12 22:01",
    "testo": "trascrizione fatta; strutturo 4 argomenti, 2 Parti; ora costruisco montaggio con segnaposto"
+  },
+  {
+   "quando": "11/12 22:52",
+   "testo": "22:53 · fatti i pezzi della prof (slide card intere, tondo, audio -16 LUFS), le schede e le animazioni con le voci gia' presenti (AN1-5, GL1, RF1, MF). Mancano per chiudere: voci nuove INTRO, MAP1-4, PIL1-4, SPIEGONE, COMPITI, LS1-3 e acquerelli (ora segnaposto). Poi montaggio Parte 1 e 2, controlli, dispensa."
   }
  ],
- "aggiornato": "2026-12-11 22:29:26"
+ "aggiornato": "2026-12-11 22:52:40"
 }
