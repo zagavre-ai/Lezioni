@@ -4,20 +4,11 @@
  "manca": "",
  "serve_master": [
   {
-   "quando": "11/12 21:57",
-   "testo": "Presa lez04 Tecnologie (Tessitura pt.1, video 59 min, 852x480 con tondo prof di ~60 px: cleanup limitato dalla risoluzione). Dal 22/11 non c'e' nulla da riusare (nessun ramo voci/revisione, solo stato). Materiale PDF 32 pagine, xlsx 33 domande, nessun compito. Sto trascrivendo (modello ASR in download). Stima: montaggio completo 59 min con render HTML a 30fps su 4 CPU e' a rischio sulle 2h30; se serve, dividere: (a) io faccio testi_voci.json, immagini.json, trascrizione e proposta tagli; (b) altra chat renderizza meta' degli argomenti. Dimmi se preferisci la divisione."
-  },
-  {
-   "quando": "11/12 22:02",
-   "testo": "voci e immagini da generare: testi_voci.json (17 voci) e immagini.json (8) sul ramo voci-moda-tecnologie-III-lez04, piu' PIANO.md con argomenti, tagli proposti e refusi. Aspetto anche la tua risposta sulla divisione del montaggio."
+   "quando": "11/12 22:03",
+   "testo": "Su voci-moda-tecnologie-III-lez04 ho trovato 34 voci e 9 acquerelli del 22/11: li riuso. Servono A0_INTRO_P1_R2 e A0_INTRO_P2_R2 (le originali dicono il nome della prof), A8_RIPASSO_R2, GLOSSARIO, RIPASSO_FINALE: gia' in testi_voci.json. Montaggio completo non chiude in 2h30 da una chat: serve dividere."
   }
  ],
  "domande_sara": [],
- "note": [
-  {
-   "quando": "11/12 21:56",
-   "testo": "ripresa 11/12, modello Gonna"
-  }
- ],
- "aggiornato": "2026-12-11 22:02:41"
+ "note": [],
+ "aggiornato": "2026-12-11 22:03:34"
 }
