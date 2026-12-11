@@ -1,0 +1,36 @@
+{
+ "tag": "storia-arte-V-lez14",
+ "parti": {
+  "1": {
+   "titolo": "I nuovi realismi",
+   "stato": "REVISIONATA",
+   "voci": "kore",
+   "quiz_ok": "si",
+   "fermi_ok": "si",
+   "sub_ok": "si"
+  }
+ },
+ "manca": "",
+ "serve_master": [
+  {
+   "quando": "11/12 18:16",
+   "testo": "Storia arte lez14: voci Kore ricevute e controllate (trascritte): tutte ok tranne APPR_5, che finisce troncato (ampiezza 0,32 negli ultimi 50 ms). Ho aggiunto APPR_5_R2 (stesso testo) a testi_voci.json sul ramo voci-storia-arte-V-lez14: voci pronte da generare. Intanto monto con APPR_5 e dissolvenza; sostituisco quando arriva."
+  }
+ ],
+ "domande_sara": [],
+ "note": [
+  {
+   "quando": "11/12 18:08",
+   "testo": "ripresa 11/12, rifacimento con modello approvato; voci Kore gia' sul ramo voci-"
+  },
+  {
+   "quando": "11/12 18:26",
+   "testo": "ripresa, rifacimento con modello approvato"
+  },
+  {
+   "quando": "11/12 18:54",
+   "testo": "v2 con voci Kore consegnata su revisione-storia-arte-V-lez14 (file _v2). Controllo rapido OK. Unico difetto: APPR_5 troncata, attesa APPR_5_R2 (rimonto solo quel pezzo). Wikimedia non raggiungibile: opere dalle slide del docente. Mi fermo."
+  }
+ ],
+ "aggiornato": "2026-12-11 18:54:53"
+}
