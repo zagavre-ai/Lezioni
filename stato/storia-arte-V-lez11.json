@@ -2,7 +2,12 @@
  "tag": "storia-arte-V-lez11",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "11/12 18:09",
+   "testo": "voci pronte da generare: sul ramo voci-storia-arte-V-lez11 ho aggiunto 4 voci _R2 in testi_voci.json (BENVENUTO_R2 con il titolo esatto 'I maestri dell'architettura moderna'; A3_R2: la A3 attuale legge ad alta voce la regia e dura 68 s; A4_R2: nella A4 c'e' una frase in piu' dopo 'la casa sulla cascata'; P1_R2: la P1 dice 'diffondono le esigenze della societa' invece di 'diffondono queste idee'). Le altre 17 voci vanno bene e le riuso. Intanto monto con le voci vecchie."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "ripresa, rifacimento con modello approvato"
   }
  ],
- "aggiornato": "2026-12-11 17:54:18"
+ "aggiornato": "2026-12-11 18:09:22"
 }
