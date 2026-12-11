@@ -1,27 +1,14 @@
 {
  "tag": "moda-chimica-III-IV-lez05",
  "parti": {},
- "manca": "assemblaggio completo lez05 (animazioni sulle altre argomenti, glossario, ripasso finale, verifica, compiti, copertina), attesa voci/immagini del giro 1",
- "serve_master": [
-  {
-   "quando": "22/11 13:28",
-   "testo": "RIGA INIZIALE: presa lez05 (poi 06,07,08 in ordine). Materiali trovati SI per tutte e 4 (mp4 852x480 a 64 min, pdf, xlsx, 4 mappe png per lezione; compiti nello zip COMPITI, da estrarre). NOTE: (1) stima onesta: una lezione da ~60 min nel modello Gonna con animazioni, mappe vettoriali, quiz e controllo separato richiede molte ore di lavoro mie piu i giri voci/immagini con voi; 4 lezioni in una sola chat non sono realistiche in giornata: consiglio di assegnare lez07/lez08 ad altre chat, io parto con lez05 e lez06. (2) Refuso nel materiale della prof, mappa 4 lez05: 'SLino -> punte acute' (probabile 'Lino'). Nella mia mappa lo riporto come 'Lino' solo se Sara conferma; altrimenti dimmi. (3) stato.py puo' girare solo con /home/claude/lezioni: ho fatto un link simbolico."
-  },
-  {
-   "quando": "22/11 13:39",
-   "testo": "GIRO 1 su ramo voci-moda-chimica-III-IV-lez05: nuovo testi_voci.json (120 voci Kore, lista) + immagini.json (8 acquerelli IMG_A0..A7). Il vecchio testi_voci del 15/11 e' rinominato testi_voci_15-11_vecchio.json (non toccato). Da approvare voi quiz e testi. IMPORTANTE per tutte e 4 le lezioni: la prof NON legge il PDF, improvvisa; la trascrizione automatica ha errori su numeri (es. lez05 a 508 s sento '78%' di cellulosa nel lino ma il PDF dice 70%; a 854 s 'idrossido di sodio all'1%' ma il PDF dice 10%). Nelle card riporto cio' che dice lei, ma non posso ascoltare l'audio: chi puo' ascoltare quei punti (lez05: 501-510 s, 854-859 s, 1543-1549 s '70 all'80%')? Nel frattempo nei quiz e nelle voci NON uso numeri contestati. Prossimo giro voci (mappe, glossario, ripasso finale, verifica, compiti) tra poco."
-  }
- ],
+ "manca": "",
+ "serve_master": [],
  "domande_sara": [],
  "note": [
   {
-   "quando": "22/11 13:27",
-   "testo": "presa da scambio-caputi, modello Gonna 22/11"
-  },
-  {
-   "quando": "22/11 13:55",
-   "testo": "motore pronto e provato su arg.1 (prof nel tondo con card sincronizzate, animazioni sopra la voce, mappa vettoriale, quiz, pillola, approfondimento). Codice su ramo claude/peaceful-cerf-w746tf, cartella chim-b/. Nessuna consegna ancora: lez05 NON e' REVISIONATA. Lez06-08 non iniziate (solo prenotata lez05, materiali scaricati)."
+   "quando": "11/12 21:53",
+   "testo": "ripresa 11/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-11-22 13:55:47"
+ "aggiornato": "2026-12-11 21:53:29"
 }
