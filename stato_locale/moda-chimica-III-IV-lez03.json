@@ -2,7 +2,7 @@
  "tag": "moda-chimica-III-IV-lez03",
  "parti": {
   "1": {
-   "stato": "IN_MONTAGGIO"
+   "stato": "REVISIONATA"
   }
  },
  "manca": "",
@@ -18,6 +18,14 @@
   {
    "quando": "11/12 23:02",
    "testo": "URGENTE voci e acquerelli: il montaggio e' quasi chiuso con segnaposto, ma senza le voci nuove non posso consegnare (schede mute). Sul ramo voci-moda-chimica-III-IV-lez03 file testi_voci.json: servono INTRO, MAP1, MAP2, MAP3, MAP4, PIL1, PIL2, PIL3, PIL4, SPIEGONE, COMPITI, LS1, LS2, LS3 (14 blocchi brevi, circa 2 minuti l'uno al massimo). Le voci gia' fatte AN1-5, GL1, RF1, MF le riuso (nota: in AN1 e SPIEGONE vecchio il testo diceva 'Bombix': ora e' Bombyx). Acquerelli: immagini.json, 12 immagini; se la quota e' stretta bastano per ora IMG_COPERTINA_figurino e quelle degli approfondimenti AN1-AN4. Appena arrivano rifaccio solo le schede toccate e riconsegno."
+  },
+  {
+   "quando": "12/12 09:03",
+   "testo": "Voce COMPITI da rigenerare (difetto bloccante): all'ascolto/ASR il Terzo compito e' letto due volte (27,8-39,2 s e 40,6-53,0 s) e il Quarto compito parte tronco ('Compito.' a 54,1 s senza 'Quarto'). Testo giusto e' quello in testi_voci.json COMPITI (5 frasi). Intanto monto con questa e riconsegno appena arriva la nuova. LS2 la lascio fuori (arriva domani): la aggiungo solo se la mandi ora. Tutto il resto: montato, Parte 1 e 2 in codifica."
+  },
+  {
+   "quando": "12/12 10:51",
+   "testo": "Parte 2 caricata sul ramo revisione ma NON la dichiaro revisionata: serve una nuova voce COMPITI (Terzo compito letto due volte, Quarto troncato). Arriva anche LS2 se possibile. Appena ci sono, ricodifico solo il fondo della Parte 2. Sara, svegliami."
   }
  ],
  "domande_sara": [],
@@ -37,7 +45,11 @@
   {
    "quando": "11/12 23:21",
    "testo": "23:25 · tutto pronto con segnaposto (Parte 1 45 min, Parte 2 circa 28 min, dispensa, mappe, vtt, quiz, verifica, compiti.json). NON consegno: mancano le voci Kore nuove e gli acquerelli. Appena arrivano, rifaccio solo le schede toccate, ricodifico, controlli e consegno. Mi fermo in attesa."
+  },
+  {
+   "quando": "12/12 10:51",
+   "testo": "Parte 1 consegnata sul ramo revisione: controllo rapido OK, foglio guardato, agente separato senza difetti bloccanti."
   }
  ],
- "aggiornato": "2026-12-11 23:21:13"
+ "aggiornato": "2026-12-12 10:51:54"
 }
