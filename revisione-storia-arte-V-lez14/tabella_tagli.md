@@ -6,4 +6,4 @@
 | D3 | 15:58 | E non ci resta che tornare… | 23:30 | …quest'opera. Però era giusto farla a tempo debito. | sì |
 | D4 | 25:11 | Proseguiamo e concludiamo in realtà la… | 29:15 | …la rivendicazione della propria identità personale e culturale. | sì |
 | D5 | 31:03 | L'America del Nord?… | 38:13 | …dell'incomunicabilità e dell'alienazione all'interno delle grandi metropoli moderne. | sì |
-| D6 | 39:53 | Parallelamente alla pittura, la drammatica realtà… | 41:41 | …della nostra passeggiata all'interno appunto della storia dell'A. | no (interrotto nell'originale) |
+| D6 | 39:49 | Parallelamente alla pittura, la drammatica realtà… | 41:37 | …della nostra passeggiata all'interno appunto della storia dell'A. | no (interrotto nell'originale) |
