@@ -3,8 +3,17 @@
  "parti": {
   "1": {
    "titolo": "Lana",
-   "stato": "IN_MONTAGGIO",
-   "voci": "segnaposto"
+   "stato": "REVISIONATA",
+   "voci": "kore",
+   "quiz_ok": "si",
+   "sub_ok": "si",
+   "video": "Chimica_Lez2_Parte1_1080p.mp4",
+   "durata_s": 3539.3,
+   "durata": "58:59.3",
+   "fotogrammi": 106177,
+   "fotogrammi_attesi": 106178,
+   "peso_MB": 223.5,
+   "vtt": "Chimica_Lez2_Parte1_1080p.vtt"
   }
  },
  "manca": "Voci Kore nuove (7) e 5 acquerelli dalla master; poi rimontaggio (circa 30 min), controllo rapido, dispensa, consegna",
@@ -28,6 +37,10 @@
   {
    "quando": "12/12 00:06",
    "testo": "Stato 00:08 (oltre i tempi: 2 ore e mezza scadute alle 00:22 per le voci mancanti). Il video è montato e misurato (59,1 min, una sola Parte, -16,1 LUFS, 1080p30, 205 MB) con voci segnaposto mute per: copertina, approfondimenti A2, A3, A5, A6, verifica e compiti. Mi fermo in attesa delle 7 voci (testi in testi_voci.json sul ramo voci) e dei 5 acquerelli. Quando ci sono, Sara mi risveglia e rimonto."
+  },
+  {
+   "quando": "12/12 09:39",
+   "testo": "Consegna fatta sul ramo revisione-moda-chimica-III-IV-lez02 (cartella consegna/moda-chimica-III-IV-lez02): video 58,99 min in 3 pezzi con sha256, controllo rapido ESITO OK, foglio, vtt, timeline, scheda, quiz, verifica, compiti, dispensa 76 pagine, PDF mappe, rapporto. Da controllare alla master: pronuncia di Mohair, Cashmere, Kashmir nelle voci nuove (non riascoltata); immagini di elica e foglietto beta piccole; refusi elencati nel rapporto. Mi fermo."
   }
  ],
  "domande_sara": [],
@@ -49,5 +62,5 @@
    "testo": "12/12 00:17 lavoro salvato sul ramo lavoro-moda-chimica-III-IV-lez02 (pezzi montati, script, RIPARTENZA.md). Attendo le 7 voci Kore e i 5 acquerelli; poi rimonto, controllo, dispensa e consegno su revisione-. Mi fermo: Sara mi risveglia quando ci sono."
   }
  ],
- "aggiornato": "2026-12-12 00:07:36"
+ "aggiornato": "2026-12-12 09:39:21"
 }
