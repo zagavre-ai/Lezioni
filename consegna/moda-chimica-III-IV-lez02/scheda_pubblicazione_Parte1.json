@@ -1,0 +1,253 @@
+{
+ "materia": "Chimica applicata e nobilitazione dei materiali per i prodotti della moda",
+ "titolo": "Lana · Parte 1",
+ "durata_s": 3539.26,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Struttura e composizione della lana",
+   "inizio_s": 84.733,
+   "quiz_s": 1142.133
+  },
+  {
+   "n": 2,
+   "titolo": "Lana sucida e proprietà",
+   "inizio_s": 1147.133,
+   "quiz_s": 2098.167
+  },
+  {
+   "n": 3,
+   "titolo": "Reattività chimica e manutenzione",
+   "inizio_s": 2103.167,
+   "quiz_s": 2689.367
+  },
+  {
+   "n": 4,
+   "titolo": "Classificazioni e analisi di laboratorio",
+   "inizio_s": 2694.367,
+   "quiz_s": 3251.3
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Struttura e composizione della lana",
+   "items": [
+    {
+     "p": "Di quale origine è la lana e quale costituzione ha?",
+     "a": "Origine animale, costituzione proteica",
+     "w": [
+      "Origine vegetale, costituzione cellulosica",
+      "Origine sintetica, costituzione proteica",
+      "Origine animale, costituzione cellulosica"
+     ],
+     "ref": "La lana è una fibra tessile di origine animale e a costituzione proteica."
+    },
+    {
+     "p": "Quali sono le due tipologie di pelo che compongono il vello?",
+     "a": "Giarra e borra",
+     "w": [
+      "Cuticola e cortice",
+      "Suint e lanolina",
+      "Ortocortice e paracortice"
+     ],
+     "ref": "Il vello animale è composto da giarra (peli setolosi e rigidi) e borra (fibre sottili, ondulate e morbide)."
+    },
+    {
+     "p": "Quali sono i tre strati della sezione trasversale del fusto?",
+     "a": "Cuticola, cortice e canale midollare",
+     "w": [
+      "Epicuticola, esocuticola ed endocuticola",
+      "Giarra, borra e midollo",
+      "Punta, stelo e radice"
+     ],
+     "ref": "La sezione trasversale del fusto rivela tre strati: la cuticola esterna, il cortice intermedio e il canale midollare centrale."
+    },
+    {
+     "p": "Quale amminoacido è legato alla presenza di zolfo ed è responsabile dell'odore di corno bruciato?",
+     "a": "La cistina",
+     "w": [
+      "La lanolina",
+      "L'urea",
+      "La glicina"
+     ],
+     "ref": "La presenza di zolfo è legata principalmente alla cistina, responsabile dell'odore caratteristico di corno bruciato durante la combustione."
+    },
+    {
+     "p": "Quali sono i legami più deboli tra i legami intercatena?",
+     "a": "I legami a idrogeno",
+     "w": [
+      "I ponti cistinici",
+      "I ponti salini",
+      "I legami peptidici"
+     ],
+     "ref": "I legami a idrogeno sono i più deboli tra i legami intercatena."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Lana sucida e proprietà",
+   "items": [
+    {
+     "p": "Come si chiama la lana allo stato grezzo, con le sue impurità?",
+     "a": "Lana sucida",
+     "w": [
+      "Lana lavata",
+      "Lana rigenerata",
+      "Lana vergine"
+     ],
+     "ref": "La fibra allo stato grezzo è comunemente definita lana sucida."
+    },
+    {
+     "p": "Quale componente delle secrezioni biologiche non si scioglie in acqua?",
+     "a": "La lanolina (grasso o cera di lana)",
+     "w": [
+      "Il suint",
+      "L'urea",
+      "I sali potassici"
+     ],
+     "ref": "Il suint è idrosolubile; la lanolina non si scioglie in acqua ma può essere emulsionata con i tensioattivi."
+    },
+    {
+     "p": "Quale proprietà è causata dalla disposizione unidirezionale delle scaglie cuticolari?",
+     "a": "La feltrabilità",
+     "w": [
+      "La plasticità",
+      "L'igroscopicità",
+      "La coibenza"
+     ],
+     "ref": "La feltrabilità è causata dalla disposizione unidirezionale delle scaglie cuticolari."
+    },
+    {
+     "p": "Quando la lana si comporta da isolante e accumula cariche elettrostatiche?",
+     "a": "Quando è perfettamente secca",
+     "w": [
+      "Quando è umida",
+      "Quando è trattata con vapore",
+      "Quando è sucida"
+     ],
+     "ref": "Se perfettamente secca, la lana agisce come un isolante, accumulando cariche elettrostatiche."
+    },
+    {
+     "p": "Che cosa significa che la lana è anfotera?",
+     "a": "Ha sia funzioni acide sia funzioni basiche",
+     "w": [
+      "Ha solo funzioni acide",
+      "Ha solo funzioni basiche",
+      "Non reagisce al pH dell'ambiente"
+     ],
+     "ref": "La fibra possiede funzioni acide (gruppi carbossilici) e funzioni basiche (gruppi amminici)."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Reattività chimica e manutenzione",
+   "items": [
+    {
+     "p": "Come si comportano gli acidi diluiti con la struttura portante della lana?",
+     "a": "Non la attaccano",
+     "w": [
+      "La sciolgono",
+      "La ingialliscono",
+      "La carbonizzano"
+     ],
+     "ref": "Gli acidi diluiti non attaccano la struttura portante della lana."
+    },
+    {
+     "p": "Quale sostanza, anche molto diluita, inizia a reagire con la cistina già a 50 °C?",
+     "a": "La soda caustica (NaOH)",
+     "w": [
+      "L'ammoniaca diluita",
+      "L'acqua ossigenata",
+      "L'acido acetico"
+     ],
+     "ref": "La soda caustica (NaOH), anche se molto diluita, inizia a reagire con la cistina già a 50 °C."
+    },
+    {
+     "p": "A quale pH va effettuato il candeggio con acqua ossigenata?",
+     "a": "pH 7 - 8, seguito da una neutralizzazione acida",
+     "w": [
+      "pH 12 - 13",
+      "pH 1 - 2",
+      "pH 10 - 11"
+     ],
+     "ref": "Il candeggio deve essere effettuato a pH 7 - 8 e seguito da una neutralizzazione acida."
+    },
+    {
+     "p": "Come vanno lavati i capi di lana?",
+     "a": "Con detergenti delicati in acqua fredda o tiepida, senza sfregare",
+     "w": [
+      "Con detersivi comuni in acqua calda",
+      "Con soda caustica diluita",
+      "Con acqua calda e forte sfregamento"
+     ],
+     "ref": "È necessario utilizzare detergenti delicati in acqua fredda o tiepida, evitando sollecitazioni meccaniche come lo sfregamento."
+    },
+    {
+     "p": "Quale fenomeno può portare alla combustione spontanea della lana immagazzinata?",
+     "a": "L'autoaccensione, per ossidazione dei grassi della lana umida e compressa",
+     "w": [
+      "La carbonizzazione",
+      "La reazione xantoproteica",
+      "La fluorescenza"
+     ],
+     "ref": "Se la lana compressa è umida e conservata in ambienti non ventilati, i grassi residui si ossidano e sviluppano calore tale da innescare la combustione spontanea."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Classificazioni e analisi di laboratorio",
+   "items": [
+    {
+     "p": "Quale trattamento si usa per rigenerare la lana distruggendo i residui cellulosici vegetali?",
+     "a": "La carbonizzazione, con acido solforico al 70%",
+     "w": [
+      "Il candeggio con acqua ossigenata",
+      "La tosatura",
+      "Il risciacquo con acqua e aceto"
+     ],
+     "ref": "La carbonizzazione è un trattamento con acido solforico al 70% che distrugge i residui cellulosici vegetali."
+    },
+    {
+     "p": "Quali razze italiane di lana cita la lezione?",
+     "a": "Sarda, Gentile di Puglia e Sopravissana",
+     "w": [
+      "Merino, Shetland e Incrociata",
+      "Alpaca, Vigogna e Cammello",
+      "Mohair, Cashmere e Angora"
+     ],
+     "ref": "In Italia si distinguono razze come la Sarda, la Gentile di Puglia e la Sopravissana."
+    },
+    {
+     "p": "Che cosa si definisce lana vergine?",
+     "a": "La lana ottenuta esclusivamente per tosatura dell'animale vivo",
+     "w": [
+      "La lana ricavata da vecchi indumenti",
+      "La lana lavata sommariamente sull'animale",
+      "La lana estratta da pelli di animali abbattuti"
+     ],
+     "ref": "Si definisce lana vergine quella ottenuta esclusivamente per tosatura dell'animale vivo."
+    },
+    {
+     "p": "Con quale osservazione comincia l'analisi qualitativa?",
+     "a": "L'osservazione microscopica longitudinale",
+     "w": [
+      "Il calcolo della percentuale di fibra",
+      "La dissoluzione con acido solforico al 75%",
+      "La pesata del residuo"
+     ],
+     "ref": "L'identificazione delle fibre richiede un'accurata analisi qualitativa, che inizia con l'osservazione microscopica longitudinale."
+    },
+    {
+     "p": "Quale reagente dissolve fibre cellulosiche, poliammidi e poliuretaniche, lasciando la lana?",
+     "a": "L'acido solforico al 75%",
+     "w": [
+      "La soda caustica",
+      "L'ipoclorito di sodio",
+      "Il salicilato di metile"
+     ],
+     "ref": "L'acido solforico al 75% viene impiegato per dissolvere le fibre cellulosiche, le poliammidi e le poliuretaniche, permettendo di isolare e pesare la lana residua."
+    }
+   ]
+  }
+ }
+}
