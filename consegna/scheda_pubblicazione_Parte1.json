@@ -1,0 +1,192 @@
+{
+ "materia": "Chimica applicata e nobilitazione dei materiali per i prodotti della moda",
+ "titolo": "Seta · Parte 1",
+ "durata_s": 2733.48,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Origine, ciclo vitale e struttura della seta",
+   "inizio_s": 58.333,
+   "quiz_s": 700.467
+  },
+  {
+   "n": 2,
+   "titolo": "Le proprietà della seta",
+   "inizio_s": 705.567,
+   "quiz_s": 2122.067
+  },
+  {
+   "n": 3,
+   "titolo": "Produzione industriale e finissaggio",
+   "inizio_s": 2127.167,
+   "quiz_s": 2729.267
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Origine, ciclo vitale e struttura della seta",
+   "items": [
+    {
+     "p": "Da quale insetto si ottiene la seta?",
+     "a": "Dal baco da seta, il Bombyx mori",
+     "w": [
+      "Dall'ape",
+      "Dalla cocciniglia",
+      "Dalla farfalla notturna selvatica soltanto"
+     ],
+     "ref": "La seta è prodotta dal baco da seta, il Bombyx mori, che si nutre di foglie di gelso."
+    },
+    {
+     "p": "Di che cosa si nutre il baco da seta?",
+     "a": "Di foglie di gelso",
+     "w": [
+      "Di foglie di quercia",
+      "Di cotone",
+      "Di cellulosa"
+     ],
+     "ref": "Il baco da seta si nutre di foglie di gelso."
+    },
+    {
+     "p": "Come si chiamano le ghiandole in cui si forma la bava?",
+     "a": "Seritteri",
+     "w": [
+      "Filiere",
+      "Bozzoli",
+      "Crisalidi"
+     ],
+     "ref": "La secrezione avviene nei seritteri, due ghiandole serigene."
+    },
+    {
+     "p": "Quale sostanza gommosa riveste e incolla le due bave di fibroina?",
+     "a": "La sericina",
+     "w": [
+      "La cheratina",
+      "La cellulosa",
+      "La lanolina"
+     ],
+     "ref": "La sericina è una sostanza gommosa che riveste e incolla le due bave di fibroina."
+    },
+    {
+     "p": "Perché la seta ha un carattere anfotero?",
+     "a": "Per i gruppi terminali acidi e basici: reagisce con acidi e con basi",
+     "w": [
+      "Perché contiene ponti disolfuro",
+      "Perché è insolubile in acqua",
+      "Perché è una fibra cellulosica"
+     ],
+     "ref": "I gruppi terminali acidi e basici le danno un carattere anfotero: la seta reagisce sia con gli acidi sia con le basi."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Le proprietà della seta",
+   "items": [
+    {
+     "p": "Quando la lucentezza della seta è massima?",
+     "a": "Dopo la sgommatura",
+     "w": [
+      "Prima della stufatura",
+      "Sulla seta cruda",
+      "Dopo la cernita"
+     ],
+     "ref": "La lucentezza è massima solo dopo la sgommatura, perché la sericina rende le bavelle opache e ruvide."
+    },
+    {
+     "p": "Che cos'è il craquant?",
+     "a": "Il fruscio della seta, ottenuto con un bagno di acido debole",
+     "w": [
+      "Un difetto del bozzolo",
+      "Un colorante naturale",
+      "Il peso perso con la sgommatura"
+     ],
+     "ref": "Il craquant, o fruscio, nasce da un bagno di acido debole dopo il lavaggio saponoso."
+    },
+    {
+     "p": "Quanto va da 14 a 20 micron nella seta?",
+     "a": "Il diametro medio di una bavella",
+     "w": [
+      "La lunghezza del bozzolo",
+      "Il titolo in denari",
+      "La temperatura di stufatura"
+     ],
+     "ref": "La finezza: il diametro medio di una bavella va da 14 a 20 micron."
+    },
+    {
+     "p": "Che cosa fa la luce solare alla fibroina?",
+     "a": "La degrada: ingiallimento e perdita di tenacità",
+     "w": [
+      "La rende più elastica",
+      "La rende più lucente",
+      "Non ha alcun effetto"
+     ],
+     "ref": "La luce solare degrada la fibroina: ingiallimento e perdita di tenacità fino al 90%."
+    },
+    {
+     "p": "Come si comporta la seta con l'umidità?",
+     "a": "È molto igroscopica: assorbe fino al 30% di umidità senza apparire bagnata",
+     "w": [
+      "Non assorbe umidità",
+      "Si scioglie subito",
+      "Assorbe solo acqua calda"
+     ],
+     "ref": "È molto igroscopica: assorbe fino al 30% di umidità senza apparire bagnata e sprigiona calore."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Produzione industriale e finissaggio",
+   "items": [
+    {
+     "p": "A che cosa serve la stufatura?",
+     "a": "A uccidere la crisalide con il vapore",
+     "w": [
+      "A sciogliere la sericina",
+      "A colorare il filo",
+      "A recuperare il peso perso"
+     ],
+     "ref": "La stufatura uccide la crisalide con vapore a temperature crescenti, fino a 90 °C."
+    },
+    {
+     "p": "Che cosa si fa con la cernita?",
+     "a": "Si eliminano i bozzoli difettosi",
+     "w": [
+      "Si dipana il filo",
+      "Si bolle la seta in sapone",
+      "Si spazzolano i bozzoli"
+     ],
+     "ref": "Con la cernita si eliminano i bozzoli difettosi."
+    },
+    {
+     "p": "Che cosa fa la scopinatura?",
+     "a": "Spazzola i bozzoli e trova il capo del filo",
+     "w": [
+      "Uccide la crisalide",
+      "Toglie la sericina",
+      "Carica la seta con sali metallici"
+     ],
+     "ref": "La scopinatura spazzola i bozzoli e trova il capo del filo."
+    },
+    {
+     "p": "Che cosa rimuove la sgommatura?",
+     "a": "La sericina",
+     "w": [
+      "La fibroina",
+      "Il colore",
+      "Il titolo"
+     ],
+     "ref": "La sgommatura rimuove la sericina bollendo la seta in sapone neutro."
+    },
+    {
+     "p": "A che cosa serve la carica?",
+     "a": "A recuperare il peso perso con la sgommatura, con sali metallici",
+     "w": [
+      "A uccidere la crisalide",
+      "A dare il fruscio",
+      "A classificare la seta"
+     ],
+     "ref": "La carica recupera il peso perso con la sgommatura tramite sali metallici."
+    }
+   ]
+  }
+ }
+}
