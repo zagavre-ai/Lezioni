@@ -1,7 +1,7 @@
 from scn2 import *
 # ---------- copertina ----------
 def cover_html(prof,pg=1,card=None,tcard=None):
-    imgx='left:880px;top:200px;height:470px' if prof else 'left:1000px;top:120px;height:880px'
+    imgx='left:880px;top:200px;height:470px' if prof else 'left:960px;top:230px;width:880px;height:491px'
     extra=''
     if prof:
         extra=f'''<div id="ring" style="position:absolute;left:1535px;top:130px;width:240px;height:240px;box-sizing:border-box;border-radius:50%;border:6px solid #fff;box-shadow:0 0 0 4px #2060AF,0 10px 24px rgba(80,90,110,.35)"></div>
