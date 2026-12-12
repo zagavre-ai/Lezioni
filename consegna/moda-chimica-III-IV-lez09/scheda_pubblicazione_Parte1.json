@@ -1,0 +1,233 @@
+{
+ "materia": "Chimica applicata e nobilitazione dei materiali per i prodotti della moda",
+ "titolo": "Lavorazione · Parte 1",
+ "durata_s": 3253.17,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Filatura",
+   "inizio_s": 152.533,
+   "quiz_s": 1125.1
+  },
+  {
+   "n": 2,
+   "titolo": "Tessitura",
+   "inizio_s": 1130.1,
+   "quiz_s": 1391.133
+  },
+  {
+   "n": 3,
+   "titolo": "Finissaggio: trattamenti ad umido",
+   "inizio_s": 1396.133,
+   "quiz_s": 2047.733
+  },
+  {
+   "n": 4,
+   "titolo": "Trattamenti meccanici",
+   "inizio_s": 2052.733,
+   "quiz_s": 3248.033
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Filatura",
+   "items": [
+    {
+     "p": "Che cos'è la filatura?",
+     "a": "L'insieme delle operazioni che trasforma una massa di fibre grezze in un filato resistente e omogeneo",
+     "w": [
+      "Un processo chimico per tingere le fibre",
+      "L'intreccio dei fili di ordito e di trama"
+     ],
+     "ref": "La filatura trasforma fibre grezze in un filato resistente e omogeneo."
+    },
+    {
+     "p": "Quale prodotto intermedio si ottiene al termine della battitura?",
+     "a": "La falda, o tovaglia",
+     "w": [
+      "Lo stoppino",
+      "Il nastro pettinato"
+     ],
+     "ref": "La battitura stacca le scorie e dà uno strato soffice e regolare: la falda, o tovaglia."
+    },
+    {
+     "p": "Nel sistema tex, che cosa indica 1 tex?",
+     "a": "Che 1000 metri di filo pesano 1 grammo",
+     "w": [
+      "Che 1 metro di filo pesa 1000 grammi",
+      "Che il filo ha 1 spira per metro"
+     ],
+     "ref": "Nel sistema tex, 1 tex indica che 1000 metri di filo pesano 1 grammo."
+    },
+    {
+     "p": "Che effetto ha una torsione maggiore?",
+     "a": "Aumenta la resistenza ma diminuisce elasticità e sofficità",
+     "w": [
+      "Aumenta elasticità e sofficità",
+      "Non cambia nessuna proprietà"
+     ],
+     "ref": "Una torsione maggiore aumenta la resistenza ma diminuisce elasticità e sofficità."
+    },
+    {
+     "p": "Come è il filato pettinato rispetto al cardato?",
+     "a": "Lucido, liscio, molto resistente e privo di peluria",
+     "w": [
+      "Peloso e soffice",
+      "Meno resistente e più caldo"
+     ],
+     "ref": "Il filato pettinato è lucido, liscio, molto resistente e privo di peluria."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Tessitura",
+   "items": [
+    {
+     "p": "Come sono disposti i fili di ordito?",
+     "a": "Parallelamente alla lunghezza del tessuto",
+     "w": [
+      "Perpendicolarmente alla lunghezza del tessuto",
+      "In cerchio attorno al telaio"
+     ],
+     "ref": "I fili di ordito sono paralleli alla lunghezza del tessuto e più resistenti."
+    },
+    {
+     "p": "Come vengono deposti i fili di trama?",
+     "a": "Perpendicolarmente ai fili di ordito",
+     "w": [
+      "Parallelamente all'ordito",
+      "In modo casuale"
+     ],
+     "ref": "I fili di trama sono deposti perpendicolarmente ai fili di ordito."
+    },
+    {
+     "p": "Quale organo del telaio lancia la navetta?",
+     "a": "La frusta",
+     "w": [
+      "Il pettine battente",
+      "Il subbio avvolgipezza"
+     ],
+     "ref": "La frusta è l'organo meccanico che lancia la navetta."
+    },
+    {
+     "p": "A che cosa serve il liccio?",
+     "a": "Ad alzare o abbassare i fili di ordito per creare lo spazio alla navetta",
+     "w": [
+      "Ad avvolgere il tessuto finito",
+      "A pressare la trama contro il tessuto"
+     ],
+     "ref": "Il liccio, alzando o abbassando i fili di ordito, crea lo spazio per il passaggio della navetta."
+    },
+    {
+     "p": "Quali sono i sistemi moderni di inserimento della trama?",
+     "a": "A proiettile, a pinze o a getto fluido",
+     "w": [
+      "Solo a navetta di legno",
+      "A garzi e a cilindri"
+     ],
+     "ref": "Oggi la navetta è sostituita da proiettile, pinze o getto fluido, di aria o di acqua."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Finissaggio: trattamenti ad umido",
+   "items": [
+    {
+     "p": "A quali tessuti si applica la rifinitura rasata?",
+     "a": "Principalmente ai tessuti pettinati",
+     "w": [
+      "Ai tessuti cardati per coprire l'armatura",
+      "Solo ai tessuti garzati"
+     ],
+     "ref": "La rifinitura rasata mette in risalto l'armatura di fondo dei tessuti pettinati."
+    },
+    {
+     "p": "Quali sono le tre fasi del lavaggio?",
+     "a": "Ammollo, sgrassatura e risciacquo",
+     "w": [
+      "Cardatura, stiro e filatura",
+      "Follatura, garzatura e cimatura"
+     ],
+     "ref": "Il lavaggio si divide in ammollo, sgrassatura e risciacquo."
+    },
+    {
+     "p": "Perché il lavaggio in corda non è adatto ai tessuti pettinati?",
+     "a": "Perché potrebbero strapparsi o sgualcirsi",
+     "w": [
+      "Perché richiede troppa acqua dolce",
+      "Perché è troppo lento"
+     ],
+     "ref": "Il lavaggio in corda è rapido ma i tessuti pettinati potrebbero strapparsi o sgualcirsi."
+    },
+    {
+     "p": "Che cosa dà la follatura ai tessuti cardati di lana?",
+     "a": "Compattezza, tenacità e impermeabilità",
+     "w": [
+      "Lucentezza e peluria",
+      "Solo colore"
+     ],
+     "ref": "La follatura conferisce compattezza, tenacità e impermeabilità attraverso la feltratura."
+    },
+    {
+     "p": "Con che cosa si effettua la follatura basica?",
+     "a": "Con carbonato di sodio o soda caustica",
+     "w": [
+      "Solo con acqua e saponi",
+      "Con acido solforico"
+     ],
+     "ref": "La follatura basica si effettua con carbonato di sodio o soda caustica."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Trattamenti meccanici",
+   "items": [
+    {
+     "p": "Che aspetto dà la garzatura al tessuto?",
+     "a": "Peloso e vellutato",
+     "w": [
+      "Liscio e lucente",
+      "Rigido e impermeabile"
+     ],
+     "ref": "La garzatura dà un aspetto peloso e vellutato, con maggiore morbidezza e sofficità."
+    },
+    {
+     "p": "Che cosa sono i garzi vegetali?",
+     "a": "L'infiorescenza secca del Dipsacus fullonum, con squame elastiche a uncino",
+     "w": [
+      "Punte di acciaio inclinate a 45°",
+      "Rulli che allargano le cimose"
+     ],
+     "ref": "I garzi vegetali sono l'infiorescenza secca del Dipsacus fullonum, coperta di squame elastiche a uncino."
+    },
+    {
+     "p": "Come è agganciato il tessuto nella ramosa?",
+     "a": "Per le cimose a una catena con spilli o pinze",
+     "w": [
+      "Sospeso in falde verticali",
+      "Su un tappeto trasportatore"
+     ],
+     "ref": "Nella ramosa il tessuto è agganciato per le cimose a una catena con spilli o pinze."
+    },
+    {
+     "p": "Come si chiama la cimatura a fondo?",
+     "a": "Rasatura",
+     "w": [
+      "Livellatura",
+      "Gasatura"
+     ],
+     "ref": "La cimatura a fondo si chiama rasatura; a una determinata altezza, livellatura."
+    },
+    {
+     "p": "Che effetto ha un cilindro piccolo nella calandratura?",
+     "a": "Tessuto compatto ma poco lucido",
+     "w": [
+      "Tessuto molto lucente ma meno compatto",
+      "Nessun effetto"
+     ],
+     "ref": "Un cilindro piccolo aumenta la pressione e diminuisce l'attrito: tessuto compatto ma poco lucido."
+    }
+   ]
+  }
+ }
+}

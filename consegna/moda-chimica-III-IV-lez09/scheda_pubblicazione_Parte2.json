@@ -1,0 +1,65 @@
+{
+ "materia": "Chimica applicata e nobilitazione dei materiali per i prodotti della moda",
+ "titolo": "Lavorazione · Parte 2",
+ "durata_s": 1361.8,
+ "argomenti": [
+  {
+   "n": 5,
+   "titolo": "Fissazione e trattamenti speciali",
+   "inizio_s": 135.167,
+   "quiz_s": 1175.333
+  }
+ ],
+ "quiz": {
+  "Q5": {
+   "title": "Quiz 5 · Fissazione e trattamenti speciali",
+   "items": [
+    {
+     "p": "Che cosa garantisce la fissazione?",
+     "a": "Stabilità dimensionale e resistenza ai lavaggi",
+     "w": [
+      "Solo maggiore lucentezza",
+      "L'eliminazione delle impurità vegetali"
+     ],
+     "ref": "La fissazione dà stabilità dimensionale permanente, resistente ai lavaggi."
+    },
+    {
+     "p": "Come funziona il decatizzo?",
+     "a": "Vapore secco surriscaldato seguito da raffreddamento brusco",
+     "w": [
+      "Immersione in soda caustica sotto trazione",
+      "Passaggio su una fiamma"
+     ],
+     "ref": "Il decatizzo usa vapore secco surriscaldato, seguito da un raffreddamento brusco."
+    },
+    {
+     "p": "In che condizioni avviene il KD?",
+     "a": "In autoclave, sotto pressione",
+     "w": [
+      "Senza vapore",
+      "In un bagno a temperatura ambiente"
+     ],
+     "ref": "Il KD, o decatizzo in autoclave, avviene sotto pressione."
+    },
+    {
+     "p": "Su quale principio si basa il carbonizzo?",
+     "a": "Le fibre cellulosiche si sciolgono negli acidi, la lana no",
+     "w": [
+      "La lana si scioglie negli acidi",
+      "Le fibre sintetiche fondono"
+     ],
+     "ref": "Le fibre cellulosiche si sciolgono negli acidi, mentre la lana assorbe l'acido diluito senza deteriorarsi."
+    },
+    {
+     "p": "Per quale fibra è la mercerizzazione?",
+     "a": "Per il cotone",
+     "w": [
+      "Per la seta",
+      "Per la lana"
+     ],
+     "ref": "La mercerizzazione è dedicata ai tessuti di cotone, per renderli lucenti e più resistenti."
+    }
+   ]
+  }
+ }
+}
