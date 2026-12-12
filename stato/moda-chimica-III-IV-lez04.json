@@ -1,6 +1,10 @@
 {
  "tag": "moda-chimica-III-IV-lez04",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -29,7 +33,11 @@
   {
    "quando": "11/12 22:01",
    "testo": "30 min: scaricato tutto, trascritto (54 min), allineato PDF-voce, topic: 1=0:40, 2=10:33, 3=19:53, 4=27:56, 5=35:22. Ora scene Gonna e testi voci."
+  },
+  {
+   "quando": "12/12 12:37",
+   "testo": "Consegna sul ramo revisione-moda-chimica-III-IV-lez04: controllo_rapido ESITO OK, rapporto con misure e punti da decidere (fascia gialla, card 90, tondo 140 px)."
   }
  ],
- "aggiornato": "2026-12-12 09:12:15"
+ "aggiornato": "2026-12-12 12:37:40"
 }
