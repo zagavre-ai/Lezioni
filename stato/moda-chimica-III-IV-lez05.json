@@ -1,6 +1,17 @@
 {
  "tag": "moda-chimica-III-IV-lez05",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA",
+   "video": "Chimica_Lez5_Parte1_1080p.mp4",
+   "durata_s": 2596.7,
+   "durata": "43:16.7",
+   "fotogrammi": 77895,
+   "fotogrammi_attesi": 77900,
+   "peso_MB": 179.0,
+   "vtt": "Chimica_Lez5_Parte1_1080p.vtt"
+  }
+ },
  "manca": "controllo rapido (in corso), consegna",
  "serve_master": [
   {
@@ -29,7 +40,15 @@
   {
    "quando": "12/12 11:39",
    "testo": "Parte 1 (43 min) e Parte 2 (49 min) montate con voci Kore, normalizzate -16 LUFS; controllo rapido lento (tesseract). Consegna a breve su revisione-."
+  },
+  {
+   "quando": "12/12 15:42",
+   "testo": "x"
+  },
+  {
+   "quando": "12/12 15:42",
+   "testo": "Consegnata su ramo revisione-moda-chimica-III-IV-lez05: vedi RAPPORTO_REVISIONE.md. Parte 2: 6 pause mute 2,6-3,1 s (non bloccanti); 4 schede con ultima card al limite del piè di pagina. Non verificati: agente separato, confronto voci, dispensa e PDF mappe."
   }
  ],
- "aggiornato": "2026-12-12 11:39:22"
+ "aggiornato": "2026-12-12 15:42:03"
 }
