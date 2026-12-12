@@ -133,25 +133,31 @@ TRIG = {
  'M_MAPPA_4': [('Secondo movimento', ['cav']), ('Ricercano', ['c_des']), ('Gli artisti: Kandinskij', ['c_art']), ('Terzo movimento', ['nuo']), ('Rappresentano', ['n_des']), ('Gli artisti: Grosz', ['n_art'])],
 }
 def build_MAP():
+    import viste as V
     vs = []; st = []; off = 0.5; vis = set(); cache = {}
-    def dis(v, g):
-        k = (frozenset(v), g)
-        if k not in cache: cache[k] = M.disegna(visibili=set(v), giallo=g).convert('RGB')
+    VW = {'M_MAPPA_1': 'A', 'M_MAPPA_2': 'A', 'M_MAPPA_3': 'B', 'M_MAPPA_4': 'C'}
+    def dis(v, g, view):
+        k = (view, frozenset(v), g)
+        if k not in cache: cache[k] = V.disegna_v(view, visibili=set(v), giallo=g).convert('RGB')
         return cache[k]
-    st.append((0, dis([], None)))
+    st.append((0, dis([], None, 'A')))
     for base in ['M_MAPPA_1', 'M_MAPPA_2', 'M_MAPPA_3', 'M_MAPPA_4']:
         vn = vname(base); vf = voce(vn); vs.append((vf, off)); pos = 0
+        view = VW[base]
+        if base == 'M_MAPPA_4': vis = {'mov_p'}
         tr = TRIG[base]
         for sub, ids in tr:
             i = TESTI[vn].find(sub, pos)
             if i < 0: raise KeyError((vn, sub))
             pos = i
             t = off + voce_tempi(vn, sub, i) - 0.1
+            if base == 'M_MAPPA_3' and sub == 'I movimenti': vis = set()
             vis |= set(ids)
-            st.append((t, dis(vis, ids[-1])))
+            st.append((t, dis(vis, ids[-1], view)))
         off += dur(vf) + 0.35
+        last = (view, set(vis))
     tfull = off
-    st.append((tfull - 0.3, dis(vis, None)))
+    st.append((tfull - 0.3, V.intera()))
     total = tfull - 0.35 + 4.2
     nfr = fr(total)
     au = mix([(f, o, 0) for f, o in vs] + [(SUONI + 'repaso.wav', tfull - 0.3, -9)], nfr / FPS, B + 'a_MAP.wav')

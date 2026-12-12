@@ -65,9 +65,14 @@ def dispensa(out='/tmp/w/consegna/Storia_arte_Lez8_dispensa.pdf'):
 def mappe(out='/tmp/w/consegna/Storia_arte_Lez8_mappe.pdf'):
     c = canvas.Canvas(out, pagesize=(PW, PH)); c.setTitle("L'Espressionismo nordico · Mappe"); c.setAuthor('Centro Studi Telesio')
     page(c, cover(True), "MAPPE\nStoria dell'arte V\nL'Espressionismo nordico")
-    im = M.disegna()
+    import viste as V
+    for v in 'ABC':
+        im = V.disegna_v(v)
+        ids = V.VIEWS[v]
+        tx = M.TITOLO + '\n' + '\n'.join(' '.join(M.N[i]['testo']) if isinstance(M.N[i]['testo'], list) else M.N[i]['testo'] for i in ids)
+        page(c, im, tx)
     tx = M.TITOLO + '\n' + '\n'.join(' '.join(v['testo']) if isinstance(v['testo'], list) else v['testo'] for v in M.N.values())
-    page(c, im, tx)
+    page(c, V.intera(), tx)
     c.save()
 
 if __name__ == '__main__':
