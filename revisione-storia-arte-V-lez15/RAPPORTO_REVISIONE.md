@@ -2,11 +2,11 @@
 
 Rifacimento con il modello approvato (pipeline della lez14). Riusati solo trascrizione, tagli, quiz, testi e voci già esistenti. **Una sola Parte.**
 
-## Stato in una riga
-Video **completo e montato**, ma con **voci Kore provvisorie** (sintesi espeak) per le voci NUOVE (pillole, mappe, intro quiz/verifica, compiti, ripasso finale R…) e voci Kore vecchie per approfondimenti, glossario e ripasso. I testi sono sul ramo `voci-storia-arte-V-lez15` (`testi_voci.json`, 32 voci). **Quando la master genera le voci, serve un solo rimontaggio** (clip in cache, circa 1 h): `montaggio/` + messa in `vox/`.
+## Stato in una riga (aggiornato 12/12)
+Rimontato con le voci Kore arrivate dalla master: MAP1, MAP2, MAP3, MAPF, QUIZ_INTRO, VERIFICA_INTRO (ASR: parole giuste, bordi 0,0; Wright e Guggenheim pronunciati all'inglese/tedesco, da ascoltare). **Restano PROVVISORIE (espeak) le 10 voci che la master manda domani: PILL_1–6, COMPITI, S1_R2, S2_R2, GL_R2.** Quando arrivano serve un ultimo rimontaggio (clip in cache, ~1 h).
 
 ## Misure (controllo_rapido: ESITO OK, json e foglio in cartella)
-- 1920×1080, 30 fps, durata 55,72 min (3343,33 s = 100300 fotogrammi), 336 MB (file 352,8 MB, in 4 pezzi da 90 MB + sha256).
+- 1920×1080, 30 fps, durata 55,71 min (3342,37 s = 100271 fotogrammi), 336 MB (file 352,8 MB, in 4 pezzi da 90 MB + sha256).
 - −16,0 LUFS, picco −1,2 dBFS. Nessuna pausa muta oltre 2,5 s; nessuna schermata uguale oltre 3 min; nome del docente mai nel piè di pagina; nessuna scheda con fasce; titolo copertina 4/4 parole.
 - controllo_jingle: 7 quiz, scarti +0,002…+0,008 s (OK).
 - Webcam 4:3 412×310 con fascia gialla. Origine: riquadro ≈246×138 px nel video originale (taglio 184×138), ingrandimento ≈2,2× Lanczos + nitidezza leggera. Timbro voce docente (primi 600 s): originale −16,8 dB, pulita −15,2 dB (dentro −9/−20).
@@ -18,7 +18,7 @@ Sigla · copertina + intro docente (≈2 min) · 6 argomenti (titolo+jingle, doc
 Titolo scelto: «Arte Informale ed Espressionismo astratto» (slide: «ARTE INFORMALE / ESPRESSIONISMO ASTRATTO», nome file: «…ED…»).
 
 ## Immagini e fonti
-Wikimedia dalla nostra rete è bloccata (403): **tutte le immagini sono quelle delle slide del docente**, estratte con pdfimages alla massima risoluzione e ingrandite 2–4× (Lanczos + nitidezza). Risoluzioni d'origine piccole: Guggenheim int. ≈240×360, Tiburtino 417×345, Fontana/Burri/Pollock/Bacon/Giacometti 300–900 px. Sono nitide ma NON a vera alta risoluzione.
+Wikimedia dalla nostra rete è bloccata (403) e la master ha detto di usare le immagini del docente migliorate (nessuna alta risoluzione arrivata): **tutte le immagini sono quelle delle slide del docente**, estratte con pdfimages alla massima risoluzione e ingrandite 2–4× (Lanczos + nitidezza). Risoluzioni d'origine piccole: Guggenheim int. ≈240×360, Tiburtino 417×345, Fontana/Burri/Pollock/Bacon/Giacometti 300–900 px. Sono nitide ma NON a vera alta risoluzione.
 Opere citate dal docente senza immagine nel video (richieste alla master con --serve_master): Wright Guggenheim esterno, Le Corbusier Ronchamp, Mies Farnsworth House e Seagram Building, Hartung, Pollock *Autumn Rhythm*, de Kooning *Woman I*, Rothko (es. *No. 61 Rust and Blue*), Moore *Reclining Figure*, Bacon *Studio dal ritratto di Innocenzo X*, Giacometti *L'homme qui marche* (ev. foto migliori). Non arrivate: il video esce senza.
 
 ## Refusi e anomalie nel materiale del docente (da portare a Sara)
