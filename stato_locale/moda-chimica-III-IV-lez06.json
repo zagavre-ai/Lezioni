@@ -1,6 +1,13 @@
 {
  "tag": "moda-chimica-III-IV-lez06",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  },
+  "2": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -10,6 +17,10 @@
   {
    "quando": "11/12 22:04",
    "testo": "STATO 1h: fatti trascrizione (64 min), allineamento frasi PDF-tempi (ramo lavoro-moda-chimica-III-IV-lez06), testi voci e 4 acquerelli (ramo voci-). NON chiudo in 2h30: il montaggio completo (tondo ripulito, card sincronizzate, 4 mappe BES ramo per ramo, pillole, quiz, glossario, verifica, compiti, 2 Parti) e' troppo lungo per una chat. Parti che possono passare a un'altra chat: (a) 4 mappe BES vettoriali animate; (b) 4 inserti animati Kore + quiz da 5 domande per argomento; (c) glossario, ripasso, verifica, compiti. Io continuo col montaggio del tratto della prof. Dimmi se dividere."
+  },
+  {
+   "quando": "12/12 11:19",
+   "testo": "Consegnata (2 Parti). Servono: voci SP1 e SP2 per lo spiegone di Parte 2 (testi gia' su ramo voci): quando arrivano monto e riconsegno solo Parte 2. Rileggere .vtt della prof e riascoltare voci riusate INTRO1c/M2N_c. Dettagli nel RAPPORTO."
   }
  ],
  "domande_sara": [],
@@ -17,7 +28,15 @@
   {
    "quando": "11/12 21:53",
    "testo": "ripresa 11/12, modello Gonna"
+  },
+  {
+   "quando": "12/12 11:19",
+   "testo": "Parte 1 su ramo revisione-moda-chimica-III-IV-lez06, controllo rapido OK. MANCA lo spiegone di Parte 2 (voci SP1/SP2 non arrivate); sottotitoli prof da rileggere; vedi RAPPORTO"
+  },
+  {
+   "quando": "12/12 11:19",
+   "testo": "Parte 2 su ramo revisione-moda-chimica-III-IV-lez06, controllo rapido OK. MANCA lo spiegone di Parte 2 (voci SP1/SP2 non arrivate); sottotitoli prof da rileggere; vedi RAPPORTO"
   }
  ],
- "aggiornato": "2026-12-11 22:04:20"
+ "aggiornato": "2026-12-12 11:19:54"
 }
