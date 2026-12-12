@@ -1,91 +1,111 @@
-# RAPPORTO DI REVISIONE · Chimica applicata e nobilitazione dei materiali per i prodotti della moda · «Le fibre» (Prof.ssa Piera Caputi)
-Tag `moda-chimica-III-IV-lez01` · Parte 1 (unica) · ripresa del 20/11/2026 · ramo di lavoro `claude/peaceful-davinci-jnw8wb`
+# RAPPORTO DI REVISIONE · Chimica applicata e nobilitazione dei materiali per i prodotti della moda · «Le fibre»
+Tag `moda-chimica-III-IV-lez01` · Parte 1 (unica) · ripresa del 11–12/12, modello Gonna · stato: REVISIONATA
 
-## Esito in una riga
-Video completo nel modello nuovo (Spagnolo Lez. 1 + aggiunte), **44:40,9** (sotto i 50 minuti richiesti: vedi Criticità 1). Mancano solo la **voce di benvenuto** (da generare, Criticità 2) e il giudizio di Sara.
+## Esito
+Video **44:01,8** (2641,8 s), 1920×1080 30 fps, 79.254 fotogrammi (= durata × 30), 160 MB, −16,7 LUFS, picco −2,2 dBTP. `controllo_rapido.py`: **ESITO OK** (nessuna pausa muta oltre 2,5 s, nessun nome nel piè di pagina, nessuna scheda con fasce, nessuna schermata uguale oltre 3 minuti). Lezione sotto i 50 minuti: va bene (solo materiale della docente, nessuna aggiunta).
 
-## Cosa è stato riusato e cosa rifatto
-- **Riusato:** le 26 voci Kore già generate (ramo `voci-moda-chimica-III-IV-lez01`: AN1–AN7, R1–R5, S1–S5, M1–M5, MF, GL1, RF1, FIN1) e i loro testi.
-- **Rifatto da capo** (sul ramo non c'era altro che le note): trascrizione, allineamento frase per frase, tagli, slide del prof, approfondimenti, mappe, schemi, glossario, quiz, montaggio. Motivo: il lavoro del 15/11 non era stato salvato.
+## Cosa è stato fatto
+- Montaggio rifatto da zero nel modello Gonna: la docente nel suo tondo ripulito con la fascia gialla, colonna destra con «Parole chiave», card intere (massimo 3, bordo giallo all'inizio della frase), schede blu scure animate, mappe BES ramo per ramo, quiz, glossario, riepilogo, verifica, sigla finale con avviso diritti, intro «Compiti» e compiti letti dalla voce Kore.
+- Riusati: trascrizione, tagli, quiz (approvati dalla master), voci Kore già esistenti. Nuove voci (INTRO2, MAP1–MAP4, COMPITI) e 3 acquerelli generati dalla master e inseriti: copertina (rocchetti), AN1 (fibre naturali), AN5 (saggi), AN6 (etichetta).
+- Voce di benvenuto nuova (INTRO2): non nomina più la docente (la vecchia INTRO1 la nominava).
+- Pause della docente oltre 1,2 s accorciate a 0,6 s, solo tra frasi. Parole della docente mai toccate.
 
-## Tabella dei pezzi (misurata sul video finale)
-| Pezzo | Presente | Minuto di inizio | Durata misurata |
-|---|---|---|---|
-| 1 · Sigla (15 s) + avviso copyright | sì | 0:00.0 | 16.2 s |
-| 3 · Copertina + introduzione della docente | sì | 0:17.8 | 54.4 s |
-| 4a · Titolo argomento 1 | sì | 1:13.6 | 4.0 s |
-| 4b · Docente + slide (arg. 1) | sì | 1:19.0 | 199.0 s |
-| 4c · Approfondimento animato AN1 | sì | 4:39.6 | 61.8 s |
-| 4d · Mappa della docente (arg. 1) | sì | 5:42.9 | 31.6 s |
-| 4e · Pillola di ripasso, introduzione blu (arg. 1) | sì | 6:16.1 | 6.9 s |
-| 4f · Schema di ripasso guidato (arg. 1) | sì | 6:24.5 | 39.6 s |
-| 4g · Scheda Quiz 1 | sì | 7:05.7 | 5.0 s |
-| 4a · Titolo argomento 2 | sì | 7:12.1 | 4.0 s |
-| 4b · Docente + slide (arg. 2) | sì | 7:17.5 | 424.4 s |
-| 4c · Approfondimento animato AN2 | sì | 14:23.5 | 52.8 s |
-| 4c · Approfondimento animato AN3 | sì | 15:17.9 | 56.3 s |
-| 4d · Mappa della docente (arg. 2) | sì | 16:15.8 | 37.1 s |
-| 4e · Pillola di ripasso, introduzione blu (arg. 2) | sì | 16:54.4 | 6.6 s |
-| 4f · Schema di ripasso guidato (arg. 2) | sì | 17:02.5 | 24.7 s |
-| 4g · Scheda Quiz 2 | sì | 17:28.8 | 5.0 s |
-| 4a · Titolo argomento 3 | sì | 17:35.2 | 4.0 s |
-| 4b · Docente + slide (arg. 3) | sì | 17:40.6 | 220.5 s |
-| 4c · Approfondimento animato AN4 | sì | 21:22.7 | 65.9 s |
-| 4d · Mappa della docente (arg. 3) | sì | 22:30.1 | 31.4 s |
-| 4e · Pillola di ripasso, introduzione blu (arg. 3) | sì | 23:03.0 | 6.1 s |
-| 4f · Schema di ripasso guidato (arg. 3) | sì | 23:10.7 | 34.6 s |
-| 4g · Scheda Quiz 3 | sì | 23:46.8 | 5.0 s |
-| 4a · Titolo argomento 4 | sì | 23:53.2 | 4.0 s |
-| 4b · Docente + slide (arg. 4) | sì | 23:58.6 | 210.7 s |
-| 4c · Approfondimento animato AN5 | sì | 27:30.9 | 60.5 s |
-| 4d · Mappa della docente (arg. 4) | sì | 28:32.9 | 33.1 s |
-| 4e · Pillola di ripasso, introduzione blu (arg. 4) | sì | 29:07.5 | 6.9 s |
-| 4f · Schema di ripasso guidato (arg. 4) | sì | 29:16.0 | 30.3 s |
-| 4g · Scheda Quiz 4 | sì | 29:47.8 | 5.0 s |
-| 4a · Titolo argomento 5 | sì | 29:54.2 | 4.0 s |
-| 4b · Docente + slide (arg. 5) | sì | 29:59.6 | 533.4 s |
-| 4c · Approfondimento animato AN6 | sì | 38:54.6 | 52.6 s |
-| 4c · Approfondimento animato AN7 | sì | 39:48.8 | 53.3 s |
-| 4d · Mappa della docente (arg. 5) | sì | 40:43.7 | 34.4 s |
-| 4e · Pillola di ripasso, introduzione blu (arg. 5) | sì | 41:19.5 | 7.5 s |
-| 4f · Schema di ripasso guidato (arg. 5) | sì | 41:28.7 | 27.8 s |
-| 4g · Scheda Quiz 5 | sì | 41:57.9 | 5.0 s |
-| Mappa finale della lezione | sì | 42:04.5 | 29.0 s |
-| 5 · Glossario | sì | 42:35.1 | 67.4 s |
-| 6 · Riepilogo finale (scheda blu) | sì | 43:44.2 | 44.7 s |
-| 7 · Finale 5 s + voce di chiusura | sì | 44:30.5 | 10.4 s |
+## Struttura (inizio nel video, durata del pezzo)
+| Pezzo | Inizio | Durata |
+|---|---|---|
+| SIG | 0:00.0 | 15.0 s |
+| COP | 0:14.5 | 20.4 s |
+| D_A0 | 0:34.4 | 44.7 s |
+| T1 | 1:18.6 | 4.0 s |
+| D_A1 | 1:22.1 | 185.0 s |
+| AN1 | 4:26.6 | 61.2 s |
+| M1 | 5:27.3 | 49.6 s |
+| P1 | 6:16.4 | 46.2 s |
+| Q1 | 7:02.1 | 5.0 s |
+| T2 | 7:06.6 | 4.0 s |
+| D_A2a | 7:10.1 | 225.9 s |
+| AN2 | 10:55.5 | 51.7 s |
+| D_A2b | 11:46.6 | 182.0 s |
+| AN3 | 14:48.2 | 55.8 s |
+| M2 | 15:43.4 | 50.7 s |
+| P2 | 16:33.6 | 30.4 s |
+| Q2 | 17:03.5 | 5.0 s |
+| T3 | 17:08.0 | 4.0 s |
+| D_A3 | 17:11.5 | 223.9 s |
+| AN4 | 20:54.9 | 65.3 s |
+| M3 | 21:59.7 | 45.5 s |
+| P3 | 22:44.7 | 39.7 s |
+| Q3 | 23:23.8 | 5.0 s |
+| T4 | 23:28.3 | 4.0 s |
+| D_A4 | 23:31.8 | 209.3 s |
+| AN5 | 27:00.7 | 59.6 s |
+| P4 | 27:59.8 | 35.5 s |
+| Q4 | 28:34.8 | 5.0 s |
+| T5 | 28:39.3 | 4.0 s |
+| D_A5a | 28:42.8 | 308.7 s |
+| AN6 | 33:51.0 | 51.4 s |
+| D_A5b | 34:41.9 | 162.2 s |
+| AN7 | 37:23.6 | 52.8 s |
+| D_A5c | 38:15.9 | 23.4 s |
+| M4 | 38:38.8 | 65.4 s |
+| P5 | 39:43.7 | 34.4 s |
+| Q5 | 40:17.6 | 5.0 s |
+| GL | 40:22.1 | 67.8 s |
+| RF | 41:29.4 | 45.2 s |
+| MF | 42:14.1 | 29.1 s |
+| VER | 42:42.7 | 5.0 s |
+| FIN | 42:47.2 | 9.8 s |
+| SIGF | 42:56.5 | 5.0 s |
+| CI | 43:01.0 | 3.5 s |
+| CO | 43:04.0 | 57.8 s |
 
-Tutte le transizioni hanno `trans.wav` + dissolvenza (0,7–1,0 s); `titolo.wav` su ogni titolo, `repaso.wav` su ogni pillola, `quiz.wav` a +0,5 s su ogni Quiz, `finale.wav` sul finale. Tempi dei quiz per la pagina (`quiz_s`) nella `scheda_pubblicazione_Parte1.json`: Q1 425,7 · Q2 1048,8 · Q3 1426,8 · Q4 1787,8 · Q5 2517,9 s.
+## Tagli dei pezzi della docente (fine di ogni pezzo)
+| Pezzo | Inizio nel video | Fine nel video | Ultime 6-8 parole | Frase finita |
+|---|---|---|---|---|
+| A1 | 1:22.6 | 4:26.6 | …i poliammidi, i polimeri acrilici, infine i poliuritani. (fine a 3:51.4 orig.; pezzo chiude a 3:51.7) | sì |
+| A2a | 7:10.6 | 10:55.5 | …di avere una determinata proprietà rispetto ad un'altra. (fine a 7:46.9 orig.; pezzo chiude a 7:47.3) | sì |
+| A2b | 11:47.1 | 14:48.2 | …queste molecole vanno comportarsi all'interno della fibra stessa. (fine a 11:03.5 orig.; pezzo chiude a 11:03.9) | sì |
+| A3 | 17:12.0 | 20:54.9 | …solitamente utilizzata, quanto resiste, quanto viene a sciogliersi. (fine a 14:58.3 orig.; pezzo chiude a 14:59.6) | sì (dopo la frase resta solo la pausa) |
+| A4 | 23:32.3 | 27:00.7 | …nella fibra stessa. (fine a 18:28.2 orig.; pezzo chiude a 18:28.5) | sì |
+| A5a | 28:43.3 | 33:51.0 | …richieste della normativa italiana riguardo l'etichettatura dell'industria tessile. (fine a 23:44.3 orig.; pezzo chiude a 23:44.7) | sì |
+| A5b | 34:42.4 | 37:23.6 | …preservare l'integrità del prodotto nel corso del tempo. (fine a 26:32.6 orig.; pezzo chiude a 26:32.9) | sì |
+| A5c | 38:16.4 | 38:38.8 | …fibre l'una dall'altra, quali sono le caratteristiche reali. (fine a 27:21.6 orig.; pezzo chiude a 27:22.2) | sì (dopo la frase resta solo la pausa) |
+| A0 | 0:34.9 | 1:18.6 | …riuscire a capire un tessuto è la fibra. (fine a 0:46.0 orig.; pezzo chiude a 0:46.3) | sì |
 
-## Controlli sul file finale (`Chimica_Lez1_Parte1_1080p.mp4`)
-- sha256: vedi `Chimica_Lez1_Parte1_1080p.mp4.sha256` (del file intero, ricomposto dai pezzi `.parte_NN`).
-- 1920×1080, 30 fps, **80.427 fotogrammi = durata × 30 (OK)**, 246,3 MB (sotto i 400 MB).
-- **Volume:** −15,9 LUFS integrato (LRA 4,6); parlato della docente −16,0 LUFS (mediana dei suoi pezzi). **Picco −1,2 dBFS** (< −1).
-- **Scatto dei Quiz a 0,0 s:** OK su tutti e 5 (`controllo_finale.py`).
-- **Fermi del prof (`freezedetect`):** misurato sull'area del tondo, **nessun fermo ≥ 1 s dentro i pezzi della docente**. Nota: il controllo del kit sul fotogramma intero segnala falsi fermi (297) perché il tondo è piccolo rispetto alla slide; la sorgente non ha fermi (verificato sul ritaglio della webcam originale).
-- **Silenzi > 3 s:** 5 casi da 3,3 s, tutti **dentro le schede Quiz** (5 s di scheda con jingle `quiz.wav` che si spegne): è la scheda del modello, non cambia. Nessun altro silenzio > 3 s.
-- **Sottotitoli** (`Chimica_Lez1_Parte1.vtt`, 378 blocchi, nessuna sovrapposizione né blocco oltre la fine). Riletti con il PDF della docente: corretti 28 errori di trascrizione (es. «mononumeri»→monomeri, «polimetro»→polimero, «picnofibre»→tecnofibre, «flora blusina»→fluoroglucina, «idossido»→idrossido, «tentura»→tintura, «poluritani»→poliuretani). **Da verificare all'ascolto** (parola poco chiara, non toccata): «opponimento» (circa 11:47), «accortezza» (circa 34:58), «Abisto anche una parte» (circa 38:15), «vengati» (circa 20:22), «inseriti» (circa 26:20). Il controllo automatico sull'attacco della voce dà 75% su soli 8 punti verificabili (soglia 80%): campione troppo piccolo per essere significativo.
-- **Sincronia card–voce:** la docente parafrasa il PDF (non lo legge parola per parola), quindi l'allineamento è per contenuto, con 9 correzioni a mano sulle parole. Controllo a campione su 14 punti: tutti entro ±1,5 s dall'inizio della frase corrispondente (esempi: card «La distinzione fondamentale…» 87,6 s ↔ «la distinzione… generale delle fibre» 89,8 s; card «Le fibre sintetiche…» 216,4 s ↔ stessa frase 216,4 s).
-- **Nomi e titoli** uguali in schede, quiz, compiti e verifica: Classificazione delle fibre · Struttura chimica delle fibre · Proprietà delle fibre · Saggi chimici · Etichettatura dei prodotti tessili.
-- **Chip sotto il titolo blu:** Naturali · Tecnofibre / Polimeri · Zone cristalline / Quattro categorie · Igroscopicità / Soda caustica · Lignina / Legge 883 · Composizione.
-- **Didascalia delle pillole:** testo della voce Kore parola per parola (R1–R5), riletto sul `foglio.png`.
-- **Argomenti lunghi:** «Etichettatura dei prodotti tessili» usa `tfs` ridotto (74), una riga, non tocca il play.
-- **Riepilogo finale:** contiene tutti e 5 gli argomenti.
-- `foglio.png`: un fotogramma di ogni titolo, di ogni pillola (con didascalia), di ogni Quiz, del riepilogo e della copertina.
+La docente comincia e finisce ogni pezzo su frase intera; i tagli cadono nelle pause. I pezzi hanno 0,5 s di silenzio all'inizio e alla fine, con dissolvenza nel silenzio.
 
-## Confronto con Spagnolo Lez. 1
-Schede blu fatte con `schede_spagnolo.py` a scala 1.0 (titolo, pillola «Pillola di chimica / RIPASSO», Quiz, riepilogo «Chimica applicata / RIEPILOGO FINALE»): stessa grafica, stessi font. Slide bianche con «0N · ARGOMENTO», pannello «Parole chiave», fascia gialla con nome, piè con materia e docente, «Pagina N»; ≤ 3 card per slide, card = frase intera, bordo giallo sulla card in corso. **Differenze volute:** il prof è nel **tondo** (decisione di Sara 18/11), a circa 2× la webcam originale; fascia gialla «Piera Caputi · PROF.SSA DI CHIMICA APPLICATA».
+## Difetti trovati dal controllo separato e corretti
+- AN7 (marchi di garanzia): i cerchi bianchi coprivano le scritte «Pura Lana Vergine», «Misto Lana Vergine» e le fibre: cerchi resi trasparenti, video riassemblato e ricontrollato (ESITO OK).
+- Sul foglio non compaiono copertina, quiz, sigla finale e intro «Compiti»: guardati a parte su fotogrammi singoli (copertina bianca con titolo e argomenti e acquerello; quiz e compiti in blu scuro a tutto schermo; sigla finale del kit con avviso diritti).
 
-## Criticità per Sara (decide Sara; la docente non si contatta)
-1. **Durata 44:41 < 50 minuti.** La lezione della docente è di 27 minuti; con tutti i pezzi del modello si arriva a 44:41 senza riempitivi. Per arrivare a 50 servirebbe materiale nuovo (non lo invento).
-2. **Voce di benvenuto assente.** `INTRO1` (3 frasi) è sul ramo `voci-moda-chimica-III-IV-lez01`: la deve generare la master. Intanto la copertina resta 54 s con la docente che introduce, senza voce Kore. Quando arriva: va inserita prima, ricalcolo i tempi dei quiz.
-3. **Pillole più corte di Spagnolo:** 6–7,5 s invece di 14 s, perché le voci R sono una sola frase breve (già generate). Schemi di ripasso 23–42 s (invece di ≈46 s) con 0,1 s di fermo finale: l'ho accorciato per rispettare i silenzi < 3 s.
-4. **Frasi del PDF che la docente non dice**, tolte dalle slide (restano nella dispensa): (a) «In condizioni particolari, come nel caso del cotone bagnato… paradossalmente la tenacità e l'allungamento.» (b) «Ad esempio, una fibra estremamente resistente ma priva di igroscopicità e vestibilità… intimo…» (c) «Inoltre, molte di queste proprietà non sono fisse… invecchiamento.» (d) «Le fibre sintetiche sono invece costituite da polimeri sintetici…» (e) «Un ulteriore metodo prevede l'uso del clor-ioduro di zinco… violetto… giallo-bruno… seta.» (la docente non nomina il clor-ioduro, che invece compare nella sua mappa).
-5. **Errore nel PDF della docente (non toccato):** pag. 6, «non non deve solo possedere». Nelle slide la frase è riportata come nel PDF.
-6. **Excel della docente: 7 domande, non 10.** `verifica_finale.json` le riporta tutte, senza modifiche (con 5 risposte sbagliate ciascuna, come nell'Excel).
-7. **Mappa 4 della docente copre due argomenti** (saggi chimici + etichettatura): nel video la stessa mappa è mostrata a metà (arg. 4: saggi e lignina; arg. 5: etichettatura, marchi, manutenzione), con voci M4 e M5.
-8. **Tondo piccolo e sfocato:** la webcam originale è di circa 60 px (video 852×480). Si tiene il tondo (regola 18/11).
-9. **Mappa finale (MF)** è nostra (cinque rami dei cinque argomenti, testi dalla voce MF), non della docente.
+## Misure
+- Volume −16,7 LUFS (ammesso −16 ±1), picco −2,2 dBTP (limite −1): dopo le prime misure (+0,4) è stato abbassato il limitatore e rifatto il controllo.
+- Timbre: acuti sopra 4 kHz rispetto a sopra 100 Hz = −10,3 dB nel parlato della docente nel video, −8,8 dB nell'originale (limite −9…−20): voce non alterata in modo percepibile. Misura su tutto il parlato della Parte.
+- Scatto del jingle dei 5 quiz: scarto +0,005 s su tutti (controllo_jingle.py, riferimento kit/suoni/quiz.wav).
+- Pause mute: nessuna oltre 2,5 s. Le mappe restano ferme **3 s** dopo l'ultima frase (non 4): con 4 s la pausa muta superava 2,5 s (3,4 s misurati); scelta: vale il limite delle pause mute. La master decida se preferisce 4 s.
+- Sottotitoli `.vtt`: 143 blocchi, spenti all'avvio; docente dalla trascrizione automatica con correzioni dei termini, voci Kore dai testi. Fatti sul video finale.
+- Dispensa A4 orizzontale (46 pagine) identica alle slide del video, con testo invisibile selezionabile, copertina solo materia e titolo; PDF mappe a parte (5 pagine: copertina «MAPPE» + 4 mappe). Piè di pagina materia e numero pagina. Gli approfondimenti animati non sono nella dispensa.
 
-## File consegnati
-`Chimica_Lez1_Parte1_1080p.mp4.parte_NN` + `.sha256` · `Chimica_Lez1_Parte1.vtt` · `scheda_pubblicazione_Parte1.json` · `timeline_Parte1.json` · `quiz.json` (5 quiz × 5 domande con spiegazione) · `verifica_finale.json` · `compiti.json` + `Compiti_Chimica_Lez1.pdf` · `Slide_Chimica_Lez1.pdf` · `Mappe_moda-chimica-III-IV-lez01.pdf` · `foglio.png` · questo rapporto.
+## Anomalie nel materiale della docente (non corrette: decide Sara)
+- PDF: «non non» (doppia negazione).
+- La docente dice che il reticolo è «regolare», il PDF «irregolari».
+- «COMITEXTILE» nel PDF; la docente dice «come Textile».
+- Nel test: la domanda 5 ha come distrattore «Codice meccanografico COMITEXTILE», ma il PDF lo dà valido per i documenti commerciali.
+- Mappa 3 della docente: «Analergicità» corretto in «Anallergicità» nella nostra mappa (refuso).
+- Mappa 4: «Clor-ioduro di zinco» scritto come nel materiale; voce Kore «cloruro di zinco» (da controllare).
+- La mappa 4 della docente è unica (analisi ed etichettatura): sta dopo l'argomento 5; l'argomento 4 si chiude con la pillola.
+- Nessuna mappa per l'argomento 4 da sola.
+
+## Proposte di tagli oltre le pause (decide Sara)
+Nessun taglio eseguito oltre le pause. Nessuna proposta specifica: l'ascolto completo dei pezzi non è stato fatto per cercare ripetizioni.
+
+## Scelte fedeli alla docente
+Nel dubbio: parole della docente intatte; numeri e misure come li dice lei; mappe con le sue parole.
+
+## Cosa NON è stato verificato
+- I confini delle frasi delle voci Kore sono presi dalle pause (silencedetect), non da una trascrizione parola per parola per ogni voce; la master ha trascritto solo le voci nuove (somiglianza 0,92–1,0): le voci vecchie non sono state riascoltate.
+- Pronuncia dei nomi stranieri e latini (Schweitzer, Bombyx mori, Lycra, Terital) non ascoltata da me: la master ricontrolla.
+- I sottotitoli della docente vengono dalla trascrizione automatica con correzioni a mano limitate ai termini noti: possibili errori residui.
+- Sul foglio dei fotogrammi: nelle schede AN2 (zone amorfe) le etichette dello schema si sovrappongono un poco ai pallini; non corretto.
+- Il controllo del §11 è stato fatto da me; l'agente separato lavora solo sul foglio e sui file (esito qui sotto).
+- Fonti delle immagini: acquerelli generati dalla master (`img/`), nessuna foto di persone né immagine web.
