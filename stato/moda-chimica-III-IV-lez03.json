@@ -22,6 +22,10 @@
   {
    "quando": "12/12 09:03",
    "testo": "Voce COMPITI da rigenerare (difetto bloccante): all'ascolto/ASR il Terzo compito e' letto due volte (27,8-39,2 s e 40,6-53,0 s) e il Quarto compito parte tronco ('Compito.' a 54,1 s senza 'Quarto'). Testo giusto e' quello in testi_voci.json COMPITI (5 frasi). Intanto monto con questa e riconsegno appena arriva la nuova. LS2 la lascio fuori (arriva domani): la aggiungo solo se la mandi ora. Tutto il resto: montato, Parte 1 e 2 in codifica."
+  },
+  {
+   "quando": "12/12 10:51",
+   "testo": "Parte 2 caricata sul ramo revisione ma NON la dichiaro revisionata: serve una nuova voce COMPITI (Terzo compito letto due volte, Quarto troncato). Arriva anche LS2 se possibile. Appena ci sono, ricodifico solo il fondo della Parte 2. Sara, svegliami."
   }
  ],
  "domande_sara": [],
@@ -47,5 +51,5 @@
    "testo": "Parte 1 consegnata sul ramo revisione: controllo rapido OK, foglio guardato, agente separato senza difetti bloccanti."
   }
  ],
- "aggiornato": "2026-12-12 10:51:51"
+ "aggiornato": "2026-12-12 10:51:54"
 }
