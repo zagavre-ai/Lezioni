@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#lab{position:absolute;left:60px;top:36px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF;text-transform:uppercase;max-width:1300px;white-space:nowrap}
+#cards{position:absolute;left:60px;top:120px;width:1290px;display:flex;flex-direction:column;gap:22px}
+#cards.fig{width:800px}
+.card{position:relative;opacity:0;transform:translateY(16px);transition:none;margin:0}
+.card{font:400 40px/1.4 Fig;padding:20px 30px 20px 52px}
+.card::before{content:"";position:absolute;left:22px;top:34px;width:16px;height:16px;border-radius:50%;background:#CBD5E1}
+.card.on::before{background:#FFE600;box-shadow:0 0 0 3px #0B1530}
+#ring{position:absolute;left:1495px;top:90px;width:290px;height:290px;border-radius:50%;background:#fff;box-shadow:0 10px 28px rgba(60,70,90,.30);border:5px solid #fff}
+#nome{position:absolute;left:1445px;top:415px;width:390px;padding:10px 0;text-align:center;background:#FFE600;color:#0B1530;font:700 30px FigB;transform:rotate(-3deg);border-radius:4px}
+#ruolo{position:absolute;left:1440px;top:488px;width:400px;text-align:center;font:600 22px/1.3 FigS;color:#2060AF}
+#kw{position:absolute;left:1440px;top:620px;width:410px;display:flex;flex-direction:column;gap:12px}
+#kw .h{font:700 20px FigB;letter-spacing:.12em;color:#2060AF}
+#kw .c{opacity:0;font:600 26px/1.25 FigS;padding:8px 16px;background:#F4F6FA;border-left:6px solid #FFE600;border-radius:8px}
+#fig1{position:absolute;opacity:0}
+#cap{position:absolute;font:600 26px FigS;color:#2060AF;opacity:0}
+.foot{font:600 20px FigS}
+</style></head><body>
+<div id="lab"></div><div class="rule"></div>
+<div id="cards"></div>
+<div id="ring"></div><div id="nome">Prof.ssa Piera Caputi</div>
+<div id="ruolo">Chimica applicata e nobilitazione dei materiali per i prodotti della moda</div>
+<div id="kw"><div class="h">PAROLE CHIAVE</div></div>
+<div id="imgs"></div>
+<div class="foot" id="foot"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+let D=null;
+function setData(d){D=d;document.getElementById('lab').textContent=d.label;
+ document.getElementById('foot').textContent=d.foot;
+ const c=document.getElementById('cards');c.innerHTML='';c.className=d.fig?'fig':'';
+ d.cards.forEach((k,i)=>{const e=document.createElement('div');e.className='card';e.id='c'+i;e.innerHTML=k.html;c.appendChild(e)});
+ const kw=document.getElementById('kw');kw.querySelectorAll('.c').forEach(e=>e.remove());
+ d.kw.forEach((k,i)=>{const e=document.createElement('div');e.className='c';e.id='k'+i;e.textContent=k;kw.appendChild(e)});
+ document.getElementById('imgs').innerHTML='';
+ (d.imgs||[]).forEach((im,i)=>{const w=document.createElement('div');w.style.cssText=`position:absolute;left:${im.x}px;top:${im.y}px;width:${im.w}px;opacity:0`;w.id='im'+i;w.innerHTML=`<img src="${im.src}" style="width:${im.w}px;height:${im.h}px;object-fit:contain;display:block"><div style="font:600 26px FigS;color:#2060AF;text-align:center;margin-top:6px">${im.cap||''}</div>`;document.getElementById('imgs').appendChild(w)});
+ document.getElementById('cards').style.top=(d.top||120)+'px';
+}
+function measure(){const r=[];document.querySelectorAll('.card').forEach(e=>{e.style.opacity=1;r.push(e.offsetHeight)});return r}
+function render(t){ // t = tempo locale della slide
+ D.cards.forEach((k,i)=>{const e=document.getElementById('c'+i);const a=k.t0,b=k.t1;const p=ease((t-a)/0.45);
+   e.style.opacity=p*(t>=b?0.55:1);e.style.transform=`translateY(${16*(1-p)}px)`;e.className='card'+((t>=a&&t<b)?' on':'');
+   e.style.border=((t>=a&&t<b)?'3px solid #2060AF':'3px solid #CBD5E1');e.style.background='#F4F6FA';e.style.borderRadius='16px';e.style.boxSizing='border-box';
+   e.style.boxShadow=((t>=a&&t<b)?'0 0 0 7px #FFE600':'none')});
+ D.kw.forEach((k,i)=>{const e=document.getElementById('k'+i);const a=D.kwt[i]??0;e.style.opacity=ease((t-a)/0.45)});
+ (D.imgs||[]).forEach((im,i)=>{document.getElementById('im'+i).style.opacity=ease((t-im.t)/0.6)});
+ const g=D.fade_out!=null?1-ease((t-D.fade_out)/0.3):1;['cards','kw','imgs'].forEach(i=>document.getElementById(i).style.opacity=g);
+}
+</script></body></html>

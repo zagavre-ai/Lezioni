@@ -1,0 +1,81 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{background:#fff}
+.dark{background:#0B1530;color:#fff}
+#bg{position:absolute;inset:0;overflow:hidden}
+#bg i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55}
+#kick{position:absolute;left:100px;top:90px;font:700 26px FigB;letter-spacing:.16em;color:#FFE600}
+#ttl{position:absolute;left:100px;top:140px;width:1700px;font:400 96px/1.05 Bri;color:#fff;opacity:0}
+.light #ttl{color:#0B1530}.light #kick{color:#2060AF}
+#sub{position:absolute;left:100px;font:600 38px/1.3 FigS;color:#9CC0F5;opacity:0}
+#lines{position:absolute;left:100px;width:1700px;display:flex;flex-direction:column;gap:22px}
+.ln{font:400 38px/1.35 Fig;color:#fff;padding:14px 26px 14px 48px;border-radius:14px;position:relative;opacity:0;border:3px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06)}
+.ln b{font-family:FigB;color:#FFE600}
+.ln::before{content:"";position:absolute;left:18px;top:28px;width:14px;height:14px;border-radius:50%;background:#5b7bb5}
+.ln.on{border-color:#FFE600;background:rgba(255,230,0,.12);box-shadow:0 0 0 5px rgba(255,230,0,.35)}
+.ln.on::before{background:#FFE600}
+.light .ln{color:#0B1530;background:#F4F6FA;border-color:#CBD5E1}
+.light .ln.on{border-color:#2060AF;box-shadow:0 0 0 7px #FFE600;background:#F4F6FA}
+.light .ln::before{background:#CBD5E1}.light .ln.on::before{background:#FFE600;box-shadow:0 0 0 3px #0B1530}
+#img{position:absolute;opacity:0;object-fit:contain}
+#foot2{position:absolute;left:60px;bottom:24px;font:600 20px FigS;color:#9CC0F5}
+.light #foot2{color:#2060AF}
+#kq{position:absolute;left:100px;width:1700px;font:700 56px/1.2 FigB;opacity:0}
+.mn{position:absolute;box-sizing:border-box;border-radius:16px;opacity:0;color:#0B1530}
+.mn.h{background:#FFF3BF;border:4px solid #A16207;font:800 36px/1.15 Bri;text-align:center;display:flex;align-items:center;justify-content:center;padding:6px 10px}
+.mn.c{background:#FFDCC6;border:5px solid #C2410C;font:800 46px/1.1 Bri;text-align:center;display:flex;align-items:center;justify-content:center;padding:8px 16px}
+.mn.d{background:#DDF3E4;border:4px solid #15803D;font:400 34px/1.12 Fig;padding:8px 18px}
+.mn.d div{margin:0}
+.mn.d .t{font-family:FigB;font-weight:700}
+.mn.hl{box-shadow:0 0 0 9px #FFE600}
+#lg{position:absolute;right:60px;top:26px;display:flex;gap:18px;font:600 24px FigS}
+#lg span{display:flex;align-items:center;gap:7px}#lg i{display:inline-block;width:26px;height:18px;border-radius:4px;border:3px solid}
+#mq{position:absolute;left:60px;top:24px;font:700 30px FigB;color:#2060AF;width:1150px;line-height:1.15}
+#note{position:absolute;left:60px;bottom:56px;font:600 24px FigS;color:#0B1530;opacity:0}
+svg{position:absolute;left:0;top:0}
+#ring{position:absolute;left:1495px;top:90px;width:290px;height:290px;border-radius:50%;background:#fff;box-shadow:0 10px 28px rgba(60,70,90,.30);border:5px solid #fff;display:none}#nome{position:absolute;left:1445px;top:415px;width:390px;padding:10px 0;text-align:center;background:#FFE600;color:#0B1530;font:700 30px FigB;transform:rotate(-3deg);border-radius:4px;display:none}#ruolo{position:absolute;left:1440px;top:488px;width:400px;text-align:center;font:600 22px/1.3 FigS;color:#2060AF;display:none}
+
+.dark #ruolo{color:#9CC0F5}
+</style></head><body>
+<div id="bg"></div><svg id="sv" width="1920" height="1080"></svg>
+<div id="kick"></div><div id="ttl"></div><div id="sub"></div><div id="kq"></div><div id="lines"></div><img id="img"><div id="mq"></div><div id="lg"></div><div id="note"></div><div id="foot2"></div><div id="ring"></div><div id="nome">Prof.ssa Piera Caputi</div><div id="ruolo">Chimica applicata e nobilitazione dei materiali per i prodotti della moda</div><div id="foot2"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+let D=null;const $=i=>document.getElementById(i);
+function setData(d){D=d;document.body.className=d.dark?'dark':'light';
+ $('kick').textContent=d.kick||'';$('ttl').textContent=d.title||'';$('foot2').textContent=d.foot||'';
+ $('ttl').style.top=(d.ttop||140)+'px';$('ttl').style.left=(d.tleft||100)+'px';$('ttl').style.width=(d.twidth||1700)+'px';$('kick').style.left=(d.tleft||100)+'px';$('sub').style.left=(d.tleft||100)+'px';$('ttl').style.fontSize=(d.tsize||96)+'px';
+ $('sub').textContent=d.sub||'';$('sub').style.top=(d.stop||300)+'px';
+ $('kq').textContent=d.kq||'';$('kq').style.top=(d.kqtop||300)+'px';$('kq').style.color=d.dark?'#fff':'#0B1530';
+ const bg=$('bg');bg.innerHTML='';bg.style.display=d.dark?'block':'none';
+ if(d.dark){[['#2060AF',700,-200,-100],['#4a2f8f',600,1300,500],['#0f7aa6',500,800,-250]].forEach((c,i)=>{const e=document.createElement('i');e.style.cssText=`width:${c[1]}px;height:${c[1]}px;background:${c[0]};left:${c[2]}px;top:${c[3]}px`;bg.appendChild(e)})}
+ const L=$('lines');L.innerHTML='';L.style.top=(d.ltop||320)+'px';L.style.left=(d.lleft||100)+'px';L.style.width=(d.lwidth||1700)+'px';
+ (d.lines||[]).forEach((l,i)=>{const e=document.createElement('div');e.className='ln';e.id='l'+i;e.innerHTML=l.html;if(d.lsize)e.style.fontSize=d.lsize+'px';L.appendChild(e)});
+ L.style.display=(d.cols?'grid':'flex');if(d.cols){L.style.gridTemplateColumns='1fr '.repeat(d.cols)}
+ const im=$('img');if(d.img){im.src=d.img.src;im.style.cssText=`position:absolute;opacity:0;object-fit:contain;left:${d.img.x}px;top:${d.img.y}px;width:${d.img.w}px;height:${d.img.h}px`}else im.style.display='none';
+ // mappa
+ const sv=$('sv');sv.innerHTML='<defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="15" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#0B1530"/></marker></defs>';document.querySelectorAll('.mn').forEach(e=>e.remove());
+ $('mq').textContent=d.mq||'';$('lg').innerHTML=d.legend?d.legend:'';$('note').textContent=d.note||'';['ring','nome','ruolo'].forEach(i=>$(i).style.display=d.prof?'block':'none');
+ (d.nodes||[]).forEach((n,i)=>{const e=document.createElement('div');e.className='mn '+n.k;e.id='n'+i;e.style.cssText=`left:${n.x}px;top:${n.y}px;width:${n.w}px;`+(n.h?`height:${n.h}px`:'');
+   e.innerHTML=n.html;document.body.appendChild(e)});
+ (d.links||[]).forEach((k,i)=>{const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',k.d.replace(/\{b(\d+)\}/g,(m,i)=>{const e=document.getElementById('n'+i);return e.offsetTop+e.offsetHeight}));p.setAttribute('stroke','#0B1530');p.setAttribute('stroke-width','5');p.setAttribute('fill','none');if(!k.noarrow)p.setAttribute('marker-end','url(#ah)');p.id='p'+i;p.style.opacity=0;sv.appendChild(p)});
+}
+function measure(){return [...document.querySelectorAll('.mn')].map(e=>[e.offsetHeight,e.scrollHeight])}
+function render(t){
+ // fondo animato
+ document.querySelectorAll('#bg i').forEach((e,k)=>{const a=t*0.25+k*2;e.style.transform=`translate(${Math.sin(a)*120}px,${Math.cos(a*0.8)*80}px)`});
+ $('kick').style.opacity=ease((t-0.1)/0.5);$('ttl').style.opacity=ease((t-0.3)/0.7);$('sub').style.opacity=ease((t-(D.subt||1.0))/0.6);$('kq').style.opacity=ease((t-(D.kqt||0.4))/0.6);
+ if(D.img){$('img').style.opacity=ease((t-(D.img.t||0.3))/0.8)}
+ // righe con finestra
+ const ls=D.lines||[];let cur=-1;ls.forEach((l,i)=>{if(t>=l.t0)cur=i});
+ const win=D.win||99;
+ ls.forEach((l,i)=>{const e=$('l'+i);let vis=(i<=cur&&i>cur-win)||(l.always&&t>=l.t0);if(D.page&&cur>=0)vis=(Math.floor(i/D.page)===Math.floor(cur/D.page))&&t>=l.t0-0.0;e.style.display=vis?'block':'none';
+   const p=ease((t-l.t0)/0.45);e.style.opacity=vis?p*(i===cur?1:(l.dimm??0.55)):0;e.className='ln'+((t>=l.t0&&t<l.t1)?' on':'');
+   e.style.transform=`translateY(${14*(1-p)}px)`});
+ if(D.footp){const ci=Math.max(0,D.page?Math.floor(cur/D.page):cur);$('foot2').textContent=D.footp[Math.min(ci,D.footp.length-1)]}
+ // mappa
+ (D.nodes||[]).forEach((n,i)=>{const e=$('n'+i);const p=ease((t-n.t0)/0.5);e.style.opacity=p;e.style.transform=`translateY(${14*(1-p)}px)`;e.classList.toggle('hl',t>=n.t0&&t<n.t1)});
+ (D.links||[]).forEach((k,i)=>{const e=$('p'+i);e.style.opacity=ease((t-k.t0+0.3)/0.4)});
+ if(D.noteT!=null)$('note').style.opacity=ease((t-D.noteT)/0.5);
+ const g=1-ease((t-(D.dur-0.3))/0.3);document.body.style.opacity=1;
+}
+</script></body></html>
