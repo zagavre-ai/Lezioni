@@ -59,5 +59,5 @@ def assembla(pezzi,out,gain_db=None):
         I=float(r[r.rfind('I:'):].split('I:')[1].split('LUFS')[0]); gain_db=-16-I
         print('LUFS grezzo',I,'gain',gain_db)
     y=y*(10**(gain_db/20)); y=np.tanh(y*0.9)/0.9 if np.abs(y).max()>0.89 else y; scrivi(y)
-    sh(['ffmpeg','-v','error','-y','-i',W+'/seg/video.mp4','-i',wav,'-c:v','copy','-af','alimiter=limit=0.7:level=disabled','-c:a','aac','-b:a','192k','-ar','48000','-shortest',out])
+    sh(['ffmpeg','-v','error','-y','-i',W+'/seg/video.mp4','-i',wav,'-c:v','copy','-af','alimiter=limit=0.5:attack=5:release=60:level=disabled','-c:a','aac','-b:a','192k','-ar','48000','-shortest',out])
     return tl,gain_db

@@ -85,7 +85,7 @@ def stima(testi,gap=0.5):
     for s in testi:
         du=max(len(s)/14.0,1.5); o.append([t,t+du]); t+=du+gap
     return o
-def fai_mappa(mid,testi,wav,out,hold=4.0):
+def fai_mappa(mid,testi,wav,out,hold=3.0):
     T=frasi_wav(wav,len(testi)) if wav and os.path.exists(wav) else None
     if T is None: T=stima(testi)
     dur=T[-1][1]+hold

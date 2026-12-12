@@ -8,11 +8,13 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 pdfmetrics.registerFont(TTFont('Fig','/root/.fonts/Figtree-SemiBold.ttf'))
 def plain(h): return re.sub(r'\s+',' ',H.unescape(re.sub(r'<[^>]+>','',h))).strip()
+def rp(h,f):
+    with Rend() as r: r.png(h,f)
 def stills():
     """lista pagine: (png, [testo invisibile])"""
     os.makedirs(W+'/disp',exist_ok=True); P=[]; n=[0]
     def nuova(): n[0]+=1; return f'{W}/disp/p{n[0]:03d}.png'
-    with Rend() as r:
+    if True:
         # copertina
         f=nuova(); 
         render(W+'/sc/cop.html',dict(k=MATERIA.upper(),title=TITOLO,sub='',items=[],TI=[],img=img('IMG_INTRO'),foot=''),0,f,still=3); P.append((f,[MATERIA,TITOLO]))
@@ -24,7 +26,7 @@ def stills():
             p=PEZZI[pid]
             for tit,kw,cards in p['slides']:
                 f=nuova(); k=(f'0{p["arg"]} · {ARGT[p["arg"]]}' if p['arg'] else 'INTRODUZIONE').upper()
-                r.png(slide(k,tit,[c[0] for c in cards],on=None,kw=kw,pag=n[0],foot_on=False,prof=False),f)
+                rp(slide(k,tit,[c[0] for c in cards],on=None,kw=kw,pag=n[0],foot_on=False,prof=False),f)
                 P.append((f,[k,tit]+[plain(c[0]) for c in cards]+['Parole chiave: '+', '.join(kw)]))
             # dopo l'ultimo pezzo di ogni argomento: mappa e ripasso
             last={1:'A1',2:'A2b',3:'A3',4:'A4',5:'A5c'}.get(arg)

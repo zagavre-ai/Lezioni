@@ -41,6 +41,9 @@ def chain(x,y,n,step,s,r=22,cols=None,d0=0.0,dd=0.12,bonds=True,w=5,e=None):
     for i in range(n):
         c=(cols[i] if cols else BL); o+=cir(x+i*step,y,r,s,c,d=d0+i*dd,e=e)
     return o
+def imgbox(n,s=0,e=1):
+    bd=f'<div class="a"{at(s,e=e)} style="position:absolute;left:0;top:185px;width:1920px;height:640px;background:#fff;z-index:49"></div>'
+    return bd+f'<img class="a"{at(s,e=e)} src="file:///tmp/w/voci/scambio/moda-chimica-III-IV-lez01/img/{n}.png" style="position:absolute;left:480px;top:215px;width:960px;height:536px;object-fit:contain;background:#fff;border-radius:24px;box-shadow:0 14px 40px rgba(11,21,48,.22);z-index:50">'
 CAPS={}
 # --- testi delle voci (per le didascalie)
 V=json.load(open('/tmp/w/voci/scambio/moda-chimica-III-IV-lez01/testi_voci.json'))
@@ -58,6 +61,7 @@ def scene_AN1():
     h+=chip(430,805,'seme',5,fs=26)+chip(530,805,'libro o stelo',5,fs=26)+chip(700,805,'foglia',5,fs=26)+chip(810,805,'frutto',5,fs=26)
     h+=box(1000,590,430,170,'<b>Artificiali</b>: da polimeri già presenti in natura',6,'#F8FAFC',SK,fs=30)
     h+=box(1470,590,420,170,'<b>Sintetiche</b>: polimerizzazione di composti semplici',6,'#F8FAFC',SK,fs=30)
+    h+=imgbox('IMG_NATURALI')
     return h
 def scene_AN2():
     h='';c2='#E8873A'
@@ -161,6 +165,7 @@ def scene_AN5():
         for j,(r_,f_) in enumerate(zip(res,fl)): h+=box(x0+j*cw,y,cw-16,rh-16,r_,s,f_,'#0B1530',fs=28,d=0.5+j*0.3)
     # lignina
     h+=tx(60,745,'Lignina: iodosolforico →',6,fs=34,b=True)+cir(560,763,22,6,'#38BDF8',d=0.3)+tx(595,745,'azzurro (cellulosa pura)',6,fs=30)+cir(980,763,22,6,YE,d=1)+tx(1015,745,'giallo (lignificate)',6,fs=30)+tx(60,795,'Fluoroglucina →',6,fs=34,b=True)+cir(420,813,22,6,'#DC2626',d=1.6)+tx(455,795,'rosso',6,fs=30,d=1.6)
+    h+=imgbox('IMG_SAGGI')
     return h
 def scene_AN6():
     h=''
@@ -181,14 +186,15 @@ def scene_AN6():
     # parti
     h+=box(1400,620,480,110,'parti oltre il 30% del peso: etichetta separata',6,'#E6D4F5',VI,fs=28)+box(1400,750,480,90,'fodere: sempre',6,'#E6D4F5',VI,fs=32,d=0.8)
     h+=box(100,620,420,110,'ordine decrescente',7,'#FFF3B0','#E0B800',fs=34)+box(100,750,420,90,'percentuali',7,'#CDE8F7',SK,fs=34,d=0.5)+box(100,860,420,0,'',7)
+    h+=imgbox('IMG_ETICHETTA')
     return h
 def scene_AN7():
     h=''
     h+=box(560,230,800,110,'<b>Marchi di garanzia</b> facoltativi',0,'#FFF3B0','#E0B800',fs=48,e=1)
     h+=box(460,240,1000,110,'Segretariato Internazionale della Lana',1,'#CDE8F7',SK,fs=48,e=2)
-    h+=cir(960,560,140,2,'#fff',BL,10,e=3)+tx(800,520,'Pura Lana',2,fs=50,b=True,w=320,al='center',e=3)+tx(800,580,'Vergine',2,fs=50,b=True,w=320,al='center',e=3)+tx(560,740,'lana di tosa mai lavorata prima',2,fs=40,w=800,al='center',e=3)
-    h+=cir(960,540,140,3,'#fff',BL,10,e=4)+tx(800,500,'Misto Lana',3,fs=48,b=True,w=320,al='center',e=4)+tx(800,560,'Vergine',3,fs=48,b=True,w=320,al='center',e=4)+tx(460,730,'almeno il 25% di lana vergine, mischiata a un solo altro tipo di fibra',3,fs=36,w=1000,al='center',e=4)
-    for i,nm in enumerate(['seta','cotone','lino']): h+=cir(500+i*460,520,120,4,'#fff',BL,8,e=5)+tx(380+i*460,500,nm,4,fs=48,b=True,w=240,al='center',e=5)
+    h+=cir(960,560,140,2,'none',BL,10,e=3)+tx(800,520,'Pura Lana',2,fs=50,b=True,w=320,al='center',e=3)+tx(800,580,'Vergine',2,fs=50,b=True,w=320,al='center',e=3)+tx(560,740,'lana di tosa mai lavorata prima',2,fs=40,w=800,al='center',e=3)
+    h+=cir(960,540,140,3,'none',BL,10,e=4)+tx(800,500,'Misto Lana',3,fs=48,b=True,w=320,al='center',e=4)+tx(800,560,'Vergine',3,fs=48,b=True,w=320,al='center',e=4)+tx(460,730,'almeno il 25% di lana vergine, mischiata a un solo altro tipo di fibra',3,fs=36,w=1000,al='center',e=4)
+    for i,nm in enumerate(['seta','cotone','lino']): h+=cir(500+i*460,520,120,4,'none',BL,8,e=5)+tx(380+i*460,500,nm,4,fs=48,b=True,w=240,al='center',e=5)
     h+=tx(300,760,'esistono marchi simili anche per seta, cotone e lino',4,fs=40,w=1320,al='center',e=5)
     h+=box(300,300,1320,110,'tolleranze sulle percentuali: dal 2% al 5%',5,'#CFEFD9',GR,fs=52,e=6)+tx(300,470,'più rigide per le fibre naturali di alto pregio',5,fs=40,w=1320,al='center',e=6,d=0.8)
     h+=tx(300,240,'Etichetta di manutenzione (UNITEX): non obbligatoria',6,fs=40,w=1320,al='center',b=True,e=7)
