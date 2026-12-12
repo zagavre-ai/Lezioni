@@ -59,9 +59,9 @@ def copertina_html(tondo, img=True, hi=-1, page=None):
     if tondo:
         h+='<div class=ring></div>'
         h+=f'<div class=band><div class=n>Prof.ssa Piera Caputi</div><div class=m>{MAT}</div></div>'
-        h+=f'<img class=fig src="file://{imgpath("IMG_copertina")}" style="left:1500px;top:440px;width:340px;height:520px">'
+        h+=f'<div class=fig style="left:1500px;top:440px;width:340px;height:520px;background:url(file://{imgpath("IMG_copertina")}) 52% center/auto 100% no-repeat"></div>'
     else:
-        h+=f'<img class=fig src="file://{imgpath("IMG_copertina")}" style="left:1180px;top:120px;width:680px;height:880px">'
+        h+=f'<div class=fig style="left:1180px;top:110px;width:680px;height:880px;background:url(file://{imgpath("IMG_copertina")}) 52% center/auto 100% no-repeat"></div>'
     h+=f'<div class=foot><div>{MAT}</div><div>{"Pagina "+str(page) if page else ""}</div></div>'
     return h
 def argomenti_html(hi, page):

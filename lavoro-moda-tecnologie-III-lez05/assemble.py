@@ -71,7 +71,7 @@ def main(check_only=False):
                 else:
                     path=f'{VOX}/{f}.wav'
                     if not os.path.exists(path): continue
-                    x=rdwav(path); lv=meter.integrated_loudness(x); g=10**((-16-lv)/20) if lv>-70 else 1
+                    x=rdany(path); lv=meter.integrated_loudness(x); g=10**((-16-lv)/20) if lv>-70 else 1
                     n=int(0.03*SR); x=x*g; x[:n]*=np.linspace(0,1,n)[:,None]; x[-n:]*=np.linspace(1,0,n)[:,None]
                     put(x,o+t0)
                     ev_all.append((p,f,o+t0,len(x)/SR))
