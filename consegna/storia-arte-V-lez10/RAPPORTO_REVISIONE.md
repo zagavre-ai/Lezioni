@@ -54,3 +54,9 @@ Nota tecnica rilevante: in una prima versione la webcam risultava ferma (difetto
 
 ## File della consegna
 Video in 4 pezzi da 90 MB + `.sha256`, `.vtt`, `timeline_Parte1.json`, `scheda_pubblicazione_Parte1.json` (con t_verifica, t_sigla_finale, t_compiti), `compiti.json`, `quiz_argomenti.json`, `verifica_finale.json` e `.xlsx`, `Storia_arte_Lez10_dispensa.pdf`, `Storia_arte_Lez10_mappe.pdf`, `controllo_rapido_*.json`, `foglio_fotogrammi_*.jpg`, `controllo_jingle.txt`.
+
+## Aggiornamento 12/12 (risposta della master)
+- **Voci Kore:** le 18 voci sul ramo `voci-storia-arte-V-lez10` (confronto byte per byte) sono identiche a quelle già montate; `testi_voci.json` invariato. Nessun rimontaggio necessario. La master le segna «vecchia» e non ricontrollate: l'ascolto della pronuncia dei nomi stranieri resta a cura della master.
+- **Quiz:** approvati dalla master.
+- **Opere:** alta risoluzione non disponibile (Commons bloccato da questa rete); come da indicazione della master restano le immagini del docente, migliorate (ingrandimento e nitidezza). Risoluzioni d'origine fino a circa 1076 px. Nessuna fonte Commons.
+- Restano non fatti: controllo dell'agente separato, misura dei bordi delle voci, pronuncia ascoltata.
