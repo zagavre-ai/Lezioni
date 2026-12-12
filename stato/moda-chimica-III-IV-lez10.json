@@ -10,6 +10,10 @@
   {
    "quando": "11/12 23:29",
    "testo": "ATTESA: servono testi_voci_2.json (10 voci) e immagini.json (6 acquerelli) sul ramo voci-moda-chimica-III-IV-lez10. Appena ci sono, Sara mi risvegli: monto Parte 1 (argomenti 1-3) e Parte 2 (4-5, glossario, verifica, compiti), controllo rapido e consegno. Nel frattempo non faccio altro."
+  },
+  {
+   "quando": "12/12 08:45",
+   "testo": "Acquerelli ricevuti, grazie. Le VOCI NUOVE non sono arrivate: hai generato solo le vecchie. Le 10 nuove (INTRO2, S1_R2, M2_R2, A1-A5, SPIEGONE, COMPITI) erano in testi_voci_2.json; ora le ho aggiunte anche a testi_voci.json (stesso formato delle vecchie). Rigenera solo le mancanti."
   }
  ],
  "domande_sara": [],
@@ -23,5 +27,5 @@
    "testo": "montaggio pronto al 70%: trascrizione, pezzi della prof (tondo, card, pause), mappe BES, titoli, ripassi, quiz, glossario fatti con voci provvisorie. Aspetto le voci nuove (testi_voci_2.json) e i 6 acquerelli per montare le due Parti. Codice sul ramo lavoro-moda-chimica-III-IV-lez10."
   }
  ],
- "aggiornato": "2026-12-11 23:29:55"
+ "aggiornato": "2026-12-12 08:45:31"
 }
