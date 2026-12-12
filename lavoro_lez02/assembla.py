@@ -48,7 +48,7 @@ def main(out='Chimica_Lez2_Parte1_1080p.mp4'):
     for i in range(1,len(seq)):
         n=seq[i]; p=seq[i-1]; b=starts[n]
         if n in ('SF','CI'): continue
-        off=b-0.2 if p.startswith('D') else b-1.7
+        off=b-0.2 if p.startswith('D') else (b-1.9 if p.startswith('M') else b-0.9)
         s=int(round(off*SR)); bus[s:s+len(trans)]+=trans
     tot_s=tot/FPS; bus=bus[:int(round(tot_s*SR))]
     np.save('out/bus.npy',bus)

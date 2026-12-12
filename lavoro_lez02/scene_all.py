@@ -27,7 +27,7 @@ def esc(s): return s.replace('&','&amp;')
 # ---------- carte titolo
 def titolo(k,wd='out'):
     d={'dark':1,'kick':f'ARGOMENTO {k}','title':ARG[k-1],'ttop':380,'tsize':110,'foot':foot(PAG[f'T{k}']),'sub':'','stop':700}
-    return render_kscene(f'T{k}',d,5.0,[],[(SND+'titolo.wav',0.2,0)],[0.1,0.3,1.0],wd)
+    return render_kscene(f'T{k}',d,4.0,[],[(SND+'titolo.wav',0.2,0)],[0.1,0.3,1.0],wd)
 # ---------- pillola
 def pillola(k,wd='out'):
     w,D,st,real=V(f'S{k}'); 
@@ -42,7 +42,7 @@ def pillola(k,wd='out'):
 # ---------- quiz
 def quiz(k,wd='out'):
     d={'dark':1,'kick':f'QUIZ · ARGOMENTO {k}','title':'Quiz','ttop':300,'tsize':150,'sub':f'Cinque domande su «{ARG[k-1]}». {QSUB}.','stop':560,'foot':foot(PAG[f'Q{k}'])}
-    return render_kscene(f'Q{k}',d,6.0,[],[(SND+'quiz.wav',0.5,0)],[0.1,0.3,1.0],wd)
+    return render_kscene(f'Q{k}',d,5.0,[],[(SND+'quiz.wav',0.5,0)],[0.1,0.3,1.0],wd)
 # ---------- mappe
 COL=[(30,610),(655,610),(1280,610)]
 MAPS={
@@ -152,7 +152,7 @@ def mappa4(wd='out',tail=4.0):
     d={'mq':'Quali sono le classificazioni e le analisi di laboratorio?','legend':legenda(),'nodes':nodes,'links':links,'foot':foot(PAG['M4'])}
     return render_kscene('M4',d,dur,[(w,off)],[],[l['t0'] for l in links]+[n_['t0'] for n_ in nodes]+[n_['t1'] for n_ in nodes]+[0.0],wd)
 # ---------- approfondimenti
-IMGA={'A2_ARRICCIATURA':['IMG_pecora_merino'],'A3_SCALDA':['IMG_maglione_gomitoli'],'A5_AUTOACCENSIONE':['IMG_ciocca_sucida'],'A6_FIBRE_NOBILI':['IMG_capra_angora','IMG_alpaca']}
+IMGA={'A2_ARRICCIATURA':['IMG_pecora_merino'],'A3_SCALDA':['IMG_maglione_gomitoli'],'A5_AUTOACCENSIONE':['IMG_ciocca_sucida'],'A6_FIBRE_NOBILI':['IMG_fibre_nobili']}
 def approfondimento(code,pagina,wd='out'):
     nome={'A2':'A2_ARRICCIATURA','A3':'A3_SCALDA','A5':'A5_AUTOACCENSIONE','A6':'A6_FIBRE_NOBILI'}[code]
     w,D,st,real=V(nome); n=len(st); T=json.load(open('contenuti_cache.json'))[nome]
@@ -196,7 +196,7 @@ def mappaf(wd='out',tail=4.0):
     d={'mq':'La lana: mappa finale','legend':legenda(),'nodes':nodes,'links':links,'foot':foot(PAG['MF'])}
     return render_kscene('MF',d,dur,[(w,off)],[],[l['t0'] for l in links]+[n_['t0'] for n_ in nodes]+[n_['t1'] for n_ in nodes]+[0.0],wd)
 def verifica(wd='out'):
-    w,D,st,real=V('V_VERIFICA'); off=1.0
+    w,D,st,real=V('V_VERIFICA'); off=3.8
     d={'dark':1,'kick':'VERIFICA FINALE','title':'Verifica di sbarramento','ttop':300,'tsize':110,'sub':'Nove domande · serve almeno l’80% per continuare','stop':620,'foot':foot(PAG['VF'])}
     return render_kscene('VF',d,off+D+2.0,[(w,off)],[(SND+'quiz.wav',0.5,0)],[0.1,0.3,1.0],wd)
 def compiti_intro(wd='out'):
@@ -212,10 +212,10 @@ def compiti(wd='out'):
         lines.append({'html':f'<b>{ord_[k]} compito</b><br>{esc(txt)}','t0':t0,'t1':t1})
     lines.append({'html':esc(T[11]),'t0':st[11]+off,'t1':off+D+0.5})
     d={'dark':1,'kick':'COMPITI','title':'Compiti','tsize':70,'ttop':135,'ltop':300,'lsize':40,'win':1,'lines':lines,'foot':foot(PAG['COMPITI']),'footp':[foot(PAG['COMPITI']+i) for i in range(len(lines))]}
-    return render_kscene('CO',d,off+D+2.5,[(w,off)],[],[0.1]+[l['t0'] for l in lines],wd)
+    return render_kscene('CO',d,off+D+1.0,[(w,off)],[],[0.1]+[l['t0'] for l in lines],wd)
 # ---------- copertina
 def copertina(wd='out'):
-    w,D,st,real=V('INTRO1_R2'); off=0.8
+    w,D,st,real=V('INTRO1_R2'); off=3.0
     ln=[{'html':esc(a),'t0':off+st[1]+0.8+i*(max(1.5,(D-st[1])*0.8)/4),'t1':off+D+9,'always':True} for i,a in enumerate(ARG)]
     d={'dark':1,'kick':'VIDEOLEZIONE','title':'Lana','tsize':170,'ttop':140,'sub':MATERIA,'stop':400,'ltop':520,'lsize':40,'lwidth':1700,'lines':ln,'foot':foot(PAG['COPERTINA'])}
     return render_kscene('COP',d,off+D+0.8,[(w,off)],[(SND+'titolo.wav',0.1,0)],[0.1,0.3,1.0]+[l['t0'] for l in ln],wd)

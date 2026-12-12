@@ -14,7 +14,7 @@ Prof.ssa Caputi · Tecnico Sistema Moda III-IV · modello «Gonna» con la grafi
 - Voci Kore: {'tutte le 7 voci nuove inserite' if voci_ok else '**7 voci nuove NON ancora arrivate: copertina, approfondimenti, verifica e compiti sono muti (segnaposto)**'}.
 
 ## 2. Docente: pezzi e tagli (tabella dei bordi)
-Tagli solo nelle pause, sull'energia del segnale (energia massima ai punti di taglio ≤ 0,023); tolti i riempitivi («Um», «Uh»); pause oltre 1,2 s portate a circa 0,6 s tra due frasi, oltre 2,5 s a circa 1 s. Minuto = minuto nel video finale.
+Tagli solo nelle pause, sull'energia del segnale (energia massima ai punti di taglio ≤ 0,023); tolti i riempitivi («Um», «Uh»); pause oltre 1,2 s portate a circa 0,6 s tra due frasi, oltre 2,5 s a circa 1 s. Minuto = minuto nel video finale. Tabella ricavata dalla trascrizione automatica per segmenti: il segmento di confine tra due pezzi può comparire in entrambi.
 
 {bordi.tabella(tl)}
 
@@ -35,6 +35,9 @@ polipeppetidica → polipeptidica · ottenute → ottenuta · autaccensione → 
 - Mappa 1: «Proteine non solforate» come sul suo disegno (da verificare); «S-S» spiegato in nota («ponte a disolfuro»).
 - Le vecchie voci Kore M2, S2, RF1, GL1 dicono «pH» senza spiegarlo: a schermo l'ho spiegato (pH = misura dell'acidità).
 
+## 5 bis. Scelte fedeli alla prof
+Quiz e verifica dal materiale della prof (approvati dalla master); compiti con le sue parole esatte; dove il PDF e la voce della prof non coincidono ho tenuto le parole del PDF nelle card solo se dette da lei, altrimenti la card non c'è; numeri come li dice lei, senza calcoli.
+
 ## 6. Proposte di taglio (NON applicate: decide Sara)
 Non ne ho: il materiale è di 44 minuti e il video finale dura {ctrl['durata_min']} min con le aggiunte, quindi si resta in una sola Parte.
 
@@ -50,8 +53,9 @@ Transizioni: `trans.wav` a ogni cambio di pezzo, dissolvenze di 0,3 s.
 Pagine: 76 (dispensa A4 orizzontale, stessa grafica delle slide, strato di testo invisibile) + PDF delle mappe (copertina «MAPPE», 4 mappe + mappa finale).
 
 ## 9. NON verificato / limiti
-- Il controllo dell'agente separato è fatto sul foglio dei fotogrammi e sul json, non ho riguardato il video.
-- Le voci nuove sono da trascrivere e confrontare appena arrivano (numeri, nomi stranieri: Mohair, Cashmere, Kashmir, Alpaca).
+- Il controllo dell'agente separato è fatto sul foglio dei fotogrammi e sul json, non ho riguardato il video. Sul foglio: in alcune slide (es. 11:03) la voce «Parole chiave» compare senza voci sotto (da migliorare).
+- Le pause mute sono state portate sotto 2,5 s accorciando le schede titolo (4 s) e quiz (5 s) e anticipando `trans.wav` sulle mappe.
+- Voci nuove (INTRO1_R2, A2, A3, A5, A6, V_VERIFICA, COMPITI): trascritte e confrontate col testo parola per parola; le uniche differenze sono numeri scritti in cifre dalla trascrizione e grafie di Mohair/Cashmere/Kashmir (la trascrizione automatica le rende «moer», «cashmir»): **la pronuncia dei nomi stranieri non l'ho riascoltata, la master deve controllarla**. Ampiezza nei bordi 0,000. Quiz: primo suono dello scatto a +0,502 s dall'inizio della scheda (scarto 0,002 s, un fotogramma è 0,033 s).
 - Le voci Kore vecchie (INTRO1, S1–S4, M1–M4, MF, GL1, RF1) sono quelle della master del 22/11: bordi misurati (alcune sopra 0,03 prima della dissolvenza, ora con dissolvenza di 20/40 ms); non le ho riascoltate una a una.
 - Card: scritte di 40 px sulle slide della prof; pillole e glossario a 34–36 px; mappe a 34 px.
 - Nelle slide della prof alcune «Parole chiave» con sigle (es. «pH 7 - 8») non hanno la spiegazione scritta accanto: da migliorare.

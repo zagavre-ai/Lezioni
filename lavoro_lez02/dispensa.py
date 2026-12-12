@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # Dispensa A4 orizzontale e PDF delle mappe, dai fotogrammi del video finale (stesse slide, stesso ordine).
-import json, os, subprocess, sys
+import json, os, subprocess, sys, html
 from PIL import Image
 from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import A4, landscape
@@ -54,7 +54,7 @@ def pdf(V,tl,out,mappe=False):
         f=f'out/pg/p{num:03d}.jpg'; frame(V,t,f)
         c.drawImage(f,0,y0,W,ih)
         to=c.beginText(5,H-12); to.setTextRenderMode(3); to.setFont('Helvetica',6)
-        for r in testo: to.textLine(r[:150].encode('latin-1','replace').decode('latin-1'))
+        for r in testo: r=html.unescape(r); to.textLine(r[:150].encode('latin-1','replace').decode('latin-1'))
         c.drawText(to); c.showPage()
     if mappe:
         # copertina identica a quella delle slide con in più MAPPE
