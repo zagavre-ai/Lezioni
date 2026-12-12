@@ -1,0 +1,233 @@
+{
+ "materia": "Chimica applicata e nobilitazione dei materiali per i prodotti della moda",
+ "titolo": "Fibre vegetali · Parte 2",
+ "durata_s": 2935.68,
+ "argomenti": [
+  {
+   "n": 4,
+   "titolo": "Juta, kenaf e sunn",
+   "inizio_s": 69.851,
+   "quiz_s": 828.458
+  },
+  {
+   "n": 5,
+   "titolo": "Il ramiè",
+   "inizio_s": 902.125,
+   "quiz_s": 1420.875
+  },
+  {
+   "n": 6,
+   "titolo": "Fibre minori, da foglia, da frutto e alghe",
+   "inizio_s": 1502.041,
+   "quiz_s": 2087.615
+  },
+  {
+   "n": 7,
+   "titolo": "Saggi e analisi delle fibre vegetali",
+   "inizio_s": 2170.948,
+   "quiz_s": 2569.818
+  }
+ ],
+ "quiz": {
+  "Q4": {
+   "title": "Quiz 4 · Juta, kenaf e sunn",
+   "items": [
+    {
+     "p": "Come si chiama anche la juta?",
+     "a": "Canapa di Calcutta",
+     "w": [
+      "Canapa della Guinea",
+      "Canapa di Manila"
+     ],
+     "ref": "La juta è detta anche canapa di Calcutta."
+    },
+    {
+     "p": "Quando si raccoglie la juta?",
+     "a": "Quando si formano le prime capsule con i semi",
+     "w": [
+      "A maturazione completa della pianta",
+      "Quando la capsula è bruna e lo stelo scuro"
+     ],
+     "ref": "La raccolta non avviene a maturazione completa, ma quando si formano le prime capsule."
+    },
+    {
+     "p": "Quale caratteristica ha la juta rispetto all'acqua?",
+     "a": "È molto igroscopica: assorbe fino al venticinque per cento di acqua",
+     "w": [
+      "È resistente all'acqua marina, per questo si usa per i cordami",
+      "Non assorbe acqua e resta sempre asciutta"
+     ],
+     "ref": "La juta assorbe fino al venticinque per cento di acqua."
+    },
+    {
+     "p": "Che cos'è il kenaf?",
+     "a": "La canapa della Guinea, una fibra liberiana",
+     "w": [
+      "La canapa di Calcutta, una fibra liberiana",
+      "Il lino della Nuova Zelanda, una fibra da foglie"
+     ],
+     "ref": "Il kenaf, o canapa della Guinea, è una fibra liberiana."
+    },
+    {
+     "p": "Come si riconosce il sunn al microscopio?",
+     "a": "Dal lume largo e ovale",
+     "w": [
+      "Dalla punta a spatola arrotondata",
+      "Dalla sezione a forma di V o di S"
+     ],
+     "ref": "Il lume del sunn è più largo di quello della canapa e di forma ovale."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Il ramiè",
+   "items": [
+    {
+     "p": "Con quale macchinario si fa la decorticazione meccanica del ramiè?",
+     "a": "Il raspador",
+     "w": [
+      "La strigliatura",
+      "L'autoclave"
+     ],
+     "ref": "I fusti del ramiè si decorticano con il raspador."
+    },
+    {
+     "p": "Perché il ramiè non si macera con i metodi tradizionali?",
+     "a": "Perché i fusti sono piuttosto grossi",
+     "w": [
+      "Perché i fusti sono troppo sottili e fragili",
+      "Perché la fibra è già priva di gomme e pectine"
+     ],
+     "ref": "I fusti sono piuttosto grossi e non possono essere macerati con i metodi tradizionali."
+    },
+    {
+     "p": "In che cosa consiste la degommatura del ramiè?",
+     "a": "In un bagno di NaOH, cioè soda caustica, per circa ventiquattro ore",
+     "w": [
+      "In un bagno di acido nitrico per dieci minuti",
+      "In un bagno di carbonato di sodio a caldo"
+     ],
+     "ref": "Per la degommatura si usa NaOH per circa ventiquattro ore."
+    },
+    {
+     "p": "Che aspetto ha il ramiè grezzo?",
+     "a": "È grigio-verdastro, con filamenti ancora uniti da cere, pectine e gomme",
+     "w": [
+      "È bianco lucente, con fibre già degommate e candeggiate",
+      "È bruno e irregolare, con nodi e impurità silicee"
+     ],
+     "ref": "Il ramiè grezzo è grigio-verdastro e contiene ancora gomme, pectine e cere."
+    },
+    {
+     "p": "A che cosa serve il ramiè extrafino?",
+     "a": "Alla biancheria e ai tessuti pregiati, come i tendaggi",
+     "w": [
+      "Alla produzione di tappezzerie",
+      "Alla produzione di carta fine e filigranata"
+     ],
+     "ref": "Il ramiè extrafino si usa per biancheria e tessuti pregiati come i tendaggi."
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · Fibre minori, da foglia, da frutto e alghe",
+   "items": [
+    {
+     "p": "Perché la canapa di Manila si usa per cordami e reti?",
+     "a": "È molto tenace e flessibile e resiste all'acqua marina",
+     "w": [
+      "È corta, bruna e molto resistente, con impurezze silicee",
+      "È rigida, bianco-avorio e lunga fino a un metro"
+     ],
+     "ref": "Resiste all'acqua marina ed è molto tenace e flessibile."
+    },
+    {
+     "p": "Come si presenta il sisal?",
+     "a": "Come una fibra bianco-avorio, resistente ma rigida",
+     "w": [
+      "Come una fibra bruna, corta e irregolare, con nodi",
+      "Come una fibra bianca lucente, molto fine e simile alla seta"
+     ],
+     "ref": "Il sisal è bianco-avorio, resistente ma molto rigido."
+    },
+    {
+     "p": "Quali fibre dà il cocco e a che cosa servono?",
+     "a": "Fibre brune, molto resistenti, per zerbini e spazzole",
+     "w": [
+      "Fibre bianco-avorio, rigide, per cordami e reti",
+      "Fibre bianche, lucenti e molto fini, per biancheria"
+     ],
+     "ref": "Le fibre di cocco sono corte e molto resistenti e si usano per zerbini e spazzole."
+    },
+    {
+     "p": "Da che cosa derivano le fibre alginiche?",
+     "a": "Dalle alghe",
+     "w": [
+      "Dai frutti, come il cocco",
+      "Dalle foglie, come la canapa di Manila"
+     ],
+     "ref": "Le fibre alginiche derivano dalle alghe, ad esempio del genere conferva."
+    },
+    {
+     "p": "Con quale nome commerciale sono note le fibre alginiche molto fini e brillanti?",
+     "a": "Seta marina",
+     "w": [
+      "Erba della Cina",
+      "Canapa di Calcutta"
+     ],
+     "ref": "A livello commerciale sono conosciute come seta marina."
+    }
+   ]
+  },
+  "Q7": {
+   "title": "Quiz 7 · Saggi e analisi delle fibre vegetali",
+   "items": [
+    {
+     "p": "Come si distingue la juta dall'ibisco al microscopio?",
+     "a": "La juta non ha marcate striature longitudinali e ha sezioni pulite",
+     "w": [
+      "La juta ha fibre cementate da sostanze incrostanti",
+      "La juta ha marcate striature longitudinali e sezioni incrostate"
+     ],
+     "ref": "Nella juta mancano le marcate striature longitudinali e le sezioni appaiono pulite."
+    },
+    {
+     "p": "Che colore dà il ramiè nel saggio con ipoclorito di calcio dopo l'acido nitrico?",
+     "a": "Giallo, mentre la canapa di Manila è rossa",
+     "w": [
+      "Rosso, mentre la canapa di Manila è gialla",
+      "Incolore, mentre la canapa di Manila è rossa"
+     ],
+     "ref": "Il ramiè risulta giallo, la canapa di Manila rossa."
+    },
+    {
+     "p": "Come si distingue il cocco dalla canapa di Manila?",
+     "a": "Con le ceneri, ferrocianuro di potassio e acido cloridrico diluito: il cocco dà blu intenso",
+     "w": [
+      "Con acido nitrico e ipoclorito di calcio: il cocco dà giallo",
+      "Con la fluoroglucina: il cocco diventa rosso sangue"
+     ],
+     "ref": "Il cocco dà una colorazione blu intensa; la canapa di Manila resta incolore o appena azzurrina."
+    },
+    {
+     "p": "Come sono le ceneri del sisal?",
+     "a": "Calcaree, solubili in acido cloridrico",
+     "w": [
+      "Silicee, insolubili in acido cloridrico",
+      "Grigiastre, molto fini e impalpabili"
+     ],
+     "ref": "Le ceneri del sisal sono calcaree e solubili in acido cloridrico; quelle della canapa di Manila sono silicee."
+    },
+    {
+     "p": "Perché è importante riconoscere la fibra?",
+     "a": "Perché ogni fibra reagisce in modo diverso a basi, acidi, candeggi e lavaggi",
+     "w": [
+      "Perché tutte le fibre reagiscono allo stesso modo ad acidi e basi",
+      "Perché la fibra determina soltanto il colore del tessuto finito"
+     ],
+     "ref": "Ogni fibra si comporta in modo diverso; candeggi o lavaggi errati possono degradare il tessuto quasi subito."
+    }
+   ]
+  }
+ }
+}

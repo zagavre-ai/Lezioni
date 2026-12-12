@@ -1,0 +1,177 @@
+{
+ "materia": "Chimica applicata e nobilitazione dei materiali per i prodotti della moda",
+ "titolo": "Fibre vegetali · Parte 1",
+ "durata_s": 2596.66,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Origine delle fibre vegetali e macerazione",
+   "inizio_s": 68.685,
+   "quiz_s": 289.331
+  },
+  {
+   "n": 2,
+   "titolo": "Il lino",
+   "inizio_s": 375.698,
+   "quiz_s": 1470.001
+  },
+  {
+   "n": 3,
+   "titolo": "La canapa",
+   "inizio_s": 1555.701,
+   "quiz_s": 2502.068
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Origine delle fibre vegetali e macerazione",
+   "items": [
+    {
+     "p": "Dove si trovano le fibre tessili nel fusto di una pianta?",
+     "a": "Nel floema, cioè nei vasi liberiani vicini alla corteccia",
+     "w": [
+      "Nel legno, cioè nella zona centrale cilindrica del fusto",
+      "Nello xilema, cioè nei vasi legnosi fortemente lignificati"
+     ],
+     "ref": "Le fibre tessili si estraggono dai vasi liberiani, il floema, situati vicino alla corteccia."
+    },
+    {
+     "p": "Da che cosa sono saldati tra loro i vasi liberiani?",
+     "a": "Da sostanze pectiche",
+     "w": [
+      "Da pareti fortemente lignificate",
+      "Da grassi e cere"
+     ],
+     "ref": "I vasi liberiani sono saldati tra loro da sostanze pectiche e sono fatti di cellule di cellulosa poco lignificate."
+    },
+    {
+     "p": "Che cos'è il cambio?",
+     "a": "Un tessuto meristematico aderente al legno",
+     "w": [
+      "Un tessuto di vasi liberiani vicino alla corteccia",
+      "Una zona centrale cilindrica di cellule tubolari"
+     ],
+     "ref": "Il cambio è un tessuto meristematico che aderisce al legno."
+    },
+    {
+     "p": "Qual è lo scopo della macerazione?",
+     "a": "Rendere solubili le sostanze pectiche e gommose per separare la fibra dalla parte legnosa",
+     "w": [
+      "Eliminare le fibre corte o annodate dal filato",
+      "Rompere le parti legnose tramite battitura"
+     ],
+     "ref": "La macerazione scioglie le sostanze pectiche e gommose che tengono unita la fibra alla parte legnosa."
+    },
+    {
+     "p": "Come può essere la macerazione?",
+     "a": "Un processo chimico-fisico o microbiologico",
+     "w": [
+      "Un processo solo meccanico di rottura dello stelo",
+      "Un processo di mercerizzazione per dare brillantezza"
+     ],
+     "ref": "La professoressa la definisce un processo chimico-fisico o microbiologico."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Il lino",
+   "items": [
+    {
+     "p": "Quale maturazione del lino dà il lino bianco, pregiato e resistente?",
+     "a": "La maturazione gialla",
+     "w": [
+      "La maturazione verde",
+      "La maturazione bruna"
+     ],
+     "ref": "Con la maturazione gialla, quando la capsula è giallognola, si ottiene il lino bianco."
+    },
+    {
+     "p": "Quale macerazione del lino dà risultati migliori, anche se richiede più tempo?",
+     "a": "Quella in acqua corrente",
+     "w": [
+      "Quella in acqua stagnante",
+      "Quella a prato o a rugiada"
+     ],
+     "ref": "Il procedimento in acqua corrente richiede più tempo, ma è il più adeguato a ottenere la qualità migliore."
+    },
+    {
+     "p": "A che serve la pettinatura del lino?",
+     "a": "A eliminare le fibre corte o annodate",
+     "w": [
+      "A rompere le parti legnose della pianta",
+      "A eliminare i frammenti legnosi tramite battitura"
+     ],
+     "ref": "La pettinatura elimina le fibre corte o annodate."
+    },
+    {
+     "p": "Che aspetto ha il lino al microscopio?",
+     "a": "Striature trasversali e nodi, come una canna di bambù",
+     "w": [
+      "Sezione poligonale con lume ovale o sferico ben visibile",
+      "Fibre leggermente striate con sezione a V o a S"
+     ],
+     "ref": "Le striature trasversali marcate e i nodi danno al filamento l'aspetto di una canna di bambù."
+    },
+    {
+     "p": "Che cosa succede al lino messo cinque minuti nella fluoroglucina?",
+     "a": "Resta incolore",
+     "w": [
+      "Vira al rosa pallido",
+      "Diventa rosso sangue"
+     ],
+     "ref": "Il lino resta incolore, la canapa vira al rosa pallido e la juta al rosso sangue."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · La canapa",
+   "items": [
+    {
+     "p": "Come si chiamano le piante maschili di canapa, che danno un tiglio di qualità superiore?",
+     "a": "Canavatella",
+     "w": [
+      "Canapaccio",
+      "Cafuoc"
+     ],
+     "ref": "Le piante maschili si chiamano canavatella e danno un tiglio di qualità superiore."
+    },
+    {
+     "p": "Che cosa influenza la finezza della fibra di canapa?",
+     "a": "La densità della semina",
+     "w": [
+      "Il trattamento con carbonato di sodio",
+      "La lunghezza dei fasci di filamenti liberiani"
+     ],
+     "ref": "Con una semina fitta gli steli sono sottili e le fibre più fini; con una semina rada la pianta si ramifica e la fibra è più grossolana."
+    },
+    {
+     "p": "Che cos'è la scavezzatura nella decanapulazione?",
+     "a": "La rottura dello stelo",
+     "w": [
+      "La battitura per separare la fibra",
+      "L'eliminazione dei grassi e delle scorie legnose"
+     ],
+     "ref": "La scavezzatura è la rottura dello stelo; la maciullatura è la battitura."
+    },
+    {
+     "p": "Che cos'è la stoppa?",
+     "a": "Un sottoprodotto: fibre più corte, ancora parzialmente sporche di residui legnosi",
+     "w": [
+      "Un sottoprodotto: residui legnosi ricchi di cellulosa",
+      "La qualità migliore, con fibra fine, lunga e lucida"
+     ],
+     "ref": "I canapuli sono residui legnosi ricchi di cellulosa; la stoppa è fatta di fibre più corte, ancora un po' sporche."
+    },
+    {
+     "p": "Che cosa succede alla canapa nel saggio di immersione dopo il carbonato di sodio e la trielina?",
+     "a": "Si imbeve d'acqua in fretta e affonda",
+     "w": [
+      "Galleggia per alcuni minuti sull'acqua",
+      "Si scioglie completamente lasciando intatto il cotone"
+     ],
+     "ref": "La canapa si imbeve rapidamente e affonda; il lino, invece, galleggia per alcuni minuti."
+    }
+   ]
+  }
+ }
+}
