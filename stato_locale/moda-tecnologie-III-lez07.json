@@ -1,6 +1,10 @@
 {
  "tag": "moda-tecnologie-III-lez07",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -13,7 +17,11 @@
   {
    "quando": "11/12 21:57",
    "testo": "ripresa 11/12, modello Gonna"
+  },
+  {
+   "quando": "12/12 08:53",
+   "testo": "fatto: materiale, regole, struttura 2 Parti (A1-5 / A6-9), tondo, pdf in frasi. In corso: trascrizione parola per parola, poi scene e montaggio. Manca: scene, montaggio, controlli, consegna"
   }
  ],
- "aggiornato": "2026-12-11 21:58:52"
+ "aggiornato": "2026-12-12 08:53:23"
 }
