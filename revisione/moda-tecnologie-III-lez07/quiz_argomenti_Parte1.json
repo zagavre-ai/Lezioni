@@ -1,0 +1,277 @@
+{
+ "Q1": {
+  "title": "Quiz 1 · Trattamenti e sistemi di macchine",
+  "items": [
+   {
+    "p": "Quali due parametri si valutano per scegliere il trattamento di nobilitazione?",
+    "a": "La composizione chimico-fibrosa del prodotto e l'effetto desiderato",
+    "w": [
+     "Il prezzo e il colore del tessuto",
+     "Il peso e la larghezza della pezza",
+     "La stagione e il luogo d'origine"
+    ],
+    "ref": "Sono i due parametri fondamentali indicati dalla docente."
+   },
+   {
+    "p": "Come sono disposte le macchine in un sistema continuo?",
+    "a": "In linea, come una catena, per eseguire sempre lo stesso tipo di lavorazione",
+    "w": [
+     "Una sola macchina esegue fasi diverse in successione",
+     "Alternando fasi in continuo e in discontinuo",
+     "In modo casuale in reparti separati"
+    ],
+    "ref": "Alta uniformità e bassi costi di manodopera, ma investimenti elevati."
+   },
+   {
+    "p": "Che cosa caratterizza un sistema discontinuo?",
+    "a": "Elevata flessibilità per produzioni limitate, ma costi di manodopera elevati e qualità non sempre omogenea",
+    "w": [
+     "Alta uniformità per produzioni elevate",
+     "Pezze cucite in rotoli per saturare l'impianto",
+     "Nessuna manodopera"
+    ],
+    "ref": "La stessa macchina esegue diverse fasi in successione."
+   },
+   {
+    "p": "Che cosa richiede un sistema semicontinuo?",
+    "a": "La cucitura delle pezze in rotoli per saturare l'impianto",
+    "w": [
+     "Una sola pezza alla volta",
+     "Solo lavorazioni a secco",
+     "Macchine disposte a ferro di cavallo"
+    ],
+    "ref": "Integra fasi in continuo e fasi in discontinuo."
+   },
+   {
+    "p": "Che cosa sono le nobilitazioni per foulardaggio?",
+    "a": "Trattamenti a umido con impregnazione di piccole quantità di liquido",
+    "w": [
+     "Trattamenti per immersione in un bagno pieno",
+     "Trattamenti a secco su tessuti asciutti",
+     "Trattamenti solo meccanici"
+    ],
+    "ref": "Quelli per esaurimento prevedono l'immersione in un bagno pieno."
+   }
+  ]
+ },
+ "Q2": {
+  "title": "Quiz 2 · Durata e obiettivi delle nobilitazioni",
+  "items": [
+   {
+    "p": "Quale trattamento incide sulla struttura intima della fibra e rimane inalterato nel tempo?",
+    "a": "Il trattamento permanente",
+    "w": [
+     "Il trattamento temporaneo",
+     "Il trattamento semidurevole",
+     "Il trattamento durevole"
+    ],
+    "ref": "I durevoli si usurano gradualmente; i temporanei perdono effetto già con i primi cicli."
+   },
+   {
+    "p": "Che cosa significa trattamento semidurevole?",
+    "a": "Mantiene la sua efficacia solo per un numero limitato di cicli di manutenzione",
+    "w": [
+     "Dura per tutta la vita del capo",
+     "Perde effetto al primo lavaggio",
+     "Non si usura mai"
+    ],
+    "ref": "Il temporaneo perde gran parte dell'effetto già con i primi cicli."
+   },
+   {
+    "p": "Che cos'è il candeggio, detto anche sbianca?",
+    "a": "Il trattamento che rende bianco il materiale eliminando le colorazioni naturali",
+    "w": [
+     "Un trattamento fisico a secco",
+     "La stampa di un disegno chiaro",
+     "La pressatura del tessuto"
+    ],
+    "ref": "È un trattamento chimico a umido, considerato permanente."
+   },
+   {
+    "p": "Con che cosa si candeggiano le fibre vegetali?",
+    "a": "Con ipocloriti, acqua ossigenata e soluzioni diluite di soda caustica",
+    "w": [
+     "Con anidride solforosa",
+     "Con acido solforico",
+     "Con perborato in forno"
+    ],
+    "ref": "La lana si candeggia con anidride solforosa o acqua ossigenata."
+   },
+   {
+    "p": "A che serve il carbonissaggio?",
+    "a": "A eliminare le impurità vegetali dai tessili di lana, con acido solforico",
+    "w": [
+     "A rendere lucido il cotone",
+     "A rendere irrestringibile la lana",
+     "A decorare il tessuto con il rilievo"
+    ],
+    "ref": "Va poi lavato completamente per non danneggiare la lana."
+   }
+  ]
+ },
+ "Q3": {
+  "title": "Quiz 3 · Mercerizzazione, calandratura e lucidatura",
+  "items": [
+   {
+    "p": "Quale incremento di resistenza dà la mercerizzazione con soda caustica?",
+    "a": "Circa il 20%",
+    "w": [
+     "Circa il 5%",
+     "Circa il 40%, sempre",
+     "Nessun incremento"
+    ],
+    "ref": "Con ammoniaca liquida l'incremento arriva al 40%."
+   },
+   {
+    "p": "In che anno Mercer ideò la mercerizzazione?",
+    "a": "Nel 1791",
+    "w": [
+     "Nel 1856",
+     "Nel 1866, anno del brevetto, come invenzione",
+     "Nel 2002"
+    ],
+    "ref": "Fu ideata nel 1791 e brevettata nel 1866."
+   },
+   {
+    "p": "Che cos'è la calandratura?",
+    "a": "Un trattamento fisico a secco che preme il tessuto per assottigliarlo e renderlo più lucido",
+    "w": [
+     "Un trattamento chimico a umido con amido",
+     "Un lavaggio con sapone",
+     "Una tintura in largo"
+    ],
+    "ref": "L'effetto è in genere temporaneo."
+   },
+   {
+    "p": "Che cos'è il chintz?",
+    "a": "Un tessuto lucido ottenuto con la lucidatura, con armatura fine e compatta e mano scivolosa",
+    "w": [
+     "Un tessuto crespo di seta",
+     "Un tessuto di lana follato",
+     "Un tessuto a pelo"
+    ],
+    "ref": "La lucidatura usa una sospensione di amido e cilindri incisi con righe diagonali."
+   },
+   {
+    "p": "Come si chiamano i tessuti con minirilievi leggeri ottenuti per increspatura?",
+    "a": "Crêpe o crepelle",
+    "w": [
+     "Crepòn",
+     "Seersucker",
+     "Froissé"
+    ],
+    "ref": "Con rilievi più pronunciati si parla di crepòn."
+   }
+  ]
+ },
+ "Q4": {
+  "title": "Quiz 4 · Marezzatura, ceratura e stabilità dimensionale",
+  "items": [
+   {
+    "p": "Che effetto dà la marezzatura?",
+    "a": "Un aspetto simile alle onde del mare, per la luce riflessa in modo non omogeneo",
+    "w": [
+     "Un aspetto imbottito",
+     "Un aspetto peloso",
+     "Un aspetto trasparente"
+    ],
+    "ref": "Si ottiene con pressione e calore tra due cilindri, uno dei quali solcato."
+   },
+   {
+    "p": "Che cosa fa il decatissaggio?",
+    "a": "Dà stabilità dimensionale permanente ai tessuti lanieri con vapore sotto pressione in autoclave",
+    "w": [
+     "Rende la lana irrestringibile con ipocloriti",
+     "Infeltrisce la lana con sapone",
+     "Irrigidisce i colli delle camicie"
+    ],
+    "ref": "Si arriva a temperature fino a 135 °C."
+   },
+   {
+    "p": "Che cos'è la follatura?",
+    "a": "Un infeltrimento controllato a umido della lana, con calore, sapone e sfregamento",
+    "w": [
+     "Una pressatura a secco",
+     "Una tintura in capo",
+     "Una stampa a transfert"
+    ],
+    "ref": "Si ottiene la cosiddetta lana cotta."
+   },
+   {
+    "p": "Come funziona la sanforizzazione?",
+    "a": "Comprime meccanicamente su nastro di gomma le fibre vegetali bagnate e vaporizzate, prevenendo il ritiro",
+    "w": [
+     "Impregna la lana con resine speciali",
+     "Immerge il tessuto in acetone",
+     "Appiattisce il pelo"
+    ],
+    "ref": "Si completa con calandre asciugatrici."
+   },
+   {
+    "p": "Che restringimento massimo garantisce il trattamento superwash?",
+    "a": "3% in lunghezza e 1% in larghezza",
+    "w": [
+     "10% in lunghezza",
+     "Nessun restringimento in nessuna direzione",
+     "1% in lunghezza e 3% in larghezza"
+    ],
+    "ref": "Rende la lana lavabile in lavatrice."
+   }
+  ]
+ },
+ "Q5": {
+  "title": "Quiz 5 · Le nobilitazioni che agiscono sul pelo",
+  "items": [
+   {
+    "p": "A che servono i cardi vegetali nella garzatura?",
+    "a": "Per estrarre il pelo dalle lane pregiate come il cashmere",
+    "w": [
+     "Per tagliare il pelo ad altezza uniforme",
+     "Per bruciare la peluria",
+     "Per aggrovigliare il pelo"
+    ],
+    "ref": "Per gli altri tessuti si usano punte metalliche montate su garzatrici."
+   },
+   {
+    "p": "Che cosa fa la cimatura?",
+    "a": "Taglia le fibre ad altezza uniforme o crea disegni, con lame elicoidali",
+    "w": [
+     "Appiattisce il pelo",
+     "Fa sollevare il pelo con resine",
+     "Forma pallottoline volute"
+    ],
+    "ref": "Si usa una macchina cimatrice."
+   },
+   {
+    "p": "Che cos'è la ratinatura?",
+    "a": "L'aggrovigliamento del pelo in pallottoline, come nel tessuto casentino",
+    "w": [
+     "L'eliminazione della peluria con la fiamma",
+     "Il taglio del pelo",
+     "La pressatura del pelo"
+    ],
+    "ref": "Cerca l'effetto pilling voluto."
+   },
+   {
+    "p": "A che velocità passa il tessuto sulla fiamma nel bruciapelo?",
+    "a": "Tra 60 e 120 metri al minuto",
+    "w": [
+     "Tra 6 e 12 metri al minuto",
+     "Oltre 500 metri al minuto",
+     "È fermo sulla fiamma"
+    ],
+    "ref": "Si può eliminare la peluria anche chimicamente con l'enzima cellulasi."
+   },
+   {
+    "p": "Che mano dà la smerigliatura?",
+    "a": "La tipica mano pesca o scamosciata",
+    "w": [
+     "Una mano secca",
+     "Una mano rigida e scabra",
+     "Una mano scivolosa"
+    ],
+    "ref": "Si usano rulli ricoperti di materiale abrasivo."
+   }
+  ]
+ }
+}

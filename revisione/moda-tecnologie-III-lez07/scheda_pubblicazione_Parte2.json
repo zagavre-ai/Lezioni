@@ -1,0 +1,253 @@
+{
+ "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
+ "titolo": "Nobilitazione · Parte 2",
+ "durata_s": 2494.07,
+ "argomenti": [
+  {
+   "n": 6,
+   "titolo": "Uso del prodotto e mano del tessuto",
+   "inizio_s": 60.067,
+   "quiz_s": 456.1
+  },
+  {
+   "n": 7,
+   "titolo": "Solidità del colore e prove",
+   "inizio_s": 460.7,
+   "quiz_s": 1030.7
+  },
+  {
+   "n": 8,
+   "titolo": "Controlli, sicurezza e norme tecniche",
+   "inizio_s": 1035.3,
+   "quiz_s": 1691.067
+  },
+  {
+   "n": 9,
+   "titolo": "Tutela del consumatore e casi reali",
+   "inizio_s": 1695.667,
+   "quiz_s": 2407.567
+  }
+ ],
+ "quiz": {
+  "Q6": {
+   "title": "Quiz 6 · Uso del prodotto e mano del tessuto",
+   "items": [
+    {
+     "p": "Da che cosa protegge il trattamento antitarme?",
+     "a": "Dall'attacco degli insetti sulla lana",
+     "w": [
+      "Dai microrganismi sulle fibre vegetali",
+      "Dalle cariche elettriche",
+      "Dalla formazione di pallottoline"
+     ],
+     "ref": "L'antimuffa protegge invece le fibre vegetali dai microrganismi."
+    },
+    {
+     "p": "Con che cosa agiscono i trattamenti antipiega?",
+     "a": "Con resine ureiche che modificano la struttura delle fibre cellulosiche",
+     "w": [
+      "Con vapore a 135 °C",
+      "Con fiamme a gas",
+      "Con bagni di acetone"
+     ],
+     "ref": "Riducono le sgualciture causate dall'uso."
+    },
+    {
+     "p": "Quale finissaggio è progettato per non essere assolutamente stirato?",
+     "a": "Il finissaggio non iron",
+     "w": [
+      "Il finissaggio sgocciola-asciuga",
+      "Il finissaggio lava-indossa",
+      "L'apprettatura"
+     ],
+     "ref": "Lava-indossa rende superfluo il ferro da stiro; sgocciola-asciuga si asciuga appeso."
+    },
+    {
+     "p": "Che mano conferisce la garzatura?",
+     "a": "Morbida, calda e voluminosa",
+     "w": [
+      "Secca",
+      "Rigida e scabra",
+      "Scivolosa"
+     ],
+     "ref": "Il bruciapelo dà mano secca, la lucidatura scivolosa."
+    },
+    {
+     "p": "Che cos'è l'apprettatura?",
+     "a": "Un trattamento temporaneo che dà mano sostenuta e liscia usando sostanze amidacee",
+     "w": [
+      "Un trattamento permanente con resine",
+      "Una tintura in capo",
+      "Una calandratura a pillone"
+     ],
+     "ref": "Si può ammorbidire con cilindri rompi-appretto."
+    }
+   ]
+  },
+  "Q7": {
+   "title": "Quiz 7 · Solidità del colore e prove",
+   "items": [
+    {
+     "p": "Che cos'è la migrazione del colore?",
+     "a": "Il trasferimento del colore su un materiale tessile adiacente",
+     "w": [
+      "Lo scolorimento sotto vari agenti",
+      "La perdita di lucentezza",
+      "Il restringimento del tessuto"
+     ],
+     "ref": "Lo scolorimento si chiama degrado."
+    },
+    {
+     "p": "Che cos'è la striscia multifibra?",
+     "a": "Un tessuto alto circa 10 cm con fili d'ordito di composizioni diverse, usato nelle prove",
+     "w": [
+      "Una scala di tessuti blu",
+      "Un apparecchio per lo sfregamento",
+      "Un contenitore metallico"
+     ],
+     "ref": "Si cuce insieme al campione e a un testimone bianco."
+    },
+    {
+     "p": "Che cosa indica il valore 5 della scala dei grigi?",
+     "a": "Assenza di contrasto e solidità ottima",
+     "w": [
+      "Solidità debolissima",
+      "Contrasto maggiore",
+      "Solidità media"
+     ],
+     "ref": "Il valore 1 indica contrasto maggiore e solidità debolissima."
+    },
+    {
+     "p": "Quanti campioni ha la scala dei blu, usata per la solidità alla luce?",
+     "a": "Otto",
+     "w": [
+      "Cinque",
+      "Dieci",
+      "Due"
+     ],
+     "ref": "Il valore 8 indica solidità eccezionale."
+    },
+    {
+     "p": "Quali condizioni ha la prova di sfregamento con il crock-meter?",
+     "a": "Forza di 9 N, 10 sfregamenti su 10 cm in 10 secondi",
+     "w": [
+      "Forza di 5 kg per 4 ore",
+      "37 °C per 4 ore",
+      "30 sfregamenti in un minuto"
+     ],
+     "ref": "Il peso di 5 kg per 4 ore a 37 °C riguarda il perspirometro."
+    }
+   ]
+  },
+  "Q8": {
+   "title": "Quiz 8 · Controlli, sicurezza e norme tecniche",
+   "items": [
+    {
+     "p": "A che serve il controllo centro-cimosa?",
+     "a": "A confrontare il tono del centro del tessuto con quello dei bordi",
+     "w": [
+      "A confrontare i due bordi opposti",
+      "A misurare la trazione",
+      "A verificare il pilling"
+     ],
+     "ref": "Il controllo cimosa-cimosa confronta i due bordi."
+    },
+    {
+     "p": "Quale strumento misura la resistenza alla trazione?",
+     "a": "Il dinamometro",
+     "w": [
+      "Il perspirometro",
+      "Il linitest",
+      "La specula luminosa"
+     ],
+     "ref": "Il pilling si misura con Random Tumble, ICI pilling box o Martindale."
+    },
+    {
+     "p": "Quali rischi derivano da acqua e soluzioni chimiche sui pavimenti?",
+     "a": "Scivolamento e cadute, da prevenire con stivali antisdrucciolo",
+     "w": [
+      "Ustioni da vapore",
+      "Asma da polveri",
+      "Avvelenamenti cronici"
+     ],
+     "ref": "Gli stivali hanno puntale e lamina in acciaio."
+    },
+    {
+     "p": "Che cosa indica la sigla UNI EN ISO 105-E04:2013?",
+     "a": "Una norma nazionale, europea e internazionale sulla solidità del colore al sudore, nell'edizione del 2013",
+     "w": [
+      "Una norma solo tedesca sul pilling",
+      "Una norma statunitense sul peso",
+      "Una norma giapponese sul titolo"
+     ],
+     "ref": "105 indica le prove di solidità, E04 il sudore, 2013 l'anno."
+    },
+    {
+     "p": "Quale ente normatore opera in Italia?",
+     "a": "L'UNI",
+     "w": [
+      "Il DIN",
+      "L'ASTM",
+      "Il JIS"
+     ],
+     "ref": "DIN Germania, ASTM Stati Uniti, JIS Giappone."
+    }
+   ]
+  },
+  "Q9": {
+   "title": "Quiz 9 · Tutela del consumatore e casi reali",
+   "items": [
+    {
+     "p": "Che cos'è la formaldeide, secondo la lezione?",
+     "a": "Una sostanza irritante, classificata come cancerogena dall'Organizzazione Mondiale della Sanità",
+     "w": [
+      "Un colorante naturale",
+      "Un ausiliare ecologico",
+      "Un enzima"
+     ],
+     "ref": "Può essere presente in capi d'importazione."
+    },
+    {
+     "p": "Dal 2002 che cosa è vietato nell'Unione Europea?",
+     "a": "I coloranti azoici con ammine aromatiche cancerogene",
+     "w": [
+      "I coloranti naturali",
+      "Il candeggio ottico",
+      "Il bruciapelo"
+     ],
+     "ref": "Direttiva 2002/61/CE."
+    },
+    {
+     "p": "Che cos'è la silicosi?",
+     "a": "Una patologia polmonare irreversibile degli addetti alla sabbiatura dei jeans",
+     "w": [
+      "Una dermatite da coloranti",
+      "Un'allergia al cotone",
+      "Un'infezione batterica"
+     ],
+     "ref": "La sabbiatura fu vietata in Turchia nel 2009."
+    },
+    {
+     "p": "Qual è l'unica strategia sostenibile per il tessile italiano?",
+     "a": "Investire in ricerca e innovazione ed esportare prodotti di alta qualità",
+     "w": [
+      "Applicare dazi doganali",
+      "Ridurre le norme di sicurezza",
+      "Eliminare le prove di laboratorio"
+     ],
+     "ref": "I dazi e i contingenti si sono rivelati inefficaci."
+    },
+    {
+     "p": "Che cosa misura il metodo grab secondo UNI EN ISO 13935-2?",
+     "a": "La resistenza delle cuciture",
+     "w": [
+      "La solidità allo sfregamento",
+      "Il pilling",
+      "Il peso del tessuto"
+     ],
+     "ref": "Nell'esempio, valori 16 in ordito e 25,8 in trama contro un requisito di 20."
+    }
+   ]
+  }
+ }
+}
