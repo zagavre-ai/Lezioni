@@ -1,0 +1,446 @@
+{
+ "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
+ "titolo": "Tessuti · Parte 1",
+ "durata_s": 3646.58,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Classificare e denominare i tessuti",
+   "inizio_s": 31.518,
+   "quiz_s": 590.04
+  },
+  {
+   "n": 2,
+   "titolo": "Tessuti con effetti minuti",
+   "inizio_s": 594.24,
+   "quiz_s": 1079.417
+  },
+  {
+   "n": 3,
+   "titolo": "Tessuti rigati e scozzesi",
+   "inizio_s": 1083.617,
+   "quiz_s": 1652.717
+  },
+  {
+   "n": 4,
+   "titolo": "Tessuti traforati",
+   "inizio_s": 1656.917,
+   "quiz_s": 1957.387
+  },
+  {
+   "n": 5,
+   "titolo": "Tessuti a pelo",
+   "inizio_s": 1961.587,
+   "quiz_s": 2561.06
+  },
+  {
+   "n": 6,
+   "titolo": "Tessuti a coste, operati e jacquard",
+   "inizio_s": 2565.26,
+   "quiz_s": 3081.794
+  },
+  {
+   "n": 7,
+   "titolo": "Leggeri, increspati, rustici ed elasticizzati",
+   "inizio_s": 3085.994,
+   "quiz_s": 3582.01
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Classificare e denominare i tessuti",
+   "items": [
+    {
+     "p": "Come si distinguono i tessuti secondo la tecnologia di produzione?",
+     "a": "A navetta (ortogonali), a maglia, a rete e a treccia",
+     "w": [
+      "A pelo, a coste, rigati e scozzesi",
+      "Leggeri, rustici ed elasticizzati",
+      "Naturali, artificiali e sintetici"
+     ],
+     "ref": "Sono i quattro grandi gruppi dei processi di tessitura."
+    },
+    {
+     "p": "Quale elemento spesso manca nelle denominazioni, ma è determinante per il prezzo?",
+     "a": "Il peso effettivo, al metro quadrato o lineare",
+     "w": [
+      "Il colore",
+      "Il luogo d'origine",
+      "La stagione"
+     ],
+     "ref": "Indica la quantità di tessuto acquistato."
+    },
+    {
+     "p": "Perché i fornitori usano codici numerici o nomi di fantasia?",
+     "a": "Per superare l'incompletezza delle denominazioni e contraddistinguere il prodotto",
+     "w": [
+      "Per nascondere la composizione",
+      "Per ridurre il prezzo",
+      "Perché i nomi classici sono vietati"
+     ],
+     "ref": "L'industria tessile usa quasi esclusivamente i codici numerici."
+    },
+    {
+     "p": "Come si indica una fibra chimica che imita una naturale?",
+     "a": "Con denominazioni classiche precedute da «effetto» o «tipo»",
+     "w": [
+      "Con il solo nome della fibra naturale",
+      "Con un codice numerico obbligatorio",
+      "Non si può denominare"
+     ],
+     "ref": "Serve a indicare la somiglianza."
+    },
+    {
+     "p": "Qual è il primo senso coinvolto nell'identificazione di un tessuto?",
+     "a": "La vista",
+     "w": [
+      "Il tatto",
+      "L'olfatto",
+      "L'udito"
+     ],
+     "ref": "Si valutano disegno, caduta, peso e stagionalità."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Tessuti con effetti minuti",
+   "items": [
+    {
+     "p": "Quali sono gli intrecci più comuni dei tessuti con effetti minuti?",
+     "a": "La tela, la saia e i loro derivati",
+     "w": [
+      "Il raso e il velluto",
+      "La maglia e la rete",
+      "Il pizzo e il tulle"
+     ],
+     "ref": "Sono tipici dell'abbigliamento maschile e della laneria."
+    },
+    {
+     "p": "Che cos'è il fil à fil?",
+     "a": "L'alternanza uno a uno dei fili, in ordito, in trama o in entrambi",
+     "w": [
+      "Un disegno a quattro fili chiari e quattro scuri",
+      "Un tessuto a rombi",
+      "Un tessuto a rilievo"
+     ],
+     "ref": "Trova applicazione in drapperia, laneria e camiceria."
+    },
+    {
+     "p": "Come si chiama l'effetto minuto per eccellenza del guardaroba maschile, ottenuto alternando fili chiari e scuri su armatura batavia?",
+     "a": "La grisaglia",
+     "w": [
+      "L'oxford",
+      "Il vichy",
+      "Il damier"
+     ],
+     "ref": "Se i colori non sono grigi si parla di sale e pepe o pepe e sale."
+    },
+    {
+     "p": "Quanti fili chiari e scuri si alternano nel pied de poule?",
+     "a": "Quattro chiari e quattro scuri, in ordito e in trama",
+     "w": [
+      "Due chiari e due scuri",
+      "Uno e uno",
+      "Sei e sei"
+     ],
+     "ref": "Con proporzioni più ampie si chiama pied de coq."
+    },
+    {
+     "p": "Per quale abbigliamento si usa l'oxford?",
+     "a": "Per la camiceria sportiva",
+     "w": [
+      "Per i cappotti invernali",
+      "Per la lingerie",
+      "Per le tende"
+     ],
+     "ref": "Prende il nome dalla città inglese."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Tessuti rigati e scozzesi",
+   "items": [
+    {
+     "p": "Come si chiama il tessuto con righe orizzontali?",
+     "a": "Barré",
+     "w": [
+      "Baiadera",
+      "Gessato",
+      "Millerighe"
+     ],
+     "ref": "La baiadera ha rigature verticali multicolori."
+    },
+    {
+     "p": "Che cosa ricorda il gessato?",
+     "a": "Il segno del gesso bianco sulla lavagna",
+     "w": [
+      "La carta da lettere",
+      "Le tovaglie",
+      "Un materasso"
+     ],
+     "ref": "Righe chiare leggermente intermittenti su fondo scuro."
+    },
+    {
+     "p": "Come si ottiene l'arricciatura del seersucker?",
+     "a": "Con fili ad alta tensione accanto a fili a tensione diversa, o con trattamenti chimici o cilindri caldi",
+     "w": [
+      "Con il solo sfregamento",
+      "Con la stampa a quadro",
+      "Con il taglio del pelo"
+     ],
+     "ref": "L'effetto può essere più o meno permanente."
+    },
+    {
+     "p": "Che cosa identificano i colori dominanti nei tessuti scozzesi?",
+     "a": "I diversi clan",
+     "w": [
+      "Le stagioni",
+      "I fornitori",
+      "Le fibre"
+     ],
+     "ref": "Il nome deriva dall'uso presso le famiglie scozzesi per i kilt."
+    },
+    {
+     "p": "Chi lanciò il disegno principe di Galles?",
+     "a": "Il principe Edoardo VIII d'Inghilterra",
+     "w": [
+      "Un re scozzese",
+      "Un tessitore di Damasco",
+      "Il chimico Perkin"
+     ],
+     "ref": "Grandi quadri che racchiudono quadri più piccoli."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Tessuti traforati",
+   "items": [
+    {
+     "p": "Come sono chiamati anche i tessuti traforati?",
+     "a": "A giorno o alla francese",
+     "w": [
+      "A pelo",
+      "Rustici",
+      "Operati"
+     ],
+     "ref": "Hanno intrecci radi e parti vuote."
+    },
+    {
+     "p": "Come si ottiene il dévoré?",
+     "a": "Con una stampa chimica che elimina parte delle fibre di un tessuto misto",
+     "w": [
+      "Tagliando il pelo",
+      "Con filati molto ritorti",
+      "Con la tintura incrociata"
+     ],
+     "ref": "Lascia motivi trasparenti su un fondo più consistente."
+    },
+    {
+     "p": "Che cosa richiama il filet?",
+     "a": "La struttura della rete da pescatore",
+     "w": [
+      "Il manto della pecora",
+      "Le tovaglie",
+      "Il kilt"
+     ],
+     "ref": "I vuoti si riempiono di ricami."
+    },
+    {
+     "p": "Da quale paese è originario il sangallo?",
+     "a": "Dalla Svizzera",
+     "w": [
+      "Dalla Scozia",
+      "Dalla Cina",
+      "Dal Giappone"
+     ],
+     "ref": "È un tessuto ricamato a giorno."
+    },
+    {
+     "p": "Che forma hanno le maglie del tulle?",
+     "a": "Esagonale",
+     "w": [
+      "Quadrata",
+      "Rotonda",
+      "Romboidale"
+     ],
+     "ref": "È una sottilissima rete leggera e trasparente."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Tessuti a pelo",
+   "items": [
+    {
+     "p": "Quali sono le due tecniche per ottenere un tessuto a pelo?",
+     "a": "Inserimento e taglio di fili supplementari, oppure cardatura o garzatura",
+     "w": [
+      "Stampa e tintura",
+      "Candeggio e mercerizzazione",
+      "Follatura e sanforizzazione"
+     ],
+     "ref": "Sfilando un filo si distingue il metodo."
+    },
+    {
+     "p": "Che cosa distingue il velluto riccio?",
+     "a": "Piccoli anelli non tagliati sulla superficie",
+     "w": [
+      "Un pelo uniforme tagliato",
+      "Rilievi longitudinali",
+      "Disegni impressi a caldo"
+     ],
+     "ref": "Nel rasato unito gli anelli sono tagliati."
+    },
+    {
+     "p": "Come appare un velluto con il pelo orientato verso l'alto?",
+     "a": "Più scuro e lucido, adatto a capi eleganti",
+     "w": [
+      "Più chiaro e opaco",
+      "Senza pelo",
+      "Trasparente"
+     ],
+     "ref": "Verso il basso risulta più chiaro e opaco, ideale per abiti sportivi."
+    },
+    {
+     "p": "Che cos'è il mollettone?",
+     "a": "Un fustagno con pelo su entrambi i lati",
+     "w": [
+      "Un velluto operato",
+      "Un tessuto elasticizzato",
+      "Un tessuto di seta leggero"
+     ],
+     "ref": "Il fustagno classico ha il pelo solo sul rovescio."
+    },
+    {
+     "p": "Quale tessuto è un panno tirolese di lana reso impermeabile con follatura e garzatura?",
+     "a": "Il loden",
+     "w": [
+      "Il casentino",
+      "Il velour",
+      "Il muflone"
+     ],
+     "ref": "Il colore classico è verde foresta o grigio."
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · Tessuti a coste, operati e jacquard",
+   "items": [
+    {
+     "p": "Come possono essere le coste dei tessuti a coste?",
+     "a": "In diagonale, in trama o in ordito",
+     "w": [
+      "Solo verticali",
+      "Solo orizzontali",
+      "Solo oblique a 90°"
+     ],
+     "ref": "Le diagonali si ottengono con armature saia."
+    },
+    {
+     "p": "Che tessuto è il denim?",
+     "a": "Un cotone con ordito blu indaco e trama bianca, con struttura diagonale",
+     "w": [
+      "Un tessuto di lana leggero",
+      "Una rete",
+      "Un tessuto di seta"
+     ],
+     "ref": "Con il denim si confezionano i jeans."
+    },
+    {
+     "p": "Per quale capo è classico il popeline?",
+     "a": "Per la camiceria maschile",
+     "w": [
+      "Per i nastri",
+      "Per i cappotti",
+      "Per i tappeti"
+     ],
+     "ref": "Ha coste orizzontali finissime."
+    },
+    {
+     "p": "Come si distinguono operati e jacquard?",
+     "a": "Operati hanno motivo piccolo, jacquard motivo ampio e ornamentale",
+     "w": [
+      "Operati hanno il pelo, jacquard no",
+      "Sono la stessa cosa",
+      "Jacquard sono sempre a maglia"
+     ],
+     "ref": "Entrambi hanno motivi ottenuti per intreccio."
+    },
+    {
+     "p": "Che cosa caratterizza il damasco?",
+     "a": "Un effetto bicolore lucido e opaco ottenuto con l'armatura raso",
+     "w": [
+      "Un aspetto imbottito",
+      "Un pelo lungo",
+      "Fili tagliati sul rovescio"
+     ],
+     "ref": "Ha un disegno reversibile."
+    }
+   ]
+  },
+  "Q7": {
+   "title": "Quiz 7 · Leggeri, increspati, rustici ed elasticizzati",
+   "items": [
+    {
+     "p": "Quale peso hanno i tessuti leggeri?",
+     "a": "Meno di 100 g/m²",
+     "w": [
+      "Più di 300 g/m²",
+      "Esattamente 200 g/m²",
+      "Non hanno un peso"
+     ],
+     "ref": "Presentano diversi gradi di trasparenza."
+    },
+    {
+     "p": "Da che cosa deriva la rigidità dell'organza?",
+     "a": "Da un finissaggio speciale",
+     "w": [
+      "Dal pelo",
+      "Dall'elastan",
+      "Dalla garzatura"
+     ],
+     "ref": "Pesa da 15 a 40 g/m²."
+    },
+    {
+     "p": "Come è il crêpe georgette?",
+     "a": "Leggero e trasparente, con mano secca",
+     "w": [
+      "Pesante e opaco",
+      "Lucido e granuloso",
+      "Di cotone con motivo geometrico"
+     ],
+     "ref": "Il crêpe marocain è più pesante e opaco."
+    },
+    {
+     "p": "Che aspetto ha il tweed?",
+     "a": "Ruvido e caldo, con piccoli bottoncini di fibre multicolori",
+     "w": [
+      "Liscio e lucido",
+      "Trasparente",
+      "Elastico"
+     ],
+     "ref": "È in lana cardata; prende il nome da un fiume scozzese."
+    },
+    {
+     "p": "Che cosa sono i tessuti bielastici?",
+     "a": "Tessuti con estensibilità in entrambe le direzioni",
+     "w": [
+      "Tessuti estensibili in una sola direzione",
+      "Tessuti senza elastan",
+      "Tessuti con pelo"
+     ],
+     "ref": "Gli stretch si estendono solo in una direzione."
+    }
+   ]
+  }
+ },
+ "verifica_sbarramento": {
+  "inizio_s": 3636.944,
+  "file": "verifica_sbarramento.json",
+  "soglia": 0.8,
+  "domande": 13
+ },
+ "glossario_s": 3586.21,
+ "ripasso_finale_s": 3615.644,
+ "compiti": null,
+ "nota": "Lezione 8: nessun compito; nessuna mappa concettuale nel materiale della prof."
+}
