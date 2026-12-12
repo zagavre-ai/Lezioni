@@ -1,0 +1,23 @@
+{
+ "BENVENUTO": {
+  "somiglianza": 1.0,
+  "durata_s": 10.98,
+  "bordo_fine": 0.0,
+  "trascrizione": "Benvenuta e benvenuto alla lezione di Storia dell'Arte Oltre l'Impressionismo. Vedremo gli artisti che superano la tecnica e il messaggio dell'impressionismo. Cominciamo!",
+  "gruppo": true
+ },
+ "QUIZ_INTRO": {
+  "somiglianza": 0.8,
+  "durata_s": 6.9,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quiz, rispondi alle 5 domande. Per continuare, serve almeno l'80% di risposte giuste.",
+  "gruppo": true
+ },
+ "VERIFICA_INTRO": {
+  "somiglianza": 0.833,
+  "durata_s": 8.23,
+  "bordo_fine": 0.0,
+  "trascrizione": "Verifica finale. 10 domande su tutta la lezione. Per superarla serve almeno l'80% di risposte giuste.",
+  "gruppo": true
+ }
+}
