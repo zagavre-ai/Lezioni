@@ -10,7 +10,9 @@ n=0
 while True:
     ok,f=cap.read()
     if not ok:break
-    cam=f[Y:Y+H,X:X+W]
+    sec=n//30
+    xx,yy=(822,30) if 1982<=sec<=2178 else (X,Y)
+    cam=f[yy:yy+H,xx:xx+W]
     x0=(W-cw)//2+4
     c=cam[:,x0:x0+cw]
     c=cv2.resize(c,(OW,OH),interpolation=cv2.INTER_LANCZOS4)

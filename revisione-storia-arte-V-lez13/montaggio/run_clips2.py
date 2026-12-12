@@ -9,7 +9,7 @@ os.makedirs(f'{B}/clips',exist_ok=True)
 def nv(i):
     s=segs[i];return s['n']-(XF if (s['xf'] and i<N-1) else 0)
 import hashlib
-def ck(i):return hashlib.md5((json.dumps(segs[i]['spec'],sort_keys=True)+str(nv(i))).encode()).hexdigest()[:20]
+def ck(i):return hashlib.md5((json.dumps(segs[i]['spec'],sort_keys=True)+str(nv(i))+('camv2' if segs[i]['spec'].get('k')=='prof' else '')).encode()).hexdigest()[:20]
 def cp(i):return f'{B}/clips/{ck(i)}.mp4'
 def migrate():
     for i in range(N):
