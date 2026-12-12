@@ -1,7 +1,13 @@
 {
  "tag": "moda-chimica-III-IV-lez02",
- "parti": {},
- "manca": "",
+ "parti": {
+  "1": {
+   "titolo": "Lana",
+   "stato": "IN_MONTAGGIO",
+   "voci": "segnaposto"
+  }
+ },
+ "manca": "Voci Kore nuove (7) e 5 acquerelli dalla master; poi rimontaggio (circa 30 min), controllo rapido, dispensa, consegna",
  "serve_master": [
   {
    "quando": "11/12 22:05",
@@ -18,6 +24,10 @@
   {
    "quando": "11/12 23:23",
    "testo": "Stato 23:23: montaggio quasi pronto (docente 8 pezzi, mappe, pillole, quiz, glossario, ripasso). Per chiudere mi servono SOLO le voci nuove sul ramo voci-moda-chimica-III-IV-lez02: INTRO1_R2, A2_ARRICCIATURA, A3_SCALDA, A5_AUTOACCENSIONE, A6_FIBRE_NOBILI, V_VERIFICA, COMPITI (testi in testi_voci.json) e, se possibile, i 5 acquerelli di immagini.json. Senza non posso consegnare: copertina, approfondimenti, verifica e compiti restano muti. Appena arrivano rimonto (circa 30 minuti)."
+  },
+  {
+   "quando": "12/12 00:06",
+   "testo": "Stato 00:08 (oltre i tempi: 2 ore e mezza scadute alle 00:22 per le voci mancanti). Il video è montato e misurato (59,1 min, una sola Parte, -16,1 LUFS, 1080p30, 205 MB) con voci segnaposto mute per: copertina, approfondimenti A2, A3, A5, A6, verifica e compiti. Mi fermo in attesa delle 7 voci (testi in testi_voci.json sul ramo voci) e dei 5 acquerelli. Quando ci sono, Sara mi risveglia e rimonto."
   }
  ],
  "domande_sara": [],
@@ -29,7 +39,11 @@
   {
    "quando": "11/12 21:57",
    "testo": "materiali scaricati (video 852x480 44min, PDF, xlsx 5 domande, 4 mappe png). Rami voci-/consegna- vecchi NON esistono sul remoto: riparto da zero. In corso: trascrizione."
+  },
+  {
+   "quando": "12/12 00:06",
+   "testo": "00:08 montaggio completo con segnaposto; dispensa 76 pagine e PDF mappe pronti sul draft"
   }
  ],
- "aggiornato": "2026-12-11 23:23:08"
+ "aggiornato": "2026-12-12 00:06:19"
 }
