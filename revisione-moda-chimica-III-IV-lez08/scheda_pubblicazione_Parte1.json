@@ -1,0 +1,192 @@
+{
+ "materia": "Chimica applicata e nobilitazione dei materiali per i prodotti della moda",
+ "titolo": "Elastomeri e materiali · Parte 1",
+ "durata_s": 3112.8,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Elastomeri e gomme",
+   "inizio_s": 44.967,
+   "quiz_s": 1688.533
+  },
+  {
+   "n": 2,
+   "titolo": "Fibre di gomma",
+   "inizio_s": 1693.533,
+   "quiz_s": 2229.633
+  },
+  {
+   "n": 3,
+   "titolo": "Filati e tessuti ortogonali",
+   "inizio_s": 2234.633,
+   "quiz_s": 3102.767
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Elastomeri e gomme",
+   "items": [
+    {
+     "p": "Che cos'è un elastomero?",
+     "a": "Una sostanza che si allunga molte volte la sua lunghezza e riprende la forma originale",
+     "w": [
+      "Una fibra che si scioglie in acqua",
+      "Una resina termoindurente rigida",
+      "Un tessuto a maglia"
+     ],
+     "ref": "Gli elastomeri subiscono un forte allungamento senza rompersi e riassumono le dimensioni originarie quando cessa la forza."
+    },
+    {
+     "p": "Quale configurazione ha il poliisoprene del caucciù?",
+     "a": "Cis",
+     "w": [
+      "Trans",
+      "Atattica",
+      "Reticolata"
+     ],
+     "ref": "La forma trans è la gutta-perca, che non possiede proprietà elastiche."
+    },
+    {
+     "p": "Con quale sostanza si coagula il lattice?",
+     "a": "Con acido acetico",
+     "w": [
+      "Con soda caustica",
+      "Con benzene",
+      "Con acqua ossigenata"
+     ],
+     "ref": "Il lattice è filtrato e coagulato con acido acetico; il coagulo è spremuto in fogli (Crèpe Sheet)."
+    },
+    {
+     "p": "In che cosa consiste la vulcanizzazione?",
+     "a": "Nel riscaldare la gomma con zolfo, formando ponti chimici tra le macromolecole",
+     "w": [
+      "Nell'immergere la gomma in acqua calda",
+      "Nel masticare i fogli di gomma",
+      "Nell'aggiungere nero fumo"
+     ],
+     "ref": "Lo zolfo (0,4–3%) tra 60 e 140 °C crea un reticolo tridimensionale; con il 20–30% si ottiene l'ebanite."
+    },
+    {
+     "p": "Che cosa è la Buna S?",
+     "a": "Un copolimero di butadiene e stirene",
+     "w": [
+      "Un polimero di cloroprene",
+      "Un copolimero di etilene e propilene",
+      "Un silicone"
+     ],
+     "ref": "Contiene circa il 77% di butadiene e il 23% di stirene; è meno elastica ma più economica del caucciù."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Fibre di gomma",
+   "items": [
+    {
+     "p": "Dove furono prodotte le prime fibre di gomma?",
+     "a": "A Manchester, intorno al 1850",
+     "w": [
+      "A Murano",
+      "In Giappone nel 1960",
+      "In Brasile nel 1900"
+     ],
+     "ref": "Erano filamenti a sezione quadra ottenuti tagliando fogli sottili di caucciù vulcanizzato."
+    },
+    {
+     "p": "Di che cosa è fatto l'elastan?",
+     "a": "Per almeno l'85% di poliuretano",
+     "w": [
+      "Di poliisoprene naturale",
+      "Di poliestere",
+      "Di cellulosa rigenerata"
+     ],
+     "ref": "L'elastodiene è invece poliisoprene o polimeri di dieni."
+    },
+    {
+     "p": "Quanto vale circa l'allungamento a rottura delle fibre di gomma?",
+     "a": "700–800%",
+     "w": [
+      "10–20%",
+      "100%",
+      "2–3%"
+     ],
+     "ref": "La tenacità è bassa (0,4–0,5 g/den) ma il recupero elastico è del 98% dopo un allungamento del 100%."
+    },
+    {
+     "p": "Perché non si consiglia il lavaggio a secco delle fibre di gomma?",
+     "a": "Perché i solventi organici le fanno rigonfiare e le sciolgono",
+     "w": [
+      "Perché sono idrosolubili",
+      "Perché perdono colore",
+      "Perché si carbonizzano"
+     ],
+     "ref": "Si raccomanda il lavaggio in acqua fredda o tiepida, senza ipocloriti né esposizione prolungata al sole."
+    },
+    {
+     "p": "Quali solventi sciolgono selettivamente gli elastomeri?",
+     "a": "Solfuro di carbonio, cloroformio e toluene",
+     "w": [
+      "Acqua e alcol",
+      "Acido solforico concentrato",
+      "Acetone"
+     ],
+     "ref": "È il criterio per l'identificazione qualitativa e il dosaggio quantitativo."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Filati e tessuti ortogonali",
+   "items": [
+    {
+     "p": "Come si chiama il prodotto continuo ottenuto da fibre discontinue?",
+     "a": "Filato",
+     "w": [
+      "Tessuto non tessuto",
+      "Armatura",
+      "Ritorto di seta"
+     ],
+     "ref": "Se deriva da fibre di lunghezza indefinita, come seta o fibre man made, si parla di filo."
+    },
+    {
+     "p": "Che cosa sono ordito e trama?",
+     "a": "Le serie di fili longitudinali (ordito) e trasversali (trama) del tessuto",
+     "w": [
+      "Due tipi di maglia",
+      "Due armature speciali",
+      "Due fibre sintetiche"
+     ],
+     "ref": "Il tessuto ortogonale nasce dall'intreccio di ordito e trama."
+    },
+    {
+     "p": "Quale armatura ha il massimo numero di intersezioni tra ordito e trama?",
+     "a": "L'armatura piana o tela",
+     "w": [
+      "Il raso",
+      "La saia",
+      "La garza"
+     ],
+     "ref": "La tela è la più semplice ed è identica sulle due facce."
+    },
+    {
+     "p": "Quale armatura ha il diritto lucido e il rovescio opaco?",
+     "a": "Il raso o satin",
+     "w": [
+      "La tela",
+      "La saia",
+      "Il velluto"
+     ],
+     "ref": "I punti di legatura sono distanziati, con poche intersezioni."
+    },
+    {
+     "p": "Quale tessuto non tessuto classico si ottiene da fibre di lana o peli animali?",
+     "a": "Il feltro",
+     "w": [
+      "Il denim",
+      "Il chiffon",
+      "Il tweed"
+     ],
+     "ref": "Sfrutta la tendenza delle scaglie superficiali ad alzarsi e ad agganciarsi."
+    }
+   ]
+  }
+ }
+}
