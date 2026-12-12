@@ -1,0 +1,387 @@
+{
+ "Q1": {
+  "title": "Quiz 1 · Pretrattamenti e ausiliari",
+  "items": [
+   {
+    "p": "Che cosa sono le nobilitazioni?",
+    "a": "Trattamenti funzionali o estetici che danno al tessuto greggio personalità, qualità d'uso e valore aggiunto",
+    "w": [
+     "Le operazioni di tessitura che producono il tessuto greggio",
+     "I controlli di qualità svolti a fine produzione",
+     "Le operazioni di confezionamento del capo"
+    ],
+    "ref": "Il tessuto greggio è poco attraente e non adatto alla vendita: le nobilitazioni, eseguite da aziende specializzate, gli danno carattere e valore."
+   },
+   {
+    "p": "A che cosa serve il candeggio?",
+    "a": "A eliminare le tonalità giallognole naturali e dare un bianco puro",
+    "w": [
+     "A dare stabilità dimensionale al tessuto",
+     "A eliminare la peluria superficiale",
+     "A fissare il colore sulla fibra"
+    ],
+    "ref": "Il candeggio porta il tessuto al bianco puro; la stabilità dimensionale è invece compito della mercerizzazione."
+   },
+   {
+    "p": "Qual è il pretrattamento più comune?",
+    "a": "La purga, un lavaggio profondo che elimina le impurità",
+    "w": [
+     "Il bruciapelo",
+     "La mercerizzazione",
+     "La stampa a quadro"
+    ],
+    "ref": "La purga è il lavaggio specifico che elimina ogni impurità dal tessuto di partenza."
+   },
+   {
+    "p": "Che funzione hanno i mordenzanti?",
+    "a": "Predispongono la fibra ad accogliere la tintura e la stampa",
+    "w": [
+     "Limitano la schiuma nei bagni",
+     "Riducono lo scorrimento dei fili nel tessuto",
+     "Impediscono la penetrazione dell'acqua"
+    ],
+    "ref": "I mordenzanti hanno un ruolo cruciale perché preparano la fibra a ricevere il colore."
+   },
+   {
+    "p": "Quale bagno di purga è indicato per la lana?",
+    "a": "Una soluzione con carbonato sodico, sapone e ammoniaca",
+    "w": [
+     "Un bagno con soda caustica ed enzimi, come per il cotone",
+     "Un bagno con soli detergenti sintetici ed emulsionanti",
+     "Un lavaggio senza alcun prodotto"
+    ],
+    "ref": "Per la lana si usa carbonato sodico, sapone e ammoniaca; i detergenti sintetici con emulsionanti sono per le fibre sintetiche."
+   }
+  ]
+ },
+ "Q2": {
+  "title": "Quiz 2 · La tintura e i suoi stadi",
+  "items": [
+   {
+    "p": "Come avviene in generale la tintura?",
+    "a": "Per immersione del materiale in un bagno di acqua e colore a temperature variabili",
+    "w": [
+     "Per stampa di un disegno con cilindri",
+     "Per spruzzatura a secco su tessuto asciutto",
+     "Per incollaggio di fibre colorate"
+    ],
+    "ref": "La tintura avviene generalmente per immersione in un bagno di acqua e colore; se la temperatura è molto elevata si parla di cotta."
+   },
+   {
+    "p": "Perché non si devono unire lotti provenienti da bagni differenti?",
+    "a": "Perché le differenze potrebbero comparire solo più tardi, durante la manutenzione",
+    "w": [
+     "Perché il colore evapora dal tessuto",
+     "Perché i lotti si strapperebbero",
+     "Perché cambierebbe la composizione della fibra"
+    ],
+    "ref": "Eventuali difformità possono rendersi visibili solo in un secondo momento: per questo le partite vanno monitorate."
+   },
+   {
+    "p": "Che cos'è la tintura in pasta?",
+    "a": "Il colorante è miscelato alla massa fluida delle fibre chimiche prima dell'estrusione",
+    "w": [
+     "Una tintura eseguita sul capo già confezionato",
+     "Una tintura delle fibre di lana pettinata",
+     "Una tintura fatta solo sull'ordito dei tessuti denim"
+    ],
+    "ref": "La tintura in pasta è propria delle fibre chimiche: il colore entra nella massa prima di formare il filamento."
+   },
+   {
+    "p": "Quale stadio di tintura è il sistema economico e flessibile per eccellenza, perché riduce il rischio di invenduto?",
+    "a": "La tintura in pezza",
+    "w": [
+     "La tintura in fibra",
+     "La tintura in nastro",
+     "La tintura in pasta"
+    ],
+    "ref": "Tingendo il tessuto già tessuto si decide il colore più tardi, e si riduce il rischio di invenduto."
+   },
+   {
+    "p": "Che cosa sfrutta la tintura incrociata o differenziale?",
+    "a": "L'affinità differente delle fibre, per ottenere effetti bicolore o iridescenti",
+    "w": [
+     "Le alte temperature, per fondere le fibre",
+     "Gli spruzzi d'aria compressa sulle matasse",
+     "La cera applicata sul tessuto"
+    ],
+    "ref": "Fibre diverse prendono il colore in modo diverso: il tessuto può così risultare cangiante."
+   }
+  ]
+ },
+ "Q3": {
+  "title": "Quiz 3 · Coloranti naturali e sintetici",
+  "items": [
+   {
+    "p": "Da quale pianta si ricava il rosso turco?",
+    "a": "La robbia",
+    "w": [
+     "La curcuma",
+     "L'indigofera",
+     "Il noce"
+    ],
+    "ref": "La robbia dà il rosso turco, la curcuma il giallo, l'indigofera l'azzurro."
+   },
+   {
+    "p": "Che colore si ottiene dal mollusco murice?",
+    "a": "Il rosso porpora",
+    "w": [
+     "Il giallo zafferano",
+     "Il rosso carminio",
+     "Il blu indaco"
+    ],
+    "ref": "Il pregiato rosso porpora fu scoperto dai Fenici e ricavato dal murice."
+   },
+   {
+    "p": "Perché i coloranti naturali non sono sempre ecologici?",
+    "a": "Spesso richiedono mordenzanti a base di sali metallici nocivi, come ferro, stagno, rame e alluminio",
+    "w": [
+     "Perché si ottengono solo da animali",
+     "Perché si applicano solo ad altissima pressione",
+     "Perché non danno nessun colore stabile"
+    ],
+    "ref": "L'impatto ambientale può essere superiore a quello dei prodotti sintetici: la vera tintura biologica usa prodotti biodegradabili e sicuri."
+   },
+   {
+    "p": "Chi scoprì accidentalmente nel 1856 il primo colorante sintetico?",
+    "a": "Il chimico inglese Henry Perkin, con la maveina",
+    "w": [
+     "Un chimico francese, con il rosso turco",
+     "Un tintore fenicio, con il porpora",
+     "Un botanico spagnolo, con il carminio"
+    ],
+    "ref": "Perkin scoprì la maveina, un colorante violaceo derivato dall'anilina."
+   },
+   {
+    "p": "Qual è uno svantaggio dei coloranti sintetici?",
+    "a": "Il rischio di rilascio di amine aromatiche cancerogene e l'impatto degli scarichi idrici",
+    "w": [
+     "Il costo maggiore rispetto a quelli naturali",
+     "Una minore permanenza del colore",
+     "La dipendenza dalle stagioni"
+    ],
+    "ref": "Costano meno, durano di più e sono sempre disponibili; le criticità riguardano salute dei lavoratori e ambiente."
+   }
+  ]
+ },
+ "Q4": {
+  "title": "Quiz 4 · Proprietà e classi dei coloranti",
+  "items": [
+   {
+    "p": "Che cos'è l'affinità di un colorante?",
+    "a": "La spontaneità con cui il colorante si fissa sulla fibra",
+    "w": [
+     "La resistenza del colore ai lavaggi",
+     "La capacità di spostarsi da una fibra all'altra",
+     "La dose di colorante per coprire il tessuto"
+    ],
+    "ref": "Con alta affinità la tintura è facile; senza, serve la mordenzatura."
+   },
+   {
+    "p": "Che cosa misura la solidità?",
+    "a": "La resistenza del colore a manutenzione e agenti come acqua, detersivi, luce, calore e sudore",
+    "w": [
+     "La quantità di colorante necessaria",
+     "La velocità di salita del colorante",
+     "Il numero di colori di un disegno"
+    ],
+    "ref": "Una maggiore solidità richiede spesso prodotti più costosi."
+   },
+   {
+    "p": "Per quali fibre sono indicati i coloranti dispersi?",
+    "a": "Il poliestere e il poliestere modificato",
+    "w": [
+     "Il cotone e il lino",
+     "La lana e la seta",
+     "Le fibre acriliche"
+    ],
+    "ref": "I dispersi non si sciolgono: si disperdono negli spazi della fibra oltre il punto di transizione vetrosa."
+   },
+   {
+    "p": "Quali coloranti sono ideali per le fibre cellulosiche ma diventano solubili solo dopo un trattamento specifico?",
+    "a": "I coloranti al tino",
+    "w": [
+     "I coloranti basici",
+     "I coloranti a pigmento",
+     "I coloranti acidi"
+    ],
+    "ref": "Il tino dà solidità eccellente, ma costa e usa sostanze pericolose come soda caustica e idrosolfito."
+   },
+   {
+    "p": "Che cosa fa lo spettrofotometro?",
+    "a": "Analizza le lunghezze d'onda della luce riflessa dal tessuto, per calibrare le miscele e formulare le ricette",
+    "w": [
+     "Dosa i coloranti nei silos",
+     "Misura la temperatura del bagno",
+     "Taglia le fibre in eccesso"
+    ],
+    "ref": "Il colorimetro, invece, confronta l'intensità luminosa misurando i colori primari."
+   }
+  ]
+ },
+ "Q5": {
+  "title": "Quiz 5 · Macchine di tintura e finissaggio",
+  "items": [
+   {
+    "p": "Che cosa sono le autoclavi nella tintura?",
+    "a": "Apparecchi in cui rocche o subbi restano fermi mentre il bagno è forzato a circolare",
+    "w": [
+     "Macchine per i capi confezionati",
+     "Cilindri incisi per la stampa",
+     "Rulli spremitori del foulard"
+    ],
+    "ref": "Si usano per fibre e filati su rocche o subbi."
+   },
+   {
+    "p": "Quale difetto può causare la tintura in corda su maglia cardata?",
+    "a": "L'implumatura, da correggere con la cimatura",
+    "w": [
+     "Il fuori registro",
+     "La migrazione del colore",
+     "Lo screpolato"
+    ],
+    "ref": "La peluria superficiale si elimina tagliando le fibre in eccesso."
+   },
+   {
+    "p": "Quale macchina tinge in largo, srotolando il tessuto tra due rulli?",
+    "a": "Il jitter",
+    "w": [
+     "Il jet",
+     "L'overflow",
+     "La rameuse"
+    ],
+    "ref": "Jet e overflow tingono in corda; il jitter tiene il tessuto teso in largo."
+   },
+   {
+    "p": "Che cosa fa il vaporissaggio?",
+    "a": "Con calore e umidità fa penetrare e fissare le molecole di colore nella fibra",
+    "w": [
+     "Taglia la peluria",
+     "Imballa il tessuto",
+     "Riduce la temperatura del bagno"
+    ],
+    "ref": "È la prima fase di finissaggio dopo la tintura."
+   },
+   {
+    "p": "Come avvengono asciugatura e stiro?",
+    "a": "In continuo su macchine tenditrici come le rameuse, o su calandre riscaldate per le maglie tubolari",
+    "w": [
+     "A mano, appendendo le pezze",
+     "In autoclave",
+     "Solo con bagni acquosi"
+    ],
+    "ref": "L'acqua residua si elimina anche con infrarossi o microonde."
+   }
+  ]
+ },
+ "Q6": {
+  "title": "Quiz 6 · La stampa: pasta e sistemi di applicazione",
+  "items": [
+   {
+    "p": "In che cosa la stampa differisce dalla tintura?",
+    "a": "Colora soltanto parti specifiche del supporto riportando un disegno",
+    "w": [
+     "Colora sempre tutto il tessuto allo stesso modo",
+     "Non usa coloranti",
+     "Si fa solo prima della tessitura"
+    ],
+    "ref": "È una nobilitazione estetizzante derivata dalla tintura; più colori ha il disegno, più costa."
+   },
+   {
+    "p": "A che serve l'addensante nella pasta da stampa?",
+    "a": "A dare alla pasta la consistenza adeguata",
+    "w": [
+     "A bloccare il tessuto al tavolo",
+     "A limitare l'aria nella preparazione",
+     "A far aumentare la resa della pasta"
+    ],
+    "ref": "L'incollante blocca il tessuto, il disaerante limita l'aria, il rigonfiante aumenta la resa."
+   },
+   {
+    "p": "Che cos'è il rapporto di stampa?",
+    "a": "Lo spazio occupato da un disegno che si ripete in larghezza e in lunghezza",
+    "w": [
+     "Il peso della pasta applicata",
+     "Il numero di colori",
+     "La velocità della macchina"
+    ],
+    "ref": "Il disegno va messo a registro per evitare il fuori registro."
+   },
+   {
+    "p": "Quanti passaggi richiede almeno una violetta con tre colori nella stampa diretta?",
+    "a": "Almeno tre passaggi di stampa successivi",
+    "w": [
+     "Un solo passaggio",
+     "Due, uno per i fiori e uno per le foglie",
+     "Sei passaggi, due per colore"
+    ],
+    "ref": "Nella stampa diretta i toni si applicano in successione fino a completare il motivo."
+   },
+   {
+    "p": "Che cosa fa la stampa a riserva?",
+    "a": "Usa paste impermeabili o prodotti chimici prima della tintura per impedire che il colore penetri nelle zone protette",
+    "w": [
+     "Corrode il colore di fondo con agenti illuminanti",
+     "Applica la decorazione su tessuto bianco in un solo passaggio",
+     "Trasferisce il motivo da carta con il calore"
+    ],
+    "ref": "La corrosione invece toglie localmente il colore di fondo per ottenere motivi più chiari."
+   }
+  ]
+ },
+ "Q7": {
+  "title": "Quiz 7 · Tecnologie di stampa",
+  "items": [
+   {
+    "p": "A che temperatura avviene la stampa a transfert?",
+    "a": "Tra 190 e 210 °C, con i coloranti che sublimano",
+    "w": [
+     "Tra 150 e 170 °C",
+     "Intorno a 130 °C",
+     "A temperatura ambiente"
+    ],
+    "ref": "I coloranti passano da solido a gassoso e penetrano nelle fibre in pochi secondi; 150–170 °C sono per le lamine metalliche."
+   },
+   {
+    "p": "Che cos'è il burazzo nella stampa a quadro?",
+    "a": "Il fine tessuto a tela che riveste il quadro, un tempo in seta e oggi in fibre chimiche",
+    "w": [
+     "La spatola che spinge il colore",
+     "Il tappeto di gomma resinata",
+     "Il cilindro fornitore della pasta"
+    ],
+    "ref": "Con la fotoincisione il burazzo si occlude dove non si deve stampare; la spatola si chiama racla."
+   },
+   {
+    "p": "Quando è usata soprattutto la stampa a quadro?",
+    "a": "Per tessuti di pregio o per le campionature, perché l'impianto è lento e oneroso",
+    "w": [
+     "Per le grandi produzioni a processo continuo",
+     "Solo per le magliette personalizzate",
+     "Mai su tessuti pregiati"
+    ],
+    "ref": "La stampa a cilindro, invece, è un processo continuo ad alta velocità."
+   },
+   {
+    "p": "Qual è un vantaggio della stampa digitale?",
+    "a": "Elimina i costi di quadri e cilindri e permette varianti rapide e personalizzazione",
+    "w": [
+     "Offre infinite sfumature a costo bassissimo",
+     "È ideale per le grandi tirature",
+     "Consente stampe floccate e con lamine"
+    ],
+    "ref": "Gli svantaggi sono sfumature limitate, inchiostri costosi e inadeguatezza alle grandi tirature."
+   },
+   {
+    "p": "Che cos'è la stampa Batik?",
+    "a": "Un'antica arte di Giava che protegge con la cera le zone da non colorare",
+    "w": [
+     "Una stampa romagnola con farina, aceto e ossidi di ferro",
+     "Una stampa con minuscoli fiocchi di fibre",
+     "Una stampa con cilindri metallici caldi"
+    ],
+    "ref": "La cera viene rimossa a caldo e lascia disegni caratterizzati da screpolature; la tela ruggine è romagnola."
+   }
+  ]
+ }
+}
