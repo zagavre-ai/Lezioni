@@ -2,7 +2,10 @@
  "tag": "moda-tecnologie-III-lez07",
  "parti": {
   "1": {
-   "stato": "IN_MONTAGGIO"
+   "stato": "REVISIONATA"
+  },
+  "2": {
+   "stato": "REVISIONATA"
   }
  },
  "manca": "",
@@ -18,6 +21,14 @@
   {
    "quando": "12/12 12:25",
    "testo": "Stato: Parte1 (40,6 min) e Parte2 (41,6 min) montate, LUFS -16, jingle quiz ok, dispense e vtt fatti. Sto finendo controllo_rapido (OCR lento), poi rapporto e consegna su revisione-. Nessuna mappa (PDF solo testo), nessun compito. Aspetto ancora A3_R1_R2/A3_R2_R2 (due voci pillola): se non arrivano consegno con le A3_R1/R2 attuali e lo scrivo nel rapporto."
+  },
+  {
+   "quando": "12/12 13:00",
+   "testo": "Consegnata Parte 1 su revisione-moda-tecnologie-III-lez07 (cartella revisione/moda-tecnologie-III-lez07). controllo_rapido OK, rapporto con difetti dichiarati. Da rifare solo Parte 1 quando arrivano A3_R1_R2 e A3_R2_R2. Mi fermo."
+  },
+  {
+   "quando": "12/12 13:00",
+   "testo": "Consegnata Parte 2 su revisione-moda-tecnologie-III-lez07 (cartella revisione/moda-tecnologie-III-lez07). controllo_rapido OK, rapporto con difetti dichiarati. Da rifare solo Parte 1 quando arrivano A3_R1_R2 e A3_R2_R2. Mi fermo."
   }
  ],
  "domande_sara": [],
@@ -31,5 +42,5 @@
    "testo": "fatto: materiale, regole, struttura 2 Parti (A1-5 / A6-9), tondo, pdf in frasi. In corso: trascrizione parola per parola, poi scene e montaggio. Manca: scene, montaggio, controlli, consegna"
   }
  ],
- "aggiornato": "2026-12-12 12:25:01"
+ "aggiornato": "2026-12-12 13:00:03"
 }
