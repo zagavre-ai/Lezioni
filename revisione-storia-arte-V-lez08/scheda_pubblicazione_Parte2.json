@@ -1,0 +1,131 @@
+{
+ "materia": "Storia dell'arte V",
+ "titolo": "L'Espressionismo nordico · Parte 2",
+ "durata_s": 1539.18,
+ "argomenti": [
+  {
+   "n": 5,
+   "titolo": "Der Blaue Reiter: Franz Marc, Vasilij Kandinskij e Paul Klee",
+   "inizio_s": 94.267,
+   "quiz_s": 742.7
+  },
+  {
+   "n": 6,
+   "titolo": "L'Espressionismo austriaco: Oskar Kokoschka ed Egon Schiele",
+   "inizio_s": 748.3,
+   "quiz_s": 1224.167
+  }
+ ],
+ "quiz": {
+  "Q5": {
+   "title": "Quiz 5 · Der Blaue Reiter: Franz Marc, Vasilij Kandinskij e Paul Klee",
+   "items": [
+    {
+     "p": "Quando e dove nasce Der Blaue Reiter?",
+     "a": "A Monaco, nel 1911",
+     "w": [
+      "A Dresda, nel 1905",
+      "A Vienna, nel 1897",
+      "A Berlino, nel 1898"
+     ],
+     "ref": "Der Blaue Reiter è il Cavaliere Azzurro."
+    },
+    {
+     "p": "Chi fonda Der Blaue Reiter?",
+     "a": "Vasilij Kandinskij e Franz Marc",
+     "w": [
+      "Kirchner e Heckel",
+      "Schiele e Kokoschka",
+      "Klee e Munch"
+     ],
+     "ref": "Il nome unisce i cavalieri di Kandinskij e i cavalli di Marc."
+    },
+    {
+     "p": "Che cosa dipinge Franz Marc nei Grandi cavalli azzurri?",
+     "a": "Tre cavalli azzurri che pascolano a testa bassa, senza profondità prospettica",
+     "w": [
+      "Un paesaggio urbano",
+      "Un ritratto di donna",
+      "Una battaglia"
+     ],
+     "ref": "Lo spazio è privo di reale profondità prospettica."
+    },
+    {
+     "p": "Dopo quale esperienza Kandinskij dipinge Impressione III (Concerto)?",
+     "a": "Dopo un concerto di Arnold Schönberg",
+     "w": [
+      "Dopo un viaggio in Africa",
+      "Dopo una mostra a Parigi",
+      "Dopo la lettura di un romanzo"
+     ],
+     "ref": "Associa la tonalità dei colori ai suoni degli strumenti."
+    },
+    {
+     "p": "Con quali opere Paul Klee unisce infanzia, ironia e geometria?",
+     "a": "Senecio e Macchina per cinguettare",
+     "w": [
+      "Potsdamer Platz e L'urlo",
+      "La sposa del vento e L'abbraccio",
+      "Pubertà e Composizione VII"
+     ],
+     "ref": "Klee unisce infanzia, ironia e geometria."
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · L'Espressionismo austriaco: Oskar Kokoschka ed Egon Schiele",
+   "items": [
+    {
+     "p": "Con quali correnti l'Espressionismo viennese mantiene legami?",
+     "a": "Con la pittura simbolista e con la Secessione",
+     "w": [
+      "Con il Neoclassicismo",
+      "Con il Barocco",
+      "Con l'Impressionismo francese"
+     ],
+     "ref": "A Vienna c'è una forte introspezione psicologica."
+    },
+    {
+     "p": "Quale relazione rappresenta Kokoschka ne La sposa del vento?",
+     "a": "La tormentata relazione con Alma Mahler",
+     "w": [
+      "L'amicizia con Schiele",
+      "Il rapporto con la madre",
+      "La fondazione di un gruppo"
+     ],
+     "ref": "Un uomo e una donna abbracciati in una conchiglia alla deriva."
+    },
+    {
+     "p": "Come sono la donna e l'uomo ne La sposa del vento?",
+     "a": "La donna dorme serena, l'uomo ha gli occhi sbarrati",
+     "w": [
+      "Entrambi dormono",
+      "Entrambi guardano lo spettatore",
+      "Entrambi sono in piedi"
+     ],
+     "ref": "La scena è sferzata dalla tempesta e rischiarata dalla luna."
+    },
+    {
+     "p": "Come sono le pennellate di Kokoschka?",
+     "a": "Vorticose, con colori densi e pastosi",
+     "w": [
+      "Sottili e trasparenti",
+      "Geometriche e fredde",
+      "Puntinate"
+     ],
+     "ref": "Colori drammatici e pastosi."
+    },
+    {
+     "p": "Come si ritrae Egon Schiele nel suo autoritratto?",
+     "a": "Nudo, con il volto distorto in una smorfia e una linea tagliente",
+     "w": [
+      "Vestito da pittore",
+      "Mentre dipinge",
+      "Con un cavalletto"
+     ],
+     "ref": "Schiele esplora l'erotismo, il nudo e il tormento interiore."
+    }
+   ]
+  }
+ }
+}
