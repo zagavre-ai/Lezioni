@@ -1,0 +1,314 @@
+{
+ "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
+ "titolo": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda · Filatura · Parte 2",
+ "durata_s": 3115.8,
+ "argomenti": [
+  {
+   "n": 6,
+   "titolo": "Filati per maglieria, cucirini e ricamo",
+   "inizio_s": 65.667,
+   "quiz_s": 775.6
+  },
+  {
+   "n": 7,
+   "titolo": "La titolazione",
+   "inizio_s": 787.567,
+   "quiz_s": 1128.367
+  },
+  {
+   "n": 8,
+   "titolo": "Il controllo di qualità dei filati",
+   "inizio_s": 1140.333,
+   "quiz_s": 1798.5
+  },
+  {
+   "n": 9,
+   "titolo": "La sicurezza sul lavoro in filatura",
+   "inizio_s": 1810.467,
+   "quiz_s": 2675.6
+  },
+  {
+   "n": 10,
+   "titolo": "Campionari e analisi dei difetti",
+   "inizio_s": 2687.567,
+   "quiz_s": 3010.867
+  }
+ ],
+ "quiz": {
+  "Q6": {
+   "title": "Quiz 6 · Filati per maglieria, cucirini e ricamo",
+   "items": [
+    {
+     "p": "Perché il cotone è il materiale più diffuso per i cucirini?",
+     "a": "È resistente e non rischia di fondere per il calore dello sfregamento dell'ago",
+     "w": [
+      "È molto elastico",
+      "È il più economico in assoluto",
+      "Ha torsione debole"
+     ],
+     "ref": "L'ago scorre ad alta velocità."
+    },
+    {
+     "p": "Come è la torsione dei cucirini, di solito?",
+     "a": "Elevata, con direzione a Z",
+     "w": [
+      "Debole, con direzione a S",
+      "Assente",
+      "Elevata, con direzione a S"
+     ],
+     "ref": "La torsione a Z aumenta la resistenza alla trazione."
+    },
+    {
+     "p": "Com'è il filo per imbastire?",
+     "a": "Greggio, con torsione debole a S, facile da rimuovere",
+     "w": [
+      "Brillante e serico, con elevata torsione",
+      "Ceroso e scivoloso",
+      "Sintetico, senza torsione"
+     ],
+     "ref": "Serve solo per lavorazioni provvisorie eseguite a mano."
+    },
+    {
+     "p": "Quale aspetto ha il cucirino mercerizzato?",
+     "a": "Brillante e serico, con elevata torsione e maggiore tenacità",
+     "w": [
+      "Opaco e leggermente peloso",
+      "Ceroso, con torsione morbida",
+      "Incolore, senza torsione"
+     ],
+     "ref": "Perde però un poco di allungamento."
+    },
+    {
+     "p": "Quale cucirino conviene per una camicia di cotone lavata a 60 °C?",
+     "a": "Il cucirino in cotone mercerizzato",
+     "w": [
+      "Il cucirino in poliestere",
+      "Il filo da imbastire",
+      "La monobava sintetica"
+     ],
+     "ref": "Garantisce un restringimento minimo."
+    }
+   ]
+  },
+  "Q7": {
+   "title": "Quiz 7 · La titolazione",
+   "items": [
+    {
+     "p": "Su quale rapporto si basa la titolazione?",
+     "a": "Il rapporto tra lunghezza e peso del filato",
+     "w": [
+      "Il rapporto tra diametro e colore",
+      "Il rapporto tra torsione e resistenza",
+      "Il rapporto tra umidità e peso"
+     ],
+     "ref": "Il diametro non si misura direttamente per la deformabilità delle fibre."
+    },
+    {
+     "p": "Che cosa indica il Tex?",
+     "a": "Il peso in grammi di 1.000 m di filato",
+     "w": [
+      "Il peso in grammi di 10.000 m di filato",
+      "Il peso in grammi di una matassa di 450 m",
+      "Il numero di matasse per raggiungere il peso di riferimento"
+     ],
+     "ref": "Il decitex è riferito a 10.000 m."
+    },
+    {
+     "p": "Nei sistemi diretti, che cosa significa un titolo più alto?",
+     "a": "Un filato più grosso",
+     "w": [
+      "Un filato più fine",
+      "Un filato più ritorto",
+      "Un filato più lungo"
+     ],
+     "ref": "Un filato da 132 Tex è più grosso di uno da 18 Tex."
+    },
+    {
+     "p": "Tra un filato Ne 72 e uno Ne 26, quale è più sottile?",
+     "a": "Il Ne 72",
+     "w": [
+      "Il Ne 26",
+      "Hanno lo stesso spessore",
+      "Dipende dalla torsione"
+     ],
+     "ref": "Nei sistemi indiretti il titolo cresce con la finezza."
+    },
+    {
+     "p": "Come si scrive un filo unico da 76 Tex?",
+     "a": "76 Tex",
+     "w": [
+      "76 Tex x 1",
+      "Tex 1/76",
+      "Nm 1/76"
+     ],
+     "ref": "Un ritorto semplice a due capi si scrive 76 Tex x 2."
+    }
+   ]
+  },
+  "Q8": {
+   "title": "Quiz 8 · Il controllo di qualità dei filati",
+   "items": [
+    {
+     "p": "Con quale strumento si determina la resistenza alla trazione?",
+     "a": "Il dinamometro",
+     "w": [
+      "Il torsiometro",
+      "Il regolarimetro Uster",
+      "L'aspino"
+     ],
+     "ref": "Il dinamometro dà anche l'allungamento a rottura e l'elasticità."
+    },
+    {
+     "p": "Che cosa registra il regolarimetro Uster?",
+     "a": "La variazione percentuale di massa in sezione, detta U%",
+     "w": [
+      "Il numero di giri al metro",
+      "Il carico massimo prima della rottura",
+      "L'umidità del filato"
+     ],
+     "ref": "Serve per valutare la regolarità del titolo."
+    },
+    {
+     "p": "Che cosa indicano i valori U% 9 e U% 14?",
+     "a": "Il primo un filato regolare, il secondo già irregolare",
+     "w": [
+      "Il primo un filato irregolare, il secondo regolare",
+      "Entrambi un filato regolare",
+      "Entrambi un filato irregolare"
+     ],
+     "ref": "Un valore alto indica irregolarità."
+    },
+    {
+     "p": "Qual è l'umidità legale della lana pettinata?",
+     "a": "18,25%",
+     "w": [
+      "12%",
+      "20%",
+      "65%"
+     ],
+     "ref": "Per il lino è inferiore: 12%."
+    },
+    {
+     "p": "Con quali strumenti si determina il titolo?",
+     "a": "Aspino e bilancia elettronica",
+     "w": [
+      "Stufa di stagionatura",
+      "Dinamometro",
+      "Lente d'ingrandimento"
+     ],
+     "ref": "Si pesa un campione di lunghezza stabilita."
+    }
+   ]
+  },
+  "Q9": {
+   "title": "Quiz 9 · La sicurezza sul lavoro in filatura",
+   "items": [
+    {
+     "p": "Che cosa significa ISPESL?",
+     "a": "Istituto superiore per la prevenzione e la sicurezza del lavoro",
+     "w": [
+      "Istituto superiore per la produzione e l'esportazione dei filati",
+      "Ispettorato per la sicurezza dei lavoratori tessili",
+      "Ente per i prodotti e i servizi della filatura"
+     ],
+     "ref": "Monitora la sicurezza sul lavoro nei processi di filatura."
+    },
+    {
+     "p": "Quali sono i rischi maggiori in un reparto di filatura?",
+     "a": "Il contatto con le parti in movimento e le polveri tessili",
+     "w": [
+      "Le temperature troppo basse",
+      "L'umidità del locale",
+      "La luce troppo intensa"
+     ],
+     "ref": "Le polveri possono causare fastidi respiratori e incendi."
+    },
+    {
+     "p": "Che cosa stabilisce la direttiva macchine?",
+     "a": "I requisiti essenziali di sicurezza per ottenere il marchio CE",
+     "w": [
+      "Le unità di misura dei filati",
+      "I tempi di lavorazione dei filatoi",
+      "Il prezzo dei macchinari"
+     ],
+     "ref": "È entrata in vigore nel dicembre 2009."
+    },
+    {
+     "p": "Quali dispositivi proteggono dal rumore dei filatoi?",
+     "a": "Tappi e cuffie",
+     "w": [
+      "Guanti",
+      "Occhiali",
+      "Elmetto"
+     ],
+     "ref": "Hanno proprietà fono-isolanti."
+    },
+    {
+     "p": "Quali estintori si consigliano in un filatoio?",
+     "a": "Quelli a polvere e ad anidride carbonica",
+     "w": [
+      "Solo quelli ad acqua",
+      "Solo quelli a schiuma",
+      "Nessun estintore"
+     ],
+     "ref": "L'uso degli estintori ad acqua è sconsigliato."
+    }
+   ]
+  },
+  "Q10": {
+   "title": "Quiz 10 · Campionari e analisi dei difetti",
+   "items": [
+    {
+     "p": "A che cosa servono i campionari?",
+     "a": "A presentare i filati ai clienti, in particolare ai maglifici",
+     "w": [
+      "A misurare la torsione",
+      "A confezionare le matasse",
+      "A eliminare i difetti dal filato"
+     ],
+     "ref": "Permettono ai clienti di scegliere i futuri prodotti."
+    },
+    {
+     "p": "Quale tra queste è una modalità di raccolta dei filati nei campionari?",
+     "a": "Le roselline",
+     "w": [
+      "Le autoclavi",
+      "Le stribbie",
+      "Le ghiere"
+     ],
+     "ref": "Sono piccoli cerchi di filato."
+    },
+    {
+     "p": "Che cosa riporta l'etichetta dei rocchetti?",
+     "a": "Codice colore, titolo, marca, lunghezza, composizione e origine",
+     "w": [
+      "Solo il prezzo",
+      "Solo la marca",
+      "Solo la composizione"
+     ],
+     "ref": "Esempio: col. 807, Ne 50, 100% cotone, Made in Italy."
+    },
+    {
+     "p": "Che cosa fa il laboratorio LART?",
+     "a": "Analizza i difetti dei filati, per esempio su campioni contestati",
+     "w": [
+      "Produce i filatoi",
+      "Vende i filati ai maglifici",
+      "Controlla la sicurezza dei macchinari"
+     ],
+     "ref": "Individua l'origine delle disuniformità estetiche."
+    },
+    {
+     "p": "Qual è la causa del difetto nel caso analizzato?",
+     "a": "Irregolarità di voluminosità e distribuzione non uniforme della torsione",
+     "w": [
+      "Un errore di tintura",
+      "L'uso di un cucirino sbagliato",
+      "Un guasto del telaio"
+     ],
+     "ref": "Ne deriva una diversa riflessione della luce sul tessuto."
+    }
+   ]
+  }
+ }
+}

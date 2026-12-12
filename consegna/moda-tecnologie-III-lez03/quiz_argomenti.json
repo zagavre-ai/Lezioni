@@ -1,0 +1,552 @@
+{
+ "Q1": {
+  "title": "Quiz 1 · La filatura e i suoi cicli",
+  "items": [
+   {
+    "p": "Che cos'è la filatura?",
+    "a": "Il processo che da un ammasso di fibre disordinate ottiene un filato, con struttura definita e lunghezza indefinita",
+    "w": [
+     "Il processo che unisce più fili per ottenere un tessuto",
+     "Il processo che tinge le fibre prima della tessitura",
+     "Il processo che produce le fibre chimiche"
+    ],
+    "ref": "La filatura trasforma fibre disordinate in un prodotto con struttura definita e lunghezza indefinita: il filato."
+   },
+   {
+    "p": "Perché il filato è un semilavorato?",
+    "a": "Perché il suo ciclo di produzione non è ancora portato a termine",
+    "w": [
+     "Perché è fatto solo di fibre naturali",
+     "Perché non ha torsione",
+     "Perché è venduto direttamente al consumatore"
+    ],
+    "ref": "Il filato è venduto alle aziende tessili, dove proseguono le lavorazioni verso il capo finito."
+   },
+   {
+    "p": "Quale operazione, che avviene nei filatoi, tiene unite le fibre?",
+    "a": "La torcitura",
+    "w": [
+     "La cardatura",
+     "La pettinatura",
+     "La trattura"
+    ],
+    "ref": "La torcitura dà resistenza e consistenza al filato."
+   },
+   {
+    "p": "Quale macchina, con grossi rulli muniti di denti metallici, apre e districa le fibre nel ciclo cardato?",
+    "a": "La carda o cardatrice",
+    "w": [
+     "Lo stiratoio",
+     "La pettinatrice",
+     "La roccatrice"
+    ],
+    "ref": "Gli scardassi aprono, districano e orientano le fibre."
+   },
+   {
+    "p": "Che cosa elimina la pettinatrice?",
+    "a": "Le fibre più corte e le impurità rimaste",
+    "w": [
+     "I difetti di colore",
+     "L'umidità delle fibre",
+     "La torsione dello stoppino"
+    ],
+    "ref": "La pettinatrice elimina le fibre più corte e le impurità."
+   }
+  ]
+ },
+ "Q2": {
+  "title": "Quiz 2 · I filatoi",
+  "items": [
+   {
+    "p": "Quale filatoio è stato introdotto per primo da James Hargreaves, nel 1765?",
+    "a": "Il filatoio intermittente o self-acting",
+    "w": [
+     "Il filatoio Open End",
+     "Il filatoio ad anello",
+     "Il filatoio a getto d'aria"
+    ],
+    "ref": "La prima versione era manuale; Crompton la migliorò con la versione meccanica nel 1779."
+   },
+   {
+    "p": "Qual è la resa di produzione del self-acting?",
+    "a": "Circa 12-15 metri al minuto",
+    "w": [
+     "Circa 18-40 metri al minuto",
+     "Circa 200 metri al minuto",
+     "Circa 500 metri al minuto"
+    ],
+    "ref": "È bassa: per questo il suo uso è diminuito."
+   },
+   {
+    "p": "Nel filatoio ad anello, che cos'è il cursore?",
+    "a": "Un anellino che scorre ad alta velocità sulla ghiera e in cui passa il filo",
+    "w": [
+     "Un cilindro per lo stiro",
+     "Un rullo con denti metallici",
+     "Un sistema di aspirazione"
+    ],
+    "ref": "Fuso, ghiera e cursore danno torsione e avvolgimento regolari."
+   },
+   {
+    "p": "Quale filatoio è alimentato direttamente dal nastro e ha una resa di circa 200 metri al minuto?",
+    "a": "L'Open End",
+    "w": [
+     "Il filatoio ad anello",
+     "Il self-acting",
+     "Il filatoio a condensazione"
+    ],
+    "ref": "L'Open End non ha cilindri di stiro né fusi."
+   },
+   {
+    "p": "Che cosa aggiunge il filatoio a condensazione al filatoio ad anello?",
+    "a": "Un sistema di aspirazione continua che condensa le fibre",
+    "w": [
+     "Un vortice d'aria alternato nei due sensi",
+     "Un rotore che gira ad altissima velocità",
+     "Fusi che scorrono avanti e indietro"
+    ],
+    "ref": "Il filato ha scarsa pelosità, regolarità e tenacità."
+   }
+  ]
+ },
+ "Q3": {
+  "title": "Quiz 3 · I filati e le loro lavorazioni",
+  "items": [
+   {
+    "p": "Che cosa sono i filati misti?",
+    "a": "Filati costituiti da due o più fibre diverse",
+    "w": [
+     "Filati costituiti dalla stessa fibra",
+     "Filati ottenuti solo da fibre chimiche",
+     "Filati senza torsione"
+    ],
+    "ref": "I filati puri hanno la stessa fibra."
+   },
+   {
+    "p": "Quale caratteristica distingue i filati pettinati?",
+    "a": "Aspetto liscio e compatto, maggiore resistenza all'usura",
+    "w": [
+     "Fibre scarsamente orientate, pelosi e gonfi",
+     "Torsione più leggera e produzione di pilling",
+     "Costo generalmente basso"
+    ],
+    "ref": "I filati cardati sono invece morbidi, pelosi e gonfi."
+   },
+   {
+    "p": "Che cosa fa la stribbia?",
+    "a": "Riconosce e elimina punti deboli, ingrossamenti e neps, poi riunisce il filato",
+    "w": [
+     "Avvolge il filato in matasse",
+     "Brucia le pelurie superficiali",
+     "Fissa la torsione con il vapore"
+    ],
+    "ref": "Il filato si riunisce con un nodo o con il sistema splice."
+   },
+   {
+    "p": "A che cosa serve la gasatura?",
+    "a": "A eliminare la pelosità superficiale bruciando le pelurie",
+    "w": [
+     "A fissare la torsione",
+     "A riportare il filato all'umidità legale",
+     "A lubrificare il filato per la maglieria"
+    ],
+    "ref": "La gasatrice ha un bruciatore con fiamma a gas o a corrente elettrica."
+   },
+   {
+    "p": "A che cosa serve la condizionatura?",
+    "a": "A riportare il materiale al tasso di ripresa legale, cioè all'umidità prevista dalla legge",
+    "w": [
+     "A fissare la torsione in autoclave",
+     "A formare le matasse",
+     "A unire due o più filati"
+    ],
+    "ref": "Si esegue sulle rocche, in una camera ventilata."
+   }
+  ]
+ },
+ "Q4": {
+  "title": "Quiz 4 · La torsione",
+  "items": [
+   {
+    "p": "Che cos'è il grado di torsione?",
+    "a": "La quantità di spire o giri presente in una determinata lunghezza",
+    "w": [
+     "La direzione, verso sinistra o verso destra, delle spire",
+     "Il diametro del filato",
+     "Il peso del filato"
+    ],
+    "ref": "Il senso di torsione indica invece la direzione."
+   },
+   {
+    "p": "In quali unità si esprime il grado di torsione?",
+    "a": "Giri al metro e giri al pollice",
+    "w": [
+     "Grammi al metro",
+     "Metri al minuto",
+     "Gradi centigradi"
+    ],
+    "ref": "Il pollice inglese equivale a 2,54 cm."
+   },
+   {
+    "p": "Come si indica la torsione verso sinistra?",
+    "a": "Torsione a S",
+    "w": [
+     "Torsione a Z",
+     "Torsione a T",
+     "Torsione a O"
+    ],
+    "ref": "La torsione verso destra è a Z."
+   },
+   {
+    "p": "Quale filato ha mano morbida e vaporosa?",
+    "a": "Il filato a torsione S",
+    "w": [
+     "Il filato a torsione Z",
+     "Entrambi allo stesso modo",
+     "Nessuno dei due"
+    ],
+    "ref": "Il filato a torsione Z ha maggiore resistenza e mano secca e sostenuta."
+   },
+   {
+    "p": "Quanti capi servono almeno per un ritorto composto?",
+    "a": "Tre capi, con due operazioni di torcitura",
+    "w": [
+     "Due capi, con una sola torcitura",
+     "Un capo singolo",
+     "Quattro capi, senza torsione"
+    ],
+    "ref": "Occorrono almeno due operazioni di detorsione per riportarlo ai capi di partenza."
+   }
+  ]
+ },
+ "Q5": {
+  "title": "Quiz 5 · I filati a fantasia",
+  "items": [
+   {
+    "p": "Nei filati a fantasia da torsione, che cos'è l'anima?",
+    "a": "Lo scheletro del ritorto, lunga quanto il ritorto",
+    "w": [
+     "Il filato che forma riccioli e ingrossamenti",
+     "Il filo che dà stabilità agli effetti",
+     "La fibra colorata"
+    ],
+    "ref": "I filati a effetto si attorcigliano attorno all'anima."
+   },
+   {
+    "p": "Qual è la funzione della legatura?",
+    "a": "Dare maggiore stabilità ai fili d'effetto",
+    "w": [
+     "Formare lo scheletro del ritorto",
+     "Colorare il filato",
+     "Renderlo più lucido"
+    ],
+    "ref": "La legatura è poco più lunga dell'anima."
+   },
+   {
+    "p": "Come si presenta il filato anellato o bouclé?",
+    "a": "Con anelle o boccole di grandezza variabile, ritorto composto a tre capi",
+    "w": [
+     "Con ciuffi di pelo di lunghezza elevata",
+     "Con un aspetto peloso e gonfio, morbido al tatto",
+     "Con ingrossamenti a forma di fiamma"
+    ],
+    "ref": "Nell'anellato la legatura è indispensabile per tenere salde le boccole."
+   },
+   {
+    "p": "Come si ottiene il mélange?",
+    "a": "Torcendo una mischia di fiocchi di fibre tinte a colori diversi",
+    "w": [
+     "Rivestendo il filo con una lamina metallica",
+     "Lavorando il filato con cere o sostanze chimiche",
+     "Tingendo tratti del filato con colori diversi"
+    ],
+    "ref": "Il mélange è una fantasia da colore."
+   },
+   {
+    "p": "Che aspetto ha il filato lamé?",
+    "a": "Quello di una lamina di colore metallico",
+    "w": [
+     "Quello degli alberi durante le brinate",
+     "Quello delle onde del mare",
+     "Quello di un filato bicolore"
+    ],
+    "ref": "Oggi si produce anche con composti sintetici colorati ed estrusi in forma appiattita."
+   }
+  ]
+ },
+ "Q6": {
+  "title": "Quiz 6 · Filati per maglieria, cucirini e ricamo",
+  "items": [
+   {
+    "p": "Perché il cotone è il materiale più diffuso per i cucirini?",
+    "a": "È resistente e non rischia di fondere per il calore dello sfregamento dell'ago",
+    "w": [
+     "È molto elastico",
+     "È il più economico in assoluto",
+     "Ha torsione debole"
+    ],
+    "ref": "L'ago scorre ad alta velocità."
+   },
+   {
+    "p": "Come è la torsione dei cucirini, di solito?",
+    "a": "Elevata, con direzione a Z",
+    "w": [
+     "Debole, con direzione a S",
+     "Assente",
+     "Elevata, con direzione a S"
+    ],
+    "ref": "La torsione a Z aumenta la resistenza alla trazione."
+   },
+   {
+    "p": "Com'è il filo per imbastire?",
+    "a": "Greggio, con torsione debole a S, facile da rimuovere",
+    "w": [
+     "Brillante e serico, con elevata torsione",
+     "Ceroso e scivoloso",
+     "Sintetico, senza torsione"
+    ],
+    "ref": "Serve solo per lavorazioni provvisorie eseguite a mano."
+   },
+   {
+    "p": "Quale aspetto ha il cucirino mercerizzato?",
+    "a": "Brillante e serico, con elevata torsione e maggiore tenacità",
+    "w": [
+     "Opaco e leggermente peloso",
+     "Ceroso, con torsione morbida",
+     "Incolore, senza torsione"
+    ],
+    "ref": "Perde però un poco di allungamento."
+   },
+   {
+    "p": "Quale cucirino conviene per una camicia di cotone lavata a 60 °C?",
+    "a": "Il cucirino in cotone mercerizzato",
+    "w": [
+     "Il cucirino in poliestere",
+     "Il filo da imbastire",
+     "La monobava sintetica"
+    ],
+    "ref": "Garantisce un restringimento minimo."
+   }
+  ]
+ },
+ "Q7": {
+  "title": "Quiz 7 · La titolazione",
+  "items": [
+   {
+    "p": "Su quale rapporto si basa la titolazione?",
+    "a": "Il rapporto tra lunghezza e peso del filato",
+    "w": [
+     "Il rapporto tra diametro e colore",
+     "Il rapporto tra torsione e resistenza",
+     "Il rapporto tra umidità e peso"
+    ],
+    "ref": "Il diametro non si misura direttamente per la deformabilità delle fibre."
+   },
+   {
+    "p": "Che cosa indica il Tex?",
+    "a": "Il peso in grammi di 1.000 m di filato",
+    "w": [
+     "Il peso in grammi di 10.000 m di filato",
+     "Il peso in grammi di una matassa di 450 m",
+     "Il numero di matasse per raggiungere il peso di riferimento"
+    ],
+    "ref": "Il decitex è riferito a 10.000 m."
+   },
+   {
+    "p": "Nei sistemi diretti, che cosa significa un titolo più alto?",
+    "a": "Un filato più grosso",
+    "w": [
+     "Un filato più fine",
+     "Un filato più ritorto",
+     "Un filato più lungo"
+    ],
+    "ref": "Un filato da 132 Tex è più grosso di uno da 18 Tex."
+   },
+   {
+    "p": "Tra un filato Ne 72 e uno Ne 26, quale è più sottile?",
+    "a": "Il Ne 72",
+    "w": [
+     "Il Ne 26",
+     "Hanno lo stesso spessore",
+     "Dipende dalla torsione"
+    ],
+    "ref": "Nei sistemi indiretti il titolo cresce con la finezza."
+   },
+   {
+    "p": "Come si scrive un filo unico da 76 Tex?",
+    "a": "76 Tex",
+    "w": [
+     "76 Tex x 1",
+     "Tex 1/76",
+     "Nm 1/76"
+    ],
+    "ref": "Un ritorto semplice a due capi si scrive 76 Tex x 2."
+   }
+  ]
+ },
+ "Q8": {
+  "title": "Quiz 8 · Il controllo di qualità dei filati",
+  "items": [
+   {
+    "p": "Con quale strumento si determina la resistenza alla trazione?",
+    "a": "Il dinamometro",
+    "w": [
+     "Il torsiometro",
+     "Il regolarimetro Uster",
+     "L'aspino"
+    ],
+    "ref": "Il dinamometro dà anche l'allungamento a rottura e l'elasticità."
+   },
+   {
+    "p": "Che cosa registra il regolarimetro Uster?",
+    "a": "La variazione percentuale di massa in sezione, detta U%",
+    "w": [
+     "Il numero di giri al metro",
+     "Il carico massimo prima della rottura",
+     "L'umidità del filato"
+    ],
+    "ref": "Serve per valutare la regolarità del titolo."
+   },
+   {
+    "p": "Che cosa indicano i valori U% 9 e U% 14?",
+    "a": "Il primo un filato regolare, il secondo già irregolare",
+    "w": [
+     "Il primo un filato irregolare, il secondo regolare",
+     "Entrambi un filato regolare",
+     "Entrambi un filato irregolare"
+    ],
+    "ref": "Un valore alto indica irregolarità."
+   },
+   {
+    "p": "Qual è l'umidità legale della lana pettinata?",
+    "a": "18,25%",
+    "w": [
+     "12%",
+     "20%",
+     "65%"
+    ],
+    "ref": "Per il lino è inferiore: 12%."
+   },
+   {
+    "p": "Con quali strumenti si determina il titolo?",
+    "a": "Aspino e bilancia elettronica",
+    "w": [
+     "Stufa di stagionatura",
+     "Dinamometro",
+     "Lente d'ingrandimento"
+    ],
+    "ref": "Si pesa un campione di lunghezza stabilita."
+   }
+  ]
+ },
+ "Q9": {
+  "title": "Quiz 9 · La sicurezza sul lavoro in filatura",
+  "items": [
+   {
+    "p": "Che cosa significa ISPESL?",
+    "a": "Istituto superiore per la prevenzione e la sicurezza del lavoro",
+    "w": [
+     "Istituto superiore per la produzione e l'esportazione dei filati",
+     "Ispettorato per la sicurezza dei lavoratori tessili",
+     "Ente per i prodotti e i servizi della filatura"
+    ],
+    "ref": "Monitora la sicurezza sul lavoro nei processi di filatura."
+   },
+   {
+    "p": "Quali sono i rischi maggiori in un reparto di filatura?",
+    "a": "Il contatto con le parti in movimento e le polveri tessili",
+    "w": [
+     "Le temperature troppo basse",
+     "L'umidità del locale",
+     "La luce troppo intensa"
+    ],
+    "ref": "Le polveri possono causare fastidi respiratori e incendi."
+   },
+   {
+    "p": "Che cosa stabilisce la direttiva macchine?",
+    "a": "I requisiti essenziali di sicurezza per ottenere il marchio CE",
+    "w": [
+     "Le unità di misura dei filati",
+     "I tempi di lavorazione dei filatoi",
+     "Il prezzo dei macchinari"
+    ],
+    "ref": "È entrata in vigore nel dicembre 2009."
+   },
+   {
+    "p": "Quali dispositivi proteggono dal rumore dei filatoi?",
+    "a": "Tappi e cuffie",
+    "w": [
+     "Guanti",
+     "Occhiali",
+     "Elmetto"
+    ],
+    "ref": "Hanno proprietà fono-isolanti."
+   },
+   {
+    "p": "Quali estintori si consigliano in un filatoio?",
+    "a": "Quelli a polvere e ad anidride carbonica",
+    "w": [
+     "Solo quelli ad acqua",
+     "Solo quelli a schiuma",
+     "Nessun estintore"
+    ],
+    "ref": "L'uso degli estintori ad acqua è sconsigliato."
+   }
+  ]
+ },
+ "Q10": {
+  "title": "Quiz 10 · Campionari e analisi dei difetti",
+  "items": [
+   {
+    "p": "A che cosa servono i campionari?",
+    "a": "A presentare i filati ai clienti, in particolare ai maglifici",
+    "w": [
+     "A misurare la torsione",
+     "A confezionare le matasse",
+     "A eliminare i difetti dal filato"
+    ],
+    "ref": "Permettono ai clienti di scegliere i futuri prodotti."
+   },
+   {
+    "p": "Quale tra queste è una modalità di raccolta dei filati nei campionari?",
+    "a": "Le roselline",
+    "w": [
+     "Le autoclavi",
+     "Le stribbie",
+     "Le ghiere"
+    ],
+    "ref": "Sono piccoli cerchi di filato."
+   },
+   {
+    "p": "Che cosa riporta l'etichetta dei rocchetti?",
+    "a": "Codice colore, titolo, marca, lunghezza, composizione e origine",
+    "w": [
+     "Solo il prezzo",
+     "Solo la marca",
+     "Solo la composizione"
+    ],
+    "ref": "Esempio: col. 807, Ne 50, 100% cotone, Made in Italy."
+   },
+   {
+    "p": "Che cosa fa il laboratorio LART?",
+    "a": "Analizza i difetti dei filati, per esempio su campioni contestati",
+    "w": [
+     "Produce i filatoi",
+     "Vende i filati ai maglifici",
+     "Controlla la sicurezza dei macchinari"
+    ],
+    "ref": "Individua l'origine delle disuniformità estetiche."
+   },
+   {
+    "p": "Qual è la causa del difetto nel caso analizzato?",
+    "a": "Irregolarità di voluminosità e distribuzione non uniforme della torsione",
+    "w": [
+     "Un errore di tintura",
+     "L'uso di un cucirino sbagliato",
+     "Un guasto del telaio"
+    ],
+    "ref": "Ne deriva una diversa riflessione della luce sul tessuto."
+   }
+  ]
+ }
+}

@@ -1,0 +1,314 @@
+{
+ "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
+ "titolo": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda · Filatura · Parte 1",
+ "durata_s": 3368.4,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "La filatura e i suoi cicli",
+   "inizio_s": 70.6,
+   "quiz_s": 640.467
+  },
+  {
+   "n": 2,
+   "titolo": "I filatoi",
+   "inizio_s": 652.433,
+   "quiz_s": 1275.767
+  },
+  {
+   "n": 3,
+   "titolo": "I filati e le loro lavorazioni",
+   "inizio_s": 1287.733,
+   "quiz_s": 2001.1
+  },
+  {
+   "n": 4,
+   "titolo": "La torsione",
+   "inizio_s": 2013.067,
+   "quiz_s": 2610.467
+  },
+  {
+   "n": 5,
+   "titolo": "I filati a fantasia",
+   "inizio_s": 2622.433,
+   "quiz_s": 3356.267
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · La filatura e i suoi cicli",
+   "items": [
+    {
+     "p": "Che cos'è la filatura?",
+     "a": "Il processo che da un ammasso di fibre disordinate ottiene un filato, con struttura definita e lunghezza indefinita",
+     "w": [
+      "Il processo che unisce più fili per ottenere un tessuto",
+      "Il processo che tinge le fibre prima della tessitura",
+      "Il processo che produce le fibre chimiche"
+     ],
+     "ref": "La filatura trasforma fibre disordinate in un prodotto con struttura definita e lunghezza indefinita: il filato."
+    },
+    {
+     "p": "Perché il filato è un semilavorato?",
+     "a": "Perché il suo ciclo di produzione non è ancora portato a termine",
+     "w": [
+      "Perché è fatto solo di fibre naturali",
+      "Perché non ha torsione",
+      "Perché è venduto direttamente al consumatore"
+     ],
+     "ref": "Il filato è venduto alle aziende tessili, dove proseguono le lavorazioni verso il capo finito."
+    },
+    {
+     "p": "Quale operazione, che avviene nei filatoi, tiene unite le fibre?",
+     "a": "La torcitura",
+     "w": [
+      "La cardatura",
+      "La pettinatura",
+      "La trattura"
+     ],
+     "ref": "La torcitura dà resistenza e consistenza al filato."
+    },
+    {
+     "p": "Quale macchina, con grossi rulli muniti di denti metallici, apre e districa le fibre nel ciclo cardato?",
+     "a": "La carda o cardatrice",
+     "w": [
+      "Lo stiratoio",
+      "La pettinatrice",
+      "La roccatrice"
+     ],
+     "ref": "Gli scardassi aprono, districano e orientano le fibre."
+    },
+    {
+     "p": "Che cosa elimina la pettinatrice?",
+     "a": "Le fibre più corte e le impurità rimaste",
+     "w": [
+      "I difetti di colore",
+      "L'umidità delle fibre",
+      "La torsione dello stoppino"
+     ],
+     "ref": "La pettinatrice elimina le fibre più corte e le impurità."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · I filatoi",
+   "items": [
+    {
+     "p": "Quale filatoio è stato introdotto per primo da James Hargreaves, nel 1765?",
+     "a": "Il filatoio intermittente o self-acting",
+     "w": [
+      "Il filatoio Open End",
+      "Il filatoio ad anello",
+      "Il filatoio a getto d'aria"
+     ],
+     "ref": "La prima versione era manuale; Crompton la migliorò con la versione meccanica nel 1779."
+    },
+    {
+     "p": "Qual è la resa di produzione del self-acting?",
+     "a": "Circa 12-15 metri al minuto",
+     "w": [
+      "Circa 18-40 metri al minuto",
+      "Circa 200 metri al minuto",
+      "Circa 500 metri al minuto"
+     ],
+     "ref": "È bassa: per questo il suo uso è diminuito."
+    },
+    {
+     "p": "Nel filatoio ad anello, che cos'è il cursore?",
+     "a": "Un anellino che scorre ad alta velocità sulla ghiera e in cui passa il filo",
+     "w": [
+      "Un cilindro per lo stiro",
+      "Un rullo con denti metallici",
+      "Un sistema di aspirazione"
+     ],
+     "ref": "Fuso, ghiera e cursore danno torsione e avvolgimento regolari."
+    },
+    {
+     "p": "Quale filatoio è alimentato direttamente dal nastro e ha una resa di circa 200 metri al minuto?",
+     "a": "L'Open End",
+     "w": [
+      "Il filatoio ad anello",
+      "Il self-acting",
+      "Il filatoio a condensazione"
+     ],
+     "ref": "L'Open End non ha cilindri di stiro né fusi."
+    },
+    {
+     "p": "Che cosa aggiunge il filatoio a condensazione al filatoio ad anello?",
+     "a": "Un sistema di aspirazione continua che condensa le fibre",
+     "w": [
+      "Un vortice d'aria alternato nei due sensi",
+      "Un rotore che gira ad altissima velocità",
+      "Fusi che scorrono avanti e indietro"
+     ],
+     "ref": "Il filato ha scarsa pelosità, regolarità e tenacità."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · I filati e le loro lavorazioni",
+   "items": [
+    {
+     "p": "Che cosa sono i filati misti?",
+     "a": "Filati costituiti da due o più fibre diverse",
+     "w": [
+      "Filati costituiti dalla stessa fibra",
+      "Filati ottenuti solo da fibre chimiche",
+      "Filati senza torsione"
+     ],
+     "ref": "I filati puri hanno la stessa fibra."
+    },
+    {
+     "p": "Quale caratteristica distingue i filati pettinati?",
+     "a": "Aspetto liscio e compatto, maggiore resistenza all'usura",
+     "w": [
+      "Fibre scarsamente orientate, pelosi e gonfi",
+      "Torsione più leggera e produzione di pilling",
+      "Costo generalmente basso"
+     ],
+     "ref": "I filati cardati sono invece morbidi, pelosi e gonfi."
+    },
+    {
+     "p": "Che cosa fa la stribbia?",
+     "a": "Riconosce e elimina punti deboli, ingrossamenti e neps, poi riunisce il filato",
+     "w": [
+      "Avvolge il filato in matasse",
+      "Brucia le pelurie superficiali",
+      "Fissa la torsione con il vapore"
+     ],
+     "ref": "Il filato si riunisce con un nodo o con il sistema splice."
+    },
+    {
+     "p": "A che cosa serve la gasatura?",
+     "a": "A eliminare la pelosità superficiale bruciando le pelurie",
+     "w": [
+      "A fissare la torsione",
+      "A riportare il filato all'umidità legale",
+      "A lubrificare il filato per la maglieria"
+     ],
+     "ref": "La gasatrice ha un bruciatore con fiamma a gas o a corrente elettrica."
+    },
+    {
+     "p": "A che cosa serve la condizionatura?",
+     "a": "A riportare il materiale al tasso di ripresa legale, cioè all'umidità prevista dalla legge",
+     "w": [
+      "A fissare la torsione in autoclave",
+      "A formare le matasse",
+      "A unire due o più filati"
+     ],
+     "ref": "Si esegue sulle rocche, in una camera ventilata."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · La torsione",
+   "items": [
+    {
+     "p": "Che cos'è il grado di torsione?",
+     "a": "La quantità di spire o giri presente in una determinata lunghezza",
+     "w": [
+      "La direzione, verso sinistra o verso destra, delle spire",
+      "Il diametro del filato",
+      "Il peso del filato"
+     ],
+     "ref": "Il senso di torsione indica invece la direzione."
+    },
+    {
+     "p": "In quali unità si esprime il grado di torsione?",
+     "a": "Giri al metro e giri al pollice",
+     "w": [
+      "Grammi al metro",
+      "Metri al minuto",
+      "Gradi centigradi"
+     ],
+     "ref": "Il pollice inglese equivale a 2,54 cm."
+    },
+    {
+     "p": "Come si indica la torsione verso sinistra?",
+     "a": "Torsione a S",
+     "w": [
+      "Torsione a Z",
+      "Torsione a T",
+      "Torsione a O"
+     ],
+     "ref": "La torsione verso destra è a Z."
+    },
+    {
+     "p": "Quale filato ha mano morbida e vaporosa?",
+     "a": "Il filato a torsione S",
+     "w": [
+      "Il filato a torsione Z",
+      "Entrambi allo stesso modo",
+      "Nessuno dei due"
+     ],
+     "ref": "Il filato a torsione Z ha maggiore resistenza e mano secca e sostenuta."
+    },
+    {
+     "p": "Quanti capi servono almeno per un ritorto composto?",
+     "a": "Tre capi, con due operazioni di torcitura",
+     "w": [
+      "Due capi, con una sola torcitura",
+      "Un capo singolo",
+      "Quattro capi, senza torsione"
+     ],
+     "ref": "Occorrono almeno due operazioni di detorsione per riportarlo ai capi di partenza."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · I filati a fantasia",
+   "items": [
+    {
+     "p": "Nei filati a fantasia da torsione, che cos'è l'anima?",
+     "a": "Lo scheletro del ritorto, lunga quanto il ritorto",
+     "w": [
+      "Il filato che forma riccioli e ingrossamenti",
+      "Il filo che dà stabilità agli effetti",
+      "La fibra colorata"
+     ],
+     "ref": "I filati a effetto si attorcigliano attorno all'anima."
+    },
+    {
+     "p": "Qual è la funzione della legatura?",
+     "a": "Dare maggiore stabilità ai fili d'effetto",
+     "w": [
+      "Formare lo scheletro del ritorto",
+      "Colorare il filato",
+      "Renderlo più lucido"
+     ],
+     "ref": "La legatura è poco più lunga dell'anima."
+    },
+    {
+     "p": "Come si presenta il filato anellato o bouclé?",
+     "a": "Con anelle o boccole di grandezza variabile, ritorto composto a tre capi",
+     "w": [
+      "Con ciuffi di pelo di lunghezza elevata",
+      "Con un aspetto peloso e gonfio, morbido al tatto",
+      "Con ingrossamenti a forma di fiamma"
+     ],
+     "ref": "Nell'anellato la legatura è indispensabile per tenere salde le boccole."
+    },
+    {
+     "p": "Come si ottiene il mélange?",
+     "a": "Torcendo una mischia di fiocchi di fibre tinte a colori diversi",
+     "w": [
+      "Rivestendo il filo con una lamina metallica",
+      "Lavorando il filato con cere o sostanze chimiche",
+      "Tingendo tratti del filato con colori diversi"
+     ],
+     "ref": "Il mélange è una fantasia da colore."
+    },
+    {
+     "p": "Che aspetto ha il filato lamé?",
+     "a": "Quello di una lamina di colore metallico",
+     "w": [
+      "Quello degli alberi durante le brinate",
+      "Quello delle onde del mare",
+      "Quello di un filato bicolore"
+     ],
+     "ref": "Oggi si produce anche con composti sintetici colorati ed estrusi in forma appiattita."
+    }
+   ]
+  }
+ }
+}
