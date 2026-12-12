@@ -14,6 +14,10 @@
   {
    "quando": "12/12 08:48",
    "testo": "3 voci da rifare/aggiungere sul ramo voci- (testi_voci.json): A1_INTRO_R2 (la A1_INTRO dice il nome della prof: difetto bloccante), F_GLOSSARIO (definizioni del glossario: la G0 e solo l'introduzione), F2_SBARRAMENTO_R2 (la F2 dice 'dieci domande' ma il test xlsx ne ha 13: uso tutte e 13, voce senza il numero). Monto intanto con le attuali come segnaposto. Struttura scelta come SCHEDA_TECNICA: quiz = scheda 5 s + quiz_argomenti.json."
+  },
+  {
+   "quando": "12/12 08:53",
+   "testo": "DIVISIONE PARTI (misurata dopo l'allineamento): prof 60,3 min + inserti; lezione totale circa 80 min. Faccio Parte 1 = intro + argomenti 1-4 (circa 56 min) e Parte 2 = spiegone + argomento 5 + fine (circa 24 min, la fine della lezione e corta per forza: oltre 65 min si divide). Nuova voce necessaria: P2_SPIEGONE_R2 (la P2_SPIEGONE copre solo arg 1-3, deve coprire 1-4): la aggiungo ora al json. Il resto invariato."
   }
  ],
  "domande_sara": [],
@@ -39,5 +43,5 @@
    "testo": "12/12: voci e acquerelli ricevuti. Fatto: allineamento frasi PDF-trascrizione (146/166), piano pezzi, strumenti. In corso: trascrizione delle voci, generatore schede. Manca: render slide/prof, inserti, mappe, pillole, quiz, assemblaggio P1/P2, controlli."
   }
  ],
- "aggiornato": "2026-12-12 08:49:02"
+ "aggiornato": "2026-12-12 08:53:29"
 }
