@@ -10,6 +10,10 @@
   {
    "quando": "11/12 22:02",
    "testo": "aggiunte 7 voci Kore a testi_voci.json (ramo voci-): A1..A5_MAPPA (lettura mappe del docente), P2_SPIEGONE, COMPITI. Servono anche: approvazione di quiz_PROPOSTA.json (25 domande) o dimmi se uso le 13 del test xlsx; confermi 'dieci domande' della verifica F2_SBARRAMENTO? Intanto monto con segnaposto."
+  },
+  {
+   "quando": "12/12 08:48",
+   "testo": "3 voci da rifare/aggiungere sul ramo voci- (testi_voci.json): A1_INTRO_R2 (la A1_INTRO dice il nome della prof: difetto bloccante), F_GLOSSARIO (definizioni del glossario: la G0 e solo l'introduzione), F2_SBARRAMENTO_R2 (la F2 dice 'dieci domande' ma il test xlsx ne ha 13: uso tutte e 13, voce senza il numero). Monto intanto con le attuali come segnaposto. Struttura scelta come SCHEDA_TECNICA: quiz = scheda 5 s + quiz_argomenti.json."
   }
  ],
  "domande_sara": [],
@@ -31,5 +35,5 @@
    "testo": "PIANO e trascrizione sul ramo voci- (PIANO_MONTAGGIO_11-12.md). Montaggio video NON ancora iniziato: attendo conferma master su divisione in 2 Parti, quiz, voci mappe/compiti."
   }
  ],
- "aggiornato": "2026-12-11 22:03:10"
+ "aggiornato": "2026-12-12 08:48:15"
 }
