@@ -1,3 +1,15 @@
+# RAPPORTO v2 (14/12): correzioni dopo il controllo della master del 13/12 17:33
+Corretti SOLO i punti elencati; il resto è invariato rispetto alla prima consegna (sotto).
+1. **Schermate della prof vuote:** la prima card di ogni pezzo è ora visibile fin dal primo fotogramma (attenuata finché la prof non comincia la frase, poi bordo giallo). Verificato sui minuti segnalati (T1b, T2a, T3a: card presente a +1–2 s).
+2. **Mappe:** ogni mappa mostra fin dall'inizio lo scheletro tenue dei riquadri (senza testo) e le frecce; poi i riquadri si riempiono ramo per ramo con la voce, il riquadro acceso in giallo finché la voce parla, e alla fine la mappa intera ferma 4 s (prima il giallo restava acceso sull'ultimo riquadro). Layout rifatto per le mappe 1, 3 e 4 (riquadri sovrapposti).
+3. **Ripassi e quiz:** il ripasso mostra subito tutte le righe (4–6), attenuate, che si accendono con la voce (testo ridotto a 30–44 px per farle stare tutte, mai sotto 30). La scheda quiz e la verifica mostrano «5 domande · per continuare serve almeno l’80%» (verifica: «Test finale · per continuare serve almeno l’80%»).
+4. **«Lo sapevi?»/approfondimenti:** la prima card è visibile subito e le due card successive sono già in vista, attenuate. La prima frase della voce Kore è proprio «Lo sapevi?» (testo della master): il testo seguente compare con la voce.
+5. **Parte 2:** era già sul ramo `revisione-moda-chimica-III-IV-lez10` (cartella senza _v2: `Chimica_Lez10_Parte2_1080p.mp4.parte_00` + sha256, vtt, timeline, scheda, foglio, json). Probabilmente era stato guardato il ramo `consegna-moda-chimica-III-IV-lez10`, che è la versione vecchia. La v2 ha entrambe le Parti nella cartella `revisione-moda-chimica-III-IV-lez10_v2`.
+Controllo rapido v2: Parte 1 ESITO OK, Parte 2 ESITO OK (LUFS −16,3; picco −2,1/−2,2 dBTP; nessuna pausa mute; nessuna schermata ferma oltre 3 min). Durate 49,5 e 26,8 min. Dispensa e PDF mappe rifatti (copertina e piè di pagina invariati).
+Non verificato in v2: ascolto delle voci, sincronia labbra, controllo separato (non ripetuto: modifiche solo grafiche).
+
+---
+# RAPPORTO prima consegna
 # RAPPORTO DI REVISIONE · Chimica applicata e nobilitazione dei materiali per i prodotti della moda · «Ausiliari» (Prof.ssa Caputi)
 Tag: `moda-chimica-III-IV-lez10` · 2 Parti · modello «Gonna» · voci Kore e acquerelli della master del 12–13/12.
 
