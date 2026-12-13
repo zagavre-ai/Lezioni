@@ -11,7 +11,7 @@
 | Durata | 42,9 min | 47,8 min |
 | Formato | 1920×1080, 30 fps | 1920×1080, 30 fps |
 | Fotogrammi = durata × 30 | sì (77231) | sì |
-| Peso | 191 MB | 234 MB |
+| Peso | 193 MB | 234 MB |
 | Volume | −16,4 LUFS | −16,5 LUFS |
 | Picco | −1,9 dBTP | −1,5 dBTP |
 | Pause mute oltre 2,5 s | nessuna | nessuna |
@@ -56,7 +56,7 @@ Introduzione della prof sopra la copertina: 45 s (massimo 3 minuti).
 4. **Quiz senza voce Kore:** le domande dei quiz e della verifica non hanno voce (restava la quota). Al posto del silenzio c'è un tono di sottofondo molto leggero; ogni domanda ha 5–12 s di lettura. `trans.wav` non è ripetuto fra due domande consecutive.
 5. **Verifica:** 12 domande (non 32) perché l'Excel della prof ne ha 12. Ogni domanda ha 1 risposta giusta e 3 sbagliate dall'Excel.
 6. **Quiz:** testo e domande approvati dalla master (dal materiale della prof, 7×5). Le 4 risposte sono la giusta più 3 sbagliate del file `quiz.json`.
-7. **Immagine IMG_A3 (coloranti):** la v2 senza didascalie straniere non è arrivata. Ho usato la v1 **con le 4 didascalie coperte da rettangoli** (Madder, Turmeric, Murex…). Quando arriva la v2 va sostituita e vanno rifatti `an2` e lo spiegone.
+7. **Immagine dei coloranti (IMG_A3):** sostituita il 13/12 con la v2 della master (senza didascalie). Rifatti `an2` (Parte 1) e l'inserto dello spiegone nella Parte 2; Parti, sottotitoli, dispensa e controllo rapido rifatti (ESITO OK).
 8. **Spiegone Parte 2:** il primo inserto (0:59) è su fondo bianco con immagine e una card, non è una scheda blu: possibile difetto non bloccante «scheda di ripasso bianca».
 9. **Parole straniere nelle grafiche** (sono termini tecnici della prof, riportati come li scrive): «differential dyeing», «jitter», «devoré», «PBT Elité», «rameuse». La master deve confermare.
 10. **Sigla non rispiegata:** «CAD» compare in una card di Parte 2 (circa 32:52) come la scrive la prof, **senza** spiegazione sullo schermo né a voce. Va deciso se aggiungere «CAD, cioè progettazione assistita dal computer».
