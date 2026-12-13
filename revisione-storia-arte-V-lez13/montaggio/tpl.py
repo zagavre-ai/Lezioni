@@ -55,7 +55,7 @@ def card_h(text,width=1170):return n_lines(text,width)*52+54
 def esc(s):return _h.escape(s,quote=False)
 def md(s):  # **grassetto** minimo
     out='';b=False
-    for i,p in enumerate(esc(s).split('**')):out+=('<b>%s</b>'%p) if i%2 else p
+    for i,p in enumerate(esc(s).replace('&lt;br&gt;','<br>').split('**')):out+=('<b>%s</b>'%p) if i%2 else p
     return out
 def head(pageno=None,dark=False,foot=True,prof=False):
     s=f'<img class=logo src="{LOGO}">'+('<div class=dl></div>' if dark else '<div class=hl></div>')

@@ -1,3 +1,8 @@
+# Rapporto di revisione (v2)
+
+## Riconsegna _v2 (13/12)
+Corrette solo le mappe: il codice «<br>» si leggeva nei riquadri (tutte le mappe, anche passi intermedi); ora è un vero a capo. Controllate le mappe a vista (scritte 38–44 px, sopra i 34). Il PDF delle mappe e la dispensa sono rigenerati: 0 occorrenze di «<br» nel testo. Rifatti video, sottotitoli, timeline, scheda, controllo rapido (ESITO OK, senza OCR come sopra), controllo scatto quiz (+0,005/+0,008 s). Il resto non è cambiato. I file _v2 sostituiscono i precedenti. Le misure sotto valgono anche per la v2 (262 MB, −16,0 LUFS, picco −1,3 dBTP).
+
 # Rapporto di revisione · Storia dell'arte V · Arte e architettura in Italia · Parte 1
 
 Tag: storia-arte-V-lez13. Una sola Parte (53,74 min, sotto i 65).
