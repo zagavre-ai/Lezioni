@@ -65,18 +65,18 @@ def build_rip(br,k,P):
     D=3.4+VT[n]['dur']+TAIL
     return blu(br,n,'RIPASSO',ARGS[k],'',righe,tt,D,pag(P,n),[jingle('repaso',0.0),voce(n,3.4)])
 def build_quiz(br,k,P):
-    n=f'Q{k}'; return blu(br,n,f'QUIZ · ARGOMENTO {k}',f'Quiz {k}',f'{ARGS[k]}. Cinque domande: per continuare serve almeno l\'80%.',[],[],6.0,pag(P,n),[jingle('quiz',0.5)])
+    n=f'Q{k}'; return blu(br,n,f'QUIZ · ARGOMENTO {k}',f'Quiz {k}',f'{ARGS[k]}. Cinque domande: per continuare serve almeno l\'80%.',[],[],4.6,pag(P,n),[jingle('quiz',0.5)])
 def build_ripfin(br,P):
     n='RIPFIN'; tt=[t+3.4 for t in inizi(n)][1:]
     righe=[bold(f) for f in T[n][1:]]; D=3.4+VT[n]['dur']+TAIL
     return blu(br,n,'RIPASSO FINALE','Argomento per argomento','',righe,tt,D,pag(P,n),[jingle('repaso',0.0),voce(n,3.4)])
 def build_verifica(br,P):
-    return blu(br,'VERIFICA','VERIFICA DI SBARRAMENTO','Verifica finale','Dodici domande sull\'intera lezione. Per superarla serve almeno l\'80%.',[],[],6.0,pag(P,'VERIFICA'),[jingle('quiz',0.5)])
+    return blu(br,'VERIFICA','VERIFICA DI SBARRAMENTO','Verifica finale','Dodici domande sull\'intera lezione. Per superarla serve almeno l\'80%.',[],[],4.6,pag(P,'VERIFICA'),[jingle('quiz',0.5)])
 def build_cin(br,P):
     return blu(br,'CIN','COMPITI','Compiti','Svolgi gli esercizi della lezione.',[],[],3.5,pag(P,'CIN'),[jingle('titolo',0.0)])
 def build_map(br,k,P):
     n=f'MAP{k}'; m=[x for x in json.load(open(H+'mappe.json')) if x['id']==k][0]
-    return mappa(br,n,m,inizi(n),VT[n]['dur'],pag(P,n),[voce(n,0.0)])
+    return mappa(br,n,m,inizi(n),VT[n]['dur'],pag(P,n),[voce(n,0.0),jingle('trans',VT[n]['dur']+0.15,-4.0)])
 def build_spiegone(br,P):
     items=spiegone_items();ts=[max(0.35,t) for t in inizi('SPIEGONE')];ts[0]=0.5
     imgs={1:'/work/mappa1.png',2:'/work/mappa2.png'}
