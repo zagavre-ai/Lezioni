@@ -57,3 +57,7 @@ Tagli oltre le pause: **nessuno**. Sono state accorciate solo le pause della pro
 
 ## Contenuto della consegna
 Video a pezzi da 90 MB con sha256, `.vtt` sul video finale, `timeline_ParteN.json`, `scheda_pubblicazione_ParteN.json`, `compiti.json`, `quiz_argomenti.json`, foglio fotogrammi e json del controllo rapido, tabella fine pezzi.
+
+## Aggiunta (13/12)
+`verifica.json`: le 10 domande del test Excel della prof, parole identiche (solo spazi a capo uniti); `a` = risposta corretta, `w` = 5 risposte sbagliate; soglia 80%. Nel video le opzioni sono mostrate tutte e 6 con la giusta in posizione alternata.
+Migliorie segnalate dalla master (video non rifatto): etichetta «Terzo compito» nei compiti; testo che esce dal fondo della scheda in glossario e verifica.
