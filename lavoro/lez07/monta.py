@@ -28,7 +28,7 @@ def join(a,b,j):
     if os.path.exists(out): return out
     da=dur(a)
     run(['ffmpeg','-y','-v','error','-ss',f'{da-Y:.4f}','-t',f'{Y}','-i',a,'-t',f'{Y}','-i',b,'-i',KIT+'suoni/trans.wav',
-      '-filter_complex',f'[0:v][1:v]xfade=transition=fade:duration={X}:offset={Y-X},format=yuv420p[v];[0:a][1:a]acrossfade=d={X}:c1=tri:c2=tri[x];[2:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=-4dB[t];[x][t]amix=inputs=2:normalize=0:duration=first,apad[a]',
+      '-filter_complex',f'[0:v][1:v]xfade=transition=fade:duration={X}:offset={Y-X},fps=30,tpad=stop_mode=clone:stop_duration=0.2,trim=end_frame={round((2*Y-X)*30)},setpts=PTS-STARTPTS,format=yuv420p[v];[0:a][1:a]acrossfade=d={X}:c1=tri:c2=tri[x];[2:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=-4dB[t];[x][t]amix=inputs=2:normalize=0:duration=first,apad[a]',
       '-map','[v]','-map','[a]','-t',f'{2*Y-X:.4f}','-c:v','libx264','-preset','veryfast','-crf','14','-c:a','pcm_s16le',out])
     return out
 BD='/work/body'; os.makedirs(BD,exist_ok=True)
