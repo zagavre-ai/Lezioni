@@ -23,7 +23,7 @@ PILL={
   "Si divide in Action Painting e Color Field Painting.",
   "L'Action Painting è la pittura d'azione, gestuale e istintiva.",
   "Jackson Pollock inventa il dripping: il colore cola sulla tela distesa a terra.",
-  "Il Color Field Painting usa grandi campiture di colore, come in Mark Rothko."],
+  "Il Color Field Painting usa grandi campiture di colore."],
  'PILL_6':["Francis Bacon dipinge figure isolate e deformate, simboli della sofferenza del dopoguerra.",
   "Il suo capolavoro rielabora il ritratto di Innocenzo X di Velázquez.",
   "Alberto Giacometti crea sculture filiformi e scarnificate, che raccontano la solitudine.",

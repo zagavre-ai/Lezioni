@@ -2,11 +2,12 @@
 
 Rifacimento con il modello approvato (pipeline della lez14). Riusati solo trascrizione, tagli, quiz, testi e voci già esistenti. **Una sola Parte.**
 
-## Stato in una riga (aggiornato 12/12)
-Rimontato con le voci Kore arrivate dalla master: MAP1, MAP2, MAP3, MAPF, QUIZ_INTRO, VERIFICA_INTRO (ASR: parole giuste, bordi 0,0; Wright e Guggenheim pronunciati all'inglese/tedesco, da ascoltare). **Restano PROVVISORIE (espeak) le 10 voci che la master manda domani: PILL_1–6, COMPITI, S1_R2, S2_R2, GL_R2.** Quando arrivano serve un ultimo rimontaggio (clip in cache, ~1 h).
+## Stato in una riga (aggiornato 13/12)
+Rimontato con le voci Kore della master: INTRO, S1–S6, GL, RF e, dal 12–13/12, MAP1–3, MAPF, QUIZ_INTRO, VERIFICA_INTRO, PILL_1, PILL_3–6, COMPITI, S1_R2, S2_R2, GL_R2. Per ogni voce: trascrizione ASR confrontata col testo (differenze solo di grafia dei nomi stranieri, es. «Raunchamp», «Velazquez»), bordi finali 0,0. **Unica voce ancora PROVVISORIA (espeak): PILL_2** (la master la rifà, era uscita in inglese). Serve un ultimo rimontaggio quando arriva.
+Differenze voce/testo: PILL_5 non dice «come in Mark Rothko» → tolto anche dalla card; PILL_3 «Dubuffet» pronunciato «de Bouffet» all'ASR (da ascoltare); S1_R2 e S2_R2 ora dicono INA-Casa/Peggy e «poi rompe» ma l'ASR ha letto «Duchon»/«Miss Van der Roe» → ASCOLTARE i nomi stranieri (non verificato a orecchio da me).
 
 ## Misure (controllo_rapido: ESITO OK, json e foglio in cartella)
-- 1920×1080, 30 fps, durata 55,71 min (3342,37 s = 100271 fotogrammi), 336 MB (file 352,8 MB, in 4 pezzi da 90 MB + sha256).
+- 1920×1080, 30 fps, durata 56,06 min (3363,73 s = 100912 fotogrammi), 339 MB (file 355 MB, in 4 pezzi da 90 MB + sha256).
 - −16,0 LUFS, picco −1,2 dBFS. Nessuna pausa muta oltre 2,5 s; nessuna schermata uguale oltre 3 min; nome del docente mai nel piè di pagina; nessuna scheda con fasce; titolo copertina 4/4 parole.
 - controllo_jingle: 7 quiz, scarti +0,002…+0,008 s (OK).
 - Webcam 4:3 412×310 con fascia gialla. Origine: riquadro ≈246×138 px nel video originale (taglio 184×138), ingrandimento ≈2,2× Lanczos + nitidezza leggera. Timbro voce docente (primi 600 s): originale −16,8 dB, pulita −15,2 dB (dentro −9/−20).
