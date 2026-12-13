@@ -22,7 +22,7 @@ def scene_map(k,pg):
     html=map_html(k,TEXTS[name],tl2,pageno=pg)
     tot=tot+shift
     ev=[tl2['ctr']]+[x for b in tl2['br'] for x in b[:2]]
-    layers=[(TRANS,0.0,0.7),(r['wav'],1.0,1.0),(v['wav'],lead+shift,1.0)]
+    layers=[(TRANS,0.0,0.7),(r['wav'],1.0,1.0),(v['wav'],lead+shift,1.0),(TRANS,vend+shift+2.1,0.5)]
     # still finale
     return finish(f'map{k}',html,ev,tot,layers,still=tot-1.0)
 def map_final_png(k,pg):
