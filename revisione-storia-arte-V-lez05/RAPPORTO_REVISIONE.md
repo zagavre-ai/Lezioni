@@ -1,6 +1,6 @@
 # RAPPORTO REVISIONE · Storia dell'arte V · «Oltre l'Impressionismo» (tag storia-arte-V-lez05)
 
-**STATO: consegna con VOCI PROVVISORIE e IMMAGINI PROVVISORIE. Non è una consegna finale.** Mancano le voci Kore (le genera la master) e le opere in alta risoluzione da Wikimedia Commons (la chat riceve 403 da Commons). Tutto il resto è montato; quando arrivano voci e opere si ricostruisce (clip in cache, ricodifica ~40 min).
+**STATO (13/12): consegna quasi completa.** Voci Kore montate: 19 su 21 (tutte tranne PILL_3 e PILL_6). **Restano provvisorie (espeak): PILL_3 (la master la rifà) e PILL_6** (la voce Kore arrivata dura 35 s e ripete le prime frasi: scartata, da rigenerare). Opere: nessuna opera Commons per questa lezione; come da master uso le immagini del docente ingrandite/migliorate (non alta risoluzione). Quiz dal materiale del docente approvati dalla master.
 
 ## Struttura (due Parti)
 - Parte 1 (55,8 min): sigla, copertina + benvenuto, intro del docente (max 3 min), argomenti 1–4 (titolo+jingle, docente 4:3 con fascia gialla, approfondimento, pillola, quiz da 5).
@@ -11,7 +11,7 @@
 | | Parte 1 | Parte 2 |
 |---|---|---|
 | formato | 1920×1080, 30 fps | idem |
-| fotogrammi | 100498 = 3349,93 s × 30 | durata 1088,87 s |
+| durata | 56,08 min | 18,74 min |
 | LUFS | −16,0 | −16,0 |
 | peso | 372 MB (video con tetto 700 kbps: a CRF 19 puro pesava 746 MB) | 117 MB |
 | controllo_rapido | ESITO OK, nessun errore, nessuna pausa muta, nessuna schermata ferma >3 min | ESITO OK |
@@ -19,9 +19,9 @@ Consegna a pezzi da 90 MB (`.partNN`) + `SHA256_video.txt` (concatenare i pezzi 
 Foglio fotogrammi guardato per entrambe le Parti. Tabella dei tagli del docente: `tabella_tagli_P1.md`, `tabella_tagli_P2.md` (nessun taglio: nessuna pausa >2,13 s).
 
 ## Difetti noti / residui (da guardare)
-1. **Voci Kore assenti**: nel video ci sono voci sintetiche provvisorie (testi definitivi in `testi_voci.json` sul ramo voci). Da sostituire.
-2. **Immagini provvisorie**: ritagli dalle slide del docente ingranditi 2–4× (≤1070 px sorgente): non sono alta risoluzione. Chiavi da sostituire: beraud, eiffel, cartolina, bagno, jatte, circo, signac, visione, cristo, davenire, patate, camera, notte, grano, giocatori, impiccato, sainte, bagnanti, pensatore, autoritratti, bookmaker, ecce_puer. Fonti Commons non ancora disponibili.
-3. **Webcam**: sorgente 245×137 px, ritaglio 4:3 (183×137) ingrandito a 412×309 (Lanczos+nitidezza). La posizione del riquadro cambia per slide: scansione rifatta (scan3). **Resta un riquadro vuoto (bianco) di pochi secondi attorno a 40:42 della Parte 1 (Cristo giallo)**: posizione non rilevata; da correggere.
+1. **2 voci provvisorie** (PILL_3, PILL_6). Le 19 Kore montate hanno bordo finale 0,0 e somiglianza ASR 0,8–1,0 secondo la scheda della master (PILL_1 0,87, COMPITI 0,87, QUIZ_INTRO 0,8). La trascrizione ASR dei nomi stranieri è sporca (es. «Osman», «Sorat»): **non ho ascoltato la pronuncia dei nomi stranieri, la master controlli**.
+2. **Immagini del docente migliorate, non alta risoluzione** (ritagli dalle slide, ≤1070 px, ingranditi 2–4×; nessuna opera Commons disponibile, decisione della master del 12/12). Chiavi: beraud, eiffel, cartolina, bagno, jatte, circo, signac, visione, cristo, davenire, patate, camera, notte, grano, giocatori, impiccato, sainte, bagnanti, pensatore, autoritratti, bookmaker, ecce_puer.
+3. **Webcam**: sorgente 245×137 px, ritaglio 4:3 (183×137) ingrandito a 412×309 (Lanczos+nitidezza). La posizione del riquadro cambia per slide: scansione rifatta (scan3). Nell'ultimo foglio dei fotogrammi della Parte 1 il riquadro è pieno in tutti i 24 fotogrammi campionati; non ho verificato ogni secondo.
 4. Introduzione animata/copertina senza riquadro del docente. Nel resto il docente è sempre in movimento (nessun fermo immagine).
 5. Sottotitoli `.vtt`: da ASR (Parakeet) con correzioni regex dei nomi; **non riletti parola per parola**. Alcune frasi finali del docente (es. D6 «…di uno sguardo. infantile.») restano come trascritte.
 6. Mappa del docente: una sola mappa (POST IMPRESSIONISMO), usata come mappa finale in Parte 2 (non una per argomento: il docente non ne ha fatte per argomento). Il titolo non era una domanda: scritto «Che cos'è il Post-Impressionismo?» con parole sue. Refuso «Cèzanne» → «Cézanne». Ridisegnata in vettoriale-HTML, colori BES, legenda, scritte ≥34 px. **Frecce S?a→S?b (da Pittore a seconda caratteristica) omesse per mancanza di spazio**; le altre frecce ci sono. Costruzione ramo per ramo con la voce.
@@ -33,7 +33,7 @@ Foglio fotogrammi guardato per entrambe le Parti. Tabella dei tagli del docente:
 - Sincronia labbra-voce (≤0,04 s): non misurata (clip tagliate sui campioni del sorgente, nessun ricampionamento a tempo).
 - `controllo_jingle.py` (scatto quiz a 0,0 s): non lanciato.
 - Controllo di un agente separato: non fatto (solo foglio + json guardati da me).
-- Voci intere/bordi <0,03/pronuncia nomi stranieri: da fare con le voci Kore.
+- Voci Kore: trascrizione e bordi da scheda della master; pronuncia dei nomi stranieri non ascoltata.
 - Dispensa A4 (`StoriaArte_Lez5_Parte1/2_dispensa_A4.pdf`) e `StoriaArte_Lez5_mappe_A4.pdf` generate dai PNG; **strato di testo invisibile non verificato**.
 
 ## Tempi
