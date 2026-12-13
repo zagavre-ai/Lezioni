@@ -1,0 +1,76 @@
+# RAPPORTO DI REVISIONE · Tecnologie, «Tessitura · Parte II» (Prof.ssa Caputi)
+
+Lezione `moda-tecnologie-III-lez05`, una sola Parte. **Stato: REVISIONATA, con una voce provvisoria (vedi «Da completare»).**
+
+## Misure sul video finale
+- `Tecnologie_Lez5_Parte1_1080p.mp4`: 1920×1080, 30 fps, 52,22 min, fotogrammi = durata × 30, 190 MB, x264 veryfast CRF 19, AAC 192k 48 kHz. Consegnato a pezzi da 90 MB con sha256.
+- Volume −16,2 LUFS, picco −1,8 dBTP.
+- `controllo_rapido.py`: **ESITO OK** (nessuna pausa muta oltre 2,5 s, nessuna schermata uguale oltre 3 min, piè di pagina senza nome del docente, nessuna fascia sulle schede, titolo in copertina 2/2 parole). Foglio dei fotogrammi guardato: schede blu scuro a tutto schermo, fondo bianco, card intere e gialle.
+- Scatto del jingle quiz (a +0,5 s dalla scheda): Q1–Q6 scarto +0,004 s (limite 0,05).
+- Sincronia labbra/voce (correlazione, 3 punti per pezzo): 0,004 s su tutti i pezzi (limite 0,04).
+- Timbro della voce (acuti >4 kHz meno >100 Hz, dB; originale → finale). Tutti entro 1,4 dB dall'originale; P1 (−6,6) e A3 (−7,6) sono sopra −9 già nell'originale. Tutti sopra il limite −20 dB.
+
+| Pezzo | Originale | Finale |
+|---|---|---|
+| P0 | -10.7 | -11.1 |
+| P1 | -6.6 | -7.5 |
+| A1 | -9.0 | -9.8 |
+| A2 | -10.3 | -10.7 |
+| A3 | -7.6 | -9.0 |
+| A4 | -9.5 | -9.9 |
+| A5 | -12.0 | -12.0 |
+| A6 | -16.9 | -16.8 |
+
+## Tagli del docente: fine di ogni pezzo
+Un pezzo per ogni tratto del docente; tagli solo sulle pause, 0,15 s prima della frase seguente (pre-roll max 0,6 s, post-roll max 0,5 s). Pause oltre 1,2 s tra due frasi accorciate a 0,6 s (16 casi). Minuto = nel video originale del docente.
+
+| Pezzo | Fine (min:s originale) | Ultime parole | Frase finita |
+|---|---|---|---|
+| P0 | 1:12 | …che prende il nome di tessitura a maglia. | sì |
+| P1 | 1:49 | …anche interfacciarci con i così chiamati tessuti accoppiati. | sì |
+| A1 | 5:07 | …rammintazione e quindi al recupero del tessuto stesso. | sì |
+| A2 | 14:27 | …ovviamente non richiede nessun subventro di inquinamento chimico. | sì |
+| A3 | 18:21 | …in cui il capo viene posto il lavaggio. | sì |
+| A4 | 31:32 | …un punto di vista di sicurezza del lavoro. | sì |
+| A5 | 39:21 | …sono i rischi del settore della produzione tessile. | sì |
+| A6 | 48:38 | …e consono richiesto, quindi un tessuto di qualità. | sì |
+
+Le parole del docente non sono state toccate: nessun riassunto, nessun taglio oltre le pause.
+
+## Struttura
+Sigla (15 s) · copertina con benvenuto Kore e introduzione del docente (1:17, sotto i 3 min) · 6 argomenti, ognuno con titolo + jingle, docente nel tondo con fascia gialla (card intere, max 3 per slide, bordo giallo all'inizio frase), approfondimento animato con voce Kore e acquerello, pillola di ripasso blu (jingle repaso), quiz da 5 domande (soglia 80%, jingle a +0,5 s) · glossario animato (10 termini) · ripasso finale · verifica di sbarramento (7 domande, soglia 80%) · sigla finale con avviso dei diritti.
+Transizioni: `trans.wav` + dissolvenza a ogni cambio di pezzo.
+
+## Cosa manca per volontà delle regole
+- **Niente compiti** (lezione senza compiti del docente): nessuna intro «Compiti», nessun `compiti.json`.
+- **Niente mappe** (il PDF del docente non ne ha): ogni argomento chiude con la pillola di ripasso; nessun PDF delle mappe.
+- **Niente spiegone**: una sola Parte (52 min).
+
+## Da completare (voci non ancora arrivate dalla master)
+- `RIP5` (quinta riga del ripasso finale): nel video la riga compare sullo schermo per 1 s senza voce, provvisoriamente. Quando la master manda `RIP5.wav` basta rifare solo il pezzo RF e rimontare.
+- `QUIZ_INTRO` (frase iniziale del quiz 1): non montata; il quiz 1 parte senza voce dopo il jingle.
+
+## Anomalie e refusi (da riportare)
+- Il docente dice «da 200 a 245 grammi», il PDF dice «209 a 245»: la card riporta il PDF (209), la voce del docente è intatta. Numero da far verificare alla docente.
+- Il PDF ha uno spazio mancante («foderato.Il»); nell'elenco dei lux l'ordine non è crescente. Riportati come nel PDF, non toccati.
+- Scivolate orali del docente (audio intatto, sottotitoli e schede corretti): «peeling» per pilling, «Russell» per Raschel, «filtratura» per feltratura.
+- Refusi corretti nelle nostre schede, sottotitoli e dispensa: Raschel, pilling, feltratura, nomi scientifici e accenti. Elenco puntuale nelle sorgenti `contenuti.py` e `slides.py`.
+- Verifica di sbarramento: dal test Excel del docente; di ogni domanda sono tenute le risposte giuste e le prime 3 delle 5 sbagliate per entrare nella scheda.
+- L'acquerello del TNT contiene piccole scritte («FIBRE PARALLELE…», «AGGROVIGLIAMENTO»): contro la regola «niente testo nell'acquerello»; la master può rigenerare `IMG_tnt`.
+- Quiz: scritti dal materiale del docente (approvati dalla master), ogni domanda ha la frase di riferimento nel PDF.
+
+- Nei sottotitoli la frase della docente «il spunlacing» (12:44) è riportata come detta: è una sua scivolata, non corretta.
+- Controllo separato: corretti un distrattore del quiz 6 e il verbo della domanda 4 del quiz 5.
+- Nella dispensa A4 le schede blu hanno bande bianche (16:9 dentro A4), come da regola «identica al video».
+
+## Proposte di taglio per Sara (NON eseguite, decide lei)
+Il docente ha intercalari («Um», «Eh») e qualche esitazione a metà frase (per esempio intorno a 17:42–17:45 dell'originale). Tagliarli richiede la decisione di Sara; i pezzi sono già consegnati senza questi tagli.
+
+## Cosa NON è stato verificato
+- **L'ascolto delle voci Kore**, in particolare la pronuncia di Raschel, tulle, LART, double face, agocuciti: non posso ascoltare; la trascrizione automatica della master dà similarità 0,80–0,93 e sente «Rachel», «Toulé», «l'art». Da ascoltare a orecchio.
+- Il sincrono labbra è misurato per correlazione, non a vista.
+- Il PDF della dispensa e i sottotitoli sono fatti sul video finale; l'identità col video è per costruzione (stesse schede), non confronto pixel per pixel.
+- Per la dispensa non esiste confronto con un lettore di schermo.
+
+## File consegnati
+Video a pezzi (`.part00–02`) + `.sha256`, `Tecnologie_Lez5_Parte1.vtt`, `timeline_Parte1.json`, `scheda_pubblicazione_Parte1.json`, `quiz_argomenti.json`, `verifica_finale.json`, `test_verifica_prof.xlsx` (originale del docente, non modificato), `Tecnologie_Lez5_Dispensa_Parte1.pdf` (A4 orizzontale, testo invisibile), `controllo_rapido_*.json`, `foglio_fotogrammi_*.jpg`, `misure_prof.json`.
