@@ -1,7 +1,7 @@
 <!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
 #tt{position:absolute;left:60px;top:100px;width:1330px;font:400 56px/1.1 Bri;color:#2060AF}
-#col{position:absolute;left:60px;width:1330px;display:flex;flex-direction:column;gap:18px}
-.card{position:relative;left:0;width:1330px;font:400 40px/1.45 Fig;padding:18px 30px;opacity:0}
+#col{position:absolute;left:60px;width:var(--w,1330px);display:flex;flex-direction:column;gap:18px}
+.card{position:relative;left:0;width:var(--w,1330px);font:400 40px/1.45 Fig;padding:18px 30px;opacity:0}
 .card.dim{border-color:#CBD5E1;box-shadow:none}
 .card.on::before{content:"";position:absolute;left:-14px;top:-14px;width:26px;height:26px;border-radius:50%;background:#FFE600;border:3px solid #0B1530}
 #circ{position:absolute;left:1517px;top:137px;width:266px;height:266px;border-radius:50%;box-shadow:0 10px 28px rgba(60,70,90,.30)}
@@ -15,16 +15,17 @@
 <div class="k" id="kk"></div><div class="rule"></div>
 <div id="tt"></div><div id="col"></div>
 <div id="circ"></div><div id="nome">Prof.ssa Piera Caputi</div><div id="ruolo"></div>
-<div id="pk"></div><div class="foot" id="ft"></div>
+<div id="pk"></div><img id="im" style="position:absolute;left:1100px;top:130px;width:760px;height:800px;object-fit:contain;object-position:center top;display:none"><div class="foot" id="ft"></div>
 <script>
 const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
 let N=0;
 function setup(d){
+ document.documentElement.style.setProperty('--w',(d.larg||1330)+'px');const im=document.getElementById('im');if(d.img){im.src=d.img;im.style.display='block'}else im.style.display='none';document.getElementById('pk').style.top=d.cerchio?'620px':'150px';
  document.getElementById('kk').textContent=d.kicker;document.getElementById('ft').textContent=d.materia+' · Pagina '+d.pagina;
  document.getElementById('tt').textContent=d.titolo;document.getElementById('ruolo').textContent=d.materia;
  const tt=document.getElementById('tt');const col=document.getElementById('col');col.style.top=(tt.offsetHeight+120)+'px';
  col.innerHTML='';d.cards.forEach(h=>{const c=document.createElement('div');c.className='card';c.innerHTML=h;col.appendChild(c)});N=d.cards.length;
- document.getElementById('pk').innerHTML=d.chiavi.length?'<h4>PAROLE CHIAVE</h4>'+d.chiavi.map(x=>'<span>'+x+'</span>').join(''):'';
+ document.getElementById('pk').innerHTML=(d.chiavi.length&&!d.img)?'<h4>PAROLE CHIAVE</h4>'+d.chiavi.map(x=>'<span>'+x+'</span>').join(''):'';
  document.getElementById('circ').style.display=d.cerchio?'block':'none';
  document.getElementById('nome').style.display=d.cerchio?'block':'none';document.getElementById('ruolo').style.display=d.cerchio?'block':'none';
  return col.getBoundingClientRect().bottom;

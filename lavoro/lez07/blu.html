@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+html,body{background:#0B1530!important;color:#fff}
+body{background:radial-gradient(1200px 700px at 85% 10%,#1B3A7A 0,#0B1530 70%)!important}
+#k1{position:absolute;left:100px;top:130px;font:700 26px FigB;letter-spacing:.16em;color:#FFE600;width:1700px}
+#t1{position:absolute;left:96px;top:185px;width:1720px;font:400 96px/1.08 Bri;color:#fff;opacity:0}
+#s1{position:absolute;left:100px;width:1700px;font:600 38px/1.4 FigS;color:#9CC0F0;opacity:0}
+#li{position:absolute;left:100px;width:1700px;display:flex;flex-direction:column;gap:20px}
+#li div{position:relative;padding:10px 24px 10px 34px;font:400 42px/1.4 Fig;color:#fff;border-left:10px solid #2A3A66;opacity:0}
+#li div.on{border-left-color:#FFE600;background:rgba(255,230,0,.10)}
+#li div.dim{color:#9CC0F0}
+#li b{font-family:FigB;color:#FFE600}
+.foot{color:#9CC0F0}
+</style></head><body>
+<div id="k1"></div><div id="t1"></div><div id="s1"></div><div id="li"></div><div class="foot" id="ft"></div>
+<script>const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+let S;function setup(d){S=d;k1.textContent=d.kicker;t1.textContent=d.titolo;s1.textContent=d.sotto||'';ft.textContent=d.materia+' · Pagina '+d.pagina;
+ li.innerHTML='';(d.righe||[]).forEach(h=>{const e=document.createElement('div');e.innerHTML=h;li.appendChild(e)});
+ const th=t1.offsetHeight;s1.style.top=(185+th+24)+'px';li.style.top=(185+th+(d.sotto?110:40))+'px'}
+function show(e,t0,t,d){const p=ease((t-t0)/(d||0.5));e.style.opacity=p;e.style.transform=`translateY(${16*(1-p)}px)`}
+function render(t){show(t1,0.15,t,0.7);if(S.sotto)show(s1,0.6,t,0.6);
+ const R=[...li.children];let k=-1;R.forEach((e,i)=>{if(t>=S.t[i])k=i});
+ R.forEach((e,i)=>{if(i>k){e.style.opacity=0;return}const p=i==k?ease((t-S.t[i])/0.5):1;e.style.opacity=p;e.style.transform=i==k?`translateY(${14*(1-p)}px)`:'none';e.className=i==k?'on':'dim'})}
+</script></body></html>
