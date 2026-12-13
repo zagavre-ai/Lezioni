@@ -1,6 +1,10 @@
 {
  "tag": "moda-chimica-III-IV-lez10",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -25,7 +29,11 @@
   {
    "quando": "11/12 23:29",
    "testo": "montaggio pronto al 70%: trascrizione, pezzi della prof (tondo, card, pause), mappe BES, titoli, ripassi, quiz, glossario fatti con voci provvisorie. Aspetto le voci nuove (testi_voci_2.json) e i 6 acquerelli per montare le due Parti. Codice sul ramo lavoro-moda-chimica-III-IV-lez10."
+  },
+  {
+   "quando": "13/12 12:48",
+   "testo": "Consegna sul ramo revisione-moda-chimica-III-IV-lez10, cartella revisione-moda-chimica-III-IV-lez10. controllo_rapido ESITO OK. Leggi RAPPORTO_REVISIONE.md (cosa non verificato, anomalie, T5b con tre card in piu')."
   }
  ],
- "aggiornato": "2026-12-12 08:45:31"
+ "aggiornato": "2026-12-13 12:48:07"
 }
