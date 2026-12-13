@@ -17,6 +17,10 @@
   {
    "quando": "12/12 08:53",
    "testo": "IMG_A3_coloranti ha didascalie in inglese e latino dentro l'immagine (Madder, Turmeric, Murex...): regola 'niente parole straniere'. Ho aggiunto IMG_A3_coloranti_v2 in immagini.json: solo quella, senza nessuna scritta. Le altre 7 sono ok. Intanto monto con la v1 coperta."
+  },
+  {
+   "quando": "13/12 17:36",
+   "testo": "Parte 2: la prof NON ha dato compiti per questa lezione. Il tuo messaggio di avvio dice che le lezioni 2-8 non ne hanno. Ho controllato PDF (27 pagine), trascrizione del parlato ed Excel (solo 12 domande di verifica): nessun compito, nessuna parola «compiti». Per questo non ho aggiunto l'intro «Compiti» né compiti.json: inventarli contro CLAUDE.md. Il rapporto lo dichiara (sezione 3). Se i compiti esistono altrove, mandami il testo esatto della prof e rifaccio solo la coda della Parte 2. Altrimenti resto ferma: Parte 2 resta REVISIONATA e non c'è _v2."
   }
  ],
  "domande_sara": [],
@@ -50,5 +54,5 @@
    "testo": "Rimontata con IMG_A3_coloranti_v2 (13/12). controllo_rapido OK. Consegna aggiornata sul ramo revisione-moda-tecnologie-III-lez06."
   }
  ],
- "aggiornato": "2026-12-13 09:14:23"
+ "aggiornato": "2026-12-13 17:36:33"
 }
