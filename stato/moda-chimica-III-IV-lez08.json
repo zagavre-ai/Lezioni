@@ -1,7 +1,9 @@
 {
  "tag": "moda-chimica-III-IV-lez08",
  "parti": {
-  "1": {}
+  "1": {
+   "stato": "REVISIONATA"
+  }
  },
  "manca": "",
  "serve_master": [
@@ -39,7 +41,11 @@
   {
    "quando": "12/12 11:25",
    "testo": "Parte 1 consegnata in parziale sul ramo revisione-moda-chimica-III-IV-lez08 (controllo rapido OK). Parte 2 montata: aspetto solo le voci MT, SP2, COMPITI. Poi codifico, controllo e consegno."
+  },
+  {
+   "quando": "13/12 10:46",
+   "testo": "Consegnata sul ramo revisione-moda-chimica-III-IV-lez08. Controllo rapido OK su entrambe le Parti. Nel RAPPORTO_REVISIONE.md i punti non verificati e i residui: testo invisibile dei PDF da OCR imperfetto; controllo_finale.py con sottotitoli 64-67% (soglia 80); pronuncia nomi stranieri Kore da ascoltare."
   }
  ],
- "aggiornato": "2026-12-12 11:25:23"
+ "aggiornato": "2026-12-13 10:46:18"
 }
