@@ -1,0 +1,133 @@
+{
+ "materia": "Chimica applicata e nobilitazione dei materiali per i prodotti della moda",
+ "titolo": "Ausiliari · Parte 2",
+ "durata_s": 1607.49,
+ "argomenti": [
+  {
+   "n": 4,
+   "titolo": "Candeggio e azzurranti ottici",
+   "inizio_s": 98.751,
+   "quiz_s": 758.141
+  },
+  {
+   "n": 5,
+   "titolo": "Analisi chimica degli ausiliari",
+   "inizio_s": 762.151,
+   "quiz_s": 1403.392
+  }
+ ],
+ "quiz": {
+  "Q4": {
+   "title": "Quiz 4 · Candeggio e azzurranti ottici",
+   "items": [
+    {
+     "p": "Che cosa fa un candeggiante?",
+     "a": "Toglie le colorazioni residue e le macchie, rendendo la fibra bianca",
+     "w": [
+      "Aumenta il peso del tessuto",
+      "Rende il tessuto impermeabile",
+      "Lubrifica i fili"
+     ],
+     "ref": "Reagisce con la fibra distruggendo le sostanze colorate."
+    },
+    {
+     "p": "Quale tra questi è un candeggiante ossidante?",
+     "a": "L'acqua ossigenata",
+     "w": [
+      "L'idrosolfito di sodio",
+      "L'anidride solforosa",
+      "Il bisolfito"
+     ],
+     "ref": "Libera ossigeno nascente che ossida le impurezze."
+    },
+    {
+     "p": "Quanti volumi di ossigeno svolge l'acqua ossigenata al 3%?",
+     "a": "12 volumi",
+     "w": [
+      "3 volumi",
+      "30 volumi",
+      "100 volumi"
+     ],
+     "ref": "A concentrazione 3% è usata come disinfettante."
+    },
+    {
+     "p": "Quale candeggiante riducente è usato per sbiancare la lana?",
+     "a": "L'anidride solforosa",
+     "w": [
+      "Il perborato di sodio",
+      "Il cloruro di calce",
+      "Il cloro gassoso"
+     ],
+     "ref": "Si usa anche per la carta."
+    },
+    {
+     "p": "Come agiscono gli azzurranti ottici?",
+     "a": "Assorbono i raggi UV ed emettono luce azzurra che annulla l'ingiallimento",
+     "w": [
+      "Distruggono le molecole colorate",
+      "Aumentano il peso",
+      "Riducono l'attrito"
+     ],
+     "ref": "La luce azzurra si sovrappone alla gialla."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Analisi chimica degli ausiliari",
+   "items": [
+    {
+     "p": "Quale reattivo colora di blu gli amidi nell'estratto in acqua?",
+     "a": "Lo iodio",
+     "w": [
+      "La fucsina",
+      "Il rosso Sudan",
+      "Il tannino"
+     ],
+     "ref": "Le destrine si colorano di rosso-porpora con iodio."
+    },
+    {
+     "p": "Quali solventi si usano per estrarre le sostanze degli appretti?",
+     "a": "Tetracloruro di carbonio, alcol etilico, acqua, diossano e acido cloridrico",
+     "w": [
+      "Solo acqua",
+      "Solo acetone",
+      "Solo benzene"
+     ],
+     "ref": "Si trattano 2–4 g di fibra con 50 ml di solvente per 5 minuti, ripetendo con solvente fresco."
+    },
+    {
+     "p": "Che cosa si riconosce nell'estratto in tetracloruro di carbonio se il residuo è liquido?",
+     "a": "Gli oli",
+     "w": [
+      "I saponi",
+      "Gli amidi",
+      "I sali inorganici"
+     ],
+     "ref": "Se il residuo è solido, l'etere di petrolio distingue polistirene e stearina."
+    },
+    {
+     "p": "Che cosa si cerca nell'estratto in acido cloridrico diluito?",
+     "a": "Sali inorganici e resine melamminiche",
+     "w": [
+      "Oli e cere",
+      "Amidi e gelatine",
+      "Resine acriliche"
+     ],
+     "ref": "Le resine melamminiche formano il picrato di melammina con acido picrico."
+    },
+    {
+     "p": "Con quale metodo si identificano le bozzime sulle fibre?",
+     "a": "Con saggi microscopici e macroscopici con reattivi colorati",
+     "w": [
+      "Con la combustione",
+      "Con la lampada di Wood",
+      "Con il picnometro"
+     ],
+     "ref": "Si usano iodio, fucsina, rosso Sudan e altri reattivi."
+    }
+   ]
+  }
+ },
+ "verifica_s": 1555.446,
+ "compiti_s": 1564.469
+}
