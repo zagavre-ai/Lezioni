@@ -1,8 +1,9 @@
 # RAPPORTO · Tecnologie dei materiali e dei processi produttivi e organizzativi della moda · «Filatura»
 
-**STATO: CONSEGNA PARZIALE (12/12).** Montaggio completo di entrambe le Parti, ma **19 voci Kore su 26 non sono ancora arrivate** (quota master finita): nelle schede che le aspettano la voce è un silenzio di durata stimata. Per questo i controlli «pause mute» del controllo rapido dicono DA CORREGGERE (le pause mute sono tutte schede senza voce: 6 nella Parte 1, 13 nella Parte 2). Appena le voci sono sul ramo `voci-moda-tecnologie-III-lez03` rifaccio le sole schede interessate, rimonto, ricodifico, rilancio i controlli e consegno i video. **I video NON sono su questo ramo finché le voci mancano** (evito di caricare due volte 430 MB); lo stato resta IN_REVISIONE.
+**STATO: CONSEGNA COMPLETA (13/12), con una sola voce provvisoria.** Arrivate 25 voci Kore su 26 e le 10 immagini, montate. **Manca VERIFICA_INTRO**: la scheda «Verifica finale» (Parte 2, 52:50) dura 5 s con il solo jingle, senza voce; resta una coda quasi muta di 3,1 s (non bloccante, 2,5–5 s). Quando la voce arriva basta rifare quella scheda e ricodificare la Parte 2.
 
-Voci presenti e già montate: INTRO_BENVENUTO, QUIZ_INTRO, A1/A3/A4/A5/A6_PILLOLA. Mancano: VERIFICA_INTRO, A1–A10_APPROF, A2/A7/A8/A9/A10_PILLOLA, SPIEGONE_P2, GLOSSARIO, RIPASSO_FINALE. Immagini: tutte e 10 usate (1376×768, acquerelli; sono la risoluzione generata dalla master). L'approfondimento di A4 (La torsione) non ha immagine perché `immagini.json` non la prevede: schede a testo, da decidere con la master se ne vuole una.
+Voci non riascoltate da me (nomi stranieri Open End, self-acting, ring): fa fede `vox/controllo_voci.json` della master (somiglianza 0,81–1,00, bordo finale 0,0); la master ascolta.
+Immagini: 10 su 10 (1376×768, acquerelli, risoluzione generata dalla master). L'approfondimento di A4 (La torsione) non ha immagine perché `immagini.json` non la prevede: schede a testo.
 
 ## Struttura (2 Parti, ~56 + 52 min)
 - Parte 1: sigla, copertina con voce di benvenuto, introduzione della prof (40 s, tagliata solo di pause), argomenti 1–5.
@@ -11,22 +12,23 @@ Voci presenti e già montate: INTRO_BENVENUTO, QUIZ_INTRO, A1/A3/A4/A5/A6_PILLOL
 - **Nessun «Compiti»**: la lezione 3 non ha compiti (come da avvio), quindi nessun `compiti.json` e nessuna intro Compiti.
 - **Nessuna mappa**: la prof non ha mappe in questa lezione, niente mappe inventate, niente PDF mappe; ogni argomento chiude con pillola + quiz.
 
-## Misure (versione con segnaposto)
+## Misure (versione consegnata)
 | | Parte 1 | Parte 2 |
 |---|---|---|
-| Durata | 56,14 min | 51,93 min |
-| Peso | 209 MB | 211 MB |
-| LUFS | −15,9 | −16,0 |
-| Picco | −0,3 dBTP (**fuori**: nel rimontaggio uso limite −3 prima della codifica) | −0,5 dBTP (idem) |
-| Formato | 1920×1080 30 fps | idem |
-| Timbro voce prof (HF>4 kHz / LF>100 Hz) | −17,8 dB | −19,0 dB (originale −18,0; ammesso −9…−20) |
-| Scatto quiz | scarto −0,015 s (misura a 8 kHz), 5/5 OK | 5/5 OK |
-- Controllo rapido: nome del docente nel piè di pagina 0; schede con fasce 0; schermate ferme oltre 3 min 0; titolo in copertina letto. Fogli dei fotogrammi guardati: sfondo bianco, schede blu a tutto schermo, tondo con fascia gialla, colonna destra con parole chiave, piè di pagina solo materia e «Pagina N».
+| Durata | 56,32 min (3379,33 s) | 53,04 min (3182,43 s) |
+| Fotogrammi | 101380 = durata × 30 | 95473 = durata × 30 |
+| Peso | 214 MB | 230 MB |
+| LUFS / picco | −16,0 / −2,3 dBTP | −16,4 / −3,4 dBTP |
+| Formato | 1920×1080 30 fps, x264 veryfast CRF 19, AAC 192k 48 kHz, una sola codifica | idem |
+| Timbro voce prof (HF>4 kHz / LF>100 Hz) | −17,8 dB (originale −18,0; ammesso −9…−20) | −19,0 dB |
+| Scatto quiz | 5/5 entro 0,015 s (misura a 8 kHz) | 5/5 |
+| controllo_rapido | ESITO OK | DA CORREGGERE solo per la pausa di 3,1 s a 52:54 (scheda verifica provvisoria) |
+- Fogli dei fotogrammi consegnati e guardati. Ispezione §11 leggera fatta da un agente separato: nessun difetto bloccante. Non bloccanti: pausa 3,1 s sopra; nella dispensa le schede blu 16:9 stanno in A4 con fasce bianche (fedele al video); in Parte 2 a 16:34 una card della prof dice «comprende le seguenti formule:» e resta sospesa, come nella sua frase (non toccata).
 
 ## Tagli e pause (proposta, decide Sara)
 - Applicato soltanto: pause oltre 1,2 s dopo fine frase accorciate a 0,6 s; oltre 2,5 s a 1,0 s; tagli solo nel silenzio, agganciati alla griglia di 1/30 s. 43 tagli, circa 40 s in totale. Labbra e voce restano in sincrono (stessa traccia video-audio, nessuno stiramento).
 - Nessun altro taglio. **Proposta:** non tagliare le riprese «ripeto…» della prof (sono parole sue); se si vuole accorciare, i candidati sono le riletture del PDF a voce nei minuti 12–13 e 31–33 (Parte 1).
-- Tabella con fine di ogni pezzo (minuto, ultime parole, frase finita sì/no): non ancora compilata; la compilo nella riconsegna con le voci.
+- Tabella con fine di ogni pezzo (minuto, ultime parole, frase finita sì/no): **non compilata**; i pezzi sono tagliati sui confini di frase della trascrizione automatica, non riascoltati uno per uno.
 
 ## Scelte di fedeltà
 - Il testo delle card sono le frasi del PDF della prof, allineate alla sua voce (la trascrizione automatica ha troppi errori). Dove la trascrizione non permette l'aggancio (72 frasi su 318) la card compare alla frase vicina: possibili scarti di qualche secondo, da guardare nei 10 punti di controllo.
@@ -43,7 +45,8 @@ Voci presenti e già montate: INTRO_BENVENUTO, QUIZ_INTRO, A1/A3/A4/A5/A6_PILLOL
 7. Quiz: schema di `quiz_argomenti.json` ripreso da `kit/inglese/quiz_argomenti_lez01.json` (`Qn: {title, items:[{p,a,w,ref}]}`); la verifica usa lo stesso schema, soglia 0,8.
 
 ## Cosa NON è stato verificato
-- Voci mancanti (19): nessun controllo di trascrizione, numeri, bordi (<0,03) e pronuncia, tranne le 7 arrivate (controllo della master `controllo_voci.json`).
-- Controllo finale da agente separato (§11): **da fare sulla riconsegna**, non su questa versione con segnaposto.
-- Dispensa: stati finali delle slide con testo invisibile; **senza tondo della prof** (non è nell'immagine della slide); copertina = copertina delle slide (contiene anche la riga «Tecnico Sistema Moda · terzo anno»); le pagine con voci mancanti si rifanno.
+- Trascrizione, numeri, bordi e pronuncia delle voci Kore: solo tramite `controllo_voci.json` della master, non riascoltate qui. VERIFICA_INTRO: voce assente.
+- Controllo §11 fatto da un agente separato solo su foglio, json e file di consegna: non ha rivisto il video, né timbro, sincrono e tagli, né la copertina di benvenuto e la sigla finale (non sul foglio).
+- Dispensa: 72 pagine per Parte, stati finali delle slide con testo invisibile; **senza tondo della prof**; copertina = copertina delle slide (con anche la riga «Tecnico Sistema Moda · terzo anno»); il piè di pagina è nell'immagine, quindi coincide col video.
+- Sincrono labbra-voce: per costruzione (stessa traccia, tagli sulla griglia di 1/30 s), non misurato con uno strumento.
 - Pronuncia dei nomi stranieri (Open End, self-acting, ring): solo nelle voci già arrivate.
