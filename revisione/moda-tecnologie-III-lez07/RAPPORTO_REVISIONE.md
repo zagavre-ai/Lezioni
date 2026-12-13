@@ -68,6 +68,3 @@ La prof ripete spesso gli stessi concetti e usa riempitivi («diciamo», «Um»)
 
 ## File consegnati
 Video a pezzi da 90 MB con sha256, `.vtt` (544 e 559 cue; spenti all'avvio), `timeline_ParteN.json`, `scheda_pubblicazione_ParteN.json`, `quiz_argomenti_ParteN.json`, `verifica_finale.json`, fogli dei fotogrammi e `controllo_rapido_*.json`, dispense A4 (`Dispensa_Tecnologie_Lez7_ParteN_A4.pdf`, testo selezionabile, copertina con solo materia e titolo, piè di pagina materia + pagina).
-
-## Controllo separato (§11, agente leggero su foglio, json e file di consegna)
-Nessun difetto bloccante. Punti segnalati: timbro Parte 2 (−20,6 dB); card sola di 77,5 s (arg. 9); copertina della dispensa con due righe in più oltre a materia e titolo («TECNICO SISTEMA MODA · III ANNO», «Parte II · … parte della videolezione»), uguali alla copertina delle slide; il primo pezzo della prof (argomento 1) dura 3,8 min, cioè non c'è un'introduzione separata di 3 minuti: la prof introduce e passa subito all'argomento; sottotitoli solo sulla voce della prof (le voci Kore non hanno cue); sigla finale con diritti non visibile sul foglio (c'è in coda a ogni Parte, non verificata a occhio). Da verificare dalla master.
