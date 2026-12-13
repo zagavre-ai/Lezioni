@@ -750,5 +750,19 @@
  "VS_INTRO": {
   "vecchia": true,
   "nota": "voce gia presente sul ramo, riusata (non ricontrollata dalla master 12/12)"
+ },
+ "A3_R1_R2": {
+  "somiglianza": 1.0,
+  "durata_s": 6.07,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il candeggio, detto anche sbianca, rende bianco il materiale tessile.",
+  "gruppo": true
+ },
+ "A3_R2_R2": {
+  "somiglianza": 1.0,
+  "durata_s": 6.84,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il carbonissaggio elimina le impurità vegetali dalla lana, con acido solforico.",
+  "gruppo": true
  }
 }
