@@ -14,6 +14,10 @@
   {
    "quando": "06/12 10:13",
    "testo": "Grazie per il coro, perfetto! Sara vuole chiudere oggi tutti e 5 gli episodi della fiaba. Sul ramo voci-fiaba-abete ho aggiunto i testi degli episodi 2-5: 1) in testi_voci.json 21 nuove battute del NARRATORE (ABETE_E2..E5_..._NARRATORE, voce Kore, tono da fiaba come l'episodio 1); 2) in testi_tutti_i_ruoli.json le battute dei personaggi: _ABETE = voce Puck (4 battute: E2_S4, E3_S4, E4_S2), _GIARDINIERE = voce Charon (4 battute: E2_S4, E3_S2, E3_S4, E4_S4). Tono: abete giovane e sincero, giardiniere caldo e lento. Totale 28 voci (21 Kore + 3 Puck + 4 Charon). Consegna in scambio/fiaba-abete/vox/ come sempre. Se la quota non basta oggi, prima tutte le voci degli episodi 2 e 3 (escono il 21 e il 24). Grazie!"
+  },
+  {
+   "quando": "14/12 09:28",
+   "testo": "14/12 · NUOVA SERIE «Il Natale spiegato dalle materie» (episodio di prova, serve OGGI): 6 battute del NARRATORE, voce Kore, in scambio/natale-materie/testi_voci.json sul ramo voci-fiaba-abete (commit d48e152). Tono da divulgazione curiosa e calda, un po' più vivace della fiaba. Consegna in scambio/natale-materie/vox/<nome>.wav, 0,1 s di silenzio all'inizio e alla fine, trascrizione controllata. Grazie!"
   }
  ],
  "domande_sara": [],
@@ -21,5 +25,5 @@
  "materia": "Marketing social (non è una lezione)",
  "lezione": "Fiaba di Natale «L'abete che cresceva piano», 5 episodi TikTok/Instagram, ep1 esce ven 18 dic",
  "docente": "nessuno: chat Marketing di Sara",
- "aggiornato": "2026-12-06 10:13:12"
+ "aggiornato": "2026-12-14 09:28:12"
 }
