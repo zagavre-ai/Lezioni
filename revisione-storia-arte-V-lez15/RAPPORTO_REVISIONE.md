@@ -2,12 +2,12 @@
 
 Rifacimento con il modello approvato (pipeline della lez14). Riusati solo trascrizione, tagli, quiz, testi e voci già esistenti. **Una sola Parte.**
 
-## Stato in una riga (aggiornato 13/12)
-Rimontato con le voci Kore della master: INTRO, S1–S6, GL, RF e, dal 12–13/12, MAP1–3, MAPF, QUIZ_INTRO, VERIFICA_INTRO, PILL_1, PILL_3–6, COMPITI, S1_R2, S2_R2, GL_R2. Per ogni voce: trascrizione ASR confrontata col testo (differenze solo di grafia dei nomi stranieri, es. «Raunchamp», «Velazquez»), bordi finali 0,0. **Unica voce ancora PROVVISORIA (espeak): PILL_2** (la master la rifà, era uscita in inglese). Serve un ultimo rimontaggio quando arriva.
-Differenze voce/testo: PILL_5 non dice «come in Mark Rothko» → tolto anche dalla card; PILL_3 «Dubuffet» pronunciato «de Bouffet» all'ASR (da ascoltare); S1_R2 e S2_R2 ora dicono INA-Casa/Peggy e «poi rompe» ma l'ASR ha letto «Duchon»/«Miss Van der Roe» → ASCOLTARE i nomi stranieri (non verificato a orecchio da me).
+## Stato in una riga (v2, 14/12)
+**Tutte le voci Kore sono montate** (PILL_2 rifatta il 14/12 compresa; nessuna voce provvisoria). Video della consegna = `StoriaArte_Lez15_Parte1_1080p_v2.mp4` (pezzi `.parte_00…`, sha256 nel `.sha256`); timeline, scheda, vtt, foglio e json del controllo sono rigenerati su questo video (stessi nomi di prima).
+Ogni voce: trascrizione ASR confrontata col testo (differenze solo di grafia dei nomi stranieri), bordi finali 0,0. PILL_5 non dice «come in Mark Rothko»: tolto anche dalla card. **Nomi stranieri da ascoltare (non verificati a orecchio da me):** in PILL_2 l'ASR ha letto «Ronchon» e «Brasile» per Ronchamp/Brasilia; in PILL_3 «de Bouffet» per Dubuffet; in S1_R2/S2_R2 «Duchon», «Miss Van der Roe».
 
 ## Misure (controllo_rapido: ESITO OK, json e foglio in cartella)
-- 1920×1080, 30 fps, durata 56,06 min (3363,73 s = 100912 fotogrammi), 339 MB (file 355 MB, in 4 pezzi da 90 MB + sha256).
+- 1920×1080, 30 fps, durata 56,14 min (3368,67 s = 101060 fotogrammi), 339 MB (file 355 MB, in 4 pezzi da 90 MB + sha256).
 - −16,0 LUFS, picco −1,2 dBFS. Nessuna pausa muta oltre 2,5 s; nessuna schermata uguale oltre 3 min; nome del docente mai nel piè di pagina; nessuna scheda con fasce; titolo copertina 4/4 parole.
 - controllo_jingle: 7 quiz, scarti +0,002…+0,008 s (OK).
 - Webcam 4:3 412×310 con fascia gialla. Origine: riquadro ≈246×138 px nel video originale (taglio 184×138), ingrandimento ≈2,2× Lanczos + nitidezza leggera. Timbro voce docente (primi 600 s): originale −16,8 dB, pulita −15,2 dB (dentro −9/−20).
