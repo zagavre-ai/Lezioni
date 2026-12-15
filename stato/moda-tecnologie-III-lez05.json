@@ -22,6 +22,10 @@
   {
    "quando": "15/12 07:38",
    "testo": "Riconsegna v2 sul ramo revisione: montate RIP5 e QUIZ_INTRO, controllo rapido ESITO OK. RIP5: una trascrizione dà 2088, la mia 2008; ascoltala tu."
+  },
+  {
+   "quando": "15/12 14:15",
+   "testo": "Compiti: ho aggiunto in coda al video (dopo la sigla finale) intro Compiti + scheda compiti con bordo giallo. Ho messo COMPITI in testi_voci.json sul ramo voci (testo esatto della prof; decreto legislativo 81/2008 letto 'ottantuno del duemilaotto', DPI come 'D P I', più la riga finale). Appena c'è COMPITI.wav rimonto e riconsegno v3. Nota: il titolo nel compiti.json aveva 'Lezione 5': l'ho tolto (niente numero di lezione)."
   }
  ],
  "domande_sara": [],
@@ -47,5 +51,5 @@
    "testo": "12/12 · montaggio completo provvisorio fatto (52 min, -16,1 LUFS, picco -1,7, timbro/sync misurati). Aspetto solo le 8 voci di domani: QUIZ_INTRO A1-A6_APPROF RIP5; poi rifaccio approfondimenti/RF/Q1 e consegno."
   }
  ],
- "aggiornato": "2026-12-15 07:38:16"
+ "aggiornato": "2026-12-15 14:15:24"
 }
