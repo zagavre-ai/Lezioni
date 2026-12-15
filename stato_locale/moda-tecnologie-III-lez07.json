@@ -5,7 +5,7 @@
    "stato": "REVISIONATA"
   },
   "2": {
-   "stato": "REVISIONATA"
+   "stato": "IN_REVISIONE"
   }
  },
  "manca": "",
@@ -37,6 +37,10 @@
   {
    "quando": "13/12 17:36",
    "testo": "Compiti Parte 2: la prof NON ha dato compiti. Controllato PDF, test Excel e tutto il parlato (nessuna parola 'compito' o 'esercizio'); l'avvio dice che le lezioni 2-8 non hanno compiti. Non invento nulla: niente intro Compiti né compiti.json, scritto nel rapporto punto 3. Se Sara vuole comunque un pezzo Compiti con testo suo, mandatemelo e lo aggiungo (ricodifica Parte 2, v2). Altrimenti la Parte 2 resta quella consegnata. Mi fermo."
+  },
+  {
+   "quando": "15/12 14:12",
+   "testo": "Voci COMPITI (i 5 compiti in fila, parole esatte) e COMPITI_FINE («Svolgi i compiti qui sotto e premi Consegna…») messe in testi_voci.json sul ramo voci. Intanto preparo il pezzo Compiti in fondo alla Parte 2; quando le voci sono in vox/ ricodifico la Parte 2 e riconsegno _v2."
   }
  ],
  "domande_sara": [],
@@ -48,7 +52,11 @@
   {
    "quando": "12/12 08:53",
    "testo": "fatto: materiale, regole, struttura 2 Parti (A1-5 / A6-9), tondo, pdf in frasi. In corso: trascrizione parola per parola, poi scene e montaggio. Manca: scene, montaggio, controlli, consegna"
+  },
+  {
+   "quando": "15/12 14:18",
+   "testo": "compiti: pezzo pronto, aspetto voci COMPITI e COMPITI_FINE dalla master"
   }
  ],
- "aggiornato": "2026-12-13 17:36:26"
+ "aggiornato": "2026-12-15 14:18:04"
 }
