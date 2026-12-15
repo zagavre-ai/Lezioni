@@ -44,7 +44,7 @@ Numeri e contenuti lasciati come nel materiale. Il nome esatto della materia è 
 - La trascrizione automatica riporta alcune parole errate (es. «cuscitura», «strilliatura»): sono errori dell'ASR nella tabella `fine_pezzi.txt`, non del video.
 
 ## Tagli proposti a Sara (non eseguiti)
-Nessun taglio oltre le pause è stato applicato. Candidati: le riprese di ripetizione del parlato dell'originale nei pezzi più lunghi (argomenti 9 e 10, 11 e 10 minuti ciascuno). Non li ho individuati puntualmente, decide Sara.
+Nessun taglio oltre le pause è stato applicato e non ho individuato candidati: non ho riascoltato il parlato dell'originale alla ricerca di ripetizioni. Decide Sara.
 
 ## Cosa NON è stato verificato
 - Ascolto a orecchio delle voci e del parlato.
