@@ -1,10 +1,10 @@
 # RAPPORTO DI REVISIONE · Tecnologie, «Tessitura · Parte II» (Prof.ssa Caputi)
 
-Lezione `moda-tecnologie-III-lez05`, una sola Parte. **Stato: REVISIONATA, con una voce provvisoria (vedi «Da completare»).**
+Lezione `moda-tecnologie-III-lez05`, una sola Parte. **Riconsegna v2 (15/12): montate le voci RIP5 e QUIZ_INTRO arrivate dalla master. Stato: REVISIONATA.**
 
 ## Misure sul video finale
-- `Tecnologie_Lez5_Parte1_1080p.mp4`: 1920×1080, 30 fps, 52,22 min, fotogrammi = durata × 30, 190 MB, x264 veryfast CRF 19, AAC 192k 48 kHz. Consegnato a pezzi da 90 MB con sha256.
-- Volume −16,2 LUFS, picco −1,8 dBTP.
+- `Tecnologie_Lez5_Parte1_1080p.mp4`: 1920×1080, 30 fps, 52,47 min, fotogrammi = durata × 30, 192 MB, x264 veryfast CRF 19, AAC 192k 48 kHz. Consegnato a pezzi da 90 MB con sha256.
+- Volume −16,2 LUFS, picco −1,1 dBTP.
 - `controllo_rapido.py`: **ESITO OK** (nessuna pausa muta oltre 2,5 s, nessuna schermata uguale oltre 3 min, piè di pagina senza nome del docente, nessuna fascia sulle schede, titolo in copertina 2/2 parole). Foglio dei fotogrammi guardato: schede blu scuro a tutto schermo, fondo bianco, card intere e gialle.
 - Scatto del jingle quiz (a +0,5 s dalla scheda): Q1–Q6 scarto +0,004 s (limite 0,05).
 - Sincronia labbra/voce (correlazione, 3 punti per pezzo): 0,004 s su tutti i pezzi (limite 0,04).
@@ -46,9 +46,10 @@ Transizioni: `trans.wav` + dissolvenza a ogni cambio di pezzo.
 - **Niente mappe** (il PDF del docente non ne ha): ogni argomento chiude con la pillola di ripasso; nessun PDF delle mappe.
 - **Niente spiegone**: una sola Parte (52 min).
 
-## Da completare (voci non ancora arrivate dalla master)
-- `RIP5` (quinta riga del ripasso finale): nel video la riga compare sullo schermo per 1 s senza voce, provvisoriamente. Quando la master manda `RIP5.wav` basta rifare solo il pezzo RF e rimontare.
-- `QUIZ_INTRO` (frase iniziale del quiz 1): non montata; il quiz 1 parte senza voce dopo il jingle.
+## Aggiornamento v2
+- Montate `RIP5` (ripasso finale) e `QUIZ_INTRO` (quiz 1). Rifatti solo RF e Q1, poi rimontaggio, sottotitoli, timeline, scheda, controllo rapido (**ESITO OK**: 52,47 min, 192 MB, −16,2 LUFS, picco −1,1 dBTP, nessuna pausa muta) e scatto jingle (Q1–Q6 +0,004 s).
+- RIP5: la scheda della master (similarità 0,83) trascrive «2088», ma la mia seconda trascrizione dà «81 del 2008» (cifre 2-0-0-8 una per una): non ascoltata a orecchio, da confermare con l'ascolto.
+- La dispensa non cambia (le schede sono le stesse).
 
 ## Anomalie e refusi (da riportare)
 - Il docente dice «da 200 a 245 grammi», il PDF dice «209 a 245»: la card riporta il PDF (209), la voce del docente è intatta. Numero da far verificare alla docente.
@@ -67,7 +68,7 @@ Transizioni: `trans.wav` + dissolvenza a ogni cambio di pezzo.
 Il docente ha intercalari («Um», «Eh») e qualche esitazione a metà frase (per esempio intorno a 17:42–17:45 dell'originale). Tagliarli richiede la decisione di Sara; i pezzi sono già consegnati senza questi tagli.
 
 ## Cosa NON è stato verificato
-- **L'ascolto delle voci Kore**, in particolare la pronuncia di Raschel, tulle, LART, double face, agocuciti: non posso ascoltare; la trascrizione automatica della master dà similarità 0,80–0,93 e sente «Rachel», «Toulé», «l'art». Da ascoltare a orecchio.
+- **L'ascolto delle voci Kore** (anche RIP5 e QUIZ_INTRO), in particolare la pronuncia di Raschel, tulle, LART, double face, agocuciti: non posso ascoltare; la trascrizione automatica della master dà similarità 0,80–0,93 e sente «Rachel», «Toulé», «l'art». Da ascoltare a orecchio.
 - Il sincrono labbra è misurato per correlazione, non a vista.
 - Il PDF della dispensa e i sottotitoli sono fatti sul video finale; l'identità col video è per costruzione (stesse schede), non confronto pixel per pixel.
 - Per la dispensa non esiste confronto con un lettore di schermo.
