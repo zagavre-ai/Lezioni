@@ -59,10 +59,13 @@ def vlines(n, pezzi):
 # ---------------- prof ----------------
 def seg(i): return TR[i]
 def wordtime(i, w):
-    for t, p in TR[i]['parole']:
-        if re.sub(r'\W', '', p.lower()) == w.lower(): return t
-    for t, p in TR[i + 1]['parole']:
-        if re.sub(r'\W', '', p.lower()) == w.lower(): return t
+    for j in (i, i + 1):
+        toks = TR[j]['parole']; txt = ''.join(p for _, p in toks).lower(); pos = []; c = 0
+        for t, p in toks: pos.append((c, t)); c += len(p)
+        m = re.search(r'(?<![a-zà-ù])' + re.escape(w.lower()) + r'(?![a-zà-ù])', txt)
+        if m:
+            tt = [t for cc, t in pos if cc <= m.start()]
+            return tt[-1]
     raise KeyError((i, w))
 def prof_cuts(a, b):
     """intervalli sorgente (s0,s1) per i segmenti a..b: pause > 1.2 s portate a 0.6 s. Restituisce [(s0,s1)]"""
