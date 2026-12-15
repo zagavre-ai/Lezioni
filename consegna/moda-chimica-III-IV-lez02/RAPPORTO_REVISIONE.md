@@ -1,3 +1,20 @@
+# RICONSEGNA v3 (= v2, già corretta il 12/12, rimessa anche nella cartella originale) — correzioni richieste dalla master (12/12 15:15)
+
+Corretti **solo** i pezzi indicati; tutto il resto del video è invariato (stessi pezzi, stessa traccia). Ricodificato, controllo rapido ripetuto: **ESITO OK** (58,99 min, 1920x1080 30/1, 215 MB, −16,0 LUFS, picco −2,3 dBTP, pause mute oltre 2,5 s: 0, nessun nome del docente nel piè di pagina, nessuna schermata ferma oltre 3 min). Foglio dei fotogrammi guardato.
+
+| Punto della master | Cosa è stato fatto | Esito |
+|---|---|---|
+| 1. Titolo-domanda tagliato (mappe 17:33, 33:35, 43:31, 52:44, finale) | Titolo interamente dentro lo schermo: 44 px su una riga nelle due metà, 36 px nella mappa intera; non tocca più la legenda. | Verificato sui fotogrammi di ogni mappa |
+| 2. Mappa Reattività (43:31) | Rifatta con la struttura della mappa della prof: concetto centrale, in basso Reazione agli acidi / Reazione alle basi / Ossidanti, in alto Stoccaggio (sinistra) e Manutenzione (destra) con le frecce ad angolo verso il centro. Titolo e riquadro di ogni ramo compaiono insieme: niente più riquadri vuoti né linee sospese. | Verificato (metà A, metà B, mappa intera) |
+| 3. Scritte piccole | Mappe 1–4 costruite in **due metà** con testo a 40–44 px (poi la mappa intera con testo a 34 px, ferma 4 s). Mappa 4: la colonna Classificazioni commerciali su tre colonne di testo. Mappa finale: titolo e testi ≥ 34 px. | Verificato |
+| 4. Etichetta nei compiti | Tolte «Primo/Secondo/Terzo/Quarto compito»: sullo schermo solo il testo della prof, uno alla volta con bordo giallo; riga finale invariata. | Verificato |
+
+Rigenerati sul video finale: `.vtt`, `timeline_Parte1.json`, `scheda_pubblicazione_Parte1.json`, dispensa (76 pagine, pagine delle mappe e dei compiti aggiornate), PDF delle mappe, foglio dei fotogrammi e json del controllo rapido.
+
+Non verificato: ascolto della pronuncia dei nomi stranieri nelle voci; sincronismo labbra rimasto come nella v1 (scarto costante 0,028 s, sotto 0,04). Il resto del rapporto v1 qui sotto vale ancora, salvo i punti sopra.
+
+---
+
 # RAPPORTO DI REVISIONE · Chimica applicata e nobilitazione dei materiali per i prodotti della moda · «Lana» · Parte 1 (unica)
 
 Prof.ssa Caputi · Tecnico Sistema Moda III-IV · modello «Gonna» con la grafica del giorno · montaggio di 11/12 (ripreso da zero: sui rami non c'era nulla del 22/11).

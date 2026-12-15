@@ -1,4 +1,4 @@
-# RICONSEGNA v2 — correzioni richieste dalla master (12/12 15:15)
+# RICONSEGNA v3 (= v2, già corretta il 12/12, rimessa anche nella cartella originale) — correzioni richieste dalla master (12/12 15:15)
 
 Corretti **solo** i pezzi indicati; tutto il resto del video è invariato (stessi pezzi, stessa traccia). Ricodificato, controllo rapido ripetuto: **ESITO OK** (58,99 min, 1920x1080 30/1, 215 MB, −16,0 LUFS, picco −2,3 dBTP, pause mute oltre 2,5 s: 0, nessun nome del docente nel piè di pagina, nessuna schermata ferma oltre 3 min). Foglio dei fotogrammi guardato.
 
