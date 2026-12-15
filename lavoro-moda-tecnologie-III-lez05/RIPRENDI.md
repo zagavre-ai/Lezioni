@@ -8,3 +8,6 @@ Percorsi di lavoro: scratchpad .../lez05 (R) e .../lez05/build (B) nei file .py.
 Voci arrivate tranne QUIZ_INTRO, A1..A6_APPROF, RIP5 (master: domani). Montaggio provvisorio completo OK (52 min, -16,1 LUFS, picco -1,7, 93552 fotogrammi, timbro e sync misurati: misure.py).
 Quando arrivano: `git pull` in wt_voci, poi `python3 scenes.py AN1 AN2 AN3 AN4 AN5 AN6 RF Q1` (in 3 processi), `python3 assemble.py`, `python3 misure.py`, controllo_rapido.py (serve tesseract: apt-get install tesseract-ocr), subs.py, dispensa.py, quiz/verifica/timeline/scheda, RAPPORTO, agente separato, consegna su revisione-.
 Pause mute attese solo dove mancano le voci.
+
+## 15/12 compiti
+Aggiunti pezzi CI (intro Compiti) e CO (compiti + voce COMPITI) dopo SF. Quando arriva vox/COMPITI.wav: `python3 tempi_compiti.py`, `python3 scenes.py CO`, `python3 assemble.py`, misure, controllo_rapido, subs, timeline, scheda, split+sha, rapporto, riconsegna v3.

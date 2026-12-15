@@ -9,7 +9,7 @@ SND='/home/user/Lezioni/kit/suoni'; SIGD='/home/user/Lezioni/kit/sigle'
 SR=48000; FPS=30
 ORDER=['SIG','BEN','P0','P1']
 for a in range(1,7): ORDER+=[f'T{a}',f'A{a}',f'AN{a}',f'R{a}',f'Q{a}']
-ORDER+=['GL','RF','VF','FIN','SF']
+ORDER+=['GL','RF','VF','FIN','SF','CI','CO']
 PROF=lambda p: p in ('P0','P1') or re.match(r'A\d$',p)
 def rdwav(f):
     w=wave.open(f); n=w.getnframes(); x=np.frombuffer(w.readframes(n),np.int16).astype(np.float32)/32768

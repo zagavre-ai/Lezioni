@@ -39,7 +39,7 @@ def html_titolo(a):
     return h
 def html_righe(lab,titolo,righe,pages,steps,def_=None):
     """righe = [(testo, def|None)], steps = [[t0,t1]], pages = lista di liste di indici"""
-    h=navy_base(f'<div class=lab>{esc(lab)}</div><div style="position:absolute;left:100px;top:140px;width:1700px;font:800 72px/1.05 Bri;color:#fff">{esc(titolo)}</div><div id=rows style="position:absolute;left:100px;top:320px;width:1720px"></div>')
+    h=navy_base(f'<div class=lab>{esc(lab)}</div><div style="position:absolute;left:100px;top:140px;width:1700px;font:800 72px/1.05 Bri;color:#fff">{esc(titolo)}</div><div id=rows style="position:absolute;left:100px;top:250px;width:1720px"></div>')
     h+='<script>'+NAVYJS+'''
 const R=DATA.righe, ST=DATA.steps, PG=DATA.pages; const box=document.getElementById('rows');
 R.forEach((r,i)=>{const d=document.createElement('div');d.className='row';d.id='r'+i;d.innerHTML='<div class=h>'+r[0]+'</div>'+(r[1]?'<div class=d>'+r[1]+'</div>':'');box.appendChild(d);});
@@ -49,7 +49,7 @@ function render(t){bg(t);
   if(!inpg)return;const s=ST[i];const on=t>=s[0]&&t<s[1]+0.15;const sh=t>=s[0]-0.1;
   d.style.opacity=sh?(on?1:0.72):0;d.style.transform='translateX('+(40*(1-E((t-s[0])/0.4)))+'px)';d.classList.toggle('on',on);});
  fadeall(t,DATA.dur);}
-</script><style>.row{margin:0 0 20px;padding:14px 28px;border-radius:18px;border:3px solid rgba(255,255,255,.25);font-size:44px;line-height:1.2;color:#fff}
+</script><style>.row{margin:0 0 12px;padding:10px 28px;border-radius:18px;border:3px solid rgba(255,255,255,.25);font-size:44px;line-height:1.2;color:#fff}
 .row .h{font:600 46px/1.2 FigS}.row .d{font:400 34px/1.25 Fig;margin-top:6px;color:#DCE6F7}
 .row.on{background:#FFE600;color:#0B1530;border-color:#FFE600;box-shadow:0 0 0 6px rgba(255,230,0,.35)}.row.on .d{color:#0B1530}
 .row.on .h{color:#0B1530}</style>'''
@@ -152,7 +152,7 @@ def piece(pid):
     if pid=='RF':
         lead=3.5; t=lead; steps=[]; ev=[(0.3,'jingle','repaso.wav')]
         for i,(s,v) in enumerate(RIP):
-            dd=D(f'RIP{i+1}'); steps.append([t,t+dd]); ev.append((t,'voce',f'RIP{i+1}')); t+=dd+0.5
+            dd=D(f'RIP{i+1}') if has(f'RIP{i+1}') else 1.0; steps.append([t,t+dd]); ev.append((t,'voce',f'RIP{i+1}')); t+=dd+0.5
         righe=[[f'{i+1}  {s}',None] for i,(s,v) in enumerate(RIP)]
         return fr(t+0.6),ev,html_righe('RIPASSO FINALE','Che cosa abbiamo visto',righe,None,steps),{'righe':righe,'steps':steps,'pages':[list(range(len(righe)))]}
     if pid=='VF':
@@ -163,7 +163,38 @@ def piece(pid):
         return fr(d),ev,h,{}
     if pid=='FIN':
         return fr(5.4),[(0.1,'jingle','finale.wav')],html_fine('Fine della lezione'),{}
+    if pid=='CI':
+        return fr(3.5),[(0.3,'jingle','titolo.wav')],html_fine('Compiti'),{}
+    if pid=='CO':
+        st=compiti_tempi(); d=D('COMPITI'); lead=0.5
+        steps=[lead+x for x in st]
+        return fr(lead+d+0.8),[(lead,'voce','COMPITI')],html_compiti(steps),{'testi':[e['testo'] for e in COMP]+[FINALE_C],'steps':steps}
     raise KeyError(pid)
+
+COMP=json.load(open('/tmp/claude-0/s/025261202947/scratchpad/wt_voci/scambio/moda-tecnologie-III-lez05/compiti.json'))['esercizi']
+FINALE_C='Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti.'
+def compiti_tempi():
+    """inizio di ogni compito (5) e della riga finale, in secondi dall'inizio della voce"""
+    p=f'{B}/compiti_tempi.json'
+    if os.path.exists(p): return json.load(open(p))
+    tx=[e['testo'] for e in COMP]+[FINALE_C]; n=[len(x) for x in tx]; tot=D('COMPITI'); t=0; out=[]
+    for k in n: out.append(round(t,2)); t+=tot*k/sum(n)
+    return out
+def html_compiti(steps):
+    h=navy_base('<div class=lab>COMPITI</div><div id=cnt style="position:absolute;left:100px;top:150px;font:800 64px/1.05 Bri;color:#fff"></div><div id=box style="position:absolute;left:100px;top:300px;width:1720px;min-height:420px;padding:36px 44px;border-radius:24px;border:6px solid #FFE600;background:rgba(255,255,255,.07);box-shadow:0 0 0 8px rgba(255,230,0,.3);font:600 46px/1.3 FigS;color:#fff"></div><div id=dots style="position:absolute;left:100px;top:880px;font:700 36px FigB;color:#DCE6F7"></div>')
+    h+='<script>'+NAVYJS+'''
+const TX=DATA.testi, ST=DATA.steps;
+function render(t){bg(t);let k=-1;ST.forEach((s,i)=>{if(t>=s-0.1)k=i});
+ const b=document.getElementById('box'),c=document.getElementById('cnt'),d=document.getElementById('dots');
+ if(k<0){b.style.opacity=0;c.textContent='';d.textContent='';}
+ else{const last=k>=TX.length-1;b.textContent=TX[k];
+  const e=E((t-ST[k])/0.5);b.style.opacity=e;b.style.transform='translateY('+(24*(1-e))+'px)';
+  c.textContent=last?'Consegna':'Compito '+(k+1)+' di '+(TX.length-1);
+  d.textContent=last?'':TX.slice(0,-1).map((x,i)=>i===k?'● ':'○ ').join('');
+  b.style.fontSize=last?'54px':'44px';}
+ fadeall(t,DATA.dur);}
+</script>'''
+    return h
 def build(pid):
     n,ev,h,data=piece(pid)
     out=f'{B}/pieces/{pid}_v.mp4'; render_scene(h,data,out,n/FPS)
