@@ -2,7 +2,12 @@
  "tag": "alb-cucina-III-IV-lez04",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "15/12 07:31",
+   "testo": "voci e immagini da generare: ramo voci-alb-cucina-III-IV-lez04. Nuove voci: AP4, AP5, AP7, AP8, VER1 (le altre le riuso da vox/: INTRO1, R1-R8, S1-S8, AN1-AN4, GL1, RF1, FIN1). Immagini: 9 acquerelli in immagini.json. Nessuna mappa: la prof non ne ha fatte, ogni argomento chiude con la pillola. Intanto monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 15/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-15 07:26:14"
+ "aggiornato": "2026-12-15 07:31:39"
 }
