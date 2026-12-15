@@ -2,7 +2,12 @@
  "tag": "alb-cucina-III-IV-lez01",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "15/12 07:32",
+   "testo": "voci e immagini da generare: sul ramo voci-alb-cucina-III-IV-lez01 ci sono testi_voci.json (19 voci AN101-AN119 già fatte, riuso 8 + 29 nuove: benvenuto, titoli T1-T8, pillole P1-P8, 4 mappe M_A1 M_A2 M_B1 M_B2, glossario G1 G2, RF, SPIEGONE, UNESCO, LIDA, VERIFICA, AN112_R2 rifatta) e immagini.json (9 acquerelli). Materia: il PDF della prof dice 'Laboratorio dei servizi enogastronomici - Settore Cucina' (singolare), l'avvio dice 'Laboratori': uso quella del PDF, dimmi se sbaglio. Quiz e verifica: scheda corta con jingle, domande nella scheda_pubblicazione (come la consegna di novembre). Stimo 2 Parti."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 15/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-15 07:25:40"
+ "aggiornato": "2026-12-15 07:32:52"
 }
