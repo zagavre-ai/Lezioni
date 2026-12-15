@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+#lab{position:absolute;left:100px;top:170px;font:700 30px FigB;letter-spacing:.14em;color:#2060AF;width:1150px}
+#ti{position:absolute;left:100px;top:240px;font:800 150px/1.0 Bri;width:1250px}
+#sub{position:absolute;left:100px;top:420px;font:600 40px/1.3 FigS;color:#2060AF;width:1150px}
+#img{position:absolute;right:60px;bottom:70px;width:700px;height:520px;object-fit:contain}
+.li{position:absolute;left:100px;font:400 46px/1.2 Fig;display:flex;align-items:center;gap:22px;opacity:0;width:1150px}
+.li span{flex:none;width:62px;height:62px;border-radius:50%;border:4px solid #0B1530;font:700 36px FigB;display:flex;align-items:center;justify-content:center}
+.li.on{background:#FFF9C2;box-shadow:0 0 0 8px #FFF9C2;border-radius:12px}
+#ring{position:absolute;left:1520px;top:120px;width:300px;height:300px;border-radius:50%;background:#fff;box-shadow:0 10px 28px rgba(80,90,110,.35)}
+#nome{position:absolute;left:1470px;top:430px;width:400px;padding:10px 14px;background:#FFE600;transform:rotate(-2deg);border-radius:4px;box-shadow:0 6px 14px rgba(80,90,110,.3)}
+#nome b{display:block;font:800 30px/1.1 Bri}#nome i{display:block;font-style:normal;font:700 17px/1.25 FigB;margin-top:4px;text-transform:uppercase}
+</style></head><body>
+<div id="lab"></div><div id="ti"></div><div id="sub"></div><img id="img">
+<div id="items"></div><div id="ring"></div><div id="nome"><b>Prof.ssa Piera Caputi</b><i id="mat"></i></div>
+<div class="foot"><span id="fm"></span><span id="pg"></span></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};let S;
+function setScene(s){S=s;lab.textContent=s.label;ti.textContent=s.title;sub.textContent=s.sub||'';mat.textContent=s.materia;fm.textContent=s.materia;pg.textContent='Pagina '+s.pagina;
+ if(s.img){img.src='file://'+s.img}else img.style.display='none';
+ ring.style.display=nome.style.display=s.circle?'block':'none';
+ if(s.mode==='args'){ti.style.fontSize='100px';ti.style.top='210px';sub.style.top='340px';img.style.width='520px';img.style.height='400px';}
+ items.innerHTML='';(s.items||[]).forEach((t,i)=>{const d=document.createElement('div');d.className='li';d.id='li'+i;d.style.top=(450+i*92)+'px';d.innerHTML='<span>'+(i+1)+'</span><div>'+t+'</div>';items.appendChild(d)})}
+function render(t){if(S.noanim)t+=10;ti.style.opacity=ease(t/0.6);lab.style.opacity=ease(t/0.4);sub.style.opacity=ease((t-0.3)/0.6);img.style.opacity=ease((t-0.2)/0.8);
+ img.style.transform='scale('+(1+0.02*t/10)+')';
+ let cur=-1;(S.itemT||[]).forEach((a,i)=>{if(t>=a)cur=i});
+ (S.items||[]).forEach((_,i)=>{const d=document.getElementById('li'+i);const a=(S.itemT||[])[i];const p=a===undefined?1:ease((t-a+0.3)/0.5);d.style.opacity=p;d.style.transform='translateX('+(-30*(1-p))+'px)';d.classList.toggle('on',i===cur)})}
+</script></body></html>
