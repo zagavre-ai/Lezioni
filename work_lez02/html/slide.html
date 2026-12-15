@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+html,body{background:#fff}
+#tt{position:absolute;left:60px;top:100px;width:1340px;font:400 56px/1.1 Bri;color:#2060AF}
+.card{left:60px;width:1340px;font-size:40px}
+.card.dim{border-color:#CBD5E1;box-shadow:none}
+#imgp{position:absolute;opacity:0;border-radius:14px;box-shadow:0 8px 28px rgba(80,90,110,.25);object-fit:contain;background:#fff}
+#ring{position:absolute;left:1592px;top:162px;width:136px;height:136px;border-radius:50%;border:6px solid #2060AF;box-sizing:border-box;box-shadow:0 8px 24px rgba(80,90,110,.3);background:#E8EDF5}
+#nome{position:absolute;left:1470px;top:330px;width:380px;padding:10px 0;text-align:center;background:#FFE600;color:#0B1530;font:700 30px FigB;transform:rotate(-2deg);border-radius:4px}
+#ruolo{position:absolute;left:1470px;top:392px;width:380px;text-align:center;font:600 22px/1.25 FigS;color:#2060AF}
+.foot{right:60px;left:60px;display:flex;justify-content:space-between}
+</style></head><body>
+<div class="k" id="k"></div><div class="rule"></div>
+<div id="tt"></div><div id="cards"></div><img id="imgp">
+<div id="ring"></div><div id="nome">Prof.ssa Piera Caputi</div><div id="ruolo"></div>
+<div class="foot"><span id="fm"></span><span id="fp"></span></div>
+<script>
+const P=window.P;const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+document.getElementById('k').textContent=P.label||'LA PROFESSORESSA SPIEGA';
+document.getElementById('tt').textContent=P.titolo;
+document.getElementById('ruolo').textContent=P.materia_breve;
+document.getElementById('fm').textContent=P.materia;document.getElementById('fp').textContent='Pagina '+P.pagina;
+if(!P.prof){for(const i of ['ring','nome','ruolo'])document.getElementById(i).style.display='none'}
+const hasImg=P.cards.some(c=>c.img)||P.wide;
+const cw=P.wide?1340:(hasImg?880:1340);
+const els=[];
+window.layout=function(){
+const tt=document.getElementById('tt');let y=tt.offsetTop+tt.offsetHeight+24;
+if(P.wide){const im=document.getElementById('imgp');im.src=P.wide;im.style.cssText+=`;left:60px;top:${y}px;width:1340px;height:340px;opacity:1`;y+=364}
+
+const y0=y;
+P.cards.forEach((c,i)=>{const d=document.createElement('div');d.className='card';d.innerHTML=c.text;d.style.width=cw+'px';document.getElementById('cards').appendChild(d);els.push(d)});
+const place=fs=>{let yy=y0;els.forEach(d=>{d.style.fontSize=fs+'px';const h=d.offsetHeight;d.style.top=yy+'px';yy+=h+16});return yy};
+let yy=0;for(const fs of [40,36,33,30]){yy=place(fs);if(yy<=1030)break}
+window.FIT=yy;
+};
+const im=document.getElementById('imgp');
+function render(t){
+ P.cards.forEach((c,i)=>{const d=els[i];const a=c.t;const b=i+1<P.cards.length?P.cards[i+1].t:1e9;
+  const p=ease((t-0.1*i)/0.45);d.style.opacity=((t<a||t>=b)?0.6:1)*p;d.style.transform=`translateY(${16*(1-p)}px)`;
+  const on=t>=a&&t<b;d.classList.toggle('on',on);d.classList.toggle('dim',t>=b)});
+ if(!P.wide){let cur=null;P.cards.forEach(c=>{if(c.img&&t>=c.t)cur=c});
+  if(cur){if(im.dataset.s!==cur.img){im.src=cur.img;im.dataset.s=cur.img}
+   const iw=cur.iw||1,ih=cur.ih||1;const W=420,H=Math.min(560,W*ih/iw);
+   im.style.left='1000px';im.style.top='190px';im.style.width=W+'px';im.style.height=H+'px';im.style.opacity=ease((t-cur.t)/0.5)}}
+}
+window.render=render;
+</script></body></html>

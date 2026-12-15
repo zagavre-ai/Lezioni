@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#ti{position:absolute;left:60px;top:105px;width:1790px;font:400 74px/1.05 Bri;color:#2060AF}
+.cd{position:absolute;box-sizing:border-box;border-radius:20px;border:3px solid #CBD5E1;background:#F4F6FA;padding:34px 36px;opacity:0}
+.cd .h{font:400 54px/1.1 Bri;color:#2060AF;margin-bottom:18px}
+.cd .x{font:400 44px/1.4 Fig;color:#0B1530}
+.cd .n{position:absolute;right:26px;top:16px;font:700 28px FigB;color:#2060AF}
+.cd.on{border-color:#2060AF;box-shadow:0 0 0 7px #FFE600;background:#fff}
+.fo{position:absolute;left:60px;right:60px;bottom:24px;display:flex;justify-content:space-between;font:600 20px FigS;color:#2060AF;letter-spacing:.05em}
+#img{position:absolute;opacity:0;border-radius:14px;box-shadow:0 8px 28px rgba(80,90,110,.25)}
+</style></head><body>
+<div class="k" id="k"></div><div class="rule"></div><div id="ti"></div><div id="C"></div><img id="img">
+<div class="fo"><span id="fm"></span><span id="fp"></span></div>
+<script>
+const P=window.P;const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};const $=i=>document.getElementById(i);
+$('k').textContent=P.kicker;$('ti').textContent=P.title;$('fm').textContent=P.materia;$('fp').textContent='Pagina '+P.pagina;
+const els=[];
+window.layout=function(){
+ const n=P.items.length;const cols=P.cols||n;const rows=Math.ceil(n/cols);
+ const top=P.cols?215:330,W=(1800-(cols-1)*30)/cols,H=P.cols?Math.min(190,(930-top-(rows-1)*30)/rows):440;
+ if(P.img){$('img').src=P.img}
+ P.items.forEach((it,i)=>{const d=document.createElement('div');d.className='cd';d.innerHTML=`<div class="h">${it.h}</div><div class="x">${it.tx}</div>`;$('C').appendChild(d);
+  d.style.left=(60+(i%cols)*(W+30))+'px';d.style.top=(top+Math.floor(i/cols)*(P.cols?186:(H+30)))+'px';d.style.width=W+'px';if(P.cols){d.style.height='auto';d.style.padding='14px 28px';d.querySelector('.h').style.fontSize='40px';d.querySelector('.h').style.marginBottom='4px';d.querySelector('.x').style.fontSize='32px';d.querySelector('.x').style.lineHeight='1.3'}else d.style.height=H+'px';els.push(d)});
+};
+function render(t){
+ P.items.forEach((it,i)=>{const d=els[i];if(!d)return;const b=i+1<P.items.length?P.items[i+1].t:1e9;const p=ease((t-(it.t-0.3))/0.5);
+  d.style.opacity=p*((t>=b)?0.7:1);d.style.transform=`translateY(${18*(1-p)}px)`;d.classList.toggle('on',t>=it.t&&t<b)});
+}
+window.render=render;
+</script></body></html>

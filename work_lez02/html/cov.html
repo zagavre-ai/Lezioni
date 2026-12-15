@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#k1{position:absolute;left:100px;top:150px;font:700 26px FigB;letter-spacing:.14em;color:#2060AF}
+#t1{position:absolute;left:96px;top:195px;font:400 150px Bri;color:#0B1530;opacity:0}
+#s1{position:absolute;left:100px;top:395px;font:600 34px FigS;color:#2060AF;opacity:0}
+#li{position:absolute;left:100px;top:500px;width:1280px;font:400 42px/1.5 Fig}
+#li div{opacity:0}#li b{font-family:FigB}
+#fig{position:absolute;left:1460px;top:480px;width:380px;opacity:0;border-radius:14px}
+#ring{position:absolute;left:1592px;top:162px;width:136px;height:136px;border-radius:50%;border:6px solid #2060AF;box-sizing:border-box;box-shadow:0 8px 24px rgba(80,90,110,.3);background:#E8EDF5;opacity:0}
+#nome{position:absolute;left:1470px;top:330px;width:380px;padding:10px 0;text-align:center;background:#FFE600;color:#0B1530;font:700 30px FigB;transform:rotate(-2deg);border-radius:4px;opacity:0}
+#ruolo{position:absolute;left:1470px;top:392px;width:380px;text-align:center;font:600 22px/1.25 FigS;color:#2060AF;opacity:0}
+.fo{position:absolute;left:60px;right:60px;bottom:24px;display:flex;justify-content:space-between;font:600 20px FigS;color:#2060AF;letter-spacing:.05em}
+</style></head><body>
+<div id="k1"></div><div id="t1"></div><div id="s1"></div><div id="li"></div><img id="fig">
+<div id="ring"></div><div id="nome">Prof.ssa Piera Caputi</div><div id="ruolo"></div>
+<div class="fo"><span id="fm"></span><span id="fp"></span></div>
+<script>
+const P=window.P;const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};const $=i=>document.getElementById(i);
+$('k1').textContent=P.materia.toUpperCase();$('t1').textContent=P.title;$('s1').textContent=P.sub;$('fm').textContent=P.materia+' · '+P.sub;$('fp').textContent='Pagina 1';$('ruolo').textContent=P.sub;
+if(P.img){$('fig').src=P.img}
+P.args.forEach((a,i)=>{const d=document.createElement('div');d.innerHTML=(i+1)+'. '+a;$('li').appendChild(d)});
+window.layout=function(){};
+function show(e,t0,t){const p=ease((t-t0)/0.5);e.style.opacity=p;e.style.transform=`translateY(${16*(1-p)}px)`}
+function render(t){show($('t1'),0.2,t);show($('s1'),0.8,t);show($('k1'),0.1,t);
+ [...$('li').children].forEach((d,i)=>show(d,P.t_list+i*P.dt,t));if(P.img)$('fig').style.opacity=ease((t-0.6)/1.0);
+ const r=ease((t-P.t_prof)/0.5);for(const i of['ring','nome','ruolo'])$(i).style.opacity=r;}
+window.render=render;
+</script></body></html>
