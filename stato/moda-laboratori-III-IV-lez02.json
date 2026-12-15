@@ -2,7 +2,12 @@
  "tag": "moda-laboratori-III-IV-lez02",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "15/12 07:35",
+   "testo": "voci e immagini da generare: su voci-moda-laboratori-III-IV-lez02 ci sono 4 voci nuove (INTRO1_N, INTRO2_N senza nome della prof, RIT_0, VER_0) e immagini.json con 6 acquerelli. Le altre voci le riuso. Nel PDF della prof non ci sono mappe e non ci sono compiti."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 15/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-15 07:24:36"
+ "aggiornato": "2026-12-15 07:35:27"
 }
