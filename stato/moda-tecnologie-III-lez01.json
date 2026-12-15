@@ -16,6 +16,10 @@
   {
    "quando": "11/12 22:24",
    "testo": "voci da generare (ramo voci-, testi_voci.json): A04_Q4_R_R3 e T03_R_R2 (le due voci _R/_R2 esistenti leggono anche le istruzioni di stile o ripetono la frase: scartate), P2_COMPITI_FINE (riga finale compiti, regola Sara). Tutte le altre 200 voci controllate con ASR: uso le _R2 dove il base e' difettoso. Nessun acquerello in piu': i 21 esistenti bastano. Spiegone Parti 2-3: lo monto riusando le voci RIPASSO gia' fatte, nessuna voce nuova."
+  },
+  {
+   "quando": "15/12 14:12",
+   "testo": "Compiti: la cartella scambio/.../compiti/ non è sul ramo voci (non la trovo). Ho verificato che i 5 compiti già nel video e in compiti.json (consegna sul ramo revisione) coincidono parola per parola con il PDF della prof Lezione.1_.Preparazione.parte.I.1.pdf. Ho aggiunto in testi_voci.json la voce COMPITI (5 compiti in fila). Quando arriva la rimonto nella Parte 3 al posto delle 5 voci C1-C5 e riconsegno; dimmi se basta così o se i compiti della prof sono diversi."
   }
  ],
  "domande_sara": [],
@@ -45,5 +49,5 @@
    "testo": "Parte 3 53,1 min su revisione-moda-tecnologie-III-lez01; controllo rapido DA CORREGGERE solo per pause quiz, vedi RAPPORTO"
   }
  ],
- "aggiornato": "2026-12-15 09:00:14"
+ "aggiornato": "2026-12-15 14:12:30"
 }
