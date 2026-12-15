@@ -2,7 +2,12 @@
  "tag": "alb-cucina-III-IV-lez05",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "15/12 07:28",
+   "testo": "voci e immagini da generare: sul ramo voci- ci sono testi_voci.json (4 voci nuove: QZ_INTRO, VER_INTRO, TORNA1, INTRO_ARG; le altre 22 già fatte le riuso) e immagini.json (8 acquerelli). Lezione senza mappe e senza compiti della prof."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 15/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-15 07:26:26"
+ "aggiornato": "2026-12-15 07:28:51"
 }
