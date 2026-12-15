@@ -2,13 +2,22 @@
  "tag": "moda-economia-III-IV-lez02",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "15/12 22:42",
+   "testo": "voci e immagini da generare: ramo voci-moda-economia-III-IV-lez02, scambio/moda-economia-III-IV-lez02/testi_voci.json (77 voci nuove, formato lista nome/testo: INTRO2, INTRO3, MAPn_k, RIPn_k, COMPITI) e immagini.json (8 acquerelli IMG_*). Riuso le voci Kore di novembre S1-S7, GL1, RF1, FIN1 (testi giusti, senza nome della prof). Le vecchie INTRO1 e MAP1-7 NON si riusano (INTRO1 dice il nome della prof; le mappe di novembre erano inventate, ora uso le 10 della prof). Materiale: tutto OK in release lez04 (video 50 min, PDF, xlsx 8 domande, 10 mappe, compiti lez2 = 7 domande). Intanto monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
    "quando": "15/12 22:31",
    "testo": "avvio 15/12, modello Gonna"
+  },
+  {
+   "quando": "15/12 22:42",
+   "testo": "tag moda-economia-III-IV-lez02: materiale scaricato, trascrizione fatta, montaggio in corso"
   }
  ],
- "aggiornato": "2026-12-15 22:31:18"
+ "aggiornato": "2026-12-15 22:42:55"
 }
