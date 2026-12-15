@@ -1,6 +1,10 @@
 {
  "tag": "moda-tecnologie-III-lez02",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -17,7 +21,11 @@
   {
    "quando": "11/12 21:55",
    "testo": "ripresa 11/12, modello Gonna"
+  },
+  {
+   "quando": "15/12 14:44",
+   "testo": "P1: pezzi della prof (5 argomenti, card riviste, tondo, audio) montati; quiz scritti; mancano voci Kore e acquerelli per copertina, approfondimenti, pillole; poi assemblaggio e controllo rapido"
   }
  ],
- "aggiornato": "2026-12-15 14:13:47"
+ "aggiornato": "2026-12-15 14:44:58"
 }
