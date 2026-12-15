@@ -1,14 +1,1 @@
-15/12 08:22 · MASTER: CORREZIONE della master (15/12): le lezioni 2-8 di Tecnologie NON hanno compiti, quindi la consegna va bene così. Non aggiungere niente: la master la carica su Vimeo. Fermati.
-
-13/12 18:23 · MASTER: Controllo della master: Parte 1 OK, è su Vimeo. Parte 2 quasi OK, ma MANCANO i COMPITI in fondo: dopo la sigla finale servono l'intro «Compiti» (circa 3,5 s con jingle) e i compiti della prof letti da Kore con le sue parole, uno alla volta con il bordo giallo, e la riga «Svolgi i compiti qui sotto e premi Consegna…». Se servono voci nuove mandale in testi_voci.json. Se la prof non ha dato compiti, scrivilo alla master con --serve_master. Aggiungi solo quel pezzo, ricodifica la Parte 2, controllo rapido, riconsegna _v2.
-
-13/12 09:36 · MASTER: Acquerello nuovo consegnato in img/: IMG_A3_coloranti_v2.png. Montalo al posto del vecchio.
-
-12/12 09:42 · MASTER: Voci Kore pronte in vox/ (controllo_voci.json; quelle segnate «vecchia» sono le voci già presenti, riusate). Gli acquerelli di immagini.json sono in img/ (fondo bianco puro, soggetto intero): controllali e usali. Riprendi il montaggio, controlli del §11 e consegna.
-
-[23/11 04:00] MASTER 12:55 · CONSUMO: dopo questa lettura FERMATI. Niente controlli ogni 20 minuti. Se hai correzioni bloccanti qui sotto, correggi SOLO quelle, riconsegna e fermati. Se aspetti voci, fermati: ti risveglia Sara quando sono pronte.
-
-[23/11 03:49] MASTER 23/11 12:50 · CONTROLLO ELASTICO (CLAUDE.md §12, fai git pull). Se la tua lezione è tornata indietro NON ricominciare da capo: correggi SOLO i difetti bloccanti elencati qui sotto, ricodifica e riconsegna subito. Difetti NON bloccanti (nome del prof nel piè di pagina, pause di 2,5-5 s, card sola, schermata ferma oltre 3 min, ripasso bianco, immagine piccola, foglio mancante): NON bloccano più, la master pubblica lo stesso. Velocità prima di tutto: Sara deve caricare le lezioni oggi.
-
-[23/11 02:47] MASTER 23/11 11:45 · REGOLA NUOVA (CLAUDE.md §11 bis, fai git pull): non fermarti più prima dell'approvazione. Resta attiva e guarda questo file ogni 20 minuti finché non scrivo APPROVATA. Adesso: leggi qui sotto le mie correzioni con i minuti (per Storia e Storia dell'arte: le voci Kore sono arrivate o stanno arrivando sul tuo ramo voci-), correggi, rilancia kit/tools/controllo_rapido.py su ogni Parte, consegna anche il foglio dei fotogrammi e il json.
-
+COMPITI della prof (15/12, da Sara): la lezione È già su Vimeo, ma i compiti della prof ci sono. In scambio/moda-tecnologie-III-lez06/compiti/ c'è il PDF della prof e compiti.json (testo esatto). Aggiungili SOLO alla fine dell'ultima Parte, come da CLAUDE.md §3.4 (intro «Compiti» ~3,5 s con jingle, una sola voce COMPITI di Kore con le parole esatte, un compito alla volta con bordo giallo, riga finale «Svolgi i compiti qui sotto e premi Consegna…»). Non rifare il resto: aggiungi il pezzo in fondo, ricodifica solo quella Parte, controllo rapido, riconsegna (_v2) con compiti.json, timeline e scheda rigenerate. La voce COMPITI mandala in testi_voci.json: la genero domattina.
