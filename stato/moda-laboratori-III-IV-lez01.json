@@ -1,64 +1,14 @@
 {
  "tag": "moda-laboratori-III-IV-lez01",
- "parti": {
-  "1": {
-   "stato": "IN_REVISIONE",
-   "voci": "kore",
-   "quiz_ok": "si",
-   "fermi_ok": "no: fermi del tondo presenti anche nell'originale",
-   "sub_ok": "parziale",
-   "video": "Laboratori_Lez1_Parte1_1080p.mp4",
-   "durata_s": 2642.1,
-   "durata": "44:02.1",
-   "fotogrammi": 79264,
-   "fotogrammi_attesi": 79264,
-   "peso_MB": 247.6,
-   "vtt": "Laboratori_Lez1_Parte1.vtt"
-  },
-  "2": {
-   "stato": "IN_REVISIONE",
-   "voci": "kore",
-   "quiz_ok": "si",
-   "fermi_ok": "no: fermi del tondo presenti anche nell'originale",
-   "sub_ok": "parziale",
-   "video": "Laboratori_Lez1_Parte2_1080p.mp4",
-   "durata_s": 2242.4,
-   "durata": "37:22.4",
-   "fotogrammi": 67272,
-   "fotogrammi_attesi": 67272,
-   "peso_MB": 213.4,
-   "vtt": "Laboratori_Lez1_Parte2.vtt"
-  }
- },
+ "parti": {},
  "manca": "",
- "serve_master": [
-  {
-   "quando": "18/11 20:41",
-   "testo": "Per Sara: criticita sul docente nel rapporto. Residui: canone non vettoriale, deviazioni vettoriali non misurate."
-  },
-  {
-   "quando": "18/11 20:41",
-   "testo": "Per Sara: criticita sul docente nel rapporto. Residui: canone non vettoriale, deviazioni vettoriali non misurate."
-  }
- ],
+ "serve_master": [],
  "domande_sara": [],
  "note": [
   {
-   "quando": "18/11 20:41",
-   "testo": "Parti non 50-60 min (totale 81 min, divisione a fine argomento 6). Ramo revisione-moda-laboratori-III-IV-lez01. Vedi RAPPORTO_REVISIONE.md"
-  },
-  {
-   "quando": "18/11 20:41",
-   "testo": "Parti non 50-60 min (totale 81 min, divisione a fine argomento 6). Ramo revisione-moda-laboratori-III-IV-lez01. Vedi RAPPORTO_REVISIONE.md"
-  },
-  {
-   "quando": "18/11 20:41",
-   "testo": "Consegnata su revisione-moda-laboratori-III-IV-lez01. Rapporto: RAPPORTO_REVISIONE.md. Stato REVISIONATA da confermare dopo controllo."
-  },
-  {
-   "quando": "20/11",
-   "testo": "ATTENZIONE: la chat di ripresa (claude/relaxed-newton-yl5foc) ha sovrascritto per errore questo stato il 19/11 19:01 UTC; ripristinato dalla versione del 19/11 04:41 UTC. La chat di ripresa non ha prodotto nessun video: lez01 resta come consegnata da revisione-moda-laboratori-III-IV-lez01."
+   "quando": "15/12 07:24",
+   "testo": "avvio 15/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-11-20 15:57:26"
+ "aggiornato": "2026-12-15 07:24:12"
 }
