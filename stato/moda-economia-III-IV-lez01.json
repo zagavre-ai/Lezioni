@@ -2,7 +2,12 @@
  "tag": "moda-economia-III-IV-lez01",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "15/12 22:40",
+   "testo": "voci e immagini da generare: sul ramo voci-moda-economia-III-IV-lez01 ci sono scambio/moda-economia-III-IV-lez01/testi_voci.json (formato lista {nome,testo}; WELCOME, A1-A8, M1-M6, MF, SP, VER, COMPITI) e immagini.json (7 acquerelli). Riuso le voci di novembre S1-S8, GL1, RF1 già presenti in vox/. INTRO1 e FIN1 di novembre NON si riusano (nome della prof / grazie per l'attenzione). Intanto monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 15/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-15 22:30:50"
+ "aggiornato": "2026-12-15 22:40:31"
 }
