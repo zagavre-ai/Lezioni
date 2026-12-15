@@ -1,6 +1,10 @@
 {
  "tag": "moda-chimica-III-IV-lez11",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -25,7 +29,11 @@
   {
    "quando": "13/12 09:04",
    "testo": "13/12: montato tutto con le voci arrivate (57 min). Mancano solo QZ e VER: appena ci sono rendo quiz e verifica, normalizzo il volume, controllo e consegno."
+  },
+  {
+   "quando": "15/12 09:46",
+   "testo": "Consegnata sul ramo revisione-moda-chimica-III-IV-lez11: video 57:17 a pezzi + sha256, vtt, timeline, scheda, quiz, verifica, compiti, dispensa, mappe, foglio e json (controllo rapido ESITO OK), rapporto. Non verificati: sincronia labbra misurata, ascolto nomi stranieri, agente separato. Residuo: 3 slide oltre 90 s."
   }
  ],
- "aggiornato": "2026-12-13 09:04:38"
+ "aggiornato": "2026-12-15 09:46:02"
 }
