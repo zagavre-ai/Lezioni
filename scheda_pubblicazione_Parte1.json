@@ -1,0 +1,253 @@
+{
+ "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
+ "titolo": "Tessitura · Parte I · Video 1 di 2",
+ "durata_s": 1997.77,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Dal filato al tessuto a navetta",
+   "inizio_s": 45.458,
+   "quiz_s": 483.075
+  },
+  {
+   "n": 2,
+   "titolo": "Verso, cimose, altezza, dritto e rovescio",
+   "inizio_s": 488.275,
+   "quiz_s": 890.481
+  },
+  {
+   "n": 3,
+   "titolo": "Gli intrecci e la messa in carta",
+   "inizio_s": 895.681,
+   "quiz_s": 1280.803
+  },
+  {
+   "n": 4,
+   "titolo": "Le armature: tela, saia, raso, e i tessuti composti",
+   "inizio_s": 1286.003,
+   "quiz_s": 1988.503
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Dal filato al tessuto a navetta",
+   "items": [
+    {
+     "p": "Che cosa fa la tessitura ai filati?",
+     "a": "Li intreccia per diventare prodotti dotati di autonomia e compattezza, i tessuti",
+     "w": [
+      "Li trasforma di nuovo in fibre",
+      "Li colora per dare consistenza propria",
+      "Li comprime in modo che occupino meno spazio"
+     ],
+     "ref": "Con la tessitura, questi filati si intrecciano per diventare prodotti dotati di autonomia e compattezza, denominati tessuti."
+    },
+    {
+     "p": "Come si chiamano i fili disposti in senso verticale nei tessuti a navetta?",
+     "a": "Ordito o catena",
+     "w": [
+      "Trama",
+      "Cimosa",
+      "Rapporto"
+     ],
+     "ref": "I fili disposti in senso verticale prendono il nome di ordito o catena e determinano la lunghezza e il verso del tessuto."
+    },
+    {
+     "p": "Che cosa determina la trama?",
+     "a": "La larghezza del tessuto, detta altezza",
+     "w": [
+      "La lunghezza del tessuto",
+      "Il colore del tessuto",
+      "Il numero delle cimose"
+     ],
+     "ref": "I fili disposti in senso orizzontale prendono il nome di trama e determinano la larghezza del tessuto, nota come altezza."
+    },
+    {
+     "p": "Quali fili hanno maggiore torsione e sono più resistenti e tesi?",
+     "a": "I fili di ordito",
+     "w": [
+      "I fili di trama",
+      "Tutti i fili allo stesso modo",
+      "Solo i fili delle cimose"
+     ],
+     "ref": "Per creare l'ordito si utilizzano fili con maggiore torsione, più resistenti e tesi."
+    },
+    {
+     "p": "Da che cosa deriva l'espressione «a navetta»?",
+     "a": "Dall'attrezzo tradizionale che racchiudeva la trama e ne consentiva l'inserimento nel telaio",
+     "w": [
+      "Dalla forma del tessuto finito",
+      "Dal nome del primo telaio industriale",
+      "Dal getto d'acqua che spinge la trama"
+     ],
+     "ref": "L'espressione a navetta deriva dall'attrezzo tradizionale che racchiudeva la trama e ne consentiva l'inserimento nel telaio."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Verso, cimose, altezza, dritto e rovescio",
+   "items": [
+    {
+     "p": "Quando il verso di un tessuto è indifferente?",
+     "a": "Quando il tessuto non presenta un verso preciso, come nel caso dei pois",
+     "w": [
+      "Quando presenta figure con un senso orientato",
+      "Quando ha un motivo a triangoli",
+      "Quando la cimosa è alta"
+     ],
+     "ref": "Se il tessuto non presenta un verso preciso, esso è indifferente, come nel caso dei pois."
+    },
+    {
+     "p": "Quando una cimosa si dice media?",
+     "a": "Quando è compresa tra 7 mm e 14 mm",
+     "w": [
+      "Quando è inferiore a 7 mm",
+      "Quando è superiore a 14 mm",
+      "Quando contiene una scritta"
+     ],
+     "ref": "Esse possono essere basse, se inferiori a 7 mm, medie, se comprese tra 7 mm e 14 mm, o alte, se superiori a 14 mm."
+    },
+    {
+     "p": "Che cosa accade se la tensione della cimosa è scarsa?",
+     "a": "Si verificano sbandieramenti che riducono l'altezza utile del tessuto",
+     "w": [
+      "Si formano pieghe all'interno del tessuto",
+      "I tessuti slittano nella stesura in materasso",
+      "Il tessuto diventa a doppio dritto"
+     ],
+     "ref": "Se la tensione è scarsa, si verificano sbandieramenti che riducono l'altezza utile del tessuto."
+    },
+    {
+     "p": "Che cos'è l'altezza del tessuto?",
+     "a": "La misura in centimetri lineari tra una cimosa e l'altra",
+     "w": [
+      "La lunghezza della pezza arrotolata",
+      "Lo spessore della cimosa",
+      "Il peso del tessuto"
+     ],
+     "ref": "L'altezza del tessuto è la misura in centimetri lineari tra una cimosa e l'altra."
+    },
+    {
+     "p": "Che cosa si nota di più sul rovescio del tessuto?",
+     "a": "La trama",
+     "w": [
+      "I fili di ordito",
+      "La scritta della cimosa parlata",
+      "Una superficie più lucida e liscia"
+     ],
+     "ref": "Sul dritto si vedono maggiormente i fili di ordito, mentre sul rovescio si nota di più la trama."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Gli intrecci e la messa in carta",
+   "items": [
+    {
+     "p": "Che cos'è la scampionatura?",
+     "a": "La scomposizione di un campione per ricavare l'intreccio",
+     "w": [
+      "Il taglio del tessuto a pezze",
+      "La stesura del tessuto in materasso",
+      "La colorazione dei fili di ordito"
+     ],
+     "ref": "La scomposizione di un campione per ricavare l'intreccio è detta scampionatura."
+    },
+    {
+     "p": "Che cosa si usa per eseguire la scampionatura a mano?",
+     "a": "Una lente, uno spillo, carta quadrettata e matita",
+     "w": [
+      "Un telaio e una navetta",
+      "Un liccio e un pettine",
+      "Una specula luminosa"
+     ],
+     "ref": "Per eseguirla manualmente si usano una lente, uno spillo, carta quadrettata e matita."
+    },
+    {
+     "p": "Sulla griglia della messa in carta, che cosa rappresenta ogni colonna verticale?",
+     "a": "Un ordito",
+     "w": [
+      "Una trama",
+      "Una cimosa",
+      "Una briglia"
+     ],
+     "ref": "Ogni colonna verticale rappresenta un ordito, ogni riga orizzontale rappresenta una trama."
+    },
+    {
+     "p": "Quando il quadretto viene annerito?",
+     "a": "Se l'ordito passa sopra la trama",
+     "w": [
+      "Se l'ordito rimane sotto la trama",
+      "Se il filo è di colore scuro",
+      "Se la trama è più sottile"
+     ],
+     "ref": "Il quadretto viene annerito se l'ordito passa sopra la trama, mentre viene lasciato vuoto se l'ordito rimane sotto."
+    },
+    {
+     "p": "Che cos'è il rapporto d'armatura?",
+     "a": "L'unità minima dell'intreccio che si ripete",
+     "w": [
+      "La larghezza della cimosa",
+      "Il numero di fili del tessuto",
+      "Il peso del tessuto"
+     ],
+     "ref": "Il rapporto d'armatura è l'unità minima dell'intreccio che si ripete su tutta l'altezza."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Le armature: tela, saia, raso, e i tessuti composti",
+   "items": [
+    {
+     "p": "Quali sono le armature fondamentali?",
+     "a": "Tela, saia e raso",
+     "w": [
+      "Spugna, velluto e lanciato",
+      "Reps, panama e crêpe",
+      "Jacquard, operato e liscio"
+     ],
+     "ref": "Gli schemi fondamentali sono chiamati armature fondamentali e comprendono tela, saia e raso."
+    },
+    {
+     "p": "Che rapporto d'armatura ha la tela?",
+     "a": "2x2",
+     "w": [
+      "3x3",
+      "5x5",
+      "4x4"
+     ],
+     "ref": "L'armatura a tela ha un rapporto d'armatura di 2x2."
+    },
+    {
+     "p": "Che cosa caratterizza l'armatura saia?",
+     "a": "Le linee diagonali ben visibili sulla superficie, inclinate a S o a Z",
+     "w": [
+      "Un dritto estremamente lucido e un rovescio opaco",
+      "Quadretti neri e bianchi alternati",
+      "Ricci tagliati che creano una superficie pelosa"
+     ],
+     "ref": "La saia è caratterizzata da linee diagonali ben visibili sulla superficie del tessuto."
+    },
+    {
+     "p": "Qual è il rapporto minimo d'armatura del raso?",
+     "a": "5x5",
+     "w": [
+      "2x2",
+      "3x3",
+      "4x4"
+     ],
+     "ref": "Il rapporto minimo d'armatura richiesto è di 5x5."
+    },
+    {
+     "p": "Che cosa distingue il velluto dalla spugna?",
+     "a": "Nel velluto i ricci sono tagliati e creano una superficie pelosa",
+     "w": [
+      "Nel velluto i ricci non sono ancorati al fondo",
+      "Nel velluto non c'è un ordito supplementare",
+      "Il velluto ha un rapporto 2x2"
+     ],
+     "ref": "Il velluto è simile alla spugna ma con i ricci tagliati che creano una superficie pelosa sostenuta da un fitto intreccio di fondo."
+    }
+   ]
+  }
+ }
+}

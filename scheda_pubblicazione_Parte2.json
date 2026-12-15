@@ -1,0 +1,253 @@
+{
+ "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
+ "titolo": "Tessitura · Parte I · Video 2 di 2",
+ "durata_s": 2461.81,
+ "argomenti": [
+  {
+   "n": 5,
+   "titolo": "Dal progetto al telaio",
+   "inizio_s": 49.285,
+   "quiz_s": 586.898
+  },
+  {
+   "n": 6,
+   "titolo": "I tessuti a maglia: boccole e aghi",
+   "inizio_s": 592.098,
+   "quiz_s": 952.549
+  },
+  {
+   "n": 7,
+   "titolo": "Le macchine da maglieria",
+   "inizio_s": 957.749,
+   "quiz_s": 1642.696
+  },
+  {
+   "n": 8,
+   "titolo": "Finezza, punti ed effetti: colore e imbottitura",
+   "inizio_s": 1647.896,
+   "quiz_s": 2375.786
+  }
+ ],
+ "quiz": {
+  "Q5": {
+   "title": "Quiz 5 · Dal progetto al telaio",
+   "items": [
+    {
+     "p": "Che cos'è l'imbozzimatura?",
+     "a": "Un processo in cui i fili sono immersi in bozzime collanti per renderli più scorrevoli e resistenti",
+     "w": [
+      "La stesura del tessuto sul subbio",
+      "Il controllo visivo del tessuto sulla specula",
+      "L'inserimento della trama con un getto d'aria"
+     ],
+     "ref": "Prima di essere caricati sul telaio, i fili subiscono l'imbozzimatura, un processo in cui vengono immersi in una vasca contenente bozzime collanti per renderli più scorrevoli e resistenti."
+    },
+    {
+     "p": "Che cosa fa il liccio?",
+     "a": "Contiene le maglie metalliche in cui passano i fili per sollevarli o abbassarli",
+     "w": [
+      "Raccoglie il tessuto prodotto",
+      "Batte la trama contro la pezza",
+      "Trasporta il filo di trama"
+     ],
+     "ref": "Liccio, il quadro rettangolare che contiene le maglie metalliche in cui passano i fili per sollevarli o abbassarli."
+    },
+    {
+     "p": "Che cos'è la bocca d'ordito, o passo?",
+     "a": "L'apertura angolare in cui viene inserita la trama",
+     "w": [
+      "Il bordo laterale del tessuto",
+      "Il cilindro posteriore del telaio",
+      "La vasca delle bozzime"
+     ],
+     "ref": "Il movimento alternato dei licci crea un'apertura angolare chiamata bocca d'ordito o passo, all'interno della quale viene inserita la trama."
+    },
+    {
+     "p": "In quale anno è stato inventato il telaio Jacquard?",
+     "a": "Nel 1801",
+     "w": [
+      "Nel 1752",
+      "Nel 1834",
+      "Nel 1980"
+     ],
+     "ref": "Una svolta fondamentale nel settore si è avuta nel 1801 con l'invenzione del telaio Jacquard."
+    },
+    {
+     "p": "Quale sistema di inserimento della trama usa un forte getto idrico?",
+     "a": "Il getto d'acqua",
+     "w": [
+      "La pinza",
+      "Il getto d'aria",
+      "Il proiettile"
+     ],
+     "ref": "Il sistema a getto d'acqua utilizza un forte getto idrico ed è indicato per la lavorazione di fibre sintetiche idrorepellenti."
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · I tessuti a maglia: boccole e aghi",
+   "items": [
+    {
+     "p": "Come si ottiene un tessuto a maglia?",
+     "a": "Con le evoluzioni curvilinee di un solo filo o di più fili che formano boccole concatenate",
+     "w": [
+      "Intrecciando perpendicolarmente due serie di fili",
+      "Incollando fili paralleli",
+      "Tagliando un tessuto a navetta"
+     ],
+     "ref": "La produzione dei tessuti a maglia si ottiene grazie alle evoluzioni curvilinee di un unico filo o di più fili."
+    },
+    {
+     "p": "Come si chiamano le righe orizzontali di boccole?",
+     "a": "Ranghi",
+     "w": [
+      "File o coste",
+      "Orditi",
+      "Cimose"
+     ],
+     "ref": "Percorso orizzontale, in cui le boccole formano righe chiamate ranghi che corrispondono alla trama."
+    },
+    {
+     "p": "Che cosa si chiama smagliatura?",
+     "a": "La possibilità che le boccole si liberino sfilandosi lungo la lunghezza",
+     "w": [
+      "La rottura del filato di ordito",
+      "L'arrotolamento delle cimose",
+      "La formazione delle briglie"
+     ],
+     "ref": "Smagliature, ovvero la possibilità che le boccole si liberino sfilandosi lungo la lunghezza."
+    },
+    {
+     "p": "Come lavorano i fili nella maglia in catena?",
+     "a": "Tanti fili, ciascuno con un percorso a zig-zag, per legarsi alla boccola adiacente",
+     "w": [
+      "Un solo filo in senso orizzontale",
+      "Due serie di fili a angolo retto",
+      "Un filo con aghi a becco soltanto"
+     ],
+     "ref": "Nella maglia in catena lavorano tanti fili quante sono le boccole da alimentare. Ciascun filo segue un percorso a zig-zag."
+    },
+    {
+     "p": "Che cos'è la maglia integrale?",
+     "a": "Capi completi già confezionati e privi di cuciture",
+     "w": [
+      "Teli lineari tagliati e cuciti",
+      "Pezzi sagomati sulla macchina",
+      "Una maglia con un solo filo"
+     ],
+     "ref": "La maglia integrale realizza capi completi privi di cuciture."
+    }
+   ]
+  },
+  "Q7": {
+   "title": "Quiz 7 · Le macchine da maglieria",
+   "items": [
+    {
+     "p": "Quali sono gli aghi a linguetta?",
+     "a": "Aghi provvisti di una piccola sbarra mobile per chiudere l'uncino",
+     "w": [
+      "Aghi con una forma ricurva flessibile",
+      "Aghi che lavorano su entrambe le estremità",
+      "Aghi utilizzati solo nei telai in catena"
+     ],
+     "ref": "Aghi a linguetta, provvisti di una piccola sbarra mobile per chiudere l'uncino."
+    },
+    {
+     "p": "Che cos'è la frontura?",
+     "a": "La piastra metallica con le scanalature in cui sono inseriti gli aghi",
+     "w": [
+      "Il filo che separa i teli",
+      "L'organo mobile che guida gli aghi",
+      "Il sistema di trazione del tessuto"
+     ],
+     "ref": "Questi elementi sono inseriti nelle scanalature di una piastra metallica chiamata frontura o letto degli aghi."
+    },
+    {
+     "p": "Quante serie di aghi ha una macchina bifrontura?",
+     "a": "Due, disposte una di fronte all'altra",
+     "w": [
+      "Una sola",
+      "Tre",
+      "Quattro"
+     ],
+     "ref": "Bifrontura, caratterizzate da due serie di aghi disposte una di fronte all'altra per lavorazioni complesse."
+    },
+    {
+     "p": "Che cosa producono le macchine circolari?",
+     "a": "Maglia tagliata e tubolare di grande diametro, con produttività molto superiore",
+     "w": [
+      "Solo capi integrali privi di cuciture",
+      "Solo nastri e pizzi stretti",
+      "Solo maglia in catena"
+     ],
+     "ref": "Le macchine circolari offrono una produttività molto superiore rispetto a quelle rettilinee."
+    },
+    {
+     "p": "A che cosa serve il filo separatore?",
+     "a": "A unire teli consecutivi, per poi essere sfilato a mano e dividere i pezzi",
+     "w": [
+      "A rinforzare i filati sottili",
+      "A rendere i fili più scorrevoli",
+      "A chiudere l'uncino dell'ago"
+     ],
+     "ref": "Si possono realizzare teli consecutivi uniti da un filo separatore, un filato resistente e di tonalità contrastante."
+    }
+   ]
+  },
+  "Q8": {
+   "title": "Quiz 8 · Finezza, punti ed effetti: colore e imbottitura",
+   "items": [
+    {
+     "p": "Che cosa indica la finezza macchina?",
+     "a": "La densità degli aghi, misurata in aghi per pollice inglese",
+     "w": [
+      "Lo spessore del tessuto finito",
+      "Il numero di colori del filato",
+      "La lunghezza dei teli"
+     ],
+     "ref": "La finezza macchina esprime la densità degli aghi e viene misurata attraverso la quantità di aghi/pollice inglese."
+    },
+    {
+     "p": "Che cosa indica la sigla E?",
+     "a": "La finezza inglese, cioè gli aghi presenti in 2.54 cm",
+     "w": [
+      "La finezza Gauge",
+      "La finezza inglese Raschel",
+      "La finezza dei telai Cotton"
+     ],
+     "ref": "Finezza inglese, indicata con la lettera E per esprimere gli aghi presenti in 2.54 cm."
+    },
+    {
+     "p": "Com'è la maglia rasata, o jersey?",
+     "a": "Liscia sul dritto e rugosa sul rovescio, molto elastica ma soggetta ad arrotolarsi e a smagliarsi",
+     "w": [
+      "Ondulata e leggera su entrambe le facce",
+      "A nido d'ape",
+      "Con anse sul rovescio garzate"
+     ],
+     "ref": "La maglia rasata o jersey costituisce la struttura fondamentale a monofrontura, liscia sul dritto e rugosa sul rovescio."
+    },
+    {
+     "p": "Che cosa permette la tecnica dell'intarsio?",
+     "a": "L'impiego di più colori distribuiti in aree circoscritte con diversi guidafili",
+     "w": [
+      "L'uso di un solo guidafilo con due filati",
+      "L'inserimento di filati supplementari",
+      "La formazione di anse sul rovescio"
+     ],
+     "ref": "La tecnica dell'intarsio consente l'impiego di più colori distribuiti in aree circoscritte grazie all'uso di diversi guidafili."
+    },
+    {
+     "p": "Da che cosa è composto il pile?",
+     "a": "Da microfibre di poliestere lavorate a doppia spugna e poi sottoposte a cimatura",
+     "w": [
+      "Da lana pregiata garzata",
+      "Da fili di cotone a bassa torsione",
+      "Da filati idrosolubili"
+     ],
+     "ref": "Il pile è un materiale sintetico composto da microfibre di poliestere lavorate per ottenere una doppia spugna su entrambe le facce, successivamente sottoposta a cimatura."
+    }
+   ]
+  }
+ }
+}

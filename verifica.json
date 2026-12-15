@@ -1,0 +1,138 @@
+{
+ "titolo": "Verifica finale · Tessitura · Parte I",
+ "soglia": 0.8,
+ "domande": [
+  {
+   "p": "Qual è la differenza principale tra filatura e tessitura?",
+   "a": "La filatura trasforma le fibre tessili in filati privi di consistenza propria, mentre la tessitura li intreccia per renderli prodotti compatti e autonomi",
+   "w": [
+    "La filatura intreccia i fili perpendicolarmente, mentre la tessitura li trasforma in fibre singole ad altissima resistenza",
+    "La filatura riduce l'elasticità del filato, mentre la tessitura applica colle speciali per aumentarne la torsione",
+    "La filatura viene svolta esclusivamente su telai Jacquard, mentre la tessitura avviene solo tramite cernita manuale con aghi",
+    "La filatura unisce ordito e trama orizzontalmente, mentre la tessitura produce solo filati elastici di tipo tubolare",
+    "La filatura definisce l'altezza utile del tessuto, mentre la tessitura si occupa solo del finissaggio chimico e della sbozzimatura"
+   ]
+  },
+  {
+   "p": "Quali caratteristiche distinguono i fili di ordito (o catena) da quelli di trama nei tessuti a navetta?",
+   "a": "L'ordito è composto da fili con maggiore torsione, più resistenti e tesi, mentre la trama impiega fili con minore torsione, meno resistenti ma più elastici e confortevoli",
+   "w": [
+    "L'ordito è disposto in senso orizzontale per determinare la larghezza, mentre la trama è disposta in verticale per determinare la lunghezza",
+    "L'ordito viene inserito tramite getto d'acqua per tessuti sintetici, mentre la trama richiede necessariamente l'uso della paraffina",
+    "L'ordito è privo di qualsiasi torsione, mentre la trama viene bagnata con colle idrosolubili per impedirne l'allungamento sul subbio",
+    "L'ordito costituisce la riga orizzontale nella griglia, mentre la trama determina il verso obbligato e l'altezza della cimosa parlata",
+    "L'ordito è caratterizzato da boccole curvilinee concatenate, mentre la trama è formata da fili disposti ad angolo acuto rispetto alle cimose"
+   ]
+  },
+  {
+   "p": "Quando si parla di verso obbligato di un tessuto?",
+   "a": "Quando il tessuto presenta figure con un senso orientato preciso",
+   "w": [
+    "Quando il tessuto può essere adoperato in qualsiasi direzione, come nel caso di un disegno a pois",
+    "Quando il dritto e il rovescio mostrano lo stesso identico motivo geometrico senza alcuna variazione di riflesso",
+    "Quando la cimosa presenta una tensione talmente elevata da costringere il tagliatore a eseguire tagli longitudinali",
+    "Quando il tessuto viene avvolto esclusivamente su supporti piatti per la sartoria anziché su tubi di cartone",
+    "Quando l'armatura saia presenta una diagonale inclinata a S con una pendenza che supera i 45 gradi slegati"
+   ]
+  },
+  {
+   "p": "Quale inconveniente si verifica nel tessuto se la tensione delle cimose è troppo alta o se, al contrario, è scarsa?",
+   "a": "Se la tensione è troppo alta si formano pieghe nel tessuto, mentre se è scarsa si verificano sbandieramenti che ne riducono l'altezza utile",
+   "w": [
+    "Una tensione troppo alta causa lo slittamento dei tessuti in materasso, mentre una tensione scarsa provoca la smagliatura delle boccole",
+    "Una tensione troppo alta impedisce il passaggio della trama a getto d'aria, mentre una tensione scarsa scioglie la bozzima protettiva",
+    "Una tensione troppo alta altera il codice binario dei cartoni Jacquard, mentre una tensione scarsa inverte la nota di ordito",
+    "Una tensione troppo alta raddoppia l'altezza del tessuto oltre i 300 cm, mentre una tensione scarsa impedisce la scampionatura manuale",
+    "Una tensione troppo alta riduce la torsione dei fili verticali, mentre una tensione scarsa aumenta lo spessore dell'ordito teso"
+   ]
+  },
+  {
+   "p": "Nella scomposizione di un tessuto (scampionatura), come viene effettuata la messa in carta su griglia?",
+   "a": "Ogni colonna verticale rappresenta un ordito, ogni riga orizzontale rappresenta una trama, e il quadretto viene annerito se l'ordito passa sopra la trama",
+   "w": [
+    "Ogni colonna rappresenta la trama, ogni riga l'ordito, e si lasciano vuoti i quadretti dove l'ordito sovrasta la trama inserita",
+    "Si disegnano linee diagonali a S o Z color rosso cinabro per indicare esclusivamente il rapporto d'armatura del jersey",
+    "Si tracciano boccole curvilinee orizzontali e verticali che indicano lo scarto d'ago alternato per macchine monofrontura",
+    "Si registrano i punti di legatura dei fili flottanti colorandoli in nero solo quando la pezza viene tesa sulla specula luminosa",
+    "Ogni quadretto rappresenta un ago a linguetta, e si anneriscono solo i punti in cui il filo separatore viene rimosso a mano"
+   ]
+  },
+  {
+   "p": "Quali sono le caratteristiche principali dei tessuti realizzati con armatura a tela (taffetas)?",
+   "a": "Presentano briglie corte, sono stabili e resistenti a taglio e confezione, sono a doppio dritto (identici sulle due facce) ma poco cedevoli al drappeggio",
+   "w": [
+    "Presentano linee diagonali marcate sul dritto, sono estremamente facili da drappeggiare e hanno un rapporto d'armatura minimo di 5x5",
+    "Mostrano superfici lucide sul dritto e opache sul rovescio con punti di legatura interrotti da uno scoccamento irregolare",
+    "Richiedono tre serie di fili supplementari liberi sul rovescio che devono essere tagliati per evitare che il tessuto tiri",
+    "Sono soggetti a frequenti smagliature longitudinali a causa dell'uso di un unico filo continuo alimentato a zig-zag",
+    "Hanno nervature diagonali di grossezze differenti e un rapporto d'armatura che varia esclusivamente tra 4x4 e 5x5"
+   ]
+  },
+  {
+   "p": "In cosa consiste la variante panama derivata dall'armatura a tela?",
+   "a": "È un intreccio in cui i quadretti neri vengono inseriti in entrambe le direzioni sulla griglia, creando un effetto natté",
+   "w": [
+    "È un intreccio ottenuto aggiungendo quadretti neri solo in senso verticale per creare un cannello orizzontale",
+    "È una lavorazione in cui si aggiungono quadretti nel senso della trama per generare un cannello verticale marcato",
+    "È una saia con direzione diagonale invertita che alterna l'andamento a Z e a S sulla superficie del tessuto",
+    "È un raso a più scoccamenti in cui la distribuzione distanziata dei punti aumenta notevolmente la lunghezza delle briglie",
+    "È un tessuto composto da ricci di ordito supplementare che vengono tagliati per ottenere una superficie pelosa"
+   ]
+  },
+  {
+   "p": "Che cos'è lo scoccamento (o diffalcamento) nell'armatura raso (satin)?",
+   "a": "È l'intervallo che interrompe la continuità dei punti di incrocio dei fili sulla superficie dell'intreccio",
+   "w": [
+    "Il restringimento naturale del filato dovuto all'intrecciarsi dei fili sul subbio d'ordito",
+    "La sbozzimatura effettuata con enzimi chimici per eliminare la colla protettiva dal tessuto greggio",
+    "Lo scorrimento alternato del carro da destra a sinistra nelle macchine da maglieria rettilinee",
+    "La rimozione manuale del filo separatore per dividere teli consecutivi prodotti su telai speciali",
+    "Lo scostamento angolare dei licci che permette il lancio ad alta velocità della navetta tradizionale"
+   ]
+  },
+  {
+   "p": "Quale invenzione del 1801 ha introdotto l'uso di cartoni perforati a codice binario nella tessitura?",
+   "a": "Il telaio Jacquard, che consente di controllare singolarmente più di 1.300 fili per creare disegni complessi in automatico",
+   "w": [
+    "Il telaio Cotton, ideato per tessere simultaneamente più parti di maglia calata con teste monofrontura",
+    "Il telaio Raschel, utilizzato sia in monofrontura sia in bifrontura per produrre pizzi complessi simili al tombolo",
+    "L'orditoio a tamburo elettronico, progettato per l'avvolgimento automatico dei fili di ordito sul subbio",
+    "La macchina da maglieria circolare ad anello con sistema di trazione integrato a rulli di gomma",
+    "La termopressa a caldo per l'applicazione industriale di etichette e dati identificativi sulle pezze gregge"
+   ]
+  },
+  {
+   "p": "Qual è la differenza fondamentale, in termini di elasticità e comportamento alla smagliatura, tra maglia in trama e maglia in catena?",
+   "a": "La maglia in trama (un solo filo orizzontale) offre elevata elasticità ma espone al rischio di smagliature, mentre la maglia in catena (molti fili paralleli a zig-zag) genera strutture compatte, resistenti e indeformabili",
+   "w": [
+    "La maglia in trama è completamente indeformabile, mentre la maglia in catena si smoglia facilmente se un solo ago a becco si flette",
+    "La maglia in trama richiede l'uso di aghi composti a pistone, mentre la maglia in catena viene prodotta solo con aghi a doppia linguetta",
+    "La maglia in trama si realizza solo su telai crochet per pizzi, mentre la maglia in catena produce forme tubolari che si arrotolano",
+    "La maglia in trama non permette effetti jacquard, mentre la maglia in catena riduce la stabilità della stesura in materassi industriali",
+    "La maglia in trama ha boccole tese che non subiscono la paraffinatura, mentre la maglia in catena richiede sempre l'aggiunta di un filo separatore"
+   ]
+  },
+  {
+   "p": "Come si definisce la finezza macchina in maglieria e quali unità di misura si utilizzano?",
+   "a": "Esprime la densità degli aghi per pollice inglese, misurata tramite finezza inglese (E), finezza inglese Raschel (ER) o finezza Gauge (GG)",
+   "w": [
+    "Esprime il titolo del filato impiegato e viene calcolata in base al peso totale della pezza greggia sbozzimata",
+    "Indica il numero di ranghi orizzontali prodotti al minuto dal carro, misurato in giri macchina o trame equivalenti",
+    "Definisce lo spessore delle cimose parlate e viene misurata in millimetri utili escludendo il giro inglese",
+    "Calcola la riduzione d'ordito e trama necessaria per impostare lo schema grafico CAD del bozzetto iniziale",
+    "Esprime la lunghezza massima delle boccole e si regola esclusivamente tramite i pomoli del carro di un telaio verticale"
+   ]
+  },
+  {
+   "p": "Qual è la differenza tra le tecniche intarsio e vanisé nella maglieria in trama?",
+   "a": "L'intarsio distribuisce più colori in aree circoscritte tramite guidafili indipendenti, mentre il vanisé alimenta un solo guidafilo con due filati diversi disponendone uno sul dritto e uno sul rovescio",
+   "w": [
+    "L'intarsio crea lunghe briglie libere sul rovescio che vengono poi tagliate, mentre il vanisé realizza solo un nido d'ape per lo sport",
+    "L'intarsio impiega un filo di poliestere garzato e cimato, mentre il vanisé richiede filati idrosolubili eliminati poi con acqua calda",
+    "L'intarsio alterna ranghi dritto e rovescio per dare ondulatezza leggera, mentre il vanisé incrocia i punti scambiando di posizione",
+    "L'intarsio viene eseguito esclusivamente su telai Cotton monofrontura, mentre il vanisé si produce solo su macchine plurifrontura a tre letti d'aghi",
+    "L'intarsio unisce pezzi consecutivi tramite un filato di tonalità contrastante, mentre il vanisé riduce l'ingombro di trasporto della pezza"
+   ]
+  }
+ ]
+}

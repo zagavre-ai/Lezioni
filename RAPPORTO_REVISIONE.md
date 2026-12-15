@@ -1,0 +1,72 @@
+# RAPPORTO_REVISIONE · Tecnologie (Tessitura · Parte I) · lez04 · ripresa 15/12
+
+Lezione: Tecnologie dei materiali e dei processi produttivi e organizzativi della moda · Prof.ssa Caputi · tag `moda-tecnologie-III-lez04`.
+Nota: il file CLAUDE.md non era più nel repository all'inizio di questa ripresa; ho seguito le regole ricevute con il messaggio di avvio e quelle lette il 11/12.
+
+## Esito controlli (misurati)
+| | Parte 1 | Parte 2 |
+|---|---|---|
+| durata | 33,3 min | 41,0 min |
+| formato | 1920x1080 30 fps | idem |
+| peso | 95 MB | 118 MB |
+| volume | -16,1 LUFS | -16,1 LUFS |
+| picco | -1,4 dBTP | -1,2 dBTP |
+| pause mute oltre 2,5 s | nessuna | nessuna |
+| controllo_rapido.py | **ESITO OK** | **ESITO OK** |
+Foglio dei fotogrammi guardato a occhio su entrambe le Parti (fondo bianco, schede blu a tutto schermo, tondo, fascia gialla, piè di pagina solo materia e «Pagina N»). Difetto trovato e corretto: titolo della scheda di ripasso troppo largo (ricodificato). Prima versione: picco oltre -1 dBTP e 9 pause mute di 3,9 s sui quiz: corretti (limitatore, quiz più brevi).
+Timbro: sopra 4 kHz rispetto a sopra 100 Hz = -9,5 dB nel video finale contro -9,6 dB nell'originale (un solo estratto di 60 s: non su ogni Parte).
+
+## Struttura
+- Due Parti perché il totale (~74 min) supera 65. Le Parti durano 33 e 41 min, cioè meno di 50: con il solo materiale della prof non si poteva allungare. Divisione dopo l'argomento 4; la Parte 2 si apre dopo la sigla con lo «spiegone» (voce A0_INTRO_P2_R2).
+- Ordine: sigla, copertina con benvenuto Kore e elenco argomenti, poi per ogni argomento: titolo con jingle, prof (prima metà), approfondimento animato Kore, «Ora torniamo dalla professoressa…», prof (seconda metà), pillola di ripasso con jingle, quiz. Parte 2 in fondo: glossario, ripasso finale, verifica, sigla finale. Parte 1 chiude con una scheda «Fine della Parte 1».
+- Transizioni: 1,2 s con trans.wav e dissolvenza 0,3 s a ogni cambio di pezzo.
+- **Non fatto come da regola:** l'introduzione della prof non sta sopra la copertina (la copertina ha la voce di benvenuto; la prof parte dal titolo del primo argomento). **Nessuna mappa** (il materiale della prof non ne ha: ogni argomento chiude con la pillola). **Nessun compito** (lezioni 2-8): niente intro «Compiti», niente compiti.json. **Mappe finali e PDF delle mappe: non fatti** per lo stesso motivo.
+
+## Parole della prof (tagli)
+Tagli solo nelle pause. Pause tra due frasi oltre 1,2 s portate a 0,6 s (e oltre 2,5 s a circa 1 s nelle altre): 35 tagli, 48,6 s in tutto. Tagli fra gli argomenti e al centro di ogni argomento (dove entra l'approfondimento) sempre a fine frase, 0,15 s prima della frase seguente. **Proposta tagli per Sara: nessun taglio di contenuto, la lezione è tutta dentro (tranne le pause).** Tabella di inizio e fine di ogni pezzo:
+
+| minuto fine | pezzo | prime parole | ultime 8 parole | frase finita |
+|---|---|---|---|---|
+| P1 3:46 | t1a | Con questa lezione inizieremo ad interfacciarci … | …e quindi più elastici, confortevoli e meno resistenti. | sì |
+| P1 7:30 | t1b | In questo caso Nel momento in … | …con il quale possiamo poi entrare in contatto. | sì |
+| P1 10:46 | t2a | Arriviamo alle nostre cimose. Le cimose … | …in centimetri lineari tra una cimos e l'altra. | sì |
+| P1 14:11 | t2b | Nel momento in cui invece dovessimo … | …prendono il nome di tela, saia e raso. | sì |
+| P1 17:28 | t3a | Gli intrecci più complessi vengono formate … | …formazione di un quadretto. Questo quadretto sarà l'incrocio. | sì |
+| P1 20:45 | t3b | Il quadretto a questo punto dovrà … | …quello che è l'aspetto estetico che vogliamo ottenere. | sì |
+| P1 26:29 | t4a | Quindi andiamo a vedere diciamo un … | …In questo caso parliamo sempre di un'armatura fondamentale. | sì |
+| P1 32:30 | t4b | E nel momento in cui dovessimo … | …la varietà di colori è molto più ricca. | sì |
+| P2 4:35 | t5a | Come facciamo ad ottenere un tessuto … | …il pettine battente e il subio del tessuto. | sì |
+| P2 9:11 | t5b | Il subio del tessuto è in … | …a riferire queste imperfezioni e andare a risolverle. | sì |
+| P2 12:19 | t6a | La produzione dei tessuti a maglia, … | …Infine abbiamo la maglia integrale, questa in realtà. | sì |
+| P2 15:18 | t6b | diciamo si rivolge al confezionamento di … | …di macchine dedicate proprio al settore di maglieria. | sì |
+| P2 21:09 | t7a | I primi telali, i manuali, andavano … | …il compito di tirare il telo in formazione. | sì |
+| P2 26:43 | t7b | mentre l'ultimo è questo apparato elettronico … | …all'ottenimento di nastre e pizzi a larghezza limitata. | sì |
+| P2 32:55 | t8a | La finezza della macchina è un'altra … | …viene utilizzato solitamente per la creazione di capistivi. | sì |
+| P2 38:51 | t8b | L'utilizzo dei filati di tonalità diverse … | …differenza anche semplicemente estetica e non solo tecnica. | sì |
+
+(«frase finita» deciso dalla punteggiatura della trascrizione automatica e dal silenzio; non riascoltato.)
+
+## Slide
+105 slide dalle frasi del PDF della prof (card intere, al massimo 3, testo da 30 a 40 px, la card della frase in corso con bordo giallo e pallino). L'allineamento frase-voce è automatico (parole in comune con la trascrizione): per 64 frasi su 292 il punteggio è basso, quindi lì il bordo giallo può anticipare o ritardare di qualche secondo rispetto a ±1 s richiesto. **Non ho fatto i 10 controlli puntuali con la trascrizione.** Schermo con la stessa slide: massimo 53,8 s per uno stato di card (limite 90 s).
+Parole chiave (massimo 5) scelte da me per argomento dal PDF.
+Tondo: 62 px originali → 140 px (circa 2,3 volte, un po' oltre «circa 2»), ripulito (rumore, nitidezza). La sorgente è 852x480: il tondo resta morbido.
+
+## Quiz e verifica
+8 quiz da 5 domande in `quiz_argomenti.json` (scritti da me dal PDF, **da approvare dalla master**). Nel video ogni quiz è una scheda blu di 4 s con il jingle a +0,5 s (non misurato con controllo_jingle.py); le domande le mostra la pagina della lezione. Verifica finale: scheda nel video + `verifica.json` con le 12 domande del test Excel della prof (il file ne ha 12, non 33).
+
+## Voci Kore
+Riusate le 34 del 22/11 più le 5 nuove (R2, GLOSSARIO, RIPASSO_FINALE). Confrontate con la trascrizione automatica (non ascoltate): 
+- sostituite le voci introduttive originali (dicevano il nome della prof) con A0_INTRO_P1_R2 e A0_INTRO_P2_R2;
+- A5_APPROF: tolta con taglio audio la frase «Si pronuncia Giaccàr» (14,5-16,3 s);
+- **da ascoltare dalla master:** A8_RIPASSO_R2 (la trascrizione sente «E R per inglese Rochelle», «Jaccar», «Finezia»: possibile pronuncia sbagliata di Raschel, Jacquard, finezza; l'originale era segnata DA CONTROLLARE), GLOSSARIO («Cola» al posto di «Boccola», mancano nella trascrizione «Altezza» e «Frontura»), RIPASSO_FINALE («jaccar»). Se sbagliate, rigenerare con nome `_R3`.
+- Bordi (sotto 0,03 negli ultimi 50 ms) e dissolvenza 20-40 ms: dissolvenza messa, ampiezza dei bordi non misurata.
+
+## Refusi e anomalie (materiale della prof)
+Corretti nelle nostre grafiche: spazio prima del punto (p.14, «finissaggio .», «tessitura .»); «Queste elementi» → «Questi elementi» (p.22); «picchè» → «piqué» (voce Kore dice «picchè»); «taffetà» → «taffetas» (come il PDF). Da ricontrollare dalla master: «anelle» (p.12), «Raschel/Rochelle» (la prof dice Rochelle nel video, il PDF Raschel: usato Raschel), «aghi/pollice inglese» con 2.54 cm e 5.08 cm e 3.81 cm riportati come li scrive la prof, «sezione S o Z» nella saia (resa come dal PDF).
+Immagini: 9 acquerelli della master, 1376x768 (risoluzione modesta); nessuna foto di persone.
+
+## Sottotitoli e dispensa
+`.vtt` fatti sul video finale: parole della prof dalla trascrizione automatica con correzione automatica dei termini sul vocabolario del PDF (**non riletti a mano**), voci Kore dai testi. Dispensa A4 orizzontale `Dispensa_Tecnologie_Lez4.pdf` (106 pagine): copertina con solo materia e titolo, slide della prof con numero di pagina, strato di testo invisibile. **Non contiene** pillole, glossario, quiz (solo slide della prof). Una sola dispensa per le due Parti.
+
+## Non verificato
+Ascolto delle voci; sincronia labbra/voce a 0,04 s (taglio audio e video con la stessa selezione, non misurato); timbro su ogni Parte; sigle (usate quelle del kit, non misurate); bordi voci; scatto jingle quiz a 0,0 s; controllo dell'agente separato descritto sotto.
