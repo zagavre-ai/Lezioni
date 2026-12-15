@@ -1,14 +1,39 @@
 {
  "tag": "moda-laboratori-III-IV-lez02",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "15/12 07:35",
+   "testo": "voci e immagini da generare: su voci-moda-laboratori-III-IV-lez02 ci sono 4 voci nuove (INTRO1_N, INTRO2_N senza nome della prof, RIT_0, VER_0) e immagini.json con 6 acquerelli. Le altre voci le riuso. Nel PDF della prof non ci sono mappe e non ci sono compiti."
+  },
+  {
+   "quando": "15/12 07:38",
+   "testo": "nome esatto materia: il PDF della prof (pag. 1) dice «Laboratori tecnologici - Tecnico Sistema Moda»; il vostro avvio dice «Laboratori tecnologici ed esercitazioni (Tecnico Istituto Moda)»; a novembre era «...ed esercitazione». Uso «Laboratori tecnologici ed esercitazioni · Tecnico Sistema Moda · III-IV anno» salvo vostra risposta. Quando rispondete scrivete in DALLA_MASTER.txt."
+  },
+  {
+   "quando": "15/12 10:13",
+   "testo": "Montaggio completo di 2 Parti (44+43 min), controlli rapidi in corso. Sono ferma SOLO per le voci nuove (INTRO1_N, INTRO2_N, RIT_0, VER_0) sul ramo voci-moda-laboratori-III-IV-lez02: senza, copertina e fine degli approfondimenti restano muti. Appena arrivano rifaccio solo quei pezzi e consegno. Acquerelli opzionali (non bloccanti)."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
    "quando": "15/12 07:24",
    "testo": "avvio 15/12, modello Gonna"
+  },
+  {
+   "quando": "15/12 09:35",
+   "testo": "Montaggio modello Gonna fatto (2 Parti ~44 min). Mancano solo le voci nuove INTRO1_N, INTRO2_N, RIT_0, VER_0 e gli acquerelli, poi codifica finale e controlli."
+  },
+  {
+   "quando": "15/12 11:13",
+   "testo": "Parti 1 e 2 montate nel modello Gonna (44 + 43 min), peso 233 e 224 MB, LUFS -16. In attesa SOLO delle voci INTRO1_N, INTRO2_N, RIT_0, VER_0 sul ramo voci-moda-laboratori-III-IV-lez02: appena arrivano rifaccio copertine, approfondimenti e verifica, codifico, controllo e consegno."
   }
  ],
- "aggiornato": "2026-12-15 07:24:36"
+ "aggiornato": "2026-12-15 11:13:21"
 }
