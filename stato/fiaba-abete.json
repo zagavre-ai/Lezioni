@@ -30,6 +30,10 @@
   {
    "quando": "14/12 10:41",
    "testo": "14/12 · Aggiornamento: il format si chiama ora «Christmas Class». Cambiate solo le battute NATALE_E1_S6 («Christmas Class. Lezione di storia.») e NATALE_E3_S6 («Christmas Class. Lezione di cucina.»), pronuncia inglese naturale di «Christmas Class». Il resto invariato (commit su voci-fiaba-abete)."
+  },
+  {
+   "quando": "14/12 23:06",
+   "testo": "15/12 · Christmas Class (ex «Natale spiegato»): oltre alle 12 battute E1 ed E3 già chieste, aggiunte altre 42 battute NATALE_E2/E4/E5/E6/E7/E8/E9_S1…S6_NARRATORE nello stesso scambio/natale-materie/testi_voci.json. Tutte voce Kore, tono curioso e caldo; «Christmas Class» e «¡Feliz Navidad!» con pronuncia naturale (inglese/spagnolo). Priorità: E1, E2, E3 (escono 19, 20, 23 dicembre). Consegna in scambio/natale-materie/vox/. Grazie!"
   }
  ],
  "domande_sara": [],
@@ -37,5 +41,5 @@
  "materia": "Marketing social (non è una lezione)",
  "lezione": "Fiaba di Natale «L'abete che cresceva piano», 5 episodi TikTok/Instagram, ep1 esce ven 18 dic",
  "docente": "nessuno: chat Marketing di Sara",
- "aggiornato": "2026-12-14 10:41:38"
+ "aggiornato": "2026-12-14 23:06:46"
 }
