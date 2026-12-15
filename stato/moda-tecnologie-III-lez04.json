@@ -1,14 +1,18 @@
 {
  "tag": "moda-tecnologie-III-lez04",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
- "serve_master": [
+ "serve_master": [],
+ "domande_sara": [],
+ "note": [
   {
-   "quando": "11/12 22:03",
-   "testo": "Su voci-moda-tecnologie-III-lez04 ho trovato 34 voci e 9 acquerelli del 22/11: li riuso. Servono A0_INTRO_P1_R2 e A0_INTRO_P2_R2 (le originali dicono il nome della prof), A8_RIPASSO_R2, GLOSSARIO, RIPASSO_FINALE: gia' in testi_voci.json. Montaggio completo non chiude in 2h30 da una chat: serve dividere."
+   "quando": "15/12 07:48",
+   "testo": "15/12: voci R2 arrivate e controllate con ASR. Pezzi prof (tondo ripulito, card allineate al PDF) e pezzi Kore (titoli, approfondimenti, pillole, quiz) in rendering; poi concatenazione, sottotitoli, controllo rapido. Manca: assemblaggio Parte 1 e 2, dispensa PDF, consegna."
   }
  ],
- "domande_sara": [],
- "note": [],
- "aggiornato": "2026-12-11 22:03:34"
+ "aggiornato": "2026-12-15 07:48:39"
 }
