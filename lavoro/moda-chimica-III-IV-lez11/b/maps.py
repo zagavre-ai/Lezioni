@@ -3,7 +3,7 @@ from PIL import ImageFont
 FS=ImageFont.truetype('/root/.fonts/Figtree-SemiBold.ttf',34); FB=ImageFont.truetype('/root/.fonts/Figtree-Bold.ttf',36)
 COL={'pesca':('#FFE0CC','#E8864A'),'celeste':('#D6ECFA','#3C9AD6'),'paglierino':('#FFF6C2','#D8B400'),'menta':('#D8F3E3','#2FA66A'),'lilla':('#E8DDF7','#8A5CD0')}
 MAPS={
-1:dict(q='Come viene a costituirsi il colore?',c='La luce e il colore',br=[
+1:dict(wt=[1.5,1,1.05,1.45,1.2],q='Come viene a costituirsi il colore?',c='La luce e il colore',br=[
  ('Natura della luce','paglierino',['• Corpuscolare → fotoni','• Ondulatoria → onde elettromagnetiche']),
  ('Spettro visibile','celeste',['• Compreso tra 4000 Å e 7000 Å','• Corrisponde ai 7 colori dell’iride']),
  ('Grandezze fisiche','paglierino',['• Lunghezza d’onda','• Frequenza','• Ampiezza','• Numero d’onda']),
@@ -30,21 +30,22 @@ def wrap_n(text,font,width):
     t=re.sub('<[^>]+>','',text); n=1;cur=0
     for w in t.split():
         ww=font.getlength(w+' ')
-        if cur+ww>width and cur>0: n+=1;cur=ww
+        if ww>width-12: n+=int(ww//(width-12)); cur=ww%(width-12); continue
+        if cur+ww>width-12 and cur>0: n+=1;cur=ww
         else: cur+=ww
     return n
 def layout(m):
-    n=len(m['br']); gap=24; w=(1800-(n-1)*gap)/n
+    n=len(m['br']); gap=24; wt=m.get('wt',[1]*n); unit=(1800-(n-1)*gap)/sum(wt); xs=60
     nodes=[];edges=[]
     cw=min(1000,max(640,FB.getlength(m['c'])*1.5+60)); cx=(1920-cw)/2
     nodes.append(dict(id='C',x=cx,y=188,w=cw,h=104,col='pesca',html=m['c'],cls='ctr'))
     bus=292+44; hy=bus+40
     for i,(h,col,lines) in enumerate(m['br']):
-        x=60+i*(w+gap)
-        hl=wrap_n(h,FB,w-36); hh=hl*46+26
+        w=unit*wt[i]; x=xs; xs+=w+gap
+        hl=wrap_n(h,FB,w-50); hh=hl*46+26
         nodes.append(dict(id=f'H{i}',x=x,y=hy,w=w,h=hh,col=col,html=h,cls='hd'))
         dy=hy+hh+44
-        dl=sum(wrap_n(l.lstrip('• '),FS,w-36-(34 if l.startswith('•') else 0)) for l in lines); dh=dl*44+30
+        dl=sum(wrap_n(l.lstrip('• '),FS,w-50-(34 if l.startswith('•') else 0)) for l in lines); dh=dl*44+30
         two=(len(lines)>=10 and w>=800)
         if two: dh=((len(lines)+1)//2)*44+30
         nodes.append(dict(id=f'D{i}',x=x,y=dy,w=w,h=dh,col=col,html=''.join(('<div class="li">'+l[2:]+'</div>') if l.startswith('•') else '<div class="lb">'+l+'</div>' for l in lines),cls='dt'+(' two' if two else '')))
@@ -70,7 +71,7 @@ def map_html(k,sents,tl,final_only=False,pageno=0):
     return f'''<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file://{W}/b/base.css"><style>
 .leg{{position:absolute;right:60px;top:26px;display:flex;gap:18px;font:600 18px FigS}}.leg span{{display:flex;align-items:center;gap:7px}}.leg i{{display:inline-block;width:24px;height:17px;border-radius:5px;border:3px solid}}
 #q{{position:absolute;left:60px;top:92px;width:1800px;font:400 50px/60px Bri;color:#2060AF}}
-.nd{{position:absolute;box-sizing:border-box;border:5px solid;border-radius:20px;padding:12px 18px;font:600 34px/44px FigS;color:#0B1530;opacity:0;overflow:hidden}}
+.nd{{position:absolute;box-sizing:border-box;border:5px solid;border-radius:20px;padding:12px 18px;font:600 34px/44px FigS;color:#0B1530;opacity:0;overflow:hidden;overflow-wrap:anywhere}}
 .nd.ctr{{font:400 50px/80px Bri;text-align:center;padding:10px}}.nd.hd{{font:700 36px/46px FigB}}
 .nd.lit{{box-shadow:0 0 0 9px #FFE600;background:#FFF176!important}}
 svg{{position:absolute;left:0;top:0}}.li{{padding-left:34px;text-indent:-34px}}.li::before{{content:'•';display:inline-block;width:34px;text-indent:0;text-align:left}}.lb{{font-weight:700;font-family:FigB;break-inside:avoid}}.nd.two{{column-count:2;column-gap:30px}}.li{{break-inside:avoid}}

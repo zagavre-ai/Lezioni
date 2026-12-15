@@ -28,19 +28,19 @@ def scene_mapf(pg):
     tot=lead+v['dur']+0.6+4.0
     html=map_html(9,TEXTS['MF'],tl,pageno=pg)
     ev=[tl['ctr']]+[x for b in tl['br'] for x in b[:2]]
-    return finish('mapf',html,ev,tot,[(TRANS,0.0,0.7),(v['wav'],lead,1.0)],still=tot-1.0)
+    return finish('mapf',html,ev,tot,[(TRANS,0.0,0.7),(v['wav'],lead,1.0),(TRANS,lead+v['dur']+0.9,0.5),(TRANS,lead+v['dur']+2.5,0.5)],still=tot-1.0)
 def scene_ver(pg):
     v=vox.get('VER'); lead=1.7; tot=lead+v['dur']+1.4
     html=blue_head('''.big{position:absolute;left:100px;top:250px;font:400 120px/126px Bri;color:#fff;opacity:0}.sub{position:absolute;left:100px;top:520px;font:600 44px/60px FigS;color:#fff;opacity:0}.sub b{color:#FFE600}''')+f'''<div class="lab">VERIFICA DI SBARRAMENTO</div><div class="big" id="big">Verifica finale</div><div class="sub" id="sub"><b>10 domande</b> · per continuare serve almeno l’<b>80%</b></div>
 <div class="bfoot"><span>{MATERIA_UP}</span><span>Pagina {pg}</span></div><script>{JS_EASE}{BLUE_JS}function render(t){{bg(t);for(const [id,t0] of [['big',0.5],['sub',1.4]]){{const e=document.getElementById(id);const p=ease((t-t0)/0.7);e.style.opacity=p;e.style.transform=`translateY(${{24*(1-p)}}px)`}}}}</script></body></html>'''
     return finish('ver',html,[0.5,1.4],tot,[(SND+'/quiz.wav',0.5,1.0),(v['wav'],lead,1.0)],blue=True)
 def scene_compintro():
-    tot=3.6
+    tot=2.8
     html=blue_head('''.big{position:absolute;left:0;top:380px;width:1920px;text-align:center;font:400 150px/156px Bri;color:#fff;opacity:0}''')+f'''<div class="big" id="big">Compiti</div><script>{JS_EASE}{BLUE_JS}function render(t){{bg(t);const e=document.getElementById('big');const p=ease((t-0.3)/0.7);e.style.opacity=p;e.style.transform=`scale(${{0.9+0.1*p}})`}}</script></body></html>'''
     return finish('compintro',html,[0.3],tot,[(SND+'/titolo.wav',0.2,0.9)],blue=True)
 COMPITI_TXT=None
 def scene_comp(pg):
-    v=vox.get('COMPITI'); S=TEXTS['COMPITI']; lead=1.2; tot=lead+v['dur']+2.0
+    v=vox.get('COMPITI'); S=TEXTS['COMPITI']; lead=0.5; tot=lead+v['dur']+2.0
     st=[lead+v['sents'][i][0]-0.1 for i in range(len(S))]; en=[lead+v['sents'][i][1]+0.1 for i in range(len(S))]
     cards=''.join(f'<div class="cc" id="c{i}">{H.escape(S[i+1])}</div>' for i in range(5))
     html=f'''<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file://{W}/b/base.css"><style>

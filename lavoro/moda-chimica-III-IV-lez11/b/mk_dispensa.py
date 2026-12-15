@@ -24,12 +24,23 @@ def order():
     L+=[(f'concl_g{i}',f'concl_g{i}') for i in range(len(G['concl']))]
     L+=[('gloss_m','gloss'),('ripf_m','ripf'),('mapf_m','mapf'),('ver_m','ver'),('comp_m','comp')]
     return L
+import subprocess
+from PIL import ImageDraw
+def tondo(piece):
+    f=f'/tmp/_t_{piece}.png'
+    subprocess.run(['ffmpeg','-v','error','-y','-ss','60','-i',f'{O}/prof_{piece}.mp4','-frames:v','1',f],check=True)
+    im=Image.open(f).convert('RGB').crop((1541,136,1541+228,136+228)); m=Image.new('L',(228,228),0); ImageDraw.Draw(m).ellipse((0,0,227,227),fill=255); return im,m
 def build(pairs,outp,mat):
     pw,ph=landscape(A4); c=canvas.Canvas(outp,pagesize=(pw,ph)); c.setTitle(mat); c.setAuthor('')
     for png,txt in pairs:
-        im=Image.open(f'{O}/{png}.png').convert('RGB'); tmp=f'/tmp/_d.jpg'; im.save(tmp,quality=92)
+        im=Image.open(f'{O}/{png}.png').convert('RGB')
+        mm=re.match(r'(A\d|concl)_g',png)
+        if mm:
+            t_,m_=tondo('concl' if mm.group(1)=='concl' else mm.group(1)); im.paste(t_,(1541,136),m_)
+            ImageDraw.Draw(im).ellipse((1535,130,1541+228+6,136+228+6),outline='#2060AF',width=5)
+        tmp=f'/tmp/_d_{abs(hash(png))}.jpg'
         h=pw*9/16; y=(ph-h)/2
-        c.drawImage(tmp,0,y,pw,h)
+        im.save(tmp,quality=92); c.drawImage(tmp,0,y,pw,h)
         t=textof(txt)
         if t:
             o=c.beginText(20,ph-30); o.setTextRenderMode(3); o.setFont('Helvetica',8)
