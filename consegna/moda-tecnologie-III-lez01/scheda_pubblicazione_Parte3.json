@@ -1,0 +1,141 @@
+{
+ "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
+ "titolo": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda · Preparazione · Parte 3",
+ "durata_s": 3184.73,
+ "argomenti": [
+  {
+   "n": 9,
+   "titolo": "La seta: dal baco al filo",
+   "inizio_s": 206.1,
+   "quiz_s": 1022.133
+  },
+  {
+   "n": 10,
+   "titolo": "La seta: trattamenti, proprietà e cura",
+   "inizio_s": 1229.667,
+   "quiz_s": 2025.967
+  }
+ ],
+ "quiz": {
+  "Q9": {
+   "title": "Quiz · La seta: dal baco al filo",
+   "domande": [
+    {
+     "domanda": "Di che cosa si nutre il baco da seta?",
+     "opzioni": [
+      "Di foglie di quercia e frassino",
+      "Di foglie di olivo",
+      "Di foglie di gelso",
+      "Di foglie di tiglio"
+     ],
+     "corretta": 2,
+     "spiegazione": "Il baco da seta si nutre di foglie di gelso, trasformando la cellulosa in esse contenuta nella proteina che costituisce la base della fibra."
+    },
+    {
+     "domanda": "Come si chiama l'operazione che unisce da 4 a 8 bave per formare il filamento continuo?",
+     "opzioni": [
+      "Spelatura",
+      "Scopinatura",
+      "Stufatura",
+      "Trattura"
+     ],
+     "corretta": 3,
+     "spiegazione": "La trattura unisce da 4 a 8 bave e dà la seta tratta o grezza. La spelatura pulisce il bozzolo dalla peluria; la scopinatura è una leggera spazzolatura."
+    },
+    {
+     "domanda": "A che cosa serve la stufatura a vapore a 70 °C?",
+     "opzioni": [
+      "A uccidere la crisalide, evitando che la rottura del bozzolo rovini il filamento",
+      "A far uscire la farfalla dal bozzolo",
+      "A togliere la sericina dalla fibra",
+      "A tingere il filamento"
+     ],
+     "corretta": 0,
+     "spiegazione": "La stufatura uccide la crisalide all'interno del bozzolo, così la rottura del bozzolo non rovina il filamento continuo."
+    },
+    {
+     "domanda": "Quale sostanza gommosa ricopre la fibra e viene tolta con la sgommatura?",
+     "opzioni": [
+      "La lanolina",
+      "La sericina",
+      "La cheratina",
+      "La fibroina"
+     ],
+     "corretta": 1,
+     "spiegazione": "La sericina è una sostanza proteica gommosa che rende la seta tratta ruvida e opaca. Con la sgommatura viene eliminata in gradi diversi."
+    },
+    {
+     "domanda": "Quale seta si ottiene con un lavaggio energico che rimuove totalmente la sericina?",
+     "opzioni": [
+      "La seta cruda",
+      "La seta mezza cotta",
+      "La seta cotta",
+      "La seta caricata"
+     ],
+     "corretta": 2,
+     "spiegazione": "La seta cotta è morbidissima, estremamente lucente e ideale per la tintura. La seta cruda ha un lavaggio lieve, la mezza cotta un buon lavaggio."
+    }
+   ]
+  },
+  "Q10": {
+   "title": "Quiz · La seta: trattamenti, proprietà e cura",
+   "domande": [
+    {
+     "domanda": "Che cosa si ottiene con l'acido solforico a media concentrazione sulla seta?",
+     "opzioni": [
+      "La seta si sbianca",
+      "La seta acquista il fruscio",
+      "La seta si tinge meglio",
+      "La fibra si contrae e si increspa: crespo di seta"
+     ],
+     "corretta": 3,
+     "spiegazione": "A media concentrazione l'acido solforico fa contrarre e increspare la fibra, permettendo il crespo di seta. Ad alta concentrazione distrugge la seta."
+    },
+    {
+     "domanda": "Quale trattamento dà alla seta il caratteristico fruscio?",
+     "opzioni": [
+      "L'acido acetico diluito",
+      "L'acqua ossigenata",
+      "L'acido cloridrico concentrato",
+      "La soda caustica"
+     ],
+     "corretta": 0,
+     "spiegazione": "L'acido acetico diluito facilita la tintura e dà il caratteristico fruscio. Ad alta concentrazione, invece, danneggia seriamente la seta."
+    },
+    {
+     "domanda": "A quale valore di resistenza alla trazione la seta è paragonabile a un acciaio ordinario?",
+     "opzioni": [
+      "4,4 kg/mm²",
+      "44 kg/mm²",
+      "440 kg/mm²",
+      "14 kg/mm²"
+     ],
+     "corretta": 1,
+     "spiegazione": "La seta ha un'eccellente resistenza alla trazione, paragonabile a quella di un acciaio ordinario, con un valore di 44 kg/mm²."
+    },
+    {
+     "domanda": "Come si stira la seta?",
+     "opzioni": [
+      "A dritto, con il vapore diretto",
+      "Con ferro molto caldo, senza panni",
+      "Tra due panni umidi, a rovescio, con ferro tiepido e senza vapore diretto",
+      "Dopo l'asciugatura in tamburo"
+     ],
+     "corretta": 2,
+     "spiegazione": "Si interpone il tessuto tra 2 panni umidi, si stira a rovescio con un ferro tiepido, evitando l'uso diretto del vapore."
+    },
+    {
+     "domanda": "Quale soluzione si studia per produrre la seta di ragno su larga scala?",
+     "opzioni": [
+      "Allevare molti ragni in un unico bozzolo",
+      "Nutrire i ragni con foglie di gelso",
+      "Estrarre la bava dal baco da seta",
+      "Impiantare in una capra i geni del ragno, così le proteine sono nel suo latte"
+     ],
+     "corretta": 3,
+     "spiegazione": "I geni del ragno responsabili della fabbricazione della seta sono stati impiantati in una capra: le proteine di base della fibra sono presenti nel suo latte."
+    }
+   ]
+  }
+ }
+}
