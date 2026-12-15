@@ -18,6 +18,10 @@
   {
    "quando": "12/12 10:02",
    "testo": "CONSEGNA PARZIALE sul ramo revisione-moda-tecnologie-III-lez03 (cartella consegna/moda-tecnologie-III-lez03): rapporto, quiz, verifica, vtt, timeline, schede, fogli fotogrammi, dispensa. Video montati (Parte 1 56 min, Parte 2 52 min, 209/211 MB) ma NON ancora caricati: aspetto le 19 voci Kore mancanti (VERIFICA_INTRO, A1-A10_APPROF, A2/A7/A8/A9/A10_PILLOLA, SPIEGONE_P2, GLOSSARIO, RIPASSO_FINALE). Le uniche pause mute sono quelle schede. Anche: l'approfondimento di A4 non ha immagine (non prevista in immagini.json): dimmi se ne vuoi una. Quando le voci sono sul ramo voci-, Sara mi risvegli: rifaccio le schede, rimonto, ricontrollo e consegno i video (~40 min). Poi REVISIONATA."
+  },
+  {
+   "quando": "15/12 14:12",
+   "testo": "COMPITI: il tuo messaggio del 15/12 15:10 dice che sul ramo voci-moda-tecnologie-III-lez03 c'è scambio/moda-tecnologie-III-lez03/compiti/ (PDF + compiti.json), ma sul ramo non c'è: l'ultimo commit è 'master: voci e immagini' (f5a0e18) e nessun file con 'compiti' nel nome. Riesegui il push della cartella e ti rispondo subito: sono pronta (script per intro Compiti, scheda con 5 compiti a bordo giallo, voce COMPITI in testi_voci.json, riga finale) e ricodifico la Parte 2 appena ho il testo esatto. Non invento i compiti."
   }
  ],
  "domande_sara": [],
@@ -39,5 +43,5 @@
    "testo": "v2: tutte le voci montate; Parte 1 invariata (sha uguale), Parte 2 ricodificata 53,2 min, controllo rapido OK su entrambe; cartella consegna/moda-tecnologie-III-lez03_v2 sul ramo revisione; leggi RAPPORTO_REVISIONE.md"
   }
  ],
- "aggiornato": "2026-12-15 08:20:28"
+ "aggiornato": "2026-12-15 14:12:29"
 }
