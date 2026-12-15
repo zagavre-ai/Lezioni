@@ -1,6 +1,16 @@
 {
  "tag": "moda-tecnologie-III-lez01",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  },
+  "2": {
+   "stato": "REVISIONATA"
+  },
+  "3": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -21,7 +31,19 @@
   {
    "quando": "11/12 22:46",
    "testo": "22:46 (1h): FATTO: 9/10 pezzi prof (tondo, audio -16 LUFS, timbro -11,1 dB), 203 voci controllate con ASR (scelte le _R2 buone), 25/~150 schede Kore. MANCA: pezzo prof 10, ~125 schede (quiz, mappe, approfondimenti, verifica), spiegone Parti 2-3, assemblaggio 3 Parti, dispensa, controllo rapido. Macchina a 4 core con OOM già avuti (corretti). Stima consegna 01:30-02:00 UTC, oltre le 2h30. Parte che può passare: Parte 3 (arg. 9-10, glossario, verifica, compiti) ma richiede il mio motore: preferisco restare."
+  },
+  {
+   "quando": "15/12 09:00",
+   "testo": "Parte 1 56,6 min su revisione-moda-tecnologie-III-lez01; controllo rapido DA CORREGGERE solo per pause quiz, vedi RAPPORTO"
+  },
+  {
+   "quando": "15/12 09:00",
+   "testo": "Parte 2 52,6 min su revisione-moda-tecnologie-III-lez01; controllo rapido DA CORREGGERE solo per pause quiz, vedi RAPPORTO"
+  },
+  {
+   "quando": "15/12 09:00",
+   "testo": "Parte 3 53,1 min su revisione-moda-tecnologie-III-lez01; controllo rapido DA CORREGGERE solo per pause quiz, vedi RAPPORTO"
   }
  ],
- "aggiornato": "2026-12-11 22:46:45"
+ "aggiornato": "2026-12-15 09:00:14"
 }
