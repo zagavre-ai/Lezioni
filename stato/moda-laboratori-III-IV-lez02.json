@@ -1,6 +1,10 @@
 {
  "tag": "moda-laboratori-III-IV-lez02",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -17,7 +21,11 @@
   {
    "quando": "15/12 07:24",
    "testo": "avvio 15/12, modello Gonna"
+  },
+  {
+   "quando": "15/12 09:35",
+   "testo": "Montaggio modello Gonna fatto (2 Parti ~44 min). Mancano solo le voci nuove INTRO1_N, INTRO2_N, RIT_0, VER_0 e gli acquerelli, poi codifica finale e controlli."
   }
  ],
- "aggiornato": "2026-12-15 07:38:44"
+ "aggiornato": "2026-12-15 09:35:55"
 }
