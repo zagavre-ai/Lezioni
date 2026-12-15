@@ -38,6 +38,10 @@
   {
    "quando": "15/12 06:19",
    "testo": "15/12 · URGENTE (esce giovedì 17): «La mappa del Centro», 6 battute MAPPA_S1…S6_NARRATORE in scambio/mappa/testi_voci.json (ramo voci-fiaba-abete). Voce Kore, stesso tono di Christmas Class, un filo più solenne nell'apertura. Consegna in scambio/mappa/vox/<nome>.wav, 0,1 s di silenzio. Grazie!"
+  },
+  {
+   "quando": "15/12 06:54",
+   "testo": "MAPPA: ho cambiato SOLO il testo di MAPPA_S1 (commit 5c61652): ora è 'Benvenuti al Centro Studi Telesio: dalla licenza media al diploma, tutto online.' Se hai già fatto S1 col testo vecchio, rifai solo S1. Le altre 5 restano uguali. Esce giovedì 17, grazie."
   }
  ],
  "domande_sara": [],
@@ -45,5 +49,5 @@
  "materia": "Marketing social (non è una lezione)",
  "lezione": "Fiaba di Natale «L'abete che cresceva piano», 5 episodi TikTok/Instagram, ep1 esce ven 18 dic",
  "docente": "nessuno: chat Marketing di Sara",
- "aggiornato": "2026-12-15 06:19:31"
+ "aggiornato": "2026-12-15 06:54:13"
 }
