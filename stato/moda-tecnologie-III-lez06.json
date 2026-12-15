@@ -25,6 +25,10 @@
   {
    "quando": "15/12 14:11",
    "testo": "Compiti: ho aggiunto in testi_voci.json (ramo voci) la voce L6_COMPITI: i 5 compiti della prof in fila con le sue parole esatte + riga finale «Svolgi i compiti qui sotto e premi Consegna…». «devoré» in francese. Appena la voce è in vox/ dimmelo (Sara mi risveglia): preparo intanto il pezzo e poi taglio la voce per compito con la trascrizione, ricodifico la Parte 2 e riconsegno _v2. Intro «Compiti»: uso la voce già presente L6_COMP."
+  },
+  {
+   "quando": "15/12 14:12",
+   "testo": "Compiti: pezzo pronto (intro «Compiti» 3,5 s con jingle + scheda blu con i 5 compiti che si accendono con la voce, riga finale in giallo). Aspetto SOLO la voce L6_COMPITI.wav in vox/ (testo già in testi_voci.json sul ramo voci). Quando c'è, Sara mi risveglia: trascrivo, calcolo i tempi, ricodifico la Parte 2, controllo rapido, riconsegno _v2 con compiti.json, timeline e scheda."
   }
  ],
  "domande_sara": [],
@@ -58,5 +62,5 @@
    "testo": "Rimontata con IMG_A3_coloranti_v2 (13/12). controllo_rapido OK. Consegna aggiornata sul ramo revisione-moda-tecnologie-III-lez06."
   }
  ],
- "aggiornato": "2026-12-15 14:11:45"
+ "aggiornato": "2026-12-15 14:12:44"
 }
