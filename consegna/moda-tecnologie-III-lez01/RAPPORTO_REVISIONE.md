@@ -2,14 +2,14 @@
 Tecnologie dei materiali e dei processi produttivi e organizzativi della moda · Preparazione · III anno (Prof.ssa Caputi). Modello grafico «Gonna».
 
 ## Esito in breve
-Consegnate le 3 Parti. **Il controllo rapido dà DA CORREGGERE su tutte e tre per un solo motivo: le pause mute oltre 2,5 s dentro le schede quiz** (vedi «Difetti noti»). Per il resto nessun errore segnalato dal programma. Non è stato fatto nessun ritocco dopo l'ultimo controllo.
+Consegnate le 3 Parti (Parte 3 rifatta il 16/12 con la voce `COMPITI`; Parti 1 e 2 invariate). **Il controllo rapido dà DA CORREGGERE su tutte e tre per un solo motivo: le pause mute oltre 2,5 s dentro le schede quiz** (vedi «Difetti noti»). Per il resto nessun errore segnalato dal programma. Non è stato fatto nessun ritocco dopo l'ultimo controllo.
 
 ## Misure (sui file consegnati)
 | Parte | Durata | Peso | LUFS | Picco | Formato |
 |---|---|---|---|---|---|
 | 1 | 56,6 min (3393,1 s) | 174 MB | −16,5 | −1,8 dBTP | 1920×1080, 30 fps |
 | 2 | 52,6 min (3156,4 s) | 178 MB | −16,5 | −1,3 dBTP | 1920×1080, 30 fps |
-| 3 | 53,1 min (3184,7 s) | 176 MB | −16,7 | −1,2 dBTP | 1920×1080, 30 fps |
+| 3 | 52,9 min (3176,3 s) | 176 MB | −16,8 | −1,2 dBTP | 1920×1080, 30 fps |
 
 - Codifica unica x264 CRF 19, AAC 192k 48 kHz. Pezzi da 90 MB (`.parte_NN`), sha256 dei pezzi in `SHA256SUMS.txt` e degli interi in `SHA256_interi.txt` (verificati: 6/6 OK, interi ricomposti coincidenti).
 - Scatto musicale dei quiz (`controllo_jingle.py`): scarto 0,000 s su Q1–Q10 e sul test finale (QT). Le righe QD*/QT_n del programma non hanno jingle per costruzione del modello e vanno ignorate.
@@ -30,7 +30,7 @@ Consegnate le 3 Parti. **Il controllo rapido dà DA CORREGGERE su tutte e tre pe
 - Quiz dal materiale della prof (approvati dalla master): 10 argomenti × 5 domande; verifica finale = 20 domande del suo Excel (`verifica_finale.json`, ordine delle risposte come nell'Excel).
 - **Spiegone** (Parti 2 e 3): ripasso animato per argomento con le voci Kore dei ripassi già generate (nessuna voce SPG nuova), con l'acquerello dell'argomento oppure la miniatura della mappa. Limite: dove manca un acquerello compare solo la miniatura della mappa finale, non le mappe costruite ramo per ramo.
 - Voci Kore: tutte controllate con trascrizione e confronto parola per parola. Sostituite le voci difettose con le `_R2`/`_R3` della master. In una fase intermedia avevo ritagliato a mano `A04_Q4_R` e `T03_R`; nel montaggio finale sono state usate le voci rigenerate dalla master (`A04_Q4_R_R3` 0,958, `T03_R_R2` 1,0, `P2_COMPITI_FINE` 1,0 di somiglianza col testo). Voci con corrispondenza non perfetta per il confronto automatico (omissioni su numeri): non verificate una per una a orecchio.
-- Compiti: 5 esercizi del docente in `compiti.json`; la scena compiti ha ora anche la riga finale con voce Kore.
+- Compiti (aggiornato 16/12): 5 esercizi della prof in `compiti.json`, coincidenti parola per parola con il suo PDF «Lezione 1: Preparazione parte I». Nel video (Parte 3, da 51:11): intro «Compiti», una sola voce Kore `COMPITI` della master con i tempi di ogni compito (uno alla volta con bordo giallo), riga finale «Svolgi i compiti qui sotto e premi Consegna…». La trascrizione automatica della voce `COMPITI` ha somiglianza 0,853 col testo (l'ASR sente «Bread for System» al posto di «Bradford System» e «affollatura» al posto di «follatura»): non verificato a orecchio, da ascoltare. La cartella `compiti/` citata dalla master non era sul ramo voci.
 
 ## Refusi del materiale corretti solo nelle nostre grafiche
 - «Bombix mori» → **Bombyx mori** (p. 31)
@@ -57,3 +57,6 @@ Eseguito da un agente leggero su fogli, json e file di consegna: sha256 OK, form
 
 ## Per la master
 Se le pause dei quiz e i titoli su due righe vanno corretti, serve rifare le schede quiz e ricodificare (circa 45 minuti); la dispensa e i PDF si rifanno dopo.
+
+## Aggiornamento 16/12
+Parte 3 ricodificata solo per la scena compiti. Rifatti su di essa: controllo rapido (52,94 min, −16,8 LUFS, −1,2 dBTP, solo errore pause mute: 36), scatto jingle Q9/Q10/QT a 0,000 s, sottotitoli (283 blocchi), scheda, timeline, dispensa e mappe, pezzi da 90 MB e sha256 (6/6 OK). Il controllo dell'agente separato sulla Parte 3 non è stato ripetuto sul nuovo file.
