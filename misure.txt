@@ -1,0 +1,4 @@
+MISURE (eseguite sul video finale / originale)
+controllo_jingle.py: Q1 575.667 Q2 964.167 Q3 1290.967 Q4 1560.533 Q5 1851.133 Q6 2178.100 -> scarto 0.000 s, tutti OK
+Timbro (acuti >4 kHz / voce >100 Hz, dB): originale intero -17.9; originale D0 -20.0; finale D0 -22.7; D1 -18.9; D2 -19.7; D3 -19.1; D4 -18.2; D5 -19.1; D6 -18.7
+Sincronia audio finale vs originale (inviluppo, 15 s): D1 0.025 s; D3 0.025 s; D6 0.025 s

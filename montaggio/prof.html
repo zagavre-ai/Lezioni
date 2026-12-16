@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+#tt{position:absolute;left:60px;top:104px;width:1340px;font:800 54px/1.1 Bri;color:#2060AF}
+#ring{position:absolute;left:1520px;top:120px;width:300px;height:300px;border-radius:50%;background:#fff;box-shadow:0 10px 28px rgba(80,90,110,.35)}
+#nome{position:absolute;left:1470px;top:430px;width:400px;padding:10px 14px;background:#FFE600;transform:rotate(-2deg);border-radius:4px;box-shadow:0 6px 14px rgba(80,90,110,.3)}
+#nome b{display:block;font:800 30px/1.1 Bri}
+#nome i{display:block;font-style:normal;font:700 17px/1.25 FigB;color:#0B1530;margin-top:4px;text-transform:uppercase;letter-spacing:.03em}
+#kwh{position:absolute;left:1480px;top:590px;font:700 20px FigB;letter-spacing:.14em;color:#2060AF}
+#kwb{position:absolute;left:1480px;top:625px;width:380px}
+.kk{font:600 26px/1.25 FigS;margin:0 0 12px;padding:8px 12px;border-left:6px solid #FFE600;background:#F4F6FA;border-radius:6px}
+.kk b{font-family:FigB}
+</style></head><body>
+<div class="k" id="lab"></div><div class="rule"></div>
+<div id="tt"></div><div id="cards" style="position:absolute;left:60px;top:200px;width:1340px;display:flex;flex-direction:column;gap:22px"></div>
+<div id="ring"></div>
+<div id="nome"><b>Prof.ssa Piera Caputi</b><i id="mat"></i></div>
+<div id="kwh">PAROLE CHIAVE</div><div id="kwb"></div>
+<div class="foot"><span id="fm"></span><span id="pg"></span></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+let S=null;
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+async function setScene(s){await document.fonts.ready;S=s;document.getElementById('lab').textContent=s.label;document.getElementById('tt').textContent=s.title;
+ document.getElementById('mat').textContent=s.materia;document.getElementById('fm').textContent=s.materia;document.getElementById('pg').textContent='Pagina '+s.pagina;
+ document.getElementById('kwb').innerHTML=s.kw.map(k=>'<div class="kk">'+k+'</div>').join('');
+ document.getElementById('kwh').style.display=s.kw.length?'block':'none';
+ document.getElementById('ring').style.display=s.circle?'block':'none';document.getElementById('nome').style.display=s.circle?'block':'none';
+ const c=document.getElementById('cards');c.innerHTML='';c.style.top=(s.y0||200)+'px';
+ s.cards.forEach((t,i)=>{const d=document.createElement('div');d.className='card';d.id='c'+i;d.style.position='relative';d.style.left='0';d.style.width='1340px';d.innerHTML='<span class="dot"></span>'+t.html;c.appendChild(d);});
+ await new Promise(r=>setTimeout(r,50));
+ s.fine=(s.y0||200)+c.offsetHeight;
+}
+function render(t){
+ const kk=document.getElementById('kwb');
+ let cur=-1;S.cards.forEach((c,i)=>{if(t>=c.t)cur=i});
+ S.cards.forEach((c,i)=>{const d=document.getElementById('c'+i);const p=ease((t-c.t)/0.45);
+  d.style.opacity=p;d.style.transform='translateY('+(18*(1-p))+'px)';d.classList.toggle('on',i===cur&&t<S.fineT);
+  d.style.filter=(i!==cur||t>=S.fineT)?'opacity(.82)':'none'});
+ const f=ease((t-0.0)/0.4)*(1-ease((t-(S.dur-0.4))/0.4));
+ document.body.style.opacity=1;
+ const o=ease(t/0.25);['tt','cards','kwb'].forEach(i=>document.getElementById(i).style.opacity=o);
+}
+</script></body></html>
