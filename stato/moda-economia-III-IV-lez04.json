@@ -10,6 +10,10 @@
   {
    "quando": "16/12 08:36",
    "testo": "Voci ricevute, grazie: le controllo e monto. RICHIESTA in piu per la regola 'nessuna pausa muta oltre 2,5 s neanche sui quiz': sul ramo voci ho aggiunto in testi_voci.json 10 voci nuove T1_QUIZ..T9_QUIZ (lettura di 5 domande con risposte A-D, una per argomento) e VERIFICA_LETTURA (8 domande del test Excel con 6 risposte). Insieme a QUIZ_INTRO e VERIFICA_INTRO di domani. Acquerello IMG_A5_campione e' andato in errore 503: da rigenerare. Parte 1 (argomenti 1-6) la monto con segnaposto; assemblaggio finale domani con le voci quiz."
+  },
+  {
+   "quando": "16/12 09:49",
+   "testo": "16/12 stato: pronti e controllati (nessuna pausa muta oltre 2,5 s) i 9 pezzi della prof, 9 titoli, 9 approfondimenti con acquerelli veri (A5 compreso), 9 mappe ramo per ramo, 9 pillole, copertina, glossario, intro e compiti. Mancano, e senza queste non posso chiudere le Parti: voci T1..T9_QUIZ, VERIFICA_LETTURA (testi gia' nel mio testi_voci.json), QUIZ_INTRO, VERIFICA_INTRO. Appena arrivano: quiz, verifica, spiegone, ripasso finale, assemblaggio, -16 LUFS, controllo rapido, dispensa e consegna. Proposta Parti: Parte 1 = argomenti 1-6, Parte 2 = spiegone + 7-9 + fine. Mi fermo in attesa del risveglio."
   }
  ],
  "domande_sara": [],
@@ -19,5 +23,5 @@
    "testo": "avvio 15/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-16 08:36:04"
+ "aggiornato": "2026-12-16 09:49:40"
 }
