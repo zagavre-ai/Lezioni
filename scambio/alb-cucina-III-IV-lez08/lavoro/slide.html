@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#tt{position:absolute;left:60px;top:100px;width:1340px;font:800 56px/1.12 Bri;color:#2060AF}
+#lead{position:absolute;left:60px;width:1340px;font:700 34px/1.3 FigB;color:#0B1530}
+.card{left:60px;width:1300px}
+.card.dim{opacity:.5!important;border-color:#CBD5E1;box-shadow:none}
+#strip{position:absolute;left:1470px;top:420px;width:380px;text-align:center}
+#nome{display:inline-block;padding:10px 26px;background:#FFE600;color:#0B1530;font:700 30px FigB;transform:rotate(-2deg);border-radius:4px;box-shadow:0 6px 14px rgba(100,110,130,.25)}
+#mat{margin-top:12px;font:600 22px/1.3 FigS;color:#2060AF}
+#kw{position:absolute;left:1470px;top:600px;width:390px}
+#kw h4{margin:0 0 10px;font:700 22px FigB;letter-spacing:.12em;color:#2060AF}
+#kw span{display:inline-block;margin:0 8px 10px 0;padding:6px 14px;border-radius:10px;background:#FFF3BF;border:3px solid #A16207;font:700 28px FigB}
+</style></head><body>
+<div class="k" id="kk">LA PROFESSORESSA SPIEGA</div><div class="rule"></div>
+<div id="tt"></div><div id="lead"></div><div id="cs"></div>
+<div id="strip"><div id="nome">Prof.ssa Piera Caputi</div><div id="mat">Laboratorio dei servizi enogastronomici<br>Settore Cucina</div></div>
+<div id="kw"><h4>PAROLE CHIAVE</h4><div id="kwl"></div></div>
+<div class="foot" id="ft"></div>
+<script>
+function draw(S){ // S:{title,lead,cards:[{html,top,state:'hid'|'dim'|'on',p}],kw:[],page}
+ document.getElementById('tt').textContent=S.title;
+ const lead=document.getElementById('lead');lead.textContent=S.lead||'';lead.style.top=(S.title.length>34?238:178)+'px';
+ const base=(S.lead? (S.title.length>34?300:240):(S.title.length>34?250:190));
+ const cs=document.getElementById('cs');cs.innerHTML='';let y=base;
+ S.cards.forEach(c=>{const d=document.createElement('div');d.className='card'+(c.state=='on'?' on':'')+(c.state=='dim'?' dim':'');d.innerHTML=c.html;d.style.top=y+'px';
+   const e=c.p==null?1:c.p;let op=c.state=='hid'?0:(c.state=='dim'?0.5:1);d.style.opacity=op*e;d.style.transform='translateY('+(16*(1-e))+'px)';cs.appendChild(d);
+   y+=d.offsetHeight+18;});
+ document.getElementById('kwl').innerHTML=S.kw.map(k=>'<span>'+k+'</span>').join('');
+ document.getElementById('kw').style.display=S.kw.length?'block':'none';
+ document.getElementById('ft').textContent='LABORATORIO DEI SERVIZI ENOGASTRONOMICI · SETTORE CUCINA · Pagina '+S.page;
+}
+</script></body></html>
