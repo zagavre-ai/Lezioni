@@ -1,10 +1,10 @@
 # RAPPORTO DI REVISIONE · Tecnologie, «Tessitura · Parte II» (Prof.ssa Caputi)
 
-Lezione `moda-tecnologie-III-lez05`, una sola Parte. **Riconsegna v2 (15/12): montate le voci RIP5 e QUIZ_INTRO arrivate dalla master. Stato: REVISIONATA.**
+Lezione `moda-tecnologie-III-lez05`, una sola Parte. **Riconsegna v3 (16/12): voci RIP5, QUIZ_INTRO e COMPITI montate, compiti in coda. Stato: REVISIONATA.**
 
 ## Misure sul video finale
-- `Tecnologie_Lez5_Parte1_1080p.mp4`: 1920×1080, 30 fps, 52,47 min, fotogrammi = durata × 30, 192 MB, x264 veryfast CRF 19, AAC 192k 48 kHz. Consegnato a pezzi da 90 MB con sha256.
-- Volume −16,2 LUFS, picco −1,1 dBTP.
+- `Tecnologie_Lez5_Parte1_1080p.mp4`: 1920×1080, 30 fps, 53,75 min, fotogrammi = durata × 30, 202 MB, x264 veryfast CRF 19, AAC 192k 48 kHz. Consegnato a pezzi da 90 MB con sha256.
+- Volume −16,2 LUFS, picco −1,3 dBTP.
 - `controllo_rapido.py`: **ESITO OK** (nessuna pausa muta oltre 2,5 s, nessuna schermata uguale oltre 3 min, piè di pagina senza nome del docente, nessuna fascia sulle schede, titolo in copertina 2/2 parole). Foglio dei fotogrammi guardato: schede blu scuro a tutto schermo, fondo bianco, card intere e gialle.
 - Scatto del jingle quiz (a +0,5 s dalla scheda): Q1–Q6 scarto +0,004 s (limite 0,05).
 - Sincronia labbra/voce (correlazione, 3 punti per pezzo): 0,004 s su tutti i pezzi (limite 0,04).
@@ -41,10 +41,17 @@ Le parole del docente non sono state toccate: nessun riassunto, nessun taglio ol
 Sigla (15 s) · copertina con benvenuto Kore e introduzione del docente (1:17, sotto i 3 min) · 6 argomenti, ognuno con titolo + jingle, docente nel tondo con fascia gialla (card intere, max 3 per slide, bordo giallo all'inizio frase), approfondimento animato con voce Kore e acquerello, pillola di ripasso blu (jingle repaso), quiz da 5 domande (soglia 80%, jingle a +0,5 s) · glossario animato (10 termini) · ripasso finale · verifica di sbarramento (7 domande, soglia 80%) · sigla finale con avviso dei diritti.
 Transizioni: `trans.wav` + dissolvenza a ogni cambio di pezzo.
 
+## Compiti
+- Dopo la sigla finale: intro «Compiti» (3,5 s, jingle `titolo.wav`), poi un'unica voce Kore `COMPITI` (72 s) con le parole esatte della docente, un compito alla volta con bordo giallo, tempi presi dalla trascrizione della voce, e riga finale «Svolgi i compiti qui sotto e premi Consegna…». `compiti.json` consegnato (titolo senza «Lezione 5»: niente numero di lezione).
+- Nella voce «D. Lgs. 81/2008» è letto «decreto legislativo ottantuno del duemilaotto» e «DPI» come «D P I» (sullo schermo restano il testo esatto).
+- Similarità trascrizione/testo 0,96 (scheda master). Non ascoltata a orecchio.
+
 ## Cosa manca per volontà delle regole
-- **Niente compiti** (lezione senza compiti del docente): nessuna intro «Compiti», nessun `compiti.json`.
 - **Niente mappe** (il PDF del docente non ne ha): ogni argomento chiude con la pillola di ripasso; nessun PDF delle mappe.
 - **Niente spiegone**: una sola Parte (52 min).
+
+## Aggiornamento v3
+- Montati i compiti (vedi sopra); controllo rapido **ESITO OK** (nessuna pausa muta, −16,2 LUFS), scatto jingle quiz +0,004 s su Q1–Q6. Dispensa non cambiata.
 
 ## Aggiornamento v2
 - Montate `RIP5` (ripasso finale) e `QUIZ_INTRO` (quiz 1). Rifatti solo RF e Q1, poi rimontaggio, sottotitoli, timeline, scheda, controllo rapido (**ESITO OK**: 52,47 min, 192 MB, −16,2 LUFS, picco −1,1 dBTP, nessuna pausa muta) e scatto jingle (Q1–Q6 +0,004 s).
