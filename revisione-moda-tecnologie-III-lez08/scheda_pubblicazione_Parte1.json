@@ -1,7 +1,7 @@
 {
  "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
- "titolo": "Tessuti · Parte 1",
- "durata_s": 3646.58,
+ "titolo": "Tessuti",
+ "durata_s": 3731.98,
  "argomenti": [
   {
    "n": 1,
@@ -432,15 +432,5 @@
     }
    ]
   }
- },
- "verifica_sbarramento": {
-  "inizio_s": 3636.944,
-  "file": "verifica_sbarramento.json",
-  "soglia": 0.8,
-  "domande": 13
- },
- "glossario_s": 3586.21,
- "ripasso_finale_s": 3615.644,
- "compiti": null,
- "nota": "Lezione 8: nessun compito; nessuna mappa concettuale nel materiale della prof."
+ }
 }

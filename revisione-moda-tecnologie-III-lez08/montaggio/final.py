@@ -10,7 +10,7 @@ for k in range(1,8):
             order.append((f'P{k}.{p["part"]}',f'prof{i:02d}'))
             if p['insert_after']: order.append((f'A{k}',f'appro{k}'))
     order+= [(f'R{k}',f'pil{k}'),(f'Q{k}',f'quiz{k}')]
-order+=[('GL','gl'),('RF','rfin'),('VER','ver'),('FIN','sigla_fin')]
+order+=[('GL','gl'),('RF','rfin'),('VER','ver'),('FIN','sigla_fin'),('CI','comp_intro'),('CP','compiti')]
 t=0;TL=[];L=[]
 for n,f in order:
     p=f'{PZ}/{f}.mp4';d=dur(p);TL.append([n,round(t,3),round(d,3)]);t+=d;L.append(f"file '{p}'")

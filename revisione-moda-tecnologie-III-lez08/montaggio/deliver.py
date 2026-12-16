@@ -57,8 +57,13 @@ for k in range(1,8):
     kore(f'A{k}',f'L8_A{k}',1.4)
     kore(f'R{k}',f'L8_R{k}',3.6)
 kore('GL','L8_GL',1.2);kore('RF','L8_RFIN',1.2)
+TT['L8_COMPITI']=TT['L8_COMPITI'].replace('cento grammi al metro quadrato','100 g/m²')
+kore('CP','L8_COMPITI',1.0)
 cues.sort()
 with open(D+'/Tecnologie_Lez8_Parte1_1080p.vtt','w') as f:
     f.write('WEBVTT\n\n')
     for a,b,t in cues:f.write(f'{tc(a)} --> {tc(max(b,a+0.4))}\n{t}\n\n')
 print('cue',len(cues))
+# compiti.json
+C=json.load(open(W+'/scambio/moda-tecnologie-III-lez08/compiti.json'))
+json.dump({'titolo':'Compiti','esercizi':[{'testo':x['testo'].replace('2 100𝑔/𝑚','100 g/m²')} for x in C['esercizi']]},open(D+'/compiti.json','w'),ensure_ascii=False,indent=1)

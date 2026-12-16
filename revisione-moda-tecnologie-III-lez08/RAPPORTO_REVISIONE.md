@@ -13,7 +13,7 @@ Una sola Parte: `Tecnologie_Lez8_Parte1_1080p.mp4` (a pezzi da 90 MB + sha256). 
 Sigla · copertina (voce di benvenuto, nessun riquadro della prof) · 7 argomenti, ognuno con: titolo + jingle, prof con card sincronizzate (tondo ripulito, fascia gialla, parole chiave, immagini della prof), un approfondimento «Lo sapevi?» con voce Kore e acquerello, pillola di ripasso (jingle), quiz da 5 domande · glossario (6 voci) · ripasso finale · verifica di sbarramento (13 domande, soglia 80%, file `verifica_sbarramento.json`) · sigla finale con avviso diritti. I quiz sono in `quiz_argomenti.json`, la timeline in `timeline_Parte1.json`, la scheda in `scheda_pubblicazione_Parte1.json`.
 
 ## Cosa manca di proposito (da regole)
-- **Compiti: nessuno.** Le lezioni 2–8 non hanno compiti: niente intro «Compiti», niente `compiti.json`.
+- **Compiti (v2, 16/12):** aggiunti in fondo alla Parte 1, dopo la sigla finale: intro «Compiti» di 3,5 s con jingle, poi i 5 compiti della prof letti dalla voce Kore `L8_COMPITI` (una sola voce), uno alla volta con bordo giallo, e la riga finale «Svolgi i compiti qui sotto e premi Consegna…». Il resto del video non è stato toccato (solo questo pezzo e la ricodifica finale per concat). `compiti.json` consegnato con il testo della prof.
 - **Mappe: nessuna.** Nel PDF e nel video della prof non ci sono mappe concettuali (solo testo e campioni): non le ho inventate (CLAUDE.md §6). Ogni argomento si chiude con pillola e quiz. Il «ripasso finale» è un riepilogo a schede (tecnologia, fibra, aspetto, peso, esempio finale), non una mappa e non ripete argomento per argomento: lo fanno le 7 pillole. Non ho usato le voci M1–M7. PDF mappe: non prodotto.
 - Spiegone: non serve (una sola Parte).
 
@@ -49,3 +49,12 @@ Trovati e **corretti**: trattini di «pied de poule/fil à fil», «Gobelin», �
 
 ## Non verificato
 Sincronismo labbra (scarto 0,04 s): per costruzione audio e video del tondo vengono dallo stesso tratto dell'originale, **non misurato**. Nessun riascolto delle voci. Verifica visiva solo sul foglio (24 fotogrammi), non su tutte le slide. Schermate ferme oltre 90 s (Caputi): le card cambiano a ogni frase, ma il controllo automatico misura solo oltre 3 minuti. Qualità degli acquerelli e coerenza immagine/frase: guardata solo a campione. Nelle schede «Lo sapevi?» il fondo è bianco (non blu): scelta fatta perché il soggetto è un acquerello su carta bianca.
+
+
+## Aggiornamento v2 (compiti, 16/12)
+- Durata ora 62,2 min (prima 60,8), 268 MB, 3 parti da 90 MB + sha256. Controllo rapido: **ESITO OK** (LUFS −16,2, picco −1,8 dBTP, nessuna pausa muta, nessuna schermata ferma oltre 3 min). Foglio fotogrammi e json rigenerati; l'ultimo fotogramma mostra la scheda Compiti.
+- Scatto del jingle dei quiz rimisurato sul video nuovo: scarto ≤ 0,02 s su tutti e 7.
+- Voce `L8_COMPITI` (79,4 s): trascritta e confrontata parola per parola con il testo: coincide (205 parole; differenze solo di trascrizione: «vichy/visci», «batista/abatista», «mussola/musola», «cento/100»). Bordi: ampiezza 0,0 negli ultimi/primi 50 ms. Pronuncia di «fil à fil», «vichy», «Galles»: non riascoltata da me.
+- Anomalia nel `compiti.json` del master: nel compito 5 il testo era «2 100𝑔/𝑚» (100 g/m² con l'esponente staccato). Sullo schermo e in `compiti.json` ho scritto «100 g/m²»; la voce dice «cento grammi al metro quadrato». Le altre parole sono quelle della prof. Il titolo del json è «Compiti» (senza numero di lezione, come da regola).
+- Sottotitoli, timeline e scheda rigenerati sul video finale (842 blocchi; «100 g/m²» nei sottotitoli).
+- **Non fatto:** la dispensa A4 non ha la pagina dei compiti (non richiesta dal master per questo giro): resta com'era, 146 pagine. Aggancio dei tempi dei singoli compiti alla voce: guardato su due fotogrammi, non su tutti i passaggi. Il resto del video è identico alla v1: non ricontrollato oltre il controllo rapido.
