@@ -38,10 +38,7 @@ def run(part,out):
             fv.write(f"file '{O}{n}.mp4'\n"); fa.write(f"file '{O}{n}.wav'\n")
     json.dump(tl,open(f'{B}timeline_P{part}.json','w'))
     subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',O+f'cat{part}a.txt','-c','copy',O+f'audio{part}_raw.wav'],check=True)
-    # loudnorm a due passi
-    r=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',O+f'audio{part}_raw.wav','-af','loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr
-    j=json.loads(r[r.rindex('{'):r.rindex('}')+1])
-    af=f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true,alimiter=limit=0.8:attack=2:release=50"
-    subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',O+f'cat{part}.txt','-i',O+f'audio{part}_raw.wav','-map','0:v','-map','1:a','-af',af,'-c:v','libx264','-preset','veryfast','-crf','19','-pix_fmt','yuv420p','-r','30','-c:a','aac','-b:a','192k','-ar','48000',out],check=True)
+    subprocess.run(['python3',B+'normaud.py',O+f'audio{part}_raw.wav',O+f'audio{part}_n.wav'],check=True)
+    subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',O+f'cat{part}.txt','-i',O+f'audio{part}_n.wav','-map','0:v','-map','1:a','-c:v','libx264','-preset','veryfast','-crf','19','-pix_fmt','yuv420p','-r','30','-c:a','aac','-b:a','192k','-ar','48000',out],check=True)
     print('fatto',out,round(t/60,1),'min')
 if __name__=='__main__': run(int(sys.argv[1]),sys.argv[2])

@@ -22,15 +22,15 @@ def run(only=None):
         done={}
         def do(name,spec,ev,total,voices):
             if only and not re.match(only,name): return
-            if os.path.exists(f'{B}out/{name}.ok'): return
+            if os.path.exists(f'{B}out/{name}.ok') and not os.environ.get('PAGES'): return
             done[name]=scene(name,spec,ev,total,voices,pg); open(f'{B}out/{name}.ok','w').write(str(done[name])); print(name,done[name],flush=True)
         # copertina Parte 1
-        d,st,real=vinfo('INTRO1',V['INTRO1']); L=1.0
+        d,st,real=vinfo('INTRO1_R2',V['INTRO1_R2']); L=1.0
         items=ARG[0]+ARG[1]
         t0=[L+0.2+1.4*i for i in range(len(items))]
         total=max(L+d+1.5,t0[-1]+2)
         sp={'type':'cover','mat':MAT,'title':'Marketing','sub':'Tecnico Istituto Moda · III e IV anno','items':items,'t0':t0,'img':'file://'+B+'img/IMG_copertina.png' if os.path.exists(B+'img/IMG_copertina.png') else None,'foot':FT(PAGES['cover']),'fi':0.3,'fo':0.3}
-        do('cover',sp,[0]+t0,total,[(SN+'trans.wav',0)]+([(vpath('INTRO1'),L)] if vpath('INTRO1') else []))
+        do('cover',sp,[0]+t0,total,[(SN+'trans.wav',0)]+([(vpath('INTRO1_R2'),L)] if vpath('INTRO1_R2') else []))
         for k in range(7):
             # titolo
             do(f'T{k+1}',{'type':'title','label':'ARGOMENTO %d'%(k+1),'title':TITLES[k],'foot':FT(PAGES['T'][k]),'dark':True,'fi':0.25,'fo':0.3},[0,0.5],3.6,[(SN+'titolo.wav',0.1)])
@@ -43,9 +43,9 @@ def run(only=None):
                 scr.append({'cards':[{'html':c,'t0':t} for c,t in zip(grp,t0s)],'t0':0 if i==0 else t0s[0]-0.45,'t1':0})
             total=Ls+d+1.8
             for i,s_ in enumerate(scr): s_['t1']=scr[i+1]['t0'] if i+1<len(scr) else total
-            img=B+'img/IMG_'+['mercato','confronto','consumatore','vintage','boutique_borse','vetrina','macroambiente'][k]+'.png'
+            im_=['','confronto','','vintage','boutique_borse','vetrina','macroambiente'][k]; img=('file://'+B+'img/IMG_'+im_+'.png') if im_ and os.path.exists(B+'img/IMG_'+im_+'.png') else None
             ev=[0]+[c['t0'] for s_ in scr for c in s_['cards']]+[s_['t0'] for s_ in scr]
-            do(f'S{k+1}',{'type':'cards','label':'APPROFONDIMENTO','title':TITLES[k],'screens':scr,'foot':FT(PAGES['S'][k]),'fi':0.3,'fo':0.3},ev,total,[(SN+'trans.wav',0)]+([(vpath(key),Ls)] if vpath(key) else []))
+            do(f'S{k+1}',{'type':'cards','label':'APPROFONDIMENTO','title':TITLES[k],'screens':scr,'img':img,'foot':FT(PAGES['S'][k]),'fi':0.3,'fo':0.3},ev,total,[(SN+'trans.wav',0)]+([(vpath(key),Ls)] if vpath(key) else []))
             # mappe
             for mi in TOPMAPS[k]:
                 key=f'M{mi}'; sents=V[key]; d,st,real=vinfo(key,sents); Lm=1.9
@@ -107,6 +107,9 @@ def run(only=None):
         # compiti
         do('CI',{'type':'title','label':'COMPITI','title':'Compiti','foot':FT(PAGES['CI']),'dark':True,'fi':0.25,'fo':0.3},[0,0.5],3.5,[(SN+'titolo.wav',0.1)])
         key='COMPITI'; sents=V[key]; d,st,real=vinfo(key,sents); Lc=1.5
+        tj=B+'vox_new/COMPITI_tempi.json'
+        sv=[w[0] for sg in json.load(open(B+'vt/COMPITI.json')) for w in sg['parole'] if w[0]>46.5 and w[0]<47.0]
+        if os.path.exists(tj): st=[x['inizio_s']-0.05 for x in json.load(open(tj))]; st=st+[(sv[0]-0.05) if sv else 46.75, d]
         its=[{'html':'<b>%d.</b> %s'%(i,re.sub(r'^\w+ compito\. ','',sents[i])),'t0':Lc+st[i],'t1':Lc+st[i+1]} for i in range(1,6)]
         total=Lc+d+3.0
         do('CO',{'type':'compiti','label':'COMPITI','items':its,'end':Lc+st[6],'foot':FT(PAGES['CO']),'dark':True,'fi':0.25,'fo':0.3},[i_['t0'] for i_ in its]+[i_['t1'] for i_ in its]+[Lc+st[6]],total,VV(key,Lc))
