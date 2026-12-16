@@ -8,12 +8,12 @@
 | | Parte 1 | Parte 2 |
 |---|---|---|
 | File | Tecnologie_Lez6_Parte1_1080p.mp4 | Tecnologie_Lez6_Parte2_1080p.mp4 |
-| Durata | 42,9 min | 47,8 min |
+| Durata | 42,9 min | 49,1 min (v2) |
 | Formato | 1920×1080, 30 fps | 1920×1080, 30 fps |
 | Fotogrammi = durata × 30 | sì (77231) | sì |
-| Peso | 193 MB | 234 MB |
-| Volume | −16,4 LUFS | −16,5 LUFS |
-| Picco | −1,9 dBTP | −1,5 dBTP |
+| Peso | 193 MB | 247 MB (v2) |
+| Volume | −16,4 LUFS | −16,5 LUFS (v2) |
+| Picco | −1,9 dBTP | −1,3 dBTP (v2) |
 | Pause mute oltre 2,5 s | nessuna | nessuna |
 | Schermate ferme oltre 3 min | nessuna | nessuna |
 | Nome docente nel piè di pagina | no | no |
@@ -45,7 +45,7 @@ Introduzione della prof sopra la copertina: 45 s (massimo 3 minuti).
 - **Parte 1** (argomenti 1–4) si chiude con la scheda «Fine della Parte 1». **Parte 2** (argomenti 5–7) si apre con sigla e spiegone della Parte 1 (voce Kore, 4 inserti con immagini).
 - Per ogni argomento: titolo con jingle, prof nel tondo con le slide, approfondimento animato con acquerello (voce Kore), pillola di ripasso con jingle, quiz da 5 domande (80%).
 - Parte 2 in fondo: glossario, ripasso finale, **verifica di sbarramento con le 12 domande dell'Excel della prof**, sigla finale con avviso diritti.
-- **Nessun compito** nella lezione (lezioni 2–8 non ne hanno): non c'è l'intro «Compiti» e non c'è `compiti.json`.
+- **Compiti (v2, 16/12):** arrivati dalla prof il 15/12. Aggiunti in fondo alla Parte 2, dopo la sigla finale: intro «Compiti» di 3,5 s con jingle e voce «Ed ora i compiti», poi una sola voce Kore `L6_COMPITI` con i 5 compiti con le parole esatte della prof, uno alla volta col bordo giallo (tempi presi dalla trascrizione della voce), e la riga finale «Svolgi i compiti qui sotto e premi Consegna…» a voce e sullo schermo. `compiti.json` consegnato (titolo «Compiti · Nobilitazione»: ho tolto «Lezione 6» dal titolo della prof perché nel materiale per lo studente non va il numero di lezione). Il resto della Parte 2 e tutta la Parte 1 non sono stati toccati. File: `Tecnologie_Lez6_Parte2_1080p_v2.mp4`.
 - **Nessuna mappa**: il PDF della prof non ne ha. Come da §6 ogni argomento si chiude con la pillola di ripasso. Non c'è il PDF delle mappe.
 - Durate: **le due Parti sono sotto i 50 minuti** (42,9 e 47,8; totale 90,7 min). Era sopra i 65, quindi si divide; non si allunga con materiale inventato (§3.6).
 
