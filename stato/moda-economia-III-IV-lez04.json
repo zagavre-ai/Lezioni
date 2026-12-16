@@ -6,6 +6,10 @@
   {
    "quando": "15/12 22:40",
    "testo": "Lez04 Economia 'Strategia' (video 49:26, 852x480; NON esistono rami vecchi di lez04: nessun lavoro da riusare, trascrizione rifatta). Materiali OK: mp4, pdf, pptx, 9 mappe png, xlsx con SOLO 8 domande (soglia 80% = 7/8), compiti 6 domande. Sul ramo voci-moda-economia-III-IV-lez04 ho messo testi_voci.json (35 voci), immagini.json (9 acquerelli) e quiz_argomenti.json (45 domande, da approvare): voci e immagini da generare. STIMA: con 9 argomenti la lezione supera 65 min, quindi PROPONGO 2 Parti: Parte 1 = argomenti 1-6 (fino a 32:30, 'Arriviamo quindi alla nostra segmentazione'); Parte 2 = spiegone + argomenti 7-9 + glossario, ripasso, verifica, compiti. Il montaggio completo di due Parti NON chiude nelle 2h30: la parte che puo passare a un'altra chat e la Parte 2 (argomenti 7-9 dal minuto 32:30 + fine lezione). Dubbi: (1) le mappe della prof hanno titoli nominali, scrivo io la domanda con le sue parole; (2) 'mappa finale della lezione' non esiste come mappa unica: propongo di mostrare in sequenza le 9 mappe della prof; (3) il video inizia a meta frase (0:09 'successive appunto a metterle in atto'), propongo di tagliare l'inizio. Anomalie: mappa 9 dice Marina Rinaldi 'alta qualita', il PDF dice 'qualita e prezzo medio'; PDF 'Christian Lacroix', mappa 'Lacroix'."
+  },
+  {
+   "quando": "16/12 08:36",
+   "testo": "Voci ricevute, grazie: le controllo e monto. RICHIESTA in piu per la regola 'nessuna pausa muta oltre 2,5 s neanche sui quiz': sul ramo voci ho aggiunto in testi_voci.json 10 voci nuove T1_QUIZ..T9_QUIZ (lettura di 5 domande con risposte A-D, una per argomento) e VERIFICA_LETTURA (8 domande del test Excel con 6 risposte). Insieme a QUIZ_INTRO e VERIFICA_INTRO di domani. Acquerello IMG_A5_campione e' andato in errore 503: da rigenerare. Parte 1 (argomenti 1-6) la monto con segnaposto; assemblaggio finale domani con le voci quiz."
   }
  ],
  "domande_sara": [],
@@ -15,5 +19,5 @@
    "testo": "avvio 15/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-15 22:40:03"
+ "aggiornato": "2026-12-16 08:36:04"
 }
