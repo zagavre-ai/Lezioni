@@ -2,7 +2,12 @@
  "tag": "alb-cucina-III-IV-lez10",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "16/12 09:18",
+   "testo": "lez10 Il ristorante (105 min, 5 argomenti): trascrizione fatta e caricata su voci-alb-cucina-III-IV-lez10 (scambio/alb-cucina-III-IV-lez10/NOTE_CHAT.md). Il montaggio completo in modello Gonna (2 Parti) non chiude nelle 2h30: propongo di dividere. Conferma il nome esatto della materia (il pdf dice 'Laboratorio dei servizi enogastronomici - Settore Cucina'). Dimmi se mando subito testi_voci/immagini o se riassegni parte del lavoro."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -14,5 +19,5 @@
    "testo": "materiali presi dalla release lez06 (zip Lezione 10: mp4 105 min 852x480, pdf 49 pag, xlsx 22 domande, 5 mappe png, niente compiti). Titolo: Il ristorante. Nessun lavoro vecchio da riusare (non esistono rami voci/consegna/revisione per lez10). Trascrizione in corso. Lezione da 105 min: 2 Parti. Stima consegna: dipende dalle voci Kore (invio testi_voci dopo la trascrizione)."
   }
  ],
- "aggiornato": "2026-12-16 09:10:05"
+ "aggiornato": "2026-12-16 09:18:51"
 }
