@@ -1,0 +1,314 @@
+{
+ "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
+ "titolo": "Preparazione, parte II · Parte 1",
+ "durata_s": 3245.2,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Le fibre vegetali e il cotone",
+   "inizio_s": 65.3,
+   "quiz_s": 1160.633
+  },
+  {
+   "n": 2,
+   "titolo": "Il lino",
+   "inizio_s": 1165.633,
+   "quiz_s": 1951.133
+  },
+  {
+   "n": 3,
+   "titolo": "La canapa",
+   "inizio_s": 1956.133,
+   "quiz_s": 2450.433
+  },
+  {
+   "n": 4,
+   "titolo": "Juta, ramiè, sisal, cocco e kapok",
+   "inizio_s": 2455.433,
+   "quiz_s": 3053.767
+  },
+  {
+   "n": 5,
+   "titolo": "Le nuove fibre vegetali",
+   "inizio_s": 3058.767,
+   "quiz_s": 3240.2
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Le fibre vegetali e il cotone",
+   "items": [
+    {
+     "p": "Quale polimero costituisce la parete cellulare di tutte le fibre vegetali?",
+     "a": "La cellulosa",
+     "w": [
+      "La cheratina",
+      "La fibroina",
+      "La caseina"
+     ],
+     "ref": "La cellulosa è un polimero composto da numerose molecole di glucosio."
+    },
+    {
+     "p": "Come si chiamano le fibre di cotone più corte, aderenti al seme?",
+     "a": "Linter",
+     "w": [
+      "Lint",
+      "Convoluzioni",
+      "Lumen"
+     ],
+     "ref": "I linter sono usati come cellulosa chimica per produrre fibre artificiali."
+    },
+    {
+     "p": "Quali fibre di cotone hanno lunghezza compresa tra 30 e 38 millimetri?",
+     "a": "Le fibre lunghe",
+     "w": [
+      "Le fibre corte",
+      "Le fibre medie",
+      "Le fibre extralunghe"
+     ],
+     "ref": "Le fibre corte sono sotto 26 mm, le medie tra 26 e 29, le extralunghe sopra 39."
+    },
+    {
+     "p": "Quale trattamento con soda caustica dà al cotone una lucentezza serica permanente?",
+     "a": "La mercerizzazione",
+     "w": [
+      "La sanforizzazione",
+      "Il carbonissaggio",
+      "La sgranatura"
+     ],
+     "ref": "Aumenta la resistenza del 20% e migliora l'affinità con i coloranti."
+    },
+    {
+     "p": "Quale trattamento, con acqua e vapore sotto pressione, riduce il restringimento a circa l'1%?",
+     "a": "La sanforizzazione",
+     "w": [
+      "La mercerizzazione",
+      "Il candeggio",
+      "La pettinatura"
+     ],
+     "ref": "Stabilizza in modo permanente le dimensioni dei tessuti."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Il lino",
+   "items": [
+    {
+     "p": "Da quale pianta proviene il lino?",
+     "a": "Linum usitatissimum",
+     "w": [
+      "Cannabis sativa",
+      "Agave sisalana",
+      "Ceiba pentandra"
+     ],
+     "ref": "Il lino proviene dal fusto del Linum usitatissimum."
+    },
+    {
+     "p": "Quale operazione separa le fibre tessili dal materiale legnoso dello stelo?",
+     "a": "La stigliatura",
+     "w": [
+      "La pettinatura",
+      "La macerazione",
+      "La sgranatura"
+     ],
+     "ref": "Alla stigliatura segue la pettinatura."
+    },
+    {
+     "p": "Come si chiamano gli scarti fibrosi del lino, usati per imbottiture o come isolanti?",
+     "a": "Stoppa",
+     "w": [
+      "Lungo tiglio",
+      "Linter",
+      "Fiocco"
+     ],
+     "ref": "Le fibre lunghe sono dette lungo tiglio."
+    },
+    {
+     "p": "Quale sostanza naturale cementa in modo irregolare le fibre del lino?",
+     "a": "La pectina",
+     "w": [
+      "La cellulosa",
+      "La lignina",
+      "La sericina"
+     ],
+     "ref": "La pectina determina la tipica non omogeneità del filato."
+    },
+    {
+     "p": "Quale stato di maturazione del lino è il prodotto di maggior valore?",
+     "a": "Il lino giallo",
+     "w": [
+      "Il lino verde",
+      "Il lino bruno",
+      "Il lino grosso"
+     ],
+     "ref": "Il lino giallo ha fibre lunghe, resistenti e morbide."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · La canapa",
+   "items": [
+    {
+     "p": "Da quale parte della pianta Cannabis sativa si estrae la fibra tessile?",
+     "a": "Dal libro",
+     "w": [
+      "Dal seme",
+      "Dalla foglia",
+      "Dal frutto"
+     ],
+     "ref": "Dai semi si ricavano olio e medicinali."
+    },
+    {
+     "p": "Quanto dura circa il ciclo vegetativo della canapa?",
+     "a": "Circa 110-120 giorni",
+     "w": [
+      "Circa 5 giorni",
+      "Circa 8 mesi",
+      "Circa 2 anni"
+     ],
+     "ref": "La canapa si adatta a contesti climatici molto diversi."
+    },
+    {
+     "p": "Quale fibra naturale ha la più alta capacità di traspirazione?",
+     "a": "La canapa",
+     "w": [
+      "Il cotone",
+      "Il sisal",
+      "Il kapok"
+     ],
+     "ref": "Assorbe liquidi e sudore e la sua igroscopicità aumenta dopo ripetuti lavaggi."
+    },
+    {
+     "p": "Perché gli scarti di canapa si usano in idraulica?",
+     "a": "Si gonfiano con l'umidità e sono imputrescibili",
+     "w": [
+      "Sono molto leggeri",
+      "Non si bagnano mai",
+      "Sono elastici"
+     ],
+     "ref": "Sigillano le giunzioni dei tubi dell'acqua."
+    },
+    {
+     "p": "Come si presenta la fibra di canapa grezza al tatto?",
+     "a": "Grossolana, ruvida o urticante",
+     "w": [
+      "Liscia e setosa",
+      "Elastica e morbida",
+      "Lucida e sottile"
+     ],
+     "ref": "Con i finissaggi diventa morbida e confortevole."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Juta, ramiè, sisal, cocco e kapok",
+   "items": [
+    {
+     "p": "Perché la juta non si produce in tinte chiare?",
+     "a": "Se candeggiata perde drasticamente resistenza",
+     "w": [
+      "Perché è troppo costosa",
+      "Perché non assorbe i coloranti",
+      "Perché è troppo elastica"
+     ],
+     "ref": "È cellulosa fortemente lignificata con sostanze tanniche."
+    },
+    {
+     "p": "Quale fibra rilascia una caratteristica barba superficiale sul filato?",
+     "a": "Il ramiè",
+     "w": [
+      "Il sisal",
+      "Il cocco",
+      "La juta"
+     ],
+     "ref": "Il ramiè è bianchissimo e lucente, ma più grossolano del lino."
+    },
+    {
+     "p": "Da quale pianta si ricava il sisal?",
+     "a": "Agave sisalana",
+     "w": [
+      "Ceiba pentandra",
+      "Boehmeria",
+      "Linum usitatissimum"
+     ],
+     "ref": "Il sisal è la fibra naturale più resistente in assoluto."
+    },
+    {
+     "p": "Quale fibra proviene dai filamenti che avvolgono il guscio della noce di cocco?",
+     "a": "La fibra di cocco",
+     "w": [
+      "Il kapok",
+      "Il sisal",
+      "Il ramiè"
+     ],
+     "ref": "Non teme l'umidità e resiste al marciume."
+    },
+    {
+     "p": "Quale fibra naturale è la più leggera e ha altissima galleggiabilità?",
+     "a": "Il kapok",
+     "w": [
+      "Il sisal",
+      "La juta",
+      "Il cocco"
+     ],
+     "ref": "Ha una densità di soli 0,35 g/cm³."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Le nuove fibre vegetali",
+   "items": [
+    {
+     "p": "Da quale parte della pianta si ricava la fibra di ananas?",
+     "a": "Dalle foglie",
+     "w": [
+      "Dal midollo",
+      "Dal seme",
+      "Dal fusto"
+     ],
+     "ref": "È una fibra lucente, flessibile e molto durevole."
+    },
+    {
+     "p": "Da quale parte della pianta si ricava la fibra di bambù?",
+     "a": "Dal midollo",
+     "w": [
+      "Dalle foglie",
+      "Dal seme",
+      "Dalla radice"
+     ],
+     "ref": "È antibatterica e altamente traspirante."
+    },
+    {
+     "p": "Per quali capi si usa soprattutto la fibra di bambù?",
+     "a": "Abbigliamento intimo femminile",
+     "w": [
+      "Cordami",
+      "Zerbini",
+      "Imbottiture per divani"
+     ],
+     "ref": "Si usa nell'abbigliamento intimo femminile."
+    },
+    {
+     "p": "Quale mischia contengono di solito i tessuti di bambù?",
+     "a": "95% di bambù e 5% di elastan",
+     "w": [
+      "50% di bambù e 50% di cotone",
+      "100% di bambù",
+      "70% di bambù e 30% di lino"
+     ],
+     "ref": "L'elastan è detto anche spandex."
+    },
+    {
+     "p": "Per quale uso storico veniva impiegata la fibra di ananas?",
+     "a": "Per i cordami",
+     "w": [
+      "Per le lettiere",
+      "Per le imbottiture",
+      "Per la cartamoneta"
+     ],
+     "ref": "Di recente è stata testata per capi da sfilata."
+    }
+   ]
+  }
+ }
+}
