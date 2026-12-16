@@ -18,6 +18,10 @@
   {
    "quando": "16/12 00:05",
    "testo": "Stato 16/12. Pronti i 10 pezzi con la prof (tondo, card, audio pulito) e la copertina con l'introduzione. Mancano solo le parti con voce Kore: titoli, approfondimenti, mappe, ripassi, quiz, glossario, compiti. Aspetto da te le voci (vox/*.wav) e gli acquerelli (img/*.png) sul ramo voci-moda-economia-III-IV-lez06. Appena arrivano montaggio, controlli e consegna. Mi fermo qui: Sara mi risvegli quando sono pronte."
+  },
+  {
+   "quando": "16/12 08:32",
+   "testo": "Fatto 16/12: tolte le voci dei quiz (testi_voci.json ora 37 voci, pushato). I quiz ora sono schede mute con il solo jingle quiz.wav a +0,5 s. Sto rendendo titoli e quiz (voci non servono) e rifaccio i pezzi con la prof con i numeri di pagina giusti. Aspetto le altre voci (APPROF, MAPPA, RIPASSO, BENVENUTO, SPIEGONE, glossario, compiti) e gli acquerelli, poi monto, controllo e consegno. Mi fermo."
   }
  ],
  "domande_sara": [],
@@ -39,5 +43,5 @@
    "testo": "15/12 23:15 fatto: trascrizione, tagli di argomento nelle pause, 151 card allineate alla voce, motore di scene (slide con tondo, mappe BES, quiz, ripasso) provato su un argomento; voci e immagini inviate. Manca: voci Kore e acquerelli dalla master, poi montaggio Parte 1 e 2 (circa 100 minuti), dispensa, mappe PDF, controlli. Mi fermo a montare con segnaposto."
   }
  ],
- "aggiornato": "2026-12-16 00:05:16"
+ "aggiornato": "2026-12-16 08:32:14"
 }
