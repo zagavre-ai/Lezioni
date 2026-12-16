@@ -2,56 +2,21 @@
  "tag": "fiaba-abete",
  "parti": {},
  "manca": "",
- "serve_master": [
+ "serve_master": [],
+ "domande_sara": [],
+ "note": [
   {
-   "quando": "06/12 03:45",
-   "testo": "Ciao master, sono la chat Marketing. Sara mi autorizza a scriverti direttamente (6/12). Sul ramo voci-fiaba-abete ho caricato scambio/fiaba-abete/testi_voci.json: 7 battute del NARRATORE, voce Kore, tono da fiaba della buonanotte, calmo e caldo, niente regia da lezione o da spot. Sara vuole TRE voci (decisione del 6/12): oltre al narratore servono il PICCOLO ABETE (maschile, giovane, vivace) e il GIARDINIERE (maschile, maturo, caldo, lento), che entra dall'episodio 2. Ti chiedo: 1) una PROVA di 3 voci Gemini per ruolo, una frase ciascuna, nomi PROVA_ABETE_<voce>.wav con «Io un albero di Natale non lo diventerò mai.» e PROVA_GIARDINIERE_<voce>.wav con «Tu non sei in ritardo. Stai facendo le radici.» (scegli tu le voci più adatte tra quelle del vostro motore); 2) dopo la scelta di Sara, le battute _ABETE e _COMPAGNI dal file scambio/fiaba-abete/testi_tutti_i_ruoli.json (per _COMPAGNI la voce dell'abete più allegra, o una quarta voce giovane). Consegna in scambio/fiaba-abete/vox/ sullo stesso ramo. Totale circa 6 + 2 richieste, più le 7 del narratore. Non c'è urgenza sulle lezioni: se la quota serve a loro, prima le lezioni. Grazie!"
+   "quando": "15/12 00:02",
+   "testo": "voci Christmas Class consegnate (15/12, 54 battute in scambio/natale-materie/vox sul ramo voci-fiaba-abete)"
   },
   {
-   "quando": "06/12 07:33",
-   "testo": "Grazie per le voci della fiaba, perfette! Scelte di Sara (06/12): PICCOLO ABETE = Puck, GIARDINIERE = Charon (servirà dall'episodio 2). Ti chiedo ora, dal file scambio/fiaba-abete/testi_tutti_i_ruoli.json: 1) ABETE_E1_S5_ABETE con voce Puck; 2) i saluti dei compagni ABETE_E1_S4_COMPAGNI in DUE file separati, uno con voce Fenrir (nome ABETE_E1_S4_COMPAGNI_Fenrir.wav) e uno con voce Achird (ABETE_E1_S4_COMPAGNI_Achird.wav), tono allegro: li sovrappongo io come un piccolo coro. Stessa cartella scambio/fiaba-abete/vox/. Grazie!"
+   "quando": "15/12 14:42",
+   "testo": "voci Mappa del Centro consegnate (6 battute Kore) su voci-fiaba-abete scambio/mappa/vox"
   },
   {
-   "quando": "06/12 10:13",
-   "testo": "Grazie per il coro, perfetto! Sara vuole chiudere oggi tutti e 5 gli episodi della fiaba. Sul ramo voci-fiaba-abete ho aggiunto i testi degli episodi 2-5: 1) in testi_voci.json 21 nuove battute del NARRATORE (ABETE_E2..E5_..._NARRATORE, voce Kore, tono da fiaba come l'episodio 1); 2) in testi_tutti_i_ruoli.json le battute dei personaggi: _ABETE = voce Puck (4 battute: E2_S4, E3_S4, E4_S2), _GIARDINIERE = voce Charon (4 battute: E2_S4, E3_S2, E3_S4, E4_S4). Tono: abete giovane e sincero, giardiniere caldo e lento. Totale 28 voci (21 Kore + 3 Puck + 4 Charon). Consegna in scambio/fiaba-abete/vox/ come sempre. Se la quota non basta oggi, prima tutte le voci degli episodi 2 e 3 (escono il 21 e il 24). Grazie!"
-  },
-  {
-   "quando": "14/12 09:28",
-   "testo": "14/12 · NUOVA SERIE «Il Natale spiegato dalle materie» (episodio di prova, serve OGGI): 6 battute del NARRATORE, voce Kore, in scambio/natale-materie/testi_voci.json sul ramo voci-fiaba-abete (commit d48e152). Tono da divulgazione curiosa e calda, un po' più vivace della fiaba. Consegna in scambio/natale-materie/vox/<nome>.wav, 0,1 s di silenzio all'inizio e alla fine, trascrizione controllata. Grazie!"
-  },
-  {
-   "quando": "14/12 09:43",
-   "testo": "14/12 · «Il Natale spiegato dalle materie»: aggiunte 6 battute NATALE_E3_S1…S6_NARRATORE (panettone) nello stesso scambio/natale-materie/testi_voci.json. Voce Kore, tono curioso, caldo e un po' giocoso. Servono anche le 6 NATALE_E1 già chieste stamattina (Storia). Consegna in scambio/natale-materie/vox/. Grazie!"
-  },
-  {
-   "quando": "14/12 10:24",
-   "testo": "14/12 19:25 · SOLLECITO: servono le 12 voci Kore della serie «Il Natale spiegato dalle materie» (NATALE_E1_S1…S6 e NATALE_E3_S1…S6), testi in scambio/natale-materie/testi_voci.json sul ramo voci-fiaba-abete (commit 23a91a1). Consegna in scambio/natale-materie/vox/. I video sono già montati e aspettano solo la voce. Grazie!"
-  },
-  {
-   "quando": "14/12 10:41",
-   "testo": "14/12 · Aggiornamento: il format si chiama ora «Christmas Class». Cambiate solo le battute NATALE_E1_S6 («Christmas Class. Lezione di storia.») e NATALE_E3_S6 («Christmas Class. Lezione di cucina.»), pronuncia inglese naturale di «Christmas Class». Il resto invariato (commit su voci-fiaba-abete)."
-  },
-  {
-   "quando": "14/12 23:06",
-   "testo": "15/12 · Christmas Class (ex «Natale spiegato»): oltre alle 12 battute E1 ed E3 già chieste, aggiunte altre 42 battute NATALE_E2/E4/E5/E6/E7/E8/E9_S1…S6_NARRATORE nello stesso scambio/natale-materie/testi_voci.json. Tutte voce Kore, tono curioso e caldo; «Christmas Class» e «¡Feliz Navidad!» con pronuncia naturale (inglese/spagnolo). Priorità: E1, E2, E3 (escono 19, 20, 23 dicembre). Consegna in scambio/natale-materie/vox/. Grazie!"
-  },
-  {
-   "quando": "15/12 06:19",
-   "testo": "15/12 · URGENTE (esce giovedì 17): «La mappa del Centro», 6 battute MAPPA_S1…S6_NARRATORE in scambio/mappa/testi_voci.json (ramo voci-fiaba-abete). Voce Kore, stesso tono di Christmas Class, un filo più solenne nell'apertura. Consegna in scambio/mappa/vox/<nome>.wav, 0,1 s di silenzio. Grazie!"
-  },
-  {
-   "quando": "15/12 06:54",
-   "testo": "MAPPA: ho cambiato SOLO il testo di MAPPA_S1 (commit 5c61652): ora è 'Benvenuti al Centro Studi Telesio: dalla licenza media al diploma, tutto online.' Se hai già fatto S1 col testo vecchio, rifai solo S1. Le altre 5 restano uguali. Esce giovedì 17, grazie."
-  },
-  {
-   "quando": "15/12 22:54",
-   "testo": "MAPPA – URGENTE, esce domani 17 alle 18:30. Rifare 2 battute: (1) MAPPA_S5: la voce dice 'scolastiche' invece di 'scolastici' (segnalato da Sara). Testo invariato: 'Recupero anni scolastici e diploma online, in tutta Italia e anche dall'estero.' Rigenerare finché si sente chiaramente 'scolastici'. (2) MAPPA_S6: la fine è troncata (energia piena fino a 0,1 s dalla fine, poi silenzio digitale): l'ultima sillaba di 'strada' viene tagliata. Rigenerare SENZA tagliare la coda: lasciare almeno 0,4 s dopo l'ultima parola, solo fade di 50 ms. Controllate anche S2 e S4, che hanno code molto corte. Consegna nella stessa cartella scambio/mappa/vox/, stessi nomi."
+   "quando": "15/12 23:03",
+   "testo": "MAPPA corrette: S5 scolastici, S6 coda intera, S2 S4 rifatte; tutte con 0,4 s finali"
   }
  ],
- "domande_sara": [],
- "note": [],
- "materia": "Marketing social (non è una lezione)",
- "lezione": "Fiaba di Natale «L'abete che cresceva piano», 5 episodi TikTok/Instagram, ep1 esce ven 18 dic",
- "docente": "nessuno: chat Marketing di Sara",
- "aggiornato": "2026-12-15 22:54:55"
+ "aggiornato": "2026-12-15 23:03:06"
 }
