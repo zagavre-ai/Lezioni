@@ -1,6 +1,7 @@
 {
- "titolo": "Verifica finale · Laboratori tecnologici ed esercitazione · Lezione 2 · Sartoria",
- "fonte": "lez2.xlsx (12 domande)",
+ "titolo": "Verifica finale · Laboratori tecnologici · Sartoria",
+ "soglia": 0.8,
+ "fonte": "xlsx della prof",
  "items": [
   {
    "p": "Quale trattamento di stabilizzazione è indicato specificamente per i tessuti in cotone e misto cotone per evitare restringimenti?",
@@ -8,9 +9,7 @@
    "w": [
     "Vaporizzatura eseguita sul rovescio con ferro a vapore.",
     "Avvolgitura in panni bagnati per circa venti ore.",
-    "Lavaggio a secco professionale prima del taglio."
-   ],
-   "w_extra": [
+    "Lavaggio a secco professionale prima del taglio.",
     "Stiro ad alta temperatura con l'ausilio di appositi appretti.",
     "Sdifettatura termica eseguita direttamente sul manichino."
    ]
@@ -21,9 +20,7 @@
    "w": [
     "Scheda anagrafica.",
     "Piazzamento tecnico.",
-    "Sdifettatura volumetrica."
-   ],
-   "w_extra": [
+    "Sdifettatura volumetrica.",
     "Tracciato d'imbastitura.",
     "Impronta di taglio."
    ]
@@ -34,9 +31,7 @@
    "w": [
     "Posizionare le sagome perpendicolarmente alla trama del tessuto.",
     "Allineare i margini di cucitura con il bordo esterno del tavolo da taglio.",
-    "Tagliare il tessuto seguendo esattamente la linea tracciata dal gessetto."
-   ],
-   "w_extra": [
+    "Tagliare il tessuto seguendo esattamente la linea tracciata dal gessetto.",
     "Verificare che il filato del rocchetto abbia una torsione a Z.",
     "Mantenere una distanza costante tra le sagome per inserire gli orli."
    ]
@@ -47,11 +42,9 @@
    "w": [
     "Una piegatura con tessuto completamente doppio e cimose sovrapposte.",
     "Una piegatura con tessuto parzialmente doppio e cimose distanziate.",
-    "Due piegature con tessuto parzialmente doppio e cimose distanziate."
-   ],
-   "w_extra": [
+    "Due piegature con tessuto parzialmente doppio e cimose distanziate.",
     "Due piegature con tessuto parzialmente triplo e cimose distanziate.",
-    "Tessuto aperto senza alcuna piegatura per gestire capi asimmetrici."
+    "Tessuto aperto senza alcuna piegatura per gestire capi asimmetrici.\n"
    ]
   },
   {
@@ -60,9 +53,7 @@
    "w": [
     "Circa 50-55 cm.",
     "Circa 75-80 cm.",
-    "Circa 120-130 cm."
-   ],
-   "w_extra": [
+    "Circa 120-130 cm.",
     "Tra i 220 e i 230 cm.",
     "Esattamente 440 cm."
    ]
@@ -73,22 +64,18 @@
    "w": [
     "Unire definitivamente i lembi di tessuto tramite il punto annodato.",
     "Rifinire i margini del tessuto per evitare che si sfilino durante il lavaggio.",
-    "Stabilizzare le dimensioni del tessuto per evitare deformazioni post-lavaggio."
-   ],
-   "w_extra": [
-    "Segnare il perimetro del modello tramite boccole di filo poi tagliate.",
+    "Stabilizzare le dimensioni del tessuto per evitare deformazioni post-lavaggio.",
+    "Segnare il perimetro del modello tramite boccole di filo poi tagliate.\n",
     "Applicare elementi decorativi come pizzi, dentelli e lustrini."
    ]
   },
   {
-   "p": "Quale tra i seguenti è un punto a mano permanente utilizzato per bloccare il margine di un tessuto ripiegato tramite punti obliqui incrociati?",
+   "p": " Quale tra i seguenti è un punto a mano permanente utilizzato per bloccare il margine di un tessuto ripiegato tramite punti obliqui incrociati?",
    "a": "Punto mosca (o punto strega).",
    "w": [
     "Punto filza.",
     "Punto indietro.",
-    "Punto sella."
-   ],
-   "w_extra": [
+    "Punto sella.",
     "Punto impuntura.",
     "Punto sopraffilo."
    ]
@@ -99,9 +86,7 @@
    "w": [
     "Il piedino premistoffa.",
     "Il crochet.",
-    "Il blocco regola tensione."
-   ],
-   "w_extra": [
+    "Il blocco regola tensione.",
     "La spolina contenuta nella capsula.",
     "La placca ago."
    ]
@@ -112,9 +97,7 @@
    "w": [
     "Fibre sintetiche.",
     "Lana.",
-    "Seta e fibre artificiali vegetali."
-   ],
-   "w_extra": [
+    "Seta e fibre artificiali vegetali.",
     "Tessuti multibava volumizzati.",
     "Pellami e materiali preformati."
    ]
@@ -125,9 +108,7 @@
    "w": [
     "Sostituire completamente l'imbastitura manuale a punti lunghi.",
     "Realizzare asole piane rinforzate su strati doppi di tessuto.",
-    "Effettuare lo stiro intermedio durante le diverse fasi di cucitura."
-   ],
-   "w_extra": [
+    "Effettuare lo stiro intermedio durante le diverse fasi di cucitura.",
     "Misurare automaticamente la taglia del destinatario sul manichino.",
     "Applicare bottoni da jeans tramite strumenti a pressione."
    ]
@@ -138,9 +119,7 @@
    "w": [
     "Fodera scivolosa.",
     "Paramontura modellata.",
-    "Baschina sagomata."
-   ],
-   "w_extra": [
+    "Baschina sagomata.",
     "Nastro fustellato ornamentale.",
     "Pattina (o aletta) di copertura."
    ]
@@ -151,11 +130,9 @@
    "w": [
     "Fornire esclusivamente il figurino artistico al cliente finale.",
     "Indicare le normative europee di sicurezza per l'uso delle macchine.",
-    "Sostituire l'uso del metro da sarto nel rilievo delle misure."
-   ],
-   "w_extra": [
+    "Sostituire l'uso del metro da sarto nel rilievo delle misure.",
     "Catalogare i diversi tipi di aghi da macchina dal numero 70 al 90.",
-    "Documentare solo le asole volanti realizzate con il \"budellino\"."
+    "Documentare solo le asole volanti realizzate con il \"budellino\".\n"
    ]
   }
  ]
