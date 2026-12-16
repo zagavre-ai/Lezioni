@@ -1,0 +1,24 @@
+@font-face{font-family:Fig;src:url(file:///root/.fonts/Figtree-Regular.ttf)}
+@font-face{font-family:FigS;src:url(file:///root/.fonts/Figtree-SemiBold.ttf)}
+@font-face{font-family:FigB;src:url(file:///root/.fonts/Figtree-Bold.ttf)}
+@font-face{font-family:Bri;src:url(file:///root/.fonts/BricolageGrotesque-ExtraBold.ttf)}
+*{box-sizing:border-box}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#fff;color:#0B1530;font-family:Fig}
+.k{position:absolute;left:60px;top:34px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF}
+.rule{position:absolute;left:60px;right:60px;top:78px;height:2px;background:#CBD5E1}
+.foot{position:absolute;left:60px;bottom:22px;font:700 20px FigB;color:#2060AF;letter-spacing:.04em}
+.tt{position:absolute;left:60px;top:100px;width:1330px;font:400 56px/1.08 Bri;color:#2060AF}
+.card{position:absolute;left:60px;width:1330px;padding:20px 30px;border-radius:16px;background:#F4F6FA;border:3px solid #CBD5E1;
+      font:400 40px/1.38 Fig;color:#0B1530;box-shadow:0 6px 18px rgba(80,92,120,.14)}
+.card b{font-family:FigB;font-weight:700}
+.card.old{opacity:.55}
+.card.on{border-color:#2060AF;background:#fff;box-shadow:0 0 0 7px #FFE600,0 8px 22px rgba(80,92,120,.18)}
+.card.on::before{content:"";position:absolute;left:-34px;top:50%;width:22px;height:22px;margin-top:-11px;border-radius:50%;background:#FFE600;border:3px solid #0B1530}
+.card ul{margin:0;padding-left:34px}.card li{margin:4px 0}
+.col{position:absolute;left:1490px;width:370px}
+.ring{position:absolute;left:1524px;top:104px;width:302px;height:302px;border-radius:50%;border:6px solid #2060AF;box-shadow:0 8px 22px rgba(80,92,120,.3);background:#fff}
+.band{position:absolute;left:1480px;top:430px;width:390px;background:#FFE600;color:#0B1530;padding:12px 14px;text-align:center;transform:rotate(-2deg);border-radius:4px;box-shadow:0 5px 14px rgba(80,92,120,.25)}
+.band .n{font:700 30px FigB}.band .m{font:600 19px/1.25 FigS;margin-top:4px}
+.kw{position:absolute;left:1490px;top:600px;width:380px}
+.kw h4{margin:0 0 10px;font:700 22px FigB;letter-spacing:.12em;color:#2060AF}
+.kw div{font:600 26px/1.22 FigS;border-left:6px solid #FFE600;padding:5px 12px;margin:7px 0;background:#F4F6FA;border-radius:0 8px 8px 0}

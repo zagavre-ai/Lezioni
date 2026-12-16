@@ -1,0 +1,4 @@
+# Stato lavoro lez06 cucina (16/12)
+Fatto: trascrizione (trasc.json), 6 argomenti con tagli (edl.json), card dal pptx della prof allineate alla voce (cards_t.json, 199 card, 72 slide), audio prof pulito (timbre -17,1 dB vs -16,9 originale), tondo ripulito, slide 1080p con card/parole chiave/fascia gialla, prova D_T2 riuscita.
+Da fare: scene Kore (copertina, titoli, approfondimenti, mappe BES ramo per ramo, pillole, quiz, glossario, ripasso finale, mappa finale, verifica, spiegone) -> servono le voci della master; montaggio con trans.wav/dissolvenze, sigla, sigla finale; dividere in 2 Parti (P1 = arg. 1-4, P2 = arg. 5-6 + fine); sottotitoli; dispensa e PDF mappe; controllo rapido; agente separato; rapporto.
+Tagli proposti a Sara: scartati falsi inizi 'Per quanto riguarda la situazione alimentare... abbiamo bisogno anche di fare' (12:42-13:24 orig.) e 'Alla fine ultimo.' (ultimi 2 s).

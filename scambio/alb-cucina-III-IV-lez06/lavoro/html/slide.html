@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"></head><body>
+<div class="k" id="k"></div><div class="rule"></div><div class="tt" id="tt"></div><div id="cards"></div>
+<div class="ring"></div><div class="band"><div class="n">Prof.ssa Piera Caputi</div><div class="m" id="mat"></div></div>
+<div class="kw" id="kw"></div><div class="foot" id="foot"></div>
+<script>
+function build(d){document.getElementById('k').textContent=d.k;document.getElementById('tt').textContent=d.title;
+document.getElementById('mat').textContent=d.materia;document.getElementById('foot').textContent=d.materia+'  ·  Pagina '+d.pagina;
+document.getElementById('kw').innerHTML=d.kw.length?'<h4>PAROLE CHIAVE</h4>'+d.kw.map(x=>'<div>'+x+'</div>').join(''):'';
+const c=document.getElementById('cards');c.innerHTML='';d.cards.forEach((h,i)=>{const e=document.createElement('div');e.className='card';e.id='c'+i;e.innerHTML=h;c.appendChild(e)});}
+function lay(top,gap){let y=top;const out=[];document.querySelectorAll('.card').forEach(e=>{e.style.top=y+'px';out.push(e.offsetHeight);y+=e.offsetHeight+gap});return out}
+function state(n,on){document.querySelectorAll('.card').forEach((e,i)=>{e.style.display=(i<=n)?'block':'none';e.classList.toggle('old',i<n&&on>=0);e.classList.toggle('on',i===on)})}
+</script></body></html>

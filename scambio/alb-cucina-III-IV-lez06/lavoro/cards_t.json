@@ -1,0 +1,3049 @@
+[
+{
+"t": "Questa lezione illustra la classificazione, la qualità e la sicurezza degli alimenti, approfondendo le normative sull'etichettatura e l'applicazione pratica del sistema di autocontrollo HACCP.",
+"k": "S",
+"b": [],
+"id": 0,
+"txt": "Questa lezione illustra la classificazione, la qualità e la sicurezza degli alimenti, approfondendo le normative sull'etichettatura e l'applicazione pratica del sistema di autocontrollo HACCP.",
+"wi": 1,
+"t0": 2.01,
+"cov": 0.64,
+"t0i": 2.01,
+"anc": true
+},
+{
+"t": "Secondo il regolamento CE n. 178/2002, per alimento o prodotto alimentare si intende qualsiasi sostanza o prodotto trasformato, parzialmente trasformato o non trasformato, destinato a essere ingerito dagli esseri umani.",
+"k": "S",
+"b": [
+"regolamento CE n. 178/2002",
+"alimento"
+],
+"id": 1,
+"txt": "Secondo il regolamento CE n. 178/2002, per alimento o prodotto alimentare si intende qualsiasi sostanza o prodotto trasformato, parzialmente trasformato o non trasformato, destinato a essere ingerito dagli esseri umani.",
+"wi": 66,
+"t0": 37.35,
+"cov": 0.62,
+"t0i": 37.35,
+"anc": true
+},
+{
+"t": "Queste sostanze devono contenere almeno un principio nutritivo utile alle funzioni vitali, essere commestibili, possedere caratteristiche organolettiche gradevoli e non contenere sostanze tossiche.",
+"k": "S",
+"b": [
+"principio nutritivo",
+"organolettiche"
+],
+"id": 2,
+"txt": "Queste sostanze devono contenere almeno un principio nutritivo utile alle funzioni vitali, essere commestibili, possedere caratteristiche organolettiche gradevoli e non contenere sostanze tossiche.",
+"wi": 113,
+"t0": 64.23,
+"cov": 0.78,
+"t0i": 64.23,
+"anc": true
+},
+{
+"t": "In base all'aspetto nutrizionale, gli alimenti possono essere suddivisi in:",
+"k": "S",
+"b": [
+"nutrizionale"
+],
+"id": 3,
+"txt": "In base all'aspetto nutrizionale, gli alimenti possono essere suddivisi in:",
+"wi": 158,
+"t0": 87.8,
+"cov": 0.75,
+"t0i": 87.8,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"alimenti primari, utili ad assicurare una nutrizione ottimale e presenti nell'alimentazione quotidiana;",
+"alimenti accessori, il cui consumo non è strettamente necessario per la salute dell'organismo."
+],
+"b": [
+"alimenti primari",
+"alimenti accessori"
+],
+"id": 4,
+"txt": "alimenti primari, utili ad assicurare una nutrizione ottimale e presenti nell'alimentazione quotidiana; alimenti accessori, il cui consumo non è strettamente necessario per la salute dell'organismo.",
+"wi": 187,
+"t0": 101.57,
+"cov": 0.6,
+"t0i": 101.57,
+"anc": true
+},
+{
+"t": "Sotto il profilo merceologico, i prodotti si distinguono in base alla loro origine:",
+"k": "S",
+"b": [
+"merceologico"
+],
+"id": 5,
+"txt": "Sotto il profilo merceologico, i prodotti si distinguono in base alla loro origine:",
+"wi": 284,
+"t0": 150.76,
+"cov": 0.32,
+"t0i": 144.04,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"animale come carne, pesci, latte e uova;",
+"vegetale come ortaggi, legumi, frutta e cereali;",
+"minerale come acqua e sale da cucina."
+],
+"b": [
+"animale",
+"vegetale",
+"minerale"
+],
+"id": 6,
+"txt": "animale come carne, pesci, latte e uova; vegetale come ortaggi, legumi, frutta e cereali; minerale come acqua e sale da cucina.",
+"wi": 297,
+"t0": 155.48,
+"cov": 0.69,
+"t0i": 155.48,
+"anc": true
+},
+{
+"t": "A loro volta, queste categorie si possono differenziare in base alla natura del prodotto:",
+"k": "S",
+"b": [],
+"id": 7,
+"txt": "A loro volta, queste categorie si possono differenziare in base alla natura del prodotto:",
+"wi": 328,
+"t0": 170.12,
+"cov": 0.58,
+"t0i": 170.12,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"alimenti naturali che derivano direttamente dalla natura;",
+"alimenti trasformati che derivano dalla manipolazione e trasformazione"
+],
+"b": [
+"alimenti naturali",
+"alimenti trasformati"
+],
+"id": 8,
+"txt": "alimenti naturali che derivano direttamente dalla natura; alimenti trasformati che derivano dalla manipolazione e trasformazione",
+"wi": 349,
+"t0": 180.98,
+"cov": 1.0,
+"t0i": 180.98,
+"anc": true
+},
+{
+"t": "delle materie prime.",
+"k": "S",
+"b": [],
+"id": 9,
+"txt": "delle materie prime.",
+"wi": 374,
+"t0": 193.46,
+"cov": 1.0,
+"t0i": 193.46,
+"anc": true
+},
+{
+"t": "Con la crescita della produzione industriale, i prodotti vengono suddivisi in base al tipo e al grado di lavorazione o conservazione attraverso le cosiddette gamme alimentari:",
+"k": "S",
+"b": [
+"conservazione",
+"gamme alimentari"
+],
+"id": 10,
+"txt": "Con la crescita della produzione industriale, i prodotti vengono suddivisi in base al tipo e al grado di lavorazione o conservazione attraverso le cosiddette gamme alimentari:",
+"wi": 401,
+"t0": 206.82,
+"cov": 0.64,
+"t0i": 206.82,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"prima gamma per i prodotti freschi o deperibili che non hanno subito trattamenti di conservazione o al massimo condizionamenti minimi come la refrigerazione;"
+],
+"b": [
+"prima gamma"
+],
+"id": 11,
+"txt": "prima gamma per i prodotti freschi o deperibili che non hanno subito trattamenti di conservazione o al massimo condizionamenti minimi come la refrigerazione;",
+"wi": 459,
+"t0": 234.98,
+"cov": 0.62,
+"t0i": 234.98,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"seconda gamma per i prodotti che hanno subito trattamenti termici di conservazione, come sterilizzazione o pastorizzazione, oppure conservati con additivi chimici naturali;"
+],
+"b": [
+"seconda gamma"
+],
+"id": 12,
+"txt": "seconda gamma per i prodotti che hanno subito trattamenti termici di conservazione, come sterilizzazione o pastorizzazione, oppure conservati con additivi chimici naturali;",
+"wi": 509,
+"t0": 257.22,
+"cov": 0.7,
+"t0i": 257.22,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"terza gamma per i prodotti che hanno subito un trattamento termico negativo inferiore allo zero come i surgelati e i congelati;"
+],
+"b": [
+"terza gamma"
+],
+"id": 13,
+"txt": "terza gamma per i prodotti che hanno subito un trattamento termico negativo inferiore allo zero come i surgelati e i congelati;",
+"wi": 572,
+"t0": 292.45,
+"cov": 0.64,
+"t0i": 292.45,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"quarta gamma per i prodotti ortofrutticoli pronti al consumo, già lavati, tagliati e confezionati in atmosfera controllata o modificata;"
+],
+"b": [
+"quarta gamma"
+],
+"id": 14,
+"txt": "quarta gamma per i prodotti ortofrutticoli pronti al consumo, già lavati, tagliati e confezionati in atmosfera controllata o modificata;",
+"wi": 612,
+"t0": 310.45,
+"cov": 0.51,
+"t0i": 310.45,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"quinta gamma per i prodotti precotti o semilavorati che hanno subito un trattamento termico e un successivo raffreddamento, conservati sottovuoto o in atmosfera protetta."
+],
+"b": [
+"quinta gamma"
+],
+"id": 15,
+"txt": "quinta gamma per i prodotti precotti o semilavorati che hanno subito un trattamento termico e un successivo raffreddamento, conservati sottovuoto o in atmosfera protetta.",
+"wi": 651,
+"t0": 327.64,
+"cov": 0.86,
+"t0i": 327.64,
+"anc": true
+},
+{
+"t": "L'utilizzo di prodotti semilavorati e lavorati, chiamati anche prodotti ready to eat,",
+"k": "S",
+"b": [
+"semilavorati",
+"ready to eat"
+],
+"id": 16,
+"txt": "L'utilizzo di prodotti semilavorati e lavorati, chiamati anche prodotti ready to eat,",
+"wi": 725,
+"t0": 363.29,
+"cov": 0.46,
+"t0i": 363.29,
+"anc": true
+},
+{
+"t": "offre numerosi vantaggi operativi per i cuochi e i ristoratori:",
+"k": "S",
+"b": [],
+"id": 17,
+"txt": "offre numerosi vantaggi operativi per i cuochi e i ristoratori:",
+"wi": 746,
+"t0": 372.17,
+"cov": 0.54,
+"t0i": 372.17,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"ottimizzazione dei tempi di produzione;",
+"impiego di manodopera meno specializzata con un conseguente risparmio economico;",
+"standardizzazione della produzione;",
+"velocizzazione del servizio;",
+"aumento delle proposte gastronomiche presenti nel menu."
+],
+"b": [],
+"id": 18,
+"txt": "ottimizzazione dei tempi di produzione; impiego di manodopera meno specializzata con un conseguente risparmio economico; standardizzazione della produzione; velocizzazione del servizio; aumento delle proposte gastronomiche presenti nel menu.",
+"wi": 762,
+"t0": 378.57,
+"cov": 0.48,
+"t0i": 378.57,
+"anc": true
+},
+{
+"t": "Tutti gli alimenti concorrono a una particolare funzione nel nostro organismo e possono essere raggruppati in categorie specifiche quando sono destinati a regimi alimentari particolari o per favorire la salute.",
+"k": "S",
+"b": [],
+"id": 19,
+"txt": "Tutti gli alimenti concorrono a una particolare funzione nel nostro organismo e possono essere raggruppati in categorie specifiche quando sono destinati a regimi alimentari particolari o per favorire la salute.",
+"wi": 874,
+"t0": 430.81,
+"cov": 0.39,
+"t0i": 396.1,
+"anc": true
+},
+{
+"t": "Gli alimenti dietetici si dividono in diverse tipologie:",
+"k": "S",
+"b": [
+"alimenti dietetici"
+],
+"id": 20,
+"txt": "Gli alimenti dietetici si dividono in diverse tipologie:",
+"wi": 908,
+"t0": 448.18,
+"cov": 0.58,
+"t0i": 448.18,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"alimenti integrali che contengono sfarinati di cereali non raffinati e apportano un maggior contenuto di fibra, vitamine e sali minerali utili per la prevenzione di patologie intestinali;"
+],
+"b": [
+"alimenti integrali",
+"fibra"
+],
+"id": 21,
+"txt": "alimenti integrali che contengono sfarinati di cereali non raffinati e apportano un maggior contenuto di fibra, vitamine e sali minerali utili per la prevenzione di patologie intestinali;",
+"wi": 922,
+"t0": 456.01,
+"cov": 0.63,
+"t0i": 456.01,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"alimenti arricchiti o fortificati ai quali vengono aggiunti micronutrienti come sali minerali e vitamine per aumentare il contenuto nutrizionale o ripristinare elementi persi;"
+],
+"b": [
+"alimenti arricchiti",
+"fortificati"
+],
+"id": 22,
+"txt": "alimenti arricchiti o fortificati ai quali vengono aggiunti micronutrienti come sali minerali e vitamine per aumentare il contenuto nutrizionale o ripristinare elementi persi;",
+"wi": 984,
+"t0": 484.2,
+"cov": 0.74,
+"t0i": 484.2,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"alimenti light o leggeri che presentano una riduzione del valore calorico di almeno il 30% rispetto al prodotto convenzionale grazie alla rimozione di grassi o zuccheri;"
+],
+"b": [
+"alimenti",
+"light",
+"leggeri"
+],
+"id": 23,
+"txt": "alimenti light o leggeri che presentano una riduzione del valore calorico di almeno il 30% rispetto al prodotto convenzionale grazie alla rimozione di grassi o zuccheri;",
+"wi": 1025,
+"t0": 502.9,
+"cov": 0.53,
+"t0i": 502.9,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"alimenti funzionali sviluppati per favorire la salute o ridurre il rischio di malattie attraverso l'aggiunta di sostanze biologicamente efficienti come probiotici o antiossidanti;"
+],
+"b": [
+"alimenti funzionali"
+],
+"id": 24,
+"txt": "alimenti funzionali sviluppati per favorire la salute o ridurre il rischio di malattie attraverso l'aggiunta di sostanze biologicamente efficienti come probiotici o antiossidanti;",
+"wi": 1069,
+"t0": 522.29,
+"cov": 0.69,
+"t0i": 522.29,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"novel foods o nuovi prodotti alimentari che includono sostanze non consumate in modo rilevante prima del 1997 come alghe o insetti la cui sicurezza deve essere valutata dall'EFSA."
+],
+"b": [
+"novel foods",
+"nuovi prodotti alimentari",
+"EFSA"
+],
+"id": 25,
+"txt": "novel foods o nuovi prodotti alimentari che includono sostanze non consumate in modo rilevante prima del 1997 come alghe o insetti la cui sicurezza deve essere valutata dall'EFSA.",
+"wi": 1105,
+"t0": 538.9,
+"cov": 0.7,
+"t0i": 538.9,
+"anc": true
+},
+{
+"t": "Il mercato del biologico è in forte espansione sia nei consumi domestici che nella ristorazione collettiva e si basa sul rispetto di norme rigorose che vietano l'uso di pesticidi e fertilizzanti chimici di sintesi.",
+"k": "S",
+"b": [
+"biologico"
+],
+"id": 26,
+"txt": "Il mercato del biologico è in forte espansione sia nei consumi domestici che nella ristorazione collettiva e si basa sul rispetto di norme rigorose che vietano l'uso di pesticidi e fertilizzanti chimici di sintesi.",
+"wi": 1275,
+"t0": 625.51,
+"cov": 0.47,
+"t0i": 623.59,
+"anc": true
+},
+{
+"t": "Le aziende produttrici sono controllate da organismi autorizzati e i prodotti sono identificabili tramite un marchio di tutela europeo.",
+"k": "S",
+"b": [],
+"id": 27,
+"txt": "Le aziende produttrici sono controllate da organismi autorizzati e i prodotti sono identificabili tramite un marchio di tutela europeo.",
+"wi": 1323,
+"t0": 649.46,
+"cov": 0.16,
+"t0i": 650.38,
+"anc": false
+},
+{
+"t": "In questo ambito si distinguono:",
+"k": "S",
+"b": [],
+"id": 28,
+"txt": "In questo ambito si distinguono:",
+"wi": 1377,
+"t0": 677.56,
+"cov": 0.61,
+"t0i": 677.56,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"agricoltura integrata che prevede pratiche di coltivazione che riducono al minimo l'uso di prodotti chimici di sintesi;",
+"agricoltura biodinamica che si rifà a una visione spirituale della produzione"
+],
+"b": [
+"agricoltura integrata",
+"agricoltura",
+"biodinamica"
+],
+"id": 29,
+"txt": "agricoltura integrata che prevede pratiche di coltivazione che riducono al minimo l'uso di prodotti chimici di sintesi; agricoltura biodinamica che si rifà a una visione spirituale della produzione",
+"wi": 1394,
+"t0": 684.53,
+"cov": 0.53,
+"t0i": 684.53,
+"anc": true
+},
+{
+"t": "agricola considerandola un unico organismo vivente.",
+"k": "S",
+"b": [],
+"id": 30,
+"txt": "agricola considerandola un unico organismo vivente.",
+"wi": 1431,
+"t0": 702.68,
+"cov": 0.81,
+"t0i": 702.68,
+"anc": true
+},
+{
+"t": "Gli OGM sono organismi il cui patrimonio genetico è stato modificato artificialmente tramite l'ingegneria genetica per migliorare caratteristiche come la resistenza ai parassiti o la produttività.",
+"k": "S",
+"b": [
+"OGM",
+"ingegneria genetica"
+],
+"id": 31,
+"txt": "Gli OGM sono organismi il cui patrimonio genetico è stato modificato artificialmente tramite l'ingegneria genetica per migliorare caratteristiche come la resistenza ai parassiti o la produttività.",
+"wi": 1463,
+"t0": 716.92,
+"cov": 0.57,
+"t0i": 716.92,
+"anc": true
+},
+{
+"t": "In Europa la coltivazione e la vendita di questi prodotti sono soggette a procedure di autorizzazione molto rigorose e i singoli stati possono decidere di vietarne la coltivazione sul proprio territorio.",
+"k": "S",
+"b": [],
+"id": 32,
+"txt": "In Europa la coltivazione e la vendita di questi prodotti sono soggette a procedure di autorizzazione molto rigorose e i singoli stati possono decidere di vietarne la coltivazione sul proprio territorio.",
+"wi": 1511,
+"t0": 742.07,
+"cov": 0.77,
+"t0i": 742.07,
+"anc": true
+},
+{
+"t": "L'indicazione della loro presenza in etichetta è obbligatoria qualora la percentuale superi lo 0,9% del prodotto.",
+"k": "S",
+"b": [
+"etichetta"
+],
+"id": 33,
+"txt": "L'indicazione della loro presenza in etichetta è obbligatoria qualora la percentuale superi lo 0,9% del prodotto.",
+"wi": 1580,
+"t0": 775.41,
+"cov": 0.3,
+"t0i": 775.17,
+"anc": true
+},
+{
+"t": "La nutrizione degli individui rappresenta uno dei bisogni primari che l'uomo deve soddisfare nella propria vita quotidiana per assicurare il corretto funzionamento dell'organismo.",
+"k": "S",
+"b": [
+"nutrizione",
+"bisogni primari"
+],
+"id": 34,
+"txt": "La nutrizione degli individui rappresenta uno dei bisogni primari che l'uomo deve soddisfare nella propria vita quotidiana per assicurare il corretto funzionamento dell'organismo.",
+"wi": 1640,
+"t0": 804.34,
+"cov": 0.56,
+"t0i": 804.34,
+"anc": true
+},
+{
+"t": "Ogni persona orienta le proprie scelte in base a diverse variabili che possono essere suddivise in variabili personali e variabili collettive.",
+"k": "S",
+"b": [
+"variabili personali",
+"variabili collettive"
+],
+"id": 35,
+"txt": "Ogni persona orienta le proprie scelte in base a diverse variabili che possono essere suddivise in variabili personali e variabili collettive.",
+"wi": 1772,
+"t0": 867.99,
+"cov": 0.42,
+"t0i": 867.99,
+"anc": true
+},
+{
+"t": "Per quanto riguarda le variabili personali, queste includono fattori:",
+"k": "S",
+"b": [
+"variabili personali"
+],
+"id": 36,
+"txt": "Per quanto riguarda le variabili personali, queste includono fattori:",
+"wi": 1785,
+"t0": 873.43,
+"cov": 0.49,
+"t0i": 873.43,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"fisiologici legati alle necessità specifiche dell'organismo in base all'età o all'attività fisica;",
+"sensoriali che riguardano le preferenze individuali nei gusti alimentari;"
+],
+"b": [
+"fisiologici",
+"sensoriali"
+],
+"id": 37,
+"txt": "fisiologici legati alle necessità specifiche dell'organismo in base all'età o all'attività fisica; sensoriali che riguardano le preferenze individuali nei gusti alimentari;",
+"wi": 1804,
+"t0": 882.01,
+"cov": 0.54,
+"t0i": 882.01,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"psicologici dettati da stati emotivi come lo stress che possono influenzare il comportamento a tavola;",
+"economici relativi alla disponibilità di risorse e denaro per l'acquisto dei prodotti."
+],
+"b": [
+"psicologici",
+"economici"
+],
+"id": 38,
+"txt": "psicologici dettati da stati emotivi come lo stress che possono influenzare il comportamento a tavola; economici relativi alla disponibilità di risorse e denaro per l'acquisto dei prodotti.",
+"wi": 1835,
+"t0": 898.5,
+"cov": 0.47,
+"t0i": 898.5,
+"anc": true
+},
+{
+"t": "Le variabili collettive invece comprendono influenze esterne derivanti dal contesto in cui si vive:",
+"k": "S",
+"b": [],
+"id": 39,
+"txt": "Le variabili collettive invece comprendono influenze esterne derivanti dal contesto in cui si vive:",
+"wi": 1891,
+"t0": 924.09,
+"cov": 0.67,
+"t0i": 924.09,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"contesto geografico e ambientale che favorisce il consumo di prodotti tipici del territorio di appartenenza;",
+"contesto culturale legato alle tradizioni alimentari che identificano ogni popolo o comunità;"
+],
+"b": [
+"contesto geografico e ambientale",
+"contesto culturale"
+],
+"id": 40,
+"txt": "contesto geografico e ambientale che favorisce il consumo di prodotti tipici del territorio di appartenenza; contesto culturale legato alle tradizioni alimentari che identificano ogni popolo o comunità;",
+"wi": 1912,
+"t0": 932.89,
+"cov": 0.88,
+"t0i": 932.89,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"contesto religioso che può imporre regimi alimentari specifici o divieti legati alla fede;",
+"contesto sociale influenzato dal gruppo di appartenenza e dalle abitudini della famiglia o degli amici;"
+],
+"b": [
+"contesto religioso",
+"contesto sociale"
+],
+"id": 41,
+"txt": "contesto religioso che può imporre regimi alimentari specifici o divieti legati alla fede; contesto sociale influenzato dal gruppo di appartenenza e dalle abitudini della famiglia o degli amici;",
+"wi": 1975,
+"t0": 962.82,
+"cov": 0.62,
+"t0i": 962.82,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"contesto climatico che determina il bisogno di cibi più sostanziosi nelle stagioni fredde o più leggeri in quelle calde."
+],
+"b": [
+"contesto climatico"
+],
+"id": 42,
+"txt": "contesto climatico che determina il bisogno di cibi più sostanziosi nelle stagioni fredde o più leggeri in quelle calde.",
+"wi": 2028,
+"t0": 988.31,
+"cov": 0.6,
+"t0i": 988.31,
+"anc": true
+},
+{
+"t": "Un alimento deve rispondere innanzitutto a caratteristiche di salubrità, garantendo l'assenza di contaminanti che possano arrecare danni alla salute.",
+"k": "S",
+"b": [
+"salubrità"
+],
+"id": 43,
+"txt": "Un alimento deve rispondere innanzitutto a caratteristiche di salubrità, garantendo l'assenza di contaminanti che possano arrecare danni alla salute.",
+"wi": 2123,
+"t0": 1028.37,
+"cov": 0.47,
+"t0i": 1028.37,
+"anc": true
+},
+{
+"t": "Oltre a questo requisito fondamentale, la qualità di un prodotto alimentare si declina in numerose dimensioni:",
+"k": "S",
+"b": [
+"qualità"
+],
+"id": 44,
+"txt": "Oltre a questo requisito fondamentale, la qualità di un prodotto alimentare si declina in numerose dimensioni:",
+"wi": 2154,
+"t0": 1044.97,
+"cov": 0.67,
+"t0i": 1044.97,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"qualità chimica che valuta l'assenza di inquinanti come pesticidi o metalli pesanti e il corretto impiego di additivi alimentari aggiunti per la conservazione;"
+],
+"b": [
+"qualità chimica",
+"additivi alimentari"
+],
+"id": 45,
+"txt": "qualità chimica che valuta l'assenza di inquinanti come pesticidi o metalli pesanti e il corretto impiego di additivi alimentari aggiunti per la conservazione;",
+"wi": 2207,
+"t0": 1067.62,
+"cov": 0.65,
+"t0i": 1067.62,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"qualità nutrizionale misurata attraverso l'apporto quantitativo di energia e l'apporto qualitativo dato dalla combinazione bilanciata dei nutrienti contenuti;"
+],
+"b": [
+"qualità nutrizionale",
+"apporto quantitativo",
+"apporto qualitativo"
+],
+"id": 46,
+"txt": "qualità nutrizionale misurata attraverso l'apporto quantitativo di energia e l'apporto qualitativo dato dalla combinazione bilanciata dei nutrienti contenuti;",
+"wi": 2246,
+"t0": 1085.85,
+"cov": 0.93,
+"t0i": 1085.85,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"qualità di filiera che riguarda la valorizzazione etico-ambientale nel rispetto degli animali, la valorizzazione ecosostenibile per la tutela dell'ambiente e la valorizzazione socioeconomica per l'equità del lavoro;"
+],
+"b": [
+"qualità di filiera",
+"etico-ambientale",
+"ecosostenibile",
+"socioeconomica"
+],
+"id": 47,
+"txt": "qualità di filiera che riguarda la valorizzazione etico-ambientale nel rispetto degli animali, la valorizzazione ecosostenibile per la tutela dell'ambiente e la valorizzazione socioeconomica per l'equità del lavoro;",
+"wi": 2275,
+"t0": 1101.27,
+"cov": 0.69,
+"t0i": 1101.27,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"qualità microbiologica assicurata da specifiche indagini microbiologiche volte a verificare l'assenza di patogeni e a determinare il corretto periodo di conservazione;"
+],
+"b": [
+"qualità microbiologica",
+"indagini microbiologiche"
+],
+"id": 48,
+"txt": "qualità microbiologica assicurata da specifiche indagini microbiologiche volte a verificare l'assenza di patogeni e a determinare il corretto periodo di conservazione;",
+"wi": 2329,
+"t0": 1130.76,
+"cov": 0.49,
+"t0i": 1130.76,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"qualità organolettica relativa alle caratteristiche di gusto, aroma, colore, aspetto e consistenza percepite attraverso i sensi;"
+],
+"b": [
+"qualità organolettica",
+"gusto"
+],
+"id": 49,
+"txt": "qualità organolettica relativa alle caratteristiche di gusto, aroma, colore, aspetto e consistenza percepite attraverso i sensi;",
+"wi": 2384,
+"t0": 1157.43,
+"cov": 0.59,
+"t0i": 1151.67,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"qualità di origine legata ai marchi di tutela come DOP, IGP e STG che riconoscono l'originalità e il legame con il territorio;"
+],
+"b": [
+"qualità di origine",
+"marchi di tutela",
+"DOP",
+"IGP",
+"STG"
+],
+"id": 50,
+"txt": "qualità di origine legata ai marchi di tutela come DOP, IGP e STG che riconoscono l'originalità e il legame con il territorio;",
+"wi": 2408,
+"t0": 1170.61,
+"cov": 0.5,
+"t0i": 1170.61,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"qualità certificata basata sul rispetto di standard internazionali come la famiglia di norme ISO 9000 per la gestione dei processi aziendali;",
+"qualità legale che risponde all'insieme di norme che disciplinano il settore"
+],
+"b": [
+"qualità certificata",
+"ISO 9000",
+"qualità legale"
+],
+"id": 51,
+"txt": "qualità certificata basata sul rispetto di standard internazionali come la famiglia di norme ISO 9000 per la gestione dei processi aziendali; qualità legale che risponde all'insieme di norme che disciplinano il settore",
+"wi": 2443,
+"t0": 1184.39,
+"cov": 0.65,
+"t0i": 1184.39,
+"anc": true
+},
+{
+"t": "alimentare e l'applicazione del sistema di autocontrollo igienico.",
+"k": "S",
+"b": [
+"autocontrollo"
+],
+"id": 52,
+"txt": "alimentare e l'applicazione del sistema di autocontrollo igienico.",
+"wi": 2528,
+"t0": 1222.49,
+"cov": 0.62,
+"t0i": 1222.49,
+"anc": true
+},
+{
+"t": "La qualità legale risponde all'insieme di norme che regolano il settore alimentare e definiscono i requisiti minimi di legge affinché un prodotto possa essere considerato di qualità.",
+"k": "S",
+"b": [
+"qualità legale",
+"norme"
+],
+"id": 53,
+"txt": "La qualità legale risponde all'insieme di norme che regolano il settore alimentare e definiscono i requisiti minimi di legge affinché un prodotto possa essere considerato di qualità.",
+"wi": 2548,
+"t0": 1231.89,
+"cov": 0.49,
+"t0i": 1231.89,
+"anc": true
+},
+{
+"t": "Oltre alla legislazione italiana, i prodotti devono rispettare la legislazione europea che emana direttive e regolamenti recepiti dai singoli stati membri.",
+"k": "S",
+"b": [],
+"id": 54,
+"txt": "Oltre alla legislazione italiana, i prodotti devono rispettare la legislazione europea che emana direttive e regolamenti recepiti dai singoli stati membri.",
+"wi": 2600,
+"t0": 1256.55,
+"cov": 0.72,
+"t0i": 1256.55,
+"anc": true
+},
+{
+"t": "Questa dimensione della qualità implica la capacità di gestire le regole imposte dal pacchetto igiene, che disciplina l'intero settore per garantire elevati standard di sicurezza alimentare.",
+"k": "S",
+"b": [
+"pacchetto igiene"
+],
+"id": 55,
+"txt": "Questa dimensione della qualità implica la capacità di gestire le regole imposte dal pacchetto igiene, che disciplina l'intero settore per garantire elevati standard di sicurezza alimentare.",
+"wi": 2644,
+"t0": 1276.84,
+"cov": 0.65,
+"t0i": 1276.84,
+"anc": true
+},
+{
+"t": "Per assicurare la salubrità dei prodotti, è necessario formulare un piano di autocontrollo igienico seguendo i sette principi di applicazione del sistema HACCP.",
+"k": "S",
+"b": [
+"autocontrollo",
+"HACCP"
+],
+"id": 56,
+"txt": "Per assicurare la salubrità dei prodotti, è necessario formulare un piano di autocontrollo igienico seguendo i sette principi di applicazione del sistema HACCP.",
+"wi": 2684,
+"t0": 1301.14,
+"cov": 0.51,
+"t0i": 1301.14,
+"anc": true
+},
+{
+"t": "Il fenomeno delle agromafie riguarda invece le organizzazioni criminali che si infiltrano nel mercato agricolo e alimentare gestendo in modo illecito la produzione e il commercio del cibo.",
+"k": "S",
+"b": [
+"agromafie"
+],
+"id": 57,
+"txt": "Il fenomeno delle agromafie riguarda invece le organizzazioni criminali che si infiltrano nel mercato agricolo e alimentare gestendo in modo illecito la produzione e il commercio del cibo.",
+"wi": 2731,
+"t0": 1324.95,
+"cov": 0.73,
+"t0i": 1324.95,
+"anc": true
+},
+{
+"t": "Queste organizzazioni sono attirate dal settore agroalimentare perché soddisfa bisogni primari, consente il controllo capillare del territorio e offre la possibilità di riciclare proventi illeciti.",
+"k": "S",
+"b": [],
+"id": 58,
+"txt": "Queste organizzazioni sono attirate dal settore agroalimentare perché soddisfa bisogni primari, consente il controllo capillare del territorio e offre la possibilità di riciclare proventi illeciti.",
+"wi": 2760,
+"t0": 1337.41,
+"cov": 0.25,
+"t0i": 1326.41,
+"anc": false
+},
+{
+"t": "Le attività criminali esercitate in questo ambito sono numerose:",
+"k": "S",
+"b": [],
+"id": 59,
+"txt": "Le attività criminali esercitate in questo ambito sono numerose:",
+"wi": 2824,
+"t0": 1367.05,
+"cov": 0.32,
+"t0i": 1327.89,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"accaparramento di terreni agricoli tramite la coercizione e le minacce;",
+"imposizione ai produttori di prezzi di acquisto delle materie prime e dei prodotti;",
+"estorsione tramite l'imposizione di servizi non necessari con ricarichi elevati;"
+],
+"b": [],
+"id": 60,
+"txt": "accaparramento di terreni agricoli tramite la coercizione e le minacce; imposizione ai produttori di prezzi di acquisto delle materie prime e dei prodotti; estorsione tramite l'imposizione di servizi non necessari con ricarichi elevati;",
+"wi": 2836,
+"t0": 1376.74,
+"cov": 0.77,
+"t0i": 1376.74,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"controllo della manovalanza tramite la pratica illegale del caporalato;",
+"acquisizione di false certificazioni e finti marchi di qualità;",
+"assoggettamento di tutti i passaggi della filiera, dal trasporto alla vendita;"
+],
+"b": [
+"caporalato"
+],
+"id": 61,
+"txt": "controllo della manovalanza tramite la pratica illegale del caporalato; acquisizione di false certificazioni e finti marchi di qualità; assoggettamento di tutti i passaggi della filiera, dal trasporto alla vendita;",
+"wi": 2879,
+"t0": 1402.21,
+"cov": 0.75,
+"t0i": 1402.21,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"realizzazione di truffe per ottenere finanziamenti pubblici;",
+"sfruttamento dei terreni per attività illegali come lo sversamento di rifiuti speciali;",
+"abuso di pesticidi nelle coltivazioni;"
+],
+"b": [
+"truffe",
+"pesticidi"
+],
+"id": 62,
+"txt": "realizzazione di truffe per ottenere finanziamenti pubblici; sfruttamento dei terreni per attività illegali come lo sversamento di rifiuti speciali; abuso di pesticidi nelle coltivazioni;",
+"wi": 2920,
+"t0": 1421.61,
+"cov": 0.66,
+"t0i": 1421.61,
+"anc": true
+},
+{
+"t": "L'azione delle agromafie causa un grave inquinamento economico che si manifesta con prezzi bassi per gli agricoltori e costi elevati per i consumatori finali.",
+"k": "S",
+"b": [
+"inquinamento economico"
+],
+"id": 63,
+"txt": "L'azione delle agromafie causa un grave inquinamento economico che si manifesta con prezzi bassi per gli agricoltori e costi elevati per i consumatori finali.",
+"wi": 3037,
+"t0": 1476.25,
+"cov": 0.3,
+"t0i": 1462.87,
+"anc": false
+},
+{
+"t": "Nel 2022 è stato introdotto il reato di agropirateria con l'obiettivo di tutelare il patrimonio enogastronomico italiano e il marchio Made in Italy dalle frodi e dai comportamenti illeciti.",
+"k": "S",
+"b": [
+"agropirateria",
+"Made in Italy"
+],
+"id": 64,
+"txt": "Nel 2022 è stato introdotto il reato di agropirateria con l'obiettivo di tutelare il patrimonio enogastronomico italiano e il marchio Made in Italy dalle frodi e dai comportamenti illeciti.",
+"wi": 3085,
+"t0": 1504.66,
+"cov": 0.5,
+"t0i": 1504.66,
+"anc": true
+},
+{
+"t": "Lo Stato italiano contrasta questi fenomeni attraverso l'azione della guardia di finanza, dei carabinieri e dell'ICQRF, che si occupa della tutela della qualità e della repressione delle frodi.",
+"k": "S",
+"b": [
+"ICQRF"
+],
+"id": 65,
+"txt": "Lo Stato italiano contrasta questi fenomeni attraverso l'azione della guardia di finanza, dei carabinieri e dell'ICQRF, che si occupa della tutela della qualità e della repressione delle frodi.",
+"wi": 3146,
+"t0": 1537.8,
+"cov": 0.74,
+"t0i": 1537.8,
+"anc": true
+},
+{
+"t": "Una strategia fondamentale nella lotta alle mafie è il riutilizzo a fini sociali dei beni confiscati, affidandoli a cooperative e associazioni di volontariato.",
+"k": "S",
+"b": [],
+"id": 66,
+"txt": "Una strategia fondamentale nella lotta alle mafie è il riutilizzo a fini sociali dei beni confiscati, affidandoli a cooperative e associazioni di volontariato.",
+"wi": 3219,
+"t0": 1571.94,
+"cov": 0.56,
+"t0i": 1571.94,
+"anc": true
+},
+{
+"t": "Un esempio significativo è il progetto Libera Terra, che recupera terreni sottratti alla criminalità organizzata per convertirli a coltivazioni biologiche.",
+"k": "S",
+"b": [
+"Libera Terra"
+],
+"id": 67,
+"txt": "Un esempio significativo è il progetto Libera Terra, che recupera terreni sottratti alla criminalità organizzata per convertirli a coltivazioni biologiche.",
+"wi": 3289,
+"t0": 1600.58,
+"cov": 0.63,
+"t0i": 1600.58,
+"anc": true
+},
+{
+"t": "Queste realtà",
+"k": "S",
+"b": [],
+"id": 68,
+"txt": "Queste realtà",
+"wi": 3297,
+"t0": 1603.54,
+"cov": 0.47,
+"t0i": 1603.54,
+"anc": true
+},
+{
+"t": "valorizzano i prodotti tipici del territorio garantendo trasparenza, legalità e il rispetto dei diritti dei lavoratori lungo tutta la filiera produttiva.",
+"k": "S",
+"b": [],
+"id": 69,
+"txt": "valorizzano i prodotti tipici del territorio garantendo trasparenza, legalità e il rispetto dei diritti dei lavoratori lungo tutta la filiera produttiva.",
+"wi": 3317,
+"t0": 1617.86,
+"cov": 0.11,
+"t0i": 1613.19,
+"anc": false
+},
+{
+"t": "Il primo approccio per conoscere le caratteristiche di un alimento è l'etichetta, che rappresenta la carta d'identità del prodotto e permette di acquisire le informazioni necessarie per compiere una scelta d'acquisto consapevole.",
+"k": "S",
+"b": [
+"etichetta",
+"carta d'identità"
+],
+"id": 70,
+"txt": "Il primo approccio per conoscere le caratteristiche di un alimento è l'etichetta, che rappresenta la carta d'identità del prodotto e permette di acquisire le informazioni necessarie per compiere una scelta d'acquisto consapevole.",
+"wi": 3329,
+"t0": 1622.97,
+"cov": 0.37,
+"t0i": 1622.97,
+"anc": true
+},
+{
+"t": "Secondo il regolamento UE n. 1169/2011, i prodotti alimentari devono riportare obbligatoriamente le seguenti diciture:",
+"k": "S",
+"b": [
+"regolamento UE n. 1169/2011"
+],
+"id": 71,
+"txt": "Secondo il regolamento UE n. 1169/2011, i prodotti alimentari devono riportare obbligatoriamente le seguenti diciture:",
+"wi": 3368,
+"t0": 1641.96,
+"cov": 0.75,
+"t0i": 1641.96,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"denominazione del prodotto;",
+"elenco degli ingredienti in ordine decrescente di peso;",
+"sostanze che provocano allergie e intolleranze come arachidi, latte, senape, pesce o cereali contenenti glutine;",
+"quantità netta dell'alimento;"
+],
+"b": [
+"ingredienti",
+"allergie",
+"intolleranze"
+],
+"id": 72,
+"txt": "denominazione del prodotto; elenco degli ingredienti in ordine decrescente di peso; sostanze che provocano allergie e intolleranze come arachidi, latte, senape, pesce o cereali contenenti glutine; quantità netta dell'alimento;",
+"wi": 3389,
+"t0": 1654.33,
+"cov": 0.6,
+"t0i": 1654.33,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"quantità di taluni ingredienti o categorie di ingredienti;",
+"nome o ragione sociale e indirizzo del produttore o dell'importatore;",
+"termine minimo di conservazione o data di scadenza;",
+"condizioni particolari di conservazione e modalità d'impiego;"
+],
+"b": [
+"conservazione"
+],
+"id": 73,
+"txt": "quantità di taluni ingredienti o categorie di ingredienti; nome o ragione sociale e indirizzo del produttore o dell'importatore; termine minimo di conservazione o data di scadenza; condizioni particolari di conservazione e modalità d'impiego;",
+"wi": 3417,
+"t0": 1669.3,
+"cov": 0.7,
+"t0i": 1669.3,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"paese d'origine o luogo di provenienza per taluni tipi di carne e latte;",
+"istruzioni per l'uso nei casi in cui l'omissione renderebbe difficile un uso adeguato;",
+"titolo alcolometrico volumico effettivo per le bevande con più dell'1,2% di alcol;"
+],
+"b": [],
+"id": 74,
+"txt": "paese d'origine o luogo di provenienza per taluni tipi di carne e latte; istruzioni per l'uso nei casi in cui l'omissione renderebbe difficile un uso adeguato; titolo alcolometrico volumico effettivo per le bevande con più dell'1,2% di alcol;",
+"wi": 3460,
+"t0": 1692.25,
+"cov": 0.44,
+"t0i": 1692.25,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"dichiarazione nutrizionale."
+],
+"b": [],
+"id": 75,
+"txt": "dichiarazione nutrizionale.",
+"wi": 3513,
+"t0": 1720.15,
+"cov": 1.0,
+"t0i": 1720.15,
+"anc": true
+},
+{
+"t": "Oltre a queste informazioni, i produttori possono inserire indicazioni facoltative come lo stabilimento di confezionamento.",
+"k": "S",
+"b": [],
+"id": 76,
+"txt": "Oltre a queste informazioni, i produttori possono inserire indicazioni facoltative come lo stabilimento di confezionamento.",
+"wi": 3579,
+"t0": 1751.06,
+"cov": 0.56,
+"t0i": 1737.51,
+"anc": true
+},
+{
+"t": "Gli additivi alimentari sono sostanze aggiunte intenzionalmente ai prodotti per svolgere precise funzioni tecnologiche, tra cui la colorazione, la dolcificazione e la conservazione.",
+"k": "S",
+"b": [
+"additivi alimentari",
+"funzioni tecnologiche"
+],
+"id": 77,
+"txt": "Gli additivi alimentari sono sostanze aggiunte intenzionalmente ai prodotti per svolgere precise funzioni tecnologiche, tra cui la colorazione, la dolcificazione e la conservazione.",
+"wi": 3612,
+"t0": 1766.66,
+"cov": 0.68,
+"t0i": 1766.66,
+"anc": true
+},
+{
+"t": "In etichetta essi devono essere indicati sia per la loro funzione sia con il nome o il numero a tre cifre preceduto dalla lettera E.",
+"k": "S",
+"b": [
+"E"
+],
+"id": 78,
+"txt": "In etichetta essi devono essere indicati sia per la loro funzione sia con il nome o il numero a tre cifre preceduto dalla lettera E.",
+"wi": 3666,
+"t0": 1794.55,
+"cov": 0.74,
+"t0i": 1794.55,
+"anc": true
+},
+{
+"t": "Molti additivi sono costituenti naturali degli alimenti, come la lecitina o l'acido citrico, mentre altri sono additivi di sintesi autorizzati dalle autorità competenti dopo rigorose analisi sulla loro sicurezza.",
+"k": "S",
+"b": [
+"costituenti naturali",
+"additivi di sintesi"
+],
+"id": 79,
+"txt": "Molti additivi sono costituenti naturali degli alimenti, come la lecitina o l'acido citrico, mentre altri sono additivi di sintesi autorizzati dalle autorità competenti dopo rigorose analisi sulla loro sicurezza.",
+"wi": 3813,
+"t0": 1853.88,
+"cov": 0.62,
+"t0i": 1853.88,
+"anc": true
+},
+{
+"t": "La salubrità del loro impiego è monitorata da organismi internazionali che definiscono la DGA, ovvero la dose giornaliera ammissibile, per evitare che un'assunzione continuata possa causare patologie o effetti indesiderati.",
+"k": "S",
+"b": [
+"DGA",
+"dose giornaliera ammissibile"
+],
+"id": 80,
+"txt": "La salubrità del loro impiego è monitorata da organismi internazionali che definiscono la DGA, ovvero la dose giornaliera ammissibile, per evitare che un'assunzione continuata possa causare patologie o effetti indesiderati.",
+"wi": 3888,
+"t0": 1889.24,
+"cov": 0.62,
+"t0i": 1889.24,
+"anc": true
+},
+{
+"t": "Tra gli additivi più comuni si trovano i solfiti, impiegati nella conservazione di carni e pesci, e i nitriti o nitrati, utilizzati per preservare l'integrità dei salumi e di alcuni prodotti ittici come il tonno.",
+"k": "S",
+"b": [
+"solfiti",
+"nitriti",
+"nitrati"
+],
+"id": 81,
+"txt": "Tra gli additivi più comuni si trovano i solfiti, impiegati nella conservazione di carni e pesci, e i nitriti o nitrati, utilizzati per preservare l'integrità dei salumi e di alcuni prodotti ittici come il tonno.",
+"wi": 3940,
+"t0": 1915.38,
+"cov": 0.75,
+"t0i": 1915.38,
+"anc": true
+},
+{
+"t": "L'impiego corretto di queste sostanze e l'assenza di contaminanti come pesticidi o metalli pesanti definiscono la qualità",
+"k": "S",
+"b": [
+"qualità"
+],
+"id": 82,
+"txt": "L'impiego corretto di queste sostanze e l'assenza di contaminanti come pesticidi o metalli pesanti definiscono la qualità",
+"wi": 3989,
+"t0": 1937.38,
+"cov": 0.62,
+"t0i": 1937.38,
+"anc": true
+},
+{
+"t": "chimica di un prodotto alimentare.",
+"k": "S",
+"b": [
+"chimica"
+],
+"id": 83,
+"txt": "chimica di un prodotto alimentare.",
+"wi": 4024,
+"t0": 1952.93,
+"cov": 1.0,
+"t0i": 1952.93,
+"anc": true
+},
+{
+"t": "Le allergie alimentari sono reazioni del sistema immunitario che insorgono rapidamente dopo l'ingestione di un alimento o di un suo componente.",
+"k": "S",
+"b": [
+"allergie alimentari",
+"sistema immunitario"
+],
+"id": 84,
+"txt": "Le allergie alimentari sono reazioni del sistema immunitario che insorgono rapidamente dopo l'ingestione di un alimento o di un suo componente.",
+"wi": 4049,
+"t0": 1966.61,
+"cov": 0.71,
+"t0i": 1966.61,
+"anc": true
+},
+{
+"t": "Queste possono essere scatenate anche da quantità infinitesimali di sostanza e portano a sintomi che variano da semplici orticarie fino allo shock anafilattico.",
+"k": "S",
+"b": [
+"shock anafilattico"
+],
+"id": 85,
+"txt": "Queste possono essere scatenate anche da quantità infinitesimali di sostanza e portano a sintomi che variano da semplici orticarie fino allo shock anafilattico.",
+"wi": 4085,
+"t0": 1983.67,
+"cov": 0.48,
+"t0i": 1983.67,
+"anc": true
+},
+{
+"t": "Le intolleranze alimentari derivano invece da una difficoltà dell'organismo nel digerire o metabolizzare una sostanza, con sintomi che compaiono anche a distanza di tempo e sono dose-correlati.",
+"k": "S",
+"b": [
+"intolleranze alimentari",
+"dose-correlati"
+],
+"id": 86,
+"txt": "Le intolleranze alimentari derivano invece da una difficoltà dell'organismo nel digerire o metabolizzare una sostanza, con sintomi che compaiono anche a distanza di tempo e sono dose-correlati.",
+"wi": 4136,
+"t0": 2013.25,
+"cov": 0.82,
+"t0i": 2013.25,
+"anc": true
+},
+{
+"t": "La tutela delle persone allergiche è garantita a livello europeo dal regolamento UE n. 1169/2011, che impone l'obbligo di informare il consumatore sulla presenza di allergeni sia nei prodotti confezionati che nei cibi pronti serviti nei ristoranti o nelle mense.",
+"k": "S",
+"b": [
+"tutela delle persone allergiche",
+"regolamento UE n. 1169/2011",
+"cibi pronti"
+],
+"id": 87,
+"txt": "La tutela delle persone allergiche è garantita a livello europeo dal regolamento UE n. 1169/2011, che impone l'obbligo di informare il consumatore sulla presenza di allergeni sia nei prodotti confezionati che nei cibi pronti serviti nei ristoranti o nelle mense.",
+"wi": 4308,
+"t0": 2090.05,
+"cov": 0.58,
+"t0i": 2090.05,
+"anc": true
+},
+{
+"t": "Esistono quattordici categorie principali di sostanze che devono essere segnalate obbligatoriamente:",
+"k": "S",
+"b": [],
+"id": 88,
+"txt": "Esistono quattordici categorie principali di sostanze che devono essere segnalate obbligatoriamente:",
+"wi": 4356,
+"t0": 2115.57,
+"cov": 0.11,
+"t0i": 2105.2,
+"anc": false
+},
+{
+"k": "L",
+"items": [
+"cereali contenenti glutine come grano, segale e orzo;",
+"crostacei e prodotti a base di crostacei;",
+"uova e prodotti a base di uova;",
+"pesce e prodotti a base di pesce;",
+"arachidi e prodotti a base di arachidi;",
+"soia e prodotti a base di soia;"
+],
+"b": [],
+"id": 89,
+"txt": "cereali contenenti glutine come grano, segale e orzo; crostacei e prodotti a base di crostacei; uova e prodotti a base di uova; pesce e prodotti a base di pesce; arachidi e prodotti a base di arachidi; soia e prodotti a base di soia;",
+"wi": 4368,
+"t0": 2120.65,
+"cov": 0.54,
+"t0i": 2120.65,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"latte e prodotti a base di latte;",
+"frutta a guscio come mandorle, nocciole e noci;",
+"sedano e prodotti a base di sedano;",
+"senape e prodotti a base di senape;",
+"semi di sesamo e prodotti a base di semi di sesamo;"
+],
+"b": [],
+"id": 90,
+"txt": "latte e prodotti a base di latte; frutta a guscio come mandorle, nocciole e noci; sedano e prodotti a base di sedano; senape e prodotti a base di senape; semi di sesamo e prodotti a base di semi di sesamo;",
+"wi": 4386,
+"t0": 2130.87,
+"cov": 0.61,
+"t0i": 2130.87,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"anidride solforosa e solfiti in concentrazioni superiori a 10 mg/kg;",
+"lupini e prodotti a base di lupini;",
+"molluschi e prodotti a base di molluschi."
+],
+"b": [],
+"id": 91,
+"txt": "anidride solforosa e solfiti in concentrazioni superiori a 10 mg/kg; lupini e prodotti a base di lupini; molluschi e prodotti a base di molluschi.",
+"wi": 4405,
+"t0": 2140.47,
+"cov": 0.73,
+"t0i": 2140.47,
+"anc": true
+},
+{
+"t": "Tra le allergie ad alimenti di origine animale, quella al latte vaccino è molto comune e impedisce il consumo di ogni derivato o alimento che ne contenga anche in minima parte.",
+"k": "S",
+"b": [
+"allergie ad alimenti di origine animale",
+"latte vaccino"
+],
+"id": 92,
+"txt": "Tra le allergie ad alimenti di origine animale, quella al latte vaccino è molto comune e impedisce il consumo di ogni derivato o alimento che ne contenga anche in minima parte.",
+"wi": 4488,
+"t0": 2181.37,
+"cov": 0.67,
+"t0i": 2181.37,
+"anc": true
+},
+{
+"t": "Un disturbo differente è l'intolleranza al lattosio, dovuta alla carenza dell'enzima lattasi, che provoca gonfiori e crampi addominali pur permettendo spesso l'assunzione di yogurt e formaggi molto stagionati.",
+"k": "S",
+"b": [
+"intolleranza al lattosio",
+"lattasi"
+],
+"id": 93,
+"txt": "Un disturbo differente è l'intolleranza al lattosio, dovuta alla carenza dell'enzima lattasi, che provoca gonfiori e crampi addominali pur permettendo spesso l'assunzione di yogurt e formaggi molto stagionati.",
+"wi": 4577,
+"t0": 2221.96,
+"cov": 0.47,
+"t0i": 2221.96,
+"anc": true
+},
+{
+"t": "L'allergia alle uova è causata principalmente dalle proteine contenute nell'albume, mentre nei prodotti ittici i maggiori rischi derivano dal consumo di merluzzo, salmone e crostacei come il gambero.",
+"k": "S",
+"b": [
+"allergia alle uova",
+"prodotti ittici"
+],
+"id": 94,
+"txt": "L'allergia alle uova è causata principalmente dalle proteine contenute nell'albume, mentre nei prodotti ittici i maggiori rischi derivano dal consumo di merluzzo, salmone e crostacei come il gambero.",
+"wi": 4656,
+"t0": 2258.12,
+"cov": 0.59,
+"t0i": 2258.12,
+"anc": true
+},
+{
+"t": "Riguardo alle allergie ad alimenti di origine vegetale, le arachidi possono causare reazioni violentissime e improvvise, obbligando il soggetto allergico all'esclusione totale di ogni traccia dalla propria dieta.",
+"k": "S",
+"b": [
+"allergie ad alimenti di origine vegetale",
+"arachidi"
+],
+"id": 95,
+"txt": "Riguardo alle allergie ad alimenti di origine vegetale, le arachidi possono causare reazioni violentissime e improvvise, obbligando il soggetto allergico all'esclusione totale di ogni traccia dalla propria dieta.",
+"wi": 4690,
+"t0": 2275.69,
+"cov": 0.55,
+"t0i": 2275.69,
+"anc": true
+},
+{
+"t": "La soia è un allergene molto diffuso e spesso presente come ingrediente nascosto in molti prodotti industriali, mentre la frutta a guscio è responsabile di allergie croniche che possono manifestarsi con sintomi gravi.",
+"k": "S",
+"b": [
+"soia",
+"frutta a guscio"
+],
+"id": 96,
+"txt": "La soia è un allergene molto diffuso e spesso presente come ingrediente nascosto in molti prodotti industriali, mentre la frutta a guscio è responsabile di allergie croniche che possono manifestarsi con sintomi gravi.",
+"wi": 4694,
+"t0": 2277.21,
+"cov": 0.29,
+"t0i": 2282.9,
+"anc": false
+},
+{
+"t": "Infine, vegetali come il sedano, la senape e il sesamo devono essere attentamente monitorati poiché sono ingredienti estremamente comuni nelle preparazioni artigianali e nei prodotti da forno.",
+"k": "S",
+"b": [
+"sedano",
+"senape",
+"sesamo"
+],
+"id": 97,
+"txt": "Infine, vegetali come il sedano, la senape e il sesamo devono essere attentamente monitorati poiché sono ingredienti estremamente comuni nelle preparazioni artigianali e nei prodotti da forno.",
+"wi": 4697,
+"t0": 2278.17,
+"cov": 0.06,
+"t0i": 2296.5,
+"anc": false
+},
+{
+"t": "La celiachia è un'intolleranza alimentare permanente scatenata dal glutine, un complesso proteico presente in diversi cereali:",
+"k": "S",
+"b": [
+"celiachia",
+"glutine"
+],
+"id": 98,
+"txt": "La celiachia è un'intolleranza alimentare permanente scatenata dal glutine, un complesso proteico presente in diversi cereali:",
+"wi": 4752,
+"t0": 2302.95,
+"cov": 0.51,
+"t0i": 2302.95,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"grano o frumento;",
+"segale;",
+"orzo;",
+"farro;",
+"spelta;",
+"avena;",
+"kamut."
+],
+"b": [],
+"id": 99,
+"txt": "grano o frumento; segale; orzo; farro; spelta; avena; kamut.",
+"wi": 4787,
+"t0": 2324.79,
+"cov": 0.87,
+"t0i": 2324.79,
+"anc": true
+},
+{
+"t": "Questa sostanza provoca una risposta infiammatoria del sistema immunitario che danneggia la mucosa dell'intestino tenue, compromettendo l'assorbimento dei nutrienti.",
+"k": "S",
+"b": [
+"sistema immunitario"
+],
+"id": 100,
+"txt": "Questa sostanza provoca una risposta infiammatoria del sistema immunitario che danneggia la mucosa dell'intestino tenue, compromettendo l'assorbimento dei nutrienti.",
+"wi": 4797,
+"t0": 2329.51,
+"cov": 0.04,
+"t0i": 2329.42,
+"anc": false
+},
+{
+"t": "La patologia colpisce circa l'1% della popolazione e viene diagnosticata attraverso esami del sangue e una successiva biopsia intestinale.",
+"k": "S",
+"b": [],
+"id": 101,
+"txt": "La patologia colpisce circa l'1% della popolazione e viene diagnosticata attraverso esami del sangue e una successiva biopsia intestinale.",
+"wi": 4826,
+"t0": 2343.45,
+"cov": 0.0,
+"t0i": 2337.92,
+"anc": false
+},
+{
+"t": "L'unica terapia efficace è una dieta rigorosamente priva di glutine per tutta la vita, che permette di utilizzare alimenti naturalmente sicuri:",
+"k": "S",
+"b": [
+"priva di glutine"
+],
+"id": 102,
+"txt": "L'unica terapia efficace è una dieta rigorosamente priva di glutine per tutta la vita, che permette di utilizzare alimenti naturalmente sicuri:",
+"wi": 4829,
+"t0": 2344.09,
+"cov": 0.27,
+"t0i": 2345.81,
+"anc": false
+},
+{
+"k": "L",
+"items": [
+"carne e pesce;",
+"uova e latte;",
+"verdura e frutta;",
+"riso e mais;",
+"patate e legumi;",
+"grano saraceno e quinoa."
+],
+"b": [],
+"id": 103,
+"txt": "carne e pesce; uova e latte; verdura e frutta; riso e mais; patate e legumi; grano saraceno e quinoa.",
+"wi": 4845,
+"t0": 2349.88,
+"cov": 1.0,
+"t0i": 2349.88,
+"anc": true
+},
+{
+"t": "La normativa europea tutela i consumatori imponendo in etichetta diciture come senza glutine per prodotti con meno di 20 mg/kg, spesso identificabili anche grazie al simbolo della spiga barrata.",
+"k": "S",
+"b": [
+"etichetta",
+"senza glutine",
+"spiga barrata"
+],
+"id": 104,
+"txt": "La normativa europea tutela i consumatori imponendo in etichetta diciture come senza glutine per prodotti con meno di 20 mg/kg, spesso identificabili anche grazie al simbolo della spiga barrata.",
+"wi": 4871,
+"t0": 2359.32,
+"cov": 0.57,
+"t0i": 2359.32,
+"anc": true
+},
+{
+"t": "Nella ristorazione la preparazione dei pasti richiede procedure rigorose per evitare la contaminazione crociata tra cibi sicuri e alimenti contenenti glutine:",
+"k": "S",
+"b": [
+"contaminazione crociata"
+],
+"id": 105,
+"txt": "Nella ristorazione la preparazione dei pasti richiede procedure rigorose per evitare la contaminazione crociata tra cibi sicuri e alimenti contenenti glutine:",
+"wi": 4974,
+"t0": 2418.79,
+"cov": 0.37,
+"t0i": 2413.25,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"utilizzare divise pulite e non contaminate da polvere di farina;",
+"impiegare contenitori e attrezzature dedicati e ben lavati;",
+"evitare assolutamente di cuocere la pasta per celiaci nell'acqua già usata per la pasta comune;"
+],
+"b": [],
+"id": 106,
+"txt": "utilizzare divise pulite e non contaminate da polvere di farina; impiegare contenitori e attrezzature dedicati e ben lavati; evitare assolutamente di cuocere la pasta per celiaci nell'acqua già usata per la pasta comune;",
+"wi": 5038,
+"t0": 2443.53,
+"cov": 0.71,
+"t0i": 2443.53,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"non utilizzare olio già usato per friggere cibi infarinati o impanati;",
+"non usare il forno ventilato per cuocere contemporaneamente prodotti con e senza glutine;"
+],
+"b": [],
+"id": 107,
+"txt": "non utilizzare olio già usato per friggere cibi infarinati o impanati; non usare il forno ventilato per cuocere contemporaneamente prodotti con e senza glutine;",
+"wi": 5065,
+"t0": 2456.09,
+"cov": 0.48,
+"t0i": 2451.13,
+"anc": true
+},
+{
+"t": "In Italia la legge n. 123/2005 riconosce ai soggetti celiaci il diritto all'erogazione gratuita di prodotti dietetici e garantisce la disponibilità di pasti senza glutine nelle mense scolastiche, ospedaliere e nelle strutture pubbliche.",
+"k": "S",
+"b": [
+"legge n. 123/2005"
+],
+"id": 108,
+"txt": "In Italia la legge n. 123/2005 riconosce ai soggetti celiaci il diritto all'erogazione gratuita di prodotti dietetici e garantisce la disponibilità di pasti senza glutine nelle mense scolastiche, ospedaliere e nelle strutture pubbliche.",
+"wi": 5183,
+"t0": 2507.49,
+"cov": 0.77,
+"t0i": 2507.49,
+"anc": true
+},
+{
+"t": "Il concetto di tipicità riferito a un alimento o a una ricetta esprime una profonda simbiosi con il territorio e il suo sviluppo economico.",
+"k": "S",
+"b": [
+"tipicità",
+"territorio"
+],
+"id": 109,
+"txt": "Il concetto di tipicità riferito a un alimento o a una ricetta esprime una profonda simbiosi con il territorio e il suo sviluppo economico.",
+"wi": 5293,
+"t0": 2564.18,
+"cov": 0.39,
+"t0i": 2550.79,
+"anc": true
+},
+{
+"t": "Perché un prodotto sia considerato tipico deve possedere caratteristiche legate al clima e al suolo, richiamando il termine francese terroir, oltre a riferirsi a tradizioni storiche e sociali dell'area di appartenenza.",
+"k": "S",
+"b": [
+"clima",
+"suolo",
+"terroir"
+],
+"id": 110,
+"txt": "Perché un prodotto sia considerato tipico deve possedere caratteristiche legate al clima e al suolo, richiamando il termine francese terroir, oltre a riferirsi a tradizioni storiche e sociali dell'area di appartenenza.",
+"wi": 5304,
+"t0": 2568.84,
+"cov": 0.43,
+"t0i": 2564.98,
+"anc": true
+},
+{
+"t": "Gli elementi fondamentali che identificano la tipicità sono:",
+"k": "S",
+"b": [
+"tipicità"
+],
+"id": 111,
+"txt": "Gli elementi fondamentali che identificano la tipicità sono:",
+"wi": 5361,
+"t0": 2593.61,
+"cov": 0.77,
+"t0i": 2593.61,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"storicità e tradizione con una presenza consolidata nella comunità da almeno venticinque anni;",
+"localizzazione geografica riferita a un ambito microterritoriale o macroterritoriale;"
+],
+"b": [],
+"id": 112,
+"txt": "storicità e tradizione con una presenza consolidata nella comunità da almeno venticinque anni; localizzazione geografica riferita a un ambito microterritoriale o macroterritoriale;",
+"wi": 5377,
+"t0": 2600.41,
+"cov": 0.87,
+"t0i": 2600.41,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"qualità riconosciuta e validata da chi acquista e richiede il prodotto;",
+"tecniche di produzione o servizio codificate che recuperano i gusti di un tempo."
+],
+"b": [],
+"id": 113,
+"txt": "qualità riconosciuta e validata da chi acquista e richiede il prodotto; tecniche di produzione o servizio codificate che recuperano i gusti di un tempo.",
+"wi": 5412,
+"t0": 2616.04,
+"cov": 0.7,
+"t0i": 2616.04,
+"anc": true
+},
+{
+"t": "Per proteggere queste eccellenze dalle imitazioni, l'Unione europea ha istituito un sistema di qualità regolamentato dal pacchetto qualità attraverso il regolamento UE n. 1151/2012.",
+"k": "S",
+"b": [
+"unione europea",
+"pacchetto qualità",
+"regolamento UE n. 1151/2012"
+],
+"id": 114,
+"txt": "Per proteggere queste eccellenze dalle imitazioni, l'Unione europea ha istituito un sistema di qualità regolamentato dal pacchetto qualità attraverso il regolamento UE n. 1151/2012.",
+"wi": 5453,
+"t0": 2637.65,
+"cov": 0.49,
+"t0i": 2631.51,
+"anc": true
+},
+{
+"t": "Le certificazioni servono a riconoscere l'originalità dei prodotti e a disciplinarne la produzione tramite i disciplinari di produzione gestiti dai consorzi di tutela.",
+"k": "S",
+"b": [
+"disciplinari di produzione",
+"consorzi di tutela"
+],
+"id": 115,
+"txt": "Le certificazioni servono a riconoscere l'originalità dei prodotti e a disciplinarne la produzione tramite i disciplinari di produzione gestiti dai consorzi di tutela.",
+"wi": 5465,
+"t0": 2642.77,
+"cov": 0.52,
+"t0i": 2652.1,
+"anc": true
+},
+{
+"t": "I principali marchi di qualità e tipicità europei sono:",
+"k": "S",
+"b": [],
+"id": 116,
+"txt": "I principali marchi di qualità e tipicità europei sono:",
+"wi": 5468,
+"t0": 2644.05,
+"cov": 0.34,
+"t0i": 2659.56,
+"anc": false
+},
+{
+"k": "L",
+"items": [
+"DOP denominazione di origine protetta per i prodotti le cui fasi di produzione e trasformazione avvengono interamente in un'area geografica delimitata;"
+],
+"b": [
+"DOP"
+],
+"id": 117,
+"txt": "DOP denominazione di origine protetta per i prodotti le cui fasi di produzione e trasformazione avvengono interamente in un'area geografica delimitata;",
+"wi": 5521,
+"t0": 2667.3,
+"cov": 0.69,
+"t0i": 2667.3,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"IGP indicazione geografica protetta per i prodotti dei quali almeno una fase della produzione avviene in una zona specifica;"
+],
+"b": [
+"IGP"
+],
+"id": 118,
+"txt": "IGP indicazione geografica protetta per i prodotti dei quali almeno una fase della produzione avviene in una zona specifica;",
+"wi": 5546,
+"t0": 2678.17,
+"cov": 0.76,
+"t0i": 2678.17,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"STG specialità tradizionale garantita per prodotti che seguono una ricetta tradizionale senza essere necessariamente legati a un territorio specifico."
+],
+"b": [
+"STG"
+],
+"id": 119,
+"txt": "STG specialità tradizionale garantita per prodotti che seguono una ricetta tradizionale senza essere necessariamente legati a un territorio specifico.",
+"wi": 5569,
+"t0": 2691.81,
+"cov": 0.89,
+"t0i": 2691.81,
+"anc": true
+},
+{
+"t": "Oltre ai marchi europei esistono loghi che indirizzano i consumatori verso prodotti etici o legati a specifiche associazioni come dolphin safe, friend of the sea per la pesca sostenibile o fairtrade per il commercio equo e solido.",
+"k": "S",
+"b": [
+"dolphin safe",
+"friend of the sea",
+"fairtrade"
+],
+"id": 120,
+"txt": "Oltre ai marchi europei esistono loghi che indirizzano i consumatori verso prodotti etici o legati a specifiche associazioni come dolphin safe, friend of the sea per la pesca sostenibile o fairtrade per il commercio equo e solido.",
+"wi": 5594,
+"t0": 2705.61,
+"cov": 0.65,
+"t0i": 2705.61,
+"anc": true
+},
+{
+"t": "In Italia si è diffuso il progetto",
+"k": "S",
+"b": [],
+"id": 121,
+"txt": "In Italia si è diffuso il progetto",
+"wi": 5658,
+"t0": 2733.59,
+"cov": 0.41,
+"t0i": 2733.59,
+"anc": true
+},
+{
+"t": "km zero per favorire il consumo di prodotti locali e sostenere l'economia territoriale.",
+"k": "S",
+"b": [
+"km zero"
+],
+"id": 122,
+"txt": "km zero per favorire il consumo di prodotti locali e sostenere l'economia territoriale.",
+"wi": 5699,
+"t0": 2749.91,
+"cov": 0.23,
+"t0i": 2744.48,
+"anc": false
+},
+{
+"t": "A livello nazionale e comunale si distinguono ulteriori riconoscimenti:",
+"k": "S",
+"b": [],
+"id": 123,
+"txt": "A livello nazionale e comunale si distinguono ulteriori riconoscimenti:",
+"wi": 5731,
+"t0": 2765.48,
+"cov": 0.29,
+"t0i": 2764.27,
+"anc": false
+},
+{
+"k": "L",
+"items": [
+"PAT prodotti agroalimentari tradizionali inclusi in registri regionali con metodiche consolidate per almeno venticinque anni;"
+],
+"b": [
+"PAT"
+],
+"id": 124,
+"txt": "PAT prodotti agroalimentari tradizionali inclusi in registri regionali con metodiche consolidate per almeno venticinque anni;",
+"wi": 5750,
+"t0": 2773.41,
+"cov": 0.66,
+"t0i": 2773.41,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"DE.CO. denominazione comunale di origine per valorizzare le piccole produzioni locali e artigianali a livello del singolo comune."
+],
+"b": [
+"DE.CO."
+],
+"id": 125,
+"txt": "DE.CO. denominazione comunale di origine per valorizzare le piccole produzioni locali e artigianali a livello del singolo comune.",
+"wi": 5781,
+"t0": 2788.85,
+"cov": 0.64,
+"t0i": 2788.85,
+"anc": true
+},
+{
+"t": "La sostenibilità ambientale viene invece misurata attraverso le etichette ecologiche che valutano l'impatto del ciclo di vita degli alimenti tramite tre indicatori principali:",
+"k": "S",
+"b": [
+"etichette ecologiche",
+"ciclo di vita"
+],
+"id": 126,
+"txt": "La sostenibilità ambientale viene invece misurata attraverso le etichette ecologiche che valutano l'impatto del ciclo di vita degli alimenti tramite tre indicatori principali:",
+"wi": 5818,
+"t0": 2809.73,
+"cov": 0.56,
+"t0i": 2809.73,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"ecological footprint che calcola il consumo di suolo e di risorse naturali;",
+"water footprint che misura il volume d'acqua dolce utilizzata nella produzione;"
+],
+"b": [],
+"id": 127,
+"txt": "ecological footprint che calcola il consumo di suolo e di risorse naturali; water footprint che misura il volume d'acqua dolce utilizzata nella produzione;",
+"wi": 5842,
+"t0": 2823.73,
+"cov": 0.77,
+"t0i": 2823.73,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"carbon footprint che stima le emissioni di gas a effetto serra come l'anidride carbonica."
+],
+"b": [],
+"id": 128,
+"txt": "carbon footprint che stima le emissioni di gas a effetto serra come l'anidride carbonica.",
+"wi": 5881,
+"t0": 2837.38,
+"cov": 0.61,
+"t0i": 2837.38,
+"anc": true
+},
+{
+"t": "Il settore vinicolo segue una regolamentazione specifica basata su una struttura a piramide per certificare la qualità e l'origine dei vini italiani.",
+"k": "S",
+"b": [
+"vinicolo"
+],
+"id": 129,
+"txt": "Il settore vinicolo segue una regolamentazione specifica basata su una struttura a piramide per certificare la qualità e l'origine dei vini italiani.",
+"wi": 5934,
+"t0": 2863.11,
+"cov": 0.47,
+"t0i": 2863.11,
+"anc": true
+},
+{
+"t": "I marchi di tutela per i vini comprendono diverse sigle che sono state successivamente armonizzate con la normativa europea:",
+"k": "S",
+"b": [],
+"id": 130,
+"txt": "I marchi di tutela per i vini comprendono diverse sigle che sono state successivamente armonizzate con la normativa europea:",
+"wi": 5956,
+"t0": 2873.81,
+"cov": 0.62,
+"t0i": 2873.81,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"DOCG denominazione di origine controllata e garantita per vini di particolare"
+],
+"b": [
+"DOCG"
+],
+"id": 131,
+"txt": "DOCG denominazione di origine controllata e garantita per vini di particolare",
+"wi": 5984,
+"t0": 2887.69,
+"cov": 0.85,
+"t0i": 2887.69,
+"anc": true
+},
+{
+"t": "pregio;",
+"k": "S",
+"b": [],
+"id": 132,
+"txt": "pregio;",
+"wi": 6005,
+"t0": 2897.3,
+"cov": 1.0,
+"t0i": 2897.3,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"DOC denominazione di origine controllata per prodotti ottenuti in zone delimitate;",
+"IGT indicazione geografica tipica per vini caratterizzati da aree di produzione ampie."
+],
+"b": [
+"DOC",
+"IGT"
+],
+"id": 133,
+"txt": "DOC denominazione di origine controllata per prodotti ottenuti in zone delimitate; IGT indicazione geografica tipica per vini caratterizzati da aree di produzione ampie.",
+"wi": 6011,
+"t0": 2900.98,
+"cov": 0.64,
+"t0i": 2900.98,
+"anc": true
+},
+{
+"t": "I vini DOCG e DOC confluiscono oggi nella categoria europea DOP, mentre i vini IGT rientrano nella categoria IGP.",
+"k": "S",
+"b": [
+"DOCG",
+"DOC",
+"DOP",
+"IGT",
+"IGP"
+],
+"id": 134,
+"txt": "I vini DOCG e DOC confluiscono oggi nella categoria europea DOP, mentre i vini IGT rientrano nella categoria IGP.",
+"wi": 6047,
+"t0": 2920.93,
+"cov": 0.53,
+"t0i": 2920.93,
+"anc": true
+},
+{
+"t": "Per quanto riguarda la qualità certificata e i processi aziendali, le imprese si rifanno alle norme internazionali della famiglia ISO 9000.",
+"k": "S",
+"b": [
+"qualità certificata",
+"ISO 9000"
+],
+"id": 135,
+"txt": "Per quanto riguarda la qualità certificata e i processi aziendali, le imprese si rifanno alle norme internazionali della famiglia ISO 9000.",
+"wi": 6081,
+"t0": 2942.31,
+"cov": 0.22,
+"t0i": 2934.91,
+"anc": false
+},
+{
+"t": "Tra le certificazioni principali si trovano:",
+"k": "S",
+"b": [],
+"id": 136,
+"txt": "Tra le certificazioni principali si trovano:",
+"wi": 6105,
+"t0": 2952.2,
+"cov": 0.39,
+"t0i": 2949.09,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"ISO 22005 per il sistema di rintracciabilità nelle filiere agroalimentari;",
+"ISO 14001 relativa ai requisiti del sistema di gestione ambientale;",
+"ISO 9001 riguardante i requisiti di gestione di carattere generale;"
+],
+"b": [
+"ISO 22005",
+"ISO 14001",
+"ISO 9001"
+],
+"id": 137,
+"txt": "ISO 22005 per il sistema di rintracciabilità nelle filiere agroalimentari; ISO 14001 relativa ai requisiti del sistema di gestione ambientale; ISO 9001 riguardante i requisiti di gestione di carattere generale;",
+"wi": 6114,
+"t0": 2957.0,
+"cov": 0.56,
+"t0i": 2957.0,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"UNI 10854 specifica per il sistema di autocontrollo HACCP;",
+"ISO 22000 per la sicurezza alimentare e l'applicazione dell'HACCP."
+],
+"b": [
+"UNI 10854",
+"HACCP",
+"ISO 22000"
+],
+"id": 138,
+"txt": "UNI 10854 specifica per il sistema di autocontrollo HACCP; ISO 22000 per la sicurezza alimentare e l'applicazione dell'HACCP.",
+"wi": 6170,
+"t0": 2985.56,
+"cov": 0.5,
+"t0i": 2985.56,
+"anc": true
+},
+{
+"t": "La globalizzazione economica ha favorito gli scambi commerciali rendendo la sicurezza alimentare una priorità assoluta per ogni operatore del settore alimentare (OSA).",
+"k": "S",
+"b": [
+"globalizzazione",
+"sicurezza alimentare",
+"operatore del settore alimentare"
+],
+"id": 139,
+"txt": "La globalizzazione economica ha favorito gli scambi commerciali rendendo la sicurezza alimentare una priorità assoluta per ogni operatore del settore alimentare (OSA).",
+"wi": 6206,
+"t0": 3006.07,
+"cov": 0.14,
+"t0i": 3000.65,
+"anc": false
+},
+{
+"t": "I moderni stili di vita hanno trasformato la produzione verso sistemi di agricoltura intensiva con una catena di produzione molto allungata.",
+"k": "S",
+"b": [
+"agricoltura intensiva",
+"catena di produzione"
+],
+"id": 140,
+"txt": "I moderni stili di vita hanno trasformato la produzione verso sistemi di agricoltura intensiva con una catena di produzione molto allungata.",
+"wi": 6298,
+"t0": 3049.97,
+"cov": 0.29,
+"t0i": 3028.38,
+"anc": false
+},
+{
+"t": "Questa complessità può",
+"k": "S",
+"b": [],
+"id": 141,
+"txt": "Questa complessità può",
+"wi": 6309,
+"t0": 3055.08,
+"cov": 0.32,
+"t0i": 3041.21,
+"anc": true
+},
+{
+"t": "aumentare i rischi per la salute dovuti a possibili contaminanti o patogeni.",
+"k": "S",
+"b": [
+"salute"
+],
+"id": 142,
+"txt": "aumentare i rischi per la salute dovuti a possibili contaminanti o patogeni.",
+"wi": 6314,
+"t0": 3057.0,
+"cov": 0.67,
+"t0i": 3057.0,
+"anc": true
+},
+{
+"t": "Le istituzioni internazionali che vigilano sulla sicurezza dei prodotti sono:",
+"k": "S",
+"b": [],
+"id": 143,
+"txt": "Le istituzioni internazionali che vigilano sulla sicurezza dei prodotti sono:",
+"wi": 6338,
+"t0": 3067.11,
+"cov": 0.5,
+"t0i": 3067.11,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"l'OMS ovvero organizzazione mondiale della sanità;",
+"la FAO (Food and Agriculture Organization of the United Nations) ovvero Organizzazione delle Nazioni Unite per l'alimentazione e l'agricoltura;",
+"l'Unione europea attraverso l'EFSA;"
+],
+"b": [
+"oms",
+"fao",
+"Food and Agriculture Organization of the United Nations",
+"Organizzazione delle Nazioni Unite per l'alimentazione e l'agricoltura",
+"unione europea",
+"efsa"
+],
+"id": 144,
+"txt": "l'OMS ovvero organizzazione mondiale della sanità; la FAO (Food and Agriculture Organization of the United Nations) ovvero Organizzazione delle Nazioni Unite per l'alimentazione e l'agricoltura; l'Unione europea attraverso l'EFSA;",
+"wi": 6356,
+"t0": 3075.19,
+"cov": 0.59,
+"t0i": 3075.19,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"gli Stati membri tramite i ministeri della salute;"
+],
+"b": [
+"stati membri"
+],
+"id": 145,
+"txt": "gli Stati membri tramite i ministeri della salute;",
+"wi": 6382,
+"t0": 3090.18,
+"cov": 0.71,
+"t0i": 3090.18,
+"anc": true
+},
+{
+"t": "Tutti gli attori della filiera hanno una responsabilità condivisa nel garantire la salubrità dei pasti prodotti.",
+"k": "S",
+"b": [
+"responsabilità condivisa",
+"filiera"
+],
+"id": 146,
+"txt": "Tutti gli attori della filiera hanno una responsabilità condivisa nel garantire la salubrità dei pasti prodotti.",
+"wi": 6411,
+"t0": 3102.61,
+"cov": 0.44,
+"t0i": 3108.69,
+"anc": true
+},
+{
+"t": "Per assicurare la qualità è obbligatorio adottare sistemi di tracciabilità e rintracciabilità lungo tutta la filiera.",
+"k": "S",
+"b": [
+"tracciabilità",
+"rintracciabilità",
+"filiera"
+],
+"id": 147,
+"txt": "Per assicurare la qualità è obbligatorio adottare sistemi di tracciabilità e rintracciabilità lungo tutta la filiera.",
+"wi": 6442,
+"t0": 3116.07,
+"cov": 0.31,
+"t0i": 3112.15,
+"anc": true
+},
+{
+"t": "La tracciabilità permette di individuare le fasi di produzione e commercializzazione partendo dalle materie prime.",
+"k": "S",
+"b": [
+"tracciabilità"
+],
+"id": 148,
+"txt": "La tracciabilità permette di individuare le fasi di produzione e commercializzazione partendo dalle materie prime.",
+"wi": 6461,
+"t0": 3125.83,
+"cov": 0.8,
+"t0i": 3125.83,
+"anc": true
+},
+{
+"t": "La rintracciabilità è il processo inverso che ricostruisce a ritroso la storia di un lotto per individuare eventuali criticità.",
+"k": "S",
+"b": [
+"tracciabilità",
+"rintracciabilità"
+],
+"id": 149,
+"txt": "La rintracciabilità è il processo inverso che ricostruisce a ritroso la storia di un lotto per individuare eventuali criticità.",
+"wi": 6520,
+"t0": 3153.45,
+"cov": 0.73,
+"t0i": 3153.45,
+"anc": true
+},
+{
+"t": "Organizzare questi sistemi permette di:",
+"k": "S",
+"b": [],
+"id": 150,
+"txt": "Organizzare questi sistemi permette di:",
+"wi": 6539,
+"t0": 3161.21,
+"cov": 0.33,
+"t0i": 3154.49,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"certificare la provenienza e la storia dei prodotti;",
+"individuare anomalie di produzione e i relativi responsabili;",
+"agevolare i ritiri di merce non idonea dal mercato;",
+"comunicare informazioni trasparenti ai consumatori."
+],
+"b": [
+"ritiri"
+],
+"id": 151,
+"txt": "certificare la provenienza e la storia dei prodotti; individuare anomalie di produzione e i relativi responsabili; agevolare i ritiri di merce non idonea dal mercato; comunicare informazioni trasparenti ai consumatori.",
+"wi": 6571,
+"t0": 3179.64,
+"cov": 0.64,
+"t0i": 3179.64,
+"anc": true
+},
+{
+"t": "Le informazioni necessarie sono riportate in etichetta tramite un codice alfanumerico che identifica il prodotto.",
+"k": "S",
+"b": [
+"etichetta",
+"codice alfanumerico"
+],
+"id": 152,
+"txt": "Le informazioni necessarie sono riportate in etichetta tramite un codice alfanumerico che identifica il prodotto.",
+"wi": 6676,
+"t0": 3230.37,
+"cov": 0.45,
+"t0i": 3230.37,
+"anc": true
+},
+{
+"t": "Un caso emblematico di frode riguarda il tonno, dove il tonno a pinne gialle importato dagli oceani viene a volte spacciato per il più pregiato tonno rosso del mediterraneo.",
+"k": "S",
+"b": [
+"tonno",
+"tonno a pinne gialle",
+"tonno rosso"
+],
+"id": 153,
+"txt": "Un caso emblematico di frode riguarda il tonno, dove il tonno a pinne gialle importato dagli oceani viene a volte spacciato per il più pregiato tonno rosso del mediterraneo.",
+"wi": 6734,
+"t0": 3255.37,
+"cov": 0.05,
+"t0i": 3236.03,
+"anc": false
+},
+{
+"t": "Esistono inoltre rischi legati a carni decongelate trattate illecitamente con nitriti o monossido di carbonio per apparire fresche e colorate.",
+"k": "S",
+"b": [
+"nitriti",
+"monossido di carbonio"
+],
+"id": 154,
+"txt": "Esistono inoltre rischi legati a carni decongelate trattate illecitamente con nitriti o monossido di carbonio per apparire fresche e colorate.",
+"wi": 6744,
+"t0": 3261.06,
+"cov": 0.0,
+"t0i": 3246.34,
+"anc": false
+},
+{
+"t": "L'operatore del settore deve quindi analizzare attentamente le caratteristiche fisiche e la documentazione del prodotto al momento dell'acquisto.",
+"k": "S",
+"b": [],
+"id": 155,
+"txt": "L'operatore del settore deve quindi analizzare attentamente le caratteristiche fisiche e la documentazione del prodotto al momento dell'acquisto.",
+"wi": 6747,
+"t0": 3264.31,
+"cov": 0.24,
+"t0i": 3255.73,
+"anc": false
+},
+{
+"t": "I ritmi e gli stili di vita moderni hanno modificato in modo significativo le abitudini alimentari e le necessità nutritive della popolazione, portando a un passaggio dall'economia basata sull'autoproduzione a un sistema caratterizzato dall'agricoltura intensiva e dall'allevamento su larga scala.",
+"k": "S",
+"b": [
+"agricoltura intensiva"
+],
+"id": 156,
+"txt": "I ritmi e gli stili di vita moderni hanno modificato in modo significativo le abitudini alimentari e le necessità nutritive della popolazione, portando a un passaggio dall'economia basata sull'autoproduzione a un sistema caratterizzato dall'agricoltura intensiva e dall'allevamento su larga scala.",
+"wi": 6763,
+"t0": 3271.83,
+"cov": 0.14,
+"t0i": 3270.19,
+"anc": false
+},
+{
+"t": "Questi cambiamenti hanno influenzato i processi di produzione e commercializzazione, rendendo più complessa la catena di produzione alimentare e aumentando i rischi per la sicurezza e la salute dei consumatori.",
+"k": "S",
+"b": [
+"processi di produzione e commercializzazione",
+"catena di produzione alimentare",
+"sicurezza"
+],
+"id": 157,
+"txt": "Questi cambiamenti hanno influenzato i processi di produzione e commercializzazione, rendendo più complessa la catena di produzione alimentare e aumentando i rischi per la sicurezza e la salute dei consumatori.",
+"wi": 6786,
+"t0": 3279.97,
+"cov": 0.72,
+"t0i": 3279.97,
+"anc": true
+},
+{
+"t": "Eventuali mancanze individuali o collettive possono causare danni irreparabili a causa della possibile presenza di contaminanti patogeni.",
+"k": "S",
+"b": [
+"contaminanti patogeni"
+],
+"id": 158,
+"txt": "Eventuali mancanze individuali o collettive possono causare danni irreparabili a causa della possibile presenza di contaminanti patogeni.",
+"wi": 6849,
+"t0": 3312.97,
+"cov": 0.06,
+"t0i": 3296.83,
+"anc": false
+},
+{
+"t": "Per questo motivo è oggi indispensabile un approccio scientifico che veda il coinvolgimento di diverse istituzioni della sicurezza alimentare operanti a livello internazionale:",
+"k": "S",
+"b": [
+"sicurezza",
+"istituzioni della sicurezza alimentare"
+],
+"id": 159,
+"txt": "Per questo motivo è oggi indispensabile un approccio scientifico che veda il coinvolgimento di diverse istituzioni della sicurezza alimentare operanti a livello internazionale:",
+"wi": 6852,
+"t0": 3313.93,
+"cov": 0.63,
+"t0i": 3313.93,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"l'OMS ovvero organizzazione mondiale della sanità che ha redatto il Codex Alimentarius insieme alla fao;",
+"la FAO ovvero organizzazione delle nazioni unite per l'alimentazione e l'agricoltura;"
+],
+"b": [
+"oms",
+"codex alimentarius",
+"fao",
+"fao"
+],
+"id": 160,
+"txt": "l'OMS ovvero organizzazione mondiale della sanità che ha redatto il Codex Alimentarius insieme alla fao; la FAO ovvero organizzazione delle nazioni unite per l'alimentazione e l'agricoltura;",
+"wi": 6901,
+"t0": 3338.5,
+"cov": 0.53,
+"t0i": 3338.5,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"l'Unione europea che attraverso l'EFSA fornisce consulenza scientifica indipendente e coordina l'attività di diverse commissioni tecniche;"
+],
+"b": [
+"unione europea",
+"efsa"
+],
+"id": 161,
+"txt": "l'Unione europea che attraverso l'EFSA fornisce consulenza scientifica indipendente e coordina l'attività di diverse commissioni tecniche;",
+"wi": 6937,
+"t0": 3358.65,
+"cov": 0.77,
+"t0i": 3358.65,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"gli Stati membri che recepiscono le direttive ed emanano leggi nazionali attraverso i propri ministeri della salute."
+],
+"b": [
+"stati membri",
+"ministeri della salute"
+],
+"id": 162,
+"txt": "gli Stati membri che recepiscono le direttive ed emanano leggi nazionali attraverso i propri ministeri della salute.",
+"wi": 6959,
+"t0": 3369.53,
+"cov": 0.0,
+"t0i": 3367.81,
+"anc": false
+},
+{
+"t": "Le normative europee sono considerate tra le più restrittive al mondo e si fondano sul principio della responsabilità condivisa che chiama in causa tutti gli attori del sistema produttivo.",
+"k": "S",
+"b": [
+"responsabilità condivisa"
+],
+"id": 163,
+"txt": "Le normative europee sono considerate tra le più restrittive al mondo e si fondano sul principio della responsabilità condivisa che chiama in causa tutti gli attori del sistema produttivo.",
+"wi": 6962,
+"t0": 3373.05,
+"cov": 0.51,
+"t0i": 3377.13,
+"anc": true
+},
+{
+"t": "Ogni passaggio del percorso del cibo deve essere progettato e controllato con attenzione poiché la sicurezza deve essere garantita lungo tutta la filiera:",
+"k": "S",
+"b": [
+"filiera"
+],
+"id": 164,
+"txt": "Ogni passaggio del percorso del cibo deve essere progettato e controllato con attenzione poiché la sicurezza deve essere garantita lungo tutta la filiera:",
+"wi": 6994,
+"t0": 3390.41,
+"cov": 0.19,
+"t0i": 3388.99,
+"anc": false
+},
+{
+"k": "L",
+"items": [
+"produzione agricola e trasporto;",
+"industria di trasformazione e stoccaggio;",
+"vendita all'ingrosso o al dettaglio;",
+"settore della ristorazione o trasformazione finale;",
+"fase di consumo e smaltimento dei rifiuti."
+],
+"b": [],
+"id": 165,
+"txt": "produzione agricola e trasporto; industria di trasformazione e stoccaggio; vendita all'ingrosso o al dettaglio; settore della ristorazione o trasformazione finale; fase di consumo e smaltimento dei rifiuti.",
+"wi": 7016,
+"t0": 3401.0,
+"cov": 0.79,
+"t0i": 3401.0,
+"anc": true
+},
+{
+"t": "L'igiene nella produzione dei pasti rappresenta un requisito fondamentale per la",
+"k": "S",
+"b": [
+"igiene"
+],
+"id": 166,
+"txt": "L'igiene nella produzione dei pasti rappresenta un requisito fondamentale per la",
+"wi": 7104,
+"t0": 3438.65,
+"cov": 0.55,
+"t0i": 3438.65,
+"anc": true
+},
+{
+"t": "tutela della salute pubblica e richiede che ogni operatore sia pienamente consapevole dei rischi e responsabile delle azioni che compie.",
+"k": "S",
+"b": [],
+"id": 167,
+"txt": "tutela della salute pubblica e richiede che ogni operatore sia pienamente consapevole dei rischi e responsabile delle azioni che compie.",
+"wi": 7128,
+"t0": 3449.72,
+"cov": 0.0,
+"t0i": 3444.94,
+"anc": false
+},
+{
+"t": "Tutte le imprese e le strutture che trattano o trasformano alimenti in Europa sono tenute a rispettare il pacchetto igiene, ovvero un insieme di norme europee recepite dai singoli stati per garantire la sicurezza degli alimenti.",
+"k": "S",
+"b": [
+"pacchetto igiene",
+"sicurezza degli alimenti"
+],
+"id": 168,
+"txt": "Tutte le imprese e le strutture che trattano o trasformano alimenti in Europa sono tenute a rispettare il pacchetto igiene, ovvero un insieme di norme europee recepite dai singoli stati per garantire la sicurezza degli alimenti.",
+"wi": 7131,
+"t0": 3451.32,
+"cov": 0.51,
+"t0i": 3451.32,
+"anc": true
+},
+{
+"t": "In Italia questo sistema è stato pienamente disciplinato nel 2007 con il D.Lgs. n. 193/07, che impone regole rigorose per assicurare la salubrità in ogni fase della produzione alimentare.",
+"k": "S",
+"b": [
+"D.Lgs. n. 193/07"
+],
+"id": 169,
+"txt": "In Italia questo sistema è stato pienamente disciplinato nel 2007 con il D.Lgs. n. 193/07, che impone regole rigorose per assicurare la salubrità in ogni fase della produzione alimentare.",
+"wi": 7154,
+"t0": 3464.12,
+"cov": 0.74,
+"t0i": 3464.12,
+"anc": true
+},
+{
+"t": "Il sistema HACCP, acronimo di hazard analysis critical control points, è lo strumento di analisi applicato a tutto il comparto produttivo per tutelare la salute dei consumatori.",
+"k": "S",
+"b": [
+"HACCP"
+],
+"id": 170,
+"txt": "Il sistema HACCP, acronimo di hazard analysis critical control points, è lo strumento di analisi applicato a tutto il comparto produttivo per tutelare la salute dei consumatori.",
+"wi": 7196,
+"t0": 3487.86,
+"cov": 0.8,
+"t0i": 3487.86,
+"anc": true
+},
+{
+"t": "Ogni azienda deve identificare i potenziali rischi per la salubrità e predisporre specifiche strategie di prevenzione igienica.",
+"k": "S",
+"b": [
+"rischi per la salubrità"
+],
+"id": 171,
+"txt": "Ogni azienda deve identificare i potenziali rischi per la salubrità e predisporre specifiche strategie di prevenzione igienica.",
+"wi": 7263,
+"t0": 3519.78,
+"cov": 0.67,
+"t0i": 3519.78,
+"anc": true
+},
+{
+"t": "L'operatore del settore alimentare osa è il principale responsabile della sicurezza dei prodotti che manipola e deve essere adeguatamente formato per gestire il piano e registrarne i dati nel manuale di corretta prassi igienica.",
+"k": "S",
+"b": [
+"operatore del settore alimentare",
+"corretta prassi igienica"
+],
+"id": 172,
+"txt": "L'operatore del settore alimentare osa è il principale responsabile della sicurezza dei prodotti che manipola e deve essere adeguatamente formato per gestire il piano e registrarne i dati nel manuale di corretta prassi igienica.",
+"wi": 7274,
+"t0": 3525.46,
+"cov": 0.35,
+"t0i": 3521.62,
+"anc": true
+},
+{
+"t": "L'attuazione del piano di autocontrollo prevede un percorso articolato in diverse fasi che iniziano con le cinque fasi preliminari:",
+"k": "S",
+"b": [
+"fasi preliminari"
+],
+"id": 173,
+"txt": "L'attuazione del piano di autocontrollo prevede un percorso articolato in diverse fasi che iniziano con le cinque fasi preliminari:",
+"wi": 7290,
+"t0": 3533.64,
+"cov": 0.58,
+"t0i": 3533.64,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"formazione del gruppo HACCP o HACCP team individuando le persone"
+],
+"b": [
+"gruppo haccp"
+],
+"id": 174,
+"txt": "formazione del gruppo HACCP o HACCP team individuando le persone",
+"wi": 7310,
+"t0": 3542.42,
+"cov": 0.64,
+"t0i": 3542.42,
+"anc": true
+},
+{
+"t": "responsabili;",
+"k": "S",
+"b": [],
+"id": 175,
+"txt": "responsabili;",
+"wi": 7314,
+"t0": 3546.25,
+"cov": 0.0,
+"t0i": 3544.57,
+"anc": false
+},
+{
+"k": "L",
+"items": [
+"descrizione accurata di ogni prodotto offerto alla clientela;",
+"indicazione della destinazione d'uso per identificare i gruppi di consumatori sensibili;"
+],
+"b": [
+"prodotto",
+"destinazione d'uso"
+],
+"id": 176,
+"txt": "descrizione accurata di ogni prodotto offerto alla clientela; indicazione della destinazione d'uso per identificare i gruppi di consumatori sensibili;",
+"wi": 7317,
+"t0": 3547.05,
+"cov": 0.86,
+"t0i": 3547.05,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"determinazione del diagramma di flusso che illustra in sequenza ogni fase del processo produttivo;",
+"verifica sul luogo di lavoro della validità del diagramma per correggere eventuali anomalie."
+],
+"b": [
+"diagramma di flusso"
+],
+"id": 177,
+"txt": "determinazione del diagramma di flusso che illustra in sequenza ogni fase del processo produttivo; verifica sul luogo di lavoro della validità del diagramma per correggere eventuali anomalie.",
+"wi": 7347,
+"t0": 3560.04,
+"cov": 0.83,
+"t0i": 3560.04,
+"anc": true
+},
+{
+"t": "A queste seguono i sette principi fondamentali per l'applicazione del sistema:",
+"k": "S",
+"b": [
+"sette principi"
+],
+"id": 178,
+"txt": "A queste seguono i sette principi fondamentali per l'applicazione del sistema:",
+"wi": 7397,
+"t0": 3579.73,
+"cov": 0.54,
+"t0i": 3579.73,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"identificazione dei pericoli biologici, chimici e fisici associati a tutte le fasi della produzione;",
+"determinazione dei punti critici di controllo CCP dove è possibile eliminare o ridurre un rischio per l'integrità del prodotto;"
+],
+"b": [
+"pericoli",
+"punti critici di controllo"
+],
+"id": 179,
+"txt": "identificazione dei pericoli biologici, chimici e fisici associati a tutte le fasi della produzione; determinazione dei punti critici di controllo CCP dove è possibile eliminare o ridurre un rischio per l'integrità del prodotto;",
+"wi": 7413,
+"t0": 3587.01,
+"cov": 0.9,
+"t0i": 3587.01,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"stabilimento dei limiti critici da rispettare come la temperatura di conservazione, i tempi di cottura o la quantità di acqua presente;",
+"stabilimento di un sistema di monitoraggio dei CCP tramite misurazioni costanti o osservazioni;"
+],
+"b": [
+"limiti critici",
+"sistema di monitoraggio"
+],
+"id": 180,
+"txt": "stabilimento dei limiti critici da rispettare come la temperatura di conservazione, i tempi di cottura o la quantità di acqua presente; stabilimento di un sistema di monitoraggio dei CCP tramite misurazioni costanti o osservazioni;",
+"wi": 7459,
+"t0": 3608.29,
+"cov": 0.68,
+"t0i": 3608.29,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"stabilimento delle azioni correttive da intraprendere immediatamente se il monitoraggio individua un punto fuori controllo;"
+],
+"b": [
+"azioni correttive"
+],
+"id": 181,
+"txt": "stabilimento delle azioni correttive da intraprendere immediatamente se il monitoraggio individua un punto fuori controllo;",
+"wi": 7503,
+"t0": 3627.89,
+"cov": 0.57,
+"t0i": 3627.89,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"stabilimento delle procedure di verifica per confermare che il piano sia efficace tramite campionamenti e analisi microbiologiche;",
+"predisposizione di una documentazione e una raccolta di dati da conservare nel manuale di autocontrollo."
+],
+"b": [
+"procedure di verifica",
+"documentazione"
+],
+"id": 182,
+"txt": "stabilimento delle procedure di verifica per confermare che il piano sia efficace tramite campionamenti e analisi microbiologiche; predisposizione di una documentazione e una raccolta di dati da conservare nel manuale di autocontrollo.",
+"wi": 7527,
+"t0": 3638.34,
+"cov": 0.63,
+"t0i": 3638.34,
+"anc": true
+},
+{
+"t": "Il manuale HACCP deve contenere la presentazione del sistema, l'analisi di idoneità delle strutture tramite la planimetria dei locali, le procedure generali di igiene come la disinfestazione e la gestione degli allergeni, oltre alle procedure specifiche per il ricevimento e la conservazione.",
+"k": "S",
+"b": [
+"manuale haccp",
+"planimetria dei locali",
+"disinfestazione",
+"allergeni"
+],
+"id": 183,
+"txt": "Il manuale HACCP deve contenere la presentazione del sistema, l'analisi di idoneità delle strutture tramite la planimetria dei locali, le procedure generali di igiene come la disinfestazione e la gestione degli allergeni, oltre alle procedure specifiche per il ricevimento e la conservazione.",
+"wi": 7569,
+"t0": 3657.32,
+"cov": 0.83,
+"t0i": 3657.32,
+"anc": true
+},
+{
+"t": "Una volta realizzato, il piano deve essere applicato assegnando le responsabilità e addestrando il personale.",
+"k": "S",
+"b": [],
+"id": 184,
+"txt": "Una volta realizzato, il piano deve essere applicato assegnando le responsabilità e addestrando il personale.",
+"wi": 7624,
+"t0": 3684.07,
+"cov": 0.46,
+"t0i": 3684.07,
+"anc": true
+},
+{
+"t": "È previsto inoltre un riesame periodico del piano per garantirne l'adeguatezza in seguito a variazioni operative o nuove scoperte scientifiche, assicurando così l'integrità igienica dei prodotti nel tempo.",
+"k": "S",
+"b": [
+"riesame periodico"
+],
+"id": 185,
+"txt": "È previsto inoltre un riesame periodico del piano per garantirne l'adeguatezza in seguito a variazioni operative o nuove scoperte scientifiche, assicurando così l'integrità igienica dei prodotti nel tempo.",
+"wi": 7679,
+"t0": 3709.65,
+"cov": 0.22,
+"t0i": 3684.99,
+"anc": false
+},
+{
+"t": "Il manuale HACCP deve essere strutturato in modo da documentare ogni aspetto della gestione igienica e si compone di diverse sezioni fondamentali.",
+"k": "S",
+"b": [
+"manuale haccp"
+],
+"id": 186,
+"txt": "Il manuale HACCP deve essere strutturato in modo da documentare ogni aspetto della gestione igienica e si compone di diverse sezioni fondamentali.",
+"wi": 7688,
+"t0": 3713.91,
+"cov": 0.32,
+"t0i": 3685.91,
+"anc": true
+},
+{
+"t": "La presentazione del sistema deve includere:",
+"k": "S",
+"b": [
+"presentazione del sistema"
+],
+"id": 187,
+"txt": "La presentazione del sistema deve includere:",
+"wi": 7710,
+"t0": 3728.66,
+"cov": 0.77,
+"t0i": 3728.66,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"ragione sociale dell'impresa;",
+"nomina dei responsabili e degli operatori coinvolti;",
+"destinazione d'uso dei prodotti;",
+"menu proposti con l'indicazione degli eventuali allergeni presenti."
+],
+"b": [
+"allergeni"
+],
+"id": 188,
+"txt": "ragione sociale dell'impresa; nomina dei responsabili e degli operatori coinvolti; destinazione d'uso dei prodotti; menu proposti con l'indicazione degli eventuali allergeni presenti.",
+"wi": 7723,
+"t0": 3735.14,
+"cov": 0.69,
+"t0i": 3735.14,
+"anc": true
+},
+{
+"t": "Segue l'analisi di idoneità delle strutture che deve comprendere la planimetria dei locali e delle attrezzature autorizzata dall'ASL corredata dalla relazione tecnica e il diagramma di flusso delle lavorazioni.",
+"k": "S",
+"b": [
+"analisi di idoneità delle strutture",
+"planimetria",
+"asl",
+"diagramma di flusso"
+],
+"id": 189,
+"txt": "Segue l'analisi di idoneità delle strutture che deve comprendere la planimetria dei locali e delle attrezzature autorizzata dall'ASL corredata dalla relazione tecnica e il diagramma di flusso delle lavorazioni.",
+"wi": 7767,
+"t0": 3757.27,
+"cov": 0.78,
+"t0i": 3757.27,
+"anc": true
+},
+{
+"t": "Le procedure generali d'igiene rappresentano il nucleo del manuale e devono dettagliare:",
+"k": "S",
+"b": [
+"procedure generali d'igiene"
+],
+"id": 190,
+"txt": "Le procedure generali d'igiene rappresentano il nucleo del manuale e devono dettagliare:",
+"wi": 7815,
+"t0": 3782.2,
+"cov": 0.5,
+"t0i": 3782.2,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"formazione degli operatori in materia di sicurezza igienica e azioni di aggiornamento;",
+"pulizia, disinfezione e sanificazione con descrizione di modalità, frequenza e mezzi;",
+"processi di disinfestazione e derattizzazione;"
+],
+"b": [
+"sicurezza igienica",
+"sanificazione",
+"disinfestazione"
+],
+"id": 191,
+"txt": "formazione degli operatori in materia di sicurezza igienica e azioni di aggiornamento; pulizia, disinfezione e sanificazione con descrizione di modalità, frequenza e mezzi; processi di disinfestazione e derattizzazione;",
+"wi": 7824,
+"t0": 3785.72,
+"cov": 0.87,
+"t0i": 3785.72,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"manutenzione dei locali e delle attrezzature;",
+"smaltimento dei rifiuti e dei sottoprodotti alimentari;",
+"approvvigionamento idrico e selezione dei fornitori con relative certificazioni di qualità;",
+"igiene e salute degli operatori;"
+],
+"b": [
+"fornitori"
+],
+"id": 192,
+"txt": "manutenzione dei locali e delle attrezzature; smaltimento dei rifiuti e dei sottoprodotti alimentari; approvvigionamento idrico e selezione dei fornitori con relative certificazioni di qualità; igiene e salute degli operatori;",
+"wi": 7869,
+"t0": 3810.18,
+"cov": 0.65,
+"t0i": 3810.18,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"gestione dei materiali e degli oggetti destinati al contatto con gli alimenti;",
+"tracciabilità e procedure di ritiro dal commercio della merce non idonea secondo il regolamento CE n. 178/2002;"
+],
+"b": [
+"tracciabilità",
+"regolamento CE n. 178/2002"
+],
+"id": 193,
+"txt": "gestione dei materiali e degli oggetti destinati al contatto con gli alimenti; tracciabilità e procedure di ritiro dal commercio della merce non idonea secondo il regolamento CE n. 178/2002;",
+"wi": 7899,
+"t0": 3823.96,
+"cov": 0.63,
+"t0i": 3823.96,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"gestione degli allergeni in conformità al regolamento UE n. 1169/2011."
+],
+"b": [
+"regolamento UE n. 1169/2011"
+],
+"id": 194,
+"txt": "gestione degli allergeni in conformità al regolamento UE n. 1169/2011.",
+"wi": 7932,
+"t0": 3840.63,
+"cov": 0.45,
+"t0i": 3840.63,
+"anc": true
+},
+{
+"t": "Il manuale deve poi riportare le procedure HACCP specifiche per le diverse fasi operative:",
+"k": "S",
+"b": [
+"procedure haccp specifiche"
+],
+"id": 195,
+"txt": "Il manuale deve poi riportare le procedure HACCP specifiche per le diverse fasi operative:",
+"wi": 7946,
+"t0": 3849.78,
+"cov": 0.5,
+"t0i": 3849.78,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"ricevimento delle materie prime con i relativi controlli in entrata;",
+"conservazione delle materie prime, dei semilavorati e dei prodotti finiti;"
+],
+"b": [
+"conservazione"
+],
+"id": 196,
+"txt": "ricevimento delle materie prime con i relativi controlli in entrata; conservazione delle materie prime, dei semilavorati e dei prodotti finiti;",
+"wi": 7962,
+"t0": 3858.39,
+"cov": 0.64,
+"t0i": 3858.39,
+"anc": true
+},
+{
+"k": "L",
+"items": [
+"produzione e somministrazione con la descrizione dettagliata dei processi, dei metodi di conservazione e di cottura;"
+],
+"b": [
+"cottura"
+],
+"id": 197,
+"txt": "produzione e somministrazione con la descrizione dettagliata dei processi, dei metodi di conservazione e di cottura;",
+"wi": 8028,
+"t0": 3886.18,
+"cov": 0.61,
+"t0i": 3886.18,
+"anc": true
+},
+{
+"t": "Infine, sono necessarie le procedure di gestione del sistema che riguardano le verifiche ispettive interne e la gestione delle non conformità e delle azioni correttive da intraprendere in caso di anomalie.",
+"k": "S",
+"b": [
+"procedure di gestione del sistema",
+"non conformità"
+],
+"id": 198,
+"txt": "Infine, sono necessarie le procedure di gestione del sistema che riguardano le verifiche ispettive interne e la gestione delle non conformità e delle azioni correttive da intraprendere in caso di anomalie.",
+"wi": 8157,
+"t0": 3938.73,
+"cov": 0.26,
+"t0i": 3929.38,
+"anc": false
+}
+]
