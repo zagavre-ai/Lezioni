@@ -62,7 +62,7 @@ Residui: possono restare errori di riconoscimento su parole rare nei sottotitoli
 Le schermate non sono identiche (la card in corso cambia), ma 14 slide durano oltre 90 s di fila con la stessa composizione (la più lunga 166 s, argomento 10) perché la prof parla a lungo su poche frasi. Non ho potuto inserire altre animazioni senza nuove voci. **Non risolto.**
 
 ## 9. NON verificato
-- Ascolto delle 228 voci Kore riusate (solo le 4 nuove sono state trascritte e confrontate: testi OK, bordi 0,000) e la pronuncia dei nomi stranieri; il bordo giallo all'inizio frase sui 10 punti con la trascrizione; la rilettura dei sottotitoli sull'audio; che la dispensa sia uguale al video pagina per pagina (sono generate dagli stessi sorgenti); il confronto carattere per carattere delle card con il PDF; il minuto finale di entrambe le Parti all'occhio (foglio fotogrammi fermo a 42:56 e 42:23, ma il controllo rapido conferma sigla finale).
+- Ascolto delle 228 voci Kore riusate (solo le 4 nuove sono state trascritte e confrontate: testi OK, bordi 0,000) e la pronuncia dei nomi stranieri; il bordo giallo all'inizio frase sui 10 punti con la trascrizione; la rilettura dei sottotitoli sull'audio; che la dispensa sia uguale al video pagina per pagina (sono generate dagli stessi sorgenti); il confronto carattere per carattere delle card con il PDF; il minuto finale di entrambe le Parti all'occhio (foglio fotogrammi fermo a 42:56 e 42:23, la sigla finale con l’avviso diritti e la scheda della verifica non le ho guardate a occhio).
 - Pezzi della prof: tagli proposti per Sara: nessuno (pause accorciate, nessun contenuto tolto).
 
 ## 10. File
