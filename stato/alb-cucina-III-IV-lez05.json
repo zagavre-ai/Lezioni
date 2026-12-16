@@ -1,6 +1,10 @@
 {
  "tag": "alb-cucina-III-IV-lez05",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -33,7 +37,11 @@
   {
    "quando": "15/12 08:48",
    "testo": "montati con segnaposto: parti prof (6+intro), schede, approfondimenti, ripassi, glossario, riepilogo; quiz (30) e verifica (10 dal test Excel) scritti in prod/ sul ramo voci. Aspetto 4 voci (QZ_INTRO, VER_INTRO, TORNA1, INTRO_ARG) e 8 acquerelli, poi montaggio finale, controlli e consegna."
+  },
+  {
+   "quando": "16/12 13:22",
+   "testo": "Consegnata su revisione-alb-cucina-III-IV-lez05. Residui: acquerelli v2 (Centro, Nord-Est), timbro intro -22,7 dB"
   }
  ],
- "aggiornato": "2026-12-16 13:22:21"
+ "aggiornato": "2026-12-16 13:22:24"
 }
