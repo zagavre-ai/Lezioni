@@ -6,10 +6,10 @@ Nota: il file CLAUDE.md non era più nel repository all'inizio di questa ripresa
 ## Esito controlli (misurati)
 | | Parte 1 | Parte 2 |
 |---|---|---|
-| durata | 33,3 min | 41,0 min |
+| durata | 33,3 min | 42,5 min |
 | formato | 1920x1080 30 fps | idem |
-| peso | 95 MB | 118 MB |
-| volume | -16,1 LUFS | -16,1 LUFS |
+| peso | 95 MB | 121 MB |
+| volume | -16,1 LUFS | -16,2 LUFS |
 | picco | -1,4 dBTP | -1,2 dBTP |
 | pause mute oltre 2,5 s | nessuna | nessuna |
 | controllo_rapido.py | **ESITO OK** | **ESITO OK** |
@@ -17,10 +17,10 @@ Foglio dei fotogrammi guardato a occhio su entrambe le Parti (fondo bianco, sche
 Timbro: sopra 4 kHz rispetto a sopra 100 Hz = -9,5 dB nel video finale contro -9,6 dB nell'originale (un solo estratto di 60 s: non su ogni Parte).
 
 ## Struttura
-- Due Parti perché il totale (~74 min) supera 65. Le Parti durano 33 e 41 min, cioè meno di 50: con il solo materiale della prof non si poteva allungare. Divisione dopo l'argomento 4; la Parte 2 si apre dopo la sigla con lo «spiegone» (voce A0_INTRO_P2_R2).
+- Due Parti perché il totale (~74 min) supera 65. Le Parti durano 33 e 42,5 min, cioè meno di 50: con il solo materiale della prof non si poteva allungare. Divisione dopo l'argomento 4; la Parte 2 si apre dopo la sigla con lo «spiegone» (voce A0_INTRO_P2_R2).
 - Ordine: sigla, copertina con benvenuto Kore e elenco argomenti, poi per ogni argomento: titolo con jingle, prof (prima metà), approfondimento animato Kore, «Ora torniamo dalla professoressa…», prof (seconda metà), pillola di ripasso con jingle, quiz. Parte 2 in fondo: glossario, ripasso finale, verifica, sigla finale. Parte 1 chiude con una scheda «Fine della Parte 1».
 - Transizioni: 1,2 s con trans.wav e dissolvenza 0,3 s a ogni cambio di pezzo.
-- **Non fatto come da regola:** l'introduzione della prof non sta sopra la copertina (la copertina ha la voce di benvenuto; la prof parte dal titolo del primo argomento). **Nessuna mappa** (il materiale della prof non ne ha: ogni argomento chiude con la pillola). **Nessun compito** (lezioni 2-8): niente intro «Compiti», niente compiti.json. **Mappe finali e PDF delle mappe: non fatti** per lo stesso motivo.
+- **Non fatto come da regola:** l'introduzione della prof non sta sopra la copertina (la copertina ha la voce di benvenuto; la prof parte dal titolo del primo argomento). **Nessuna mappa** (il materiale della prof non ne ha: ogni argomento chiude con la pillola). **Mappe finali e PDF delle mappe: non fatti** (il materiale non ha mappe). I compiti, arrivati dopo, sono nella Parte 2 (vedi aggiornamento).
 
 ## Parole della prof (tagli)
 Tagli solo nelle pause. Pause tra due frasi oltre 1,2 s portate a 0,6 s (e oltre 2,5 s a circa 1 s nelle altre): 35 tagli, 48,6 s in tutto. Tagli fra gli argomenti e al centro di ogni argomento (dove entra l'approfondimento) sempre a fine frase, 0,15 s prima della frase seguente. **Proposta tagli per Sara: nessun taglio di contenuto, la lezione è tutta dentro (tranne le pause).** Tabella di inizio e fine di ogni pezzo:
@@ -52,7 +52,7 @@ Parole chiave (massimo 5) scelte da me per argomento dal PDF.
 Tondo: 62 px originali → 140 px (circa 2,3 volte, un po' oltre «circa 2»), ripulito (rumore, nitidezza). La sorgente è 852x480: il tondo resta morbido.
 
 ## Quiz e verifica
-8 quiz da 5 domande in `quiz_argomenti.json` (scritti da me dal PDF, **da approvare dalla master**). Nel video ogni quiz è una scheda blu di 4 s con il jingle a +0,5 s (non misurato con controllo_jingle.py); le domande le mostra la pagina della lezione. Verifica finale: scheda nel video + `verifica.json` con le 12 domande del test Excel della prof (il file ne ha 12, non 33).
+8 quiz da 5 domande in `quiz_argomenti.json` (scritti da me dal PDF, **da approvare dalla master**). Nel video ogni quiz è una scheda blu di 4 s con il jingle a +0,5 s (non misurato con controllo_jingle.py); le domande le mostra la pagina della lezione. Verifica finale (Parte 2): scheda nel video + `verifica.json` con le 12 domande del test Excel della prof (il file ne ha 12, non 33).
 
 ## Voci Kore
 Riusate le 34 del 22/11 più le 5 nuove (R2, GLOSSARIO, RIPASSO_FINALE). Confrontate con la trascrizione automatica (non ascoltate): 
@@ -70,3 +70,9 @@ Immagini: 9 acquerelli della master, 1376x768 (risoluzione modesta); nessuna fot
 
 ## Non verificato
 Ascolto delle voci; sincronia labbra/voce a 0,04 s (taglio audio e video con la stessa selezione, non misurato); timbro su ogni Parte; sigle (usate quelle del kit, non misurate); bordi voci; scatto jingle quiz a 0,0 s; controllo dell'agente separato descritto sotto.
+
+## Aggiornamento 16/12 · Parte 2 riconsegnata (la Parte 1 non cambia)
+- **Compiti** (nuovi, dalla prof): in fondo alla Parte 2, dopo la sigla finale con l'avviso dei diritti: intro «Compiti» di 3,5 s con jingle (finale.wav senza l'attacco silenzioso, per non avere pause mute), poi una sola voce `COMPITI` con le 5 domande della prof (parole esatte di `compiti.json`) e la riga finale «Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti». Un compito alla volta con il bordo giallo; i tempi di ogni compito sono presi dalla trascrizione della voce (riconosciute tutte le 5 domande e la riga finale). `compiti.json` è nella consegna con il titolo «Tessitura parte I» (senza «Lezione 4», per la regola sul numero di lezione); i testi degli esercizi sono identici a quelli della prof. Tra sigla e intro Compiti non c'è la transizione trans.wav: l'intro ha il suo jingle e la dissolvenza.
+- **Voci R3** montate al posto delle precedenti: A8_RIPASSO_R3, GLOSSARIO_R3, RIPASSO_FINALE_R3. Confronto con la trascrizione automatica (non ascoltate): A8: «E R… Rochelle», «gouge», «Ijacard», «Lynx Lynx», «picquet»; GLOSSARIO: «Urdito», «Tizza», «Cola» per Ordito, Altezza, Boccola; RIPASSO_FINALE: «Jaccar» e «Quarto» non riconosciuto; COMPITI: «Rachel», «magliera». Può essere la trascrizione, ma i nomi stranieri e Boccola/Altezza **vanno ascoltati dalla master** (se sbagliati, `_R4`).
+- Controllo rapido Parte 2 rifatto: ESITO OK, 42,5 min, 121 MB, -16,2 LUFS, -1,2 dBTP, nessuna pausa mute. Foglio dei fotogrammi guardato (metà finale con glossario e compiti). Prima versione dei compiti: pausa mute 2,7-2,8 s tra sigla e intro (il jingle titolo.wav parte in sordina): corretta cambiando jingle.
+- Sottotitoli, timeline e scheda rifatti sul video finale della Parte 2. L'agente separato non ha riguardato questa modifica.
