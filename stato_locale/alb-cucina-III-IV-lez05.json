@@ -1,6 +1,10 @@
 {
  "tag": "alb-cucina-III-IV-lez05",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -18,6 +22,10 @@
   {
    "quando": "16/12 09:13",
    "testo": "acquerelli ricevuti, grazie. Due da rifare (aggiunte in immagini.json): IMG_A4_centro ha scritte in inglese dentro l'immagine (Black Truffles, Crispy Olive Ascolane, Pasta Carbonara...) e IMG_A3_nordest è una riga piccola. Chiedo IMG_A4_centro_v2 e IMG_A3_nordest_v2. Intanto monto con le v1."
+  },
+  {
+   "quando": "16/12 13:22",
+   "testo": "Consegna Parte 1 sul ramo revisione-alb-cucina-III-IV-lez05 (40:22, controllo_rapido OK). Da decidere: 1) acquerelli v2 Centro Italia (scritte inglesi nel disegno) e Nord-Est (piccolo) non arrivati: nel video c'è la v1, mandate le v2 e rifaccio solo l'approfondimento 4 e 3; 2) nel materiale della prof non ci sono compiti né mappe: confermate; 3) nome materia: ho usato quello della prof 'Laboratorio dei servizi enogastronomici - Settore Cucina'; 4) timbro introduzione -22,7 dB (limite -25): ascoltatela."
   }
  ],
  "domande_sara": [],
@@ -29,7 +37,11 @@
   {
    "quando": "15/12 08:48",
    "testo": "montati con segnaposto: parti prof (6+intro), schede, approfondimenti, ripassi, glossario, riepilogo; quiz (30) e verifica (10 dal test Excel) scritti in prod/ sul ramo voci. Aspetto 4 voci (QZ_INTRO, VER_INTRO, TORNA1, INTRO_ARG) e 8 acquerelli, poi montaggio finale, controlli e consegna."
+  },
+  {
+   "quando": "16/12 13:22",
+   "testo": "Consegnata su revisione-alb-cucina-III-IV-lez05. Residui: acquerelli v2 (Centro, Nord-Est), timbro intro -22,7 dB"
   }
  ],
- "aggiornato": "2026-12-16 09:13:39"
+ "aggiornato": "2026-12-16 13:22:24"
 }
