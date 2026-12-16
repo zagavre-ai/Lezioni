@@ -5,7 +5,7 @@
    "stato": "REVISIONATA"
   },
   "2": {
-   "stato": "IN_REVISIONE"
+   "stato": "REVISIONATA"
   }
  },
  "manca": "",
@@ -41,6 +41,10 @@
   {
    "quando": "15/12 14:12",
    "testo": "Voci COMPITI (i 5 compiti in fila, parole esatte) e COMPITI_FINE («Svolgi i compiti qui sotto e premi Consegna…») messe in testi_voci.json sul ramo voci. Intanto preparo il pezzo Compiti in fondo alla Parte 2; quando le voci sono in vox/ ricodifico la Parte 2 e riconsegno _v2."
+  },
+  {
+   "quando": "16/12 08:55",
+   "testo": "Parte 2 _v2 riconsegnata su revisione-moda-tecnologie-III-lez07: aggiunti in fondo intro Compiti, voce COMPITI e riga finale; compiti.json, timeline e scheda rigenerate; controllo_rapido OK. Parte 1 invariata. Mi fermo."
   }
  ],
  "domande_sara": [],
@@ -58,5 +62,5 @@
    "testo": "compiti: pezzo pronto, aspetto voci COMPITI e COMPITI_FINE dalla master"
   }
  ],
- "aggiornato": "2026-12-15 14:18:04"
+ "aggiornato": "2026-12-16 08:55:40"
 }
