@@ -8,12 +8,12 @@ Montaggio rifatto da zero nel modello Gonna / grafica del 22/11 (fondo bianco, c
 |---|---|---|
 | Argomenti | 1–5 | 6–9 |
 | Durata | 40,65 min | 41,57 min |
-| Fotogrammi (durata×30) | 73164 = attesi | 74822 = attesi |
+| Fotogrammi (durata×30) | 73164 = attesi | 77076 = attesi |
 | Formato | 1920×1080, 30 fps, x264 veryfast CRF 19, AAC 192k 48 kHz | idem |
 | Peso | 175 MB | 175 MB |
 | Volume | −16,2 LUFS | −16,2 LUFS |
 | Picco vero | −1,7 dBTP | −1,7 dBTP |
-| Timbro (>4 kHz / >100 Hz), originale −19,1 dB | −19,9 dB | **−20,6 dB** (0,6 dB oltre il −20 indicato; 1,5 dB dall'originale; lontano da −25) |
+| Timbro (>4 kHz / >100 Hz), originale −19,1 dB | −19,9 dB | **−20,4 dB** (0,4 dB oltre il −20 indicato; 1,5 dB dall'originale; lontano da −25) |
 | `controllo_rapido.py` | **ESITO OK** | **ESITO OK** |
 | Jingle quiz (scarto) | +0,003 s (Q1–Q5) | +0,003 s (Q6–Q9) |
 
@@ -47,14 +47,14 @@ La prof ripete spesso gli stessi concetti e usa riempitivi («diciamo», «Um»)
 ## Cose da sapere / NON conformi (dichiarate)
 1. **Parti più corte di 50 min** (40,65 e 41,57): la lezione ha solo 68 min di prof, le schede quiz sono segnaposto di 5 s (quiz sulla piattaforma) e le voci Kore sono brevi. Non allungato (CLAUDE.md §3.6).
 2. **Nessuna mappa**: il PDF della prof è solo testo, nessuna mappa → nessuna mappa inventata (§6). Ogni argomento chiude con la pillola; niente mappa finale e niente PDF delle mappe.
-3. **Nessun compito**: le lezioni 2–8 non ne hanno → niente intro «Compiti», niente `compiti.json`.
+3. **Compiti (v2, 16/12)**: la prof li ha mandati dopo la prima consegna. Aggiunti in fondo alla Parte 2, dopo la sigla finale: intro «Compiti» di 3,5 s con jingle, una sola voce Kore `COMPITI` con i 5 compiti (parole esatte di `compiti.json`), un compito alla volta col bordo giallo (tempi dai silenzi della voce: 0, 11,2, 22,9, 34,2, 47,6 s; guardati 3 fotogrammi), riga finale `COMPITI_FINE`. Il resto della Parte 2 è invariato. `compiti.json` consegnato. Il numero di lezione del titolo del PDF della prof non compare nel video.
 4. **Pillole con meno di 4 righe**: argomento 1 e argomento 3 hanno 2 righe (voci disponibili).
 5. **Approfondimenti animati di 17–32 s** (voci Kore più corte dei 40–60 s richiesti): A1, A2, A3 (lino/prato) e A3b (mercerizzazione), A4 (lana cotta), A5 (cardo), A6 (loto), A7–A9. Sono solo dal materiale; in alcuni non c'è immagine.
 6. **Voci pillola difettose, ancora da rifare**: `A3_R1` (coda in più «il carbonissato…») e `A3_R2` (pronuncia «carbonissaggio» errata) sono usate nella pillola dell'argomento 2 della Parte 1. Rigenerazione richiesta alla master (`A3_R1_R2`, `A3_R2_R2` in `testi_voci.json`, non ancora arrivate): quando arrivano si rifà **solo la Parte 1** (circa 25 min). Le altre 84 voci sono state trascritte e confrontate: nessun'altra difettosa (differenze solo su gergo del riconoscimento vocale).
 7. **Pronuncia dei nomi stranieri** (crock meter, Martindale, Random Tumble Pilling Tester, Solarbox…) NON verificata ascoltando.
 8. **Una card sola oltre 60 s** nell'argomento 9 (77,5 s); argomento 1: 47 s. (non bloccante)
 9. **Tondo della prof**: 192 px, circa 1,4× il tondino originale; la qualità è limitata dall'origine (62 px di diametro).
-10. **Timbro Parte 2** −20,6 dB (vedi tabella).
+10. **Timbro Parte 2** −20,4 dB (vedi tabella).
 11. **Sincronia labbra/voce**: garantita dal taglio identico di video e audio, **non misurata** con strumento.
 12. **Le 10 verifiche card/trascrizione** (bordo giallo ±1 s): allineamento automatico PDF↔parlato con ancore; non fatte a campione a mano.
 13. **Verifica di sbarramento**: nel video solo scheda introduttiva con jingle; le domande sono nel json (come la consegna accettata di Laboratori lez5).
@@ -68,3 +68,7 @@ La prof ripete spesso gli stessi concetti e usa riempitivi («diciamo», «Um»)
 
 ## File consegnati
 Video a pezzi da 90 MB con sha256, `.vtt` (544 e 559 cue; spenti all'avvio), `timeline_ParteN.json`, `scheda_pubblicazione_ParteN.json`, `quiz_argomenti_ParteN.json`, `verifica_finale.json`, fogli dei fotogrammi e `controllo_rapido_*.json`, dispense A4 (`Dispensa_Tecnologie_Lez7_ParteN_A4.pdf`, testo selezionabile, copertina con solo materia e titolo, piè di pagina materia + pagina).
+
+
+## v2 (16/12)
+Solo Parte 2 ricodificata con il pezzo Compiti. Parte 1 invariata. controllo_rapido Parte 2: ESITO OK; jingle quiz +0,003 s; timeline, scheda e vtt rigenerati (i compiti non hanno sottotitoli: voce Kore). La sigla finale ora non è più l'ultimo pezzo: seguono intro e compiti (come CLAUDE.md §3.4).
