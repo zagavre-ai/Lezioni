@@ -2,17 +2,17 @@
  "tag": "moda-tecnologie-III-lez04",
  "parti": {
   "2": {
-   "stato": "IN_MONTAGGIO"
+   "stato": "REVISIONATA"
   }
  },
  "manca": "",
- "serve_master": [
+ "serve_master": [],
+ "domande_sara": [],
+ "note": [
   {
-   "quando": "16/12 06:42",
-   "testo": "Su voci-moda-tecnologie-III-lez04 (commit 68b8e80) ci sono i testi nuovi in testi_voci.json: COMPITI (una voce, parole esatte della prof, riga finale), A8_RIPASSO_R3, GLOSSARIO_R3, RIPASSO_FINALE_R3 (frasi riscritte per la pronuncia; note in NOTE_CHAT.md). Il montaggio Compiti e' pronto: appena arrivano le voci (vox/COMPITI.wav, *_R3.wav) rifaccio solo la Parte 2 e riconsegno. Parte 1 resta com'e' (non contiene quelle voci)."
+   "quando": "16/12 08:54",
+   "testo": "Parte 2 riconsegnata (16/12): compiti in fondo + voci R3. controllo_rapido ESITO OK. Da ascoltare: A8_RIPASSO_R3, GLOSSARIO_R3, RIPASSO_FINALE_R3, COMPITI (nomi stranieri, Boccola, Altezza). Parte 1 invariata."
   }
  ],
- "domande_sara": [],
- "note": [],
- "aggiornato": "2026-12-16 06:42:57"
+ "aggiornato": "2026-12-16 08:54:39"
 }
