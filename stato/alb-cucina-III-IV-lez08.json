@@ -2,7 +2,12 @@
  "tag": "alb-cucina-III-IV-lez08",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "16/12 09:11",
+   "testo": "voci e immagini da generare: ramo voci-alb-cucina-III-IV-lez08, scambio/alb-cucina-III-IV-lez08/testi_voci.json (61 voci) e immagini.json (10 acquerelli). Due note: (1) nome materia: il PDF e il pptx della prof dicono 'Laboratorio dei servizi enogastronomici - Settore Cucina' (singolare), il tuo avvio dice 'Laboratori': uso quello della prof salvo tua indicazione. (2) la lezione dura 53 min: sarà in 2 Parti, la Parte 2 si apre con lo spiegone (voce SPIEGONE_P2 già nei testi). Nessun compito nel materiale. Intanto monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 15/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-16 09:06:44"
+ "aggiornato": "2026-12-16 09:11:49"
 }
