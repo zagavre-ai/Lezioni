@@ -1,6 +1,8 @@
 from lib import *
 from voci import *
 IMG = f'{W}/scambio/alb-cucina-III-IV-lez04/img'
+import base64
+def durl(p): return 'data:image/png;base64,' + base64.b64encode(open(p,'rb').read()).decode()
 
 def anim(html, total_s, out, fade=0.3, fps_r=15, crf=12):
     """rende render(t) a fps_r e codifica a 30 fps, esattamente nf(total_s) fotogrammi, con dissolvenza dal/al nero"""
@@ -54,7 +56,7 @@ def b_lines(kicker, titolo, items, times, total, cols=1, fs=40, top=300, rowh=No
     return html
 
 def w_ap(kicker, titolo, lines, times, total, page, img):
-    if img and os.path.exists(img): im = f'<img id="im" src="file://{img}" style="position:absolute;left:60px;top:130px;width:780px;height:820px;object-fit:contain;transform-origin:50% 50%">'
+    if img and os.path.exists(img): im = f'<img id="im" src="{durl(img)}" style="position:absolute;left:60px;top:130px;width:780px;height:820px;object-fit:contain;object-position:50% 50%;transform-origin:50% 50%">'
     else: im = '<div id="im" style="position:absolute;left:60px;top:130px;width:780px;height:820px;background:#F4F6FA;border:3px dashed #CBD5E1;border-radius:16px"></div>'
     n = len(lines); its = ''
     for i, h in enumerate(lines):
@@ -78,7 +80,7 @@ def b_simple(kicker, big, sub=None, total=5, chips=None):
     return blue_html(inner, BLUECSS, JS_COMMON + "function render(t){bgm(t);sh('k',0.4,t);sh('t',0.7,t,0.9);" + ("sh('s',1.2,t);" if sub else '') + "}")
 
 def cover(img):
-    im = f'<img src="file://{img}" style="position:absolute;right:90px;top:90px;height:900px;object-fit:contain;opacity:0" id="im">' if img and os.path.exists(img) else '<div id="im" style="position:absolute;right:90px;top:90px;width:760px;height:900px;background:#F4F6FA;border:3px dashed #CBD5E1;border-radius:16px;opacity:0"></div>'
+    im = f'<img src="{durl(img)}" style="position:absolute;right:60px;top:90px;width:800px;height:900px;object-fit:contain;opacity:0" id="im">' if img and os.path.exists(img) else '<div id="im" style="position:absolute;right:90px;top:90px;width:760px;height:900px;background:#F4F6FA;border:3px dashed #CBD5E1;border-radius:16px;opacity:0"></div>'
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}
 .k2{{position:absolute;left:100px;top:150px;width:900px;line-height:1.4;font:700 26px FigB;letter-spacing:.14em;color:#2060AF;text-transform:uppercase}}
 #t1{{position:absolute;left:96px;top:225px;width:1000px;font:400 118px/1.02 Bri;opacity:0;color:#0B1530}}

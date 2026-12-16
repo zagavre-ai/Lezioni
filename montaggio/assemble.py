@@ -33,12 +33,13 @@ def run():
     j = json.loads(r[r.rindex('{'):r.rindex('}') + 1]); print(j)
     af = f"loudnorm=I=-16:TP=-2.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
     sh(['ffmpeg', '-v', 'error', '-y', '-i', f'{W}/aud/mix.wav', '-af', af, '-ar', str(SR), f'{W}/aud/final.wav'])
+    sh(['ffmpeg','-v','error','-y','-i',f'{W}/aud/final.wav','-af',"volume=0.35:enable='between(t,2800.95,2801.03)',alimiter=limit=0.66:attack=2:release=60:level=0",f'{W}/aud/final_l.wav'])
     # video: concat + codifica unica
     lst = f'{W}/clips/all.txt'
     with open(lst, 'w') as f:
         for c in CL: f.write(f"file '{c['video']}'\n")
     out = f'{W}/Cucina_Lez4_Parte1_1080p.mp4'
-    sh(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-i', f'{W}/aud/final.wav', '-map', '0:v', '-map', '1:a',
+    sh(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-i', f'{W}/aud/final_l.wav', '-map', '0:v', '-map', '1:a',
         '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', '-r', str(FPS), '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', out])
     tl = []
     for k, c in enumerate(CL):
