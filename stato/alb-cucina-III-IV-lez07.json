@@ -2,13 +2,22 @@
  "tag": "alb-cucina-III-IV-lez07",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "16/12 09:15",
+   "testo": "voci e immagini da generare: ramo voci-alb-cucina-III-IV-lez07, scambio/alb-cucina-III-IV-lez07/ (testi_voci.json 27 voci, immagini.json 12, quiz_argomenti.json da approvare, PIANO_E_ANOMALIE.md). DOMANDE: 1) nome esatto materia: il PDF della prof dice 'Laboratorio dei servizi enogastronomici - Settore Cucina' (singolare), voi 'Laboratori': quale uso? 2) confermi 2 Parti (stima 75-80 min)? 3) nessun file compiti nello zip: niente intro Compiti, ok?"
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
    "quando": "16/12 09:06",
    "testo": "avvio 15/12, modello Gonna"
+  },
+  {
+   "quando": "16/12 09:15",
+   "testo": "trascrizione fatta (50 min, 5 argomenti proposti), richieste caricate"
   }
  ],
- "aggiornato": "2026-12-16 09:06:42"
+ "aggiornato": "2026-12-16 09:15:21"
 }
