@@ -2,7 +2,12 @@
  "tag": "alb-cucina-III-IV-lez09",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "16/12 09:21",
+   "testo": "voci e immagini da generare: ramo voci-alb-cucina-III-IV-lez09, scambio/alb-cucina-III-IV-lez09/testi_voci.json (21 voci), immagini.json (10 acquerelli), quiz_argomenti.json da approvare. Lezione in 2 Parti. Anomalie gia' viste: materia 'Laboratorio dei servizi enogastronomici - Settore Cucina' (PDF) vs 'Laboratori' (nome sigla); la prof dice 75 C al servizio (PDF +65 C); Excel domanda 9 su prima colazione ok."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 15/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-16 09:06:49"
+ "aggiornato": "2026-12-16 09:21:10"
 }
