@@ -1,0 +1,846 @@
+{
+ "INTRO1": {
+  "somiglianza": 1.0,
+  "durata_s": 15.3,
+  "bordo_fine": 0.0,
+  "trascrizione": "Benvenuti alla lezione di Laboratori Tecnologici con la professoressa Piera Caputi. Oggi parliamo di sartoria, il ciclo del lavoro sartoriale, il metraggio, la stabilizzazione, il piazzamento, il taglio e gli elementi del capo.",
+  "gruppo": true
+ },
+ "MP1_1": {
+  "somiglianza": 1.0,
+  "durata_s": 5.87,
+  "bordo_fine": 0.0,
+  "trascrizione": "Dialogo. Parola chiave. Cliente. Per esempio, vestibilità desiderata.",
+  "gruppo": true
+ },
+ "AN2_0": {
+  "somiglianza": 1.0,
+  "durata_s": 2.99,
+  "bordo_fine": 0.0,
+  "trascrizione": "Approfondiamo il metraggio delle gonne.",
+  "gruppo": true
+ },
+ "MP1_2": {
+  "somiglianza": 1.0,
+  "durata_s": 5.94,
+  "bordo_fine": 0.0,
+  "trascrizione": "Preparazione, parola chiave: misure, per esempio tessuto stabilizzato.",
+  "gruppo": true
+ },
+ "AN1_0": {
+  "somiglianza": 1.0,
+  "durata_s": 3.78,
+  "bordo_fine": 0.0,
+  "trascrizione": "Approfondiamo il ciclo in tre momenti.",
+  "gruppo": true
+ },
+ "AN1_1": {
+  "somiglianza": 1.0,
+  "durata_s": 4.96,
+  "bordo_fine": 0.0,
+  "trascrizione": "Misure e tessuto, rilievo, stabilizzazione e cartamodello.",
+  "gruppo": true
+ },
+ "MP1_3": {
+  "somiglianza": 0.842,
+  "durata_s": 6.18,
+  "bordo_fine": 0.0,
+  "trascrizione": "Costruzione parola chiave carta modello, per esempio taglio e imbastitura.",
+  "gruppo": true
+ },
+ "AN2_3": {
+  "somiglianza": 0.909,
+  "durata_s": 6.99,
+  "bordo_fine": 0.0,
+  "trascrizione": "Gonna a terra molto ampia, quattro lunghezze capo, circa 440 centimetri.",
+  "gruppo": true
+ },
+ "AN1_2": {
+  "somiglianza": 0.857,
+  "durata_s": 5.06,
+  "bordo_fine": 0.0,
+  "trascrizione": "Taglio e in vastitura. Dal piazzamento al capo in prima prova.",
+  "gruppo": true
+ },
+ "MP2_0": {
+  "somiglianza": 1.0,
+  "durata_s": 2.54,
+  "bordo_fine": 0.0,
+  "trascrizione": "La mappa, il metraggio.",
+  "gruppo": true
+ },
+ "AN1_3": {
+  "somiglianza": 1.0,
+  "durata_s": 4.69,
+  "bordo_fine": 0.0,
+  "trascrizione": "Cucitura e stiro, cucitura finale e stiro definitivo.",
+  "gruppo": true
+ },
+ "MP1_4": {
+  "somiglianza": 1.0,
+  "durata_s": 5.67,
+  "bordo_fine": 0.0,
+  "trascrizione": "Rifinitura, parola chiave, prove, per esempio cucitura e stiro.",
+  "gruppo": true
+ },
+ "MP2_1": {
+  "somiglianza": 0.909,
+  "durata_s": 6.76,
+  "bordo_fine": 0.0,
+  "trascrizione": "Fattori, parola chiave, modello e taglia. Per esempio, altezza 150 cm.",
+  "gruppo": true
+ },
+ "MP1_0": {
+  "somiglianza": 1.0,
+  "durata_s": 2.72,
+  "bordo_fine": 0.0,
+  "trascrizione": "La mappa il ciclo sartoriale.",
+  "gruppo": true
+ },
+ "MP1_5": {
+  "somiglianza": 1.0,
+  "durata_s": 6.72,
+  "bordo_fine": 0.0,
+  "trascrizione": "Archivio, parola chiave, scheda anagrafica. Per esempio, costi e storico.",
+  "gruppo": true
+ },
+ "R1": {
+  "somiglianza": 0.945,
+  "durata_s": 14.99,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo. Il lavoro sartoriale parte dal dialogo con il cliente. Passa per misure, carta modello, taglio, imbastitura e prove, e si chiude con cucitura, stiro e scheda anagrafica.",
+  "gruppo": true
+ },
+ "AN3_1": {
+  "somiglianza": 1.0,
+  "durata_s": 5.42,
+  "bordo_fine": 0.0,
+  "trascrizione": "Panni bagnati. Per tessuti delicati per composizione o stampa.",
+  "gruppo": true
+ },
+ "MP2_2": {
+  "somiglianza": 1.0,
+  "durata_s": 7.16,
+  "bordo_fine": 0.0,
+  "trascrizione": "Gonne. Parola chiave, lunghezza capo. Per esempio, mini, midi, a terra.",
+  "gruppo": true
+ },
+ "MP3_3": {
+  "somiglianza": 1.0,
+  "durata_s": 5.42,
+  "bordo_fine": 0.0,
+  "trascrizione": "Immersione, parola chiave cotone, per esempio acqua fredda e tiepida.",
+  "gruppo": true
+ },
+ "AN3_2": {
+  "somiglianza": 1.0,
+  "durata_s": 5.22,
+  "bordo_fine": 0.0,
+  "trascrizione": "Immersione: Acqua fredda e poi tiepida, senza detergenti.",
+  "gruppo": true
+ },
+ "MP3_4": {
+  "somiglianza": 1.0,
+  "durata_s": 5.31,
+  "bordo_fine": 0.0,
+  "trascrizione": "Vapore, parola chiave lana, per esempio sul rovescio.",
+  "gruppo": true
+ },
+ "MP2_4": {
+  "somiglianza": 1.0,
+  "durata_s": 5.34,
+  "bordo_fine": 0.0,
+  "trascrizione": "Verso, parola chiave indifferente, per esempio sagome capovolte.",
+  "gruppo": true
+ },
+ "AN3_3": {
+  "somiglianza": 0.875,
+  "durata_s": 3.96,
+  "bordo_fine": 0.0,
+  "trascrizione": "Vapore. Sur rovescio con ferro a bassa temperatura.",
+  "gruppo": true
+ },
+ "MP2_5": {
+  "somiglianza": 0.875,
+  "durata_s": 6.12,
+  "bordo_fine": 0.0,
+  "trascrizione": "Esempi, parola chiave, schort, bermuda, per esempio pinocchietti.",
+  "gruppo": true
+ },
+ "MP3_0": {
+  "somiglianza": 1.0,
+  "durata_s": 3.06,
+  "bordo_fine": 0.0,
+  "trascrizione": "La mappa stabilizzazione.",
+  "gruppo": true
+ },
+ "R3": {
+  "somiglianza": 1.0,
+  "durata_s": 13.6,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo. Si stabilizza il tessuto per evitare restringimenti. Panni bagnati per i delicati, immersione per il cotone, vapore sul rovescio per la lana e le fibre artificiali vegetali.",
+  "gruppo": true
+ },
+ "R2": {
+  "somiglianza": 0.957,
+  "durata_s": 14.4,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo. Il metraggio dipende da modello, taglia e altezza del tessuto. Di solito 150 centimetri. Cambia per gonne, pantaloni, shorts, bermuda e pinocchietti.",
+  "gruppo": true
+ },
+ "MP3_1": {
+  "somiglianza": 1.0,
+  "durata_s": 5.63,
+  "bordo_fine": 0.0,
+  "trascrizione": "Scopo, parola chiave, niente restringimenti. Per esempio, dopo il lavaggio.",
+  "gruppo": true
+ },
+ "AN3_0": {
+  "somiglianza": 1.0,
+  "durata_s": 3.3,
+  "bordo_fine": 0.0,
+  "trascrizione": "Approfondiamo quale tecnica per quale tessuto.",
+  "gruppo": true
+ },
+ "AN4_0": {
+  "somiglianza": 1.0,
+  "durata_s": 2.87,
+  "bordo_fine": 0.0,
+  "trascrizione": "Approfondiamo. Sigle di piegatura.",
+  "gruppo": true
+ },
+ "MP3_2": {
+  "somiglianza": 0.889,
+  "durata_s": 5.49,
+  "bordo_fine": 0.0,
+  "trascrizione": "Panni bagnati, parola chiave, delicati, per esempio 20 ore.",
+  "gruppo": true
+ },
+ "AN4_1": {
+  "somiglianza": 1.0,
+  "durata_s": 5.19,
+  "bordo_fine": 0.0,
+  "trascrizione": "Cimose al centro, due piegature, tessuto completamente doppio.",
+  "gruppo": true
+ },
+ "AN4_2": {
+  "somiglianza": 1.0,
+  "durata_s": 4.51,
+  "bordo_fine": 0.0,
+  "trascrizione": "Cimose distanziate, due piegature, tessuto parzialmente doppio.",
+  "gruppo": true
+ },
+ "AN2_1": {
+  "vecchia": true
+ },
+ "AN2_2": {
+  "vecchia": true
+ },
+ "MP2_3": {
+  "vecchia": true
+ },
+ "AN4_3": {
+  "vecchia": true
+ },
+ "MP4_0": {
+  "vecchia": true
+ },
+ "MP4_1": {
+  "vecchia": true
+ },
+ "MP4_2": {
+  "vecchia": true
+ },
+ "MP4_3": {
+  "vecchia": true
+ },
+ "MP4_4": {
+  "vecchia": true
+ },
+ "MP4_5": {
+  "vecchia": true
+ },
+ "R4": {
+  "vecchia": true
+ },
+ "AN5_0": {
+  "vecchia": true
+ },
+ "AN5_1": {
+  "vecchia": true
+ },
+ "AN5_2": {
+  "vecchia": true
+ },
+ "AN5_3": {
+  "vecchia": true
+ },
+ "MP5_0": {
+  "vecchia": true
+ },
+ "MP5_1": {
+  "vecchia": true
+ },
+ "MP5_2": {
+  "vecchia": true
+ },
+ "MP5_3": {
+  "vecchia": true
+ },
+ "MP5_4": {
+  "vecchia": true
+ },
+ "MP5_5": {
+  "vecchia": true
+ },
+ "R5": {
+  "vecchia": true
+ },
+ "AN6_0": {
+  "vecchia": true
+ },
+ "AN6_1": {
+  "vecchia": true
+ },
+ "AN6_2": {
+  "vecchia": true
+ },
+ "AN6_3": {
+  "vecchia": true
+ },
+ "MP6_0": {
+  "vecchia": true
+ },
+ "MP6_1": {
+  "vecchia": true
+ },
+ "MP6_2": {
+  "vecchia": true
+ },
+ "MP6_3": {
+  "vecchia": true
+ },
+ "MP6_4": {
+  "vecchia": true
+ },
+ "MP6_5": {
+  "vecchia": true
+ },
+ "MP6_6": {
+  "vecchia": true
+ },
+ "R6": {
+  "vecchia": true
+ },
+ "GL1_0": {
+  "vecchia": true
+ },
+ "GL1_1": {
+  "vecchia": true
+ },
+ "GL1_2": {
+  "vecchia": true
+ },
+ "GL1_3": {
+  "vecchia": true
+ },
+ "GL1_4": {
+  "vecchia": true
+ },
+ "GL1_5": {
+  "vecchia": true
+ },
+ "GL1_6": {
+  "vecchia": true
+ },
+ "GL1_7": {
+  "vecchia": true
+ },
+ "GL1_8": {
+  "vecchia": true
+ },
+ "MPF1_0": {
+  "vecchia": true
+ },
+ "MPF1_1": {
+  "vecchia": true
+ },
+ "MPF1_2": {
+  "vecchia": true
+ },
+ "MPF1_3": {
+  "vecchia": true
+ },
+ "MPF1_4": {
+  "vecchia": true
+ },
+ "MPF1_5": {
+  "vecchia": true
+ },
+ "RF1_0": {
+  "vecchia": true
+ },
+ "RF1_1": {
+  "vecchia": true
+ },
+ "RF1_2": {
+  "vecchia": true
+ },
+ "RF1_3": {
+  "vecchia": true
+ },
+ "RF1_4": {
+  "vecchia": true
+ },
+ "RF1_5": {
+  "vecchia": true
+ },
+ "RF1_6": {
+  "vecchia": true
+ },
+ "FIN1": {
+  "vecchia": true
+ },
+ "INTRO2": {
+  "vecchia": true
+ },
+ "RPR2_0": {
+  "vecchia": true
+ },
+ "RPR2_1": {
+  "vecchia": true
+ },
+ "RPR2_2": {
+  "vecchia": true
+ },
+ "RPR2_3": {
+  "vecchia": true
+ },
+ "RPR2_4": {
+  "vecchia": true
+ },
+ "RPR2_5": {
+  "vecchia": true
+ },
+ "RPR2_6": {
+  "vecchia": true
+ },
+ "AN7_0": {
+  "vecchia": true
+ },
+ "AN7_1": {
+  "vecchia": true
+ },
+ "AN7_2": {
+  "vecchia": true
+ },
+ "AN7_3": {
+  "vecchia": true
+ },
+ "MP7_0": {
+  "vecchia": true
+ },
+ "MP7_1": {
+  "vecchia": true
+ },
+ "MP7_2": {
+  "vecchia": true
+ },
+ "MP7_3": {
+  "vecchia": true
+ },
+ "MP7_4": {
+  "vecchia": true
+ },
+ "MP7_5": {
+  "vecchia": true
+ },
+ "R7": {
+  "vecchia": true
+ },
+ "AN8_0": {
+  "vecchia": true
+ },
+ "AN8_1": {
+  "vecchia": true
+ },
+ "AN8_2": {
+  "vecchia": true
+ },
+ "AN8_3": {
+  "vecchia": true
+ },
+ "MP8_0": {
+  "vecchia": true
+ },
+ "MP8_1": {
+  "vecchia": true
+ },
+ "MP8_2": {
+  "vecchia": true
+ },
+ "MP8_3": {
+  "vecchia": true
+ },
+ "MP8_4": {
+  "vecchia": true
+ },
+ "MP8_5": {
+  "vecchia": true
+ },
+ "R8": {
+  "vecchia": true
+ },
+ "AN9_0": {
+  "vecchia": true
+ },
+ "AN9_1": {
+  "vecchia": true
+ },
+ "AN9_2": {
+  "vecchia": true
+ },
+ "AN9_3": {
+  "vecchia": true
+ },
+ "MP9_0": {
+  "vecchia": true
+ },
+ "MP9_1": {
+  "vecchia": true
+ },
+ "MP9_2": {
+  "vecchia": true
+ },
+ "MP9_3": {
+  "vecchia": true
+ },
+ "MP9_4": {
+  "vecchia": true
+ },
+ "MP9_5": {
+  "vecchia": true
+ },
+ "MP9_6": {
+  "vecchia": true
+ },
+ "R9": {
+  "vecchia": true
+ },
+ "AN10_0": {
+  "vecchia": true
+ },
+ "AN10_1": {
+  "vecchia": true
+ },
+ "AN10_2": {
+  "vecchia": true
+ },
+ "AN10_3": {
+  "vecchia": true
+ },
+ "MP10_0": {
+  "vecchia": true
+ },
+ "MP10_1": {
+  "vecchia": true
+ },
+ "MP10_2": {
+  "vecchia": true
+ },
+ "MP10_3": {
+  "vecchia": true
+ },
+ "MP10_4": {
+  "vecchia": true
+ },
+ "MP10_5": {
+  "vecchia": true
+ },
+ "R10": {
+  "vecchia": true
+ },
+ "GL2_0": {
+  "vecchia": true
+ },
+ "GL2_1": {
+  "vecchia": true
+ },
+ "GL2_2": {
+  "vecchia": true
+ },
+ "GL2_3": {
+  "vecchia": true
+ },
+ "GL2_4": {
+  "vecchia": true
+ },
+ "GL2_5": {
+  "vecchia": true
+ },
+ "GL2_6": {
+  "vecchia": true
+ },
+ "GL2_7": {
+  "vecchia": true
+ },
+ "GL2_8": {
+  "vecchia": true
+ },
+ "MPF2_0": {
+  "vecchia": true
+ },
+ "MPF2_1": {
+  "vecchia": true
+ },
+ "MPF2_2": {
+  "vecchia": true
+ },
+ "MPF2_3": {
+  "vecchia": true
+ },
+ "MPF2_4": {
+  "vecchia": true
+ },
+ "MPF2_5": {
+  "vecchia": true
+ },
+ "RF2_0": {
+  "vecchia": true
+ },
+ "RF2_7": {
+  "vecchia": true
+ },
+ "RF2_8": {
+  "vecchia": true
+ },
+ "RF2_9": {
+  "vecchia": true
+ },
+ "RF2_10": {
+  "vecchia": true
+ },
+ "FIN2": {
+  "vecchia": true
+ },
+ "COMP1": {
+  "vecchia": true
+ },
+ "SC1_1": {
+  "vecchia": true
+ },
+ "SC1_2": {
+  "vecchia": true
+ },
+ "SC1_3": {
+  "vecchia": true
+ },
+ "SC1_4": {
+  "vecchia": true
+ },
+ "SC1_5": {
+  "vecchia": true
+ },
+ "SC1_6": {
+  "vecchia": true
+ },
+ "SC2_1": {
+  "vecchia": true
+ },
+ "SC2_2": {
+  "vecchia": true
+ },
+ "SC2_3": {
+  "vecchia": true
+ },
+ "SC2_4": {
+  "vecchia": true
+ },
+ "SC2_5": {
+  "vecchia": true
+ },
+ "SC2_6": {
+  "vecchia": true
+ },
+ "SC3_1": {
+  "vecchia": true
+ },
+ "SC3_2": {
+  "vecchia": true
+ },
+ "SC3_3": {
+  "vecchia": true
+ },
+ "SC3_4": {
+  "vecchia": true
+ },
+ "SC4_1": {
+  "vecchia": true
+ },
+ "SC4_2": {
+  "vecchia": true
+ },
+ "SC4_3": {
+  "vecchia": true
+ },
+ "SC4_4": {
+  "vecchia": true
+ },
+ "SC4_5": {
+  "vecchia": true
+ },
+ "SC4_6": {
+  "vecchia": true
+ },
+ "SC4_7": {
+  "vecchia": true
+ },
+ "SC5_1": {
+  "vecchia": true
+ },
+ "SC5_2": {
+  "vecchia": true
+ },
+ "SC5_3": {
+  "vecchia": true
+ },
+ "SC5_4": {
+  "vecchia": true
+ },
+ "SC5_5": {
+  "vecchia": true
+ },
+ "SC5_6": {
+  "vecchia": true
+ },
+ "SC6_1": {
+  "vecchia": true
+ },
+ "SC6_2": {
+  "vecchia": true
+ },
+ "SC6_3": {
+  "vecchia": true
+ },
+ "SC6_4": {
+  "vecchia": true
+ },
+ "SC6_5": {
+  "vecchia": true
+ },
+ "SC6_6": {
+  "vecchia": true
+ },
+ "SC6_7": {
+  "vecchia": true
+ },
+ "SC7_1": {
+  "vecchia": true
+ },
+ "SC7_2": {
+  "vecchia": true
+ },
+ "SC7_3": {
+  "vecchia": true
+ },
+ "SC7_4": {
+  "vecchia": true
+ },
+ "SC7_5": {
+  "vecchia": true
+ },
+ "SC7_6": {
+  "vecchia": true
+ },
+ "SC7_7": {
+  "vecchia": true
+ },
+ "SC8_1": {
+  "vecchia": true
+ },
+ "SC8_2": {
+  "vecchia": true
+ },
+ "SC8_3": {
+  "vecchia": true
+ },
+ "SC8_4": {
+  "vecchia": true
+ },
+ "SC8_5": {
+  "vecchia": true
+ },
+ "SC8_6": {
+  "vecchia": true
+ },
+ "SC8_7": {
+  "vecchia": true
+ },
+ "SC9_1": {
+  "vecchia": true
+ },
+ "SC9_2": {
+  "vecchia": true
+ },
+ "SC9_3": {
+  "vecchia": true
+ },
+ "SC9_4": {
+  "vecchia": true
+ },
+ "SC9_5": {
+  "vecchia": true
+ },
+ "SC9_6": {
+  "vecchia": true
+ },
+ "SC9_7": {
+  "vecchia": true
+ },
+ "SC10_1": {
+  "vecchia": true
+ },
+ "SC10_2": {
+  "vecchia": true
+ },
+ "SC10_3": {
+  "vecchia": true
+ },
+ "SC10_4": {
+  "vecchia": true
+ },
+ "SC10_5": {
+  "vecchia": true
+ },
+ "SC10_6": {
+  "vecchia": true
+ },
+ "INTRO1_N": {
+  "somiglianza": 1.0,
+  "durata_s": 14.71,
+  "bordo_fine": 0.0,
+  "trascrizione": "Benvenuti alla lezione di Laboratori Tecnologici ed Esercitazione. Oggi parliamo di sartoria, il ciclo del lavoro sartoriale, il metraggio, la stabilizzazione, il piazzamento, il taglio e gli elementi del capo.",
+  "gruppo": true
+ },
+ "INTRO2_N": {
+  "somiglianza": 1.0,
+  "durata_s": 13.58,
+  "bordo_fine": 0.0,
+  "trascrizione": "Benvenuti alla seconda parte della lezione di Laboratori Tecnologici ed Esercitazione. Parliamo di mercerie e finiture, di cucitura a mano, della macchina per cucire, dello stiro e della scheda anagrafica.",
+  "gruppo": true
+ },
+ "RIT_0": {
+  "somiglianza": 1.0,
+  "durata_s": 2.26,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ora torniamo dalla professoressa.",
+  "gruppo": true
+ },
+ "VER_0": {
+  "somiglianza": 0.833,
+  "durata_s": 5.67,
+  "bordo_fine": 0.0,
+  "trascrizione": "Verifica finale. Per superarla serve almeno l'80% di risposte giuste.",
+  "gruppo": true
+ }
+}
