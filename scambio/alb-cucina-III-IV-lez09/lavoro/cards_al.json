@@ -1,0 +1,1915 @@
+[
+ {
+  "i": 0,
+  "testo": "Il materiale approfondisce le diverse tipologie di ristorazione commerciale e collettiva, l'organizzazione tecnica di banchetti e buffet e l'evoluzione delle figure professionali e della parità di genere nel settore.",
+  "seg": [
+   0,
+   2
+  ],
+  "t0": 2.12,
+  "t1": 29.86
+ },
+ {
+  "i": 1,
+  "testo": "Il ristorante è definito come un pubblico esercizio dove si servono pasti completi dietro pagamento, e in Italia la legge 287/1991 classifica i pubblici esercizi in quattro categorie principali:",
+  "seg": [
+   3,
+   6
+  ],
+  "t0": 30.18,
+  "t1": 52.45
+ },
+ {
+  "i": 2,
+  "testo": "Esercizi di ristorazione per la somministrazione di pasti e bevande, comprese quelle alcoliche di ogni gradazione.",
+  "seg": [
+   8,
+   10
+  ],
+  "t0": 58.37,
+  "t1": 77.63
+ },
+ {
+  "i": 3,
+  "testo": "Esercizi per la somministrazione di bevande, comprese quelle alcoliche, e di prodotti di gastronomia.",
+  "seg": [
+   12,
+   12
+  ],
+  "t0": 80.13,
+  "t1": 92.48
+ },
+ {
+  "i": 4,
+  "testo": "Esercizi in cui la somministrazione è congiunta ad attività di intrattenimento e svago, come sale da ballo o locali notturni.",
+  "seg": [
+   13,
+   14
+  ],
+  "t0": 93.45,
+  "t1": 107.27
+ },
+ {
+  "i": 5,
+  "testo": "Esercizi in cui è esclusa la somministrazione di bevande alcoliche, come i bar all’interno di ospedali o scuole.",
+  "seg": [
+   16,
+   16
+  ],
+  "t0": 109.57,
+  "t1": 123.27
+ },
+ {
+  "i": 6,
+  "testo": "Le motivazioni che spingono a fruire di un servizio ristorativo possono essere il soddisfacimento di un bisogno primario, come nel caso di lavoratori e studenti, o di un bisogno di piacere, per vivere un'esperienza sociale o gustare buon cibo.",
+  "seg": [
+   17,
+   19
+  ],
+  "t0": 123.78,
+  "t1": 165.22
+ },
+ {
+  "i": 7,
+  "testo": "Il comparto si divide in due grandi segmenti: la ristorazione commerciale o gastronomica e la ristorazione collettiva o di necessità.",
+  "seg": [
+   20,
+   22
+  ],
+  "t0": 166.05,
+  "t1": 202.95
+ },
+ {
+  "i": 8,
+  "testo": "La prima si rivolge a una clientela varia che sceglie autonomamente dove e cosa mangiare, con pasti solitamente consumati nello stesso luogo in cui sono prodotti.",
+  "seg": [
+   23,
+   27
+  ],
+  "t0": 203.91,
+  "t1": 227.49
+ },
+ {
+  "i": 9,
+  "testo": "La seconda è destinata a un pubblico selezionato appartenente a categorie definite, come degenti o carcerati, e comprende mense, ristorazione scolastica e la ristorazione viaggiante su aerei, navi e treni.",
+  "seg": [
+   28,
+   32
+  ],
+  "t0": 227.91,
+  "t1": 283.33
+ },
+ {
+  "i": 10,
+  "testo": "La ristorazione commerciale comprende la ristorazione tradizionale, caratterizzata da un servizio che può essere formale o semplice e da una cucina spesso legata al territorio.",
+  "seg": [
+   33,
+   34
+  ],
+  "t0": 283.81,
+  "t1": 305.76
+ },
+ {
+  "i": 11,
+  "testo": "I ristoranti classici ed eleganti offrono diversi tipi di cucina e un servizio curato, mentre le trattorie e locande propongono piatti tipici in un ambiente familiare.",
+  "seg": [
+   35,
+   37
+  ],
+  "t0": 306.31,
+  "t1": 334.05
+ },
+ {
+  "i": 12,
+  "testo": "Le osterie e cantine si sono evolute dalla mescita del vino alla proposta di piatti casalinghi, mentre le pizzerie spaziano dai modelli a gestione familiare alle moderne pizzerie gourmet.",
+  "seg": [
+   38,
+   40
+  ],
+  "t0": 334.69,
+  "t1": 369.41
+ },
+ {
+  "i": 13,
+  "testo": "Le gastronomie, rosticcerie e street food offrono cibi pronti al consumo o ricette tradizionali vendute per strada, come trippa o arancini.",
+  "seg": [
+   41,
+   43
+  ],
+  "t0": 370.12,
+  "t1": 405.6
+ },
+ {
+  "i": 14,
+  "testo": "Gli agriturismi e country house valorizzano i prodotti del territorio e l'attività agricola, mentre i bistrot e brasserie ricalcano lo stile francese con pasti veloci ma curati.",
+  "seg": [
+   44,
+   46
+  ],
+  "t0": 406.53,
+  "t1": 431.3
+ },
+ {
+  "i": 15,
+  "testo": "Il panorama è completato dalle birrerie, dalle enoteche focalizzate sulla mescita del vino, dalle pasticcerie e da varie tipologie di bar, tra cui lounge bar e i caffè storici situati nei centri cittadini.",
+  "seg": [
+   48,
+   50
+  ],
+  "t0": 437.48,
+  "t1": 460.48
+ },
+ {
+  "i": 16,
+  "testo": "La ristorazione di alta qualità si distingue per i ristoranti gourmet con personale altamente qualificato e i ristoranti d'albergo che offrono servizi per la clientela interna ed esterna.",
+  "seg": [
+   52,
+   53
+  ],
+  "t0": 469.93,
+  "t1": 484.61
+ },
+ {
+  "i": 17,
+  "testo": "La ristorazione a tema comprende locali come i ristoranti etnici, vegetariani o salutisti, mentre la ristorazione d'intrattenimento o eatertainment unisce il cibo a spettacoli in cabaret bar, piano bar o internet café.",
+  "seg": [
+   54,
+   58
+  ],
+  "t0": 485.38,
+  "t1": 526.85
+ },
+ {
+  "i": 18,
+  "testo": "Un segmento moderno è rappresentato dalla neoristorazione, che include modelli di servizio rapidi e spesso standardizzati come:",
+  "seg": [
+   59,
+   59
+  ],
+  "t0": 528.33,
+  "t1": 543.46
+ },
+ {
+  "i": 19,
+  "testo": "Fast food basati su cibi standardizzati e formule di franchising.",
+  "seg": [
+   60,
+   60
+  ],
+  "t0": 543.94,
+  "t1": 550.08
+ },
+ {
+  "i": 20,
+  "testo": "Paninoteche, tavole calde e snack bar per consumi veloci al banco.",
+  "seg": [
+   61,
+   61
+  ],
+  "t0": 550.66,
+  "t1": 556.42
+ },
+ {
+  "i": 21,
+  "testo": "Pub e gastropub con un'ampia scelta di birre e cucina curata.",
+  "seg": [
+   62,
+   62
+  ],
+  "t0": 556.84,
+  "t1": 563.14
+ },
+ {
+  "i": 22,
+  "testo": "Kebab o doner kebab, locali economici molto diffusi.",
+  "seg": [
+   63,
+   63
+  ],
+  "t0": 563.85,
+  "t1": 570.56
+ },
+ {
+  "i": 23,
+  "testo": "Crêperie e baguetterie specializzate in preparazioni dolci o salate.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 24,
+  "testo": "Self-service, che possono essere di tipo lineare, coffee shop o a isola con modelli free flow.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 25,
+  "testo": "Infine, si distinguono la ristorazione a domicilio o food delivery, gestita spesso tramite applicazioni digitali, e le imprese di catering e banqueting, specializzate nella produzione, trasporto e servizio di pasti per eventi e cerimonie.",
+  "seg": [
+   65,
+   70
+  ],
+  "t0": 582.18,
+  "t1": 637.83
+ },
+ {
+  "i": 26,
+  "testo": "La figura professionale del cuoco è caratterizzata da una spiccata versatilità che consente di operare in numerose tipologie di strutture, appartenenti sia al comparto della ristorazione commerciale che a quello della ristorazione collettiva.",
+  "seg": [
+   71,
+   76
+  ],
+  "t0": 638.6,
+  "t1": 690.27
+ },
+ {
+  "i": 27,
+  "testo": "La scelta dell'ambiente lavorativo ideale deve basarsi su un'attenta analisi delle proprie abilità, delle aspirazioni personali e degli obiettivi umani e professionali che si intendono raggiungere.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 28,
+  "testo": "È possibile classificare le diverse opportunità d'impiego nel modo seguente: ristoranti gourmet e di lusso, che richiedono una forte propensione al sacrificio, precisione estrema e la capacità di lavorare in una brigata organizzata su ricette tecniche e sofisticate.",
+  "seg": [
+   77,
+   82
+  ],
+  "t0": 690.79,
+  "t1": 728.67
+ },
+ {
+  "i": 29,
+  "testo": "Ristorazione tradizionale, che comprende locali con ampie capacità di ricezione dove il lavoro può risultare fisicamente impegnativo ma permette di operare con menù legati alla tradizione del territorio.",
+  "seg": [
+   83,
+   85
+  ],
+  "t0": 729.13,
+  "t1": 752.16
+ },
+ {
+  "i": 30,
+  "testo": "Piccole strutture o gestioni familiari, che offrono al professionista una maggiore autonomia decisionale e la possibilità di ricoprire più ruoli all'interno della cucina.",
+  "seg": [
+   86,
+   87
+  ],
+  "t0": 752.9,
+  "t1": 770.63
+ },
+ {
+  "i": 31,
+  "testo": "Aziende agrituristiche, ideali per chi ricerca un legame profondo con la campagna e desidera valorizzare l'utilizzo di alimenti autoprodotte dall'azienda stessa.",
+  "seg": [
+   88,
+   89
+  ],
+  "t0": 771.24,
+  "t1": 791.14
+ },
+ {
+  "i": 32,
+  "testo": "Cucine specializzate, come pizzerie, paninoteche o rosticcerie, nelle quali ci si focalizza su una specifica specialità gastronomica mantenendo spesso un contatto diretto con il cliente.",
+  "seg": [
+   90,
+   91
+  ],
+  "t0": 791.94,
+  "t1": 805.03
+ },
+ {
+  "i": 33,
+  "testo": "Ristorazione collettiva, un settore che prevede la gestione di grandi volumi di pasti per comunità come scuole o ospedali, richiedendo la collaborazione con esperti dietologi.",
+  "seg": [
+   94,
+   97
+  ],
+  "t0": 820.45,
+  "t1": 852.16
+ },
+ {
+  "i": 34,
+  "testo": "Mentre la ristorazione commerciale si confronta con un pubblico vario e richiede un'alta dose di creatività, operare nella ristorazione collettiva offre spesso il vantaggio di orari più programmati e regolari.",
+  "seg": [
+   98,
+   98
+  ],
+  "t0": 852.84,
+  "t1": 863.65
+ },
+ {
+  "i": 35,
+  "testo": "Questa tipologia di servizio permette infatti una migliore organizzazione della vita privata, risultando meno stressante per chi desidera una stabilità operativa definita.",
+  "seg": [
+   99,
+   101
+  ],
+  "t0": 864.2,
+  "t1": 883.84
+ },
+ {
+  "i": 36,
+  "testo": "Ogni scelta professionale deve quindi essere ponderata in base alle proprie attitudini caratteriali e alla tipologia di esperienza che si desidera vivere quotidianamente nel mondo del lavoro.",
+  "seg": [
+   102,
+   103
+  ],
+  "t0": 884.77,
+  "t1": 906.79
+ },
+ {
+  "i": 37,
+  "testo": "La ristorazione collettiva si distingue da quella commerciale perché si rivolge a tipologie di persone ben definite in gruppi omogenei appartenenti a una stessa categoria, come studenti, carcerati o degenti in strutture ospedaliere.",
+  "seg": [
+   106,
+   108
+  ],
+  "t0": 925.77,
+  "t1": 960.39
+ },
+ {
+  "i": 38,
+  "testo": "Generalmente questo comparto è conosciuto come servizio di catering, ma il termine corretto comprende anche il servizio di sala a tavola.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 39,
+  "testo": "Questo tipo di ristorazione risponde a una domanda fatta da committenti di natura giuridica e possiede caratteristiche di continuità, poiché il servizio non può essere interrotto, e di sistematicità, dovendo essere personalizzato per l'utenza specifica.",
+  "seg": [
+   109,
+   114
+  ],
+  "t0": 960.87,
+  "t1": 1006.66
+ },
+ {
+  "i": 40,
+  "testo": "Lo sviluppo di questo settore nel dopoguerra è legato a fattori come l’industrializzazione, l’emancipazione femminile, l'aumento della scolarizzazione e la riduzione dei componenti familiari con il passaggio a famiglie mononucleari.",
+  "seg": [
+   115,
+   116
+  ],
+  "t0": 1007.21,
+  "t1": 1040.28
+ },
+ {
+  "i": 41,
+  "testo": "L'organizzazione del servizio coinvolge tre figure principali: il committente, ovvero l'ente o l'istituzione che richiede il servizio; il fornitore, rappresentato dall'impresa di ristorazione che presta il servizio.",
+  "seg": [
+   117,
+   117
+  ],
+  "t0": 1041.16,
+  "t1": 1061.08
+ },
+ {
+  "i": 42,
+  "testo": "I commissionari, che costituiscono il gruppo di persone che usufruisce dei pasti.",
+  "seg": [
+   118,
+   118
+  ],
+  "t0": 1061.16,
+  "t1": 1066.95
+ },
+ {
+  "i": 43,
+  "testo": "Le imprese che operano in questo settore somministrano i pasti solitamente in un luogo diverso rispetto a quello di produzione adottando vari sistemi organizzativi.",
+  "seg": [
+   119,
+   119
+  ],
+  "t0": 1067.85,
+  "t1": 1079.01
+ },
+ {
+  "i": 44,
+  "testo": "Nel sistema di gestione diretto della cucina del cliente, il fornitore utilizza i locali mensa messi a disposizione dal committente gestendo i cuochi e il personale.",
+  "seg": [
+   121,
+   121
+  ],
+  "t0": 1082.89,
+  "t1": 1099.17
+ },
+ {
+  "i": 45,
+  "testo": "I principali sistemi di produzione e distribuzione si classificano in: legame fresco- caldo o convenzionale, denominato anche cook & serve, in cui la preparazione e la distribuzione avvengono lo stesso giorno.",
+  "seg": [
+   122,
+   124
+  ],
+  "t0": 1099.75,
+  "t1": 1126.91
+ },
+ {
+  "i": 46,
+  "testo": "Sistema just in time, dove le lavorazioni preliminari si svolgono in un centro di cottura e le cotture finali avvengono in una cucina satellite presso il cliente.",
+  "seg": [
+   125,
+   125
+  ],
+  "t0": 1127.24,
+  "t1": 1141.51
+ },
+ {
+  "i": 47,
+  "testo": "Sistema in legame differito e veicolato, in cui i pasti sono prodotti in un centro di cottura centralizzato e trasportati in contenitori monoporzione o pluriporzione.",
+  "seg": [
+   128,
+   129
+  ],
+  "t0": 1168.36,
+  "t1": 1193.08
+ },
+ {
+  "i": 48,
+  "testo": "Sistema cook & hold, dove i pasti caldi sono mantenuti e trasportati senza mai scendere sotto la temperatura di +65 °C.",
+  "seg": [
+   130,
+   130
+  ],
+  "t0": 1194.09,
+  "t1": 1209.12
+ },
+ {
+  "i": 49,
+  "testo": "Legame fresco-refrigerato o cook & chill, che prevede l'abbattimento rapido della temperatura a +3 °C e la successiva rigenerazione.",
+  "seg": [
+   131,
+   132
+  ],
+  "t0": 1209.48,
+  "t1": 1232.23
+ },
+ {
+  "i": 50,
+  "testo": "Legame fresco-congelato o cook & freeze, simile al cook & chill ma con surgelazione a -18 °C per consentire tempi di conservazione prolungati.",
+  "seg": [
+   133,
+   134
+  ],
+  "t0": 1232.81,
+  "t1": 1257.31
+ },
+ {
+  "i": 51,
+  "testo": "Sistema dei buoni pasto o ticket restaurant, che permette ai dipendenti di scegliere liberamente il locale dove mangiare tramite titoli di credito emessi da società erogatrici.",
+  "seg": [
+   135,
+   140
+  ],
+  "t0": 1257.99,
+  "t1": 1285.86
+ },
+ {
+  "i": 52,
+  "testo": "In ogni fase è fondamentale rispettare la catena del caldo o del freddo per evitare sbalzi termici che comprometterebbero i requisiti igienico-sanitari.",
+  "seg": [
+   148,
+   148
+  ],
+  "t0": 1338.44,
+  "t1": 1363.61
+ },
+ {
+  "i": 53,
+  "testo": "Nei sistemi che prevedono la rigenerazione, il cibo deve raggiungere una temperatura interna di circa +80 °C e arrivare al servizio con una temperatura non inferiore ai +65 °C.",
+  "seg": [
+   149,
+   151
+  ],
+  "t0": 1364.33,
+  "t1": 1391.01
+ },
+ {
+  "i": 54,
+  "testo": "La ristorazione collettiva si suddivide in differenti ambiti d'intervento che spaziano dal mondo del lavoro a quello del trasporto e della salute:",
+  "seg": [
+   152,
+   153
+  ],
+  "t0": 1391.91,
+  "t1": 1405.25
+ },
+ {
+  "i": 55,
+  "testo": "Ristorazione aziendale.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 56,
+  "testo": "Ristorazione socio-sanitaria.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 57,
+  "testo": "Ristorazione scolastica.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 58,
+  "testo": "Ristorazione comunitaria o assistenziale.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 59,
+  "testo": "Ristorazione viaggiante o su mezzi di trasporto.",
+  "seg": [
+   154,
+   154
+  ],
+  "t0": 1405.73,
+  "t1": 1424.07
+ },
+ {
+  "i": 60,
+  "testo": "Catering industriale.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 61,
+  "testo": "Catering per eventi.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 62,
+  "testo": "La ristorazione aziendale si rivolge ai dipendenti durante la pausa pranzo e può essere gestita con sistemi diretti, convenzionati o tramite l'utilizzo di buoni pasto.",
+  "seg": [
+   155,
+   156
+  ],
+  "t0": 1425.41,
+  "t1": 1441.76
+ },
+ {
+  "i": 63,
+  "testo": "Questo settore si è evoluto significativamente, passando dalle mense interne alle grandi fabbriche a moderni servizi di esternalizzazione.",
+  "seg": [
+   157,
+   159
+  ],
+  "t0": 1442.34,
+  "t1": 1467.17
+ },
+ {
+  "i": 64,
+  "testo": "Le imprese devono considerare alcuni fattori fondamentali per soddisfare questa tipologia di utenza: la pausa pranzo ha tempi brevi, rendendo necessario un servizio estremamente rapido.",
+  "seg": [
+   161,
+   163
+  ],
+  "t0": 1471.08,
+  "t1": 1504.83
+ },
+ {
+  "i": 65,
+  "testo": "I piatti non devono essere troppo calorici per garantire menù equilibrati e leggeri.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 66,
+  "testo": "L'offerta gastronomica deve essere variata costantemente attraverso l'uso di menù ciclici.",
+  "seg": [
+   164,
+   164
+  ],
+  "t0": 1505.06,
+  "t1": 1513.47
+ },
+ {
+  "i": 67,
+  "testo": "I pasti devono essere economici pur mantenendo standard elevati nelle materie prime.",
+  "seg": [
+   165,
+   167
+  ],
+  "t0": 1513.96,
+  "t1": 1526.75
+ },
+ {
+  "i": 68,
+  "testo": "Il comparto della ristorazione socio-sanitaria serve degenti ospedalieri e ospiti di case di cura o di soggiorno per anziani.",
+  "seg": [
+   169,
+   169
+  ],
+  "t0": 1529.61,
+  "t1": 1539.33
+ },
+ {
+  "i": 69,
+  "testo": "Si tratta di un settore complesso da gestire per la varietà dell'utenza e la necessità di seguire regimi alimentari precisi.",
+  "seg": [
+   170,
+   170
+  ],
+  "t0": 1540.42,
+  "t1": 1556.48
+ },
+ {
+  "i": 70,
+  "testo": "L'azienda deve essere in grado di: garantire pietanze in linea con la terapia e le specifiche necessità dietetiche dei pazienti.",
+  "seg": [
+   171,
+   171
+  ],
+  "t0": 1556.93,
+  "t1": 1572.19
+ },
+ {
+  "i": 71,
+  "testo": "Curare l'aspetto estetico del piatto per stimolare l'appetito di persone spesso debilitate.",
+  "seg": [
+   172,
+   172
+  ],
+  "t0": 1572.65,
+  "t1": 1586.85
+ },
+ {
+  "i": 72,
+  "testo": "Ottimizzare l'aspetto organolettico nonostante le restrizioni tipiche delle diete iposodiche.",
+  "seg": [
+   173,
+   173
+  ],
+  "t0": 1587.65,
+  "t1": 1594.98
+ },
+ {
+  "i": 73,
+  "testo": "Collaborare attivamente con il personale sanitario e i dietologi per migliorare il servizio.",
+  "seg": [
+   174,
+   175
+  ],
+  "t0": 1595.53,
+  "t1": 1613.67
+ },
+ {
+  "i": 74,
+  "testo": "La ristorazione scolastica interessa tutti gli studenti, dalla scuola dell'infanzia all'università, seguendo le linee guida fornite dalle ASL e i parametri LARN. L'iter burocratico per prestare questo servizio prevede fasi rigide:",
+  "seg": [
+   176,
+   177
+  ],
+  "t0": 1614.28,
+  "t1": 1640.8
+ },
+ {
+  "i": 75,
+  "testo": "L'ente o l'istituzione indice un bando di gara d'appalto pubblico.",
+  "seg": [
+   178,
+   178
+  ],
+  "t0": 1641.35,
+  "t1": 1650.31
+ },
+ {
+  "i": 76,
+  "testo": "Viene redatto un capitolato d'appalto che definisce regole, dati e limiti.",
+  "seg": [
+   179,
+   179
+  ],
+  "t0": 1650.63,
+  "t1": 1658.15
+ },
+ {
+  "i": 77,
+  "testo": "Le imprese interessate presentano la loro offerta tecnica ed economica.",
+  "seg": [
+   180,
+   180
+  ],
+  "t0": 1658.98,
+  "t1": 1667.78
+ },
+ {
+  "i": 78,
+  "testo": "Una commissione esperta valuta le proposte e assegna il servizio.",
+  "seg": [
+   181,
+   181
+  ],
+  "t0": 1668.58,
+  "t1": 1685.51
+ },
+ {
+  "i": 79,
+  "testo": "L'impresa vincitrice avvia l'operatività sotto il controllo costante dell'ente e dei genitori.",
+  "seg": [
+   182,
+   182
+  ],
+  "t0": 1686.44,
+  "t1": 1698.69
+ },
+ {
+  "i": 80,
+  "testo": "Oltre alla gestione burocratica, l'impresa deve soddisfare requisiti operativi essenziali: fronteggiare le esigenze di un'utenza variegata per fede confessionale, allergie o intolleranze.",
+  "seg": [
+   183,
+   183
+  ],
+  "t0": 1699.27,
+  "t1": 1709.92
+ },
+ {
+  "i": 81,
+  "testo": "Assicurare un'alimentazione corretta per il sano sviluppo fisico e mentale degli alunni.",
+  "seg": [
+   184,
+   184
+  ],
+  "t0": 1710.37,
+  "t1": 1721.51
+ },
+ {
+  "i": 82,
+  "testo": "Mantenere relazioni costanti con i genitori e investire nella formazione del personale.",
+  "seg": [
+   185,
+   185
+  ],
+  "t0": 1721.86,
+  "t1": 1733.57
+ },
+ {
+  "i": 83,
+  "testo": "Attuare programmi di formazione e informazione contro lo spreco alimentare.",
+  "seg": [
+   186,
+   186
+  ],
+  "t0": 1733.96,
+  "t1": 1741.15
+ },
+ {
+  "i": 84,
+  "testo": "Nella ristorazione comunitaria o assistenziale si servono gruppi di persone che convivono stabilmente in strutture come caserme, istituti penitenziari, istituti religiosi o centri di accoglienza.",
+  "seg": [
+   187,
+   188
+  ],
+  "t0": 1742.21,
+  "t1": 1761.38
+ },
+ {
+  "i": 85,
+  "testo": "Data l'eterogeneità degli ospiti, sono necessari accorgimenti legati all'età, al credo religioso e alle specifiche abitudini alimentari della comunità.",
+  "seg": [
+   189,
+   190
+  ],
+  "t0": 1762.12,
+  "t1": 1779.59
+ },
+ {
+  "i": 86,
+  "testo": "L'on board catering o ristorazione viaggiante si occupa della fornitura di pasti a chi si sposta su aerei, navi, treni e autostrade.",
+  "seg": [
+   191,
+   191
+  ],
+  "t0": 1780.26,
+  "t1": 1793.73
+ },
+ {
+  "i": 87,
+  "testo": "Questo settore si divide principalmente in due tipologie di servizio: servizi di somministrazione a terra, situati presso porti, stazioni ferroviarie o aeroporti.",
+  "seg": [
+   192,
+   193
+  ],
+  "t0": 1795.05,
+  "t1": 1811.81
+ },
+ {
+  "i": 88,
+  "testo": "Servizi di somministrazione a bordo, prodotti in centri di cottura e trasportati in contenitori termici.",
+  "seg": [
+   194,
+   195
+  ],
+  "t0": 1812.33,
+  "t1": 1822.66
+ },
+ {
+  "i": 89,
+  "testo": "La ristorazione autostradale deve gestire flussi continui di automobilisti offrendo alimenti e bevande che non favoriscano la sonnolenza.",
+  "seg": [
+   196,
+   197
+  ],
+  "t0": 1823.59,
+  "t1": 1835.55
+ },
+ {
+  "i": 90,
+  "testo": "Le strutture devono evitare la vendita di alcolici in certe fasce orarie e garantire spazi di circolazione fluidi attraverso modelli di servizio come il self-service o il free-flow.",
+  "seg": [
+   200,
+   201
+  ],
+  "t0": 1843.37,
+  "t1": 1863.01
+ },
+ {
+  "i": 91,
+  "testo": "La ristorazione navale o marittima richiede una organizzazione perfetta degli ordini e dello stoccaggio di grandi quantità di merci.",
+  "seg": [
+   202,
+   203
+  ],
+  "t0": 1863.65,
+  "t1": 1872.64
+ },
+ {
+  "i": 92,
+  "testo": "Il personale opera spesso in condizioni di instabilità dovute alla navigazione, mantenendo alta l'attenzione sulla qualità per una clientela prevalentemente in vacanza.",
+  "seg": [
+   204,
+   206
+  ],
+  "t0": 1873.54,
+  "t1": 1894.31
+ },
+ {
+  "i": 93,
+  "testo": "Il servizio in volo si è evoluto in tre modelli distinti: servizio low cost con pasti e bevande acquistabili a bordo tramite formula buy on board.",
+  "seg": [
+   207,
+   209
+  ],
+  "t0": 1894.79,
+  "t1": 1916.96
+ },
+ {
+  "i": 94,
+  "testo": "Servizio economy con snack o pasti inclusi nel biglietto a seconda della tratta.",
+  "seg": [
+   210,
+   210
+  ],
+  "t0": 1917.93,
+  "t1": 1927.94
+ },
+ {
+  "i": 95,
+  "testo": "Servizio first e business class con piatti gourmet, personalizzati e di alta qualità.",
+  "seg": [
+   211,
+   212
+  ],
+  "t0": 1928.68,
+  "t1": 1937.47
+ },
+ {
+  "i": 96,
+  "testo": "Esiste inoltre la ristorazione aerospaziale, che utilizza cibi sani e facili da conservare per gli astronauti.",
+  "seg": [
+   213,
+   214
+  ],
+  "t0": 1937.96,
+  "t1": 1954.02
+ },
+ {
+  "i": 97,
+  "testo": "La ristorazione ferroviaria o su rotaia si basa sulla produzione indiretta con piatti rigenerati a bordo, offrendo spesso soluzioni pratiche come il packed lunch, una confezione contenente panini, snack, frutta e bevande.",
+  "seg": [
+   215,
+   217
+  ],
+  "t0": 1954.47,
+  "t1": 1981.44
+ },
+ {
+  "i": 98,
+  "testo": "La produzione diretta nelle carrozze ristorante è oggi una formula d'élite riservata principalmente ai treni di lusso.",
+  "seg": [
+   218,
+   219
+  ],
+  "t0": 1981.77,
+  "t1": 2003.46
+ },
+ {
+  "i": 99,
+  "testo": "Infine, il catering industriale si occupa della produzione di cibi pronti a cuocere o semipreparati che vengono distribuiti e venduti nei reparti gastronomia, pescheria o macelleria dei grandi supermercati.",
+  "seg": [
+   220,
+   223
+  ],
+  "t0": 2004.2,
+  "t1": 2026.59
+ },
+ {
+  "i": 100,
+  "testo": "Il catering prevede esclusivamente la somministrazione di alimenti e bevande, che in genere vengono preparati in cucine centralizzate e successivamente trasportati presso mense aziendali, scolastiche o penitenziarie.",
+  "seg": [
+   224,
+   225
+  ],
+  "t0": 2026.95,
+  "t1": 2051.49
+ },
+ {
+  "i": 101,
+  "testo": "Al contrario, il banqueting consiste nella fornitura di pasti a domicilio per cerimonie o manifestazioni, includendo anche il noleggio delle attrezzature per il servizio, la preparazione dei tavoli e il personale di sala.",
+  "seg": [
+   226,
+   227
+  ],
+  "t0": 2052.01,
+  "t1": 2075.07
+ },
+ {
+  "i": 102,
+  "testo": "Si possono distinguere due modelli organizzativi: inside banqueting, quando la somministrazione avviene all'interno di alberghi o ristoranti dotati di cucina propria.",
+  "seg": [
+   228,
+   228
+  ],
+  "t0": 2075.88,
+  "t1": 2098.94
+ },
+ {
+  "i": 103,
+  "testo": "Outside banqueting, quando il servizio si svolge in luoghi non nati per la ristorazione, come ville storiche, aziende o sedi congressuali.",
+  "seg": [
+   229,
+   229
+  ],
+  "t0": 2099.3,
+  "t1": 2111.55
+ },
+ {
+  "i": 104,
+  "testo": "Per avviare un'attività in questo settore è necessario adempiere a diversi obblighi amministrativi: apertura della partita IVA; presentazione della segnalazione certificata di inizio attività (SCIA) al comune; iscrizione al registro delle imprese.",
+  "seg": [
+   230,
+   231
+  ],
+  "t0": 2112.26,
+  "t1": 2136.93
+ },
+ {
+  "i": 105,
+  "testo": "Ottenimento delle autorizzazioni sanitarie della ASL; apertura delle posizioni INPS e INAIL; comunicazione all'agenzia delle dogane per la vendita di alcolici.",
+  "seg": [
+   232,
+   235
+  ],
+  "t0": 2137.35,
+  "t1": 2164.35
+ },
+ {
+  "i": 106,
+  "testo": "Possesso dell'abilitazione SAB o di specifici requisiti professionali, come aver lavorato nel settore alimentare per due anni negli ultimi cinque.",
+  "seg": [
+   236,
+   237
+  ],
+  "t0": 2164.81,
+  "t1": 2178.53
+ },
+ {
+  "i": 107,
+  "testo": "I banchetti congressuali sono organizzati per i partecipanti a convegni o simposi culturali e possono prevedere diversi momenti di ristoro.",
+  "seg": [
+   240,
+   241
+  ],
+  "t0": 2198.89,
+  "t1": 2213.19
+ },
+ {
+  "i": 108,
+  "testo": "Tra questi si distinguono: servizio di open bar durante tutta la giornata per bevande e piccoli snack; coffee break a metà mattinata con bevande calde e pasticceria.",
+  "seg": [
+   242,
+   243
+  ],
+  "t0": 2213.73,
+  "t1": 2232.1
+ },
+ {
+  "i": 109,
+  "testo": "Servizio placé per la colazione di lavoro, dove i partecipanti mangiano seduti; servizio a buffet, che permette di servire molti ospiti in poco tempo.",
+  "seg": [
+   244,
+   245
+  ],
+  "t0": 2232.55,
+  "t1": 2248.0
+ },
+ {
+  "i": 110,
+  "testo": "Le tipologie di buffet per una colazione di lavoro possono essere: buffet classico in piedi o all'americana, dove i camerieri servono le pietanze da dietro il tavolo.",
+  "seg": [
+   246,
+   246
+  ],
+  "t0": 2248.77,
+  "t1": 2264.0
+ },
+ {
+  "i": 111,
+  "testo": "Buffet con ospiti seduti, in cui i commensali si servono da soli e poi siedono a tavoli già allestiti.",
+  "seg": [
+   247,
+   247
+  ],
+  "t0": 2265.38,
+  "t1": 2273.44
+ },
+ {
+  "i": 112,
+  "testo": "I banchetti aziendali sono dedicati alle imprese che devono festeggiare ricorrenze particolari, come il lancio di un nuovo prodotto o un anniversario di fondazione.",
+  "seg": [
+   248,
+   249
+  ],
+  "t0": 2274.12,
+  "t1": 2295.65
+ },
+ {
+  "i": 113,
+  "testo": "Il private banqueting riguarda il servizio fornito presso residenze private, spesso per un numero ristretto di persone, e può avvalersi della figura dell'home chef o personal chef.",
+  "seg": [
+   250,
+   252
+  ],
+  "t0": 2296.2,
+  "t1": 2323.59
+ },
+ {
+  "i": 114,
+  "testo": "I banchetti cerimoniali, come quelli per matrimoni o battesimi, richiedono una pianificazione complessa che deve considerare il luogo dell'evento, l'eventuale necessità di allestire cucine da campo, il numero di invitati e lo stile del servizio.",
+  "seg": [
+   253,
+   256
+  ],
+  "t0": 2324.17,
+  "t1": 2362.69
+ },
+ {
+  "i": 115,
+  "testo": "Il menu per le colazioni di lavoro deve seguire criteri precisi per essere funzionale all'evento: deve essere breve e composto da poche portate; le ricette devono essere semplici, raffinate e poco caloriche.",
+  "seg": [
+   258,
+   259
+  ],
+  "t0": 2378.69,
+  "t1": 2408.39
+ },
+ {
+  "i": 116,
+  "testo": "Deve includere alternative dietetiche per regimi vegetariani o intolleranze; il servizio deve garantire una notevole velocità d'esecuzione.",
+  "seg": [
+   260,
+   260
+  ],
+  "t0": 2408.81,
+  "t1": 2420.77
+ },
+ {
+  "i": 117,
+  "testo": "A completamento dell'evento, specialmente in ambito cerimoniale, vengono spesso richiesti numerosi servizi accessori: affitto della location e di mezzi di trasporto particolari come carrozze o auto di lusso.",
+  "seg": [
+   261,
+   265
+  ],
+  "t0": 2421.32,
+  "t1": 2453.86
+ },
+ {
+  "i": 118,
+  "testo": "Organizzazione di cerimonie civili nel luogo dell'evento; spettacoli musicali, animazione per bambini o fuochi pirotecnici; servizi di fotografia e video, trucco e parrucco.",
+  "seg": [
+   266,
+   266
+  ],
+  "t0": 2454.6,
+  "t1": 2466.34
+ },
+ {
+  "i": 119,
+  "testo": "Realizzazione di abiti su misura, partecipazioni e bomboniere.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 120,
+  "testo": "L'organizzazione di un banchetto o di un evento è un'attività complessa che richiede una cura estrema dei minimi particolari per garantirne la riuscita.",
+  "seg": [
+   267,
+   267
+  ],
+  "t0": 2466.92,
+  "t1": 2479.46
+ },
+ {
+  "i": 121,
+  "testo": "Il processo si suddivide in tre fasi principali: fase tecnica, che riguarda il primo contatto con il cliente e la definizione di ogni dettaglio logistico e gastronomico.",
+  "seg": [
+   268,
+   269
+  ],
+  "t0": 2479.81,
+  "t1": 2495.52
+ },
+ {
+  "i": 122,
+  "testo": "Fase operativa, ovvero la realizzazione pratica e la gestione del servizio sul campo.",
+  "seg": [
+   270,
+   270
+  ],
+  "t0": 2496.01,
+  "t1": 2512.35
+ },
+ {
+  "i": 123,
+  "testo": "Fase amministrativa e commerciale, che comprende la gestione contrattuale e il monitoraggio dei costi.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 124,
+  "testo": "La fase tecnica prevede la definizione delle esigenze del committente, la scelta della location, la fissazione del numero dei partecipanti e del costo, concludendosi con la stipula del contratto.",
+  "seg": [
+   272,
+   273
+  ],
+  "t0": 2519.91,
+  "t1": 2538.91
+ },
+ {
+  "i": 125,
+  "testo": "Successivamente, la fase operativa richiede un'organizzazione rigorosa che comprende diverse attività: ordinare, ricevere e stoccare le materie prime e le attrezzature.",
+  "seg": [
+   274,
+   275
+  ],
+  "t0": 2539.33,
+  "t1": 2549.31
+ },
+ {
+  "i": 126,
+  "testo": "Preparare le basi delle pietanze e procedere all'abbattimento e alla conservazione; trasportare tutto il materiale necessario nel luogo dell'evento; allestire la cucina, le strutture e la sala.",
+  "seg": [
+   276,
+   280
+  ],
+  "t0": 2550.12,
+  "t1": 2575.84
+ },
+ {
+  "i": 127,
+  "testo": "Rigenerare le portate e provvedere alla distribuzione durante il servizio; effettuare lo sbarazzo, lo smontaggio degli allestimenti e la pulizia finale dei materiali.",
+  "seg": [
+   281,
+   282
+  ],
+  "t0": 2576.29,
+  "t1": 2592.93
+ },
+ {
+  "i": 128,
+  "testo": "Uno strumento indispensabile per coordinare queste operazioni è la scheda planning operativo, che viene compilata dal banqueting manager per schematizzare ogni richiesta del cliente affinché ogni collaboratore possa organizzare il proprio lavoro in modo sinergico.",
+  "seg": [
+   285,
+   286
+  ],
+  "t0": 2612.61,
+  "t1": 2639.49
+ },
+ {
+  "i": 129,
+  "testo": "Questa scheda include solitamente diversi documenti tecnici: liste delle attrezzature e degli utensili necessari; elenco completo degli alimenti.",
+  "seg": [
+   287,
+   287
+  ],
+  "t0": 2640.58,
+  "t1": 2658.95
+ },
+ {
+  "i": 130,
+  "testo": "Schema dei tavoli e della disposizione in sala.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 131,
+  "testo": "Scheda ricetta.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 132,
+  "testo": "Attraverso questi supporti, la cucina riceve indicazioni precise sul numero delle portate e sulle eventuali varianti dietetiche, mentre la sala coordina gli stili di servizio e i vini necessari.",
+  "seg": [
+   288,
+   290
+  ],
+  "t0": 2659.56,
+  "t1": 2686.15
+ },
+ {
+  "i": 133,
+  "testo": "La gestione del personale nei servizi di banqueting segue logiche differenti a seconda che si operi all'interno di una struttura o in esterna.",
+  "seg": [
+   291,
+   293
+  ],
+  "t0": 2687.17,
+  "t1": 2711.07
+ },
+ {
+  "i": 134,
+  "testo": "Nelle aziende che effettuano inside banqueting, il personale è generalmente assunto in pianta stabile, il che permette una programmazione regolare dei turni e una maggiore stabilità operativa.",
+  "seg": [
+   294,
+   294
+  ],
+  "t0": 2711.69,
+  "t1": 2727.71
+ },
+ {
+  "i": 135,
+  "testo": "Al contrario, le imprese specializzate nell'outside banqueting devono spesso ricorrere a personale extra per gestire i picchi di lavoro stagionali o eventi con un numero elevatissimo di invitati.",
+  "seg": [
+   295,
+   296
+  ],
+  "t0": 2728.26,
+  "t1": 2750.85
+ },
+ {
+  "i": 136,
+  "testo": "Per reperire queste figure professionali le aziende si rivolgono a: personale di fiducia richiamato per collaborazioni saltuarie; agenzie di lavoro interinale specializzate nel settore.",
+  "seg": [
+   297,
+   300
+  ],
+  "t0": 2751.69,
+  "t1": 2786.85
+ },
+ {
+  "i": 137,
+  "testo": "Convenzioni con scuole alberghiere per l'inserimento di stagisti.",
+  "seg": [
+   301,
+   301
+  ],
+  "t0": 2787.43,
+  "t1": 2793.28
+ },
+ {
+  "i": 138,
+  "testo": "Mentre le figure di coordinamento e di punta mantengono contratti a tempo indeterminato per garantire la qualità del servizio, i collaboratori extra vengono inseriti per le mansioni più semplici, sebbene debbano comunque dimostrare flessibilità e capacità di integrazione rapida all'interno della brigata.",
+  "seg": [
+   302,
+   307
+  ],
+  "t0": 2793.96,
+  "t1": 2835.68
+ },
+ {
+  "i": 139,
+  "testo": "L’aumento della richiesta di eventi su misura ha portato alla nascita di nuove figure professionali dotate di competenze tecniche e gestionali.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 140,
+  "testo": "Il banqueting manager è il responsabile che coordina l’intero servizio e deve possedere spiccate capacità di problem solving.",
+  "seg": [
+   311,
+   311
+  ],
+  "t0": 2856.65,
+  "t1": 2872.83
+ },
+ {
+  "i": 141,
+  "testo": "Tra i suoi compiti principali si distinguono: accogliere i committenti e concordare i dettagli dell’evento.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 142,
+  "testo": "Seguire nei minimi particolari l’organizzazione e la gestione.",
+  "seg": [
+   312,
+   312
+  ],
+  "t0": 2873.35,
+  "t1": 2892.1
+ },
+ {
+  "i": 143,
+  "testo": "Controllare e verificare i costi e i ricavi.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 144,
+  "testo": "Gestire la comunicazione tra l’azienda e i fornitori.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 145,
+  "testo": "Nelle grandi società opera l’event planner, che si occupa principalmente della promozione e della pianificazione finanziaria.",
+  "seg": [
+   314,
+   315
+  ],
+  "t0": 2894.85,
+  "t1": 2912.83
+ },
+ {
+  "i": 146,
+  "testo": "Molto apprezzato è l’event & wedding planner, un professionista che funge da intermediario tra il cliente e le diverse realtà operative per curare il design e i dettagli estetici della cerimonia.",
+  "seg": [
+   316,
+   316
+  ],
+  "t0": 2913.25,
+  "t1": 2924.45
+ },
+ {
+  "i": 147,
+  "testo": "Un’altra figura emergente è l’home chef o personal chef, che realizza servizi di cucina e sala direttamente presso le residenze private dei clienti.",
+  "seg": [
+   317,
+   317
+  ],
+  "t0": 2925.0,
+  "t1": 2945.28
+ },
+ {
+  "i": 148,
+  "testo": "L’evoluzione del settore ha favorito anche la diffusione di nuove tendenze e modalità di servizio: food truck per offrire cibo di strada in contesti dinamici.",
+  "seg": [
+   318,
+   320
+  ],
+  "t0": 2945.48,
+  "t1": 2969.57
+ },
+ {
+  "i": 149,
+  "testo": "Show cooking con postazioni dove i cuochi preparano i piatti davanti al pubblico.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 150,
+  "testo": "Finger food per buffet composti da piccoli stuzzichini da consumare senza posate.",
+  "seg": [
+   321,
+   321
+  ],
+  "t0": 2969.99,
+  "t1": 2985.47
+ },
+ {
+  "i": 151,
+  "testo": "Pic-nic organizzati all’aperto con cestini e allestimenti informali.",
+  "seg": [
+   322,
+   322
+  ],
+  "t0": 2985.83,
+  "t1": 2995.52
+ },
+ {
+  "i": 152,
+  "testo": "Il ruolo delle donne nel mondo della cucina professionale è di fondamentale importanza, sebbene i meriti riconosciuti siano stati storicamente inferiori rispetto a quelli maschili.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 153,
+  "testo": "Grandi figure femminili hanno segnato l'evoluzione della gastronomia mondiale: Caterina De' Medici, che nel rinascimento rivoluzionò le abitudini culinarie francesi.",
+  "seg": [
+   323,
+   324
+  ],
+  "t0": 2996.77,
+  "t1": 3019.23
+ },
+ {
+  "i": 154,
+  "testo": "Eugénie Brazier, considerata la madre della cucina moderna e prima donna a ottenere le tre stelle michelin nel 1933.",
+  "seg": [
+   325,
+   325
+  ],
+  "t0": 3019.62,
+  "t1": 3043.16
+ },
+ {
+  "i": 155,
+  "testo": "Julia Child, che ha sdoganato la figura del cuoco professionista attraverso i programmi televisivi.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 156,
+  "testo": "Sora Lella, che ha promosso la tradizione della cucina romana nel mondo dei media.",
+  "seg": [
+   326,
+   326
+  ],
+  "t0": 3043.46,
+  "t1": 3052.1
+ },
+ {
+  "i": 157,
+  "testo": "Nonostante questi successi, il settore affronta ancora il problema del gender gap, ovvero la disparità tra i generi spesso alimentata da pregiudizi e dalla difficoltà di conciliare turni di lavoro estenuanti con gli impegni familiari.",
+  "seg": [
+   327,
+   329
+  ],
+  "t0": 3053.25,
+  "t1": 3085.28
+ },
+ {
+  "i": 158,
+  "testo": "Per superare queste barriere, è necessario un cambio di mentalità che promuova una maggiore flessibilità e l'abbattimento degli stereotipi legati a un mondo lavorativo visto tradizionalmente come maschile.",
+  "seg": [
+   331,
+   331
+  ],
+  "t0": 3089.09,
+  "t1": 3107.3
+ },
+ {
+  "i": 159,
+  "testo": "In Italia, l'introduzione della certificazione uni/pdr 125:2022 rappresenta uno strumento concreto per garantire l'uguaglianza e l'emancipazione delle donne nel settore.",
+  "seg": [
+   332,
+   332
+  ],
+  "t0": 3107.85,
+  "t1": 3126.79
+ },
+ {
+  "i": 160,
+  "testo": "Questa certificazione offre alle aziende diversi vantaggi: garanzia della parità salariale indipendentemente dal genere.",
+  "seg": [
+   333,
+   333
+  ],
+  "t0": 3127.24,
+  "t1": 3147.84
+ },
+ {
+  "i": 161,
+  "testo": "Accesso a sgravi fiscali e premialità nella partecipazione a bandi di gara pubblici.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 162,
+  "testo": "Rafforzamento dell'immagine e della reputazione aziendale.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 163,
+  "testo": "Parallelamente, associazioni come la federazione italiana cuochi hanno istituito fin dal 1996 il gruppo delle lady chef per valorizzare il talento femminile e offrire pari opportunità di carriera.",
+  "seg": [
+   334,
+   334
+  ],
+  "t0": 3148.93,
+  "t1": 3168.86
+ },
+ {
+  "i": 164,
+  "testo": "Capire che il valore di un servizio ristorativo deriva dalla passione, dallo studio e dalla competenza, a prescindere dal genere di chi opera in cucina, è l'obiettivo principale per raggiungere una reale parità nel comparto.",
+  "seg": [
+   335,
+   335
+  ],
+  "t0": 3169.0,
+  "t1": 3188.99
+ },
+ {
+  "i": 165,
+  "testo": "Il servizio a buffet consiste nel preparare uno o più tavoli imbanditi con vivande calde e fredde, bevande e utensili, dove i clienti si servono autonomamente.",
+  "seg": [
+   337,
+   338
+  ],
+  "t0": 3191.14,
+  "t1": 3225.28
+ },
+ {
+  "i": 166,
+  "testo": "Questa tipologia di servizio si distingue per la dinamicità e la velocità, permettendo di ottimizzare i tempi e gli spazi rispetto al tradizionale servizio al tavolo.",
+  "seg": [
+   339,
+   339
+  ],
+  "t0": 3225.89,
+  "t1": 3232.9
+ },
+ {
+  "i": 167,
+  "testo": "Gli ospiti godono di una grande libertà di movimento e di scelta, potendo decidere personalmente cosa e quanto mangiare.",
+  "seg": [
+   340,
+   340
+  ],
+  "t0": 3233.61,
+  "t1": 3245.54
+ },
+ {
+  "i": 168,
+  "testo": "L'organizzazione operativa richiede un impegno variabile tra i reparti: nella fase iniziale il lavoro di cucina è prevalente per la preparazione e l'allestimento, mentre durante lo svolgimento dell'evento è necessario l'intervento dei camerieri per l'assistenza e lo sbarazzo.",
+  "seg": [
+   342,
+   343
+  ],
+  "t0": 3254.95,
+  "t1": 3283.46
+ },
+ {
+  "i": 169,
+  "testo": "Per garantire il successo del servizio è fondamentale mantenere la corretta temperatura delle vivande e valutare il luogo di svolgimento, prestando particolare attenzione all'igiene in contesti all'aperto.",
+  "seg": [
+   345,
+   348
+  ],
+  "t0": 3286.34,
+  "t1": 3310.21
+ },
+ {
+  "i": 170,
+  "testo": "La gestione del budget e delle energie deve essere commisurata al tipo di evento, preferendo il buffet per occasioni conviviali e informali o dove lo spazio a disposizione è limitato.",
+  "seg": [
+   349,
+   352
+  ],
+  "t0": 3310.89,
+  "t1": 3332.99
+ },
+ {
+  "i": 171,
+  "testo": "L'allestimento deve seguire rigide regole estetiche e funzionali: allestimenti accurati, raffinati ed eleganti che diano senso di movimento e continuità attraverso i colori.",
+  "seg": [
+   353,
+   355
+  ],
+  "t0": 3333.48,
+  "t1": 3359.36
+ },
+ {
+  "i": 172,
+  "testo": "Utilizzo della verticalità e di forme diverse per rendere piacevole la vista.",
+  "seg": [
+   356,
+   356
+  ],
+  "t0": 3359.69,
+  "t1": 3368.61
+ },
+ {
+  "i": 173,
+  "testo": "Garanzia della comodità di servizio per clienti e personale.",
+  "seg": [
+   357,
+   357
+  ],
+  "t0": 3369.0,
+  "t1": 3373.76
+ },
+ {
+  "i": 174,
+  "testo": "Tavoli non sovraccaricati che permettano un facile rimpiazzo delle vivande.",
+  "seg": [
+   358,
+   358
+  ],
+  "t0": 3374.09,
+  "t1": 3397.08
+ },
+ {
+  "i": 175,
+  "testo": "Disponibilità di clip, pinze o cucchiai per ogni vassoio.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 176,
+  "testo": "Sbarazzo costante di stoviglie sporche e svuotamento dei cestini per mantenere l'ordine.",
+  "seg": [
+   359,
+   359
+  ],
+  "t0": 3397.96,
+  "t1": 3412.19
+ },
+ {
+  "i": 177,
+  "testo": "In base alle caratteristiche delle pietanze offerte, i buffet possono essere classificati in diverse tipologie:",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 178,
+  "testo": "Buffet freddi, composti da piatti preparati in anticipo e facilmente trasportabili.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 179,
+  "testo": "Buffet caldi, le cui vivande sono mantenute in temperatura tramite chafing dish o lampade a infrarossi.",
+  "seg": [
+   360,
+   360
+  ],
+  "t0": 3412.84,
+  "t1": 3433.82
+ },
+ {
+  "i": 180,
+  "testo": "Buffet misti, che combinano entrambe le soluzioni precedenti.",
+  "seg": [
+   361,
+   362
+  ],
+  "t0": 3434.21,
+  "t1": 3444.45
+ },
+ {
+  "i": 181,
+  "testo": "La struttura fisica del buffet può essere ad allestimento fisso, se situata su mobili permanentemente attrezzati, o ad allestimento mobile, se creata con tavoli coperti da tovagliato montati per l'occasione.",
+  "seg": [
+   363,
+   365
+  ],
+  "t0": 3445.8,
+  "t1": 3465.57
+ },
+ {
+  "i": 182,
+  "testo": "Per quanto riguarda la modalità di consumo da parte degli ospiti, si distinguono: buffet in piedi, tipico di coffee break o cocktail party, dove il cliente mangia senza sedersi e può avvalersi di tavoli di appoggio.",
+  "seg": [
+   366,
+   367
+  ],
+  "t0": 3466.05,
+  "t1": 3488.13
+ },
+ {
+  "i": 183,
+  "testo": "Buffet con posti a sedere, dove i commensali prelevano il cibo e si accomodano a tavoli già allestiti con coperto completo.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 184,
+  "testo": "Buffet a doppio servizio, che prevede alcune portate servite dai camerieri al tavolo e altre disponibili al buffet, come accade spesso nelle cerimonie.",
+  "seg": [
+   368,
+   371
+  ],
+  "t0": 3488.52,
+  "t1": 3517.19
+ },
+ {
+  "i": 185,
+  "testo": "La disposizione dei tavoli nella sala viene scelta per ottimizzare il flusso degli invitati e può seguire diversi schemi:",
+  "seg": [
+   374,
+   375
+  ],
+  "t0": 3527.11,
+  "t1": 3550.56
+ },
+ {
+  "i": 186,
+  "testo": "Lineari, con un unico tavolo lungo.",
+  "seg": [
+   377,
+   377
+  ],
+  "t0": 3552.36,
+  "t1": 3561.38
+ },
+ {
+  "i": 187,
+  "testo": "Lineari doppi, composti da due tavoli paralleli.",
+  "seg": [
+   378,
+   378
+  ],
+  "t0": 3561.89,
+  "t1": 3568.55
+ },
+ {
+  "i": 188,
+  "testo": "Free-flow o a isola, con più postazioni tematiche sparse per favorire la circolazione.",
+  "seg": [
+   380,
+   380
+  ],
+  "t0": 3570.69,
+  "t1": 3580.32
+ },
+ {
+  "i": 189,
+  "testo": "Caffetteria, caratterizzata da un tavolo centrale dove gli operatori servono verso l'esterno.",
+  "seg": [
+   382,
+   386
+  ],
+  "t0": 3582.66,
+  "t1": 3605.35
+ },
+ {
+  "i": 190,
+  "testo": "Durante la giornata si possono alternare diversi servizi in base all'ora in cui si svolge l'evento e al tipo di affluenza degli ospiti.",
+  "seg": [
+   388,
+   390
+  ],
+  "t0": 3610.95,
+  "t1": 3647.78
+ },
+ {
+  "i": 191,
+  "testo": "Negli ultimi anni il servizio a buffet è aumentato significativamente per diverse tipologie di occasioni, permettendo di offrire soluzioni versatili e dinamiche.",
+  "seg": null,
+  "t0": null,
+  "t1": null
+ },
+ {
+  "i": 192,
+  "testo": "Le principali categorie di eventi includono: coffee break, svolto dal mattino al pomeriggio con bevande calde e fredde, analcoliche e corroboranti, accompagnate da pasticceria dolce da forno come croissant, plumcake, torte di mele e sfogliatine, e pasticceria salata come salatini, tramezzini e bignè.",
+  "seg": [
+   393,
+   394
+  ],
+  "t0": 3651.14,
+  "t1": 3670.02
+ },
+ {
+  "i": 193,
+  "testo": "Brunch, servizio informale nato in gran bretagna che si interpone tra la prima colazione e il pranzo, tipico della domenica, che comprende piatti dolci e salati come croissant farciti con affettati e insalate, pesci affumicati, primi piatti caldi e freddi, uova, formaggi e frutta.",
+  "seg": [
+   395,
+   399
+  ],
+  "t0": 3671.56,
+  "t1": 3702.31
+ },
+ {
+  "i": 194,
+  "testo": "Cocktail party, organizzato nel tardo pomeriggio o in prima serata con ospiti in piedi che consumano finger food vari e cocktail preparati da professionisti, talvolta definito cocktail rinforzato se include piatti caldi serviti al piatto.",
+  "seg": [
+   400,
+   401
+  ],
+  "t0": 3702.89,
+  "t1": 3731.65
+ },
+ {
+  "i": 195,
+  "testo": "Lunch e dinner, con piatti semplici, leggeri e facili da degustare come antipasti, primi e secondi piatti, tipici delle strutture turistiche, della ristorazione viaggiante o di grandi parchi e centri sportivi.",
+  "seg": [
+   402,
+   403
+  ],
+  "t0": 3732.9,
+  "t1": 3753.19
+ },
+ {
+  "i": 196,
+  "testo": "La prima colazione rappresenta il pasto più importante della giornata sotto il profilo nutrizionale e costituisce un momento strategico per la fidelizzazione del cliente nel business del turismo.",
+  "seg": [
+   404,
+   404
+  ],
+  "t0": 3753.89,
+  "t1": 3763.59
+ },
+ {
+  "i": 197,
+  "testo": "Sebbene possa essere consumata in camera, su vassoi o con carrelli, la maggior parte delle volte viene servita a buffet in sale dedicate.",
+  "seg": [
+   405,
+   408
+  ],
+  "t0": 3763.97,
+  "t1": 3796.39
+ },
+ {
+  "i": 198,
+  "testo": "Le tipologie sono classificabili in: prima colazione continentale, basata su abitudini dell'europa centrale, che include uova alla coque o bazzotte, bevande calde e fredde come succhi di frutta e frullati, prodotti di panificazione e pasticceria come crostate, maritozzi, muffin, pane all'uvetta, torta margherita e strudel, prodotti da spalmare come burro e marmellata, cereali, frutta, salumi e formaggi.",
+  "seg": [
+   409,
+   414
+  ],
+  "t0": 3797.25,
+  "t1": 3829.41
+ },
+ {
+  "i": 199,
+  "testo": "Prima colazione anglosassone, tipica del nord europa e america, che comprende pietanze salate come uova fritte, strapazzate o affogate, toast imburrati, bacon, salsicce, prosciutti affumicati, carni arrosto, pomodori fritti, funghi e fagioli in umido, oltre a pietanze dolci come burro di arachidi, sciroppo d'acero, pancake, waffle, scones e porridge di fiocchi d'avena.",
+  "seg": [
+   415,
+   418
+  ],
+  "t0": 3829.83,
+  "t1": 3861.7
+ }
+]
