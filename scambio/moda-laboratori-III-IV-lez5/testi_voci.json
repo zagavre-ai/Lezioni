@@ -1,1157 +1,194 @@
 [
  {
-  "nome": "INTRO1",
-  "testo": "Benvenuti alla lezione di Laboratori tecnologici, con la professoressa Piera Caputi. Oggi parliamo di industrializzazione: il ciclo industriale, la codifica dei modelli, le sagome, le schede e la digitalizzazione.",
-  "lingua": "it"
+  "nome": "INTRO_P1",
+  "testo": "Benvenuti alla lezione di Laboratori tecnologici ed esercitazioni. Oggi parliamo di industrializzazione. In questa prima parte vedremo il ciclo industriale e il campionario, la codifica dei modelli, i modelli base e le cuciture, le rimesse, gli orli e le sagome, il diritto filo e le tacche di riferimento, i fori di riferimento e le dime, e infine il collaudo del prototipo con i difetti comuni."
  },
  {
-  "nome": "AN1_0",
-  "testo": "Approfondiamo: Il ciclo industriale in tre processi.",
-  "lingua": "it"
+  "nome": "INTRO_P2",
+  "testo": "Benvenuti alla seconda parte della lezione di Laboratori tecnologici ed esercitazioni. Parliamo di schede e di digitalizzazione: la scheda modello, la scheda tecnica del capo, il controllo delle misure finali, la digitalizzazione e la correzione digitale delle sagome."
  },
  {
-  "nome": "AN1_1",
-  "testo": "Mercato e dati: Studi di mercato, tendenze e vendite precedenti.",
-  "lingua": "it"
+  "nome": "FIN_P1",
+  "testo": "Fine della prima parte. Nella seconda parte parleremo di schede, di controllo delle misure e di digitalizzazione. A presto."
  },
  {
-  "nome": "AN1_2",
-  "testo": "Progetto e serie: Campionario e industrializzazione del prodotto.",
-  "lingua": "it"
+  "nome": "VER",
+  "testo": "Ora la verifica finale. Rispondi alle domande: per superarla serve almeno l'ottanta per cento di risposte giuste."
  },
  {
-  "nome": "AN1_3",
-  "testo": "Distribuzione: Grossisti, dettaglianti ed e-commerce.",
-  "lingua": "it"
+  "nome": "AN1_4",
+  "testo": "Il campionario: è il momento in cui le idee dello stilista vengono interpretate dal modellista."
  },
  {
-  "nome": "MP1_0",
-  "testo": "La mappa: Il ciclo industriale.",
-  "lingua": "it"
+  "nome": "AN1_5",
+  "testo": "Commerciale: destinato alla propaganda e alla vendita, curato maggiormente nell'aspetto estetico."
  },
  {
-  "nome": "MP1_1",
-  "testo": "Analisi: parola chiave, mercato. Per esempio, tendenze e vendite.",
-  "lingua": "it"
+  "nome": "AN1_6",
+  "testo": "Tecnico: utilizzato internamente all'azienda e ricco di informazioni tecniche per la produzione."
  },
  {
-  "nome": "MP1_2",
-  "testo": "Creativo: parola chiave, campionario. Per esempio, industrializzazione.",
-  "lingua": "it"
+  "nome": "AN1_7",
+  "testo": "Elettronico: visualizzato con tecnologie informatiche, per ridurre i costi di confezione dei prototipi fisici."
  },
  {
-  "nome": "MP1_3",
-  "testo": "Commerciale: parola chiave, distribuzione. Per esempio, e-commerce.",
-  "lingua": "it"
+  "nome": "AN2_4",
+  "testo": "Piccole aziende: si attribuisce un nome, spesso di fiori, piante o persone, per riconoscere subito il modello."
  },
  {
-  "nome": "MP1_4",
-  "testo": "Campioni: parola chiave, tre tipologie. Per esempio, commerciali, tecnici, elettronici.",
-  "lingua": "it"
+  "nome": "AN2_5",
+  "testo": "Grande industria: si usa un codice numerico o alfanumerico, con molte più specifiche tecniche."
  },
  {
-  "nome": "R1",
-  "testo": "Ripassiamo: Il ciclo industriale ha tre processi: analisi, creativo e operativo, commerciale. Il campionario può essere commerciale, tecnico o elettronico, ma quello fisico resta insostituibile.",
-  "lingua": "it"
+  "nome": "AN2_6",
+  "testo": "DAV, cioè davanti, e DT, cioè dietro. DF, cioè diritto filo."
  },
  {
-  "nome": "AN2_0",
-  "testo": "Approfondiamo: Leggere un codice.",
-  "lingua": "it"
+  "nome": "AN2_7",
+  "testo": "DX, cioè destra, e SX, cioè sinistra: sono i suffissi che distinguono le parti destre e sinistre."
  },
  {
-  "nome": "AN2_1",
-  "testo": "Progressivo: Il numero del campionario annuale.",
-  "lingua": "it"
+  "nome": "AN3_4",
+  "testo": "Modelli base: si chiamano anche basi e sono archiviati dall'azienda."
  },
  {
-  "nome": "AN2_2",
-  "testo": "Linea e tipologia: Per esempio abbigliamento maschile o femminile.",
-  "lingua": "it"
+  "nome": "AN3_5",
+  "testo": "Elementi singoli: modelli per tasche, cinture o altri dettagli, di cui si conoscono già resa estetica e tempi."
  },
  {
-  "nome": "AN2_3",
-  "testo": "Tipologia e tessuto: La lettera P identifica i pantaloni.",
-  "lingua": "it"
+  "nome": "AN3_6",
+  "testo": "Gli incroci dopo la cucitura: si controllano con più cura sul fianco della gonna e sul cavallo dei pantaloni."
  },
  {
-  "nome": "MP2_0",
-  "testo": "La mappa: La codifica.",
-  "lingua": "it"
+  "nome": "AN3_7",
+  "testo": "Linee rigide o incontri aguzzi: si limano o si compensano le sagome, per prevenire irraggiamenti e pieghe."
  },
  {
-  "nome": "MP2_1",
-  "testo": "Nome: parola chiave, piccole realtà. Per esempio, fiori, piante, persone.",
-  "lingua": "it"
+  "nome": "AN4_4",
+  "testo": "Rimesse: sono le cuciture. Zero virgola sette centimetri per giro collo, colletti e tasche rotonde."
  },
  {
-  "nome": "MP2_2",
-  "testo": "Codice: parola chiave, grande industria. Per esempio, alfanumerico.",
-  "lingua": "it"
+  "nome": "AN4_5",
+  "testo": "Un centimetro per tutte le cuciture lineari. Uno virgola cinque o due centimetri per fianco e centro dietro dei capi morbidi o da signora."
  },
  {
-  "nome": "MP2_3",
-  "testo": "Elementi: parola chiave, DAV, DT, DF. Per esempio, CNTR.",
-  "lingua": "it"
+  "nome": "AN4_6",
+  "testo": "Orli: la misura da applicare varia tra tre, quattro e cinque centimetri."
  },
  {
-  "nome": "MP2_4",
-  "testo": "Digitale: parola chiave, DX e SX. Per esempio, distinta base.",
-  "lingua": "it"
+  "nome": "AN4_7",
+  "testo": "In industria si sviluppano tutte le sagome: una di destra e una di sinistra, uguali ma speculari."
  },
  {
-  "nome": "R2",
-  "testo": "Ripassiamo: I modelli si codificano con un nome nelle piccole aziende e con un codice nella grande industria. Anche le singole sagome hanno un codice, come DAV, DT, DF, DX e SX.",
-  "lingua": "it"
+  "nome": "AN5_4",
+  "testo": "Il diritto filo non deve toccare il perimetro della sagoma. Si può omettere solo se il centro davanti o il centro dietro è un segmento rettilineo."
  },
  {
-  "nome": "AN3_0",
-  "testo": "Approfondiamo: Perché servono i modelli base.",
-  "lingua": "it"
+  "nome": "AN5_5",
+  "testo": "Le tacche di riferimento indicano l'entità degli orli, l'ampiezza di una cucitura o la posizione di un sormonto."
  },
  {
-  "nome": "AN3_1",
-  "testo": "Senza difetti: Provati con ripetute prove di confezione e indosso.",
-  "lingua": "it"
+  "nome": "AN5_6",
+  "testo": "Tacche rientranti: piccoli tagli che asportano materiale. Sui tessuti di maglia possono causare smagliature."
  },
  {
-  "nome": "AN3_2",
-  "testo": "Punto di partenza: Si usano per le lavorazioni successive.",
-  "lingua": "it"
+  "nome": "AN5_7",
+  "testo": "Tacche sporgenti: a forma di piramide, preferibili per i tessuti delicati perché non intaccano la sagoma."
  },
  {
-  "nome": "AN3_3",
-  "testo": "Si risparmia: Si salta la fase preliminare.",
-  "lingua": "it"
+  "nome": "AN6_4",
+  "testo": "I fori di riferimento sono piccoli buchi dentro le sagome: segnano la fine di una ripresa o la posizione di una tasca o delle asole."
  },
  {
-  "nome": "MP3_0",
-  "testo": "La mappa: I modelli base.",
-  "lingua": "it"
+  "nome": "AN6_5",
+  "testo": "Sui tessuti a maglia i fori possono causare smagliature: per questo molte aziende usano le dime."
  },
  {
-  "nome": "MP3_1",
-  "testo": "Basi: parola chiave, collaudate. Per esempio, prove di indosso.",
-  "lingua": "it"
+  "nome": "AN6_6",
+  "testo": "Una buona dima indica la posizione con estrema precisione, è facile da collocare e da impugnare ed è rigida."
  },
  {
-  "nome": "MP3_2",
-  "testo": "Archivio: parola chiave, riuso. Per esempio, tasche e cinture.",
-  "lingua": "it"
+  "nome": "AN6_7",
+  "testo": "I segni delle dime si tracciano con matite o gessi e scompaiono con il calore del ferro da stiro."
  },
  {
-  "nome": "MP3_3",
-  "testo": "Incroci: parola chiave, cuciture. Per esempio, fianco e cavallo.",
-  "lingua": "it"
+  "nome": "AN7_4",
+  "testo": "Il capo prototipo si controlla prima della produzione in serie, per vedere se ha mantenuto le caratteristiche ricercate."
  },
  {
-  "nome": "MP3_4",
-  "testo": "Sdifettatura: parola chiave, preventiva. Per esempio, vestibilità.",
-  "lingua": "it"
+  "nome": "AN7_5",
+  "testo": "Poi c'è la prova d'indosso su modella prototipo, per trovare e correggere i difetti non visti prima."
  },
  {
-  "nome": "R3",
-  "testo": "Ripassiamo: I modelli base sono collaudati e archiviati: riducono il tempo di lavoro. Il reparto modelli controlla incroci e linee esterne, per una sdifettatura preventiva.",
-  "lingua": "it"
+  "nome": "AN7_6",
+  "testo": "Riprese sproporzionate: si compensano riducendo quelle del dietro e allargando quelle del davanti."
  },
  {
-  "nome": "AN4_0",
-  "testo": "Approfondiamo: Le misure delle rimesse.",
-  "lingua": "it"
+  "nome": "AN7_7",
+  "testo": "Raggi al cavallo: pieghe che si diffondono dalla punta del cavallo. Si allarga la punta stessa."
  },
  {
-  "nome": "AN4_1",
-  "testo": "Forme tonde: Giro collo, colletti e tasche rotonde.",
-  "lingua": "it"
+  "nome": "AN8_4",
+  "testo": "La scheda modello può essere incorporata nella scheda tecnica del capo o avere una propria autonomia funzionale."
  },
  {
-  "nome": "AN4_2",
-  "testo": "Cuciture lineari: Il centimetro standard.",
-  "lingua": "it"
+  "nome": "AN8_5",
+  "testo": "Il confezionista la esamina per avere tutte le parti necessarie e sapere di quante sagome è fatto il capo."
  },
  {
-  "nome": "AN4_3",
-  "testo": "Fianco e centro dietro: Anche due centimetri nelle linee morbide.",
-  "lingua": "it"
+  "nome": "AN8_6",
+  "testo": "Con i sistemi informatici diventa scheda modello digitalizzata, detta anche distinta base modello."
  },
  {
-  "nome": "MP4_0",
-  "testo": "La mappa: Rimesse e sagome.",
-  "lingua": "it"
+  "nome": "AN8_7",
+  "testo": "Con i codici univoci, i software di piazzamento distinguono le sagome in modo automatico."
  },
  {
-  "nome": "MP4_1",
-  "testo": "Rimesse: parola chiave, zero,sette, uno, uno,cinque cm. Per esempio, secondo la forma.",
-  "lingua": "it"
+  "nome": "AN9_4",
+  "testo": "Due schede: quella provvisoria, o del prototipo, e quella definitiva, o del capo da produrre in serie."
  },
  {
-  "nome": "MP4_2",
-  "testo": "Orli: parola chiave, tre, quattro o cinque cm. Per esempio, immissione.",
-  "lingua": "it"
+  "nome": "AN9_5",
+  "testo": "La scheda definitiva nasce dopo il collaudo del prototipo, con i consumi precisi per taglia e gli abbinamenti definitivi di materiali e colori."
  },
  {
-  "nome": "MP4_3",
-  "testo": "Sagome: parola chiave, tutte, in serie. Per esempio, destra e sinistra.",
-  "lingua": "it"
+  "nome": "AN9_6",
+  "testo": "Lo stilista compila la sezione anagrafica; il modellista descrive l'aspetto del capo, le cuciture e le tacche."
  },
  {
-  "nome": "MP4_4",
-  "testo": "Gonna jeans: parola chiave, dietro e davanti. Per esempio, baschine e cintura.",
-  "lingua": "it"
+  "nome": "AN9_7",
+  "testo": "L'ufficio tecnico trascrive etichettatura, imballaggio, trattamenti finali e caratteristiche del tessuto."
  },
  {
-  "nome": "R4",
-  "testo": "Ripassiamo: Le rimesse sono di zero virgola sette, uno, uno e mezzo o due centimetri, gli orli di tre, quattro o cinque. In industria si sviluppano tutte le sagome.",
-  "lingua": "it"
+  "nome": "AN10_4",
+  "testo": "La scheda per il controllo misure finali può essere parte della scheda tecnica o un documento autonomo."
  },
  {
-  "nome": "AN5_0",
-  "testo": "Approfondiamo: Due tipi di tacca.",
-  "lingua": "it"
+  "nome": "AN10_5",
+  "testo": "Contiene il plat e le indicazioni delle misure per ogni taglia."
  },
  {
-  "nome": "AN5_1",
-  "testo": "Taglio: Asporta materiale: attenzione sulla maglia.",
-  "lingua": "it"
+  "nome": "AN10_6",
+  "testo": "La prepara il modellista, che conosce con precisione le misure del progetto."
  },
  {
-  "nome": "AN5_2",
-  "testo": "Piramide: Non intacca il tessuto: ideale per i delicati.",
-  "lingua": "it"
+  "nome": "AN10_7",
+  "testo": "Alcune aziende controllano le lunghezze con una sola misurazione sul fianco, senza spostare il metro."
  },
  {
-  "nome": "AN5_3",
-  "testo": "Riferimento: Orli, cuciture e sormonti.",
-  "lingua": "it"
+  "nome": "AN11_4",
+  "testo": "Il digitalizzatore è collegato al computer: le sagome si fissano su appositi tavoli e si ripercorrono con un cursore."
  },
  {
-  "nome": "MP5_0",
-  "testo": "La mappa: Segni sulle sagome.",
-  "lingua": "it"
+  "nome": "AN11_5",
+  "testo": "L'operatore indica i punti cardinali e inserisce il diritto filo, la posizione delle tasche e i bottoni."
  },
  {
-  "nome": "MP5_1",
-  "testo": "Codice: parola chiave, su ogni sagoma. Per esempio, leggibile.",
-  "lingua": "it"
+  "nome": "AN11_6",
+  "testo": "Alla fine viene generata una scheda modello con il codice del modello, la tipologia di tessuto e la taglia."
  },
  {
-  "nome": "MP5_2",
-  "testo": "Diritto filo: parola chiave, segmento. Per esempio, non tocca il bordo.",
-  "lingua": "it"
- },
- {
-  "nome": "MP5_3",
-  "testo": "Tacche: parola chiave, rientranti. Per esempio, sporgenti a piramide.",
-  "lingua": "it"
- },
- {
-  "nome": "MP5_4",
-  "testo": "Usi: parola chiave, tasca e pattina. Per esempio, orli e cintura.",
-  "lingua": "it"
- },
- {
-  "nome": "R5",
-  "testo": "Ripassiamo: Ogni sagoma ha codice, diritto filo e tacche. Le tacche rientranti asportano materiale, quelle sporgenti a piramide sono preferibili per i tessuti delicati.",
-  "lingua": "it"
- },
- {
-  "nome": "AN6_0",
-  "testo": "Approfondiamo: Fori e dime a confronto.",
-  "lingua": "it"
- },
- {
-  "nome": "AN6_1",
-  "testo": "Precisi, ma: Possono danneggiare, soprattutto la maglia.",
-  "lingua": "it"
- },
- {
-  "nome": "AN6_2",
-  "testo": "Senza danni: Indicano la posizione senza intaccare il tessuto.",
-  "lingua": "it"
- },
- {
-  "nome": "AN6_3",
-  "testo": "Gesso o matita: Svanisce con il calore del ferro da stiro.",
-  "lingua": "it"
- },
- {
-  "nome": "MP6_0",
-  "testo": "La mappa: Fori e dime.",
-  "lingua": "it"
- },
- {
-  "nome": "MP6_1",
-  "testo": "Fori: parola chiave, riferimento. Per esempio, ripresa, tasca, asola.",
-  "lingua": "it"
- },
- {
-  "nome": "MP6_2",
-  "testo": "Rischio: parola chiave, maglia. Per esempio, smagliature.",
-  "lingua": "it"
- },
- {
-  "nome": "MP6_3",
-  "testo": "Riprese: parola chiave, tagliata. Per esempio, con tacche, interna.",
-  "lingua": "it"
- },
- {
-  "nome": "MP6_4",
-  "testo": "Dime: parola chiave, mascherine. Per esempio, segno col gesso.",
-  "lingua": "it"
- },
- {
-  "nome": "R6",
-  "testo": "Ripassiamo: I fori segnano riprese, tasche e asole, ma sulla maglia possono rovinare il tessuto. Le dime indicano la posizione senza danni e non entrano nei piazzamenti.",
-  "lingua": "it"
- },
- {
-  "nome": "AN7_0",
-  "testo": "Approfondiamo: Difetto e correzione.",
-  "lingua": "it"
- },
- {
-  "nome": "AN7_1",
-  "testo": "Stretta al bacino: Si allarga sul centro davanti e sul centro dietro.",
-  "lingua": "it"
- },
- {
-  "nome": "AN7_2",
-  "testo": "Si alza davanti: Si abbassa il centro dietro sulla vita.",
-  "lingua": "it"
- },
- {
-  "nome": "AN7_3",
-  "testo": "Baffi e raggi: Si agisce sulla punta dell'inforcatura.",
-  "lingua": "it"
- },
- {
-  "nome": "MP7_0",
-  "testo": "La mappa: Il collaudo.",
-  "lingua": "it"
- },
- {
-  "nome": "MP7_1",
-  "testo": "Controllo: parola chiave, prototipo. Per esempio, prima della serie.",
-  "lingua": "it"
- },
- {
-  "nome": "MP7_2",
-  "testo": "Prova: parola chiave, modella. Per esempio, correzioni.",
-  "lingua": "it"
- },
- {
-  "nome": "MP7_3",
-  "testo": "Gonna: parola chiave, bacino, appiombo. Per esempio, riprese.",
-  "lingua": "it"
- },
- {
-  "nome": "MP7_4",
-  "testo": "Pantaloni: parola chiave, baffi e raggi. Per esempio, punta dell'inforcatura.",
-  "lingua": "it"
- },
- {
-  "nome": "R7",
-  "testo": "Ripassiamo: Il prototipo si collauda e si prova su modella. Superato il collaudo, la scheda prototipo diventa scheda tecnica. Per ogni difetto di gonne e pantaloni c'è una correzione.",
-  "lingua": "it"
- },
- {
-  "nome": "AN8_0",
-  "testo": "Approfondiamo: Che cosa contiene una scheda modello.",
-  "lingua": "it"
- },
- {
-  "nome": "AN8_1",
-  "testo": "Quali e quante: I pezzi che compongono il capo.",
-  "lingua": "it"
- },
- {
-  "nome": "AN8_2",
-  "testo": "Tessuto e fodere: Anche interfodere e dime.",
-  "lingua": "it"
- },
- {
-  "nome": "AN8_3",
-  "testo": "Taglio e confezione: Si verifica che i pezzi ci siano tutti.",
-  "lingua": "it"
- },
- {
-  "nome": "MP8_0",
-  "testo": "La mappa: La scheda modello.",
-  "lingua": "it"
- },
- {
-  "nome": "MP8_1",
-  "testo": "Contenuto: parola chiave, sagome. Per esempio, tessuto, fodere.",
-  "lingua": "it"
- },
- {
-  "nome": "MP8_2",
-  "testo": "Uso: parola chiave, controllo. Per esempio, taglio e confezione.",
-  "lingua": "it"
- },
- {
-  "nome": "MP8_3",
-  "testo": "Esempio: parola chiave, davanti e dietro. Per esempio, cintura, dime.",
-  "lingua": "it"
- },
- {
-  "nome": "MP8_4",
-  "testo": "Digitale: parola chiave, distinta base. Per esempio, codice e quantità.",
-  "lingua": "it"
- },
- {
-  "nome": "R8",
-  "testo": "Ripassiamo: La scheda modello elenca le sagome, i materiali e le dime. Serve a controllare che nulla manchi. In digitale diventa la distinta base modello.",
-  "lingua": "it"
- },
- {
-  "nome": "AN9_0",
-  "testo": "Approfondiamo: La scheda tecnica in quattro blocchi.",
-  "lingua": "it"
- },
- {
-  "nome": "AN9_1",
-  "testo": "Identificazione: Stagione, linea, modello e piano taglie.",
-  "lingua": "it"
- },
- {
-  "nome": "AN9_2",
-  "testo": "Descrizione e plat: Come si ideano e si assemblano.",
-  "lingua": "it"
- },
- {
-  "nome": "AN9_3",
-  "testo": "Per ogni taglia: Tessuti, fodere, bottoni ed etichette.",
-  "lingua": "it"
- },
- {
-  "nome": "MP9_0",
-  "testo": "La mappa: La scheda tecnica.",
-  "lingua": "it"
- },
- {
-  "nome": "MP9_1",
-  "testo": "Tipi: parola chiave, provvisoria. Per esempio, definitiva.",
-  "lingua": "it"
- },
- {
-  "nome": "MP9_2",
-  "testo": "Dati: parola chiave, identificazione. Per esempio, stagione, linea.",
-  "lingua": "it"
- },
- {
-  "nome": "MP9_3",
-  "testo": "Tecnica: parola chiave, plat. Per esempio, descrizione.",
-  "lingua": "it"
- },
- {
-  "nome": "MP9_4",
-  "testo": "Consumi: parola chiave, per taglia. Per esempio, materie prime.",
-  "lingua": "it"
- },
- {
-  "nome": "MP9_5",
-  "testo": "Chi: parola chiave, stilista, modellista. Per esempio, ufficio tecnico.",
-  "lingua": "it"
- },
- {
-  "nome": "R9",
-  "testo": "Ripassiamo: La scheda tecnica può essere provvisoria o definitiva. Contiene dati, descrizione, plat e consumi, ed è compilata da stilista, modellista e ufficio tecnico.",
-  "lingua": "it"
- },
- {
-  "nome": "AN10_0",
-  "testo": "Approfondiamo: Capo finito e progetto.",
-  "lingua": "it"
- },
- {
-  "nome": "AN10_1",
-  "testo": "Misure per taglia: Il capo deve corrispondere al progetto.",
-  "lingua": "it"
- },
- {
-  "nome": "AN10_2",
-  "testo": "Stesura, taglio, stiro: Dove nascono le differenze.",
-  "lingua": "it"
- },
- {
-  "nome": "AN10_3",
-  "testo": "Larghezze e lunghezze: Il controllo segue una sequenza ragionata.",
-  "lingua": "it"
- },
- {
-  "nome": "MP10_0",
-  "testo": "La mappa: Controllo misure.",
-  "lingua": "it"
- },
- {
-  "nome": "MP10_1",
-  "testo": "Scheda: parola chiave, plat e misure. Per esempio, ogni taglia.",
-  "lingua": "it"
- },
- {
-  "nome": "MP10_2",
-  "testo": "Errori: parola chiave, stesura tesa. Per esempio, taglio e stiro.",
-  "lingua": "it"
- },
- {
-  "nome": "MP10_3",
-  "testo": "Ordine: parola chiave, larghezze. Per esempio, poi lunghezze.",
-  "lingua": "it"
- },
- {
-  "nome": "MP10_4",
-  "testo": "Numero: parola chiave, dipende. Per esempio, dal capo e dalla qualità.",
-  "lingua": "it"
- },
- {
-  "nome": "R10",
-  "testo": "Ripassiamo: La scheda di controllo misure verifica il capo finito. Le differenze nascono da stesura, taglio, stiro o presentazione. Si controllano prima le larghezze, poi le lunghezze.",
-  "lingua": "it"
- },
- {
-  "nome": "AN11_0",
-  "testo": "Approfondiamo: Tre aiuti del software.",
-  "lingua": "it"
- },
- {
-  "nome": "AN11_1",
-  "testo": "Misure: Visualizzate sulle sagome per controllare la taglia.",
-  "lingua": "it"
- },
- {
-  "nome": "AN11_2",
-  "testo": "Virtuali: Bloccano lunghezze e larghezze da non variare.",
-  "lingua": "it"
- },
- {
-  "nome": "AN11_3",
-  "testo": "Modifiche: Evidenziano l'area modificata rispetto alla base.",
-  "lingua": "it"
- },
- {
-  "nome": "MP11_0",
-  "testo": "La mappa: Modelli digitali.",
-  "lingua": "it"
- },
- {
-  "nome": "MP11_1",
-  "testo": "Digitalizzare: parola chiave, digitalizzatore. Per esempio, cursore e tavolo.",
-  "lingua": "it"
- },
- {
-  "nome": "MP11_2",
-  "testo": "Scala: parola chiave, uno:uno. Per esempio, plotter.",
-  "lingua": "it"
- },
- {
-  "nome": "MP11_3",
-  "testo": "Copia: parola chiave, originale. Per esempio, in archivio.",
-  "lingua": "it"
- },
- {
-  "nome": "MP11_4",
-  "testo": "Strumenti: parola chiave, millimetri. Per esempio, spilli e colori.",
-  "lingua": "it"
- },
- {
-  "nome": "R11",
-  "testo": "Ripassiamo: Si digitalizzano i modelli per velocizzare sviluppo taglie e piazzamento. Le correzioni si fanno su una copia, con misure, spilli virtuali e colori.",
-  "lingua": "it"
- },
- {
-  "nome": "GL1_0",
-  "testo": "Ripassiamo le parole chiave della lezione.",
-  "lingua": "it"
- },
- {
-  "nome": "GL1_1",
-  "testo": "Campionario: la raccolta dei campioni: commerciale, tecnico o elettronico.",
-  "lingua": "it"
- },
- {
-  "nome": "GL1_2",
-  "testo": "Codifica: il codice che identifica in modo univoco modelli e sagome.",
-  "lingua": "it"
- },
- {
-  "nome": "GL1_3",
-  "testo": "Modello base: modello collaudato, archiviato come punto di partenza.",
-  "lingua": "it"
- },
- {
-  "nome": "GL1_4",
-  "testo": "Rimessa: l'entità della cucitura sulla sagoma.",
-  "lingua": "it"
- },
- {
-  "nome": "GL1_5",
-  "testo": "Diritto filo: il segno che indica come disporre la sagoma sul tessuto.",
-  "lingua": "it"
- },
- {
-  "nome": "GL1_6",
-  "testo": "Tacca: il segno sul perimetro della sagoma come riferimento.",
-  "lingua": "it"
- },
- {
-  "nome": "GL1_7",
-  "testo": "Dima: la mascherina che indica la posizione di tasche e asole.",
-  "lingua": "it"
- },
- {
-  "nome": "GL1_8",
-  "testo": "Scheda tecnica: il documento con tutte le informazioni per produrre il capo.",
-  "lingua": "it"
- },
- {
-  "nome": "GL1_9",
-  "testo": "Distinta base: l'elenco digitale di tutti i pezzi del capo.",
-  "lingua": "it"
- },
- {
-  "nome": "MPF_0",
-  "testo": "La mappa di tutta la lezione: Industrializzazione.",
-  "lingua": "it"
- },
- {
-  "nome": "MPF_1",
-  "testo": "Ciclo: tre processi, campionario.",
-  "lingua": "it"
- },
- {
-  "nome": "MPF_2",
-  "testo": "Codifica: nomi e codici, distinta base.",
-  "lingua": "it"
- },
- {
-  "nome": "MPF_3",
-  "testo": "Sagome: rimesse e orli, diritto filo e tacche.",
-  "lingua": "it"
- },
- {
-  "nome": "MPF_4",
-  "testo": "Segni: fori e dime, riprese.",
-  "lingua": "it"
- },
- {
-  "nome": "MPF_5",
-  "testo": "Schede: modello e tecnica, controllo misure.",
-  "lingua": "it"
- },
- {
-  "nome": "MPF_6",
-  "testo": "Digitale: digitalizzazione, correzione.",
-  "lingua": "it"
- },
- {
-  "nome": "RF1_0",
-  "testo": "Prima di salutarci, ricapitoliamo insieme gli argomenti della lezione.",
-  "lingua": "it"
- },
- {
-  "nome": "RF1_1",
-  "testo": "Primo: il ciclo industriale e il campionario.",
-  "lingua": "it"
- },
- {
-  "nome": "RF1_2",
-  "testo": "Secondo: la codifica dei modelli.",
-  "lingua": "it"
- },
- {
-  "nome": "RF1_3",
-  "testo": "Terzo: i modelli base e le cuciture.",
-  "lingua": "it"
- },
- {
-  "nome": "RF1_4",
-  "testo": "Quarto: rimesse, orli e sagome.",
-  "lingua": "it"
- },
- {
-  "nome": "RF1_5",
-  "testo": "Quinto: diritto filo e tacche di riferimento.",
-  "lingua": "it"
- },
- {
-  "nome": "RF1_6",
-  "testo": "Sesto: fori di riferimento e dime.",
-  "lingua": "it"
- },
- {
-  "nome": "RF1_7",
-  "testo": "Settimo: collaudo del prototipo e difetti comuni.",
-  "lingua": "it"
- },
- {
-  "nome": "RF1_8",
-  "testo": "Ottavo: la scheda modello.",
-  "lingua": "it"
- },
- {
-  "nome": "RF1_9",
-  "testo": "Nono: la scheda tecnica del capo.",
-  "lingua": "it"
- },
- {
-  "nome": "RF1_10",
-  "testo": "Decimo: il controllo delle misure finali.",
-  "lingua": "it"
- },
- {
-  "nome": "RF1_11",
-  "testo": "Undicesimo: digitalizzazione e correzione digitale.",
-  "lingua": "it"
- },
- {
-  "nome": "FIN1",
-  "testo": "Fine della lezione. Grazie per l'attenzione, e buono studio.",
-  "lingua": "it"
- },
- {
-  "nome": "COMP1",
-  "testo": "Ora passa ai compiti.",
-  "lingua": "it"
- },
- {
-  "nome": "INTRO2",
-  "testo": "Benvenuti alla seconda parte della lezione di Laboratori tecnologici, con la professoressa Piera Caputi. Parliamo di schede e di digitalizzazione: la scheda modello, la scheda tecnica, il controllo delle misure finali e la correzione digitale.",
-  "lingua": "it"
- },
- {
-  "nome": "RPR2_0",
-  "testo": "Ripassiamo gli argomenti visti finora.",
-  "lingua": "it"
- },
- {
-  "nome": "RPR2_1",
-  "testo": "Primo: il ciclo industriale e il campionario.",
-  "lingua": "it"
- },
- {
-  "nome": "RPR2_2",
-  "testo": "Secondo: la codifica dei modelli.",
-  "lingua": "it"
- },
- {
-  "nome": "RPR2_3",
-  "testo": "Terzo: i modelli base e le cuciture.",
-  "lingua": "it"
- },
- {
-  "nome": "RPR2_4",
-  "testo": "Quarto: rimesse, orli e sagome.",
-  "lingua": "it"
- },
- {
-  "nome": "RPR2_5",
-  "testo": "Quinto: diritto filo e tacche di riferimento.",
-  "lingua": "it"
- },
- {
-  "nome": "RPR2_6",
-  "testo": "Sesto: fori di riferimento e dime.",
-  "lingua": "it"
- },
- {
-  "nome": "RPR2_7",
-  "testo": "Settimo: collaudo del prototipo e difetti comuni.",
-  "lingua": "it"
- },
- {
-  "nome": "SC1_1",
-  "testo": "Analisi, creativo e operativo, commerciale",
-  "lingua": "it"
- },
- {
-  "nome": "SC1_2",
-  "testo": "Studi di mercato, tendenze e dati di vendita precedenti",
-  "lingua": "it"
- },
- {
-  "nome": "SC1_3",
-  "testo": "Progettazione, campionario e industrializzazione per la produzione in serie",
-  "lingua": "it"
- },
- {
-  "nome": "SC1_4",
-  "testo": "Distribuzione e vendita: grossisti, dettaglianti ed e-commerce",
-  "lingua": "it"
- },
- {
-  "nome": "SC1_5",
-  "testo": "Commerciali, tecnici ed elettronici",
-  "lingua": "it"
- },
- {
-  "nome": "SC1_6",
-  "testo": "Resta insostituibile: la tangibilità ne mantiene il valore",
-  "lingua": "it"
- },
- {
-  "nome": "SC2_1",
-  "testo": "Si attribuisce un nome: fiori, piante o persone",
-  "lingua": "it"
- },
- {
-  "nome": "SC2_2",
-  "testo": "Si attribuisce un codice numerico o alfanumerico",
-  "lingua": "it"
- },
- {
-  "nome": "SC2_3",
-  "testo": "Lettera, sigla di linea e tipologia umana, tipologia di capo, numero progressivo e tessuto",
-  "lingua": "it"
- },
- {
-  "nome": "SC2_4",
-  "testo": "Davanti e dietro",
-  "lingua": "it"
- },
- {
-  "nome": "SC2_5",
-  "testo": "Diritto filo, indispensabile per il piazzamento",
-  "lingua": "it"
- },
- {
-  "nome": "SC2_6",
-  "testo": "I componenti del contro, come contropatta o centrocintura",
-  "lingua": "it"
- },
- {
-  "nome": "SC2_7",
-  "testo": "Parti destre e sinistre nelle schede modello digitalizzate",
-  "lingua": "it"
- },
- {
-  "nome": "SC3_1",
-  "testo": "Ogni azienda gestisce un proprio archivio di modelli base",
-  "lingua": "it"
- },
- {
-  "nome": "SC3_2",
-  "testo": "Studiati con ripetute prove di confezione e indosso",
-  "lingua": "it"
- },
- {
-  "nome": "SC3_3",
-  "testo": "Si riduce il tempo di lavorazione",
-  "lingua": "it"
- },
- {
-  "nome": "SC3_4",
-  "testo": "Modelli per tasche, cinture e altri dettagli",
-  "lingua": "it"
- },
- {
-  "nome": "SC3_5",
-  "testo": "Si controllano dopo la cucitura, soprattutto sul fianco della gonna e sul cavallo dei pantaloni",
-  "lingua": "it"
- },
- {
-  "nome": "SC3_6",
-  "testo": "Limare o compensare le sagome: è una sdifettatura preventiva",
-  "lingua": "it"
- },
- {
-  "nome": "SC4_1",
-  "testo": "Tutte le sagome si sviluppano sul loro perimetro",
-  "lingua": "it"
- },
- {
-  "nome": "SC4_2",
-  "testo": "L'entità delle cuciture",
-  "lingua": "it"
- },
- {
-  "nome": "SC4_3",
-  "testo": "Zero virgola sette centimetri: giro collo, attaccatura dei colletti, tasche rotonde o forme tondeggianti",
-  "lingua": "it"
- },
- {
-  "nome": "SC4_4",
-  "testo": "Un centimetro: tutte le cuciture lineari",
-  "lingua": "it"
- },
- {
-  "nome": "SC4_5",
-  "testo": "Uno virgola cinque o due centimetri: fianco o centro dietro di capi di linea morbida o da signora",
-  "lingua": "it"
- },
- {
-  "nome": "SC4_6",
-  "testo": "Orli da tre, quattro o cinque centimetri",
-  "lingua": "it"
- },
- {
-  "nome": "SC4_7",
-  "testo": "Si sviluppano tutte le sagome: una destra e una sinistra, uguali ma speculari",
-  "lingua": "it"
- },
- {
-  "nome": "SC5_1",
-  "testo": "Segno su tutte le sagome: un segmento che non tocca il perimetro",
-  "lingua": "it"
- },
- {
-  "nome": "SC5_2",
-  "testo": "Si può omettere se il centro davanti o dietro è un segmento rettilineo",
-  "lingua": "it"
- },
- {
-  "nome": "SC5_3",
-  "testo": "Segni convenzionali sul perimetro: orli, cuciture, sormonto",
-  "lingua": "it"
- },
- {
-  "nome": "SC5_4",
-  "testo": "Piccoli tagli che asportano materiale: rischiose sulla maglia",
-  "lingua": "it"
- },
- {
-  "nome": "SC5_5",
-  "testo": "A forma di piramide: preferibili per i tessuti delicati",
-  "lingua": "it"
- },
- {
-  "nome": "SC5_6",
-  "testo": "Tasca, pattina, orlo, bottoniera e cintura",
-  "lingua": "it"
- },
- {
-  "nome": "SC6_1",
-  "testo": "Piccoli buchi per segnare ripresa, tasca o asole",
-  "lingua": "it"
- },
- {
-  "nome": "SC6_2",
-  "testo": "Fustellatrice e trapano marcatore",
-  "lingua": "it"
- },
- {
-  "nome": "SC6_3",
-  "testo": "Possono causare smagliature: meglio in punti nascosti",
-  "lingua": "it"
- },
- {
-  "nome": "SC6_4",
-  "testo": "Tagliata, con tacche, interna",
-  "lingua": "it"
- },
- {
-  "nome": "SC6_5",
-  "testo": "Dette anche mascherine: indicano la posizione senza danneggiare il tessuto",
-  "lingua": "it"
- },
- {
-  "nome": "SC6_6",
-  "testo": "Precise, facili da impugnare, rigide e non deformabili",
-  "lingua": "it"
- },
- {
-  "nome": "SC6_7",
-  "testo": "Le dime non entrano nei piazzamenti per il taglio",
-  "lingua": "it"
- },
- {
-  "nome": "SC7_1",
-  "testo": "Il prototipo si controlla prima della produzione in serie",
-  "lingua": "it"
- },
- {
-  "nome": "SC7_2",
-  "testo": "Prova d'indosso su modella prototipo",
-  "lingua": "it"
- },
- {
-  "nome": "SC7_3",
-  "testo": "Superato il collaudo, la scheda prototipo diventa scheda tecnica",
-  "lingua": "it"
- },
- {
-  "nome": "SC7_4",
-  "testo": "Si allarga sul centro davanti e sul centro dietro",
-  "lingua": "it"
- },
- {
-  "nome": "SC7_5",
-  "testo": "Si riducono quelle del dietro e si allargano quelle del davanti",
-  "lingua": "it"
- },
- {
-  "nome": "SC7_6",
-  "testo": "Si abbassa il centro dietro sulla linea della vita",
-  "lingua": "it"
- },
- {
-  "nome": "SC7_7",
-  "testo": "Baffi: si stringe e si alza la punta dell'inforcatura. Raggi: si allarga la punta",
-  "lingua": "it"
- },
- {
-  "nome": "SC8_1",
-  "testo": "Descrive quali e quante sagome compongono il capo e il tessuto",
-  "lingua": "it"
- },
- {
-  "nome": "SC8_2",
-  "testo": "Fodere, interfodere ed eventuali dime",
-  "lingua": "it"
- },
- {
-  "nome": "SC8_3",
-  "testo": "Dopo il taglio si controlla che ci siano tutte le sagome",
-  "lingua": "it"
- },
- {
-  "nome": "SC8_4",
-  "testo": "Parte principale, controtasche, interno tasche e bottoniere",
-  "lingua": "it"
- },
- {
-  "nome": "SC8_5",
-  "testo": "Parti principali, baschine e tasche applicate",
-  "lingua": "it"
- },
- {
-  "nome": "SC8_6",
-  "testo": "Cintura e passanti",
-  "lingua": "it"
- },
- {
-  "nome": "SC8_7",
-  "testo": "Distinta base modello: codice, quantità, materiale e significato di ogni pezzo",
-  "lingua": "it"
- },
- {
-  "nome": "SC9_1",
-  "testo": "Scheda del prototipo: stilista, modellista e ufficio tecnico",
-  "lingua": "it"
- },
- {
-  "nome": "SC9_2",
-  "testo": "Scheda del capo da produrre in serie, dopo il collaudo",
-  "lingua": "it"
- },
- {
-  "nome": "SC9_3",
-  "testo": "Stagione, linea, tipologia umana e di capo, numero del modello, pezzi e piano taglie",
-  "lingua": "it"
- },
- {
-  "nome": "SC9_4",
-  "testo": "Ideazione del prodotto e modalità di assemblaggio",
-  "lingua": "it"
- },
- {
-  "nome": "SC9_5",
-  "testo": "La rappresentazione grafica del capo, in piano",
-  "lingua": "it"
- },
- {
-  "nome": "SC9_6",
-  "testo": "Materie prime e quantità per ogni taglia",
-  "lingua": "it"
- },
- {
-  "nome": "SC9_7",
-  "testo": "Stilista, modellista e ufficio tecnico",
-  "lingua": "it"
- },
- {
-  "nome": "SC10_1",
-  "testo": "Verificare che il capo finito rispetti le misure del progetto",
-  "lingua": "it"
- },
- {
-  "nome": "SC10_2",
-  "testo": "Il plat e le misure per ogni taglia",
-  "lingua": "it"
- },
- {
-  "nome": "SC10_3",
-  "testo": "Stesura tesa, tagliato imperfetto, stiro non omogeneo, presentazione errata",
-  "lingua": "it"
- },
- {
-  "nome": "SC10_4",
-  "testo": "Il modellista",
-  "lingua": "it"
- },
- {
-  "nome": "SC10_5",
-  "testo": "Prima le larghezze, poi le lunghezze",
-  "lingua": "it"
- },
- {
-  "nome": "SC10_6",
-  "testo": "Dipende dal tipo di capo e dal livello qualitativo",
-  "lingua": "it"
- },
- {
-  "nome": "SC11_1",
-  "testo": "Convertire le sagome fisiche in digitale: sviluppo taglie e piazzamento più rapidi",
-  "lingua": "it"
- },
- {
-  "nome": "SC11_2",
-  "testo": "Il cursore ripercorre il perimetro della sagoma",
-  "lingua": "it"
- },
- {
-  "nome": "SC11_3",
-  "testo": "Diritto filo, posizione delle tasche e bottoni",
-  "lingua": "it"
- },
- {
-  "nome": "SC11_4",
-  "testo": "Individuano tacche e fori, con scala uno a uno per CAD e plotter",
-  "lingua": "it"
- },
- {
-  "nome": "SC11_5",
-  "testo": "Sempre su una copia: l'originale resta di confronto",
-  "lingua": "it"
- },
- {
-  "nome": "SC11_6",
-  "testo": "Misure in millimetri, spilli virtuali e colori diversi",
-  "lingua": "it"
- },
- {
-  "nome": "SC11_7",
-  "testo": "Allungando una canotta, si valuta anche l'allargamento",
-  "lingua": "it"
- },
- {
-  "nome": "GL2_0",
-  "testo": "Ripassiamo le parole chiave di questa parte.",
-  "lingua": "it"
- },
- {
-  "nome": "GL2_1",
-  "testo": "Scheda modello: l'elenco delle sagome, dei materiali e delle dime che compongono il capo.",
-  "lingua": "it"
- },
- {
-  "nome": "GL2_2",
-  "testo": "Plat: la rappresentazione grafica del capo in piano.",
-  "lingua": "it"
- },
- {
-  "nome": "GL2_3",
-  "testo": "Controllo misure: la scheda che verifica le misure del capo finito.",
-  "lingua": "it"
- },
- {
-  "nome": "GL2_4",
-  "testo": "Spilli virtuali: bloccano misure e punti che non devono cambiare nella correzione digitale.",
-  "lingua": "it"
- },
- {
-  "nome": "RF2_0",
-  "testo": "Prima di salutarci, ricapitoliamo gli argomenti di questa seconda parte.",
-  "lingua": "it"
+  "nome": "AN11_7",
+  "testo": "Prima di modificare, il modellista fa una copia della sagoma: l'originale resta in archivio per il confronto."
  }
 ]
