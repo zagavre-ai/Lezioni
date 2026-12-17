@@ -1,6 +1,17 @@
 {
  "tag": "alb-cucina-III-IV-lez02",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA",
+   "video": "Cucina_Lez2_Parte1_1080p.mp4",
+   "durata_s": 2168.9,
+   "durata": "36:08.9",
+   "fotogrammi": 65066,
+   "fotogrammi_attesi": 65068,
+   "peso_MB": 191.0,
+   "vtt": "Cucina_Lez2_Parte1.vtt"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -21,7 +32,11 @@
   {
    "quando": "17/12 09:10",
    "testo": "17/12 ripresa: voci e immagini ricevute e trascritte (tutte presenti; R9 e V0 ok). Montaggio avviato: trascrizione allineata alle frasi del PDF (card), tagli/pause calcolati, slide e tondo ripulito pronti e provati su Argomento 6. Manca: pezzi (titoli, approfondimenti, pillole, quiz, glossario, verifica), assemblaggio 2 Parti, audio -16 LUFS, controlli, dispensa. Stima: consegna entro circa 4 ore (rendering 1080p lento: ~2x tempo reale). Nome materia usato: dal PDF della prof (Laboratorio dei servizi enogastronomici · Settore Cucina)."
+  },
+  {
+   "quando": "17/12 10:40",
+   "testo": "Consegnata sul ramo revisione-alb-cucina-III-IV-lez02, cartella consegna_alb-cucina-III-IV-lez02. controllo_rapido ESITO OK."
   }
  ],
- "aggiornato": "2026-12-17 09:10:15"
+ "aggiornato": "2026-12-17 10:40:23"
 }
