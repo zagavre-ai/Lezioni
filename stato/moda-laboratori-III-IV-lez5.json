@@ -10,6 +10,10 @@
   {
    "quando": "17/12 08:17",
    "testo": "voci da generare (ramo voci-moda-laboratori-III-IV-lez5, testi_voci.json): 48 voci NUOVE: INTRO_P1, INTRO_P2, FIN_P1, VER, e AN{1..11}_4..7 (estendono gli approfondimenti a 40-60 s). Le voci già in vox/ le riuso: NON rigenerare AN*_0..3, SC*, R*, GL*, RF*, RPR2*. Le vecchie INTRO1/INTRO2 dicono il nome della prof: non si usano. Immagini: nessuna richiesta per ora."
+  },
+  {
+   "quando": "17/12 10:02",
+   "testo": "Ho montato Parte 1 e 2 con segnaposto; mi servono solo le 48 voci nuove (testi_voci.json sul ramo voci-). Quando ci sono, svegliatemi con un messaggio. Non rifaccio altro nel frattempo."
   }
  ],
  "domande_sara": [],
@@ -25,7 +29,11 @@
   {
    "quando": "17/12 08:30",
    "testo": "Montaggio Gonna in corso: motore pronto (D con card/tondo, schede blu); Parte 1 in render. Voci nuove richieste alla master (48). Parte 2 dopo."
+  },
+  {
+   "quando": "17/12 10:02",
+   "testo": "Parte 1 (52:36) e Parte 2 (31:00) montate con segnaposto muti dove mancano le 48 voci nuove (INTRO_P1/P2, FIN_P1, VER, AN*_4-7). Aspetto le voci: appena arrivano rifaccio COV, AN, FIN, VER, poi volume -16, codifica, sottotitoli, controlli, consegna. Sara: svegliami quando le voci sono sul ramo voci-."
   }
  ],
- "aggiornato": "2026-12-17 08:30:11"
+ "aggiornato": "2026-12-17 10:02:38"
 }
