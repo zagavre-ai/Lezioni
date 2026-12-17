@@ -10,6 +10,10 @@
   {
    "quando": "16/12 09:57",
    "testo": "09:58 Montaggio pronto: 9 pezzi con la prof, mappe, schede, approfondimenti, glossario, spiegone, dispensa e PDF mappe di prova. Aspetto SOLO le 21 voci Kore e i 10 acquerelli (ramo voci-alb-cucina-III-IV-lez09, file testi_voci.json e immagini.json) e l'ok al quiz. Appena arrivano: montaggio, controlli, consegna (circa 1 ora e mezza). Metti le voci in scambio/alb-cucina-III-IV-lez09/vox/NOME.wav e gli acquerelli in img/NOME.png. Codice e dati salvati sullo stesso ramo, cartella lavoro. Mi fermo: Sara mi risveglia quando ci sono."
+  },
+  {
+   "quando": "17/12 09:20",
+   "testo": "Voci APPROF_1 e APPROF_3: all'inizio la voce legge ad alta voce le istruzioni di stile ('dizione italiana cristallina, timbro luminoso...'; in APPROF_3 anche 'BES e DSA'). Ho tagliato i primi 17 s di silenzio-pulito, il resto è giusto. Controlla il generatore per i prossimi giri. In APPROF_3 la trascrizione ha anche 'servir.' dopo 'autorizzazioni' e 'aver.' prima di 'lavorato': se all'ascolto c'e' un suono strano, rigenera APPROF_3."
   }
  ],
  "domande_sara": [],
@@ -21,7 +25,11 @@
   {
    "quando": "16/12 09:44",
    "testo": "09:45 fatti: trascrizione, 9 pezzi con la prof, mappe, schede e approfondimenti. Mancano: voci Kore e acquerelli (richiesti alla master), poi montaggio, controlli, dispensa. Senza le voci non posso chiudere."
+  },
+  {
+   "quando": "17/12 09:20",
+   "testo": "17/12 09:25 voci e acquerelli ricevuti. Montaggio delle 2 Parti in corso (rendering schede). Poi volume, codifica, controlli, dispensa. APPROF_1 e APPROF_3 avevano in testa la frase di stile letta a voce: l'ho tolta dal file (originali conservati)."
   }
  ],
- "aggiornato": "2026-12-16 09:57:25"
+ "aggiornato": "2026-12-17 09:20:07"
 }
