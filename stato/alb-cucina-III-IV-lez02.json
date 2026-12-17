@@ -10,6 +10,16 @@
    "fotogrammi_attesi": 65068,
    "peso_MB": 191.0,
    "vtt": "Cucina_Lez2_Parte1.vtt"
+  },
+  "2": {
+   "stato": "REVISIONATA",
+   "video": "Cucina_Lez2_Parte2_1080p.mp4",
+   "durata_s": 2531.6,
+   "durata": "42:11.6",
+   "fotogrammi": 75949,
+   "fotogrammi_attesi": 75949,
+   "peso_MB": 234.1,
+   "vtt": "Cucina_Lez2_Parte2.vtt"
   }
  },
  "manca": "",
@@ -17,6 +27,10 @@
   {
    "quando": "15/12 07:34",
    "testo": "voci e immagini da generare: ramo voci-alb-cucina-III-IV-lez02, scambio/alb-cucina-III-IV-lez02/testi_voci.json (20 voci) e immagini.json (12). DOMANDA: nome materia: PDF della prof dice 'Laboratorio dei servizi enogastronomici - Settore Cucina' (singolare), il vostro avvio 'Laboratori ... settore cucina': quale va in fascia gialla e piè di pagina? Nessun compito nella release (solo mp4, pdf, xlsx) quindi niente intro Compiti. Nel PDF non ci sono mappe: ogni argomento chiude con la pillola. Lezione 65 min di prof, 9 argomenti (quiz vecchi riusati), 2 Parti (arg. 1-4 e 5-9). Trascrizione fatta. Monto con segnaposto."
+  },
+  {
+   "quando": "17/12 10:40",
+   "testo": "Consegnata (2 Parti). Decisioni: 1) Parti di 36 e 42 min, sotto i 50 (totale 79, non allungate); 2) materia 'Laboratorio' (PDF) o 'Laboratori'? 3) sigla FAO estesa da me, non nel PDF: approvare o togliere; 4) niente compiti e niente mappe (non ci sono nel PDF); 5) sync 0,04 s non misurata, timbro misurato solo su T1 e T5. Dettagli in RAPPORTO_REVISIONE.md."
   }
  ],
  "domande_sara": [],
@@ -36,7 +50,11 @@
   {
    "quando": "17/12 10:40",
    "testo": "Consegnata sul ramo revisione-alb-cucina-III-IV-lez02, cartella consegna_alb-cucina-III-IV-lez02. controllo_rapido ESITO OK."
+  },
+  {
+   "quando": "17/12 10:40",
+   "testo": "Consegnata sul ramo revisione-alb-cucina-III-IV-lez02, cartella consegna_alb-cucina-III-IV-lez02. controllo_rapido ESITO OK."
   }
  ],
- "aggiornato": "2026-12-17 10:40:23"
+ "aggiornato": "2026-12-17 10:40:26"
 }
