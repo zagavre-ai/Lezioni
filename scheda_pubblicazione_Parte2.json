@@ -1,0 +1,257 @@
+{
+ "materia": "Laboratorio dei servizi enogastronomici - Settore Cucina",
+ "titolo": "La ristorazione · Parte 2",
+ "durata_s": 2488.07,
+ "argomenti": [
+  {
+   "n": 3,
+   "titolo": "Catering, banqueting e organizzazione degli eventi",
+   "inizio_s": 107.77,
+   "quiz_s": 1175.17
+  },
+  {
+   "n": 4,
+   "titolo": "Donne in cucina, buffet, eventi e colazioni",
+   "inizio_s": 1184.5,
+   "quiz_s": 2332.7
+  }
+ ],
+ "quiz": {
+  "Q3": {
+   "title": "Quiz 3 · Catering, banqueting e organizzazione degli eventi",
+   "items": [
+    {
+     "p": "Che cosa prevede il catering?",
+     "a": "Esclusivamente la somministrazione di alimenti e bevande",
+     "w": [
+      "Anche il noleggio di attrezzature e il personale di sala",
+      "Solo servizi a domicilio per matrimoni"
+     ],
+     "e": "Il catering prevede esclusivamente la somministrazione di alimenti e bevande.",
+     "ref": "Il catering prevede esclusivamente la somministrazione di alimenti e bevande."
+    },
+    {
+     "p": "Che cos'è l'outside banqueting?",
+     "a": "Un servizio in luoghi non nati per la ristorazione, come ville storiche o sedi congressuali",
+     "w": [
+      "Un servizio dentro alberghi o ristoranti con cucina propria",
+      "Un servizio a bordo di navi e treni"
+     ],
+     "e": "L'outside banqueting si svolge in luoghi non nati per la ristorazione, come ville storiche, aziende o sedi congressuali.",
+     "ref": "L'outside banqueting si svolge in luoghi non nati per la ristorazione, come ville storiche, aziende o sedi congressuali."
+    },
+    {
+     "p": "Quale scheda compila il banqueting manager per schematizzare ogni richiesta del cliente?",
+     "a": "La scheda planning operativo",
+     "w": [
+      "Il capitolato d'appalto",
+      "Il buono pasto"
+     ],
+     "e": "La scheda planning operativo è compilata dal banqueting manager.",
+     "ref": "La scheda planning operativo è compilata dal banqueting manager."
+    },
+    {
+     "p": "Quali sono le tre fasi principali dell'organizzazione di un evento?",
+     "a": "Tecnica, operativa, amministrativa e commerciale",
+     "w": [
+      "Ordine, ricezione, sbarazzo",
+      "Contatto, cottura, pulizia"
+     ],
+     "e": "Le fasi sono la fase tecnica, la fase operativa e la fase amministrativa e commerciale.",
+     "ref": "Le fasi sono la fase tecnica, la fase operativa e la fase amministrativa e commerciale."
+    },
+    {
+     "p": "Quale figura realizza servizi di cucina e sala presso le residenze private dei clienti?",
+     "a": "L'home chef o personal chef",
+     "w": [
+      "L'event planner",
+      "Il banqueting manager"
+     ],
+     "e": "L'home chef o personal chef realizza servizi di cucina e sala direttamente presso le residenze private.",
+     "ref": "L'home chef o personal chef realizza servizi di cucina e sala direttamente presso le residenze private."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Donne in cucina, buffet, eventi e colazioni",
+   "items": [
+    {
+     "p": "Che cosa significa gender gap?",
+     "a": "La disparità tra i generi",
+     "w": [
+      "Un tipo di buffet",
+      "Una certificazione fiscale"
+     ],
+     "e": "Il gender gap è la disparità tra i generi, spesso alimentata da pregiudizi.",
+     "ref": "Il gender gap è la disparità tra i generi, spesso alimentata da pregiudizi."
+    },
+    {
+     "p": "Da quale anno la Federazione Italiana Cuochi ha istituito il gruppo delle Lady Chef?",
+     "a": "Dal 1996",
+     "w": [
+      "Dal 1933",
+      "Dal 2022"
+     ],
+     "e": "La Federazione Italiana Cuochi ha istituito il gruppo delle Lady Chef fin dal 1996.",
+     "ref": "La Federazione Italiana Cuochi ha istituito il gruppo delle Lady Chef fin dal 1996."
+    },
+    {
+     "p": "Come vengono mantenute in temperatura le vivande dei buffet caldi?",
+     "a": "Con chafing dish o lampade a infrarossi",
+     "w": [
+      "Con vassoi di ghiaccio",
+      "Con tovagliato pesante"
+     ],
+     "e": "Nei buffet caldi le vivande sono mantenute in temperatura tramite chafing dish o lampade a infrarossi.",
+     "ref": "Nei buffet caldi le vivande sono mantenute in temperatura tramite chafing dish o lampade a infrarossi."
+    },
+    {
+     "p": "Che cos'è il brunch?",
+     "a": "Un servizio informale tra la prima colazione e il pranzo, nato in Gran Bretagna",
+     "w": [
+      "Un servizio serale con ospiti in piedi",
+      "Un pasto dedicato ai bambini"
+     ],
+     "e": "Il brunch è un servizio informale nato in Gran Bretagna che si interpone tra la prima colazione e il pranzo.",
+     "ref": "Il brunch è un servizio informale nato in Gran Bretagna che si interpone tra la prima colazione e il pranzo."
+    },
+    {
+     "p": "Quale prima colazione comprende uova alla coque o bazzotte, burro, marmellata, cereali, frutta, salumi e formaggi?",
+     "a": "La prima colazione continentale",
+     "w": [
+      "La prima colazione anglosassone",
+      "Nessuna delle due"
+     ],
+     "e": "La prima colazione continentale è basata su abitudini dell'Europa centrale.",
+     "ref": "La prima colazione continentale è basata su abitudini dell'Europa centrale."
+    }
+   ]
+  }
+ },
+ "verifica": {
+  "inizio_s": 2472.5,
+  "titolo": "Verifica finale · La ristorazione",
+  "domande": [
+   {
+    "n": 1,
+    "p": "Quale legge italiana definisce il ristorante come pubblico esercizio e classifica i pubblici esercizi in quattro categorie principali?",
+    "a": "Legge 287/1991",
+    "w": [
+     "Legge 110/1985",
+     "Legge 420/2002",
+     "Legge 81/2008",
+     "Legge 328/2000",
+     "Legge 59/1997"
+    ]
+   },
+   {
+    "n": 2,
+    "p": "Nell'organizzazione del servizio di ristorazione collettiva, quale figura rappresenta l'insieme di persone che usufruisce dei pasti?",
+    "a": "I commissionari",
+    "w": [
+     "I committenti",
+     "I fornitori",
+     "I dietologi",
+     "I fiduciari",
+     "I delegati"
+    ]
+   },
+   {
+    "n": 3,
+    "p": "Nei sistemi di ristorazione collettiva che prevedono la rigenerazione, quale temperatura interna deve raggiungere il cibo prima di arrivare al servizio a una temperatura non inferiore ai +65 °C?",
+    "a": "Circa +80 °C",
+    "w": [
+     "Circa +70 °C",
+     "Circa +90 °C",
+     "Circa +60 °C",
+     "Circa +75 °C",
+     "Circa +100 °C"
+    ]
+   },
+   {
+    "n": 4,
+    "p": "Chi è considerata la madre della cucina moderna ed è stata la prima donna a ottenere le tre stelle Michelin nel 1933?",
+    "a": "Eugénie Brazier",
+    "w": [
+     "Caterina De' Medici",
+     "Julia Child",
+     "Sora Lella",
+     "Lady Chef",
+     "Nessuna delle risposte è corretta"
+    ]
+   },
+   {
+    "n": 5,
+    "p": "Quale certificazione introdotta in Italia permette alle aziende del settore di accedere a sgravi fiscali, ottenere premialità nei bandi pubblici e garantire la parità salariale?",
+    "a": "UNI/PdR 125:2022",
+    "w": [
+     "ISO 9001:2015",
+     "UNI EN 14001:2015",
+     "HACCP 22000",
+     "UNI/PdR 99:2018",
+     "ISO 45001:2018"
+    ]
+   },
+   {
+    "n": 6,
+    "p": "Nel sistema di ristorazione collettiva, quale legame o sistema di produzione prevede che la preparazione e la distribuzione del cibo avvengano nello stesso giorno?",
+    "a": "Legame fresco-caldo o convenzionale (cook & serve)",
+    "w": [
+     "Sistema just in time",
+     "Legame differito e veicolato",
+     "Sistema cook & hold",
+     "Legame fresco-refrigerato (cook & chill)",
+     "Legame fresco-congelato (cook & freeze)"
+    ]
+   },
+   {
+    "n": 7,
+    "p": "Qual è la differenza fondamentale tra il servizio di catering e il servizio di banqueting?",
+    "a": "Il catering prevede solo la somministrazione di alimenti e bevande trasportati da cucine centralizzate, mentre il banqueting include anche servizi accessori come noleggio attrezzature, allestimento tavoli e personale di sala.",
+    "w": [
+     "Il catering si rivolge esclusivamente a cerimonie e matrimoni privati, mentre il banqueting opera solo all'interno delle grandi mense scolastiche.",
+     "Il catering utilizza esclusivamente piatti surgelati a -18 °C, mentre il banqueting prevede solo preparazioni espresse effettuate sul momento.",
+     "Il catering viene sempre svolto all'interno di alberghi o ristoranti (inside), mentre il banqueting avviene unicamente all'esterno in grandi parchi o stazioni (outside).",
+     "Il catering non richiede obblighi amministrativi o autorizzazioni ASL, mentre il banqueting è sottoposto a rigidi bandi di gara pubblici.",
+     "Il catering è gestito da personale interinale stagionale, mentre il banqueting si avvale unicamente di personale fisso assunto in pianta stabile."
+    ]
+   },
+   {
+    "n": 8,
+    "p": "Che cosa si intende per outside banqueting nei modelli organizzativi descritti?",
+    "a": "Un servizio in cui la somministrazione si svolge in luoghi non originariamente nati per la ristorazione, come ville storiche, aziende o sedi congressuali.",
+    "w": [
+     "Un servizio di buffet informale all'aperto organizzato esclusivamente tramite cestini da pic-nic e food truck.",
+     "Un servizio di catering industriale per la vendita di cibo pronto nei banchi gastronomia dei supermercati.",
+     "Un servizio di banqueting gestito interamente da un hotel o ristorante provvisto di cucina propria interna.",
+     "Un servizio di somministrazione pasti effettuato a bordo di navi, traghetti o treni in movimento.",
+     "Un servizio a domicilio ordinato tramite applicazioni digitali e consegnato in contenitori monoporzione."
+    ]
+   },
+   {
+    "n": 9,
+    "p": "Quale tipologia di prima colazione comprende pietanze calde e salate come toast imburrati, bacon, salsicce, uova fritte e fagioli in umido, oltre a specialità dolci come pancake e waffle?",
+    "a": "Prima colazione anglosassone",
+    "w": [
+     "Prima colazione continentale",
+     "Prima colazione mediterranea",
+     "Prima colazione classica o all'italiana",
+     "Prima colazione a doppio servizio",
+     "Prima colazione d'élite o gourmet"
+    ]
+   },
+   {
+    "n": 10,
+    "p": "Quale fase dell'organizzazione di un banchetto o evento riguarda il primo contatto con il cliente e la definizione di ogni dettaglio logistico e gastronomico?",
+    "a": "Fase tecnica",
+    "w": [
+     "Fase operativa",
+     "Fase amministrativa",
+     "Fase commerciale",
+     "Fase di sbarazzo",
+     "Fase di pianificazione finanziaria"
+    ]
+   }
+  ]
+ }
+}

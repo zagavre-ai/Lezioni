@@ -1,0 +1,131 @@
+{
+ "materia": "Laboratorio dei servizi enogastronomici - Settore Cucina",
+ "titolo": "La ristorazione · Parte 1",
+ "durata_s": 2409.2,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Classificazione e tipologie della ristorazione",
+   "inizio_s": 83.93,
+   "quiz_s": 1137.0
+  },
+  {
+   "n": 2,
+   "titolo": "La ristorazione collettiva e i sistemi di produzione",
+   "inizio_s": 1146.33,
+   "quiz_s": 2400.47
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Classificazione e tipologie della ristorazione",
+   "items": [
+    {
+     "p": "Che cos'è un ristorante, secondo la lezione?",
+     "a": "Un pubblico esercizio dove si servono pasti completi dietro pagamento",
+     "w": [
+      "Un edificio privato dove si cucina per la famiglia",
+      "Un negozio che vende solo bevande"
+     ],
+     "e": "Il ristorante è un pubblico esercizio dove si servono pasti completi dietro pagamento.",
+     "ref": "Il ristorante è un pubblico esercizio dove si servono pasti completi dietro pagamento."
+    },
+    {
+     "p": "In quante categorie principali la legge 287/1991 classifica i pubblici esercizi?",
+     "a": "Quattro",
+     "w": [
+      "Due",
+      "Sette"
+     ],
+     "e": "La legge 287/1991 classifica i pubblici esercizi in quattro categorie principali.",
+     "ref": "La legge 287/1991 classifica i pubblici esercizi in quattro categorie principali."
+    },
+    {
+     "p": "Oltre al bisogno primario, quale bisogno porta le persone a usare un servizio ristorativo?",
+     "a": "Il bisogno di piacere",
+     "w": [
+      "Il bisogno di guadagno",
+      "Il bisogno di silenzio"
+     ],
+     "e": "Il bisogno primario riguarda lavoratori e studenti; il bisogno di piacere è un'esperienza sociale per gustare buon cibo.",
+     "ref": "Il bisogno primario riguarda lavoratori e studenti; il bisogno di piacere è un'esperienza sociale per gustare buon cibo."
+    },
+    {
+     "p": "Quale caratteristica distingue la ristorazione commerciale?",
+     "a": "Una clientela varia che sceglie in autonomia dove e cosa mangiare",
+     "w": [
+      "Un pubblico selezionato di categorie definite",
+      "Pasti sempre consumati lontano dal luogo di produzione"
+     ],
+     "e": "La ristorazione commerciale si rivolge a una clientela varia che sceglie autonomamente dove e cosa mangiare.",
+     "ref": "La ristorazione commerciale si rivolge a una clientela varia che sceglie autonomamente dove e cosa mangiare."
+    },
+    {
+     "p": "Che cosa sono le osterie e le cantine?",
+     "a": "Locali evoluti dalla mescita del vino alla proposta di piatti casalinghi",
+     "w": [
+      "Locali specializzati in cibo di strada",
+      "Locali che servono solo pasti surgelati"
+     ],
+     "e": "Le osterie e cantine si sono evolute dalla mescita del vino alla proposta di piatti casalinghi.",
+     "ref": "Le osterie e cantine si sono evolute dalla mescita del vino alla proposta di piatti casalinghi."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · La ristorazione collettiva e i sistemi di produzione",
+   "items": [
+    {
+     "p": "Quali sono le tre figure principali della ristorazione collettiva?",
+     "a": "Committente, fornitore e commissionari",
+     "w": [
+      "Cuoco, cameriere e cassiere",
+      "Dietologo, fornitore e ispettore"
+     ],
+     "e": "Il committente richiede il servizio, il fornitore lo presta, i commissionari usufruiscono dei pasti.",
+     "ref": "Il committente richiede il servizio, il fornitore lo presta, i commissionari usufruiscono dei pasti."
+    },
+    {
+     "p": "Che cosa indica il legame fresco-caldo, o cook and serve?",
+     "a": "Preparazione e distribuzione avvengono lo stesso giorno",
+     "w": [
+      "I pasti sono abbattuti a +3 °C e poi rigenerati",
+      "I pasti sono surgelati a -18 °C"
+     ],
+     "e": "Nel legame fresco-caldo la preparazione e la distribuzione avvengono lo stesso giorno.",
+     "ref": "Nel legame fresco-caldo la preparazione e la distribuzione avvengono lo stesso giorno."
+    },
+    {
+     "p": "A quale temperatura vengono abbattuti rapidamente i pasti nel cook and chill?",
+     "a": "+3 °C",
+     "w": [
+      "+65 °C",
+      "-18 °C"
+     ],
+     "e": "Il cook and chill prevede l'abbattimento rapido della temperatura a +3 °C e la successiva rigenerazione.",
+     "ref": "Il cook and chill prevede l'abbattimento rapido della temperatura a +3 °C e la successiva rigenerazione."
+    },
+    {
+     "p": "Quale caratteristica ha la ristorazione collettiva, oltre alla sistematicità?",
+     "a": "La continuità, perché il servizio non può essere interrotto",
+     "w": [
+      "La stagionalità del servizio",
+      "L'improvvisazione del menù"
+     ],
+     "e": "La ristorazione collettiva ha caratteristiche di continuità e di sistematicità.",
+     "ref": "La ristorazione collettiva ha caratteristiche di continuità e di sistematicità."
+    },
+    {
+     "p": "Nella ristorazione scolastica, quale documento definisce regole, dati e limiti?",
+     "a": "Il capitolato d'appalto",
+     "w": [
+      "L'offerta tecnica ed economica",
+      "La commissione esperta"
+     ],
+     "e": "Il capitolato d'appalto definisce regole, dati e limiti del servizio.",
+     "ref": "Il capitolato d'appalto definisce regole, dati e limiti del servizio."
+    }
+   ]
+  }
+ }
+}
