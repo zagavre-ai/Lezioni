@@ -1,128 +1,160 @@
-# RAPPORTO REVISIONE · Laboratori tecnologici ed esercitazione · Lezione 1 «Modellistica» (Prof.ssa Piera Caputi)
+# RAPPORTO REVISIONE · Laboratori tecnologici ed esercitazioni · «Modellistica»
 
-Tag `moda-laboratori-III-IV-lez01`, modello nuovo (Spagnolo Lez. 1). Voci: solo Kore (128 esistenti + 61 nuove consegnate dalla master).
+Tag `moda-laboratori-III-IV-lez01` · rifatto da zero nel modello Gonna (15-17/12). Riusati solo: trascrizione (rifatta), voci Kore buone (190), quiz. Materia in fascia, piè di pagina e copertina: **«Laboratori tecnologici ed esercitazioni»** (deciso dalla master il 17/12; il PDF della prof dice «Laboratori tecnologici - Tecnico Sistema Moda»).
 
-## 1. Durate e divisione in Parti (misurate)
+## 1. Misure (sul video finale)
+| | Parte 1 | Parte 2 |
+|---|---|---|
+| Durata | 43.01 min (2580,7 s) | 36.98 min (2218,7 s) |
+| Fotogrammi | 77421 (= 2580,7 × 30) | 66561 (= 2218,7 × 30) |
+| Peso | 125 MB | 107 MB |
+| Volume | -16.5 LUFS | -16.6 LUFS |
+| Picco | -2.1 dBFS | -1.3 dBFS |
+| controllo_rapido.py | **ESITO OK** | **ESITO OK** |
+| Scatto jingle quiz | 6 schede, scarto +0,010 s | 3 schede, scarto +0,010 s |
 
-| | Durata | Peso | Fotogrammi | LUFS | Picco | Silenzi > 3 s |
-|---|---|---|---|---|---|---|
-| Parte 1 (argomenti 1-6) | 2642,13 s = 44:02 | 247,6 MB | 79264 (= 2642,13 x 30) | -16,3 | -1,6 dBFS | 0 |
-| Parte 2 (ripasso Parte 1 + argomenti 7-9 + glossario + riepilogo) | 2242,40 s = 37:22 | 213,4 MB | 67272 (= 2242,40 x 30) | -16,3 | -1,5 dBFS | 0 |
+1920×1080, 30 fps, x264 veryfast CRF 19, AAC 192k 48 kHz. Il picco è il «Peak» di ebur128, non una misura true-peak separata.
+Parti: la lezione è di 80 minuti (voce della prof 65 min + inserti): oltre i 65 si divide, a fine argomento 6. Ogni Parte è sotto i 50 minuti perché non si allunga (CLAUDE.md §3.6). La Parte 2 si apre con lo spiegone della Parte 1 (testo Kore, solo schede di testo: nella lezione non ci sono immagini né mappe da riusare).
 
-Motivo: la lezione, con la voce del docente (circa 65 min), le animazioni di approfondimento, pillole, schemi e quiz, dura in tutto circa 81 minuti: non raggiunge 50-60 minuti per ciascuna Parte. Come da indicazione della coordinatrice, nessun riempitivo. La divisione cade a fine argomento 6 (ultimo punto che bilancia: spostando l'argomento 6 la Parte 2 supererebbe la Parte 1). Scarto tra le Parti 6 minuti 40 s. La Parte 2 si apre con il ripasso animato della Parte 1 (pezzo RCP).
+## 2. Pezzi (minuto d'inizio e durata, s)
+Parte 1
+| Pezzo | Inizio (min) | Durata |
+|---|---|---|
+| SIG | 0.00 | 15.0 |
+| COV | 0.25 | 18.4 |
+| COVprof | 0.56 | 25.3 |
+| T1 | 0.98 | 3.0 |
+| D1 | 1.03 | 323.0 |
+| AN1 | 6.41 | 22.3 |
+| P1 | 6.78 | 17.2 |
+| SC1 | 7.07 | 29.2 |
+| Q1 | 7.56 | 3.0 |
+| T2 | 7.61 | 3.0 |
+| D2 | 7.66 | 277.6 |
+| AN2 | 12.29 | 19.1 |
+| P2 | 12.60 | 12.4 |
+| SC2 | 12.81 | 29.7 |
+| Q2 | 13.31 | 3.0 |
+| T3 | 13.36 | 3.0 |
+| D3 | 13.41 | 287.8 |
+| AN3 | 18.20 | 21.4 |
+| P3 | 18.56 | 13.0 |
+| SC3 | 18.77 | 34.2 |
+| Q3 | 19.35 | 3.0 |
+| T4 | 19.39 | 3.0 |
+| D4 | 19.45 | 344.4 |
+| AN4 | 25.18 | 21.3 |
+| P4 | 25.54 | 12.2 |
+| SC4 | 25.74 | 34.4 |
+| Q4 | 26.32 | 3.0 |
+| T5 | 26.37 | 3.0 |
+| D5 | 26.42 | 295.7 |
+| AN5 | 31.34 | 17.0 |
+| P5 | 31.63 | 14.4 |
+| SC5 | 31.87 | 30.4 |
+| Q5 | 32.37 | 3.0 |
+| T6 | 32.42 | 3.0 |
+| D6 | 32.47 | 550.2 |
+| AN6 | 41.64 | 22.2 |
+| P6 | 42.01 | 16.6 |
+| SC6 | 42.29 | 35.3 |
+| Q6 | 42.88 | 3.0 |
+| SIGF | 42.93 | 5.0 |
 
-Video 1920x1080, 30 fps, H.264 High (x264 veryfast crf 19, keyint 60), AAC LC 48 kHz. Durata video = durata audio (mux con -shortest, verificato). Nome senza numero lezione nel video, nessuna parola «youtube».
+Parte 2
+| Pezzo | Inizio (min) | Durata |
+|---|---|---|
+| SIG | 0.00 | 15.0 |
+| COV | 0.25 | 17.5 |
+| RCP | 0.54 | 48.7 |
+| T7 | 1.35 | 3.0 |
+| D7 | 1.40 | 603.9 |
+| AN7 | 11.47 | 22.2 |
+| P7 | 11.84 | 16.2 |
+| SC7 | 12.11 | 29.7 |
+| Q7 | 12.60 | 3.0 |
+| T8 | 12.65 | 3.0 |
+| D8 | 12.70 | 429.8 |
+| AN8 | 19.87 | 18.4 |
+| P8 | 20.17 | 13.8 |
+| SC8 | 20.40 | 36.1 |
+| Q8 | 21.01 | 3.0 |
+| T9 | 21.06 | 3.0 |
+| D9 | 21.11 | 763.1 |
+| AN9 | 33.82 | 17.9 |
+| P9 | 34.12 | 13.5 |
+| SC9 | 34.35 | 39.6 |
+| Q9 | 35.01 | 3.0 |
+| GLO | 35.06 | 54.8 |
+| RIE | 35.97 | 38.5 |
+| VER | 36.61 | 11.2 |
+| FIN1 | 36.80 | 5.8 |
+| SIGF | 36.89 | 5.0 |
 
-## 2. Tabella dei pezzi (tutti presenti; nessuna mappa del prof nella release, nessun compito)
-SIG = sigla `Sigla_Laboratori_moda_15s.mp4`; COV = copertina bianca con card ARGOMENTI + voce di benvenuto; T = titolo blu; D = prof con slide sincronizzate (card in corso gialla); AN = approfondimento animato con voce; P = pillola di ripasso (intro blu + schema guidato SC); Q = scheda Quiz (5 domande, soglia 80%); GLO = glossario; RIE = riepilogo finale; FIN = sigla finale 5 s.
-Mappa del prof: no (non presente nella release, quindi nessun pezzo e nessun PDF mappe).
+COV = copertina con voce di benvenuto; COVprof = introduzione della prof sulla copertina (25 s; il tondo compare quando comincia a parlare); T = titolo; D = prof con card; AN = approfondimento; P/SC = pillola e schema di ripasso; Q = quiz (5 domande, soglia 80%, domande in `quiz_argomenti.json`); RCP = spiegone; GLO = glossario; RIE = ripasso finale; VER = verifica di sbarramento (10 domande dal test Excel della prof, `verifica_finale.json`, soglia 80%); FIN1 = chiusura con voce; SIGF = sigla finale con avviso diritti.
 
-### Parte 1
+## 3. Tabella dei pezzi della prof (inizio e fine)
+Tutti i tagli cadono tra due segmenti della trascrizione (pausa), 0,15 s prima della frase seguente; dissolvenza video 0,3 s, audio 20 ms solo nella pausa. Quattro tagli del lavoro di novembre cadevano a metà frase (circa 15:14, 21:00, 35:05, 45:08): ricalcolati.
+| Pezzo | Inizio (orig.) | Inizio, prime parole | Fine (orig.) | Fine, ultime parole | Frase finita |
+|---|---|---|---|---|---|
+| COV (intro prof) | 0:00.0 | Il percorso dedicato alla conoscenza della | 0:25.3 | …questa filiera della filiera dell'abbigliamento e del tessile. | sì |
+| D1 | 0:25.3 | Diciamo che il modellista possiede il | 5:48.4 | …avere una determinante precisione nel rilievo delle misure. | sì |
+| D2 | 5:48.4 | Abbiamo già nominato quindi più volte | 10:26.0 | …a quello che potrebbe essere il prodotto ultimo. | sì |
+| D3 | 10:26.0 | Nel momento in cui quindi noi | 15:15.2 | …della dell'industria tessile. | sì |
+| D4 | 15:15.2 | I sistemi principali | 20:59.7 | …avere a che fare con i modelli fisici. | sì |
+| D5 | 20:59.7 | Arriviamo quindi allo studio dell'armonia umana | 25:55.3 | …come possiamo realizzare al meglio il capo richiesto. | sì |
+| D6 | 25:55.3 | Nel momento in cui invece abbiamo | 35:05.5 | …abbiamo già detto essere la normativa N tredi. | sì |
+| D7 | 35:05.5 | In questo caso quindi parliamo del | 45:09.4 | …un 8 americana e infine una sette giapponese. | sì |
+| D8 | 45:09.4 | La fibra tessile, quindi diciamo che | 52:19.9 | …poi applicati nella fase di progettazione del modello. | sì |
+| D9 | 52:19.9 | Arriviamo così alla descrizione dei nostri | 65:02.9 | …produzioni inerenti alle gonne o anche ai pantaloni. | sì |
 
-| Pezzo | Presente | Inizio (min) | Durata misurata (s) |
-|---|---|---|---|
-| SIG | sì | 0.00 | 15.0 |
-| COV | sì | 0.25 | 47.1 |
-| T1 | sì | 1.03 | 4.0 |
-| D1 | sì | 1.10 | 322.5 |
-| AN1 | sì | 6.48 | 22.8 |
-| P1 | sì | 6.86 | 17.9 |
-| SC1 | sì | 7.16 | 34.3 |
-| Q1 | sì | 7.73 | 5.0 |
-| T2 | sì | 7.81 | 4.0 |
-| D2 | sì | 7.88 | 277.5 |
-| AN2 | sì | 12.50 | 19.6 |
-| P2 | sì | 12.83 | 13.1 |
-| SC2 | sì | 13.05 | 34.8 |
-| Q2 | sì | 13.63 | 5.0 |
-| T3 | sì | 13.71 | 4.0 |
-| D3 | sì | 13.78 | 289.1 |
-| AN3 | sì | 18.60 | 21.9 |
-| P3 | sì | 18.96 | 13.7 |
-| SC3 | sì | 19.19 | 39.3 |
-| Q3 | sì | 19.84 | 5.0 |
-| T4 | sì | 19.93 | 4.0 |
-| D4 | sì | 19.99 | 344.1 |
-| AN4 | sì | 25.73 | 21.8 |
-| P4 | sì | 26.09 | 12.9 |
-| SC4 | sì | 26.31 | 40.2 |
-| Q4 | sì | 26.98 | 5.0 |
-| T5 | sì | 27.06 | 4.0 |
-| D5 | sì | 27.13 | 296.1 |
-| AN5 | sì | 32.06 | 17.5 |
-| P5 | sì | 32.35 | 15.1 |
-| SC5 | sì | 32.61 | 35.5 |
-| Q5 | sì | 33.20 | 5.0 |
-| T6 | sì | 33.28 | 4.0 |
-| D6 | sì | 33.35 | 550.2 |
-| AN6 | sì | 42.52 | 22.7 |
-| P6 | sì | 42.90 | 17.3 |
-| SC6 | sì | 43.18 | 41.1 |
-| Q6 | sì | 43.87 | 5.0 |
-| FIN | sì | 43.95 | 5.0 |
+(Le «ultime parole» sono quelle del riconoscimento vocale, con i suoi errori, es. «N tredi» = EN 13402.)
 
-### Parte 2
+## 4. Cosa è stato fatto sulla voce della prof
+- Filtro dei bassi 70 Hz + riduzione leggera del rumore (afftdn 6 dB), poi volume portato a circa −16 LUFS. **Timbro misurato** (rapporto acuti >4 kHz / 100 Hz–4 kHz): originale −11,5 dB, dopo la pulizia −11,9 dB (differenza 0,5 dB; limite −9/−20). Misura mia, su tutta la registrazione: non ho il metodo esatto della master.
+- Pause oltre 1,2 s: solo 3 in tutta la lezione (13:37, 47:07 e un'altra a 0:00); accorciate a 0,6 s le due interne (13:38 e 47:07 del file originale), nelle pause. Resto della registrazione non toccato.
+- Sincronismo: video e audio della prof sono tagliati con gli stessi istanti; non ho misurato lo scarto labbra/voce con uno strumento: **non verificato**.
+- Il tondo: la sorgente è 852×480 e il tondino misura circa 62 px. Ritagliato, ingrandito con lanczos + nitidezza leggera a circa 2× (118 px di diametro nel video 1080p) con anello blu, in colonna destra con fascia gialla. Resta piccolo e morbido: è il limite della sorgente.
 
-| Pezzo | Presente | Inizio (min) | Durata misurata (s) |
-|---|---|---|---|
-| SIG | sì | 0.00 | 15.0 |
-| COV | sì | 0.25 | 20.0 |
-| RCP | sì | 0.58 | 52.4 |
-| T7 | sì | 1.46 | 4.0 |
-| D7 | sì | 1.52 | 603.3 |
-| AN7 | sì | 11.58 | 22.7 |
-| P7 | sì | 11.96 | 16.9 |
-| SC7 | sì | 12.24 | 35.5 |
-| Q7 | sì | 12.83 | 5.0 |
-| T8 | sì | 12.91 | 4.0 |
-| D8 | sì | 12.98 | 431.2 |
-| AN8 | sì | 20.16 | 18.9 |
-| P8 | sì | 20.48 | 14.5 |
-| SC8 | sì | 20.72 | 41.9 |
-| Q8 | sì | 21.42 | 5.0 |
-| T9 | sì | 21.50 | 4.0 |
-| D9 | sì | 21.57 | 763.4 |
-| AN9 | sì | 34.30 | 18.4 |
-| P9 | sì | 34.60 | 14.2 |
-| SC9 | sì | 34.84 | 46.1 |
-| Q9 | sì | 35.61 | 5.0 |
-| GLO | sì | 35.69 | 56.5 |
-| RIE | sì | 36.63 | 39.4 |
-| FIN | sì | 37.29 | 5.0 |
+## 5. Card, voci, regole
+- Card = frasi intere del PDF della prof (max 3 per slide, 40 px, alte quanto il testo); la card in corso ha bordo e pallino gialli; le altre restano visibili, attenuate. **Il tempo di ogni card è approssimato:** la prof parla a braccio e non legge il PDF; ho allineato il testo del PDF alla sua voce con un confronto automatico parola per parola. Non ho fatto il controllo dei 10 punti con la trascrizione richiesto dal §11: **non verificato** il rispetto di ±1 s.
+- Le frasi lunghe stanno su una card sola; due card restano accese a lungo: una card sola oltre 60 s (stato più lungo 70 s in D6, 57 s in D7; non bloccante §12). Nessuna schermata identica oltre 90 s.
+- Sigle spiegate sullo schermo nelle card: CAD, CAM, TNT, v.v. A voce lo fa solo la prof, non io. UA / U.A., EN, a.C. e altre non rispiegate sullo schermo: **da completare**.
+- Voci Kore: tutte riusate dal 19/11 tranne 3 nuove (INTRO_P1_R2, INTRO_P2_R2, VER_0). Verificate dalla master (controllo_voci.json); io non le ho riascoltate né ritrascritte. INTRO_P1_R2/P2_R2 non nominano la prof; le vecchie INTRO1/INTRO_P1/INTRO_P2 (che la nominavano) non sono usate. Il nome della prof compare solo nella fascia gialla.
+- Pause mute: il controllo rapido non segnala pause oltre 2,5 s. Pezzi blu con piccolo movimento (deriva di pochi pixel).
+- Nessun compito (la release non ne ha): niente intro «Compiti» e nessun `compiti.json`; la voce COMP non è usata (deciso dalla master).
+- Nessuna mappa della prof: ogni argomento chiude con pillola + schema di ripasso, poi quiz. Nessun PDF delle mappe.
 
-## 3. Controlli eseguiti (misure)
-- sha256: Parte 1 `49290be202eabe9ea13ea6023a72f2d118d86e1625a0e2c07227199eb9914bb2`; Parte 2 `00356291a30ad596f46c1365bfb1b01d0ae3c5f32749aac1d8d85267a578ad08` (file `.sha256` accanto ai `.parte_NN`; ricomporre con `cat`).
-- Parlato del docente (mediana dei pezzi D): -16,1 LUFS (Parte 1) e -16,4 (Parte 2); totale -16,3 / -16,3 LUFS. Picco campione -1,6 / -1,5 dBFS (limitatore a monte; l'originale del docente era saturo, +4,5 dBTP, quindi limitato).
-- Silenzi > 3 s (silencedetect -45 dB): 0 in entrambe le Parti. (Una prima versione aveva pause di 3-5 s negli schemi guidati: accorciate.)
-- Scatto del jingle Quiz: scarto 0,0 s a ogni scheda Quiz (tools/controllo_finale.py). Jingle titolo, ripasso e trans.wav a ogni cambio pezzo sono inseriti per costruzione dal montaggio (build.py); la correlazione automatica è stata eseguita solo sui Quiz: per titolo/ripasso/trans NON ho una misura separata.
-- Fermi immagine (freezedetect): il controllo standard di tools/controllo_finale.py segnala molti fermi nei pezzi D perché la slide è statica per natura (non è un difetto). Misurato sul solo tondo del docente: restano fermi di 1,0-1,9 s. Sono presenti anche nel video originale del docente (verifica sullo stesso tratto dell'originale: stessi fermi), non sono introdotti dal montaggio e non si possono tagliare senza perdere la sincronia con l'audio. Residuo.
-- Sottotitoli .vtt: 623 blocchi (Parte 1) e 544 (Parte 2), nessuna sovrapposizione, nessuno oltre la fine; attacco sulla voce entro 0,3 s: 85% (Parte 1, OK). In Parte 2 il controllo automatico dà circa 50% su 16 punti verificabili (alcuni punti sono clic/respiri, non voce): residuo da guardare. Parole mal trascritte dall'ASR corrette con la dispensa (settore, schizzi, cromatico, sdifettatura, plat, moulage, intreccio, sbieco, rimane); riletti a campione, non integralmente.
-- Capitalizzazione e scrittura di card, quiz e verifica: nomi degli argomenti identici (schede T, Q, P, riepilogo, scheda_pubblicazione).
-- Parole chiave sotto il titolo blu (3 vere, mai il titolo): vedi foglio.png.
+## 6. Dispensa
+`Dispensa_Laboratori_Parte1_A4.pdf` (67 pagine) e `Parte2` (60): A4 orizzontale, una pagina per slide (con tutte le card piene), stessa grafica del video, strato di testo invisibile. Copertina con materia e titolo; piè di pagina «materia · Pagina N». La copertina della dispensa è la copertina delle slide, che per scelta mostra anche l'elenco degli argomenti. **Non verificato** l'aspetto del testo invisibile con un lettore vocale.
 
-## 4. Consegna
-Video a parti `.parte_NN` + `.sha256`, `.vtt`, `scheda_pubblicazione_Parte1/2.json`, quiz (`quiz_Parte1/2.txt` e dentro la scheda), `verifica_finale.json` (10 domande dal file Excel del docente, 3 sbagliate per domanda + le altre 2 in `w_extra`), PDF slide A4 orizzontale (`Slide_Laboratori_Lez1_Parte1/2_A4.pdf`: una pagina per slide, stato finale; il tondo del docente è un cerchio bianco nel PDF perché è sovrapposto dal video), `foglio.png` (un fotogramma di ogni scheda blu e di ogni didascalia di pillola), confronti cartamodelli, `timeline.json`. `compiti.json`: non c'è (nessun compito nella release). PDF mappe del prof: non c'è (nessuna mappa).
+## 7. DIFETTI E LIMITI NOTI (da decidere alla master)
+1. **Immagini del PDF della prof non presenti nel video.** Il PDF (32 pagine) contiene figure vere: plat/figurini a p. 5 e 7, griglia di Policleto in otto parti, due figure delle misure del corpo (p. 15 e 27) e la **tabella delle taglie** (p. 27). Le card parlano di queste cose ma non le mostrano. Vanno aggiunte come inserti (figure alla massima risoluzione; la tabella e gli schemi da rifare in vettoriale con controllo separato, §8). Non l'ho fatto per non inventare numeri dalle immagini piccole senza controllo: aspetto istruzioni.
+2. **Niente acquerelli e niente animazioni tecniche** negli inserti: gli approfondimenti AN sono schede di testo con 3 punti sincronizzati alla voce Kore. Non ho mandato `immagini.json`: servono i soggetti da decidere con la master. Il «ritmo» Caputi (animazioni dopo le parti tecniche) è quindi solo parziale.
+3. **Agente separato di controllo**: vedi sezione 8.
+4. **Sottotitoli** `.vtt` fatti sul parlato della prof dal riconoscimento vocale con 4-5 correzioni automatiche: contengono ancora errori di trascrizione (es. «dei pri / mi principi», «N tredi»). Vanno ricontrollati.
+5. Colori BES / mappe: non applicabile.
+6. Anomalie del PDF della prof (nulla corretto nei numeri):
+   - il testo di p. 9–10 ha frasi fuse: «…consente inoltre di La costruzione di un tracciato…» e «applicazione della tecnica del moulage. permette al modellista…»: ricostruite le due frasi («L'integrazione coordinata di tutti questi strumenti permette…», «A livello industriale, l'uso di software avanzati consente inoltre di visualizzare…»);
+   - «lana pesante … (+2 v.v.) La fibra tessile…»: due frasi unite, separate;
+   - la parte finale (p. 25–32) ripete argomenti già detti (tessuti a rete, diritto/rovescio/verso, vestibilità): lasciato come nel PDF;
+   - «la lunghezza della persona viene vestita dai fili di ordito (disposizione in piedi)»: frase poco chiara, riportata com'è;
+   - titolo del PDF «Laboratori tecnologici - Tecnico Sistema Moda», diverso dal nome di programma;
+   - ultime card di Parte 2 (finale del PDF): i tempi sono distribuiti per lunghezza del testo, perché l'allineamento automatico non li trova.
+7. Il titolo in copertina «Modellistica» è quello del PDF.
 
-## 5. Docente: webcam
-Tondo pulito nella colonna destra (ritaglio 60x60 px dell'originale a 852x480, ingrandito a 124 px: circa 2x il cerchio originale), bordo pulito, fascia gialla con nome e «PROF. DI LABORATORI TECNOLOGICI». Qualità: la webcam originale è di bassissima risoluzione (volto di circa 62 px): è il meglio ottenibile.
+## 8. Controllo separato
+Fatto da un agente che non ha montato (vedi file `CONTROLLO_AGENTE.md`). Esiti e difetti sono lì.
 
-## 6. Cartamodelli e disegni
-- Ridisegnate in vettoriale (SVG, riempimento azzurro piatto, linee pulite, etichette riscritte come testo vero e uguali a quelle del docente): fig. «misure di larghezza» (circonferenza braccio, semicirconferenza torace o TAGLIA, circonferenza seno/vita/bacino/coscia) e fig. «livelli» (girocollo, ascella, vita posteriore, bacino, inforcatura o cavallo, ginocchio, caviglia, piede a terra). Confronto originale/vettoriale affiancato: `confronto_cartamodelli_*.png`. Etichette: tutte presenti e identiche. La misura numerica delle deviazioni (rette entro 1,5 px, curve entro 2 px a 4x) NON è stata eseguita: il confronto è solo visivo. Il tratteggio del busto nella figura livelli è reso a macchie e i contorni sono lievemente più spessi dell'originale.
-- NON ridisegnata in vettoriale: la figura del canone di Policleto (1-8): resta immagine rialzata 4x dall'originale. Residuo.
-- Figurini e foto di fibre/tessuti: immagini rialzate (stile approvato 8/11 per i figurini non applicato con lo script figurini_stile.py, ingrandimento e riquadro bianco arrotondato con ombra sì). Residuo.
-- Le didascalie dell'immagine dei figurini nel suo originale sono illeggibili: l'immagine resta com'è.
-- Tabella T18 e tabella conversioni: ricopiate come tabella in HTML dall'immagine del docente.
-
-## 7. Criticità sul docente (per Sara, nessun contatto con la docente)
-1. Frasi mescolate nel PDF (pagg. 9-10): ricostruite con le sue parole e mostrate a 937 s, 1000 s e 1017 s del video originale. Da confermare.
-2. Paragrafo duplicato nel PDF pagg. 14 e 16: il docente lo legge due volte.
-3. Refuso «108.75» (punto invece della virgola) nella sua tabella: mantenuto come lei l'ha scritto.
-4. Dice «almeno 168 cm», il PDF «statura media di 168 cm»: differenza lieve.
-5. Parola poco comprensibile a circa 963 s del video originale («cerchiamo di ... adesso»): sottotitolo reso con «procedere»; da controllare.
-6. Audio originale saturo (+4,5 dBTP): limitato, possibile leggera distorsione residua.
-7. Webcam a bassa risoluzione (vedi sopra).
-8. Nessuna mappa e nessun compito nella release.
-
-## 8. Difetti trovati / corretti / residui
-Corretti: tondo grigio (filtro), pause 3-5 s negli schemi guidati, picco oltre -1 dBTP dopo AAC, titoli Quiz troppo vicini all'icona, kicker del riepilogo tagliato (ora «Laboratori tecnologici»: non il nome completo della materia, per spazio), voci mancanti.
-Residui: fermi del tondo dall'originale; canone non vettoriale; deviazioni vettoriali non misurate; sottotitoli Parte 2 da ricontrollare; confronto con i fotogrammi di Spagnolo non allegato; sigla della master con carattere mono (file non nostro); riga di durata della Parte 1: 44 min, Parte 2: 37 min (non 50-60).
+## 9. Esito del controllo separato (agente che non ha montato) e cosa ne è seguito
+Il file completo è `CONTROLLO_AGENTE.md`. Punti principali:
+- **BLOCCANTE da portare alla master:** la **sigla iniziale** del kit (`kit/sigle/Sigla_Laboratori_moda_15s.mp4`, 15 s) riporta «LABORATORI TECNOLOGICI ED ESERCITAZIONE» al singolare. È un file del kit, non mio: non l'ho modificato. Va rifatta la sigla o deciso il da farsi.
+- Fascia gialla e copertina scrivono «Laboratori tecnologici ed esercitazioni · Tecnico Sistema Moda» (copertina anche «III-IV anno»): la master dica se tenere il completamento.
+- Sottotitoli: solo parlato della prof (non le voci Kore); corretto «EN 13402» e tolte le sovrapposizioni dopo il controllo; restano errori del riconoscimento vocale.
+- Approfondimenti 17–22 s (richiesti 40–60 s) e pillole 12–17 s: sono schede di testo, senza immagini.
+- «Nessuna schermata identica oltre 90 s»: l'unica misura è la durata degli stati nel montaggio (massimo 70 s, D6); il controllo rapido misura solo 3 minuti. Una slide di D6 con più card resta 110 s ma cambia la card accesa.
+- Sigla finale con avviso diritti anche alla fine della Parte 1 (Parte intermedia). Avviso su riquadro blu: dimensione 24 px non misurata.
+- Picco: Peak di ebur128, non true-peak (Parte 2: margine 0,3 dB).
+- Quiz: la risposta giusta è la più lunga in 34 domande su 45: da rivedere dalla master (domande approvate a novembre, non toccate).
+- Refusi corretti nelle nostre card: nessuno nel testo del PDF oltre a quelli elencati al §7; nessuna correzione di numeri o nomi.
+- Schede di approfondimento (31:21 Parte 1, 11:33 Parte 2): nel foglio compaiono a inizio animazione, con una sola card visibile.
