@@ -1,0 +1,314 @@
+{
+ "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
+ "titolo": "Preparazione, parte II · Parte 2",
+ "durata_s": 2691.2,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Le fibre man-made e la filatura",
+   "inizio_s": 84.9,
+   "quiz_s": 620.867
+  },
+  {
+   "n": 2,
+   "titolo": "Le fibre artificiali cellulosiche",
+   "inizio_s": 625.867,
+   "quiz_s": 1550.4
+  },
+  {
+   "n": 3,
+   "titolo": "Le fibre artificiali minori e a base minerale",
+   "inizio_s": 1555.4,
+   "quiz_s": 1882.633
+  },
+  {
+   "n": 4,
+   "titolo": "Le fibre sintetiche",
+   "inizio_s": 1887.633,
+   "quiz_s": 2530.933
+  },
+  {
+   "n": 5,
+   "titolo": "Le innovazioni nelle fibre man-made",
+   "inizio_s": 2535.933,
+   "quiz_s": 2686.233
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Le fibre man-made e la filatura",
+   "items": [
+    {
+     "p": "Chi ha proposto nel 1884 il primo brevetto di fabbricazione di una fibra man-made?",
+     "a": "Hilaire de Chardonnet",
+     "w": [
+      "Karl Ziegler",
+      "Giulio Natta",
+      "L'azienda Bemberg"
+     ],
+     "ref": "Fu la prima apparizione delle fibre man-made."
+    },
+    {
+     "p": "In quale anno arriva l'invenzione del nylon, prima sintesi industriale?",
+     "a": "Nel 1935",
+     "w": [
+      "Nel 1884",
+      "Nel 1908",
+      "Nel 1962"
+     ],
+     "ref": "Con il nylon inizia la prima crescita della produzione."
+    },
+    {
+     "p": "Come si chiama l'elemento metallico con fori da cui passa il polimero?",
+     "a": "La filiera",
+     "w": [
+      "Il fiocco",
+      "Il solvente",
+      "La bava"
+     ],
+     "ref": "Da ogni foro, detto orifizio, esce un filamento."
+    },
+    {
+     "p": "In quale filatura i composti termoplastici sono fusi e poi solidificati per raffreddamento?",
+     "a": "La filatura per fusione",
+     "w": [
+      "La filatura a umido",
+      "La filatura a secco",
+      "La filatura per sintesi"
+     ],
+     "ref": "Le altre due sono la filatura a umido e a secco."
+    },
+    {
+     "p": "Che cosa si intende con il termine fiocco?",
+     "a": "Una fibra tessile di lunghezza limitata ma adatta alla filatura",
+     "w": [
+      "Un filamento continuo",
+      "Un solvente per la filatura",
+      "Una fibra naturale molto lunga"
+     ],
+     "ref": "Il fiocco si ottiene tagliando o stroppando le fibre."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Le fibre artificiali cellulosiche",
+   "items": [
+    {
+     "p": "Da quale materia prima si ottiene la viscosa?",
+     "a": "Dalla pasta di legno di alberi a crescita rapida",
+     "w": [
+      "Dai linters del cotone",
+      "Dal latte",
+      "Dal petrolio"
+     ],
+     "ref": "La viscosa ha proprietà simili al cotone."
+    },
+    {
+     "p": "Con quale termine fu sostituita nel 1924 la denominazione seta artificiale?",
+     "a": "Rayon",
+     "w": [
+      "Tencel",
+      "Nylon",
+      "Orlon"
+     ],
+     "ref": "In francese rayon significa raggio e indica la lucentezza."
+    },
+    {
+     "p": "Da quale parte del cotone si ricava il cupro?",
+     "a": "Dai linters, i peli corti dei semi",
+     "w": [
+      "Dalla fibra extralunga",
+      "Dal fusto",
+      "Dalle foglie"
+     ],
+     "ref": "La cellulosa è disciolta in una soluzione di rame e ammoniaca."
+    },
+    {
+     "p": "In quale anno l'azienda tedesca Bemberg ha brevettato il cupro?",
+     "a": "Nel 1908",
+     "w": [
+      "Nel 1884",
+      "Nel 1935",
+      "Nel 1960"
+     ],
+     "ref": "Si chiamò seta artificiale Bemberg."
+    },
+    {
+     "p": "Con quale marchio è commercializzato il lyocell?",
+     "a": "Tencel",
+     "w": [
+      "Lycra",
+      "Orlon",
+      "Nomex"
+     ],
+     "ref": "Il lyocell è arrivato sul mercato nel 1992 e 1993."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Le fibre artificiali minori e a base minerale",
+   "items": [
+    {
+     "p": "Da quale materia prima proviene il Lanital?",
+     "a": "Dalle proteine del latte",
+     "w": [
+      "Dalla soia",
+      "Dalle alghe marine",
+      "Dal mais"
+     ],
+     "ref": "Fu perfezionato in seguito come Merinova."
+    },
+    {
+     "p": "In quale anno il Lanital è stato brevettato in Italia?",
+     "a": "Nel 1935",
+     "w": [
+      "Nel 1884",
+      "Nel 1948",
+      "Nel 1962"
+     ],
+     "ref": "La Cina ha riscoperto questa tecnologia per il mercato dell'infanzia."
+    },
+    {
+     "p": "Come sono chiamate comunemente le fibre poliisopreniche?",
+     "a": "Fibre di gomma",
+     "w": [
+      "Fibre di mais",
+      "Fibre di vetro",
+      "Fibre di alghe"
+     ],
+     "ref": "Sono note per la loro grande elasticità."
+    },
+    {
+     "p": "Da quale materia si estrae l'acido alginico?",
+     "a": "Dalle alghe marine",
+     "w": [
+      "Dal latte",
+      "Dal mais",
+      "Dal petrolio"
+     ],
+     "ref": "Le fibre alginiche sono tenaci e antibatteriche."
+    },
+    {
+     "p": "Quale fibra a base minerale è vietata perché cancerogena?",
+     "a": "L'amianto",
+     "w": [
+      "Il carbonio",
+      "Il vetro",
+      "La ceramica"
+     ],
+     "ref": "Le fibre di carbonio sono invece flessibili, leggere e molto forti."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Le fibre sintetiche",
+   "items": [
+    {
+     "p": "Da quali materie prime derivano le fibre sintetiche?",
+     "a": "Da petrolio, carbone e gas naturale",
+     "w": [
+      "Dalla cellulosa del legno",
+      "Dalle proteine del latte",
+      "Dalle alghe e dai crostacei"
+     ],
+     "ref": "Si ottengono direttamente da composti chimici."
+    },
+    {
+     "p": "Quale fibra sintetica è la più diffusa, con circa il 40% del mercato?",
+     "a": "Il poliestere",
+     "w": [
+      "Il nylon",
+      "L'elastan",
+      "L'acrilica"
+     ],
+     "ref": "La Cina produce circa il 70% dei volumi globali."
+    },
+    {
+     "p": "Con quale marchio l'acrilica è entrata sul mercato nel 1948?",
+     "a": "Orlon",
+     "w": [
+      "Lycra",
+      "Nomex",
+      "Tencel"
+     ],
+     "ref": "Ricorda le fibre lanose."
+    },
+    {
+     "p": "Di quanto può allungarsi l'elastan prima della rottura?",
+     "a": "Dal 400% al 700%",
+     "w": [
+      "Dal 10% al 30%",
+      "Fino al 60%",
+      "Dal 100% al 200%"
+     ],
+     "ref": "Recupera del tutto la forma quando la sollecitazione termina."
+    },
+    {
+     "p": "Quanto è resistente l'aramide rispetto all'acciaio, a parità di peso?",
+     "a": "5 volte di più",
+     "w": [
+      "La stessa",
+      "La metà",
+      "2 volte di più"
+     ],
+     "ref": "Si usa per giubbotti antiproiettile e tute per pompieri."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Le innovazioni nelle fibre man-made",
+   "items": [
+    {
+     "p": "Da quale materia si ottiene il cashmere vegetale?",
+     "a": "Dalle proteine dei sottoprodotti della soia",
+     "w": [
+      "Dalla cellulosa delle bucce di arancia",
+      "Dai gusci dei crostacei",
+      "Dal latte"
+     ],
+     "ref": "È una fibra bicomponente innovativa."
+    },
+    {
+     "p": "Da quale materia si ricava la fibra di arancia?",
+     "a": "Dalla cellulosa di bucce e polpe esauste",
+     "w": [
+      "Dalle proteine della soia",
+      "Dai gusci dei crostacei",
+      "Dalla pasta di legno"
+     ],
+     "ref": "Usa scarti dell'industria alimentare."
+    },
+    {
+     "p": "Da quale materia deriva il chitosano?",
+     "a": "Dai gusci dei crostacei",
+     "w": [
+      "Dalla soia",
+      "Dalle bucce di arancia",
+      "Dal mais"
+     ],
+     "ref": "Il chitosano è molto usato anche come ausiliare."
+    },
+    {
+     "p": "Che cos'è il crabyon?",
+     "a": "Una miscela intima di chitosano e viscosa",
+     "w": [
+      "Un tipo di nylon",
+      "Una fibra di vetro",
+      "Una fibra di soia"
+     ],
+     "ref": "È una fibra bicomponente innovativa."
+    },
+    {
+     "p": "Quali proprietà hanno queste fibre bicomponenti innovative?",
+     "a": "Antibatteriche, molto morbide e sostenibili",
+     "w": [
+      "Infiammabili e rigide",
+      "Pesanti e ruvide",
+      "Impermeabili e poco traspiranti"
+     ],
+     "ref": "Nelle fibre sintetiche lo sviluppo punta a migliorare i polimeri."
+    }
+   ]
+  }
+ }
+}
