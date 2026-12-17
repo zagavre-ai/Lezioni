@@ -109,7 +109,7 @@ def compose(k,segs,L,slides,out,mask):
     """slides: mp4 muto delle slide; aggiunge tondo e audio della prof"""
     n=len(segs); fc=[]
     for i,(s,e) in enumerate(segs):
-        fc.append(f'[0:v]trim={s:.3f}:{e:.3f},setpts=PTS-STARTPTS,crop=132:132:1764:924[v{i}]')
+        fc.append(f'[0:v]trim={s:.3f}:{e:.3f},setpts=PTS-STARTPTS,null[v{i}]')
         fc.append(f'[0:a]atrim={s:.3f}:{e:.3f},asetpts=PTS-STARTPTS[a{i}]')
     fc.append(''.join(f'[v{i}][a{i}]' for i in range(n))+f'concat=n={n}:v=1:a=1[tv][ta]')
     fc.append('[tv]scale=272:272:flags=lanczos,eq=contrast=1.04:saturation=1.08,unsharp=5:5:0.5,format=rgba[tvr]')
@@ -118,7 +118,7 @@ def compose(k,segs,L,slides,out,mask):
     fc.append('[1:v][tc]overlay=1519:164:shortest=0[ov]')
     fc.append('[ta]highpass=f=70,afftdn=nr=5:nf=-45:tn=0,aresample=48000,aformat=channel_layouts=stereo,afade=t=in:d=0.02,apad=whole_dur=%.3f,atrim=0:%.3f[aa]'%(L,L))
     fc.append(f'[ov]fade=t=in:st=0:d=0.3,fade=t=out:st={L-0.3:.3f}:d=0.3[vo]')
-    subprocess.run(['ffmpeg','-v','error','-y','-i',W+'L5.mp4','-i',slides,'-loop','1','-i',mask,'-filter_complex',';'.join(fc),'-map','[vo]','-map','[aa]','-t',f'{L:.3f}','-c:v','libx264','-preset','veryfast','-crf','14','-pix_fmt','yuv420p','-r','30','-c:a','aac','-b:a','256k','-ar','48000',out],check=True)
+    subprocess.run(['ffmpeg','-v','error','-y','-i',W+'L5_t.mkv','-i',slides,'-loop','1','-i',mask,'-filter_complex',';'.join(fc),'-map','[vo]','-map','[aa]','-t',f'{L:.3f}','-c:v','libx264','-preset','veryfast','-crf','14','-pix_fmt','yuv420p','-r','30','-c:a','aac','-b:a','256k','-ar','48000',out],check=True)
 def mask(path):
     S=272;im=Image.new('L',(S*4,S*4),0);ImageDraw.Draw(im).ellipse((0,0,S*4-1,S*4-1),fill=255);im.resize((S,S),Image.LANCZOS).save(path)
 if __name__=='__main__':

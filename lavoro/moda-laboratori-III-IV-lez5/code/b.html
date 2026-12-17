@@ -40,8 +40,8 @@ $('bar').style.top=(D.btop||300)+'px';
 const B=$('big');B.textContent=D.big||'';B.style.top=(D.bigtop||400)+'px';
 if(D.bigsize)B.style.fontSize=D.bigsize+'px';
 $('ft').textContent=D.foot||'';
-const IT=$('it');IT.style.top=(D.itop||360)+'px';
-const els=D.items.map(x=>{const e=document.createElement('div');e.className='i';if(D.fs)e.style.fontSize=D.fs+'px';e.innerHTML=(x.lab?'<span class="l">'+x.lab+'</span> ':'')+x.txt;IT.appendChild(e);return e});
+const IT=$('it');if(D.ig)IT.style.gap=D.ig+'px';IT.style.top=(D.itop||360)+'px';
+const els=D.items.map(x=>{const e=document.createElement('div');e.className='i';if(D.ipad)e.style.padding=D.ipad+'px 28px '+D.ipad+'px 56px';if(D.fs)e.style.fontSize=D.fs+'px';e.innerHTML=(x.lab?'<span class="l">'+x.lab+'</span> ':'')+x.txt;IT.appendChild(e);return e});
 if(D.single){IT.style.display='block'}
 function render(t){
   const s=Math.floor(t*6)/6*0.12;

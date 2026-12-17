@@ -53,7 +53,7 @@ def ripasso(k,od,page):
 def approf(k,od,page):
     v=[f'AN{k}_{i}' for i in range(0,8)]
     # intestazione
-    return blue(f'AN{k}',od,'APPROFONDIMENTO',split(TXT[f'AN{k}_0'])[1].rstrip('.'),' ',voices=v,lead=1.2,gap=0.45,coda=2.0,page=page,heading_voice=True,extra={'itop':240,'ktop':80,'stop':0,'btop':200,'barw':300},fs=40)
+    return blue(f'AN{k}',od,'APPROFONDIMENTO',split(TXT[f'AN{k}_0'])[1].rstrip('.'),' ',voices=v,lead=1.2,gap=0.45,coda=2.0,page=page,heading_voice=True,extra={'itop':290,'ktop':80,'stop':0,'btop':252,'barw':300,'ttop':130,'ipad':8,'ig':10},fs=38)
 
 ORD=['Primo','Secondo','Terzo','Quarto','Quinto','Sesto','Settimo','Ottavo','Nono','Decimo','Undicesimo']
 def cover(part,od):
@@ -64,7 +64,7 @@ def cover(part,od):
     L=t0+d+2.5
     aud=[(f,t0,0,True)] if f else []
     hp=f'{od}/COV{part}.html'
-    dd={'label':SUBJ_UP,'title':TITLE,'sub':'Tecnico Sistema Moda · III e IV anno','items':items,'foot':f'{SUBJ_UP} · Pagina 1','light':True,'itop':520,'ttop':150,'tsize':140,'stop':330,'btop':320,'barw':260,'fs':40}
+    dd={'label':SUBJ_UP,'title':TITLE,'sub':'Tecnico Sistema Moda · III e IV anno','items':items,'foot':f'{SUBJ_UP} · Pagina 1','light':True,'itop':430,'ttop':150,'tsize':140,'stop':330,'btop':320,'barw':260,'fs':34,'ipad':8,'ig':10}
     if part==2: dd['sub']='Tecnico Sistema Moda · III e IV anno · seconda parte'
     open(hp,'w').write(open(W+'code/b.html').read().replace('/*DATA*/',json.dumps(dd,ensure_ascii=False)))
     mv=f'{od}/COV{part}_muto.mp4';render_scene(hp,L,mv);wav=f'{od}/COV{part}.wav';mix_audio(aud,L,wav)
@@ -73,7 +73,7 @@ def cover(part,od):
     os.remove(mv);return out,L,([] if ok else [n])
 def glossario(part,od,page):
     v=[f'GL1_{i}' for i in range(0,10)] if part==1 else [f'GL2_{i}' for i in range(0,5)]
-    return blue(f'GLO{part}',od,'GLOSSARIO','Le parole chiave','',voices=v,jingle=(JT+'repaso.wav',0.3),lead=3.8,gap=0.6,coda=2.2,page=page,heading_voice=True,extra={'itop':260,'ttop':140,'btop':262,'barw':300,'ktop':80},fs=36 if part==1 else 40)
+    return blue(f'GLO{part}',od,'GLOSSARIO','Le parole chiave','',voices=v,jingle=(JT+'repaso.wav',0.3),lead=3.8,gap=0.6,coda=2.2,page=page,heading_voice=True,extra={'itop':250,'ttop':140,'btop':262,'barw':300,'ktop':80,'ipad':7,'ig':8},fs=32 if part==1 else 40)
 def ripfinale(part,od,page):
     v=[f'RF1_{i}' for i in range(0,8)] if part==1 else ['RF2_0']+[f'RF1_{i}' for i in range(8,12)]
     return blue(f'RIE{part}',od,'RIPASSO FINALE','Gli argomenti della lezione' if part==1 else 'Gli argomenti di questa parte','',voices=v,lead=1.2,gap=0.5,coda=2.2,page=page,heading_voice=True,extra={'itop':300,'ttop':140,'btop':262,'barw':300,'ktop':80},fs=42)
