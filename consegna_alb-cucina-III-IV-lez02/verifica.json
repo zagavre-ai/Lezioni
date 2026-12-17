@@ -1,0 +1,116 @@
+{
+ "titolo": "Verifica di sbarramento",
+ "soglia": 80,
+ "items": [
+  {
+   "p": "Quale zona FAO identifica il Mar Mediterraneo per fini di tracciabilità?",
+   "a": "Area 37",
+   "w": [
+    "Area 21",
+    "Area 51",
+    "Area 87",
+    "Area 34",
+    "Area 47"
+   ]
+  },
+  {
+   "p": "Come vengono classificati i crostacei caratterizzati da un corpo compatto, come i granchi?",
+   "a": "Brachiuri",
+   "w": [
+    "Macruri",
+    "Stomatopodi",
+    "Cefalopodi",
+    "Gasteropodi",
+    "Lamellibranchi"
+   ]
+  },
+  {
+   "p": "Quale di questi pesci è classificato come diadromo, ovvero migratore tra acqua dolce e salata?",
+   "a": "Storione",
+   "w": [
+    "Carpa",
+    "Luccio",
+    "Pesce Persico",
+    "Tinca",
+    "Arborella"
+   ]
+  },
+  {
+   "p": "Durante la valutazione della freschezza, come deve apparire l'occhio del pesce?",
+   "a": "Limpido, vivo, brillante e sporgente verso l'esterno",
+   "w": [
+    "Opaco e infossato nell'orbita",
+    "Coperto da un velo biancastro e asciutto",
+    "Completamente rosso e piatto",
+    "Velato da muco giallastro",
+    "Spento e privo di iridescenza"
+   ]
+  },
+  {
+   "p": "Qual è la procedura corretta di abbattimento termico per prevenire il rischio Anisakis nel pesce da consumare crudo?",
+   "a": "Mantenimento a -20 °C per oltre 24 ore",
+   "w": [
+    "Refrigerazione a 0 °C per 48 ore",
+    "Surgelazione a -10 °C per 12 ore",
+    "Mantenimento a -5 °C per 6 giorni",
+    "Abbattimento rapido a -40 °C per 1 ora",
+    "Congelamento domestico a -15 °C per 10 ore"
+   ]
+  },
+  {
+   "p": "Quanti filetti si ottengono solitamente dalla lavorazione di un pesce piatto (es. sogliola o rombo)?",
+   "a": "Quattro filetti (due per ogni lato)",
+   "w": [
+    "Due filetti (uno per lato)",
+    "Sei filetti (tre per lato)",
+    "Un unico filetto intero",
+    "Tre filetti asimmetrici",
+    "Otto filetti piccoli"
+   ]
+  },
+  {
+   "p": "In ambito gastronomico, come viene definita la fetta di polpa ricavata dalla baffa con spessore tra 5 e 10 cm?",
+   "a": "Darna",
+   "w": [
+    "Scaloppa",
+    "Trancio",
+    "Coulibiac",
+    "Sashimi",
+    "Tartare"
+   ]
+  },
+  {
+   "p": "Qual è la temperatura ottimale per la conservazione del pesce fresco refrigerato in cassette con ghiaccio pilé?",
+   "a": "0°C",
+   "w": [
+    "4 °C",
+    "-5 °C",
+    "10 °C",
+    "-18 °C",
+    "2 °C"
+   ]
+  },
+  {
+   "p": "Nella tecnica di cottura affogata, quale condizione termica deve essere rispettata?",
+   "a": "Il liquido di cottura non deve mai superare gli +85 °C",
+   "w": [
+    "Il liquido deve bollire costantemente a 100 °C",
+    "Il pesce deve essere cotto a una temperatura fissa di 65 °C",
+    "La temperatura deve essere mantenuta sotto i 40 °C",
+    "Il liquido deve superare i 90 °C per garantire l'igiene",
+    "Il liquido deve essere ghiacciato all'inizio della cottura"
+   ]
+  },
+  {
+   "p": "Da quali pesci si ricava la bottarga attraverso l'estrazione e la salatura delle uova?",
+   "a": "Muggine o tonno",
+   "w": [
+    "Storione o salmone",
+    "Pesce spada o ricciola",
+    "Orata o branzino",
+    "Sgombro o acciuga",
+    "Sogliola o rombo"
+   ]
+  }
+ ]
+}
