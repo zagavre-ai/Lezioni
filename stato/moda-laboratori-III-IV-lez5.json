@@ -6,6 +6,10 @@
   {
    "quando": "15/12 07:27",
    "testo": "Nome materia: il PDF della prof dice 'Laboratori tecnologici - Tecnico Sistema Moda' (nessun 'ed esercitazione'); il vostro avvio dice 'Laboratori tecnologici ed esercitazioni (Tecnico Istituto Moda)'; la vecchia consegna 'Laboratori tecnologici ed esercitazione'. Quale nome esatto uso in fascia gialla, piè di pagina e copertina? Intanto uso quello del PDF. Materiali ok (video 59:00, PDF 32 pagine, xlsx test 15 righe); nessun compito e nessuna mappa della prof (come in novembre). Trascrizione in corso. Stima: la lezione è grande (11 argomenti, 22 figure da rifare in vettoriale): propongo di dividerla in due chat/parti se serve."
+  },
+  {
+   "quando": "17/12 08:17",
+   "testo": "voci da generare (ramo voci-moda-laboratori-III-IV-lez5, testi_voci.json): 48 voci NUOVE: INTRO_P1, INTRO_P2, FIN_P1, VER, e AN{1..11}_4..7 (estendono gli approfondimenti a 40-60 s). Le voci già in vox/ le riuso: NON rigenerare AN*_0..3, SC*, R*, GL*, RF*, RPR2*. Le vecchie INTRO1/INTRO2 dicono il nome della prof: non si usano. Immagini: nessuna richiesta per ora."
   }
  ],
  "domande_sara": [],
@@ -19,5 +23,5 @@
    "testo": "Fatto: prenotata, materiali scaricati, trascrizione 59:00 (468 segmenti) sul ramo claude/ecstatic-cerf-rirxzx. Manca: montaggio Gonna (11 argomenti, 22 figure vettoriali, schede, quiz), testi_voci/immagini.json, controllo. Attendo risposta sul nome materia."
   }
  ],
- "aggiornato": "2026-12-15 07:33:07"
+ "aggiornato": "2026-12-17 08:17:05"
 }
