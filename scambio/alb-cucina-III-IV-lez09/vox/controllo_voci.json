@@ -1,0 +1,132 @@
+{
+ "QUIZ": {
+  "somiglianza": 0.8,
+  "durata_s": 7.02,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quiz, rispondi a 5 domande. Per continuare, serve almeno l'80% di risposte corrette.",
+  "gruppo": true
+ },
+ "RITORNO": {
+  "somiglianza": 1.0,
+  "durata_s": 2.73,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ora torniamo dalla professoressa.",
+  "gruppo": true
+ },
+ "MAPPA_FINALE": {
+  "somiglianza": 1.0,
+  "durata_s": 13.24,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ed ecco le mappe della lezione: classificazione e tipologie. Ristorazione collettiva e sistemi di produzione, catering, banqueting ed eventi. Eventi, colazioni e nuove professioni.",
+  "gruppo": true
+ },
+ "VERIFICA": {
+  "somiglianza": 0.842,
+  "durata_s": 8.28,
+  "bordo_fine": 0.0,
+  "trascrizione": "Verifica finale di sbarramento. 10 domande sull'intera lezione. Per superarla serve almeno l'80% di risposte corrette.",
+  "gruppo": true
+ },
+ "BENVENUTO": {
+  "somiglianza": 1.0,
+  "durata_s": 15.64,
+  "bordo_fine": 0.0,
+  "trascrizione": "Benvenuti alla lezione sulla ristorazione. Scopriremo come si classificano i locali, che cosa distingue la ristorazione commerciale da quella collettiva, come si organizzano il catering, il banqueting e il buffet. E quali sono le figure professionali del settore."
+ },
+ "ARGOMENTI": {
+  "somiglianza": 1.0,
+  "durata_s": 19.23,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ecco gli argomenti della lezione. Primo, la classificazione e le tipologie della ristorazione, secondo, la ristorazione collettiva e i sistemi di produzione, terzo, catering, banqueting e organizzazione degli eventi, quarto, donne in cucina, buffet, eventi e colazioni."
+ },
+ "APPROF_2": {
+  "somiglianza": 0.96,
+  "durata_s": 41.81,
+  "bordo_fine": 0.0,
+  "trascrizione": "La catena del caldo e del freddo. In ogni fase della ristorazione collettiva bisogna evitare gli sbalzi termici, perché comprometterebbero i requisiti igienico-sanitari. Nel sistema Cook and Hold i pasti caldi non scendono mai sotto i più 65 gradi. Nel cook and chill, cioè il legame fresco refrigerato, il cibo viene abbattuto rapidamente a più 3 gradi e poi rigenerato. Nel cook and freeze, cioè il legame fresco congelato, la surgelazione arriva a meno 18 gradi e consente tempi di conservazione più lunghi. Quando serve la rigenerazione, il cibo deve raggiungere una temperatura interna. Di circa più 80 gradi."
+ },
+ "APPROF_1": {
+  "somiglianza": 0.837,
+  "durata_s": 55.3,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ristorazione commerciale studenti BES DSA. Dizione italiana cristallina, timbro luminoso e accogliente, brillante, chiara, coinvolgente e rassicurante, energia, calore, enfasi sulle parole chiave e scansione nitida delle parole. Ristorazione commerciale e ristorazione collettiva. Che differenza c'è? La prima si chiama anche gastronomica, si rivolge a una clientele avaria, che sceglie in autonomia dove e che cosa mangiare, e il pasto si consuma nello stesso luogo in cui viene prodotto. La seconda si chiama anche ristorazione di necessità, è destinata a un pubblico selezionato, appartenente a categorie di Finite, degen, carcerati, studenti. I pasti sono preparati per un gruppo di persone e di solito vengono serviti in un luogo diverso da quello di produzione. Sono due settori diversi, e non si possono riunire sotto la sola parola ristorante."
+ },
+ "APPROF_4": {
+  "somiglianza": 0.984,
+  "durata_s": 34.88,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si dispongono i tavoli del buffet? Lo schema serve a far circolare bene gli invitati. Il tavolo lineare è un unico tavolo lungo. I lineari doppi sono due tavoli paralleli. Il free flow, o buffet a isola, ha più postazioni tematiche sparse nella sala, per esempio un tavolo per gli antipasti. Uno per i primi, uno per i secondi e uno per i dolci. Nella disposizione a caffetteria c'è un tavolo centrale e gli operatori servono verso l'esterno. In ogni caso, i tavoli non vancaricati, per rimpiazzare facilmente le vivande."
+ },
+ "APPROF_3": {
+  "somiglianza": 0.826,
+  "durata_s": 63.34,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si apre un'attività di Bess e di SA? Dizione italiana cristallina, timbro luminoso e accogliente, brillante, chiara, coinvolgente e rassicurante. Energia, calore, enfasi sulle parole chiave e scansione nitida delle parole. Come si apre un'attività di banqueting? Servono diversi obblighi amministrativi. Primo, la partita IVA, cioè imposta sul valore aggiunto. Secondo, la scia, cioè la segnalazione certificata di inizio attività presentata al Comune. Terzo, l'iscrizione al registro delle imprese. Poi le autorizzazioni servir. Sanitarie dell'ASL, cioè l'azienda sanitaria locale. Si aprono anche le posizioni IMS e IL e si comunica all'Agenzia delle dogane la vendita di alcolici. Infine serve l'abilitazione SAB, cioè somministrazione di alimenti e bevande, oppure specifici requisiti professionali, per esempio aver. lavorato nel settore alimentare per due anni negli ultimi cinque."
+ },
+ "MAPPA_1": {
+  "somiglianza": 0.888,
+  "durata_s": 68.32,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si classifica la ristorazione e quali sono le sue tipologie? Al centro c'è la classificazione della ristorazione. Primo ramo, le motivazioni di consumo. C'è il bisogno primario per lavoratori e studenti, e il bisogno di piacere, ciocialità ed esperienza. Secondo ramo, i mar. Macro segmenti. La ristorazione commerciale ha clientela libera e consumo volontario. La ristorazione collettiva ha comunità definite e servizio organizzato. Terzo ramo, la legge 287 del 1991. Categoria 1: pasti e bevande. Categoria 2: bevande e gastronomia. Categoria 3. Somministrazione più intrattenimento. Categoria 4, senza alcolici. Infine la ristorazione commerciale. Tradizionale. Ristoranti, trattorie, osterie, pizzerie, agriturismi, bistro. Neuristorazione, fast food, self-service, pub e gastro pub, paninoteche, kebab e crepery. Ristoranti a tema, etnici, vegetariani, salutistici, entertainment, servizi moderni, food delivery, catering e banketing."
+ },
+ "MAPPA_2": {
+  "somiglianza": 0.953,
+  "durata_s": 55.42,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come funziona la ristorazione collettiva e quali sono i suoi sistemi di produzione? Al centro c'è la ristorazione collettiva e i sistemi di produzione. Primo ramo le figure chiave: il committente, il fornitore e i commissionari, cioè gli utenti. Second ramo, le caratteristiche. Utenza omogenea. Continuità del servizio, sistematicità e contratto. Terzo ramo, gli ambiti principali. Aziendale, scolastica, socio sanitaria, comunitaria e viaggiante. Poi le temperature critiche. Caldo almeno più 65 gradi, refrigerazione, più 3 gradi, surgelazione meno 3. 18 gradi. Rigenerazione circa più 80 gradi. Infine i sistemi di produzione. Il legame diretto comprende cook and serve e just in time. Il legame differito comprende veicolato, cook and hold, cook and chill e cook and freeze."
+ },
+ "MAPPA_4": {
+  "somiglianza": 0.967,
+  "durata_s": 66.71,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come cambiano eventi, colazioni e professioni nella ristorazione? Al centro ci sono eventi, colazioni e nuove professioni. Primo ramo. Le colazioni. La colazione continentale: pane, burro, marmellata, salumi e formaggi. La colazione anglosassone. Bacon, uova, salsicce, pancake e waffle. Secondo ramo gli eventi. Il coffee break. Bevande, pasticceria, salatini e tramezzini. Il branch tra colazione e pranzo con piatti dolci e salati. Il cocktail party, finger food, cocktail e consumo in piedi. Terzo ramo, le nuove professioni. Banqueting manager, event planner, wedding planner, home chef e personal chef. Poi la parità di genere, la certificazione UNIPDR125 del 2022, la parità salariale e le lady chef della Federazione Italiana Cuochi. Infine i nuovi servizi. Food Truck, Show Cooking e Finger Food."
+ },
+ "MAPPA_3": {
+  "somiglianza": 0.949,
+  "durata_s": 77.89,
+  "bordo_fine": 0.0,
+  "trascrizione": "Che cosa sono catering e banqueting? E come si organizza un evento? Al centro ci sono catering, banqueting ed eventi. Primo ramo il catering. Solo somministrazione di cibo e bevande con produzione centralizzata. Second ramo, il banqueting. Cibo più servizi accessori. Pale, attrezzature e allestimenti. L'inside banqueting si svolge in hotel e ristoranti. L'outside banqueting in ville, aziende e sedi congressuali. Terzo ramo l'apertura dell'attività. Partita IVA, registro imprese, SCA, autorizzazione. ASL, IMP e INEL, licenza per gli alcolici e abilitazione Sab. Poi l'organizzazione dell'evento. La fase tecnica contatto, preventivo, contratto. La fase operativa. Acquisti, preparazione, trasporto, allestimento. La fase amministrativa. Controllo di costi e rivi. Infine il buffet. Il layout lineare, doppio lineare, free flow a isola. Il consumo in piedi, seduti, doppio servizio. L'allestimento, verticalità, movimento, funzionalità."
+ },
+ "RIPASSO_1": {
+  "somiglianza": 0.928,
+  "durata_s": 32.72,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo. Il ristorante è un pubblico esercizio, dove si servono pasti completi dietro pagamento. La legge 287 del 1991 classifica i pubblici esercizi in quattro categorie. La ristorazione commerciale, ha una cliente lavaria e il pasto sicuramente. consuma dove viene prodotto. La ristorazione collettiva si rivolge a un pubblico selezionato di categorie definite. Il cuoco deve essere versatile e scegliere l'ambiente di lavoro in base alle proprie abilità."
+ },
+ "RIPASSO_2": {
+  "somiglianza": 0.968,
+  "durata_s": 37.31,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo. La ristorazione collettiva si rivolge a gruppi omogenei e richiede continuità e sistematicità. Le figure principali sono il committente, il fornitore e i commissionari. I sistemi di produzione sono Cook and Serve, Just in Time, legame differito e veicolato. Mald, cook and chill, cook and freeze e i buoni pasto. La catena del caldo e del freddo non va mai interrotta. Gli ambiti sono sette. Aziendale, socio sanitaria, scolastica, comunitaria, viaggiante, catering industriale e catering per eventi."
+ },
+ "RIPASSO_3": {
+  "somiglianza": 0.961,
+  "durata_s": 36.42,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo. Il catering prevede solo la somministrazione di alimenti e bevande preparate in cucine centralizzate. Il banqueting aggiunge attrezzature, tavoli e personale di sala. L'inside banqueting si svolge in alberghi o ristoranti con cucina propria, l'outside banqueting In luoghi non nati per la ristorazione. Un evento ha tre fasi: tecnica, operativa, amministrativa e commerciale. Tra le nuove figure ci sono il Banqueting Manager, l'event planner, l'event wedding planner e l'hom chef."
+ },
+ "RIPASSO_4": {
+  "somiglianza": 0.949,
+  "durata_s": 31.51,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo. Il gender gap è la disparità tra i generi nel settore e la certificazione UNI PDR 125 del 222 aiuta a ridurla. Il buffet permette ai clienti di servirsi da soli, con dinamicità e velocità. I buffet sono freddi, caldi o misti. Allestimento fisso o mobile. Tra gli eventi ci sono coffee break, branch, cocktail party, lunch e dinner. La prima colazione può essere continentale o anglosassone."
+ },
+ "RIPASSO_FINALE": {
+  "somiglianza": 0.955,
+  "durata_s": 46.67,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripasso finale. Primo argomento. La ristorazione si divide in commerciale, con cliente lavaria e collettiva, con pubblico selezionato. La legge 287 del 1991 classifica i pubblici esercizi in quattro categorie. Secondo argomento. La ristorazione collettiva ha tre figure. Committente, fornitore e commissionari e diversi sistemi di produzione, sempre nel rispetto della catena del caldo e del freddo. Terzo argomento. Il catering somministra cibi e bevande. Il banqueting aggiunge servizi accessori e un evento. Si organizza in tre fasi. Quarto argomento: parità di genere, buffet, eventi e prime colazioni."
+ },
+ "GLOSSARIO": {
+  "somiglianza": 0.95,
+  "durata_s": 59.46,
+  "bordo_fine": 0.0,
+  "trascrizione": "Glossario. Ristorazione commerciale si rivolge a una cliente lavaria che sceglie in autonomia dove e che cosa mangiare. Ristorazione collettiva è destinata a un pubblico selezionato, appartenente a categorie definite. Committente. L'ente o l'istituzione che richiede il. Servizio. Fornitore: l'impresa di ristorazione che presta il servizio. Commissariari, il gruppo di persone che usufruisce dei pasti. Cook and chill, legame fresco refrigerato con abbattimento rapido a più 3 gradi e successiva rigenerazione. Catering. Somministrazione di alimentar. E bevande preparati in cucine centralizzate. Banqueting: fornitura di pasti per cerimonie o manifestazioni, con attrezzature, tavoli e personale di sala. Buffet. Tavoli imbiti con vivande calde e fredde, dove i clienti si servono autonomamente. Gender gap, la disparità tra i generi."
+ },
+ "SPIEGONE": {
+  "somiglianza": 0.937,
+  "durata_s": 89.86,
+  "bordo_fine": 0.0,
+  "trascrizione": "Prima di proseguire, ripassiamo quello che abbiamo visto nella prima parte. Primo argomento, la classificazione e le tipologie della ristorazione. Il ristorante è un pubblico esercizio dove si servono pasti completi dietro pagamento. E la legge 287 del 1991 classifica. I pubblici esercizi in quattro categorie. La ristorazione commerciale ha una clientele avaria, che sceglie in autonomia dove e che cosa mangiare. La ristorazione collettiva si rivolge a un pubblico selezionato appartenente a categorie definite. Abbiamo visto trattorie, osterie, pizzerie, agriturismi, bistro. e la neoristorazione con fast food, pub, kebab e self service. Second argomento. La ristorazione collettiva e i sistemi di produzione. Le figure principali sono il committente, il fornitore e i commissionari. I sistemi sono Cook and Sur, Just in Time, legame differito e veicolato. Cook and hold, cook and chill, cook and free e buoni pasto. In ogni fase va rispettata la catena del caldo e del freddo. Pi 65 gradi per il caldo, più 3 gradi per la refrigerazione, meno 18 gradi per la surgelazione. Gli ambiti sono aziendale, socio sanitario, scuro. Scolastico, comunitario e viaggiante, con il catering industriale e il catering per eventi. Ora continuiamo con il catering, il banqueting e gli eventi."
+ }
+}
