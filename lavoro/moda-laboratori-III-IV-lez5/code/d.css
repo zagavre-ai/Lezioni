@@ -1,0 +1,7 @@
+@font-face{font-family:Fig;src:url(file:///root/.fonts/Figtree-Regular.ttf)}
+@font-face{font-family:FigS;src:url(file:///root/.fonts/Figtree-SemiBold.ttf)}
+@font-face{font-family:FigB;src:url(file:///root/.fonts/Figtree-Bold.ttf)}
+@font-face{font-family:Bri;src:url(file:///root/.fonts/BricolageGrotesque-ExtraBold.ttf)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#fff;color:#0B1530}
+.card{box-sizing:border-box;width:1300px;padding:20px 30px 20px 62px;border-radius:16px;background:#F4F6FA;border:3px solid #CBD5E1;font:400 40px/1.42 Fig;color:#0B1530;position:relative}
+.card b{font-family:FigB;font-weight:700}

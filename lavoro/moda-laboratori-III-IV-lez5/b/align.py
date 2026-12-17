@@ -57,7 +57,10 @@ for i,f in enumerate(fr):
     p=pos[i]; ft=set(stem(x) for x in toks(f['t']))
     for q in range(p,min(C,p+10)):
         if tws[q] in ft: p=q; break
-    res.append({'i':i,'p':f['p'],'t':f['t'],'bullet':f['bullet'],'w':int(p),'t0':words[p][0],'score':round(float(S[i][p]),2)})
+    q2=p
+    for q in range(p,min(C,p+int(len(ft)*1.5)+6)):
+        if tws[q] in ft: q2=q
+    res.append({'t1':words[q2][1]+0.45,'i':i,'p':f['p'],'t':f['t'],'bullet':f['bullet'],'w':int(p),'t0':words[p][0],'score':round(float(S[i][p]),2)})
 json.dump({'words':words,'res':res},open(W+'b/aligned.json','w'),ensure_ascii=False)
 low=[r for r in res if r['score']<0.35]
 print(N,'basso',len(low))

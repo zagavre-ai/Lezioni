@@ -14,8 +14,10 @@ def runs_of(block):
         rows.append((l['bbox'][0],s.rstrip()))
     return rows
 for pn,p in enumerate(d):
-    if pn==0: continue
+    if pn==0:
+        items.append({'p':1,'k':'f','t':'I vari procedimenti di realizzazione di un capo possono seguire delle linee manuali e non, la nostra attenzione si rivolge verso il processo di industrializzazione che ha caratterizzato la nuova produzione.','bullet':False}); continue
     ev=[]
+    xr={tuple(round(c) for c in i['bbox']):i.get('xref') for i in p.get_image_info(xrefs=True)}
     for b in p.get_text('dict')['blocks']:
         if b['type']==0:
             ev.append((b['bbox'][1],b['bbox'][0],'t',runs_of(b)))
@@ -26,7 +28,7 @@ for pn,p in enumerate(d):
             bb=v
             if bb[0]>600 and bb[1]>330: continue
             if (bb[2]-bb[0])<30: continue
-            items.append({'p':pn+1,'k':'img','bbox':[round(c,1) for c in bb]})
+            items.append({'p':pn+1,'k':'img','bbox':[round(c,1) for c in bb],'xref':xr.get(tuple(round(c) for c in bb))})
         else:
             txt=[]; inb=False
             for x0,r in v:
