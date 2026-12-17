@@ -1,0 +1,51 @@
+{
+ "T1_TITOLO": {
+  "somiglianza": 1.0,
+  "durata_s": 5.24,
+  "bordo_fine": 0.0,
+  "trascrizione": "Primo argomento. L'alimento, le sue classificazioni e le nuove tipologie.",
+  "gruppo": true
+ },
+ "T2_TITOLO": {
+  "somiglianza": 1.0,
+  "durata_s": 4.86,
+  "bordo_fine": 0.0,
+  "trascrizione": "Secondo argomento, la qualità alimentare e le variabili di consumo.",
+  "gruppo": true
+ },
+ "T3_TITOLO": {
+  "somiglianza": 1.0,
+  "durata_s": 4.64,
+  "bordo_fine": 0.0,
+  "trascrizione": "Terzo argomento, le frodi, le agromafie e l'etichettatura.",
+  "gruppo": true
+ },
+ "T4_TITOLO": {
+  "somiglianza": 1.0,
+  "durata_s": 5.2,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quarto argomento. Le allergie, le intolleranze e la celiachia.",
+  "gruppo": true
+ },
+ "QUIZ_INTRO": {
+  "somiglianza": 0.857,
+  "durata_s": 7.84,
+  "bordo_fine": 0.0,
+  "trascrizione": "Metti alla prova quello che hai imparato, quiz di 5 domande. Per continuare, serve almeno l'80% di risposte giuste.",
+  "gruppo": true
+ },
+ "T5_TITOLO": {
+  "somiglianza": 1.0,
+  "durata_s": 5.85,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quinto argomento. I marchi di qualità, la sostenibilità e le certificazioni.",
+  "gruppo": true
+ },
+ "VERIFICA_INTRO": {
+  "somiglianza": 0.833,
+  "durata_s": 8.12,
+  "bordo_fine": 0.0,
+  "trascrizione": "Verifica finale. 15 domande su tutta la lezione. Per superarla serve almeno l'80% di risposte giuste.",
+  "gruppo": true
+ }
+}
