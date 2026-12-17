@@ -7,7 +7,7 @@ NEW=json.load(open('/tmp/claude-0/s/954032300264/scratchpad/voci_wt/scambio/moda
 for x in NEW: TXT[x['nome']]=x['testo']
 MISSING=set()
 def vox(n):
-    f=VOX+n+'.wav'
+    f=VOX+n+'_R2.wav' if os.path.exists(VOX+n+'_R2.wav') else VOX+n+'.wav'
     if os.path.exists(f): return f,dur(f),True
     MISSING.add(n); return None,len(TXT[n])/14.0+0.5,False
 def split(t):
