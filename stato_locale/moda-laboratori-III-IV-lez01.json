@@ -1,6 +1,13 @@
 {
  "tag": "moda-laboratori-III-IV-lez01",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  },
+  "2": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -10,6 +17,10 @@
   {
    "quando": "17/12 08:13",
    "testo": "voci da generare: 3 testi nuovi in testi_voci.json sul ramo voci-moda-laboratori-III-IV-lez01 (INTRO_P1_R2, INTRO_P2_R2, VER_0). Immagini acquerello: mando immagini.json appena fissati i soggetti. Montaggio in corso: alleato frasi PDF alla trascrizione; segnalo che la prof parla a braccio rispetto al PDF (card = frasi del PDF, tempi approssimati) e che 4 dei vecchi tagli degli argomenti cadevano a meta' frase: li ricalcolo nelle pause."
+  },
+  {
+   "quando": "17/12 16:49",
+   "testo": "CONSEGNATA su revisione-moda-laboratori-III-IV-lez01 (Parti 1 e 2). DA DECIDERE: (1) la SIGLA del kit Sigla_Laboratori_moda_15s.mp4 scrive 'ESERCITAZIONE' al singolare (trovato dall'agente di controllo): va rifatta o accettata. (2) Il PDF della prof ha figure (plat, figurini, griglia Policleto, schemi misure, tabella taglie p.27) NON presenti nel video: le aggiungo come inserti (tabella e schemi in vettoriale) se confermi. (3) Niente acquerelli/animazioni nei AN: dimmi i soggetti per immagini.json. (4) Sottotitoli solo sulla prof. Dettagli in RAPPORTO sez. 7 e 9."
   }
  ],
  "domande_sara": [],
@@ -17,7 +28,15 @@
   {
    "quando": "15/12 07:24",
    "testo": "avvio 15/12, modello Gonna"
+  },
+  {
+   "quando": "17/12 16:49",
+   "testo": "43,0 min, 125 MB, controllo rapido OK. Limiti nel RAPPORTO sez.7 e 9"
+  },
+  {
+   "quando": "17/12 16:49",
+   "testo": "37,0 min, 107 MB, controllo rapido OK"
   }
  ],
- "aggiornato": "2026-12-17 08:13:58"
+ "aggiornato": "2026-12-17 16:49:19"
 }
