@@ -1,0 +1,436 @@
+{
+ "materia": "Economia e marketing delle aziende della moda",
+ "titolo": "Marketing online",
+ "durata_s": 3512.7,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "I social media",
+   "inizio_s": 35.2,
+   "quiz_s": 343.7
+  },
+  {
+   "n": 2,
+   "titolo": "Community e forum online",
+   "inizio_s": 347.9,
+   "quiz_s": 676.833
+  },
+  {
+   "n": 3,
+   "titolo": "Blog e fashion blogger",
+   "inizio_s": 681.033,
+   "quiz_s": 1191.967
+  },
+  {
+   "n": 4,
+   "titolo": "La classificazione dei social network",
+   "inizio_s": 1196.167,
+   "quiz_s": 1537.633
+  },
+  {
+   "n": 5,
+   "titolo": "Facebook e Twitter",
+   "inizio_s": 1541.833,
+   "quiz_s": 2201.667
+  },
+  {
+   "n": 6,
+   "titolo": "YouTube, LinkedIn, Instagram, Snapchat e Pinterest",
+   "inizio_s": 2205.867,
+   "quiz_s": 2923.067
+  },
+  {
+   "n": 7,
+   "titolo": "Caso studio: Hermès",
+   "inizio_s": 2927.267,
+   "quiz_s": 3290.1
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · I social media",
+   "items": [
+    {
+     "p": "Che cosa sono i social media?",
+     "a": "L'insieme delle tecniche e pratiche di creazione e condivisione di contenuti come testi, immagini, audio e video",
+     "w": [
+      "Soltanto i siti web ufficiali delle imprese",
+      "Solo i messaggi pubblicitari a pagamento",
+      "I programmi per fare acquisti nei negozi"
+     ],
+     "ref": "Sono tecniche e pratiche di creazione e condivisione di contenuti."
+    },
+    {
+     "p": "Tra chi avviene la condivisione dei contenuti sui social media?",
+     "a": "Tra imprese e consumatori, ma anche tra gli stessi consumatori",
+     "w": [
+      "Solo dalle imprese verso i consumatori",
+      "Solo tra imprese",
+      "Solo tra consumatori e negozi fisici"
+     ],
+     "ref": "Anche i consumatori condividono tra loro."
+    },
+    {
+     "p": "Quando un acquirente pubblica la sua esperienza di acquisto, che ruolo assume?",
+     "a": "Autore, fruitore e distributore del contenuto",
+     "w": [
+      "Soltanto spettatore",
+      "Solo cliente passivo",
+      "Dipendente dell'impresa"
+     ],
+     "ref": "Il consumatore diventa autore, fruitore e distributore."
+    },
+    {
+     "p": "Quali sono le principali piattaforme del marketing online?",
+     "a": "Community e forum online, blog e social network",
+     "w": [
+      "Solo televisione e radio",
+      "Volantini e manifesti",
+      "Soltanto la posta elettronica"
+     ],
+     "ref": "Sono le tre piattaforme principali."
+    },
+    {
+     "p": "Che cosa permettono i social media al marketing manager?",
+     "a": "Di avere una voce pubblica sul web, sviluppare le promozioni e rafforzare l'immagine istituzionale",
+     "w": [
+      "Di eliminare le opinioni negative dei clienti",
+      "Di vendere solo nei negozi fisici",
+      "Di evitare ogni contatto con i consumatori"
+     ],
+     "ref": "Danno una voce pubblica sul web."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Community e forum online",
+   "items": [
+    {
+     "p": "Che cosa sono le community e i forum online?",
+     "a": "Gruppi di consumatori che si aggregano in rete per condividere interessi o affinità",
+     "w": [
+      "Siti in cui solo l'azienda pubblica i prodotti",
+      "Negozi fisici con un'area clienti",
+      "Elenchi dei prezzi dei concorrenti"
+     ],
+     "ref": "Sono gruppi di consumatori in rete."
+    },
+    {
+     "p": "Come possono nascere questi gruppi?",
+     "a": "In modo spontaneo, oppure grazie alla sponsorizzazione delle imprese",
+     "w": [
+      "Solo per obbligo di legge",
+      "Solo su ordine dei fornitori",
+      "Solo con un abbonamento a pagamento"
+     ],
+     "ref": "Possono nascere spontaneamente o essere sponsorizzati."
+    },
+    {
+     "p": "Che cosa sono i post?",
+     "a": "Messaggi di testo pubblicati in uno spazio comune per trasmettere opinioni",
+     "w": [
+      "Annunci a pagamento per i video",
+      "Pacchetti di sconto per i clienti",
+      "Codici per accedere al sito"
+     ],
+     "ref": "I post sono messaggi di testo in uno spazio comune."
+    },
+    {
+     "p": "Che cosa indica la «raccolta di informazioni»?",
+     "a": "Ottenere dati utili sui gusti e sulle opinioni dei consumatori",
+     "w": [
+      "Pubblicare annunci mirati a pagamento",
+      "Raccogliere i curricula dei dipendenti",
+      "Aumentare le visite al blog aziendale"
+     ],
+     "ref": "Sono dati difficili da ottenere in altri modi."
+    },
+    {
+     "p": "Come si consolida la fidelizzazione?",
+     "a": "Con l'interazione diretta, che crea un rapporto di fiducia",
+     "w": [
+      "Con la sola riduzione dei prezzi",
+      "Evitando ogni contatto con i clienti",
+      "Con la distribuzione di coupon a tempo"
+     ],
+     "ref": "L'interazione crea fiducia e migliora immagine e vendite."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Blog e fashion blogger",
+   "items": [
+    {
+     "p": "Da quali parole nasce il termine blog?",
+     "a": "Da web log, cioè diario in rete",
+     "w": [
+      "Da web logo, cioè marchio in rete",
+      "Da black log, cioè registro nero",
+      "Da brand log, cioè diario del marchio"
+     ],
+     "ref": "Blog nasce dalla contrazione di web log."
+    },
+    {
+     "p": "Come si chiama l'autore di un blog?",
+     "a": "Blogger",
+     "w": [
+      "Follower",
+      "Manager",
+      "Webmaster"
+     ],
+     "ref": "L'autore è il blogger."
+    },
+    {
+     "p": "Che cosa pubblica un blog aziendale (corporate blog)?",
+     "a": "Contenuti periodici sull'attività e sul settore, con un valore reale per il lettore",
+     "w": [
+      "Solo annunci a pagamento",
+      "Soltanto messaggi di centoquaranta caratteri",
+      "Contenuti che spariscono dopo ventiquattro ore"
+     ],
+     "ref": "Offre informazioni e suggerimenti utili."
+    },
+    {
+     "p": "Quale di questi è un vantaggio dei blog aziendali?",
+     "a": "Il miglioramento del posizionamento sui motori di ricerca",
+     "w": [
+      "L'eliminazione del sito web aziendale",
+      "Il limite di centoquaranta caratteri",
+      "La cancellazione dei commenti dei clienti"
+     ],
+     "ref": "Google apprezza i siti ricchi di approfondimenti."
+    },
+    {
+     "p": "Chi sono i fashion blogger?",
+     "a": "Giovani appassionati di moda che con i diari online hanno un contatto diretto con i lettori",
+     "w": [
+      "Dipendenti delle maison di moda",
+      "Giornalisti dei quotidiani economici",
+      "Fornitori di tessuti per le maison"
+     ],
+     "ref": "Sono punti di riferimento del settore."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · La classificazione dei social network",
+   "items": [
+    {
+     "p": "Che cosa sono i social network?",
+     "a": "Servizi Internet, via web o applicazioni mobili, che facilitano la gestione dei rapporti sociali",
+     "w": [
+      "Negozi online a pagamento",
+      "Riviste di moda stampate",
+      "Programmi per scrivere documenti"
+     ],
+     "ref": "Permettono comunicazione e condivisione di messaggi."
+    },
+    {
+     "p": "Quale di queste azioni consente un social network?",
+     "a": "Aprire un profilo, creare una lista di contatti e pubblicare aggiornamenti",
+     "w": [
+      "Stampare cataloghi di prodotti",
+      "Produrre capi di abbigliamento",
+      "Spedire merci ai clienti"
+     ],
+     "ref": "Sono le tre azioni della classificazione."
+    },
+    {
+     "p": "Com'è di solito l'utilizzo dei social network per gli utenti?",
+     "a": "Quasi sempre gratuito",
+     "w": [
+      "Sempre a pagamento",
+      "Riservato alle imprese",
+      "Limitato a un'ora al giorno"
+     ],
+     "ref": "L'uso è offerto quasi sempre gratuitamente."
+    },
+    {
+     "p": "Quale classificazione propone l'indagine di Blogmeter?",
+     "a": "Social di cittadinanza e social funzionali",
+     "w": [
+      "Social gratuiti e social a pagamento",
+      "Social italiani e social stranieri",
+      "Social per giovani e social per adulti"
+     ],
+     "ref": "Sono due tipologie di social network."
+    },
+    {
+     "p": "Quali sono social funzionali?",
+     "a": "LinkedIn, Twitter e Google Plus",
+     "w": [
+      "Facebook, Instagram, YouTube e WhatsApp",
+      "Solo Facebook e Instagram",
+      "Solo YouTube e Pinterest"
+     ],
+     "ref": "Si usano ogni tanto per bisogni specifici."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Facebook e Twitter",
+   "items": [
+    {
+     "p": "Chi ha fondato Facebook, e quando?",
+     "a": "Mark Zuckerberg, nel febbraio duemilaquattro",
+     "w": [
+      "Mark Zuckerberg, nel duemilacinque",
+      "Un gruppo di artigiani francesi, nel duemilatré",
+      "Un'azienda di moda, nel duemilanove"
+     ],
+     "ref": "Facebook è stato fondato nel febbraio 2004."
+    },
+    {
+     "p": "Quali presenze possono avere le imprese su Facebook?",
+     "a": "Presenza di prodotto o linea di prodotto, di brand e dell'impresa",
+     "w": [
+      "Solo la presenza dei dipendenti",
+      "Solo la presenza dei fornitori",
+      "Solo la presenza dei concorrenti"
+     ],
+     "ref": "Sono le tre presenze della classificazione."
+    },
+    {
+     "p": "Che cosa sono le Facebook Ads?",
+     "a": "Strumenti a pagamento per annunci mirati per età, interessi, posizione geografica o eventi",
+     "w": [
+      "Gruppi gratuiti di consumatori",
+      "Diari aziendali in rete",
+      "Messaggi di massimo centoquaranta caratteri"
+     ],
+     "ref": "Ads significa annunci a pagamento."
+    },
+    {
+     "p": "In che cosa è consistita la campagna di Terranova?",
+     "a": "Il prezzo del capo scendeva di cinque centesimi per ogni mi piace, fino a zero euro",
+     "w": [
+      "Un campione di profumo per ogni iscritto",
+      "Una cam fotografica nei negozi spagnoli",
+      "Un cartone animato sul viaggio"
+     ],
+     "ref": "Ha stimolato brand awareness e passaparola."
+    },
+    {
+     "p": "Qual è il limite di caratteri di un messaggio su Twitter?",
+     "a": "Centoquaranta caratteri",
+     "w": [
+      "Dieci caratteri",
+      "Mille caratteri",
+      "Nessun limite"
+     ],
+     "ref": "I messaggi sono brevi, sintetici e spontanei."
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · YouTube, LinkedIn, Instagram, Snapchat e Pinterest",
+   "items": [
+    {
+     "p": "Che cos'è YouTube?",
+     "a": "Una piattaforma di video sharing, cioè di condivisione di video",
+     "w": [
+      "Una rete professionale",
+      "Un social network fotografico",
+      "Un'applicazione di messaggistica a tempo"
+     ],
+     "ref": "È il terzo sito più visitato al mondo."
+    },
+    {
+     "p": "Quale vantaggio offre LinkedIn alle aziende?",
+     "a": "Il job recruiting, cioè la ricerca e selezione del personale",
+     "w": [
+      "Messaggi che spariscono dopo ventiquattro ore",
+      "Un limite di centoquaranta caratteri",
+      "Foto di scarpe da basket"
+     ],
+     "ref": "LinkedIn è la rete professionale."
+    },
+    {
+     "p": "Che cos'è Instagram?",
+     "a": "Un social network fotografico, in cui gli hashtag aiutano a diffondere i contenuti",
+     "w": [
+      "Una rete professionale",
+      "Un'applicazione per messaggi a tempo",
+      "Un sito di video sharing"
+     ],
+     "ref": "Le aziende collaborano con gli influencer."
+    },
+    {
+     "p": "Per quanto tempo restano attivi i contenuti su Snapchat?",
+     "a": "Ventiquattro ore",
+     "w": [
+      "Un'ora",
+      "Una settimana",
+      "Per sempre"
+     ],
+     "ref": "Poi spariscono definitivamente."
+    },
+    {
+     "p": "Qual è il pubblico prevalente di Pinterest?",
+     "a": "Femminile, con più di quarant'anni",
+     "w": [
+      "Maschile, sotto i venticinque anni",
+      "Solo professionisti in cerca di lavoro",
+      "Solo fashion blogger"
+     ],
+     "ref": "In Italia rappresenta il novantotto per cento degli utenti attivi."
+    }
+   ]
+  },
+  "Q7": {
+   "title": "Quiz 7 · Caso studio: Hermès",
+   "items": [
+    {
+     "p": "Che tipo di azienda è Hermès?",
+     "a": "Un'azienda francese d'alta moda",
+     "w": [
+      "Un'azienda tedesca di scarpe sportive",
+      "Un social network",
+      "Una piattaforma di video sharing"
+     ],
+     "ref": "Sviluppa la comunicazione sul mondo digitale."
+    },
+    {
+     "p": "Com'è il sito ufficiale di Hermès?",
+     "a": "Con calligrafia in corsivo e disegni che personalizzano le sezioni",
+     "w": [
+      "Senza immagini e solo con tabelle",
+      "Con soli messaggi di centoquaranta caratteri",
+      "Con contenuti che spariscono dopo un giorno"
+     ],
+     "ref": "Richiama creatività e lavoro manuale."
+    },
+    {
+     "p": "A che cosa sono dedicati i progetti specifici di Hermès?",
+     "a": "Ai foulard di seta in edizione limitata",
+     "w": [
+      "Alle scarpe da basket",
+      "Ai curricula dei dipendenti",
+      "Ai coupon a tempo"
+     ],
+     "ref": "Sono progetti con fantasie creative."
+    },
+    {
+     "p": "Di che cosa parla il film Les mains d'Hermès?",
+     "a": "Della storia di dieci artigiani",
+     "w": [
+      "Di un viaggio nello spazio",
+      "Della vita di un blogger",
+      "Di una campagna a sconto"
+     ],
+     "ref": "È diretto da Frédéric Laffont."
+    },
+    {
+     "p": "Che cosa racconta il cartone animato per il profumo Voyage d'Hermès?",
+     "a": "Un viaggio immaginario all'interno della boccetta del profumo",
+     "w": [
+      "La storia di un negozio di foulard",
+      "Una gara tra influencer",
+      "Il lancio di un social network"
+     ],
+     "ref": "Evoca entusiasmo e attesa prima di una partenza."
+    }
+   ]
+  }
+ }
+}
