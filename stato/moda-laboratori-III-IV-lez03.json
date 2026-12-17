@@ -1,6 +1,10 @@
 {
  "tag": "moda-laboratori-III-IV-lez03",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -21,7 +25,11 @@
   {
    "quando": "15/12 07:32",
    "testo": "15/12: scaricato materiale, trascrizione fatta (418 segmenti, 67 min). Mappa argomenti dal minuto: tubo 6:00, piccola svasatura 14:17, grande svasatura ~18:00, portafoglio ~20:00, pieghe 22:43, minigonna 26:37, contropiega 29:27, pannello 34:55, sirena 39:31, jeans 42:39, volant 48:41, 4 teli 53:07, mezza ruota 56:18, ruota intera 59:41. Manca: montaggio. In attesa della risposta della master su materia e divisione in 2 Parti."
+  },
+  {
+   "quando": "17/12 08:30",
+   "testo": "17/12: Parte 1 = argomenti 1-6 (prof 0:00-29:27). Fatto: trascrizione, 277 card dal PDF ancorate al parlato, slide e pezzi della prof con tondo, schede titolo/quiz, scene pillola/approfondimento/glossario/ripasso pronte (segnaposto), cartamodello vettoriale del tubo (dietro e davanti), quiz Parte 1 (30 domande). Aspetto voci e acquerelli dalla master (testi_voci.json 110 voci su voci-moda-laboratori-III-IV-lez03). Manca: voci, montaggio finale, controllo separato, dispensa, sottotitoli, rapporto."
   }
  ],
- "aggiornato": "2026-12-17 08:17:16"
+ "aggiornato": "2026-12-17 08:30:04"
 }
