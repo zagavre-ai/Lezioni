@@ -54,6 +54,9 @@ Totale 81,6 minuti: oltre i 65, quindi due Parti. **Ogni Parte dura circa 40 min
 - Nel modello «Gonna» il piè di pagina porta il nome della prof: non l'ho messo (CLAUDE.md vince): solo materia e «Pagina N». Nelle schede blu e nelle mappe non c'è il numero di pagina.
 - Sigla finale: è quella del kit con «Grazie per l'attenzione» e l'avviso dei diritti, con audio.
 
+## Controllo dell'agente separato (leggero)
+Nessun difetto bloccante verificabile. Segnalati: (1) **ordine delle mappe**: le mappe 3 e 4 sono montate di seguito dopo l'argomento 4, quindi l'argomento 3 va da pillola a quiz senza mappa (scelta dichiarata sopra, perché la mappa 3 della prof comprende anche i buffet dell'argomento 4; se la master preferisce la mappa 3 prima della pillola dell'argomento 3, si sposta e si ricodifica la Parte 2); (2) la foto nel tondo cambia tono a 35:58 e 37:38 della Parte 1 (webcam originale); (3) in alcune slide (Parte 1 19:14 e 34:17; Parte 2 7:46 e 14:41) il titolo su 2 righe è vicino alla card sotto. Non verificabili dai file: sigla finale (visto un solo fotogramma), card singola oltre 60 s, mappe a 34 px.
+
 ## Non verificato
 - Voci all'ascolto; acquerelli uno a uno; sincronismo labbra con strumento; sincronia delle card ±1 s (vedi sopra); sottotitoli per intero; il timbro è misurato su tutto l'audio della prof di ogni Parte, non frase per frase. Tempi: la consegna supera le 2 ore e mezza perché le voci Kore sono arrivate il 17/12 mattina (richieste il 16/12); dopo la ricezione il montaggio ha richiesto circa 3 ore, di cui un'ora per correggere i refusi e ricodificare.
 
