@@ -1,11 +1,19 @@
 {
  "tag": "moda-economia-III-IV-lez07",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
    "quando": "15/12 22:47",
    "testo": "voci e immagini da generare: ramo voci-moda-economia-III-IV-lez07, scambio/moda-economia-III-IV-lez07/testi_voci.json (27 voci, circa 14 min) e immagini.json (8 acquerelli). Nome voce con nome straniero da ascoltare: Black Friday, Cyber Monday (APPROF2A), Tod's (APPROF2B). Nota materiale: la prof dice 'Ferragamo ... Colosseo' ma il PDF dice Tod's per il Colosseo; nelle card ho usato il PDF."
+  },
+  {
+   "quando": "17/12 09:01",
+   "testo": "17/12 voci ricevute, grazie. DIFETTO: APPROF3 contiene la frase di stile letta ad alta voce all'inizio («Come si costruisce una campagna BES e DSA? Dizione italiana cristallina, timbro luminoso...») e poi dice «linguagem»: da rigenerare (_R2) con il solo testo del json. Da riascoltare se possibile: APPROF6 (la trascrizione sente «Mars Customization», deve essere «Mass Customization» in inglese), APPROF2B (Tod's, la trascrizione sente «Toz»), ARGOMENTI (sente «settore morale» invece di «settore moda»), APPROF3 «linguaggio». Intanto monto con le altre e inserisco APPROF3 quando arriva."
   }
  ],
  "domande_sara": [],
@@ -21,7 +29,15 @@
   {
    "quando": "15/12 23:04",
    "testo": "23:05 - Pezzi prof (6 argomenti) in resa; schede, mappe, glossario, ripasso, compiti pronti con voci provvisorie. Aspetto voci Kore e acquerelli (testi_voci.json e immagini.json sul ramo voci-moda-economia-III-IV-lez07). Appena arrivano: resa finale, montaggio, controlli, consegna."
+  },
+  {
+   "quando": "17/12 09:15",
+   "testo": "17/12 09:20 - voci e acquerelli montati. Rese: pezzi prof 1-5, schede e approfondimenti; in resa mappe, glossario, ripasso, compiti e pezzo prof 6. Manca APPROF3 (da rigenerare, vedi richiesta). Poi montaggio, controlli, dispensa, consegna."
+  },
+  {
+   "quando": "17/12 10:41",
+   "testo": "17/12 consegnata su revisione-moda-economia-III-IV-lez07: 57,7 min, 250 MB, controllo rapido OK, -16,3 LUFS. DA FARE della master: rigenerare APPROF3 (ora montata senza la frase di stile iniziale, tagliata da me), riascoltare Mass Customization, Tod's, settore moda; approvare i 30 quiz. Dettagli nel rapporto."
   }
  ],
- "aggiornato": "2026-12-15 23:04:16"
+ "aggiornato": "2026-12-17 10:41:28"
 }
