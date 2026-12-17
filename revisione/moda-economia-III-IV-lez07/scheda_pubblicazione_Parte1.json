@@ -1,0 +1,375 @@
+{
+ "materia": "Economia e marketing delle aziende della moda",
+ "titolo": "Promozione",
+ "durata_s": 3460.1,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "La promozione e il mix promozionale",
+   "inizio_s": 106.333,
+   "quiz_s": 443.4
+  },
+  {
+   "n": 2,
+   "titolo": "Gli strumenti del mix promozionale",
+   "inizio_s": 447.6,
+   "quiz_s": 1407.667
+  },
+  {
+   "n": 3,
+   "titolo": "La campagna pubblicitaria e la sua pianificazione",
+   "inizio_s": 1411.867,
+   "quiz_s": 1822.733
+  },
+  {
+   "n": 4,
+   "titolo": "La comunicazione nel settore moda",
+   "inizio_s": 1826.933,
+   "quiz_s": 2144.333
+  },
+  {
+   "n": 5,
+   "titolo": "L'evoluzione digitale e i vantaggi del web marketing",
+   "inizio_s": 2148.533,
+   "quiz_s": 2656.867
+  },
+  {
+   "n": 6,
+   "titolo": "Il web marketing e il web marketing mix",
+   "inizio_s": 2661.067,
+   "quiz_s": 3195.4
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · La promozione e il mix promozionale",
+   "items": [
+    {
+     "p": "Che cos'è la promozione?",
+     "a": "Un processo di comunicazione con cui l'impresa informa e persuade i consumatori all'acquisto",
+     "w": [
+      "Una tecnica per fissare il prezzo di un prodotto",
+      "Il trasporto dei prodotti nei punti vendita",
+      "La produzione di una nuova collezione"
+     ],
+     "ref": "La promozione è un processo di comunicazione attraverso il quale l'impresa informa e persuade i consumatori all'acquisto di uno o più prodotti, sviluppando e mantenendo con essi relazioni favorevoli."
+    },
+    {
+     "p": "Qual è il ruolo primario della promozione?",
+     "a": "Accompagnare il consumatore nei diversi stadi del processo d'acquisto",
+     "w": [
+      "Ridurre i costi di produzione",
+      "Selezionare i fornitori dell'impresa",
+      "Stabilire il prezzo di vendita"
+     ],
+     "ref": "Il ruolo primario della promozione consiste nell'accompagnare il consumatore nei diversi stadi del processo d'acquisto."
+    },
+    {
+     "p": "Quale di questi è un obiettivo della promozione?",
+     "a": "Creare consapevolezza sul prodotto",
+     "w": [
+      "Ridurre il numero dei dipendenti",
+      "Aumentare i costi di distribuzione",
+      "Eliminare la fedeltà dei clienti abituali"
+     ],
+     "ref": "Gli obiettivi principali della promozione riguardano il creare consapevolezza sul prodotto, lo stimolare la domanda e le vendite, l'indurre alla prova, l'identificare i clienti potenziali, il mantenere la fedeltà dei clienti abituali e il combattere le offerte della concorrenza."
+    },
+    {
+     "p": "Che cos'è il mix promozionale?",
+     "a": "La combinazione delle diverse modalità di comunicazione utilizzate per promuovere uno specifico prodotto o servizio",
+     "w": [
+      "L'insieme dei materiali usati per produrre un capo",
+      "La combinazione di prezzo e distribuzione",
+      "L'elenco dei fornitori dell'impresa"
+     ],
+     "ref": "Il mix promozionale viene definito come la combinazione delle diverse modalità di comunicazione utilizzate per promuovere uno specifico prodotto o servizio."
+    },
+    {
+     "p": "Quale modalità del mix promozionale consiste in incentivi di breve periodo per incoraggiare l'acquisto?",
+     "a": "La promozione vendite",
+     "w": [
+      "La pubblicità istituzionale",
+      "Le pubbliche relazioni",
+      "La vendita personale"
+     ],
+     "ref": "Promozione vendite: incentivi di breve periodo per incoraggiare l'acquisto."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Gli strumenti del mix promozionale",
+   "items": [
+    {
+     "p": "Come si può suddividere la pubblicità in base all'oggetto?",
+     "a": "Pubblicità istituzionale e pubblicità di prodotto",
+     "w": [
+      "Pubblicità informativa e persuasiva",
+      "Pubblicità stagionale e relazionale",
+      "Pubblicità fisica e digitale"
+     ],
+     "ref": "La pubblicità può essere suddivisa in base all'oggetto: pubblicità istituzionale e pubblicità di prodotto."
+    },
+    {
+     "p": "Quale mezzo pubblicitario ha elevata copertura, ma costi elevati e scarsa selettività del target?",
+     "a": "La televisione",
+     "w": [
+      "La radio",
+      "Le affissioni",
+      "La stampa"
+     ],
+     "ref": "Televisione: unione di componente visiva e verbale con elevata copertura ma caratterizzata da costi elevati e scarsa selettività del target."
+    },
+    {
+     "p": "Che cosa sono il Black Friday e il Cyber Monday?",
+     "a": "Giornate dedicate allo shopping fisico e online, con forte scontistica per poche ore o fino ad esaurimento scorte",
+     "w": [
+      "Campagne di pubblicità istituzionale",
+      "Fiere di settore riservate agli operatori",
+      "Eventi di vendita personale su appuntamento"
+     ],
+     "ref": "Il Black Friday e il Cyber Monday sono giornate dedicate allo shopping fisico e online caratterizzate da forte scontistica per poche ore o fino ad esaurimento scorte."
+    },
+    {
+     "p": "Che cosa sono le pubbliche relazioni?",
+     "a": "Iniziative ad alta credibilità per far conoscere l'impresa e creare rapporti positivi",
+     "w": [
+      "Incentivi di breve periodo per aumentare le vendite",
+      "Messaggi pubblicitari trasmessi in televisione",
+      "Contatti telefonici con i clienti per concludere l'affare"
+     ],
+     "ref": "Le pubbliche relazioni costituiscono un complesso di iniziative ad alta credibilità volte a far conoscere l'impresa, svilupparne l'immagine e creare rapporti positivi."
+    },
+    {
+     "p": "Quale vantaggio offre la vendita personale?",
+     "a": "Un'interazione personale diretta, relazioni di fiducia e un feedback immediato",
+     "w": [
+      "Raggiunge milioni di persone con costi contenuti",
+      "Non richiede alcun contatto con il cliente",
+      "Ha tempi di esposizione molto ridotti"
+     ],
+     "ref": "Permette un'interazione personale diretta, lo sviluppo di relazioni di fiducia e la raccolta di un feedback immediato."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · La campagna pubblicitaria e la sua pianificazione",
+   "items": [
+    {
+     "p": "Quali sono le 6M del modello per la campagna pubblicitaria?",
+     "a": "Mercato obiettivo, missione, mezzi, messaggio, media e misurazione dei risultati",
+     "w": [
+      "Moda, marca, materiali, margine, mercato e magazzino",
+      "Missione, macchinari, manodopera, marginalità, media e manifattura",
+      "Marca, messaggio, moneta, mercato, motivazione e merchandising"
+     ],
+     "ref": "Il modello delle 6M comprende il mercato obiettivo, la missione, i mezzi, il messaggio, i media e la misurazione dei risultati."
+    },
+    {
+     "p": "Quale pubblicità informa sul nuovo prodotto nelle prime fasi del ciclo di vita?",
+     "a": "La pubblicità informativa",
+     "w": [
+      "La pubblicità persuasiva",
+      "La pubblicità ricordo",
+      "La pubblicità istituzionale"
+     ],
+     "ref": "Pubblicità informativa: informare il mercato su un nuovo prodotto, spiegarne il funzionamento e crearne l'immagine nelle prime fasi del ciclo di vita."
+    },
+    {
+     "p": "Quali sono gli elementi della copy strategy?",
+     "a": "Promessa base, prova e tono",
+     "w": [
+      "Missione, visione e valori",
+      "Target, budget e media",
+      "Prezzo, sconto e margine"
+     ],
+     "ref": "Gli elementi della copy strategy comprendono promessa base, prova e tono."
+    },
+    {
+     "p": "Che cos'è la prova nella copy strategy?",
+     "a": "Un argomento concreto e riscontrabile che dimostra l'attendibilità della promessa",
+     "w": [
+      "Il beneficio principale che l'impresa evidenzia",
+      "L'atmosfera e lo stile della comunicazione",
+      "La data e l'orario di trasmissione degli annunci"
+     ],
+     "ref": "Prova: argomento concreto e riscontrabile che dimostra l'attendibilità della promessa."
+    },
+    {
+     "p": "Che cosa definisce il media plan?",
+     "a": "I canali da utilizzare e le date e gli orari di trasmissione degli annunci",
+     "w": [
+      "Il grado di ricordo e la notorietà di marca",
+      "Il target di consumatori della campagna",
+      "Il tono della comunicazione"
+     ],
+     "ref": "La scelta dei mezzi porta alla stesura del media plan, che definisce i canali da utilizzare insieme alle date e agli orari di trasmissione degli annunci."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · La comunicazione nel settore moda",
+   "items": [
+    {
+     "p": "Su che cosa si focalizza la comunicazione nella moda?",
+     "a": "Sulla comunicazione della marca anziché del singolo prodotto",
+     "w": [
+      "Sul solo prezzo dei prodotti",
+      "Esclusivamente sul testo scritto",
+      "Sulla vendita personale nei negozi"
+     ],
+     "ref": "La comunicazione nella moda si focalizza sulla volontà di comunicare la marca anziché il singolo prodotto."
+    },
+    {
+     "p": "Quali sono gli strumenti di comunicazione stagionale?",
+     "a": "Sfilate, fiere di settore, cataloghi e media di stampa, televisivi o digitali",
+     "w": [
+      "Magazine aziendali, marca, sede, punti vendita e sponsorizzazioni",
+      "Marketing diretto, marketing interattivo e social media",
+      "Chat, blog e contatti personali"
+     ],
+     "ref": "Strumenti di comunicazione stagionale: sfilate, fiere di settore, cataloghi e media di stampa, televisivi o digitali."
+    },
+    {
+     "p": "In quali città si organizzano le grandi sfilate?",
+     "a": "Milano, Parigi, New York e Londra",
+     "w": [
+      "Milano, Roma, Madrid e Berlino",
+      "Parigi, Vienna, Tokyo e Zurigo",
+      "New York, Los Angeles, Dubai e Roma"
+     ],
+     "ref": "Le sfilate sono organizzate nelle capitali della moda come Milano, Parigi, New York e Londra."
+    },
+    {
+     "p": "Che ruolo ha il punto vendita?",
+     "a": "È il luogo ideale in cui offrire esperienze e stimolare sensazioni ed emozioni nei clienti",
+     "w": [
+      "Serve solo a conservare le scorte di magazzino",
+      "È uno strumento di comunicazione stagionale",
+      "Serve esclusivamente a raccogliere ordini telefonici"
+     ],
+     "ref": "Il punto vendita assume un ruolo centrale come luogo ideale in cui offrire esperienze e stimolare sensazioni ed emozioni nei clienti."
+    },
+    {
+     "p": "Che cosa integrano Dolce & Gabbana nelle boutique e nelle sfilate?",
+     "a": "Elementi del cinema neorealista, riferimenti letterari e arte barocca",
+     "w": [
+      "Soltanto campagne di sconti stagionali",
+      "Esclusivamente prodotti di nicchia online",
+      "Solo cataloghi stampati"
+     ],
+     "ref": "Dolce & Gabbana integrano elementi del cinema neorealista, riferimenti letterari e arte barocca nelle boutique e nelle sfilate."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · L'evoluzione digitale e i vantaggi del web marketing",
+   "items": [
+    {
+     "p": "Che cos'è il marketing relazionale?",
+     "a": "Il marketing che crea fiducia e coinvolgimento con i singoli consumatori per sviluppare relazioni durature",
+     "w": [
+      "Il marketing che si basa solo sugli sconti",
+      "Il marketing che riguarda solo le affissioni",
+      "Il marketing che calcola il prezzo dei prodotti"
+     ],
+     "ref": "Il marketing relazionale si propone di creare fiducia e coinvolgimento con i singoli consumatori per sviluppare relazioni durature nel tempo."
+    },
+    {
+     "p": "Che cosa consente l'interattività della rete?",
+     "a": "Una comunicazione bidirezionale: nasce il marketing interattivo",
+     "w": [
+      "Solo l'invio di messaggi dall'impresa al cliente",
+      "L'eliminazione dei punti di contatto",
+      "La vendita esclusiva nei negozi fisici"
+     ],
+     "ref": "L'interattività della rete consente una comunicazione bidirezionale che dà vita al marketing interattivo."
+    },
+    {
+     "p": "Quale di questi termini è usato come sinonimo di web marketing?",
+     "a": "Digital marketing",
+     "w": [
+      "Marketing stagionale",
+      "Marketing istituzionale",
+      "Marketing di prodotto"
+     ],
+     "ref": "Tra i termini usati come sinonimi figurano Internet marketing, e-marketing, digital marketing e cyber marketing."
+    },
+    {
+     "p": "Quale caratteristica del web marketing riduce i costi di ricerca?",
+     "a": "L'interattività: il cliente cerca le informazioni con motori di ricerca e directory",
+     "w": [
+      "Il collegamento con la stampa",
+      "La vendita personale",
+      "Il passaparola tradizionale"
+     ],
+     "ref": "Interattività e riduzione dei costi di ricerca: ricerca attiva delle informazioni da parte del cliente mediante motori di ricerca e directory."
+    },
+    {
+     "p": "Che cos'è il marketing mobile?",
+     "a": "Messaggi promozionali, contenuti visuali, video e sms inviati a smartphone e tablet",
+     "w": [
+      "La pubblicità sui mezzi di trasporto",
+      "La vendita di telefoni cellulari",
+      "L'invio di cataloghi per posta"
+     ],
+     "ref": "Marketing mobile: trasmissione di messaggi promozionali, contenuti visuali, video e sms a dispositivi portatili come smartphone e tablet."
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · Il web marketing e il web marketing mix",
+   "items": [
+    {
+     "p": "Quali sono i criteri di segmentazione nel web marketing?",
+     "a": "Geografico, demografico, psicografico e comportamentale",
+     "w": [
+      "Stagionale, istituzionale, relazionale e operativo",
+      "Informativo, persuasivo, di ricordo e di prodotto",
+      "Locale, nazionale, europeo e mondiale"
+     ],
+     "ref": "I criteri utilizzati sono il criterio geografico, demografico, psicografico e comportamentale."
+    },
+    {
+     "p": "Che cos'è la mass customization?",
+     "a": "La possibilità di personalizzare beni di marca con combinazioni di colori o incisioni",
+     "w": [
+      "La produzione di grandi quantità di prodotti tutti uguali",
+      "La vendita di prodotti a prezzo fisso",
+      "La riduzione dell'assortimento"
+     ],
+     "ref": "La mass customization consente ai consumatori di personalizzare beni di marca con combinazioni di colori o incisioni."
+    },
+    {
+     "p": "Che cosa permette la trasparenza dei prezzi?",
+     "a": "Ai clienti di confrontare le offerte tramite intermediari specializzati",
+     "w": [
+      "Di non cambiare mai il prezzo nel tempo",
+      "Di decidere il prezzo solo nel negozio fisico",
+      "Di nascondere il prezzo fino all'acquisto"
+     ],
+     "ref": "La trasparenza dei prezzi permette ai clienti di effettuare la comparazione tra le offerte mediante intermediari specializzati."
+    },
+    {
+     "p": "Che cosa riguarda il dinamismo dei prezzi?",
+     "a": "La variazione delle tariffe in base al tempo, ai consumatori e ai prodotti",
+     "w": [
+      "L'eliminazione degli sconti",
+      "Il blocco dei prezzi per un anno",
+      "La stampa dei listini nel catalogo"
+     ],
+     "ref": "Il dinamismo dei prezzi riguarda la variazione delle tariffe in base al tempo, ai consumatori e ai prodotti."
+    },
+    {
+     "p": "Che cosa mira a fare la promozione online?",
+     "a": "Generare traffico verso il sito, sviluppare la consapevolezza della marca e trasformare i visitatori in clienti fidelizzati",
+     "w": [
+      "Ridurre le visite al sito aziendale",
+      "Eliminare la pubblicità digitale",
+      "Sostituire tutti i punti vendita fisici"
+     ],
+     "ref": "La promozione online mira a generare traffico verso il sito aziendale, sviluppare la consapevolezza della marca e trasformare i visitatori in clienti fidelizzati."
+    }
+   ]
+  }
+ }
+}
