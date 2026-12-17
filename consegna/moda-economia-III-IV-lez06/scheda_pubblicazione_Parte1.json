@@ -1,0 +1,289 @@
+{
+ "materia": "Economia e marketing delle aziende della moda",
+ "titolo": "Prezzo e distribuzione · Parte 1",
+ "durata_s": 2543.53,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Prezzo e valore del prodotto",
+   "inizio_s": 63.067,
+   "quiz_s": 361.1
+  },
+  {
+   "n": 2,
+   "titolo": "Politica dei prezzi nei mercati",
+   "inizio_s": 380.6,
+   "quiz_s": 742.767
+  },
+  {
+   "n": 3,
+   "titolo": "Metodi di determinazione del prezzo",
+   "inizio_s": 762.267,
+   "quiz_s": 1435.5
+  },
+  {
+   "n": 4,
+   "titolo": "Strategie di prezzo",
+   "inizio_s": 1455.0,
+   "quiz_s": 2136.233
+  },
+  {
+   "n": 5,
+   "titolo": "Prezzo e posizionamento nella moda",
+   "inizio_s": 2155.733,
+   "quiz_s": 2518.433
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz · Prezzo e valore del prodotto",
+   "items": [
+    {
+     "p": "Qual è l'unico elemento del marketing mix che genera ricavi?",
+     "a": "Il prezzo",
+     "w": [
+      "La comunicazione",
+      "La distribuzione"
+     ],
+     "ref": "Il prezzo. Tutti gli altri elementi producono costi."
+    },
+    {
+     "p": "Perché il prezzo è l'elemento più facile da modificare?",
+     "a": "Perché una sua variazione ha un effetto immediato sui ricavi",
+     "w": [
+      "Perché non dipende dalla domanda",
+      "Perché cambia le caratteristiche del prodotto"
+     ],
+     "ref": "Una variazione di prezzo ha un effetto immediato sui ricavi."
+    },
+    {
+     "p": "Che cos'è il valore percepito?",
+     "a": "Una valutazione soggettiva basata sul rapporto tra benefici e prezzo pagato",
+     "w": [
+      "Il prezzo di listino",
+      "Il costo di produzione del capo"
+     ],
+     "ref": "È una valutazione soggettiva del consumatore, tra benefici e prezzo pagato."
+    },
+    {
+     "p": "Un impermeabile di un brand famoso aggiunge al beneficio funzionale anche un beneficio di che tipo?",
+     "a": "Di status",
+     "w": [
+      "Di trasporto",
+      "Di stoccaggio"
+     ],
+     "ref": "Di status."
+    },
+    {
+     "p": "Che cosa succede al prezzo di un capo che passa di moda?",
+     "a": "Deve essere abbassato",
+     "w": [
+      "Deve essere alzato",
+      "Resta uguale"
+     ],
+     "ref": "Perde valore, quindi il prezzo va abbassato."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz · Politica dei prezzi nei mercati",
+   "items": [
+    {
+     "p": "Che cos'è la politica dei prezzi, detta anche pricing?",
+     "a": "L'insieme delle decisioni sul prezzo di vendita",
+     "w": [
+      "La scelta dei punti vendita",
+      "Il percorso del prodotto fino al cliente"
+     ],
+     "ref": "L'insieme delle decisioni riguardanti la determinazione dei prezzi di vendita."
+    },
+    {
+     "p": "Quale tra questi è un fattore interno, controllabile dall'azienda?",
+     "a": "La strategia di marketing",
+     "w": [
+      "La struttura di mercato",
+      "La situazione governativa"
+     ],
+     "ref": "La strategia di marketing. Gli altri due sono fattori esterni."
+    },
+    {
+     "p": "Nel mercato indifferenziato che cosa fa un produttore?",
+     "a": "Accetta il prezzo medio di mercato",
+     "w": [
+      "Fissa liberamente il proprio prezzo",
+      "Sceglie un prezzo di prestigio"
+     ],
+     "ref": "Accetta il prezzo medio che nasce dall'incontro tra domanda e offerta."
+    },
+    {
+     "p": "Quale esempio rappresenta un mercato differenziato?",
+     "a": "Un cappotto firmato per una clientela matura e classica",
+     "w": [
+      "Un prodotto civetta",
+      "Una T-shirt in cotone senza marca"
+     ],
+     "ref": "Il cappotto firmato: l'offerta è diversa da quella dei concorrenti."
+    },
+    {
+     "p": "Che cosa ha fatto il gruppo Max Mara con la linea Emme di Marella?",
+     "a": "Ha abbassato i prezzi di circa il venti per cento",
+     "w": [
+      "Ha alzato i prezzi del venti per cento",
+      "Ha chiuso quattro negozi"
+     ],
+     "ref": "Ha abbassato i prezzi di circa il venti per cento, con quattro uscite all'anno."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz · Metodi di determinazione del prezzo",
+   "items": [
+    {
+     "p": "Quali sono i tre metodi principali per determinare il prezzo?",
+     "a": "Costi, domanda e concorrenza",
+     "w": [
+      "Sconti, prestigio e civetta",
+      "Trasporto, stoccaggio e promozione"
+     ],
+     "ref": "Metodo basato sui costi, sulla domanda e sulla concorrenza."
+    },
+    {
+     "p": "A che cosa corrisponde il prezzo soglia?",
+     "a": "Al costo variabile unitario",
+     "w": [
+      "Al costo fisso totale",
+      "Al prezzo di listino"
+     ],
+     "ref": "Al costo variabile unitario: è il livello minimo sotto cui l'impresa non può scendere."
+    },
+    {
+     "p": "Nell'esempio dei guanti in nappa, quanto vale il costo totale unitario?",
+     "a": "Sessantacinque euro",
+     "w": [
+      "Trenta euro",
+      "Ottantaquattro euro e cinquanta"
+     ],
+     "ref": "Sessantacinque euro: trenta di costo fisso unitario più trentacinque di costo variabile."
+    },
+    {
+     "p": "Che cos'è il punto di pareggio, o break-even point?",
+     "a": "La quantità in cui costi totali e ricavi totali si eguagliano",
+     "w": [
+      "Il prezzo più basso di una stagione",
+      "Il margine di un grossista"
+     ],
+     "ref": "La quantità in cui costi totali e ricavi totali si eguagliano: il profitto è zero."
+    },
+    {
+     "p": "Nel metodo basato sulla domanda, che relazione c'è tra prezzo e quantità?",
+     "a": "Inversa: se il prezzo sale, la quantità cala",
+     "w": [
+      "Non c'è alcuna relazione",
+      "Diretta: se il prezzo sale, la quantità sale"
+     ],
+     "ref": "Inversa. Fanno eccezione i beni di lusso."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz · Strategie di prezzo",
+   "items": [
+    {
+     "p": "Quale strategia offre il nuovo prodotto a un prezzo più basso della concorrenza?",
+     "a": "Penetrazione",
+     "w": [
+      "Scrematura",
+      "Prestigio"
+     ],
+     "ref": "La penetrazione: per raggiungere alti volumi in breve tempo."
+    },
+    {
+     "p": "Per che cosa si usa la strategia di scrematura?",
+     "a": "Selezionare la clientela e massimizzare il profitto per ogni unità",
+     "w": [
+      "Ridurre i listini tra i Paesi",
+      "Eliminare tutte le promozioni"
+     ],
+     "ref": "Prezzo elevato per selezionare la clientela e massimizzare il profitto di ogni unità."
+    },
+    {
+     "p": "A chi è riservato lo sconto quantità?",
+     "a": "A chi acquista un elevato numero di prodotti",
+     "w": [
+      "Ai clienti di un solo Paese",
+      "A chi paga in contanti"
+     ],
+     "ref": "A chi acquista un elevato numero di prodotti. Lo sconto cassa è per i pagamenti in contanti."
+    },
+    {
+     "p": "Perché si preferisce un prezzo di nove euro e novantanove a dieci euro?",
+     "a": "Perché il compratore reagisce negativamente alle cifre tonde",
+     "w": [
+      "Perché costa meno produrlo",
+      "Perché è più prestigioso"
+     ],
+     "ref": "È un prezzo limite: evita le cifre tonde."
+    },
+    {
+     "p": "Che cos'è un prodotto civetta?",
+     "a": "Un bene venduto a prezzo molto basso per attirare clienti nel punto vendita",
+     "w": [
+      "Un capo di fine stagione",
+      "Un bene di lusso esclusivo"
+     ],
+     "ref": "Un bene venduto a prezzo molto basso per attirare clienti e stimolare l'acquisto di altri articoli con margine più elevato."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz · Prezzo e posizionamento nella moda",
+   "items": [
+    {
+     "p": "Fino a quante volte la media di mercato può arrivare il prezzo dell'haute couture?",
+     "a": "Fino a dieci volte",
+     "w": [
+      "Fino a venti volte",
+      "Fino a due volte"
+     ],
+     "ref": "Fino a dieci volte la media di mercato."
+    },
+    {
+     "p": "Quale strategia usano haute couture e prêt-à-porter?",
+     "a": "La scrematura",
+     "w": [
+      "La penetrazione",
+      "Il prezzo decrescente"
+     ],
+     "ref": "La scrematura, con un prezzo alto che fa leva sul prestigio del marchio."
+    },
+    {
+     "p": "A quale pubblico si rivolge il bridge?",
+     "a": "A un pubblico giovane, con prezzi medio-bassi",
+     "w": [
+      "A una clientela molto ristretta",
+      "Ai grossisti"
+     ],
+     "ref": "A un pubblico giovane, con prezzi medio-bassi."
+    },
+    {
+     "p": "Che cosa caratterizza il mass market?",
+     "a": "Prodotti poco differenziati, per la massa, a prezzi bassi",
+     "w": [
+      "Prezzi dieci volte la media",
+      "Un solo punto vendita"
+     ],
+     "ref": "Prodotti poco differenziati, dedicati alla massa e a prezzi bassi."
+    },
+    {
+     "p": "Che cosa garantisce un prezzo basato sulla redditività, tipico del diffusion?",
+     "a": "Un margine costante a prescindere dalla concorrenza",
+     "w": [
+      "Un prezzo uguale in tutti i Paesi",
+      "Un prezzo sempre decrescente"
+     ],
+     "ref": "Un margine costante, a prescindere dalla concorrenza."
+    }
+   ]
+  }
+ }
+}
