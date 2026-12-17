@@ -1,0 +1,15 @@
+{
+  "progetto": "Cartoline animate di fine anno – folletti di cartoncino",
+  "note": "Voci brevi da cartone animato, tono caldo e giocoso. BABBO = voce maschile matura, profonda e affettuosa (è anche l'insegnante dei folletti). FOLLETTI = voci acute e buffe, tanti piccoli: se il modello non fa voci acute, registrate con una voce allegra e alzeremo noi il tono. Ogni battuta in un file separato, senza silenzi lunghi in coda (lasciare 0,3 s), 48 kHz.",
+  "battute": [
+    {"file": "CART_NAT_BABBO_1.wav", "chi": "BABBO", "testo": "Tutti in posa!", "come": "chiamata allegra, a voce alta, come un nonno che raduna i nipoti"},
+    {"file": "CART_NAT_FOLLETTI_1.wav", "chi": "FOLLETTI", "testo": "Arriviamo!", "come": "eccitati, di corsa"},
+    {"file": "CART_NAT_FOLLETTI_2.wav", "chi": "FOLLETTI", "testo": "Buon Natale!", "come": "in coro, felici, subito dopo il flash"},
+    {"file": "CART_31_BABBO_1.wav", "chi": "BABBO", "testo": "Forza, ragazzi!", "come": "incoraggiante, da maestro buono"},
+    {"file": "CART_31_FOLLETTI_1.wav", "chi": "FOLLETTI", "testo": "Oh issa! Oh issa!", "come": "fatica buffa, mentre tirano una slitta"},
+    {"file": "CART_31_FOLLETTI_2.wav", "chi": "FOLLETTI", "testo": "Ops!", "come": "sorpresa comica, mentre una torre di folletti crolla"},
+    {"file": "CART_31_FOLLETTI_3.wav", "chi": "FOLLETTI", "testo": "Buon anno!", "come": "in coro, festosi"},
+    {"file": "CART_31_BABBO_2.wav", "chi": "BABBO", "testo": "Buon anno, ragazzi!", "come": "caldo e sorridente, chiude la cartolina"}
+  ],
+  "consegna": "scambio/cartoline/vox/"
+}
