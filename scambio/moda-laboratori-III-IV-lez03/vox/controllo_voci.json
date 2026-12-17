@@ -131,5 +131,229 @@
   "bordo_fine": 0.0,
   "trascrizione": "La vestibilità è 0 gradi in vita e più 1 grado sul bacino.",
   "gruppo": true
+ },
+ "P_3_4": {
+  "somiglianza": 0.8,
+  "durata_s": 5.67,
+  "bordo_fine": 0.0,
+  "trascrizione": "Fase 2. Chiusura totale della ripresa. Fase 3. Linee armoniche.",
+  "gruppo": true
+ },
+ "RIP_1": {
+  "somiglianza": 0.87,
+  "durata_s": 10.7,
+  "bordo_fine": 0.0,
+  "trascrizione": "La gonna base a tubo è lunga UA per 3, meno 5 centimetri, cioè 58 centimetri, con due riprese davanti e due dietro.",
+  "gruppo": true
+ },
+ "P_2_1": {
+  "somiglianza": 0.8,
+  "durata_s": 5.0,
+  "bordo_fine": 0.0,
+  "trascrizione": "La lunghezza classica, al centro ginocchio, è di 58 cm.",
+  "gruppo": true
+ },
+ "RIP_8": {
+  "somiglianza": 0.833,
+  "durata_s": 8.49,
+  "bordo_fine": 0.0,
+  "trascrizione": "Pannello a sovrapposizione. 63 cm. baschina e telo centrale. Riprese come sbuffi.",
+  "gruppo": true
+ },
+ "P_9_1": {
+  "somiglianza": 1.0,
+  "durata_s": 6.9,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il davanti ha due teli, il dietro quattro teli molto svasati, che creano lo strascico.",
+  "gruppo": true
+ },
+ "P_11_2": {
+  "somiglianza": 0.857,
+  "durata_s": 5.92,
+  "bordo_fine": 0.0,
+  "trascrizione": "La vestibilità è più 4 gradi in vita e più 5 gradi sul bacino.",
+  "gruppo": true
+ },
+ "P_11_4": {
+  "somiglianza": 1.0,
+  "durata_s": 6.1,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il cerchio si divide in tre parti uguali e si cuce lungo il tratto DF.",
+  "gruppo": true
+ },
+ "P_8_4": {
+  "somiglianza": 1.0,
+  "durata_s": 4.21,
+  "bordo_fine": 0.0,
+  "trascrizione": "La cerniera è sul fianco e il dietro ha uno spacco sormontato.",
+  "gruppo": true
+ },
+ "P_14_2": {
+  "somiglianza": 1.0,
+  "durata_s": 5.19,
+  "bordo_fine": 0.0,
+  "trascrizione": "Si parte da una retta orizzontale e dal punto A, il punto medio.",
+  "gruppo": true
+ },
+ "P_14_4": {
+  "somiglianza": 1.0,
+  "durata_s": 5.24,
+  "bordo_fine": 0.0,
+  "trascrizione": "L'orlo a sottopunto è molto basso, per seguire la curvatura del tessuto.",
+  "gruppo": true
+ },
+ "P_15_1": {
+  "somiglianza": 1.0,
+  "durata_s": 5.5,
+  "bordo_fine": 0.0,
+  "trascrizione": "La gonna a pantalone ha una linea leggermente svasata ed è sopra il ginocchio.",
+  "gruppo": true
+ },
+ "P_15_3": {
+  "somiglianza": 0.839,
+  "durata_s": 6.46,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il livello dell'inforcatura si trova scendendo dal punto A di UA per 1,2.",
+  "gruppo": true
+ },
+ "P_15_4": {
+  "somiglianza": 1.0,
+  "durata_s": 6.73,
+  "bordo_fine": 0.0,
+  "trascrizione": "Sul dietro, la larghezza del cavallo è un quinto della semicirconferenza bacino più un centimetro.",
+  "gruppo": true
+ },
+ "GLO1_1": {
+  "somiglianza": 0.8,
+  "durata_s": 10.41,
+  "bordo_fine": 0.0,
+  "trascrizione": "UA. Unità antropometrica. Unità di misura della lunghezza. Su una statura di 168 cm, una UA corrisponde a 21 cm.",
+  "gruppo": true
+ },
+ "GLO1_2": {
+  "somiglianza": 0.933,
+  "durata_s": 8.94,
+  "bordo_fine": 0.0,
+  "trascrizione": "Vestibilità VV, valore che si può aggiungere, se positivo, o togliere, se negativo, per adattare il capo alla moda o al corpo.",
+  "gruppo": true
+ },
+ "GLO1_3": {
+  "somiglianza": 1.0,
+  "durata_s": 6.16,
+  "bordo_fine": 0.0,
+  "trascrizione": "Mappa di trasformazione, schema che si ottiene dai tracciati e da cui si estraggono le sagome del capo.",
+  "gruppo": true
+ },
+ "P_12_1": {
+  "somiglianza": 0.875,
+  "durata_s": 3.6,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quattro telli identici, due davanti e due dietro.",
+  "gruppo": true
+ },
+ "P_12_4": {
+  "somiglianza": 0.95,
+  "durata_s": 6.42,
+  "bordo_fine": 0.0,
+  "trascrizione": "Si costruisce un solo telo base, che poi si replica. Così si può fare anche una gonna a 10 teli.",
+  "gruppo": true
+ },
+ "RIP_12": {
+  "somiglianza": 0.895,
+  "durata_s": 7.99,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quattro teli, un telo base replicato, un quarto sul bacino, un ottavo sulla vita, fondo svasato di 3 cm.",
+  "gruppo": true
+ },
+ "GLO1_4": {
+  "somiglianza": 1.0,
+  "durata_s": 8.47,
+  "bordo_fine": 0.0,
+  "trascrizione": "Dima, parte non integrante del capo, che serve a indicare con precisione la posizione di tasche, asole e bottoni.",
+  "gruppo": true
+ },
+ "VERIFICA": {
+  "somiglianza": 0.882,
+  "durata_s": 8.0,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ora la verifica finale. Per superarla serve almeno l'80% di risposte giuste. Svolgila qui sotto.",
+  "gruppo": true
+ },
+ "GLO1_5": {
+  "somiglianza": 0.8,
+  "durata_s": 9.39,
+  "bordo_fine": 0.0,
+  "trascrizione": "Fascioncino. La cintura della gonna. Alta 3 cm, una volta finita. Si ottiene da un rettangolo alto 6 cm, ripiegato.",
+  "gruppo": true
+ },
+ "RIT_PROF": {
+  "somiglianza": 1.0,
+  "durata_s": 2.49,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ora torniamo dalla professoressa.",
+  "gruppo": true
+ },
+ "GLO1_6": {
+  "somiglianza": 1.0,
+  "durata_s": 6.48,
+  "bordo_fine": 0.0,
+  "trascrizione": "Baschina. Taglio orizzontale che divide il capo in due parti, come nella minigonna a portafoglio.",
+  "gruppo": true
+ },
+ "GLO2_1": {
+  "somiglianza": 1.0,
+  "durata_s": 4.62,
+  "bordo_fine": 0.0,
+  "trascrizione": "Contropiega. Piega ad incontro, un poco più ampia verso il fondo.",
+  "gruppo": true
+ },
+ "GLO2_2": {
+  "somiglianza": 0.8,
+  "durata_s": 3.89,
+  "bordo_fine": 0.0,
+  "trascrizione": "Vis-A V, spacco a forbice, al centro del davanti.",
+  "gruppo": true
+ },
+ "GLO2_3": {
+  "somiglianza": 0.846,
+  "durata_s": 5.67,
+  "bordo_fine": 0.0,
+  "trascrizione": "Strascico. Parte aggiunta sul dietro della gonna a sirena, 30 cm in più.",
+  "gruppo": true
+ },
+ "GLO2_4": {
+  "somiglianza": 0.947,
+  "durata_s": 7.6,
+  "bordo_fine": 0.0,
+  "trascrizione": "Volante. Disco di tessuto doppio applicato alla gonna con punti a mano o con una breve cucitura a macchina.",
+  "gruppo": true
+ },
+ "GLO2_5": {
+  "somiglianza": 0.857,
+  "durata_s": 7.71,
+  "bordo_fine": 0.0,
+  "trascrizione": "Raggio della vita per le gonne a ruota si calcola dividendo la circonferenza vita per 6,28.",
+  "gruppo": true
+ },
+ "GLO2_6": {
+  "somiglianza": 1.0,
+  "durata_s": 7.6,
+  "bordo_fine": 0.0,
+  "trascrizione": "Drittofilo, DF, la linea che si riporta sulla sagoma per indicare come posizionarla sul tessuto.",
+  "gruppo": true
+ },
+ "INTRO_RIPASSO": {
+  "somiglianza": 1.0,
+  "durata_s": 3.0,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripasso finale. Argomento per argomento.",
+  "gruppo": true
+ },
+ "INTRO_SPIEGONE": {
+  "somiglianza": 1.0,
+  "durata_s": 4.61,
+  "bordo_fine": 0.0,
+  "trascrizione": "Prima di continuare, ricordiamo quello che abbiamo visto nella parte precedente.",
+  "gruppo": true
  }
 }
