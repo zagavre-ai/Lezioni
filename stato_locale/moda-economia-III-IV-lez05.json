@@ -1,7 +1,11 @@
 {
  "tag": "moda-economia-III-IV-lez05",
- "parti": {},
- "manca": "",
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
+ "manca": "A8_APPROF e P8_PILLOLA da rigenerare (nomi stranieri); A3 ripulita tagliando 17,9 s; mappa 4 ordine rami diverso dalla prof. Vedi RAPPORTO_REVISIONE.md",
  "serve_master": [
   {
    "quando": "15/12 22:42",
@@ -18,6 +22,10 @@
   {
    "quando": "17/12 13:52",
    "testo": "Ricevute VERIFICA_INTRO e IMG_A1. A3_APPROF, A8_APPROF, P8_PILLOLA sono ancora le versioni difettose: A3 l'ho ripulita io tagliando i primi 17,9 s (istruzioni di stile lette a voce, testo vero intatto). A8 e P8 hanno nomi sbagliati (Quertu e Kappa Wei, Pinque si troen, Disquier de Kway): li monto così e li segno nel rapporto; se rigenerate prima dell'approvazione, rifaccio solo quei pezzi. Ricodifico ora."
+  },
+  {
+   "quando": "17/12 14:36",
+   "testo": "Consegnata su revisione-moda-economia-III-IV-lez05 (scambio/moda-economia-III-IV-lez05). Controllo rapido OK. Decidi: rigenerare A8/P8 e ordine rami mappa 4."
   }
  ],
  "domande_sara": [],
@@ -39,5 +47,5 @@
    "testo": "bozza completa con voci segnaposto assemblata: 48 min circa (finale ~50-52 con le voci Kore), 8 argomenti, dispensa e PDF mappe provati. Per chiudere servono SOLO le voci Kore (31) e i 9 acquerelli sul ramo voci-moda-economia-III-IV-lez05; poi ri-montaggio (circa 45 min), controllo rapido, agente separato e consegna. Mi fermo in attesa: Sara mi risveglia quando le voci sono pronte."
   }
  ],
- "aggiornato": "2026-12-17 13:52:35"
+ "aggiornato": "2026-12-17 14:36:25"
 }
