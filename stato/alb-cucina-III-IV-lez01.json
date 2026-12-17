@@ -10,6 +10,10 @@
   {
    "quando": "15/12 08:38",
    "testo": "Chat ferma in attesa di voci e immagini: quando sono sul ramo voci, Sara mi risveglia. Consegna oltre le 2 ore e mezza; dispensa e PDF mappe possono passare a un'altra chat."
+  },
+  {
+   "quando": "17/12 09:11",
+   "testo": "ERRORE nel testo V_VERIFICA: il test Excel della prof ha 14 domande, non 15 (ho contato le righe del file). La voce dice «quindici». Serve rigenerare V_VERIFICA con «quattordici domande». Intanto monto con la voce attuale e sullo schermo non scrivo il numero; se la nuova voce arriva dopo la consegna, la sostituisco con una correzione locale."
   }
  ],
  "domande_sara": [],
@@ -25,7 +29,11 @@
   {
    "quando": "15/12 08:38",
    "testo": "Stato 09:00. Pronti i 19 pezzi della prof (slide a card + tondo + audio pulito, frame-esatti). Pronte le 4 mappe del docente ridisegnate. Mancano copertina e introduzione, inserti, titoli, pillole, quiz, mappe animate, glossario, spiegone, verifica, montaggio delle due Parti, dispensa, controlli. Aspetto le voci Kore e gli acquerelli (ramo voci-alb-cucina-III-IV-lez01). Nota: sul pezzo finale la prof parla 26 s dopo l'ultima frase del PDF: tengo l'ultima slide."
+  },
+  {
+   "quando": "17/12 09:11",
+   "testo": "17/12: voci e immagini ricevute, controllate (bordi 0,0; testo ok). Monto."
   }
  ],
- "aggiornato": "2026-12-15 08:38:27"
+ "aggiornato": "2026-12-17 09:11:29"
 }
