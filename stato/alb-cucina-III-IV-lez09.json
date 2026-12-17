@@ -1,6 +1,10 @@
 {
  "tag": "alb-cucina-III-IV-lez09",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -33,7 +37,11 @@
   {
    "quando": "17/12 10:50",
    "testo": "17/12 11:05 Parte 1 (40 min) e Parte 2 (41 min) montate e codificate, controllo rapido OK. Sto correggendo i refusi nelle slide (Michelin, Gran Bretagna, UNI/PdR, Federazione Italiana Cuochi, Lady Chef, autoprodotti, Europa) e ricodifico: circa 50 minuti. Poi controllo agente separato, dispensa, consegna."
+  },
+  {
+   "quando": "17/12 11:43",
+   "testo": "Parte 1 consegnata sul ramo revisione-alb-cucina-III-IV-lez09, controllo rapido OK"
   }
  ],
- "aggiornato": "2026-12-17 10:50:07"
+ "aggiornato": "2026-12-17 11:43:49"
 }
