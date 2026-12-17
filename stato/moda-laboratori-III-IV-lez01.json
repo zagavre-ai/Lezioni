@@ -1,6 +1,10 @@
 {
  "tag": "moda-laboratori-III-IV-lez01",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -17,7 +21,11 @@
   {
    "quando": "15/12 07:24",
    "testo": "avvio 15/12, modello Gonna"
+  },
+  {
+   "quando": "17/12 16:49",
+   "testo": "43,0 min, 125 MB, controllo rapido OK. Limiti nel RAPPORTO sez.7 e 9"
   }
  ],
- "aggiornato": "2026-12-17 08:13:58"
+ "aggiornato": "2026-12-17 16:49:13"
 }
