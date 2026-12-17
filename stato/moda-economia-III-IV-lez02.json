@@ -1,6 +1,10 @@
 {
  "tag": "moda-economia-III-IV-lez02",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -13,7 +17,11 @@
   {
    "quando": "17/12 10:45",
    "testo": "Montaggio completo con le voci arrivate. Audio OK (-16,4 LUFS, picco -1,8 dBTP). Controllo rapido: restano solo 2 pause mute 10 s dove mancano MAP1_4 e MAP6_4. Servono: MAP1_4, MAP6_4, RIP5_5, RIP6_3, COMPITI, SPIEGONE_0..5. Appena arrivano, rimonto solo quei pezzi e consegno."
+  },
+  {
+   "quando": "17/12 15:06",
+   "testo": "Consegnata sul ramo revisione-moda-economia-III-IV-lez02: controllo rapido OK, controllo separato senza difetti. Parte 2: manca solo la voce RIP6_3 (riga 3 del ripasso arg. 6); la inserisco appena arriva e riconsegno. Vedi RAPPORTO_REVISIONE.md."
   }
  ],
- "aggiornato": "2026-12-17 10:45:59"
+ "aggiornato": "2026-12-17 15:06:10"
 }
