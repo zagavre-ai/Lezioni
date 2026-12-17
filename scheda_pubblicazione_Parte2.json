@@ -1,0 +1,131 @@
+{
+ "materia": "Economia e marketing delle aziende della moda",
+ "titolo": "Moda e filiera · Parte 2",
+ "durata_s": 1194.42,
+ "argomenti": [
+  {
+   "n": 6,
+   "titolo": "Il timing della filiera e i modelli di attività",
+   "inizio_s": 92.585,
+   "quiz_s": 525.885
+  },
+  {
+   "n": 7,
+   "titolo": "Il fast fashion e i casi aziendali",
+   "inizio_s": 529.885,
+   "quiz_s": 967.785
+  }
+ ],
+ "quiz": {
+  "Q6": {
+   "title": "Quiz 6 · Il timing della filiera e i modelli di attività",
+   "items": [
+    {
+     "p": "Quanto tempo prima della vendita le filature studiano le tendenze dei filati?",
+     "a": "Quasi due anni prima",
+     "w": [
+      "Due settimane prima",
+      "Un mese prima",
+      "Dopo la vendita"
+     ],
+     "ref": "Le filature studiano le tendenze su tipologia, composizione e colori dei filati quasi due anni prima della distribuzione nei punti vendita."
+    },
+    {
+     "p": "Quale funzione hanno le fiere di settore?",
+     "a": "Regolano le fasi della filiera e verificano il gradimento dei compratori",
+     "w": [
+      "Sostituiscono i negozi",
+      "Producono i tessuti",
+      "Stabiliscono i prezzi per legge"
+     ],
+     "ref": "Le fiere regolano le fasi, danno idee, stimolano creatività e innovazione, promuovono imprese e prodotti e verificano il gradimento."
+    },
+    {
+     "p": "Quale logica seguono le imprese del programmato?",
+     "a": "Make to order o pull, con due collezioni stagionali",
+     "w": [
+      "Make to stock o push",
+      "Mini collezioni ogni settimana",
+      "Produzione solo su catalogo"
+     ],
+     "ref": "Le imprese del programmato operano nella fascia alta e medio-alta secondo una logica make to order o pull, con due collezioni stagionali."
+    },
+    {
+     "p": "Qual è uno svantaggio delle imprese del pronto moda?",
+     "a": "L'alto rischio di rimanenze",
+     "w": [
+      "La lontananza dal mercato",
+      "I flussi di cassa troppo prevedibili",
+      "I lead time di molti mesi"
+     ],
+     "ref": "Il pronto moda garantisce vicinanza al mercato e flessibilità, ma comporta alto rischio di rimanenze e incassi non prevedibili."
+    },
+    {
+     "p": "Che cosa aggiungono le imprese del semiprogrammato alle collezioni di base?",
+     "a": "Pre-collezioni e flash per riassortire spesso i negozi",
+     "w": [
+      "Solo capi usati",
+      "Una collezione ogni due anni",
+      "Esclusivamente accessori"
+     ],
+     "ref": "Il semiprogrammato integra le collezioni stagionali di base con pre-collezioni e flash per riassortire frequentemente i punti vendita."
+    }
+   ]
+  },
+  "Q7": {
+   "title": "Quiz 7 · Il fast fashion e i casi aziendali",
+   "items": [
+    {
+     "p": "Che cosa caratterizza le imprese del fast fashion?",
+     "a": "Mini collezioni continue, produzione delocalizzata e grande copertura geografica",
+     "w": [
+      "Due sole collezioni all'anno",
+      "Prezzi altissimi e pochi negozi",
+      "Produzione solo artigianale in Italia"
+     ],
+     "ref": "Il fast fashion ha elevata copertura geografica, produzione delocalizzata e proposta continua di mini collezioni ad alto contenuto moda."
+    },
+    {
+     "p": "Quanti modelli conta la collezione base di Sandro Ferrone?",
+     "a": "Ottocento modelli",
+     "w": [
+      "Cento modelli",
+      "Duemila modelli",
+      "Dodici modelli"
+     ],
+     "ref": "Sandro Ferrone adotta la strategia delle collezioni vive con una collezione base di 800 modelli e micro-collezioni flash settimanali."
+    },
+    {
+     "p": "Quante volte all'anno un cliente può visitare un negozio Sandro Ferrone trovando novità?",
+     "a": "Fino a dodici volte",
+     "w": [
+      "Quattro volte",
+      "Due volte",
+      "Una volta"
+     ],
+     "ref": "Le micro-collezioni settimanali consentono di visitare il negozio fino a 12 volte all'anno, contro le 4 della concorrenza."
+    },
+    {
+     "p": "Che cosa avviene nella prima settimana del ciclo operativo di Zara?",
+     "a": "Si definiscono idea, prezzi e quantità, e si disegna e approva il modello",
+     "w": [
+      "Si producono i capi",
+      "Si spediscono i capi ai negozi",
+      "Si applicano i cartellini"
+     ],
+     "ref": "Nella settimana 1 si definiscono l'idea di prodotto, i prezzi e le quantità, si chiedono tessuti e accessori e si approva il design."
+    },
+    {
+     "p": "Perché Primark colloca i suoi grandi negozi nei centri commerciali?",
+     "a": "Per abbattere gli elevati costi di locazione dei centri città",
+     "w": [
+      "Per stare vicino alle fabbriche",
+      "Per vendere solo online",
+      "Per aumentare la pubblicità"
+     ],
+     "ref": "I grandi negozi stanno nei centri commerciali per vendere ampi volumi e abbattere gli elevati costi di locazione dei centri città."
+    }
+   ]
+  }
+ }
+}
