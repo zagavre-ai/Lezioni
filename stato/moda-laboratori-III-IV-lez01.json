@@ -6,6 +6,10 @@
   {
    "quando": "15/12 07:32",
    "testo": "15/12 preparazione fatta: letti CLAUDE/REGOLE/PROMPT/BLINDATE/Gonna; scaricati video (3902,9 s, ma SOLO 852x480: tondo della prof piccolissimo), PDF, xlsx (15 domande); trascrizione completa 462 segmenti. Trovato su voci-<tag>: 189 voci Kore gia' pronte (AN, R, GL, RF, FIN, COMP, INTRO, SC, RP) e quiz.json: le riuso. ANOMALIE/DOMANDE: (1) nome materia: il PDF della prof dice 'Laboratori tecnologici - Tecnico Sistema Moda', il vostro avvio 'Laboratori tecnologici ed esercitazioni (Tecnico Istituto Moda)', il vecchio rapporto 'Laboratori tecnologici ed esercitazione': quale va in fascia gialla e piede? (2) nella release non ci sono mappe della prof ne' compiti: quindi niente mappe/PDF mappe e niente intro Compiti (come nel vecchio rapporto). (3) la voce COMP esiste ma senza compiti non la uso: confermate. Lavoro vecchio: durata totale circa 81 min in 2 Parti. Il montaggio completo nel modello Gonna NON e' ancora fatto: procedo, ma non chiudo nelle 2h30 da solo se non divido; propongo che un'altra chat faccia la Parte 2 (argomenti 7-9, glossario, riepilogo)."
+  },
+  {
+   "quando": "17/12 08:13",
+   "testo": "voci da generare: 3 testi nuovi in testi_voci.json sul ramo voci-moda-laboratori-III-IV-lez01 (INTRO_P1_R2, INTRO_P2_R2, VER_0). Immagini acquerello: mando immagini.json appena fissati i soggetti. Montaggio in corso: alleato frasi PDF alla trascrizione; segnalo che la prof parla a braccio rispetto al PDF (card = frasi del PDF, tempi approssimati) e che 4 dei vecchi tagli degli argomenti cadevano a meta' frase: li ricalcolo nelle pause."
   }
  ],
  "domande_sara": [],
@@ -15,5 +19,5 @@
    "testo": "avvio 15/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-15 07:32:11"
+ "aggiornato": "2026-12-17 08:13:58"
 }
