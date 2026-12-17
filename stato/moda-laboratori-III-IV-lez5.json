@@ -14,6 +14,10 @@
   {
    "quando": "17/12 10:02",
    "testo": "Ho montato Parte 1 e 2 con segnaposto; mi servono solo le 48 voci nuove (testi_voci.json sul ramo voci-). Quando ci sono, svegliatemi con un messaggio. Non rifaccio altro nel frattempo."
+  },
+  {
+   "quando": "17/12 14:37",
+   "testo": "Voci controllate (trascritte): 44 ok. Da rifare con nome _R2 (aggiunte in testi_voci.json): AN5_5 (nella trascrizione la frase finale è ripetuta 'o la posizione di un sormonto' due volte), AN5_6 (manca 'Tacche' iniziale: 'Che rientranti'), AN7_5 ('su un modella'), AN2_7 (DX letto 'di x': nel testo R2 ho scritto 'D X'/'S X'). Aspetto ancora INTRO_P1, INTRO_P2, AN4_4, AN4_6. Non ho potuto ascoltare le voci, solo trascriverle."
   }
  ],
  "domande_sara": [],
@@ -35,5 +39,5 @@
    "testo": "Parte 1 (52:36) e Parte 2 (31:00) montate con segnaposto muti dove mancano le 48 voci nuove (INTRO_P1/P2, FIN_P1, VER, AN*_4-7). Aspetto le voci: appena arrivano rifaccio COV, AN, FIN, VER, poi volume -16, codifica, sottotitoli, controlli, consegna. Sara: svegliami quando le voci sono sul ramo voci-."
   }
  ],
- "aggiornato": "2026-12-17 10:02:38"
+ "aggiornato": "2026-12-17 14:37:25"
 }
