@@ -12,7 +12,7 @@ def ricod(path, nome):
         d = float(m.sh(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path]).stdout)
         N = round(d * 30)
         r = m.sh(['ffmpeg', '-y', '-v', 'error', '-i', path, '-frames:v', str(N), '-vf', 'fps=30,format=yuv420p', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-r', '30', '-g', '60',
-                  '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-af', f'atrim=0:{N / 30:.4f},apad', '-t', f'{N / 30:.4f}', out])
+                  '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-af', f'volume=-5dB,alimiter=limit=0.78:level=disabled,atrim=0:{N / 30:.4f},apad', '-t', f'{N / 30:.4f}', out])
         if r.returncode: print(r.stderr[-500:]); raise SystemExit(1)
     return out, round(float(m.sh(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out]).stdout) * 30) / 30
 
@@ -25,7 +25,7 @@ if __name__ == '__main__':
         pass
     for i, p in enumerate(pezzi[:-1]):
         if pezzi[i + 1].prof and not p.prof: p.tf = True
-    with Pool(2) as pool: files = pool.map(rend, pezzi)
+    with Pool(1) as pool: files = pool.map(rend, pezzi)
     seq = []; t = 0.0; tlj = []
     s1, d1 = ricod(m.SIGLA, 'SIGLA'); seq.append(s1); t += d1
     marche = {}

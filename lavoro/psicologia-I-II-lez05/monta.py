@@ -81,7 +81,7 @@ def render(p, rifai=False):
         fil.append(f"[0:v]fps=30,format=rgba[bg]"); fil.append("[bg][cm]overlay=1428:148:shortest=0,format=yuv420p" + fade + "[v]")
         nin = 3
         gain = prof_gain()
-        fil.append(f"[1:a]highpass=f=75,afftdn=nr=7:nf=-32,volume={gain:.2f}dB,alimiter=limit=0.89:level=disabled,afade=t=in:d=0.03,afade=t=out:st={dur - 0.04:.3f}:d=0.035,atrim=0:{dur:.3f}[a]")
+        fil.append(f"[1:a]highpass=f=75,afftdn=nr=7:nf=-32,volume={gain:.2f}dB,alimiter=limit=0.78:level=disabled,afade=t=in:d=0.03,afade=t=out:st={dur - 0.04:.3f}:d=0.035,atrim=0:{dur:.3f}[a]")
     else:
         fil.append(f"[0:v]fps=30,format=yuv420p{fade}[v]")
         ai = []

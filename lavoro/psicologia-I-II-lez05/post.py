@@ -74,6 +74,16 @@ def vtt():
         v = voci.info(vn); st = v['starts'] + [v['dur']]; base = EV[pn] + off[pn]
         for k, fr in enumerate(dati.V[vn]):
             cues.append([base + st[k], base + st[k + 1] - 0.05, pulisci(fr)])
+    def spezza(c):
+        a, b, tx = c
+        if len(tx) <= 68: return [c]
+        mid = len(tx) // 2; best = None
+        for i, ch in enumerate(tx):
+            if ch in ',;:.' and abs(i - mid) < (abs(best - mid) if best is not None else 10 ** 9): best = i
+        if best is None or abs(best - mid) > 25: best = tx.rfind(' ', 0, mid) if tx.rfind(' ', 0, mid) > 0 else mid
+        p1, p2 = tx[:best + 1].strip(), tx[best + 1:].strip(); tm = a + (b - a) * len(p1) / len(tx)
+        return spezza([a, tm, p1]) + spezza([tm, b, p2])
+    cues = [x for c in cues for x in spezza(c)]
     cues.sort(key=lambda c: c[0])
     out = ['WEBVTT', '']
     for i, (a, b, tx) in enumerate(cues):
