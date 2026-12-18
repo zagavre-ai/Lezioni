@@ -1,6 +1,10 @@
 {
  "tag": "alb-alimentazione-III-IV-lez01",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -21,7 +25,11 @@
   {
    "quando": "18/12 09:57",
    "testo": "avvio 15/12, modello Gonna"
+  },
+  {
+   "quando": "18/12 12:23",
+   "testo": "montata con voci segnaposto (46,8 min). Aspetto voci Kore e acquerelli"
   }
  ],
- "aggiornato": "2026-12-18 10:12:54"
+ "aggiornato": "2026-12-18 12:23:44"
 }
