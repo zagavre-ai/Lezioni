@@ -15,7 +15,17 @@ def compose(n, piano_file):
             a0=0.0 if i==0 else a
             f.write(f"file '{fn}'\nduration {max(0.04,b-a0):.3f}\n")
         f.write(f"file '{st[-1][1]}'\n")
-    ins=['-f','concat','-safe','0','-i',lst,'-loop','1','-i','/home/work/img/maschera.png']
+    bgf=f'/home/work/seg/bg{n}.mp4'
+    os.makedirs(f'/home/work/seg/p{n}',exist_ok=True); lp=open(f'/home/work/seg/p{n}/list.txt','w')
+    for i,(a,fn) in enumerate(st):
+        b=st[i+1][0] if i+1<len(st) else off
+        a0=0.0 if i==0 else a; d=max(0.04,b-a0); nf=max(1,round(d*30))
+        pc=f'/home/work/seg/p{n}/{i:03d}.mp4'
+        subprocess.run(['ffmpeg','-v','error','-y','-loop','1','-framerate','30','-i',fn,'-frames:v',str(nf),'-vf','format=yuv420p','-c:v','libx264','-preset','veryfast','-tune','stillimage','-crf','10','-g','30','-threads','2',pc],check=True)
+        lp.write(f"file '{pc}'\n")
+    lp.close()
+    subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'/home/work/seg/p{n}/list.txt','-c','copy',bgf],check=True)
+    ins=['-i',bgf,'-loop','1','-framerate','30','-t',f'{off:.3f}','-i','/home/work/img/maschera.png']
     fc=[]; vs=[]; as_=[]
     for k,(vid,ca,cb,o) in enumerate(pz):
         ins+=['-ss',f'{ca:.3f}','-t',f'{cb-ca:.3f}','-i',f'/home/work/master/tondo{vid}.mkv']
@@ -25,7 +35,7 @@ def compose(n, piano_file):
         pvl,pal='[pv]','[pa]'
     else: pvl,pal=vs[0],as_[0]
     fc.append(f'[1:v]format=gray[m];{pvl}format=rgba[pr];[pr][m]alphamerge[pt]')
-    fc.append(f'[0:v]fps=30,format=yuv420p[bg];[bg][pt]overlay=1516:150:shortest=0:format=auto,format=yuv420p[v]')
+    fc.append(f'[0:v]format=yuv420p[bg];[bg][pt]overlay=1516:150:shortest=0:format=auto,format=yuv420p[v]')
     fc.append(f'{pal}volume={GAIN[pz[0][0]]}dB,alimiter=limit=0.89,aresample=48000[a]')
     out=f'/home/work/seg/t{n}.mp4'
     cmd=['ffmpeg','-v','error','-y']+ins+['-filter_complex',';'.join(fc),'-map','[v]','-map','[a]','-t',f'{off:.3f}',
