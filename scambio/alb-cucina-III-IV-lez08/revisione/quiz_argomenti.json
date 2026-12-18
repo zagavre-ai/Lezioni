@@ -1,0 +1,210 @@
+{
+ "1": [
+  {
+   "domanda": "Che cosa fa un'azienda di ristorazione orientata al mercato?",
+   "opzioni": [
+    "Analizza prima i bisogni dei clienti, poi costruisce offerta e menù",
+    "Predispone il servizio e cerca di venderlo in un secondo momento",
+    "Si occupa solo di ridurre i costi"
+   ],
+   "giusta": 0,
+   "spiegazione": "Analizza prima i bisogni dei clienti e poi costruisce l'offerta."
+  },
+  {
+   "domanda": "Quali sono le quattro P del marketing mix?",
+   "opzioni": [
+    "Product, price, place, promotion",
+    "Price, packaging, place, publicity",
+    "Product, profit, people, promotion"
+   ],
+   "giusta": 0,
+   "spiegazione": "Product, price, place, promotion."
+  },
+  {
+   "domanda": "Che cosa mette al centro la teoria delle quattro C?",
+   "opzioni": [
+    "Il fornitore",
+    "Il cliente",
+    "L'azienda"
+   ],
+   "giusta": 1,
+   "spiegazione": "Sposta l'attenzione dall'azienda al cliente."
+  },
+  {
+   "domanda": "Qual è il primo punto di ogni piano di marketing?",
+   "opzioni": [
+    "La stampa del menù",
+    "La scelta dei fornitori",
+    "L'analisi del mercato"
+   ],
+   "giusta": 2,
+   "spiegazione": "Il primo punto è l'analisi del mercato."
+  },
+  {
+   "domanda": "Come si chiama tecnicamente il tipo di clientela?",
+   "opzioni": [
+    "Brigata",
+    "Target",
+    "Packaging"
+   ],
+   "giusta": 1,
+   "spiegazione": "Il tipo di clientela si chiama target."
+  }
+ ],
+ "2": [
+  {
+   "domanda": "Che cosa è la dieta iposodica?",
+   "opzioni": [
+    "Una dieta con ridotto contenuto di fibre",
+    "Una dieta per soggetti sottopeso",
+    "Una dieta per ipertesi e persone con insufficienze cardiache"
+   ],
+   "giusta": 2,
+   "spiegazione": "È la dieta per ipertesi e cardiopatici."
+  },
+  {
+   "domanda": "Quali sono le categorie di clienti in base al rapporto con l'impresa?",
+   "opzioni": [
+    "Potenziali, casuali, saltuari, fidelizzati",
+    "Gourmet, foodie, business, turista",
+    "Fedeli, attivi, dormienti, persi"
+   ],
+   "giusta": 0,
+   "spiegazione": "Potenziali, casuali, saltuari e fidelizzati."
+  },
+  {
+   "domanda": "In che cosa consiste lo storytelling?",
+   "opzioni": [
+    "Nell'invio di buoni sconto",
+    "Nella stampa del menù",
+    "Nel racconto della filosofia, della storia e delle esperienze del locale"
+   ],
+   "giusta": 2,
+   "spiegazione": "È il racconto della filosofia del locale."
+  },
+  {
+   "domanda": "Che cosa raccoglie il database del portafoglio clienti?",
+   "opzioni": [
+    "Nomi, contatti e preferenze di chi ha interagito con il locale",
+    "Solo i prezzi dei concorrenti",
+    "Le ricette dello chef"
+   ],
+   "giusta": 0,
+   "spiegazione": "Nomi, contatti e preferenze."
+  },
+  {
+   "domanda": "Che cosa sono le schede di guest satisfaction?",
+   "opzioni": [
+    "Schede delle ricette",
+    "Schede dei fornitori",
+    "Schede compilate dai clienti per monitorare la loro soddisfazione"
+   ],
+   "giusta": 2,
+   "spiegazione": "Monitorano il grado di soddisfazione dei clienti."
+  }
+ ],
+ "3": [
+  {
+   "domanda": "Quando appare il primo menù in lingua italiana?",
+   "opzioni": [
+    "Nel 1908",
+    "Nell'antichità",
+    "Nel Rinascimento"
+   ],
+   "giusta": 0,
+   "spiegazione": "Nel millenovecentotto, quando i Savoia adottano l'italiano a corte."
+  },
+  {
+   "domanda": "Che cosa prevede il servizio alla russa?",
+   "opzioni": [
+    "Tutti i piatti insieme",
+    "Solo il buffet",
+    "Il servizio dei piatti in sequenza"
+   ],
+   "giusta": 2,
+   "spiegazione": "Piatti in sequenza anziché tutti insieme."
+  },
+  {
+   "domanda": "Perché il menù è un documento giuridico?",
+   "opzioni": [
+    "Perché lo scrive il medico",
+    "Perché all'ordinazione il cliente stipula un contratto con l'esercizio",
+    "Perché è stampato su carta speciale"
+   ],
+   "giusta": 1,
+   "spiegazione": "Il cliente stipula un contratto con l'esercizio."
+  },
+  {
+   "domanda": "Che cosa è il menù à la carte?",
+   "opzioni": [
+    "Un percorso di assaggi a prezzo fisso",
+    "Una lista che ruota a scadenze fisse",
+    "Un numero limitato di portate, mediamente tra cinque e sette per categoria"
+   ],
+   "giusta": 2,
+   "spiegazione": "Poche portate per categoria, mediamente da cinque a sette."
+  },
+  {
+   "domanda": "Che cosa è il menù degustazione?",
+   "opzioni": [
+    "Un menù che ruota nelle mense",
+    "Un menù a prezzo turistico",
+    "Una successione ragionata di assaggi, a prezzo fisso e senza varianti"
+   ],
+   "giusta": 2,
+   "spiegazione": "Assaggi proposti dallo chef, a prezzo fisso e senza varianti."
+  }
+ ],
+ "4": [
+  {
+   "domanda": "Quanto tempo consulta di solito la carta un cliente?",
+   "opzioni": [
+    "Circa cinque minuti",
+    "Circa un'ora",
+    "Circa trenta secondi"
+   ],
+   "giusta": 0,
+   "spiegazione": "Circa cinque minuti."
+  },
+  {
+   "domanda": "Qual è l'area di maggior consultazione del menù?",
+   "opzioni": [
+    "Al centro in basso",
+    "In basso a sinistra",
+    "In alto a destra"
+   ],
+   "giusta": 2,
+   "spiegazione": "In alto a destra."
+  },
+  {
+   "domanda": "Quale indicazione è obbligatoria per legge nel menù?",
+   "opzioni": [
+    "Il nome dei fornitori",
+    "La storia dello chef",
+    "Gli allergeni presenti nelle pietanze"
+   ],
+   "giusta": 2,
+   "spiegazione": "Prezzi, costi aggiuntivi, alimenti surgelati e allergeni."
+  },
+  {
+   "domanda": "Come si scrivono i nomi delle materie prime nel menù?",
+   "opzioni": [
+    "Con la maiuscola",
+    "Sempre al plurale",
+    "Al singolare"
+   ],
+   "giusta": 2,
+   "spiegazione": "Sostantivi al singolare."
+  },
+  {
+   "domanda": "Quali sono i sei aspetti della progettazione del menù?",
+   "opzioni": [
+    "Grafico, psicologico, gastronomico, nutrizionale, economico, marketing",
+    "Prezzo, piazza, prodotto, promozione, persone, packaging",
+    "Solo grafico e gastronomico"
+   ],
+   "giusta": 0,
+   "spiegazione": "Grafico, psicologico, gastronomico, nutrizionale, economico-gestionale e marketing."
+  }
+ ]
+}
