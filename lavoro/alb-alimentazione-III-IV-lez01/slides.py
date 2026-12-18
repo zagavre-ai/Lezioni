@@ -107,6 +107,7 @@ def render_states(items, outdir=ST):
         for name, h in items:
             f = f'{outdir}/{name}.html'; open(f, 'w').write(h)
             pg.goto('file://' + f); pg.wait_for_timeout(60)
+            if name.startswith('cover') or name.startswith('dcover'): pg.evaluate('render(99)')
             pg.screenshot(path=f'{outdir}/{name}.png')
         br.close()
 

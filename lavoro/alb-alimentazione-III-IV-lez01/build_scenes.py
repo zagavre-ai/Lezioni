@@ -49,17 +49,17 @@ def build(kind, a, pag, force=False):
     if done(nm) and not force: return json.load(open(f'{P}/{nm}.json'))['durata']
     tr = f'{SUON}/trans.wav'
     if kind == 'titolo':
-        d = 5.0
+        d = 3.6
         return finish(nm, titolo_html(a, pag), d, [(f'{SUON}/titolo.wav', 0.3, 0)], 'white')
     if kind == 'quiz':
-        d = 6.5
+        d = 4.3
         return finish(nm, quiz_html(a, pag), d, [(f'{SUON}/quiz.wav', 0.5, 0)])
     if kind == 'pillola':
         n = f'PI{a}'; vd = vdur(n); v0 = 3.6
         L = sentences(TXT[n])[1:]
         marks = [x for x in L]
         ts = [v0 + (TXT[n].find(x) / len(TXT[n])) * vd * 0.96 for x in L]
-        d = v0 + vd + 2.0
+        d = v0 + vd + 1.2
         h = dark_lines('Ripasso', spec.ARG[a][0], None, [esc(x) for x in L], ts, pag, y0=300, fs=40)
         return finish(nm, h, d, [(f'{SUON}/repaso.wav', 0.2, 0), (vpath(n)[0], v0, 0)])
     if kind == 'ap':

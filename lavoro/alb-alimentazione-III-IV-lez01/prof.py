@@ -97,20 +97,21 @@ def stretch(arg, ev, outbase):
         for png, du in seq:
             fh.write(f"file '{png}'\nduration {du:.4f}\n")
         fh.write(f"file '{seq[-1][0]}'\n")
-    # filtro: tratti video e audio
-    vf = []; af = []
-    for j, (s, e) in enumerate(segs):
-        vf.append(f"[1:v]trim=start={s:.3f}:end={e:.3f},setpts=PTS-STARTPTS[v{j}]")
-        af.append(f"[1:a]atrim=start={s:.3f}:end={e:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st={max(0, e-s-0.03):.3f}:d=0.03[a{j}]")
-    n = len(segs)
-    fc = ';'.join(vf + af) + ';' + ''.join(f'[v{j}]' for j in range(n)) + f'concat=n={n}:v=1:a=0[vc];' \
-        + ''.join(f'[a{j}]' for j in range(n)) + f'concat=n={n}:v=0:a=1[ac];' \
+    # filtro: un solo passaggio con select (nessun buffer); i tagli cadono nelle pause lunghe
+    cc = [(c0 - a, c1 - a) for c0, c1 in cuts if c0 > a and c1 < b]
+    if cc:
+        ex = '+'.join(f'between(t,{x:.3f},{y:.3f})' for x, y in cc)
+        vsel = f"select='not({ex})',setpts=N/FRAME_RATE/TB"
+        asel = f"aselect='not({ex})',asetpts=N/SR/TB"
+    else:
+        vsel = 'setpts=PTS-STARTPTS'; asel = 'asetpts=PTS-STARTPTS'
+    fc = f"[1:v]{vsel}[vc];[1:a]{asel}[ac];" \
         + "[vc]crop=88:88:1172.5:612,scale=280:280:flags=lanczos,hqdn3d=2:2:3:3,eq=contrast=1.05:saturation=1.06:brightness=0.01,unsharp=5:5:0.9:3:3:0.0,format=yuva420p," \
           "geq=lum='lum(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':a='if(lte(hypot(X-139.5,Y-139.5),138),255,0)'[face];" \
         + "[0:v]fps=30,format=yuv420p[bg];[bg][face]overlay=1530:130:format=auto[o1];[o1][2:v]overlay=1524:124,format=yuv420p[ov];" \
         + f"[ov]fade=t=in:st=0:d={FADE}:color=white,fade=t=out:st={dur-FADE:.3f}:d={FADE}:color=white[vout];" \
         + "[ac]highpass=f=80,afftdn=nr=6:nf=-45,aresample=48000[aout]"
-    cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-i', SRC, '-loop', '1', '-i', f'{W}/ring.png',
+    cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-ss', f'{a:.3f}', '-t', f'{b-a:.3f}', '-i', SRC, '-loop', '1', '-i', f'{W}/ring.png',
            '-filter_complex', fc, '-map', '[vout]', '-map', '[aout]', '-t', f'{dur:.3f}',
            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', '-r', '30',
            '-c:a', 'pcm_s16le', '-ar', '48000', f'{outbase}.mkv']

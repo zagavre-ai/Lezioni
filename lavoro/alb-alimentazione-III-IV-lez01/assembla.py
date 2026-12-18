@@ -53,9 +53,9 @@ def main(parte):
         for w in al: fh.write(f"file '{w}'\n")
     sh(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{wd}/a.txt', '-c:a', 'pcm_s16le', f'{wd}/tutto.wav'])
     # loudnorm a due passate
-    o = subprocess.run(['ffmpeg', '-v', 'info', '-i', f'{wd}/tutto.wav', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    o = subprocess.run(['ffmpeg', '-v', 'info', '-i', f'{wd}/tutto.wav', '-af', 'loudnorm=I=-16:TP=-3:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
     m = json.loads(o[o.rindex('{'):])
-    ln = f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true"
+    ln = f"loudnorm=I=-16:TP=-3:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true"
     sh(['ffmpeg', '-v', 'error', '-y', '-i', f'{wd}/tutto.wav', '-af', ln + ',aresample=48000', '-c:a', 'pcm_s16le', f'{wd}/tutto_norm.wav'])
     out = f'{OUTD}/{nome}_1080p.mp4'
     sh(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{wd}/v.txt', '-i', f'{wd}/tutto_norm.wav', '-map', '0:v', '-map', '1:a',
