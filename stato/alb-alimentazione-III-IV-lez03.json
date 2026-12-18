@@ -2,7 +2,12 @@
  "tag": "alb-alimentazione-III-IV-lez03",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "18/12 10:11",
+   "testo": "voci e immagini da generare: ramo voci-alb-alimentazione-III-IV-lez03, scambio/alb-alimentazione-III-IV-lez03/testi_voci.json (23 voci nuove, riuso INTRO1) e immagini.json (10 acquerelli). La prof non ha mappe: ogni argomento chiude con la pillola. Propongo 2 Parti: Parte 1 fino al riso incluso (~50 min), Parte 2 dal mais (spiegone Kore + fine). Intanto monto la prof nel tondo con card e segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -14,5 +19,5 @@
    "testo": "18/12 10:15 presa. Materiali: 2 video registrati (27+27 min), PDF 21 pagine, xlsx test, NIENTE compiti, NIENTE mappe della prof (solo testo e 3 tabelle). Materia: Scienza e cultura dell'alimentazione (nel PDF: «Scienze e cultura dell'alimentazione»: refuso, correggo). Trascrizione fatta. Prof sempre nello stesso tondino (140 px, in basso a destra). Stima: con inserti Kore la lezione supera 65 min, quindi 2 Parti (fine Parte 1 dopo Il pane e la pasta). Faccio pipeline ffmpeg (prof nel tondo + card da PDF) mentre aspetto voci/immagini."
   }
  ],
- "aggiornato": "2026-12-18 10:04:35"
+ "aggiornato": "2026-12-18 10:11:40"
 }
