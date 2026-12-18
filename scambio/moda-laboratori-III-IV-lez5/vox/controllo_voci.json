@@ -999,5 +999,57 @@
   "bordo_fine": 0.0,
   "trascrizione": "Prima di modificare, il modellista fa una copia della sagoma. L'originale resta in archivio per il confronto.",
   "gruppo": true
+ },
+ "AN5_5_R2": {
+  "somiglianza": 1.0,
+  "durata_s": 7.42,
+  "bordo_fine": 0.0,
+  "trascrizione": "Le tacche di riferimento indicano l'entità degli orli, l'ampiezza di una cucitura o la posizione di un sormonto.",
+  "gruppo": true
+ },
+ "AN5_6_R2": {
+  "somiglianza": 0.857,
+  "durata_s": 7.44,
+  "bordo_fine": 0.0,
+  "trascrizione": "Tacchi rientranti. Piccoli tagli che asportano materiale. Sui tessuti di maglia possono causare sbagliature.",
+  "gruppo": true
+ },
+ "AN7_5_R2": {
+  "somiglianza": 0.947,
+  "durata_s": 6.29,
+  "bordo_fine": 0.0,
+  "trascrizione": "Poi c'è la prova di indosso su modella prototipo per trovare e correggere i difetti non visti prima.",
+  "gruppo": true
+ },
+ "AN2_7_R2": {
+  "somiglianza": 0.833,
+  "durata_s": 9.54,
+  "bordo_fine": 0.0,
+  "trascrizione": "DX, cioè destra, e SX, cioè sinistra, sono i suffissi che distinguono le parti destre e sinistre.",
+  "gruppo": true
+ },
+ "INTRO_P1": {
+  "somiglianza": 1.0,
+  "durata_s": 26.31,
+  "bordo_fine": 0.0,
+  "trascrizione": "Benvenuti alla lezione di Laboratori Tecnologici ed Esercitazioni. Oggi parliamo di industrializzazione. In questa prima parte vedremo il ciclo industriale e il campionario, la codifica dei modelli, i modelli base e le cuciture, le rimesse, gli orli e le sagome, il diritto filo e le tacche. Di riferimento, i fori di riferimento e le dime, e infine il collaudo del prototipo con i difetti comuni."
+ },
+ "INTRO_P2": {
+  "somiglianza": 1.0,
+  "durata_s": 18.24,
+  "bordo_fine": 0.0,
+  "trascrizione": "Benvenuti alla seconda parte della lezione di laboratori tecnologici ed esercitazioni. Parliamo di schede e di digitalizzazione. La scheda modello, la scheda tecnica del capo, il controllo delle misure finali, la digitalizzazione e la correzione digitale delle sagome."
+ },
+ "AN4_6": {
+  "somiglianza": 0.75,
+  "durata_s": 5.46,
+  "bordo_fine": 0.0,
+  "trascrizione": "Orli. La misura da applicare varia tra 3, 4 e 5 centimetri."
+ },
+ "AN4_4": {
+  "somiglianza": 0.643,
+  "durata_s": 8.87,
+  "bordo_fine": 0.0,
+  "trascrizione": "Rimesse sono le cuciture. 0,7 cm per girocollo, colletti e tasche rotonde."
  }
 }
