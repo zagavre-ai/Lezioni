@@ -10,6 +10,10 @@
   {
    "quando": "16/12 09:17",
    "testo": "voci e immagini da generare: sul ramo voci-alb-cucina-III-IV-lez06 ci sono scambio/alb-cucina-III-IV-lez06/testi_voci.json (30 voci, tutte insieme), immagini.json (12 acquerelli) e quiz_argomenti.json (30 domande da approvare). Note: sei argomenti (la prof ha 5 mappe: l'argomento 'Allergie, intolleranze e celiachia' non ha mappa, chiude con pillola). La sigla HACCP nel materiale non è sciolta: la voce dice 'H A C C P'. I titoli delle mappe sono affermazioni, non domande: li riscrivo in domanda con le parole della prof e lo scrivo nel rapporto."
+  },
+  {
+   "quando": "18/12 08:35",
+   "testo": "Una sola voce da rifare: VERIFICA_INTRO dice 'quindici domande' ma il test Excel della prof ne ha TREDICI. Ho aggiunto VERIFICA_INTRO_R2 (testo corretto) in testi_voci.json sul ramo voci. Monto con la vecchia e sostituisco appena arriva. Acquerelli: IMG_ALLERGENI contiene la parola tedesca 'Milch' e IMG_GAMME ha 'PISSELLI' sulla busta: non li uso. Altre voci OK, montaggio in corso."
   }
  ],
  "domande_sara": [],
@@ -27,5 +31,5 @@
    "testo": "Pronti: trascrizione, tagli per 6 argomenti, slide con card allineate, tondo e audio prof ripuliti (prova OK). In attesa di voci/acquerelli per le scene Kore. Non chiudo in 2h30: chiedo di spostare ad altra chat dispensa+PDF mappe+sottotitoli; montaggio Kore resta a me. Lavoro salvato su voci-alb-cucina-III-IV-lez06/lavoro."
   }
  ],
- "aggiornato": "2026-12-16 09:30:18"
+ "aggiornato": "2026-12-18 08:35:10"
 }
