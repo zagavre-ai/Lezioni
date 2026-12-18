@@ -355,5 +355,386 @@
   "bordo_fine": 0.0,
   "trascrizione": "Prima di continuare, ricordiamo quello che abbiamo visto nella parte precedente.",
   "gruppo": true
+ },
+ "P_14_1": {
+  "somiglianza": 0.846,
+  "durata_s": 5.49,
+  "bordo_fine": 0.0,
+  "trascrizione": "Nella ruota intera, le sagome unite formano un cerchio perfetto di 360<unk>.",
+  "gruppo": true
+ },
+ "P_13_1": {
+  "somiglianza": 1.0,
+  "durata_s": 6.29,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il nome viene dal fatto che davanti e dietro, uniti, coprono metà di una ruota.",
+  "gruppo": true
+ },
+ "INTRO_GLOSSARIO": {
+  "somiglianza": 1.0,
+  "durata_s": 1.84,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo le parole importanti.",
+  "gruppo": true
+ },
+ "AN_1": {
+  "somiglianza": 0.832,
+  "durata_s": 40.62,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si misura la lunghezza di una gonna? Con l'unità antropometrica, in breve UA. Si calcola su una statura di riferimento di 168 cm e una UA corrisponde a 21 cm. Con questo sistema le gonne si classificano in micro, mini, classi. Lunghet, midi e lunga o a terra. La gonna base a tubo al centro ginocchio è lunga uva per 3 meno 5 centimetri, 58 cm per la taglia 42, ha due riprese sul davanti e due sul dietro, un fascioncino alto 3 cm, la cerniera sul fianco e il luogo. a sottopunto."
+ },
+ "AN_3": {
+  "somiglianza": 0.879,
+  "durata_s": 39.58,
+  "bordo_fine": 0.0,
+  "trascrizione": "Che cosa succede alle riprese nella gonna con grande svasatura? Speriscono. Il modello non ha riprese né sul davanti né sul dietro, perché la loro entità viene assorbita dalla rotazione delle esagome. Nella fase 1 si allarga il fondo fino alla larghezza del livello bacino, si imposta alla ripresa. A 2,5 cm e si divide il modello in sezione 1 e sezione 2. Nella fase 2 si ricopia la sezione centrale e si chiude la ripresa del tutto, la parte laterale ruota. Nella fase 3 si raccordano vita e fondo con linee armide. La cerniera sul fianco prosegue lungo tutta la cintura."
+ },
+ "AN_4": {
+  "somiglianza": 0.837,
+  "durata_s": 43.79,
+  "bordo_fine": 0.0,
+  "trascrizione": "In una gonna a portafoglio i lembi del davanti si sovrappongono. Questo modello sopra il ginocchio è lungo 53 cm. Si parte dalla lunghezza classica e si tolgono altri 5 centimetri, cioè u per 3, meno 5, meno 5. A due riprese sul davanti e due sul dietro. È un fascioncino alto 3 cm con inpuntura chiuso da asola e bottoni. Nel tracciato si poro alla stessa ampiezza del livello bacino e lo si accorcia di 5 cm. Poi si piega il modello sul centro davanti e si rimodella la linea della vita a specchio. Dal punto D ci si alza. di 0,5 centimetri perché i due sormonti non si vedano."
+ },
+ "AN_2": {
+  "somiglianza": 0.928,
+  "durata_s": 39.17,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si passa dal tubo alla piccola svasatura? Si parte dalla gonna base. Prima si allarga il fondo fino ad avere la stessa ampiezza del livello bacino, e si portano le riprese a 2,5 cm, davanti e dietro. Poi, dalla fine della ripresa, si traccia una linea parallela al centro. Da una parte la sezione numero 1, verso il centro, dall'altra la numero 2, verso il fianco. Si ricopia la sezione 1 e, facendo perno sulla fine della ripresa, la si chiude per metà. Il modello ruota sul fianco e disegna il nuovo fondo. Infine si raccordano le line con curve armoniche."
+ },
+ "AN_5": {
+  "somiglianza": 0.873,
+  "durata_s": 38.43,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quattro pieghe sul davanti e quattro sul dietro, ecco la gonna con pieghe diritte. Le pieghe sono cucite all'interno per la lunghezza della ripresa, e poi stiate. La lunghezza finita è di 53 cm. Si parte dal tracciato della gonna base senza riprese. L'entità per la caduta delle pieghe è di. 3 cm sul dietro e 2 sul davanti, in tutto 5 cm da dividere per le otto pieghe. Il testo indica un'ampiezza di 1,2 cm per ogni piega, cioè centimetri per ogni lato. Sulla linea della vita, due punti la dividono in tre parti uguali."
+ },
+ "AN_6": {
+  "somiglianza": 0.906,
+  "durata_s": 45.52,
+  "bordo_fine": 0.0,
+  "trascrizione": "La minigonna a portafoglio con baschina asimmetrica ha la linea a tubo ed è lunga 42 centimetri, cioè uA per due. Il davanti ha una baschina asimmetrica con due bottoni sul fianco sinistro e in basso il motivo a portafoglio. Sul dietro all'interno. C'è una paramontura alta 5 centimetri. Per costruirla si sale di 16 cm dal punto B, per ottenere la lunghezza e si scende di 5 cm dal punto A per la paramontura. Sul davanti la baschina parte scendendo di 16 cm dal punto A e di 8 cm. Dal punto C. Poi si chiudono le riprese e si ammorbidiscono le linee."
+ },
+ "AN_7": {
+  "somiglianza": 0.879,
+  "durata_s": 42.03,
+  "bordo_fine": 0.0,
+  "trascrizione": "La maxi gonna arriva alla caviglia. 100 centimetri calcolati come 5 UA-5 centimetri con una vestibilità di più un centimetro. Il davanti ha una cucitura centrale interrotta da uno spacco a forbice, detto vis-à-V, e una piega ad incontro. La Contropiega un poco più ampia verso il fondo. Si costruisce con un segmento di 1 cm dal punto A e uno di 14 cm dal punto F. Lo spacco parte a 30 cm dal punto I. Le riprese non si chiudono, formano piccoli sbuffi. Ci sono due tasche. La tasca francese e la tasca a toppa."
+ },
+ "AN_8": {
+  "somiglianza": 0.887,
+  "durata_s": 40.28,
+  "bordo_fine": 0.0,
+  "trascrizione": "La gonna con pannello a sovrapposizione ha la linea diritta ed è lunga appena sotto il ginocchio, 63 cm, cioè UA per 3. Un taglio orizzontale simmetrico, la baschina, sul davanti e sul dietro, con impuntura a riva, da cui parte un pannello centrale un po' più ampio della sottogan. Gonna. Le riprese non si chiudono, creano piccoli sbuffi. La parte bassa è liscia e per un effetto ottico sembra restringersi verso il fondo. Per la baschina si scende di 15 cm dal punto A e di 18 cm dal punto C. Il telo centrale scende di 23 cm. al punto G."
+ },
+ "AN_9": {
+  "somiglianza": 0.86,
+  "durata_s": 40.93,
+  "bordo_fine": 0.0,
+  "trascrizione": "La Maxigona sirena ha un davanti di due teli, uniti al centro, e molto svasati verso il fondo, e un dietro di quattro teli che creano lo strascico. La cerniera è sul centro dietro. Per camminare con i tacchi alti, sul fianco e sul centro davanti, la gonna è più lunga di. 5 cm. La lunghezza è di 15 cm, cioè 5 uA più 30 cm di strascico. La svasatura della sirena parte a 50 cm dalla vita, cioè 2 uA più 8 cm. Il fondo si completa con un orlo sorfilato. e ribattuto a Piedino."
+ },
+ "AN_10": {
+  "somiglianza": 0.804,
+  "durata_s": 37.33,
+  "bordo_fine": 0.0,
+  "trascrizione": "La gonna corta con linea jeans è leggermente svasata e arriva sopra il ginocchio, 50 cm, cioè uA per 3 meno 13 cm. Davanti alle tipiche tasche jeans e una cerniera centrale nella bottoniera impunturata. Dietro ci sono una baschina e tasche a toppa con la punta scuola. Fondo. La vita ha un fascioncino alto 3 cm, con asola e bottone metallico e 5 passanti. Il fondo ha una cucitura vista a 2 cm. Per la bottoniera si preparano due rettangoli, 6 per 20 cm a sinistra, 4x20 a destra."
+ },
+ "AN_13": {
+  "somiglianza": 0.848,
+  "durata_s": 35.31,
+  "bordo_fine": 0.0,
+  "trascrizione": "La gonna due quarti di ruota o mezza ruota, prende il nome dal fatto che le sagome del davanti e del dietro, unite, coprono esattamente la metà di una ruota virtuale. Il raggio della circonferenza vita si calcola dividendo la circonferenza per 6,28. Per la taglia 42 con 68 cm di circonferenza. Il raggio è di 10,8 cm. Per la mezza ruota il valore si raddoppia. Dal punto A si scende di 21,6 cm, poi di 58 cm per la lunghezza e con il compasso si tracciano gli archi della vita e del fondo."
+ },
+ "AN_12": {
+  "somiglianza": 0.89,
+  "durata_s": 38.33,
+  "bordo_fine": 0.0,
+  "trascrizione": "La gonna a quattro teli ha quattro parti identiche, due per il davanti e due per il dietro. Le cuciture sono aperte e impunturate a 0,5 cm su entrambi i lati, e il dietro ha un piccolo spacco a forbice. Per la taglia 42 la circonferenza vita è di 68 cm e quella Del bacino di 94. Si costruisce in solo telo. La larghezza bacino è un quarto della circonferenza bacino, la larghezza vita un ottavo della circonferenza vita per lato e la svasatura del fondo è di 3 cm. Con lo stesso metodo si può fare anche una minigonna a 10 teli."
+ },
+ "AN_11": {
+  "somiglianza": 0.904,
+  "durata_s": 37.58,
+  "bordo_fine": 0.0,
+  "trascrizione": "La gonna corta con maxi volan anteriore ha una linea leggermente a corolla e parte dalla gonna con piccola svasatura. Il volant, verso il fianco sinistro, nasce da un disco di tessuto doppio. Il disco si disegna puntando il compasso nel punto A, con un raggio di 33,5 cm. Il diamet è di 67 cm, cioè la lunghezza della gonna 50 cm più un terzo. Si piega il cerchio sul diametro e lo si divide in tre parti uguali. Dal punto D si traccia la perpendicolare fino al punto F e si cuce lungo il tratto DF."
+ },
+ "AN_14": {
+  "somiglianza": 0.877,
+  "durata_s": 40.8,
+  "bordo_fine": 0.0,
+  "trascrizione": "La gonna a quattro quarti di ruota o ruota intera è il massimo volume raggiungibile. Le sagome, unite, compongono un cerchio perfetto di 360 gradi. A differenza della mezza ruota si sviluppa su una linea orizzontale, partendo da un punto centrale A. Il raggio si calcola di Dividendo la circonferenza vita per 6,28. Per la taglia 42 è di 10,8 cm. Con il compasso in A si traccia la semicirconferenza vita, poi si fissa il punto D a 58 cm e si traccia l'aro. L'orlo a sottopunto è molto basso. Per seguire la. curvatura del tessuto."
+ },
+ "AN_15": {
+  "somiglianza": 0.877,
+  "durata_s": 44.67,
+  "bordo_fine": 0.0,
+  "trascrizione": "La gonna a pantalone è un capo ibrido, con una linea leggermente svasata che unisce l'estetica della gonna alla funzionalità del pantalone. È lunga 53 cm, cioè uA per 3 meno 1 cm, con una vestibilità di 0 gradi in vita e più un grado sul bacino. La costruzione parte dalla gonna con piccola svasatura. Si sale di 5 cm dal fondo e il livello dell'inforcatura si trova scendendo dal punto A di uA per 1,2. La linea del cavallo sale di un terzo del segmento AB, la larghezza del cavallo è un quinto della semicirconferenza bacino. più un centimetro sul dietro, un decimo più 0,5 cm sul davanti."
+ },
+ "FIG_1_DIETRO": {
+  "somiglianza": 0.767,
+  "durata_s": 50.81,
+  "bordo_fine": 0.0,
+  "trascrizione": "Costruiamo il tracciato del dietro, per la taglia 42. Si traccia un angolo retto con vertice nel punto A. Sulla verticale, scendendo di U a meno 3 cm, cioè 18 cm, si fissa il livello bacino, punto B. La lunghezza della gonna, punto C. È di 58 centimetri. La larghezza bacino, segmento BD, è metà della semicirconferenza bacino meno 0,5 cm. 23 cm. Sul segmento AF, il punto F1 è a 19,5 cm e il punto A1 è un centimetro. E mezzo più in basso. La ripresa parte dal punto medio G, è larga 3 cm ed è lunga UA meno 9 cm, cioè 12 cm."
+ },
+ "FIG_1_DAVANTI": {
+  "somiglianza": 0.766,
+  "durata_s": 37.8,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il tracciato del davanti è speculare. La larghezza bacino, segmento BD, è metà della semicirconferenza bacino più 0,5 cm. 24 centimetri. Quindi il davanti è più largo del dietro. Il punto F1 è a 19,5 cm. Da e il punto A1 è un centimetro più in basso. La ripresa è larga 2 cm ed è lunga a U-11 cm, cioè 1 cm. Sul fondo, dal punto E si rientra di un centimetro per mantenere la linea a tubo."
+ },
+ "P_1_1": {
+  "somiglianza": 0.75,
+  "durata_s": 8.35,
+  "bordo_fine": 0.0,
+  "trascrizione": "Una UA, cioè unità antropometrica, è uguale a 21 cm, su una statura di 168 cm."
+ },
+ "P_4_2": {
+  "somiglianza": 0.552,
+  "durata_s": 8.24,
+  "bordo_fine": 0.0,
+  "trascrizione": "La lunghezza finita è u 3, meno 5, meno 5 centimetri, cioè 53 cm."
+ },
+ "RIP_4": {
+  "somiglianza": 0.457,
+  "durata_s": 9.78,
+  "bordo_fine": 0.0,
+  "trascrizione": "Portafoglio lunghezza 53 cm, fondo accorciato di 5 cm e punto di 1 a 0,5 cm."
+ },
+ "P_1_3": {
+  "somiglianza": 0.722,
+  "durata_s": 8.46,
+  "bordo_fine": 0.0,
+  "trascrizione": "Per la taglia 42, la semicirconferenza vita è di 34 cm e quella del bacino di 47 cm."
+ },
+ "P_1_2": {
+  "somiglianza": 0.688,
+  "durata_s": 8.37,
+  "bordo_fine": 0.0,
+  "trascrizione": "La gonna base a tubo è lunga uA per 3 meno 5 cm, cioè 58 cm."
+ },
+ "P_2_3": {
+  "somiglianza": 0.8,
+  "durata_s": 6.29,
+  "bordo_fine": 0.0,
+  "trascrizione": "Si allarga il fondo come il livello bacino e si portano le riprese a 2,5 cm."
+ },
+ "P_5_2": {
+  "somiglianza": 0.733,
+  "durata_s": 6.82,
+  "bordo_fine": 0.0,
+  "trascrizione": "La lunghezza finita è di 53 cm e il fondo è accorciato di 5 cm."
+ },
+ "RIP_2": {
+  "somiglianza": 0.788,
+  "durata_s": 7.88,
+  "bordo_fine": 0.0,
+  "trascrizione": "Piccola svasatura. Fondo largo come il livello bacino, riprese a 2,5 cm, chiuse per metà."
+ },
+ "P_3_3": {
+  "somiglianza": 1.0,
+  "durata_s": 7.08,
+  "bordo_fine": 0.0,
+  "trascrizione": "Fase 1. Fondo largo come il livello bacino e riprese a 2,5 cm.",
+  "gruppo": true
+ },
+ "P_9_2": {
+  "somiglianza": 0.923,
+  "durata_s": 6.49,
+  "bordo_fine": 0.0,
+  "trascrizione": "La lunghezza è 15 cm, cioè 5 uA più 30 cm di strascico.",
+  "gruppo": true
+ },
+ "P_7_2": {
+  "somiglianza": 1.0,
+  "durata_s": 9.53,
+  "bordo_fine": 0.0,
+  "trascrizione": "La contropiega si costruisce con un segmento AH di 10 cm e un segmento FI di 14 cm.",
+  "gruppo": true
+ },
+ "P_5_3": {
+  "somiglianza": 1.0,
+  "durata_s": 5.88,
+  "bordo_fine": 0.0,
+  "trascrizione": "L'entità delle pieghe è di 3 cm sul dietro e 2 cm sul davanti.",
+  "gruppo": true
+ },
+ "RIP_9": {
+  "somiglianza": 1.0,
+  "durata_s": 7.25,
+  "bordo_fine": 0.0,
+  "trascrizione": "Sirena, 105 cm più 30 cm di strascico, svasatura a 50 cm dalla vita.",
+  "gruppo": true
+ },
+ "P_7_3": {
+  "somiglianza": 0.846,
+  "durata_s": 4.82,
+  "bordo_fine": 0.0,
+  "trascrizione": "Lo spacco vis-a-v si trova a 30 cm dal punto I.",
+  "gruppo": true
+ },
+ "P_5_4": {
+  "somiglianza": 1.0,
+  "durata_s": 6.03,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ogni piega misura 1,2 cm, cioè 0,6 cm per lato.",
+  "gruppo": true
+ },
+ "P_10_1": {
+  "somiglianza": 1.0,
+  "durata_s": 6.07,
+  "bordo_fine": 0.0,
+  "trascrizione": "La lunghezza è ua per 3, meno 13 cm, cioè 50 cm.",
+  "gruppo": true
+ },
+ "RIP_7": {
+  "somiglianza": 0.839,
+  "durata_s": 7.95,
+  "bordo_fine": 0.0,
+  "trascrizione": "Maxi gonna, 100 centimetri, contropiega al centro, spacco vis-à V e due tipi di tasca.",
+  "gruppo": true
+ },
+ "RIP_5": {
+  "somiglianza": 1.0,
+  "durata_s": 8.11,
+  "bordo_fine": 0.0,
+  "trascrizione": "Pieghe diritte, 4 davanti e 4 dietro, lunghezza 53 cm, 1,2 cm per piega.",
+  "gruppo": true
+ },
+ "P_10_3": {
+  "somiglianza": 1.0,
+  "durata_s": 5.38,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il fascioncino è alto 3 cm, con bottone metallico e 5 passanti.",
+  "gruppo": true
+ },
+ "P_8_1": {
+  "somiglianza": 1.0,
+  "durata_s": 7.04,
+  "bordo_fine": 0.0,
+  "trascrizione": "La lunghezza finita è UA per 3, cioè 63 cm, appena sotto il ginocchio.",
+  "gruppo": true
+ },
+ "RIP_6": {
+  "somiglianza": 1.0,
+  "durata_s": 8.23,
+  "bordo_fine": 0.0,
+  "trascrizione": "Minigonna 42 cm. Baschina asimmetrica sul davanti e paramontura di 5 cm sul dietro.",
+  "gruppo": true
+ },
+ "P_10_4": {
+  "somiglianza": 0.941,
+  "durata_s": 6.83,
+  "bordo_fine": 0.0,
+  "trascrizione": "I passanti sono rettangoli di 1 x 30 cm e la dima misura 3 per 18 cm.",
+  "gruppo": true
+ },
+ "P_8_2": {
+  "somiglianza": 1.0,
+  "durata_s": 6.66,
+  "bordo_fine": 0.0,
+  "trascrizione": "La baschina si trova a 15 cm dal punto A e a 18 cm dal punto C.",
+  "gruppo": true
+ },
+ "P_7_1": {
+  "somiglianza": 1.0,
+  "durata_s": 6.19,
+  "bordo_fine": 0.0,
+  "trascrizione": "La lunghezza finita è 5 UA meno 5 cm, cioè 100 cm.",
+  "gruppo": true
+ },
+ "RIP_10": {
+  "somiglianza": 1.0,
+  "durata_s": 7.53,
+  "bordo_fine": 0.0,
+  "trascrizione": "Linea jeans 50 cm, 5 passanti, bottoniera, tasche jeans davanti e a toppa dietro.",
+  "gruppo": true
+ },
+ "P_8_3": {
+  "somiglianza": 1.0,
+  "durata_s": 8.76,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il telo centrale scende di 23 cm dal punto G e il segmento IL si prolunga di 2 cm.",
+  "gruppo": true
+ },
+ "RIP_15": {
+  "somiglianza": 0.875,
+  "durata_s": 9.23,
+  "bordo_fine": 0.0,
+  "trascrizione": "Gonna pantalone 53 centimetri uva per 3 meno 1 centimetri parte dalla gonna con piccola svasatura.",
+  "gruppo": true
+ },
+ "P_13_3": {
+  "somiglianza": 1.0,
+  "durata_s": 7.75,
+  "bordo_fine": 0.0,
+  "trascrizione": "Per la taglia 42, con circonferenza di 68 cm, il raggio è di 10,8 cm.",
+  "gruppo": true
+ },
+ "P_13_4": {
+  "somiglianza": 0.889,
+  "durata_s": 7.1,
+  "bordo_fine": 0.0,
+  "trascrizione": "Nella mezza ruota, A, B, misura 21,6 cm e BD 58 cm.",
+  "gruppo": true
+ },
+ "P_11_3": {
+  "somiglianza": 0.923,
+  "durata_s": 7.5,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il volan è un disco di tessuto doppio, con raggio di 33,5 cm e diametro di 67 cm."
+ },
+ "P_11_1": {
+  "somiglianza": 1.0,
+  "durata_s": 7.38,
+  "bordo_fine": 0.0,
+  "trascrizione": "La lunghezza finita è 3 uA meno 13 cm, cioè 50 cm."
+ },
+ "RIP_13": {
+  "somiglianza": 0.96,
+  "durata_s": 12.12,
+  "bordo_fine": 0.0,
+  "trascrizione": "Mezza ruota. Il raggio è la circonferenza divisa per 6,28, cioè 1,8 cm. Raddoppiato in 21,6, lunghezza 58 cm.",
+  "gruppo": true
+ },
+ "P_12_2": {
+  "somiglianza": 0.909,
+  "durata_s": 5.8,
+  "bordo_fine": 0.0,
+  "trascrizione": "Le cucitu sono aperte e impunturate a 0,5 cm."
+ },
+ "RIP_11": {
+  "somiglianza": 0.933,
+  "durata_s": 8.64,
+  "bordo_fine": 0.0,
+  "trascrizione": "Maxi Volan. Gonna di 50 cm. Disco di tessuto doppio con diametro di 67 cm."
+ },
+ "P_14_3": {
+  "somiglianza": 0.938,
+  "durata_s": 6.01,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il raggio è di 1,8 cm e la lunghezza BD è di 58 cm.",
+  "gruppo": true
+ },
+ "RIP_14": {
+  "somiglianza": 1.0,
+  "durata_s": 8.69,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ruota intera cerchio di 360 gradi, raggio 10,8 centimetri, lunghezza 58 cm.",
+  "gruppo": true
+ },
+ "P_12_3": {
+  "somiglianza": 0.963,
+  "durata_s": 5.92,
+  "bordo_fine": 0.0,
+  "trascrizione": "La circonferenza vita è di 68 cm e quella del bacino di 94 cm."
+ },
+ "P_13_2": {
+  "somiglianza": 1.0,
+  "durata_s": 5.96,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il raggio della vita è la circonferenza divisa per 6,28."
+ },
+ "P_15_2": {
+  "somiglianza": 1.0,
+  "durata_s": 7.18,
+  "bordo_fine": 0.0,
+  "trascrizione": "La lunghezza finita è ua per 3 meno 10 cm, cioè 53 cm."
  }
 }
