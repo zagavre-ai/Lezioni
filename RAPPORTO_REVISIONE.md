@@ -5,7 +5,7 @@ Tag: moda-economia-III-IV-lez02 · 17/12 · Montaggio da zero nel modello Gonna 
 | File | Durata | Peso | Fotogrammi | LUFS | Picco | Controllo rapido |
 |---|---|---|---|---|---|---|
 | Economia_Lez2_Parte1_1080p.mp4 | 55,2 min | 167 MB | 99369 (= 3312,357 s × 30) | −16,4 | −1,8 dBTP | ESITO OK |
-| Economia_Lez2_Parte2_1080p.mp4 | 19,9 min | 58 MB | 35831 (= 1194,4 s × 30) | −16,5 | −1,7 dBTP | ESITO OK |
+| Economia_Lez2_Parte2_v2_1080p.mp4 (sostituisce la prima consegna) | 20,05 min | ~59 MB | durata × 30 | −16,5 | −2,4 dBTP | ESITO OK |
 
 1920×1080, 30 fps, x264 CRF 19, AAC 192k 48 kHz. Pezzi da 90 MB con sha256. Scatto del jingle quiz: scarto ≤ 0,012 s su tutti i quiz e sulla verifica (controllo_jingle).
 Parti: la lezione dura circa 75 min, quindi due Parti. La Parte 2 è corta (19,9 min): taglio proposto alla fine dell'argomento 5; la master/Sara può decidere di tenere altro.
@@ -53,5 +53,5 @@ Refusi corretti nelle nostre slide: accenti e maiuscole dei nomi propri (Assomod
 - Dispensa A4 e PDF mappe rigenerati dopo il montaggio finale, testo invisibile incluso; **non controllati pagina per pagina**.
 - Controllo separato: fatto da un agente leggero su foglio, json e file di consegna (non sul video).
 
-## DA FARE
-- **RIP6_3** (voce del ripasso dell'argomento 6, arriva il 18/12): nella Parte 2 la riga 3 del ripasso dell'argomento 6 è senza voce. Quando arriva rifaccio solo quella scheda, riassemblo la Parte 2, rifaccio timeline/scheda/vtt/foglio e riconsegno.
+## v2 (18/12)
+Inserita la voce RIP6_3 nel ripasso dell'argomento 6 (Parte 2). Ricodificata solo la Parte 2: controllo rapido ESITO OK, nessuna pausa muta, jingle quiz e verifica scarto ≤ 0,01 s. Parte 1 invariata. La voce RIP6_3 ha somiglianza 0,78 nel controllo della master (differenza solo di numeri scritti in cifre): non ascoltata da me. Timeline, scheda, vtt, foglio e json aggiornati. Dispensa e PDF delle mappe invariati. Nessuna voce manca più.
