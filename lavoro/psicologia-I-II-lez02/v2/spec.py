@@ -73,11 +73,20 @@ def docente(k,part):
         cur.append(c)
     pages.append(cur)
     na,nb,pre,post,i,j=edges(a,b);states=[];items=[]
+    ex=[(t,x) for (ak,t,x) in EXTRA if ak==k]
+    ev=[]  # (t, pagina, indice pagina, card)
     for pi,P in enumerate(pages):
-        pn=pg(f'D{k}p{pi}')
-        for ai,c in enumerate(P):
-            nm=f'D{k}_{pi}_{ai}';items.append((nm,slide_html(SLT[P[0]['s']],[x['txt'] for x in P],ai,pn,KW[k-1]),False))
-            states.append((max(c['t'],na) if c is not cs[0] else na,png(nm)))
+        for ai,c in enumerate(P):ev.append((max(c['t'],na) if c is not cs[0] else na,pi,ai,c['txt']))
+    for t,x in ex:ev.append((t,None,None,x))
+    ev.sort(key=lambda e:e[0]);cur_pi=0;vis=[];n=0
+    for t,pi,ai,txt in ev:
+        if pi is not None:
+            if pi!=cur_pi or not vis:cur_pi=pi
+            P=pages[pi];vis=[x['txt'] for x in P];act=ai
+        else:
+            vis=(vis+[txt])[-3:];act=len(vis)-1
+        pn=pg(f'D{k}p{cur_pi}');nm=f'D{k}_s{n}';n+=1
+        items.append((nm,slide_html(SLT[pages[cur_pi][0]['s']],vis,act,pn,KW[k-1]),False));states.append((t,png(nm)))
     shots(items)
     out=S(f'D{k}');T=build_piece(f'D{k}',na,nb,states,out,fin=min(0.3,pre),fout=min(0.3,post))
     return reg(f'D{k}',out,T,'doc',part,k=k,src=(na,nb),cards=[(c['txt'],c['t']) for c in cs])

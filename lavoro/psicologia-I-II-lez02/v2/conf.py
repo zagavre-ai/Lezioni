@@ -29,3 +29,10 @@ def cards():
     return out
 if __name__=='__main__':
     for c in cards():print(c['i'],c['arg'],c['s'],round(c['t'],1),c['txt'][:50])
+# frasi del docente (dalla trascrizione, refusi dell'ASR corretti) inserite come card nelle soste lunghe, per non tenere ferma la schermata oltre 3 minuti
+EXTRA=[(2,386.4,"Operazioni come il ricordare, il ragionare e l'immaginare, giusto per fortificare quello che abbiamo già visto nelle slide, sono comunemente riconosciute come attività mentali."),
+(3,922.9,"Il corpo è solo una diramazione del cervello."),
+(3,998.0,"Questo aspetto riguardò anche gli uomini medievali, il cuore come centro della vita psichica, mentre il cervello veniva asportato e scartato durante la mummificazione."),
+(3,1141.1,"Oggi sappiamo che il cervello funziona come una fabbrica in cui ogni reparto è addetto a una specifica operazione mentale, come la memoria."),
+(3,1337.5,"Come funzioniamo, come funziona la mente, come funziona il cervello?"),
+(4,1660.5,"Perciò il passaggio dalla fisiologia alla psicologia scientifica, autonoma, si compì nella seconda metà dell'Ottocento.")]
