@@ -1,0 +1,448 @@
+[
+ {
+  "id": "SG1",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/SG1.mp4",
+  "dur": 15.0,
+  "kind": "sigla",
+  "part": 1
+ },
+ {
+  "id": "CO",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/CO.mp4",
+  "dur": 19.595744680851062,
+  "kind": "cop",
+  "part": 1
+ },
+ {
+  "id": "D0",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/D0.mp4",
+  "dur": 110.62,
+  "kind": "doc",
+  "part": 1,
+  "src": [
+   0.03,
+   110.65
+  ]
+ },
+ {
+  "id": "AR",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/AR.mp4",
+  "dur": 35.76595744680851,
+  "kind": "ar",
+  "part": 1
+ },
+ {
+  "id": "T1",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/T1.mp4",
+  "dur": 4.6,
+  "kind": "titolo",
+  "part": 1,
+  "k": 1
+ },
+ {
+  "id": "D1",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/D1.mp4",
+  "dur": 183.03000000000003,
+  "kind": "doc",
+  "part": 1,
+  "k": 1,
+  "src": [
+   110.3,
+   293.33000000000004
+  ],
+  "cards": [
+   [
+    "Definizione di Psicologia: letteralmente significa \"Scienza dell'anima\" (dai termini greci psych\u00e9 e l\u00f3gos).",
+    110.45
+   ],
+   [
+    "Definizione scientifica: disciplina che studia il comportamento e i processi mentali dell'essere umano.",
+    213.4
+   ],
+   [
+    "Attivit\u00e0 mentali: operazioni intuitive come ricordare, ragionare e immaginare.",
+    226.46
+   ],
+   [
+    "Mente vs corpo: le attivit\u00e0 mentali si distinguono nettamente dalle funzioni puramente biologiche del corpo (es. respirazione, digestione).",
+    279.9
+   ]
+  ]
+ },
+ {
+  "id": "A1",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/A1.mp4",
+  "dur": 37.268085106382976,
+  "kind": "approf",
+  "part": 1,
+  "k": 1
+ },
+ {
+  "id": "MAP1",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/MAP1.mp4",
+  "dur": 30.55531914893617,
+  "kind": "mappa",
+  "part": 1,
+  "k": 1
+ },
+ {
+  "id": "PL1",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/PL1.mp4",
+  "dur": 46.559999999999995,
+  "kind": "pill",
+  "part": 1,
+  "k": 1
+ },
+ {
+  "id": "Q1",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/Q1.mp4",
+  "dur": 5.0,
+  "kind": "quiz",
+  "part": 1,
+  "k": 1,
+  "joff": 0.00075
+ },
+ {
+  "id": "T2",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/T2.mp4",
+  "dur": 4.6,
+  "kind": "titolo",
+  "part": 1,
+  "k": 2
+ },
+ {
+  "id": "D2",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/D2.mp4",
+  "dur": 524.8999999999999,
+  "kind": "doc",
+  "part": 1,
+  "k": 2,
+  "src": [
+   293.09000000000003,
+   819.1899999999999
+  ],
+  "cards": [
+   [
+    "Antica Grecia: Platone e Aristotele (V-IV secolo a.C.) sono i primi a interrogarsi sulla \"psiche\" e sul suo rapporto con il corpo.",
+    293.49
+   ],
+   [
+    "Il dualismo di Cartesio (1641):",
+    504.49
+   ],
+   [
+    "Sostiene l'esistenza di una netta differenza tra mente e corpo",
+    532.43
+   ],
+   [
+    "La mente \u00e8 considerata una e medesima, un'unit\u00e0 indivisibile che non perde nulla anche se al corpo viene tolto un arto",
+    540.27
+   ],
+   [
+    "Le facolt\u00e0 come volere, sentire e comprendere sono espressioni della stessa mente unica.",
+    655.65
+   ]
+  ]
+ },
+ {
+  "id": "A2",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/A2.mp4",
+  "dur": 36.84255319148936,
+  "kind": "approf",
+  "part": 1,
+  "k": 2
+ },
+ {
+  "id": "PL2",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/PL2.mp4",
+  "dur": 39.3191489361702,
+  "kind": "pill",
+  "part": 1,
+  "k": 2
+ },
+ {
+  "id": "Q2",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/Q2.mp4",
+  "dur": 5.0,
+  "kind": "quiz",
+  "part": 1,
+  "k": 2,
+  "joff": 0.00075
+ },
+ {
+  "id": "T3",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/T3.mp4",
+  "dur": 4.6,
+  "kind": "titolo",
+  "part": 1,
+  "k": 3
+ },
+ {
+  "id": "D3",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/D3.mp4",
+  "dur": 769.3899999999998,
+  "kind": "doc",
+  "part": 1,
+  "k": 3,
+  "src": [
+   819.83,
+   1589.2199999999998
+  ],
+  "cards": [
+   [
+    "Il substrato biologico: il cervello \u00e8 lo strumento biologico della mente e ogni sua area presiede a una specifica attivit\u00e0 mentale.",
+    819.83
+   ],
+   [
+    "Cervello ed emozioni: il caso di Phineas Gage (1848):",
+    1188.58
+   ],
+   [
+    "Un operaio edile sopravvive a un grave incidente: una barra di ferro gli trapassa il cranio",
+    1190.34
+   ],
+   [
+    "La lesione al cervello provoca un radicale cambiamento del suo carattere e della sua personalit\u00e0.",
+    1202.9
+   ],
+   [
+    "Importanza scientifica: dimostra il legame diretto tra specifiche aree cerebrali e le dimensioni affettive, emotive e sociali del comportamento.",
+    1450.43
+   ]
+  ]
+ },
+ {
+  "id": "A3",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/A3.mp4",
+  "dur": 36.41702127659574,
+  "kind": "approf",
+  "part": 1,
+  "k": 3
+ },
+ {
+  "id": "PL3",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/PL3.mp4",
+  "dur": 37.519999999999996,
+  "kind": "pill",
+  "part": 1,
+  "k": 3
+ },
+ {
+  "id": "Q3",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/Q3.mp4",
+  "dur": 5.0,
+  "kind": "quiz",
+  "part": 1,
+  "k": 3,
+  "joff": 0.00075
+ },
+ {
+  "id": "T4",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/T4.mp4",
+  "dur": 4.6,
+  "kind": "titolo",
+  "part": 1,
+  "k": 4
+ },
+ {
+  "id": "D4",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/D4.mp4",
+  "dur": 388.3899999999999,
+  "kind": "doc",
+  "part": 1,
+  "k": 4,
+  "src": [
+   1589.61,
+   1977.9999999999998
+  ],
+  "cards": [
+   [
+    "I precursori: i primi a porre le basi della psicologia come scienza autonoma furono i fisiologi, spostando l'attenzione dall'aspetto puramente biologico (hardware) a quello mentale (software).",
+    1589.8
+   ],
+   [
+    "Gustav Fechner (1801-1887): definisce la legge psicofisica fondamentale, stabilendo una relazione matematica tra l'intensit\u00e0 di uno stimolo fisico e quella della sensazione percepita.",
+    1784.5
+   ],
+   [
+    "Franciscus Donders (1818-1889): introduce il metodo dei tempi di reazione per misurare la durata delle operazioni mentali necessarie a rispondere a uno stimolo.",
+    1886.3
+   ]
+  ]
+ },
+ {
+  "id": "A4",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/A4.mp4",
+  "dur": 35.99148936170212,
+  "kind": "approf",
+  "part": 1,
+  "k": 4
+ },
+ {
+  "id": "MAP4",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/MAP4.mp4",
+  "dur": 32.257446808510636,
+  "kind": "mappa",
+  "part": 1,
+  "k": 4
+ },
+ {
+  "id": "PL4",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/PL4.mp4",
+  "dur": 34.839999999999996,
+  "kind": "pill",
+  "part": 1,
+  "k": 4
+ },
+ {
+  "id": "Q4",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/Q4.mp4",
+  "dur": 5.0,
+  "kind": "quiz",
+  "part": 1,
+  "k": 4,
+  "joff": 0.00075
+ },
+ {
+  "id": "T5",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/T5.mp4",
+  "dur": 4.6,
+  "kind": "titolo",
+  "part": 1,
+  "k": 5
+ },
+ {
+  "id": "D5",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/D5.mp4",
+  "dur": 328.3700000000001,
+  "kind": "doc",
+  "part": 1,
+  "k": 5,
+  "src": [
+   1977.6499999999999,
+   2306.02
+  ],
+  "cards": [
+   [
+    "Il primo laboratorio: Wilhelm Wundt inaugura a Lipsia nel 1879 il primo laboratorio di psicologia, rendendo la disciplina una scienza autonoma.",
+    1978.05
+   ],
+   [
+    "Lo strutturalismo (Edward Titchener):",
+    2130.86
+   ],
+   [
+    "Considera la mente come una struttura formata da un aggregato di elementi pi\u00f9 semplici",
+    2135.5
+   ],
+   [
+    "Lo scopo \u00e8 scomporre l'esperienza cosciente per individuare le connessioni tra le singole parti.",
+    2179.8
+   ]
+  ]
+ },
+ {
+  "id": "A5",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/A5.mp4",
+  "dur": 31.736170212765956,
+  "kind": "approf",
+  "part": 1,
+  "k": 5
+ },
+ {
+  "id": "MAP5",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/MAP5.mp4",
+  "dur": 28.427659574468084,
+  "kind": "mappa",
+  "part": 1,
+  "k": 5
+ },
+ {
+  "id": "PL5",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/PL5.mp4",
+  "dur": 29.279999999999998,
+  "kind": "pill",
+  "part": 1,
+  "k": 5
+ },
+ {
+  "id": "Q5",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/Q5.mp4",
+  "dur": 5.0,
+  "kind": "quiz",
+  "part": 1,
+  "k": 5,
+  "joff": 0.00075
+ },
+ {
+  "id": "T6",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/T6.mp4",
+  "dur": 4.6,
+  "kind": "titolo",
+  "part": 1,
+  "k": 6
+ },
+ {
+  "id": "D6",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/D6.mp4",
+  "dur": 175.75,
+  "kind": "doc",
+  "part": 1,
+  "k": 6,
+  "src": [
+   2306.02,
+   2481.77
+  ],
+  "cards": [
+   [
+    "Il funzionalismo (William James, 1890):",
+    2306.2
+   ],
+   [
+    "Si contrappone allo Strutturalismo",
+    2310.5
+   ],
+   [
+    "Studia a cosa servono i processi mentali (la loro funzione), descrivendo la vita mentale come un flusso continuo (\"corrente del pensiero\") indispensabile per l'adattamento all'ambiente.",
+    2362.9
+   ],
+   [
+    "La Gestalt: la forma dei dati sensoriali (Max Wertheimer, 1912):",
+    2397.85
+   ],
+   [
+    "Sostiene che la mente non percepisce singoli elementi isolati, ma organizza le informazioni in modo globale e strutturato (il tutto \u00e8 diverso dalla somma delle singole parti)",
+    2420.73
+   ],
+   [
+    "Studia i processi percettivi e cognitivi.",
+    2457.62
+   ]
+  ]
+ },
+ {
+  "id": "A6",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/A6.mp4",
+  "dur": 36.84255319148936,
+  "kind": "approf",
+  "part": 1,
+  "k": 6
+ },
+ {
+  "id": "PL6",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/PL6.mp4",
+  "dur": 37.08,
+  "kind": "pill",
+  "part": 1,
+  "k": 6
+ },
+ {
+  "id": "Q6",
+  "file": "/tmp/claude-0/s/604388703289/scratchpad/b/seg/Q6.mp4",
+  "dur": 5.0,
+  "kind": "quiz",
+  "part": 1,
+  "k": 6,
+  "joff": 0.00075
+ }
+]
