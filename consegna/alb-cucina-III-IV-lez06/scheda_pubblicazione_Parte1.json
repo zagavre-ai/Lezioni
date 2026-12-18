@@ -1,0 +1,237 @@
+{
+ "materia": "Laboratorio dei servizi enogastronomici · Settore Cucina",
+ "titolo": "Qualità · Parte 1",
+ "durata_s": 3149.62,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Alimento, classificazioni e nuove tipologie",
+   "inizio_s": 54.4,
+   "quiz_s": 1010.93
+  },
+  {
+   "n": 2,
+   "titolo": "Qualità alimentare e variabili di consumo",
+   "inizio_s": 1023.073,
+   "quiz_s": 1665.373
+  },
+  {
+   "n": 3,
+   "titolo": "Frodi, agromafie ed etichettatura",
+   "inizio_s": 1677.516,
+   "quiz_s": 2470.798
+  },
+  {
+   "n": 4,
+   "titolo": "Allergie, intolleranze e celiachia",
+   "inizio_s": 2482.941,
+   "quiz_s": 3136.981
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Alimento, classificazioni e nuove tipologie",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "testo": "Secondo il regolamento CE n. 178/2002, quali caratteristiche deve avere un alimento?",
+     "opzioni": [
+      "Essere commestibile, contenere almeno un principio nutritivo, avere caratteristiche organolettiche gradevoli e non contenere sostanze tossiche",
+      "Essere solo di origine vegetale e non trasformato",
+      "Essere sempre confezionato e industriale"
+     ],
+     "giusta": 0
+    },
+    {
+     "testo": "Quali sono i prodotti di quarta gamma?",
+     "opzioni": [
+      "Prodotti surgelati e congelati",
+      "Prodotti ortofrutticoli pronti al consumo, già lavati, tagliati e confezionati in atmosfera controllata o modificata",
+      "Prodotti freschi senza alcun trattamento"
+     ],
+     "giusta": 1
+    },
+    {
+     "testo": "Come si distinguono, per origine, i prodotti dal punto di vista merceologico?",
+     "opzioni": [
+      "Primari e accessori",
+      "Naturali e trasformati",
+      "Animale, vegetale e minerale"
+     ],
+     "giusta": 2
+    },
+    {
+     "testo": "Quando è obbligatoria in etichetta l'indicazione della presenza di OGM, cioè organismi geneticamente modificati?",
+     "opzioni": [
+      "Quando la percentuale supera lo 0,9% del prodotto",
+      "Sempre, anche in tracce",
+      "Solo per i prodotti biologici"
+     ],
+     "giusta": 0
+    },
+    {
+     "testo": "Quale riduzione del valore calorico deve avere un alimento light rispetto al prodotto convenzionale?",
+     "opzioni": [
+      "Almeno il 10%",
+      "Almeno il 30%",
+      "Almeno il 50%"
+     ],
+     "giusta": 1
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Qualità alimentare e variabili di consumo",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "testo": "Quali sono le variabili personali che influenzano le scelte alimentari?",
+     "opzioni": [
+      "Geografiche, culturali, religiose",
+      "Fisiologiche, sensoriali, psicologiche ed economiche",
+      "Sociali e climatiche"
+     ],
+     "giusta": 1
+    },
+    {
+     "testo": "Quale contesto è una variabile collettiva?",
+     "opzioni": [
+      "Il contesto religioso, che può imporre regimi alimentari specifici",
+      "Lo stato emotivo come lo stress",
+      "La disponibilità di denaro per l'acquisto"
+     ],
+     "giusta": 0
+    },
+    {
+     "testo": "Che cosa valuta la qualità chimica?",
+     "opzioni": [
+      "Il gusto e l'aroma",
+      "L'assenza di inquinanti come pesticidi o metalli pesanti e il corretto impiego di additivi",
+      "L'apporto di energia e di nutrienti"
+     ],
+     "giusta": 1
+    },
+    {
+     "testo": "Che cosa riguarda la qualità organolettica?",
+     "opzioni": [
+      "Gusto, aroma, colore, aspetto e consistenza percepiti attraverso i sensi",
+      "La ricerca di patogeni",
+      "Le norme internazionali ISO 9000"
+     ],
+     "giusta": 0
+    },
+    {
+     "testo": "Su che cosa si basa la qualità certificata?",
+     "opzioni": [
+      "Sui marchi DOP, IGP e STG",
+      "Sul rispetto di standard internazionali come la famiglia di norme ISO 9000",
+      "Sulle norme che disciplinano il settore alimentare"
+     ],
+     "giusta": 1
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Frodi, agromafie ed etichettatura",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "testo": "Perché il settore agroalimentare attira le agromafie?",
+     "opzioni": [
+      "Perché soddisfa bisogni primari, consente il controllo capillare del territorio e permette di riciclare proventi illeciti",
+      "Perché ha costi di produzione molto bassi",
+      "Perché non è soggetto ad alcuna norma"
+     ],
+     "giusta": 0
+    },
+    {
+     "testo": "In che anno è stato introdotto il reato di agropirateria?",
+     "opzioni": [
+      "2005",
+      "2012",
+      "2022"
+     ],
+     "giusta": 2
+    },
+    {
+     "testo": "Che cosa fa il progetto Libera Terra?",
+     "opzioni": [
+      "Importa prodotti dall'estero",
+      "Recupera terreni sottratti alla criminalità organizzata per convertirli a coltivazioni biologiche",
+      "Controlla le etichette dei prodotti"
+     ],
+     "giusta": 1
+    },
+    {
+     "testo": "Come devono essere indicati gli additivi in etichetta?",
+     "opzioni": [
+      "Solo con il nome",
+      "Con la funzione e con il nome o il numero a tre cifre preceduto dalla lettera E",
+      "Solo con la lettera E"
+     ],
+     "giusta": 1
+    },
+    {
+     "testo": "Che cos'è la DGA?",
+     "opzioni": [
+      "La dose giornaliera ammissibile di un additivo",
+      "La data di scadenza dell'alimento",
+      "La denominazione di origine garantita"
+     ],
+     "giusta": 0
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Allergie, intolleranze e celiachia",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "testo": "Che cosa sono le allergie alimentari?",
+     "opzioni": [
+      "Difficoltà a digerire una sostanza, con sintomi dopo molto tempo",
+      "Reazioni del sistema immunitario che insorgono rapidamente dopo l'ingestione di un alimento o di un suo componente",
+      "Disturbi dovuti alla carenza dell'enzima lattasi"
+     ],
+     "giusta": 1
+    },
+    {
+     "testo": "Quante sono le categorie principali di sostanze da segnalare obbligatoriamente?",
+     "opzioni": [
+      "Sette",
+      "Quattordici",
+      "Venti"
+     ],
+     "giusta": 1
+    },
+    {
+     "testo": "Da che cosa è scatenata la celiachia?",
+     "opzioni": [
+      "Dal lattosio",
+      "Dal glutine",
+      "Dalle uova"
+     ],
+     "giusta": 1
+    },
+    {
+     "testo": "Qual è l'unica terapia efficace per la celiachia?",
+     "opzioni": [
+      "Una dieta rigorosamente priva di glutine per tutta la vita",
+      "Una terapia con farmaci per alcuni mesi",
+      "Una dieta senza latte"
+     ],
+     "giusta": 0
+    },
+    {
+     "testo": "Per evitare la contaminazione crociata, che cosa si deve evitare?",
+     "opzioni": [
+      "Di usare contenitori dedicati",
+      "Di cuocere la pasta per celiaci nell'acqua già usata per la pasta comune",
+      "Di indossare divise pulite"
+     ],
+     "giusta": 1
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "soglia": 0.8,
+ "nota": "giusta = indice della risposta corretta nell'ordine del test della prof (la prima colonna); la piattaforma mescola le opzioni",
+ "domande": [
+  {
+   "testo": "Secondo il Regolamento CE n. 178/2002, come viene definito un alimento o prodotto alimentare?",
+   "opzioni": [
+    "Qualsiasi sostanza o prodotto trasformato, parzialmente trasformato o non trasformato, destinato a essere ingerito dagli esseri umani",
+    "Esclusivamente le sostanze fresche e non trasformate di origine vegetale",
+    "Solamente i prodotti industriali confezionati ad alto contenuto proteico",
+    "Sostanze sia commestibili sia tossiche purché destinate alla nutrizione animale",
+    "Qualsiasi liquido sintetico integrativo non commestibile ma utile per lo sport",
+    "Prodotti unicamente adatti a regimi dietetici prescritti dai medici"
+   ],
+   "giusta": 0
+  },
+  {
+   "testo": "Sotto il profilo dell'aspetto nutrizionale, come vengono definiti gli alimenti primari?",
+   "opzioni": [
+    "Alimenti utili ad assicurare una nutrizione ottimale e presenti nell'alimentazione quotidiana",
+    "Alimenti il cui consumo non è strettamente necessario per la salute dell'organismo",
+    "Prodotti che derivano esclusivamente dalla manipolazione e trasformazione industriale",
+    "Prodotti ortofrutticoli pronti al consumo immediato",
+    "Alimenti arricchiti con vitamine artificiali per sostituire i pasti principali",
+    "Sostanze minerali come l'acqua e il sale da cucina non trasformati"
+   ],
+   "giusta": 0
+  },
+  {
+   "testo": "Quale definizione descrive correttamente i prodotti di quarta gamma?",
+   "opzioni": [
+    "Prodotti ortofrutticoli pronti al consumo, già lavati, tagliati e confezionati in atmosfera controllata o modificata",
+    "Prodotti freschi o deperibili che non hanno subito alcun trattamento oltre alla refrigerazione",
+    "Prodotti che hanno subito trattamenti termici negativi inferiori allo zero come i surgelati",
+    "Prodotti precotti o semilavorati conservati rigorosamente sottovuoto",
+    "Prodotti ortofrutticoli grezzi da mondare prima dell'utilizzo in cucina",
+    "Alimenti liquidi pastorizzati o sterilizzati pronti all'uso"
+   ],
+   "giusta": 0
+  },
+  {
+   "testo": "Che cosa caratterizza i prodotti alimentari definiti di quinta gamma?",
+   "opzioni": [
+    "Prodotti precotti o semilavorati che hanno subito un trattamento termico e un successivo raffreddamento, conservati sottovuoto o in atmosfera protetta",
+    "Prodotti freschi ortofrutticoli lavati, tagliati e pronti da consumare crudi",
+    "Alimenti che hanno subito solo congelamento o surgelamento profondo senza previa cottura",
+    "Prodotti alimentari conservati esclusivamente tramite l'aggiunta di additivi chimici naturali",
+    "Prodotti essiccati e disidratati destinati a una lunghissima conservazione a temperatura ambiente",
+    "Alimenti primari destinati all'alimentazione quotidiana senza alcun trattamento termico"
+   ],
+   "giusta": 0
+  },
+  {
+   "testo": "Quale requisito deve soddisfare un alimento dietetico per essere classificato come light o leggero?",
+   "opzioni": [
+    "Presentare una riduzione del valore calorico di almeno il 30% rispetto al prodotto convenzionale grazie alla rimozione di grassi o zuccheri",
+    "Essere privo di qualsiasi tipo di additivo chimico artificiale o naturale",
+    "Contenere esclusivamente sfarinati di cereali non raffinati ad alto contenuto di fibre",
+    "Presentare una riduzione del valore calorico di almeno il 50% rispetto al prodotto biologico",
+    "Essere addizionato esclusivamente con micronutrienti come sali minerali e vitamine",
+    "Essere un alimento funzionale contenente probiotici e antiossidanti attivi"
+   ],
+   "giusta": 0
+  },
+  {
+   "testo": "Secondo la normativa europea, quando è obbligatoria l'indicazione della presenza di OGM in etichetta?",
+   "opzioni": [
+    "Qualora la percentuale superi lo 0,9% del prodotto",
+    "Solo se la presenza di OGM supera il 5% del peso complessivo",
+    "In ogni caso, a prescindere dalla percentuale o presenza di tracce nel prodotto",
+    "Quando la percentuale di OGM è compresa esclusivamente tra lo 0,1% e lo 0,5%",
+    "Esclusivamente se si tratta di prodotti di origine animale trattati con ingegneria genetica",
+    "Solo se il prodotto è destinato alla ristorazione collettiva o alle mense pubbliche"
+   ],
+   "giusta": 0
+  },
+  {
+   "testo": "In quale anno è stato introdotto in Italia il reato di agropirateria per tutelare il patrimonio enogastronomico nazionale dalle frodi?",
+   "opzioni": [
+    "2022",
+    "2005",
+    "2007",
+    "2011",
+    "2002",
+    "2015"
+   ],
+   "giusta": 0
+  },
+  {
+   "testo": "A cosa si riferisce la dimensione della qualità di origine di un alimento?",
+   "opzioni": [
+    "Ai marchi di tutela come DOP, IGP e STG che riconoscono l'originalità e il legame con il territorio",
+    "All'assenza totale di inquinanti come pesticidi e metalli pesanti nel prodotto finale",
+    "All'apporto quantitativo di energia e alla combinazione bilanciata dei nutrienti",
+    "Al rispetto delle norme ISO 9000 per la gestione dei processi aziendali",
+    "All'assenza di batteri patogeni verificata tramite indagini microbiologiche di laboratorio",
+    "Al solo rispetto delle regole del pacchetto igiene e dell'autocontrollo HACCP"
+   ],
+   "giusta": 0
+  },
+  {
+   "testo": "Per quale concentrazione di anidride solforosa e solfiti scatta l'obbligo di segnalazione come allergene in etichetta?",
+   "opzioni": [
+    "In concentrazioni superiori a 10 mg/kg",
+    "In qualsiasi concentrazione, anche inferiore a 1 mg/kg",
+    "Solamente se superano i 100 mg/kg nel prodotto finito",
+    "In concentrazioni comprese esclusivamente tra 2 e 5 mg/kg",
+    "Esclusivamente quando vengono utilizzati nei salumi in combinazione con i nitriti",
+    "Solo nei prodotti biologici certificati a livello europeo"
+   ],
+   "giusta": 0
+  },
+  {
+   "testo": "Quale limite di glutine impone la normativa europea per poter riportare in etichetta la dicitura senza glutine?",
+   "opzioni": [
+    "Meno di 20 mg/kg",
+    "Meno di 10 mg/kg",
+    "Meno di 50 mg/kg",
+    "0 mg/kg",
+    "Meno di 0,9% del peso complessivo del cereale utilizzato",
+    "Meno di 100 mg/kg con l'obbligo della spiga barrata verde"
+   ],
+   "giusta": 0
+  },
+  {
+   "testo": "Quale requisito di storicità e tradizione deve possedere un alimento o ricetta per essere considerato tipico o inserito nei PAT?",
+   "opzioni": [
+    "Una presenza consolidata nella comunità da almeno 25 anni",
+    "Una presenza documentata sul territorio da almeno 50 anni",
+    "L'utilizzo di ricette storiche risalenti a prima del 1997 valutate dall'EFSA",
+    "Una produzione ininterrotta nel comune d'origine da almeno 10 anni",
+    "La certificazione ISO 22005 sulla rintracciabilità di filiera da almeno 15 anni",
+    "Una coltivazione biologica certificata da almeno 30 anni senza pesticidi"
+   ],
+   "giusta": 0
+  },
+  {
+   "testo": "Quale norma internazionale della famiglia ISO definisce le regole per il sistema di rintracciabilità nelle filiere agroalimentari?",
+   "opzioni": [
+    "ISO 22005",
+    "ISO 9001",
+    "ISO 14001",
+    "ISO 22000",
+    "UNI 10854",
+    "ISO 9000"
+   ],
+   "giusta": 0
+  },
+  {
+   "testo": "Qual è la prima fase in assoluto delle cinque fasi preliminari per l'applicazione del sistema HACCP?",
+   "opzioni": [
+    "Formazione del gruppo HACCP o HACCP Team individuando le persone responsabili",
+    "Descrizione accurata di ogni prodotto offerto alla clientela",
+    "Determinazione del diagramma di flusso che illustra la sequenza produttiva",
+    "Indicazione della destinazione d'uso per identificare i gruppi di consumatori sensibili",
+    "Verifica sul luogo di lavoro della validità del diagramma di flusso",
+    "Identificazione dei pericoli biologici, chimici e fisici associati a tutte le fasi"
+   ],
+   "giusta": 0
+  }
+ ]
+}

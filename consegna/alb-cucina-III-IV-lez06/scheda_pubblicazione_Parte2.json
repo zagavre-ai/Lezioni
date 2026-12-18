@@ -1,0 +1,123 @@
+{
+ "materia": "Laboratorio dei servizi enogastronomici · Settore Cucina",
+ "titolo": "Qualità · Parte 2",
+ "durata_s": 2016.28,
+ "argomenti": [
+  {
+   "n": 5,
+   "titolo": "Marchi di qualità, sostenibilità e certificazioni",
+   "inizio_s": 85.767,
+   "quiz_s": 963.805
+  },
+  {
+   "n": 6,
+   "titolo": "HACCP e sicurezza alimentare",
+   "inizio_s": 975.948,
+   "quiz_s": 1825.118
+  }
+ ],
+ "quiz": {
+  "Q5": {
+   "title": "Quiz 5 · Marchi di qualità, sostenibilità e certificazioni",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "testo": "Che cosa indica la sigla DOP?",
+     "opzioni": [
+      "Denominazione di origine protetta: tutte le fasi avvengono in un'area geografica delimitata",
+      "Indicazione geografica protetta: almeno una fase avviene in una zona specifica",
+      "Specialità tradizionale garantita"
+     ],
+     "giusta": 0
+    },
+    {
+     "testo": "Da quanti anni deve essere consolidata la presenza di un prodotto per essere considerato tipico?",
+     "opzioni": [
+      "Da almeno dieci anni",
+      "Da almeno venticinque anni",
+      "Da almeno cinquant'anni"
+     ],
+     "giusta": 1
+    },
+    {
+     "testo": "In che cosa confluiscono i vini DOCG e DOC?",
+     "opzioni": [
+      "Nella categoria europea IGP",
+      "Nella categoria europea STG",
+      "Nella categoria europea DOP"
+     ],
+     "giusta": 2
+    },
+    {
+     "testo": "Che cosa misura la water footprint?",
+     "opzioni": [
+      "Il volume d'acqua dolce utilizzata nella produzione",
+      "Le emissioni di gas a effetto serra",
+      "Il consumo di suolo"
+     ],
+     "giusta": 0
+    },
+    {
+     "testo": "Che differenza c'è tra tracciabilità e rintracciabilità?",
+     "opzioni": [
+      "La tracciabilità segue il prodotto in avanti partendo dalle materie prime, la rintracciabilità ricostruisce il percorso all'indietro",
+      "Sono la stessa cosa",
+      "La tracciabilità è obbligatoria solo per i vini"
+     ],
+     "giusta": 0
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · HACCP e sicurezza alimentare",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "testo": "Quante sono le fasi preliminari del piano di autocontrollo HACCP?",
+     "opzioni": [
+      "Tre",
+      "Cinque",
+      "Sette"
+     ],
+     "giusta": 1
+    },
+    {
+     "testo": "Quanti sono i principi fondamentali del sistema HACCP?",
+     "opzioni": [
+      "Cinque",
+      "Sette",
+      "Dieci"
+     ],
+     "giusta": 1
+    },
+    {
+     "testo": "Che cosa sono i limiti critici?",
+     "opzioni": [
+      "I valori da rispettare, come la temperatura di conservazione, i tempi di cottura o la quantità di acqua presente",
+      "Le sanzioni previste dalla legge",
+      "I punti dove il pericolo non esiste"
+     ],
+     "giusta": 0
+    },
+    {
+     "testo": "Che cosa si fa se il monitoraggio individua un punto fuori controllo?",
+     "opzioni": [
+      "Si registra il dato e si aspetta",
+      "Si attuano immediatamente le azioni correttive",
+      "Si chiude l'attività per sempre"
+     ],
+     "giusta": 1
+    },
+    {
+     "testo": "Che cosa significa OSA?",
+     "opzioni": [
+      "Organo di sorveglianza alimentare",
+      "Operatore del settore alimentare",
+      "Ordine di sicurezza alimentare"
+     ],
+     "giusta": 1
+    }
+   ]
+  }
+ }
+}
