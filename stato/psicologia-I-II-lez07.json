@@ -1,7 +1,7 @@
 {
  "tag": "psicologia-I-II-lez07",
  "parti": {},
- "manca": "",
+ "manca": "voci Kore e approvazione quiz; montaggio con segnaposto in corso",
  "serve_master": [
   {
    "quando": "18/12 22:47",
@@ -14,9 +14,13 @@
   {
    "quando": "18/12 22:48",
    "testo": "Presa. Video originale 1092x614, webcam circa 250x140 px: nel riquadro 4:3 412x309 sarà ingrandita 2,2x (morbida). Procedo con ritaglio 4:3. Trascrizione in corso. Testi voci Kore: li mando appena fissati i tagli."
+  },
+  {
+   "quando": "18/12 23:09",
+   "testo": "voci da generare: ramo voci-psicologia-I-II-lez07, scambio/psicologia-I-II-lez07/testi_voci.json (21 voci). Da approvare anche quiz_argomenti.json. Proposta di taglio da confermare: per ordine tematico sposto 12:45-13:53 (organizzazione del tempo, detto in anticipo) nell'argomento 3 e tolgo 'Torniamo pure indietro' (0,9 s); nessuna parola cambiata. Nota: nella lezione 7 il PDF del docente sono i 4 compiti."
   }
  ],
  "domande_sara": [],
  "note": [],
- "aggiornato": "2026-12-18 22:48:09"
+ "aggiornato": "2026-12-18 23:09:29"
 }
