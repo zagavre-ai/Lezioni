@@ -2,7 +2,12 @@
  "tag": "alb-alimentazione-III-IV-lez02",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "18/12 10:11",
+   "testo": "voci e immagini da generare: ramo voci-alb-alimentazione-III-IV-lez02, scambio/alb-alimentazione-III-IV-lez02/testi_voci.json (26 voci V_*) e immagini.json (10 acquerelli). Domande: 1) nome materia: il PDF della prof scrive 'Scienze e cultura dell'alimentazione', il vostro avvio 'Scienza e cultura'; uso 'Scienza e cultura dell'alimentazione' (refuso del PDF corretto) salvo vostro avviso. 2) una sola Parte (~65 min): niente compiti nel materiale. 3) mappe: solo le 2 del PDF (filiera, contaminazione); niente mappa finale inventata."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 15/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-18 09:57:23"
+ "aggiornato": "2026-12-18 10:11:49"
 }
