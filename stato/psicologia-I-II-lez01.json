@@ -1,6 +1,10 @@
 {
  "tag": "psicologia-I-II-lez01",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -17,7 +21,11 @@
   {
    "quando": "18/12 11:57",
    "testo": "avvio 18/12, modello approvato"
+  },
+  {
+   "quando": "18/12 12:13",
+   "testo": "pezzi in montaggio (modello 18/12); voci nuove richieste alla master; attendo voci, sigla, quiz approvati"
   }
  ],
- "aggiornato": "2026-12-18 12:08:15"
+ "aggiornato": "2026-12-18 12:13:32"
 }
