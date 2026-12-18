@@ -1,0 +1,35 @@
+{
+ "tag": "psicologia-I-II-lez01",
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
+ "manca": "",
+ "serve_master": [
+  {
+   "quando": "18/12 11:59",
+   "testo": "Release psicologia-I-II-materiale NON pubblicata (404): mi servono zip MAPPE e SLIDE del prof. Sigla Psicologia non ancora su main (uso segnaposto 15 s). Intanto scarico video, riuso trascrizione/tagli/quiz dai rami vecchi e parto dal modello src/ di lavoro-storia-arte-V-lez06."
+  },
+  {
+   "quando": "18/12 12:08",
+   "testo": "voci da generare: ramo voci-psicologia-I-II-lez01, scambio/psicologia-I-II-lez01/testi_voci.json (chiavi nuove: B0_BENVENUTO, P1-P5, GL_GLOSSARIO, F_RIPASSO_FINALE, V_VERIFICA; riuso AN1,AN3-AN9 gia fatte). Il prof non ha compiti per questa lezione (release senza compiti): se ci sono, mandateli. Mappe del prof assenti: si chiude ogni argomento con la pillola."
+  }
+ ],
+ "domande_sara": [],
+ "note": [
+  {
+   "quando": "18/12 11:57",
+   "testo": "avvio 18/12, modello approvato"
+  },
+  {
+   "quando": "18/12 12:13",
+   "testo": "pezzi in montaggio (modello 18/12); voci nuove richieste alla master; attendo voci, sigla, quiz approvati"
+  },
+  {
+   "quando": "18/12 12:41",
+   "testo": "pronta con voci segnaposto (43 min, 1 Parte). Attende voci Kore nuove (B0,P1-P5,GL,F,V) e sigla Psicologia; poi sostituisco, unica codifica e controlli. Script su lavoro-psicologia-I-II-lez01/src18"
+  }
+ ],
+ "aggiornato": "2026-12-18 12:41:57"
+}
