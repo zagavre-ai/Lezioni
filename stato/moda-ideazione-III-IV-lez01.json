@@ -2,7 +2,12 @@
  "tag": "moda-ideazione-III-IV-lez01",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "18/12 10:06",
+   "testo": "voci e immagini da generare: sul ramo voci-moda-ideazione-III-IV-lez01 ho aggiunto in testi_voci.json INTRO2 (benvenuto senza il nome della prof), B1 (ponte 'Torniamo dalla professoressa'), A1-A9 (approfondimenti, ~45 s l'uno) e 6 acquerelli in immagini.json. Riuso le voci vecchie R1-R9, GL1, RF1, FIN1 e lo scambio resta da controllare. NOTA: nel PDF della prof NON ci sono mappe concettuali: per CLAUDE.md §6 niente mappe, ogni argomento chiude con la pillola. Nel rilascio non ci sono compiti: niente intro Compiti."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 15/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-18 09:57:33"
+ "aggiornato": "2026-12-18 10:06:30"
 }
