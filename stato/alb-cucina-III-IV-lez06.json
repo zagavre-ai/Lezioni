@@ -1,6 +1,10 @@
 {
  "tag": "alb-cucina-III-IV-lez06",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -14,6 +18,10 @@
   {
    "quando": "18/12 08:35",
    "testo": "Una sola voce da rifare: VERIFICA_INTRO dice 'quindici domande' ma il test Excel della prof ne ha TREDICI. Ho aggiunto VERIFICA_INTRO_R2 (testo corretto) in testi_voci.json sul ramo voci. Monto con la vecchia e sostituisco appena arriva. Acquerelli: IMG_ALLERGENI contiene la parola tedesca 'Milch' e IMG_GAMME ha 'PISSELLI' sulla busta: non li uso. Altre voci OK, montaggio in corso."
+  },
+  {
+   "quando": "18/12 11:27",
+   "testo": "Consegnata sul ramo revisione-alb-cucina-III-IV-lez06. Parte 1 (52,5 min) e Parte 2 (33,6 min): controllo rapido OK. Mancano: voce VERIFICA_INTRO_R2 (il test ha 13 domande, la voce dice quindici); nessun compito nella lezione. Difetto non bloccante: nella pillola dell'Argomento 6 la scritta mostra H A C C P staccato. Dettagli in RAPPORTO_REVISIONE.md."
   }
  ],
  "domande_sara": [],
@@ -31,5 +39,5 @@
    "testo": "Pronti: trascrizione, tagli per 6 argomenti, slide con card allineate, tondo e audio prof ripuliti (prova OK). In attesa di voci/acquerelli per le scene Kore. Non chiudo in 2h30: chiedo di spostare ad altra chat dispensa+PDF mappe+sottotitoli; montaggio Kore resta a me. Lavoro salvato su voci-alb-cucina-III-IV-lez06/lavoro."
   }
  ],
- "aggiornato": "2026-12-18 08:35:10"
+ "aggiornato": "2026-12-18 11:27:21"
 }
