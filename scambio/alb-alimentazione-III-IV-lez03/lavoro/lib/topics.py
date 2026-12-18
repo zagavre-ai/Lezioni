@@ -1,0 +1,22 @@
+# argomenti: pezzi (video, inizio_segmento, fine_segmento) presi dalla trascrizione; unità del PDF (indici in unita.json)
+T = [
+ dict(n=0, nome='Introduzione', titolo='Introduzione', pezzi=[(1,1.4,63.0)], unita=[2], chiavi=[]),
+ dict(n=1, nome='struttura', titolo='Struttura e classificazione dei cereali', pezzi=[(1,63.9,362.9)], unita=(3,17),
+      chiavi=['Cariosside','Crusca','Endosperma','Germe','Glutine']),
+ dict(n=2, nome='storia', titolo='La storia dei cereali', pezzi=[(1,365.2,547.2)], unita=(18,23),
+      chiavi=['Medio Oriente','Maya e Inca','1492','Silos con azoto']),
+ dict(n=3, nome='frumento', titolo='Il frumento e il valore nutritivo', pezzi=[(1,548.8,858.5)], unita=(24,41),
+      chiavi=['Grano tenero','Grano duro','Grani antichi','Glucidi','Protidi']),
+ dict(n=4, nome='molitura', titolo='La molitura e le farine', pezzi=[(1,859.4,1453.6)], unita=(42,63),
+      chiavi=['Molitura','Abburattamento','Tipi di farina','Forza W','Conservazione']),
+ dict(n=5, nome='panepasta', titolo='Il pane e la pasta', pezzi=[(1,1454.2,1620.3),(2,0.0,418.1)], unita=(64,98),
+      chiavi=['Pane','Maillard','Pasta','Trafilatura','Celiachia']),
+ dict(n=6, nome='riso', titolo='Il riso', pezzi=[(2,419.4,658.8)], unita=(99,120),
+      chiavi=['Indica','Japonica','Riseria','Parboiled','Senza glutine']),
+ dict(n=7, nome='mais', titolo='Il mais', pezzi=[(2,659.6,988.8)], unita=(121,140),
+      chiavi=['America Centrale','Amido','Niacina','Pellagra','Derivati']),
+ dict(n=8, nome='orzo', titolo='Orzo e cereali minori', pezzi=[(2,989.6,1299.7)], unita=(141,164),
+      chiavi=['Orzo','Malto','Avena','Betaglucani','Pseudocereali']),
+ dict(n=9, nome='tuberi', titolo='I tuberi', pezzi=[(2,1300.2,1618.9)], unita=(165,180),
+      chiavi=['Patata','Solanina','Manioca','Tapioca','Topinambur']),
+]
