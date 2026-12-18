@@ -2,7 +2,12 @@
  "tag": "psicologia-I-II-lez05",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "18/12 20:55",
+   "testo": "voci da generare: scambio/psicologia-I-II-lez05/testi_voci.json sul ramo voci-psicologia-I-II-lez05 (18 voci, tutte insieme). Nessuna immagine da generare. Intanto monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 18/12, modello approvato"
   }
  ],
- "aggiornato": "2026-12-18 20:45:40"
+ "aggiornato": "2026-12-18 20:55:13"
 }
