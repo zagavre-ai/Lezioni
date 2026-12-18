@@ -1,6 +1,7 @@
-Richiesta voci Kore · alb-alimentazione-III-IV-lez02
-- 13 voci: saluto INTRO1, mappe M1..M9, mappa finale MF, glossario GL1, ripasso finale RF1.
-- Le mappe usano la voce per mostrare un ramo alla volta: ogni voce è una lista di frasi (la prima è il titolo, poi una frase per ramo). Va bene che le frasi restino separate da una pausa breve: servono gli inizi di ogni frase.
-- Sigle da leggere come si scrivono in italiano: HACCP = acca a ci ci pi; ISO = iso; DOP = dop; IGP = i gi pi; STG = esse ti gi; NAS = nas; OSA = osa; RFID = erre effe i di; CREA = crea; SINU = sinu; LARN = larn; INRAN = inran; EFSA = efsa; OMS = o emme esse; FAO = fao; FDA = effe di a; UNICEF = unicef; MASAF = masaf.
-- Parole straniere: food security = fud sechiùriti; food safety = fud sèifti; Maillard = maiàr; japonica = giapònica; kamut = kàmut; parboiled = parbòild; maizena = maizèna; Liebig = lìbig; Lavoisier = lavuasiè; Pasteur = pastèr.
-- Testi approvati da Sara il (data in DECISIONI): vedere il messaggio dello stato.
+Richiesta voci e immagini · alb-alimentazione-III-IV-lez02 · modello Gonna (18/12)
+- 26 voci Kore nuove (testi_voci.json, nomi V_*): saluto V_W1, elenco argomenti V_W2, 9 approfondimenti V_A1..V_A9, 9 ripassi V_R1..V_R9 (una frase per riga, le righe si accendono), 2 mappe V_M1 V_M2 (frasi corte, un riquadro a frase), V_QUIZ (comune a tutti i quiz), V_VER, V_GL, V_RF.
+- 10 acquerelli (immagini.json): copertina + uno per ogni approfondimento A1..A9. Soggetto intero con margine, nessuna scritta.
+- Il vecchio testi_voci.json di novembre è in testi_voci_novembre_vecchio.json (non serve rigenerarlo).
+- Pronuncia: HACCP = acca a ci ci pi; ISO = iso; DOP = dop; IGP = i gi pi; STG = esse ti gi; NAS = nas; OSA = osa; RFID = erre effe i di; INRAN = inran; GDO = gi di o; PAT = pat; Deco = dèco.
+- Inglese/latino: food security = fud sechiùriti; food safety = fud sèifti; from farm to fork, Hazard Analysis Critical Control Point, International Organization for Standardization, Slow Food = inglese; Salmonella e Listeria = latino; E centoventi = «e centoventi».
+- Le frasi di ripasso (V_R*) e delle mappe (V_M*) vanno lette con una pausa breve tra una frase e l'altra: servono gli inizi di ogni frase.
