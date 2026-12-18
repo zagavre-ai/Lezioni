@@ -2,7 +2,12 @@
  "tag": "psicologia-I-II-lez01",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "18/12 11:59",
+   "testo": "Release psicologia-I-II-materiale NON pubblicata (404): mi servono zip MAPPE e SLIDE del prof. Sigla Psicologia non ancora su main (uso segnaposto 15 s). Intanto scarico video, riuso trascrizione/tagli/quiz dai rami vecchi e parto dal modello src/ di lavoro-storia-arte-V-lez06."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 18/12, modello approvato"
   }
  ],
- "aggiornato": "2026-12-18 11:57:39"
+ "aggiornato": "2026-12-18 11:59:19"
 }
