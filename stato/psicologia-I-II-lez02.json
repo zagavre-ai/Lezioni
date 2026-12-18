@@ -2,7 +2,12 @@
  "tag": "psicologia-I-II-lez02",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "18/12 12:03",
+   "testo": "voci da generare: sul ramo voci-psicologia-I-II-lez02, scambio/psicologia-I-II-lez02/testi_voci.json. Nuove: INTRO2, S2, A1-A10, MAP1/4/5/7/8/9/10, SPIEGONE (20 voci, ~1460 parole). Riuso le vecchie RIP,S3-S10,GL1,RF1 gia' in vox/. Vedi NOTA_CHAT.txt. Lezione ~59 min di parlato: prevedo 2 Parti. Nel materiale del prof non ci sono compiti. La release psicologia-I-II-materiale e' ancora in bozza (draft) ma leggibile."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 18/12, modello approvato"
   }
  ],
- "aggiornato": "2026-12-18 11:58:03"
+ "aggiornato": "2026-12-18 12:03:02"
 }
