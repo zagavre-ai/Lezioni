@@ -1,6 +1,196 @@
 {
  "tag": "alb-cucina-III-IV-lez08",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA",
+   "voci": "kore",
+   "quiz_ok": "si",
+   "fermi_ok": "si",
+   "sub_ok": "si",
+   "video": "Laboratorio_servizi_enogastronomici_cucina_Lez8_Parte1_1080p.mp4",
+   "durata_s": 2481.8,
+   "durata": "41:21.8",
+   "fotogrammi": 74445,
+   "fotogrammi_attesi": 74454,
+   "peso_MB": 215.3,
+   "vtt": "Lez8_Parte1.vtt",
+   "scheda": {
+    "materia": "Laboratorio dei servizi enogastronomici - Settore Cucina",
+    "titolo": "Menù",
+    "parte": 1,
+    "durata_s": 2481.8,
+    "argomenti": [
+     {
+      "n": 1,
+      "titolo": "Il marketing ristorativo e la clientela",
+      "inizio_s": 56.5,
+      "quiz_s": 1515.433,
+      "quiz_domande_s": [
+       1515.433,
+       1539.7,
+       1561.9,
+       1576.667,
+       1592.367
+      ],
+      "quiz": [
+       {
+        "domanda": "Che cosa fa un'azienda di ristorazione orientata al mercato?",
+        "opzioni": [
+         "Analizza prima i bisogni dei clienti, poi costruisce offerta e menù",
+         "Predispone il servizio e cerca di venderlo in un secondo momento",
+         "Si occupa solo di ridurre i costi"
+        ],
+        "giusta": 0,
+        "spiegazione": "Analizza prima i bisogni dei clienti e poi costruisce l'offerta."
+       },
+       {
+        "domanda": "Quali sono le quattro P del marketing mix?",
+        "opzioni": [
+         "Product, price, place, promotion",
+         "Price, packaging, place, publicity",
+         "Product, profit, people, promotion"
+        ],
+        "giusta": 0,
+        "spiegazione": "Product, price, place, promotion."
+       },
+       {
+        "domanda": "Che cosa mette al centro la teoria delle quattro C?",
+        "opzioni": [
+         "Il fornitore",
+         "Il cliente",
+         "L'azienda"
+        ],
+        "giusta": 1,
+        "spiegazione": "Sposta l'attenzione dall'azienda al cliente."
+       },
+       {
+        "domanda": "Qual è il primo punto di ogni piano di marketing?",
+        "opzioni": [
+         "La stampa del menù",
+         "La scelta dei fornitori",
+         "L'analisi del mercato"
+        ],
+        "giusta": 2,
+        "spiegazione": "Il primo punto è l'analisi del mercato."
+       },
+       {
+        "domanda": "Come si chiama tecnicamente il tipo di clientela?",
+        "opzioni": [
+         "Brigata",
+         "Target",
+         "Packaging"
+        ],
+        "giusta": 1,
+        "spiegazione": "Il tipo di clientela si chiama target."
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "titolo": "Regimi alimentari, gestione della clientela e promozione",
+      "inizio_s": 1606.067,
+      "quiz_s": 2384.433,
+      "quiz_domande_s": [
+       2384.433,
+       2403.8,
+       2426.0,
+       2442.5,
+       2460.2
+      ],
+      "quiz": [
+       {
+        "domanda": "Che cosa è la dieta iposodica?",
+        "opzioni": [
+         "Una dieta con ridotto contenuto di fibre",
+         "Una dieta per soggetti sottopeso",
+         "Una dieta per ipertesi e persone con insufficienze cardiache"
+        ],
+        "giusta": 2,
+        "spiegazione": "È la dieta per ipertesi e cardiopatici."
+       },
+       {
+        "domanda": "Quali sono le categorie di clienti in base al rapporto con l'impresa?",
+        "opzioni": [
+         "Potenziali, casuali, saltuari, fidelizzati",
+         "Gourmet, foodie, business, turista",
+         "Fedeli, attivi, dormienti, persi"
+        ],
+        "giusta": 0,
+        "spiegazione": "Potenziali, casuali, saltuari e fidelizzati."
+       },
+       {
+        "domanda": "In che cosa consiste lo storytelling?",
+        "opzioni": [
+         "Nell'invio di buoni sconto",
+         "Nella stampa del menù",
+         "Nel racconto della filosofia, della storia e delle esperienze del locale"
+        ],
+        "giusta": 2,
+        "spiegazione": "È il racconto della filosofia del locale."
+       },
+       {
+        "domanda": "Che cosa raccoglie il database del portafoglio clienti?",
+        "opzioni": [
+         "Nomi, contatti e preferenze di chi ha interagito con il locale",
+         "Solo i prezzi dei concorrenti",
+         "Le ricette dello chef"
+        ],
+        "giusta": 0,
+        "spiegazione": "Nomi, contatti e preferenze."
+       },
+       {
+        "domanda": "Che cosa sono le schede di guest satisfaction?",
+        "opzioni": [
+         "Schede delle ricette",
+         "Schede dei fornitori",
+         "Schede compilate dai clienti per monitorare la loro soddisfazione"
+        ],
+        "giusta": 2,
+        "spiegazione": "Monitorano il grado di soddisfazione dei clienti."
+       }
+      ]
+     }
+    ]
+   },
+   "timeline": [
+    [
+     "T1",
+     56.5,
+     6.3
+    ],
+    [
+     "Q1_1",
+     1515.433,
+     24.267
+    ],
+    [
+     "Q1_2",
+     1539.7,
+     22.2
+    ],
+    [
+     "Q1_3",
+     1561.9,
+     14.767
+    ],
+    [
+     "Q1_4",
+     1576.667,
+     15.7
+    ],
+    [
+     "Q1_5",
+     1592.367,
+     13.7
+    ],
+    [
+     "T2",
+     1606.067,
+     7.667
+    ]
+   ]
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -37,7 +227,11 @@
   {
    "quando": "16/12 10:16",
    "testo": "Pronti: 42 pezzi della prof (52,4 min) con tondo e card, schede blu, mappe BES, inserti, quiz, verifica, dispensa, strumenti di assemblaggio (anteprima senza voci: Parte 1 circa 39 min, Parte 2 circa 38 min). Mi fermo: mancano solo le voci Kore e i 10 acquerelli. Lavoro salvato sul ramo lavoro-alb-cucina-III-IV-lez08."
+  },
+  {
+   "quando": "18/12 11:52",
+   "testo": "consegna su revisione-alb-cucina-III-IV-lez08: controllo rapido OK, rapporto con cosa non verificato"
   }
  ],
- "aggiornato": "2026-12-18 10:55:29"
+ "aggiornato": "2026-12-18 11:52:53"
 }
