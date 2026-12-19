@@ -2,7 +2,12 @@
  "tag": "psicologia-I-II-lez12",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "19/12 13:18",
+   "testo": "voci da generare: scambio/psicologia-I-II-lez12/testi_voci.json sul ramo voci-psicologia-I-II-lez12 (27 voci, circa 1300 parole). Domanda: le mappe del prof sono 12 (5 numerate senza domanda + 7 con domanda). Uso le 5 numerate con titolo-domanda scritto da me, ok? Nota: nella mappa 4 compare 'effetto sé-altro', da confermare col prof. Il video del prof ha la webcam piccola (circa 240x150 px): nel riquadro 4:3 verra' morbida."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 18/12, modello approvato"
   }
  ],
- "aggiornato": "2026-12-19 13:09:49"
+ "aggiornato": "2026-12-19 13:18:25"
 }
