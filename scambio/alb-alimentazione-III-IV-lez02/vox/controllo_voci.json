@@ -1,0 +1,161 @@
+{
+ "V_W1": {
+  "somiglianza": 1.0,
+  "durata_s": 5.25,
+  "bordo_fine": 0.0,
+  "trascrizione": "Benvenuti alla lezione di Scienza e Cultura dell'alimentazione. Sicurezza Alimentare.",
+  "gruppo": true
+ },
+ "V_QUIZ": {
+  "somiglianza": 1.0,
+  "durata_s": 7.15,
+  "bordo_fine": 0.0,
+  "trascrizione": "Mettiti alla prova. Cinque domande. Per continuare, serve almeno l'80% di risposte giuste.",
+  "gruppo": true
+ },
+ "V_VER": {
+  "somiglianza": 1.0,
+  "durata_s": 7.15,
+  "bordo_fine": 0.0,
+  "trascrizione": "Verifica finale. Rispondi alle 9 domande. Per superarla serve almeno l'80% di risposte giuste.",
+  "gruppo": true
+ },
+ "V_W2": {
+  "somiglianza": 0.96,
+  "durata_s": 22.58,
+  "bordo_fine": 0.0,
+  "trascrizione": "In questa lezione vedremo le buone pratiche e la filiera, le categorie di alimenti, le norme ISO, cioè gli standard internazionali, e il sistema HCP, cioè l'analisi dei pericoli e dei punti critici di controllo, le certificazioni, l'etichetta e le frodi. La degostazione e la carta di Milano."
+ },
+ "V_A1": {
+  "somiglianza": 0.931,
+  "durata_s": 39.11,
+  "bordo_fine": 0.0,
+  "trascrizione": "Sai che cosa succede a una mozzarella lasciata fuori dal frigorifero per tante ore d'estate? La sua struttura crea un ambiente favorevole ai microorganismi patogeni, e l'alimenta dovrà essere scartato. Lo stesso vale per una vaschetta forata. Non sappiamo quando sia bucata, né che cosa contiene, quindi vai l'innata. E in cottura. Il grado di cottura si aggira tra i 65 e i 75 gradi, a seconda del pezzo. Sotto quella temperatura alcuni microorganismi sopravvivono e possono proliferare ancora di più. Conservare, controllare e cuocere bene. Sono le buone pratiche degli OSA, cioè gli operatori del settore alimentare."
+ },
+ "V_A3": {
+  "somiglianza": 0.987,
+  "durata_s": 39.56,
+  "bordo_fine": 0.0,
+  "trascrizione": "Frutta e verdure fresche si mangiano crude oppure dopo una semplice cottura. Sono sostanze alimentari, cioè alimenti naturali, perché non subiscono modifiche industriali. Il formaggio, il vino e il salume sono prodotti alimentari, cioè alimenti trasformati. La tecnologia li modifica per farli durare nel tempo o per creare prodotti nuovi dalle materie prime. E per funzione? Gli alimenti energetici apportano glucidi e lipidi. I plastici sono ricchi di proteine. I regolativi protettivi di vitamine, sali minerali e fitocomposti."
+ },
+ "V_A2": {
+  "somiglianza": 0.99,
+  "durata_s": 39.05,
+  "bordo_fine": 0.0,
+  "trascrizione": "Dalla fattoria alla forchetta, in inglese from farm to fork, è il percorso dell'alimento dalla nascita al consumo. Le regole valgono anche per i mangimi destinati agli animali. Se l'alimentazione degli animali è scorretta, le conseguenze arrivano all'uomo che li consuma. Per seguire il percorso servono due stronie. La tracciabilità va da monte a valle, dalle materie prime al prodotto finito. La rintracciabilità fa il percorso inverso. Con il codice a barre o con la tecnologia RFID, cioè l'identificazione a radiofrequenza, permette di risalire ai lotti e di rimuovere dal mercato quelli infetti."
+ },
+ "V_A4": {
+  "somiglianza": 0.917,
+  "durata_s": 42.76,
+  "bordo_fine": 0.0,
+  "trascrizione": "ISO sta per International Organization for Standardisation. L'organismo internazionale per la standardizzazione. Gli standard ISO sono volontari. Oltre ai regolamenti obbligatori per legge, le aziende possono sceglili per migliorare i propri processi. La serie ISO 90. 9.000 alimenta il sistema di gestione di qualità. La ISO 9000 definisce i principi, la 9001 i requisiti pratici, la 9004 le linee guida per l'intera organizzazione, la 1901 guida gli audit, cioè le verifiche ispettive. La ISO 14000 2001 è collegata alla sostenibilità della filiera."
+ },
+ "V_A7": {
+  "somiglianza": 0.947,
+  "durata_s": 37.67,
+  "bordo_fine": 0.0,
+  "trascrizione": "Tre modi di truccare un alimento, con esempli sul latte e non solo. Alterazione. Il latte si inacidisce per errata conservazione, e il reato è metterlo in commercio. Adulterazione viene sottratta la panna, e un latte parzialmente scremato è venduto come intero. Sofisticazione. Si aggiungono sostanze estrane, come il perossido di benzoile per sbiancare la mozzarella o il colorante E120, la coccinilla, per rendere più rossa la salsiccia. Sono frodi sanitarie. Vendere un prodotto diverso da quello dichiarato è la contraffazione, una frode commerciale."
+ },
+ "V_A6": {
+  "somiglianza": 0.949,
+  "durata_s": 47.88,
+  "bordo_fine": 0.0,
+  "trascrizione": "Le tre certificazioni europee sono la denominazione di origine protetta, la DOP, l'indicazione geografica protetta, la IGP, e la specialità tradizionale garantita, la STG. La DOP, denominazione di origine protetta. Tut il processo produttivo avviene in un'area specifica. La IGP, indicazione geografica protetta. Almeno una fase della produzione avviene nell'area delimitata. La STG, specialità tradizionale garantita. Valoriza composizione o un metodo di produzione tradizionale. Tra le certificazioni italiane ci sono la PAT, i prodotti agroalimentari. Alimentari tradizionali con lo stesso procedimento da almeno 25 anni e i Presidi Slow Food per i prodotti di estinzione."
+ },
+ "V_A5": {
+  "somiglianza": 0.981,
+  "durata_s": 40.26,
+  "bordo_fine": 0.0,
+  "trascrizione": "HACCP sta per Hazard Analysis Critical Control Point, cioè analisi dei pericoli e punti critici di controllo. Si basa su sette principi, analisi del pericolo, punti critici di controllo, limiti critici, procedure di monitoraggio, Azioni correttive, procedure di verifica e documentazione di supporto. Un esempio. La temperatura di un frigorifero non deve superare i 1 gradi. Se il frigorifero si guasta, come azione correttiva si usa un altro frigorifero per evitare la contaminazione o l'uso di un alimento sostituti. sbagliato."
+ },
+ "V_A8": {
+  "somiglianza": 0.946,
+  "durata_s": 46.57,
+  "bordo_fine": 0.0,
+  "trascrizione": "Degustare non è solo mangiare, coinvolge tutti i sensi. Vista e olfat ci preparano all'assaggio. L'odore si percepisce per via nasale diretta, l'aroma per via retro nasale, mentre mastichiamo. Tatto e udito valutano la consistenza. E la croccantezza. Pensa al rumore di un cracker fresco. Il gusto riconosce cinque sapori primari: dolce, salato, amaro, acido e umami, il gusto ammato. E poi c'è la sazietà sensoriale specifica, la voglia di un alimento. Che cala mentre lo mangiamo, ma un sapore diverso dal salato al dolce fa tornare l'appetito."
+ },
+ "V_M1": {
+  "somiglianza": 1.0,
+  "durata_s": 29.13,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quanto è lunga questa catena? La filiera comincia con la produzione agricola, poi c'è la lavorazione industriale, poi la commercializzazione. Da qui una strada passa dalla distribuzione e arriva al dettaglio, l'altra passa dalla centrale di acquisto e arriva alla GDO, cioè la grande. Distribuzione alimentare. Tutte e due portano al consumo. Il circuito breve invece va dalla produzione agricola direttamente al consumo."
+ },
+ "V_A9": {
+  "somiglianza": 0.962,
+  "durata_s": 41.15,
+  "bordo_fine": 0.0,
+  "trascrizione": "Tre paradossi, tre numeri. Fame e obesità. 805 milioni di persone soffrono di denutrizione, mentre oltre 2,1 miliardi sono obese o in sovrappeso. Spreco alimentare. Ogni anno si sprecano uno. 1,3 miliardi di tonnellate di cibo commestibile, un terzo della produzione globale. Agricoltura non prioritaria. Un terzo della produzione agricola mondiale va all'alimentazione animale o ai biocarburanti, e per produrre un chilo di carne di manzo servono circa 4. 15.000 litri d'acqua."
+ },
+ "V_R1": {
+  "somiglianza": 0.932,
+  "durata_s": 34.47,
+  "bordo_fine": 0.0,
+  "trascrizione": "Food Security. La disponibilità di cibo per la popolazione mondiale. Food Safety, la salubrità del cibo dal punto di vista igienico sanitario. Un aliment è salubre se non ha tossicità propria o acquisita e non contiene microorganismi patogeni. Il regolamento C è 100%. 178 del 2002 e il pacchetto Igiene responsabilizzano gli OSA, cioè gli operatori del settore alimentare. I servizi di ristorazione acquistano, conservano, controllano le scadenze ed eliminano le confezioni sospette."
+ },
+ "V_M2": {
+  "somiglianza": 0.958,
+  "durata_s": 24.33,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quali contaminazioni possono arrivare nell'alimento? La contaminazione può essere di tre tipi. Chimica, fitofarmaci, metalli pesanti e prodotti pulizia. Fisica, orecchini, capelli, anelli e simili. Microbica, microorganismi, Patogeni, cioè batteri, virus, muffe e parassiti."
+ },
+ "V_R2": {
+  "somiglianza": 1.0,
+  "durata_s": 31.83,
+  "bordo_fine": 0.0,
+  "trascrizione": "La filiera agroalimentare va dalla fattoria alla forchetta. La tracciabilità segue il prodotto da monte a valle, dalle materie prime al prodotto finito. La rintracciabilità è il processo inverso. Risale la catena, con il codice a barre o con l'RFID, cioè L'identificazione a radiofrequenza. La filiera corta, a chilometro zero, riduce i trasporti e l'inquinamento. La filiera lunga prevede numerosi passaggi intermedi."
+ },
+ "V_R3": {
+  "somiglianza": 1.0,
+  "durata_s": 32.02,
+  "bordo_fine": 0.0,
+  "trascrizione": "Le sostanze alimentari sono alimenti naturali, senza modifiche industriali. I prodotti alimentari sono alimenti trasformati con la tecnologia. Per funzione, gli alimenti sono energetici, plastici o regolativi protettivi. Nel 2003 l'INRAN, l'Istituto Nazionale di Ricerca per gli alimenti. E la nutrizione ha proposto cinque gruppi di alimenti: cereali e tuberi, frutta e ortaggi, latte e derivati, carne, pesce, uova e legumi, grassi da condimento."
+ },
+ "V_R4": {
+  "somiglianza": 0.949,
+  "durata_s": 34.33,
+  "bordo_fine": 0.0,
+  "trascrizione": "ISO sta per International Organization for Standardisation. L'organismo internazionale per la standardizzazione. Le norme ISO sono standard internazionali volontari. La ISO 9000 definisce principi e terminologia. La 9001 i requisiti pratici. La ISO 9004 dà linee guida per l'organizzazione. La 1901 guida gli audit, cioè le verifiche ispettive. La ISO 1401 riguarda il sistema di gestione ambientale."
+ },
+ "V_R5": {
+  "somiglianza": 0.966,
+  "durata_s": 39.09,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il cibo può essere esposto a rischi fisici, chimici e biologici. Fisico, vetro e metallo. Chimico, residui di pesticidi. Biologico, virus e batteri, come salmonella e listeria. Il sistema HCCP Cioè l'analisi dei pericoli e dei punti critici di controllo, si basa su sette principi. Gli OSA, cioè gli operatori del settore alimentare, applicano anche le buone pratiche. In Italia vigilano i NAS, il nucleo anti-sofisticazioni e sanità, e vari ministeri."
+ },
+ "V_R6": {
+  "somiglianza": 0.922,
+  "durata_s": 44.71,
+  "bordo_fine": 0.0,
+  "trascrizione": "La DOP, denominazione di origine protetta, tutto il processo produttivo avviene in un'area specifica. La IGP indicazione geografica protetta, almeno una fase della produzione avviene nell'area delimitata. La STG, specialità tradizionale garantira. Valorizzano una composizione o un metodo di produzione tradizionale. L'agricoltura biologica evita le sostanze chimiche di sintesi, quella integrata ne rice l'uso al minimo. In Italia ci sono anche la PAT, cioè i prodotti agroalimentari tradizionali, i marchi regionali di qualità, De Eco, cioè le denominaz comunali di origine e i Presidis Slow Food."
+ },
+ "V_R7": {
+  "somiglianza": 0.963,
+  "durata_s": 28.99,
+  "bordo_fine": 0.0,
+  "trascrizione": "L'etichetta è la carta d'identità del prodotto. Rorta denominazione, ingredienti in ordine decrescente di peso, allergeni, scadenza e dichiarazione nutrizionale. Le frodi sanitarie sono alterazione, adulterazione e sofisticazione. La frode commerciale È la contrastazione, vendere un prodotto diverso da quello dichiarato. Nell'alterazione, il reato è porre in commercio il prodotto alterato."
+ },
+ "V_GL": {
+  "somiglianza": 0.967,
+  "durata_s": 44.35,
+  "bordo_fine": 0.0,
+  "trascrizione": "Le parole chiave della lezione. Food security. La disponibilità di cibo per la popolazione mondiale. Food safety, la salubrità del cibo. Osa, gli operatori del settore alimentare. Tracciabilità. Seguire il prodotto da molto. Monte a valle. Rintracciabilità. Risalire la catena dal prodotto finito. HCCP, l'analisi dei pericoli e dei punti critici di controllo. DOP, denominazione di origine protetta. Tutto il processo produttivo in un'area specifica. Sofisticazione, l'aggiunta di sostanze estrane a un alimento."
+ },
+ "V_R8": {
+  "somiglianza": 1.0,
+  "durata_s": 29.96,
+  "bordo_fine": 0.0,
+  "trascrizione": "Degustare coinvolge tutti i sensi. Vista e olfatto ci preparano all'assaggio. L'odore per via nasale diretta, l'aroma per via retronasale. Tatto e udito valutano consistenza e croccantezza. Il gusto riconosce cinque sapori. Dolce, salato, amaro, acido e umami. La sazietà sensoriale specifica fa calare la voglia di un alimento mentre lo si mangia."
+ },
+ "V_R9": {
+  "somiglianza": 1.0,
+  "durata_s": 27.74,
+  "bordo_fine": 0.0,
+  "trascrizione": "La carta di Milano è l'eredità culturale di Expo Milano 2015, chiede di garantire il diritto al cibo, tre paradossi: fame e obesità, spreco alimentare, agricoltura non prioritaria. Tre obiettivi: Ridurre lo spreco. Agricoltura sostenibile, lotta alla fame e all'obesità. La sicurezza alimentare del futuro dipende da noi."
+ },
+ "V_RF": {
+  "somiglianza": 0.961,
+  "durata_s": 74.8,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripasso finale sicurezza alimentare e buone pratiche. Salubrità, pacchetiene e doveri degli operatori del settore alimentare. Filiera dalla fattoria alla forchetta, con tracciabilità e rintracciabilità. Alimenti naturali o trasformati. Formati e i cinque gruppi. Norme ISO, cioè standard internazionali volontari per la qualità e per l'ambiente. Rischi e sistema HCCP, cioè analisi dei pericoli e punti critici di controllo, rischi fisici, chimici e biologici. Controllati con sette principi. Certificazioni europee. Denominazione di origine protetta, indicazione geografica protetta e specialità tradizionale garantita. Poi agricoltura biologica e integrata. Etichetta e frodi. Alterazione adulto. Interazione, sofisticazione e contraffazione. Degustazione. I sensi e i cinque sapori. Carta di Milano. Tre paradossi e tre obiettivi per un cibo equo e sostenibile."
+ }
+}
