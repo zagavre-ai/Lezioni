@@ -1,0 +1,273 @@
+{
+ "materia": "Psicologia",
+ "titolo": "Bisogni, motivazioni, emozioni",
+ "durata_s": 2407.2,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "I bisogni",
+   "inizio_s": 77.468,
+   "quiz_s": 805.999
+  },
+  {
+   "n": 2,
+   "titolo": "Le motivazioni",
+   "inizio_s": 810.399,
+   "quiz_s": 1235.549
+  },
+  {
+   "n": 3,
+   "titolo": "Le emozioni",
+   "inizio_s": 1239.949,
+   "quiz_s": 1834.943
+  },
+  {
+   "n": 4,
+   "titolo": "Ancora sulla piramide di Maslow",
+   "inizio_s": 1839.343,
+   "quiz_s": 2037.851
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · I bisogni",
+   "items": [
+    {
+     "p": "Che cos'è un bisogno?",
+     "a": "Un'esigenza fisica o psichica che attiva comportamenti mirati a colmare una mancanza",
+     "w": [
+      "Una reazione improvvisa a uno stimolo inatteso",
+      "Un premio che si riceve dopo un'azione",
+      "Un disturbo che impedisce di esprimere le emozioni"
+     ],
+     "e": "Il bisogno è un'esigenza fisica o psichica che attiva comportamenti mirati a colmare una situazione di mancanza.",
+     "ref": "Il bisogno è un'esigenza fisica o psichica che attiva comportamenti mirati a colmare una situazione di mancanza."
+    },
+    {
+     "p": "Secondo Murray, a che cosa sono legati i bisogni primari?",
+     "a": "Alla sopravvivenza fisica, come l'acqua",
+     "w": [
+      "Alla realizzazione personale",
+      "Alle pressioni culturali e ambientali",
+      "Al desiderio di stima"
+     ],
+     "e": "I bisogni primari sono legati alla sopravvivenza fisica, come l'acqua.",
+     "ref": "I bisogni primari sono legati alla sopravvivenza fisica, come l'acqua."
+    },
+    {
+     "p": "Come sono organizzati i bisogni nella piramide di Maslow?",
+     "a": "In una gerarchia ordinata in base alla priorità per l'individuo",
+     "w": [
+      "In tre sole categorie",
+      "In bisogni primari e bisogni secondari",
+      "In bisogni intrinseci ed estrinseci"
+     ],
+     "e": "La piramide di Maslow è un'organizzazione gerarchica dei bisogni ordinati in base alla priorità per l'individuo.",
+     "ref": "La piramide di Maslow è un'organizzazione gerarchica dei bisogni ordinati in base alla priorità per l'individuo."
+    },
+    {
+     "p": "In quali tre categorie Alderfer riduce i bisogni?",
+     "a": "Esistenza, relazione e crescita",
+     "w": [
+      "Primari, secondari e speciali",
+      "Carenza, sicurezza e stima",
+      "Cognitivi, estetici e fisiologici"
+     ],
+     "e": "Alderfer riduce i bisogni a tre categorie: esistenza, relazione e crescita.",
+     "ref": "Alderfer riduce i bisogni a tre categorie: esistenza, relazione e crescita."
+    },
+    {
+     "p": "Come possono manifestarsi le reazioni alla frustrazione?",
+     "a": "Con comportamenti aggressivi oppure con condotte di rinuncia e sottomissione",
+     "w": [
+      "Solo con una maggiore motivazione intrinseca",
+      "Solo con l'autorealizzazione",
+      "Con la scomparsa immediata del bisogno"
+     ],
+     "e": "La frustrazione può causare comportamenti aggressivi, verso la causa del blocco o verso se stessi, o indurre condotte di rinuncia e sottomissione.",
+     "ref": "La frustrazione può causare comportamenti aggressivi, verso la causa del blocco o verso se stessi, o indurre condotte di rinuncia e sottomissione."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Le motivazioni",
+   "items": [
+    {
+     "p": "Che cos'è la motivazione?",
+     "a": "La spinta che muove l'organismo verso una meta per soddisfare un bisogno avvertito",
+     "w": [
+      "La condizione di carenza e la necessità avvertita",
+      "Un'emozione intensa e di breve durata",
+      "L'incapacità di riconoscere i propri stati emotivi"
+     ],
+     "e": "La motivazione è la spinta o l'impulso che muove l'organismo verso una meta specifica per soddisfare un bisogno avvertito.",
+     "ref": "La motivazione è la spinta o l'impulso che muove l'organismo verso una meta specifica per soddisfare un bisogno avvertito."
+    },
+    {
+     "p": "Qual è la differenza tra bisogno e motivazione?",
+     "a": "Il bisogno è la carenza avvertita; la motivazione è la dinamica che orienta il comportamento",
+     "w": [
+      "Sono due parole per lo stesso concetto",
+      "Il bisogno orienta il comportamento; la motivazione è la carenza",
+      "Il bisogno è sempre esterno; la motivazione è sempre interna"
+     ],
+     "e": "Il bisogno è la condizione di carenza; la motivazione è la dinamica che attiva e orienta il comportamento nel tempo.",
+     "ref": "Il bisogno è la condizione di carenza; la motivazione è la dinamica che attiva e orienta il comportamento nel tempo."
+    },
+    {
+     "p": "Quando una motivazione è intrinseca?",
+     "a": "Quando si agisce per il puro piacere o la gratificazione personale legata all'attività",
+     "w": [
+      "Quando si agisce per ottenere un premio",
+      "Quando si agisce per evitare una punizione",
+      "Quando si agisce per compiacere i genitori"
+     ],
+     "e": "La motivazione intrinseca porta ad agire per il puro piacere o la gratificazione personale legata all'attività stessa.",
+     "ref": "La motivazione intrinseca porta ad agire per il puro piacere o la gratificazione personale legata all'attività stessa."
+    },
+    {
+     "p": "Quale esempio descrive una motivazione estrinseca?",
+     "a": "Studiare solo per ottenere un buon voto",
+     "w": [
+      "Studiare una materia per pura curiosità culturale",
+      "Giocare per il piacere di giocare",
+      "Leggere perché l'argomento ci appassiona"
+     ],
+     "e": "Chi studia solo per ottenere un buon voto è guidato da una motivazione estrinseca.",
+     "ref": "Chi studia solo per ottenere un buon voto è guidato da una motivazione estrinseca."
+    },
+    {
+     "p": "Quali sono le due spinte contrapposte della teoria dei profili motivazionali di Atkinson?",
+     "a": "La tendenza al successo e la tendenza a evitare il fallimento",
+     "w": [
+      "Il bisogno e la motivazione",
+      "La motivazione intrinseca e quella estrinseca",
+      "L'emozione primaria e l'emozione secondaria"
+     ],
+     "e": "Atkinson descrive la tendenza al successo (speranza di riuscita) e la tendenza a evitare il fallimento (paura dell'insuccesso).",
+     "ref": "Atkinson descrive la tendenza al successo (speranza di riuscita) e la tendenza a evitare il fallimento (paura dell'insuccesso)."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Le emozioni",
+   "items": [
+    {
+     "p": "Quali sono le tre componenti principali di un'emozione?",
+     "a": "Cognitiva, fisiologica ed espressiva",
+     "w": [
+      "Primaria, secondaria e terziaria",
+      "Intrinseca, estrinseca e sociale",
+      "Esistenza, relazione e crescita"
+     ],
+     "e": "Le tre componenti dell'emozione sono: cognitiva, fisiologica ed espressiva.",
+     "ref": "Le tre componenti dell'emozione sono: cognitiva, fisiologica ed espressiva."
+    },
+    {
+     "p": "Che cosa distingue le emozioni dai sentimenti?",
+     "a": "Le emozioni sono reattive e improvvise; i sentimenti sono più duraturi e meno intensi",
+     "w": [
+      "Le emozioni sono più durature dei sentimenti",
+      "Non c'è nessuna differenza",
+      "I sentimenti hanno una forte base biologica, le emozioni no"
+     ],
+     "e": "Le emozioni hanno natura reattiva, improvvisa e forte base biologica, mentre i sentimenti sono più duraturi e meno intensi.",
+     "ref": "Le emozioni hanno natura reattiva, improvvisa e forte base biologica, mentre i sentimenti sono più duraturi e meno intensi."
+    },
+    {
+     "p": "Quale di queste è un'emozione primaria?",
+     "a": "La paura",
+     "w": [
+      "La vergogna",
+      "L'orgoglio",
+      "La gelosia"
+     ],
+     "e": "Gioia, tristezza, rabbia, paura, sorpresa e disgusto sono emozioni primarie; vergogna, orgoglio e gelosia sono secondarie.",
+     "ref": "Gioia, tristezza, rabbia, paura, sorpresa e disgusto sono emozioni primarie; vergogna, orgoglio e gelosia sono secondarie."
+    },
+    {
+     "p": "Che cosa sostenne Paul Ekman?",
+     "a": "Confermò con test cross-culturali la tesi di Darwin sull'universalità delle espressioni del volto",
+     "w": [
+      "Che le emozioni non hanno alcuna funzione adattiva",
+      "Che le emozioni primarie sono apprese culturalmente",
+      "Che l'ordine dei bisogni è uguale per tutti"
+     ],
+     "e": "Paul Ekman confermò la tesi darwiniana attraverso test cross-culturali sulle espressioni del volto.",
+     "ref": "Paul Ekman confermò la tesi darwiniana attraverso test cross-culturali sulle espressioni del volto."
+    },
+    {
+     "p": "Che cos'è l'alessitimia?",
+     "a": "L'incapacità di riconoscere, descrivere ed esprimere verbalmente i propri stati emotivi",
+     "w": [
+      "La paura di sbagliare",
+      "Un bisogno di crescita",
+      "Una motivazione estrinseca"
+     ],
+     "e": "L'alessitimia, dal greco «mancanza di parole per le emozioni», è l'incapacità di riconoscere, descrivere ed esprimere verbalmente i propri stati emotivi.",
+     "ref": "L'alessitimia, dal greco «mancanza di parole per le emozioni», è l'incapacità di riconoscere, descrivere ed esprimere verbalmente i propri stati emotivi."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Ancora sulla piramide di Maslow",
+   "items": [
+    {
+     "p": "Che cosa si trova alla base della piramide di Maslow?",
+     "a": "I bisogni fisiologici: fame, sete, riposo",
+     "w": [
+      "L'autorealizzazione",
+      "I bisogni di stima",
+      "I bisogni di amore e di appartenenza"
+     ],
+     "e": "Alla base si trovano i bisogni fisiologici: fame, sete, riposo.",
+     "ref": "Alla base si trovano i bisogni fisiologici: fame, sete, riposo."
+    },
+    {
+     "p": "Quali bisogni seguono quelli fisiologici?",
+     "a": "I bisogni di sicurezza: lavoro stabile, protezione, ordine",
+     "w": [
+      "I bisogni di autorealizzazione",
+      "I bisogni di stima",
+      "I bisogni di crescita"
+     ],
+     "e": "Dopo i bisogni fisiologici vengono i bisogni di sicurezza: lavoro stabile, protezione, ordine.",
+     "ref": "Dopo i bisogni fisiologici vengono i bisogni di sicurezza: lavoro stabile, protezione, ordine."
+    },
+    {
+     "p": "Che cosa sono i primi quattro livelli della piramide?",
+     "a": "Bisogni di carenza, che nascono dalla mancanza di qualcosa",
+     "w": [
+      "Bisogni di crescita",
+      "Bisogni secondari di Murray",
+      "Bisogni estrinseci"
+     ],
+     "e": "Maslow definisce i primi quattro livelli come bisogni di carenza, poiché nascono dalla mancanza di qualcosa.",
+     "ref": "Maslow definisce i primi quattro livelli come bisogni di carenza, poiché nascono dalla mancanza di qualcosa."
+    },
+    {
+     "p": "Che cosa si trova al vertice della piramide?",
+     "a": "L'autorealizzazione: esprimere pienamente il proprio potenziale",
+     "w": [
+      "I bisogni fisiologici",
+      "I bisogni di sicurezza",
+      "I bisogni di stima"
+     ],
+     "e": "Al vertice si collocano i bisogni di autorealizzazione, cioè l'esigenza di esprimere pienamente il proprio potenziale e le proprie attitudini.",
+     "ref": "Al vertice si collocano i bisogni di autorealizzazione, cioè l'esigenza di esprimere pienamente il proprio potenziale e le proprie attitudini."
+    },
+    {
+     "p": "Che cosa afferma il principio della gerarchia?",
+     "a": "Le necessità più elevate emergono solo se quelle dei livelli inferiori sono appagate",
+     "w": [
+      "Tutti i bisogni emergono insieme",
+      "I bisogni più elevati vengono sempre prima di quelli fisiologici",
+      "L'ordine dei bisogni è casuale"
+     ],
+     "e": "Le necessità più elevate non possono emergere o essere soddisfatte se prima non sono stati appagati i bisogni dei livelli inferiori.",
+     "ref": "Le necessità più elevate non possono emergere o essere soddisfatte se prima non sono stati appagati i bisogni dei livelli inferiori."
+    }
+   ]
+  }
+ }
+}
