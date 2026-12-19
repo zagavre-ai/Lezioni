@@ -1,6 +1,10 @@
 {
  "tag": "psicologia-I-II-lez17",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -17,7 +21,11 @@
   {
    "quando": "19/12 19:41",
    "testo": "avvio 18/12, modello approvato"
+  },
+  {
+   "quando": "19/12 20:12",
+   "testo": "30 min: scaricato e trascritto; slide a card, riquadro 4:3, blocchi docente (5 argomenti) e schede blu in montaggio; voci Kore richieste (17 testi). Manca: scene con voce (segnaposto), codifica unica, controlli, dispensa, mappe PDF."
   }
  ],
- "aggiornato": "2026-12-19 19:53:50"
+ "aggiornato": "2026-12-19 20:12:18"
 }
