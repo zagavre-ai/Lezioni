@@ -13,10 +13,10 @@ def ts(s): h,r=divmod(s,3600); m,r=divmod(r,60); return '%02d:%02d:%06.3f'%(h,m,
 def chunks(words,tmax=5.5,cmax=80):
     out=[];cur=[]
     for t,w in words:
+        if cur and w.startswith(' '):
+            txt=''.join(x for _,x in cur)
+            if len(txt)>cmax-12 or (t-cur[0][0]>tmax): out.append(cur);cur=[]
         cur.append((t,w))
-        txt=''.join(x for _,x in cur)
-        if len(txt)>cmax or (t-cur[0][0]>tmax):
-            out.append(cur);cur=[]
     if cur: out.append(cur)
     return out
 def wrap(t):
@@ -46,9 +46,12 @@ for k in range(0,6):
             if not txt or JUNK.match(txt): continue
             s=t0+tmap(ch[0][0]); e=t0+tmap(min(ch[-1][0]+0.5,g['fine']+0.2))
             cues.append((s,max(e,s+0.8),wrap(txt)))
-for f in glob.glob('/tmp/w/b/sc/vm_*.json'):
+best={}
+for f in sorted(glob.glob('/tmp/w/b/sc/vm_*.json'),key=os.path.getmtime):
+    nm0=os.path.basename(f)[3:-5]; best[nm0]=f
+for nm0,f in best.items():
     for nm,(vn,off,d) in json.load(open(f)).items():
-        if nm not in ST: continue
+        if nm!=nm0 or nm not in ST: continue
         t0=ST[nm][0]+off; text=VT[vn]
         sents=re.findall(r'[^.!?:]+[.!?:]?\s*',text); pos=0; L=len(text)
         for s_ in sents:
@@ -66,7 +69,7 @@ for f in glob.glob('/tmp/w/b/sc/vm_*.json'):
             for p in parts:
                 sa=a_+(b_-a_)*c/tot; c+=len(p); sb=a_+(b_-a_)*c/tot
                 cues.append((sa,sb,wrap(p)))
-cues.sort()
+cues=sorted(set(cues))
 with open('/tmp/w/out/Psicologia_Lez11_Parte1.vtt','w') as f:
     f.write('WEBVTT\n\n')
     for i,(s,e,t) in enumerate(cues): f.write(f'{i+1}\n{ts(s)} --> {ts(e)}\n{t}\n\n')

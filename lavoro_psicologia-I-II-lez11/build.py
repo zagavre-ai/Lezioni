@@ -108,9 +108,10 @@ def sc_cover():
     reg('COP',scena('COP',states,[(TR,0,0.8,False),(w,lead,1.0,True)],total,True))
 
 PAG={}
-def pagina(s):
-    if s not in PAG: PAG[s]=len(PAG)+2
-    return PAG[s]
+for _k in range(0,5):
+    for _t,_s,_l in dati.D[_k]['ev']:
+        if _s not in PAG: PAG[_s]=len(PAG)+2
+def pagina(s): return PAG[s]
 def sc_docente(k):
     D=dati.D[k]; a,b=D['a'],D['b']; iv=intervalli(a,b)
     total=sum(e-s for s,e in iv); name=f'D0{k}'
