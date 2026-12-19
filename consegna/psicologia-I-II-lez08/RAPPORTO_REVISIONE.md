@@ -59,3 +59,11 @@ Solo la piramide di Maslow, presa dalla slide del docente (810×387) e ingrandit
 
 ## Dispensa e mappe
 `Psicologia_Lez8_dispensa_A4.pdf` (87 pagine, testo invisibile selezionabile, copertina con solo materia e titolo, piè di pagina «PSICOLOGIA · Pagina N») e `Psicologia_Lez8_mappe_A4.pdf` (copertina con «MAPPE» + 7 mappe). Sottotitoli `.vtt` fatti sul video finale (spenti all'avvio): voci Kore con il testo esatto, docente con trascrizione automatica corretta sui termini; qualche residuo errore di riconoscimento sul parlato del docente è possibile.
+
+## Controllo con agente separato (§11, leggero)
+Eseguito da un agente che non ha montato la lezione, su json, foglio, file di consegna e sha256 (video non riscaricato).
+- Controllo rapido OK; foglio: piè di pagina, fasce, schede blu, riquadro 4:3, copertina tutti giusti.
+- `compiti.json`, scheda, timeline (2407,2 s, 4 argomenti, quiz Q1–Q5) coerenti; sha256 dei 4 pezzi e del file intero OK.
+- `.vtt`: mai il nome del docente; termini scritti bene.
+- Rilievi: (1) i due tagli dentro frase (1168,5–1177,1 s e 1537,6–1543,7 s) tolgono solo incespicamenti e inciso di servizio e la frase resta intera nelle parole del docente; li lascio alla master (se li ritiene bloccanti, li riempio con le parole intere). (2) Il foglio non mostra una scheda quiz né la sigla finale: non sono state viste sul foglio (scatto quiz misurato a parte, sopra).
+- Fine di ogni pezzo del docente (minuto, ultime parole, frase finita): tabella completa in `tabella_tagli.md`.
