@@ -1,11 +1,502 @@
 {
  "tag": "psicologia-I-II-lez03",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA",
+   "scheda": {
+    "materia": "Psicologia",
+    "titolo": "La percezione: la mente e la realtà · Parte 1",
+    "durata_s": 2971.6,
+    "argomenti": [
+     {
+      "n": 1,
+      "titolo": "Che cos’è la percezione",
+      "inizio_s": 88.8,
+      "quiz_s": 458.6
+     },
+     {
+      "n": 2,
+      "titolo": "La rielaborazione dei dati sensoriali",
+      "inizio_s": 462.5,
+      "quiz_s": 723.7
+     },
+     {
+      "n": 3,
+      "titolo": "Figure impossibili e percezione fluttuante",
+      "inizio_s": 727.6,
+      "quiz_s": 1043.133
+     },
+     {
+      "n": 4,
+      "titolo": "La percezione visiva: come funziona l’occhio",
+      "inizio_s": 1047.033,
+      "quiz_s": 1310.967
+     },
+     {
+      "n": 5,
+      "titolo": "La psicologia della Gestalt",
+      "inizio_s": 1314.867,
+      "quiz_s": 1945.233
+     },
+     {
+      "n": 6,
+      "titolo": "Costanze, illusioni e stimoli subliminali",
+      "inizio_s": 1949.133,
+      "quiz_s": 2323.533
+     },
+     {
+      "n": 7,
+      "titolo": "I disturbi clinici della percezione",
+      "inizio_s": 2327.433,
+      "quiz_s": 2609.433
+     }
+    ],
+    "quiz": {
+     "Q1": {
+      "title": "Quiz 1 · Che cos’è la percezione",
+      "items": [
+       {
+        "p": "Che cos’è la percezione per la Psicologia?",
+        "a": "Un processo attivo in cui la mente trasforma, unifica e interpreta i dati dei sensi",
+        "w": [
+         "Una fotografia fedele della realtà",
+         "Un semplice meccanismo passivo degli organi di senso",
+         "Una registrazione di tutti gli stimoli presenti in natura"
+        ],
+        "ref": "La percezione non è una fotografia della realtà, ma un processo attivo della mente."
+       },
+       {
+        "p": "Come considera la percezione il senso comune?",
+        "a": "Un meccanismo elementare e quasi passivo",
+        "w": [
+         "Un processo molto complesso e articolato",
+         "Un lavoro attivo dell’intelletto",
+         "Una capacità che si impara solo da adulti"
+        ],
+        "ref": "Per il senso comune i sensi catturano gli stimoli e li portano nella mente così come sono."
+       },
+       {
+        "p": "Cosa dimostra la Psicologia sui processi percettivi?",
+        "a": "Che sono molto più complessi e articolati di quanto si pensi",
+        "w": [
+         "Che sono elementari e passivi",
+         "Che dipendono solo dagli organi di senso",
+         "Che non sono studiabili scientificamente"
+        ],
+        "ref": "La Psicologia dimostra che i processi percettivi sono complessi e articolati."
+       },
+       {
+        "p": "Quale esempio mostra che i sensi captano solo una parte della realtà?",
+        "a": "Gli ultrasuoni, che un cane sente e noi no",
+        "w": [
+         "I colori che solo l’uomo distingue",
+         "I rumori che si sentono solo di notte",
+         "Gli odori che sentiamo meglio degli animali"
+        ],
+        "ref": "Non avvertiamo gli ultrasuoni, che un cane sente perfettamente."
+       },
+       {
+        "p": "Quanta parte delle onde luminose percepisce l’occhio umano?",
+        "a": "Solo una minima frazione",
+        "w": [
+         "Tutte le onde luminose",
+         "La maggior parte",
+         "Esattamente la metà"
+        ],
+        "ref": "L’occhio umano percepisce solo una minima frazione delle onde luminose."
+       }
+      ]
+     },
+     "Q2": {
+      "title": "Quiz 2 · La rielaborazione dei dati sensoriali",
+      "items": [
+       {
+        "p": "In quante fasi si articola il trattamento dei dati sensoriali?",
+        "a": "Tre",
+        "w": [
+         "Due",
+         "Quattro",
+         "Cinque"
+        ],
+        "ref": "Trasformazione, unificazione e interpretazione."
+       },
+       {
+        "p": "Che cosa avviene nella fase di trasformazione?",
+        "a": "Gli stimoli fisici diventano impulsi nervosi detti impressioni o messaggi",
+        "w": [
+         "La mente assegna un significato ai dati",
+         "Gli stimoli di canali diversi sono uniti in un solo oggetto",
+         "Gli stimoli vengono dimenticati"
+        ],
+        "ref": "Gli stimoli raccolti dagli organi di senso sono convertiti in impulsi nervosi."
+       },
+       {
+        "p": "Che cosa avviene nella fase di unificazione?",
+        "a": "I dati di canali sensoriali diversi sono integrati in unità globali e coerenti",
+        "w": [
+         "Gli stimoli sono trasformati in impulsi nervosi",
+         "La mente interpreta il significato degli oggetti",
+         "Gli stimoli si bloccano nel cervello"
+        ],
+        "ref": "Vista, udito e tatto vengono integrati e percepiti come un’unità."
+       },
+       {
+        "p": "Che cosa avviene nella fase di interpretazione?",
+        "a": "La mente assegna un significato preciso e un’identità ai dati raccolti",
+        "w": [
+         "Gli stimoli diventano impulsi nervosi",
+         "I canali sensoriali si moltiplicano",
+         "I dati sono uniti in un solo canale"
+        ],
+        "ref": "La mente identifica macchie di colore e suoni come una persona che parla."
+       },
+       {
+        "p": "Nell’esempio del rumore nella stanza buia, che cosa era il suono?",
+        "a": "Il gatto che grattava la porta",
+        "w": [
+         "Un ladro",
+         "Un topo",
+         "Il vento"
+        ],
+        "ref": "Dopo l’interpretazione ci si accorge che era il gatto che grattava."
+       }
+      ]
+     },
+     "Q3": {
+      "title": "Quiz 3 · Figure impossibili e percezione fluttuante",
+      "items": [
+       {
+        "p": "Che cosa sono le figure impossibili?",
+        "a": "Disegni coerenti nei dettagli ma impossibili da realizzare nella realtà tridimensionale",
+        "w": [
+         "Disegni sempre ambigui",
+         "Illusioni dovute alla stanchezza degli occhi",
+         "Immagini che esistono solo nei sogni"
+        ],
+        "ref": "Se analizzate localmente sembrano coerenti, nell’insieme sono irrealizzabili."
+       },
+       {
+        "p": "Chi scoprì il triangolo impossibile e quando?",
+        "a": "Il matematico Roger Penrose, nel 1958",
+        "w": [
+         "Max Wertheimer, nel 1912",
+         "Adelbert Ames, nel 1946",
+         "Oliver Sacks, nel 1985"
+        ],
+        "ref": "Il Triangolo di Penrose fu scoperto dal matematico Roger Penrose nel 1958."
+       },
+       {
+        "p": "Quando si ha una percezione fluttuante?",
+        "a": "Quando uno stimolo contiene due immagini ugualmente valide",
+        "w": [
+         "Quando lo stimolo è troppo debole",
+         "Quando manca uno degli organi di senso",
+         "Quando la figura è impossibile"
+        ],
+        "ref": "La mente oscilla continuamente tra le due immagini."
+       },
+       {
+        "p": "Quale esempio di percezione fluttuante è citato?",
+        "a": "Il vaso di Rubin",
+        "w": [
+         "Il triangolo di Penrose",
+         "La stanza di Ames",
+         "L’illusione di Ponzo"
+        ],
+        "ref": "Nel vaso di Rubin si alternano un vaso bianco e due profili neri."
+       },
+       {
+        "p": "Nel vaso di Rubin, che cosa non riusciamo a fare?",
+        "a": "Vedere insieme il vaso e i due profili",
+        "w": [
+         "Vedere il vaso bianco",
+         "Vedere i profili neri",
+         "Vedere i colori"
+        ],
+        "ref": "La mente non può assimilare le due immagini contemporaneamente."
+       }
+      ]
+     },
+     "Q4": {
+      "title": "Quiz 4 · La percezione visiva: come funziona l’occhio",
+      "items": [
+       {
+        "p": "A che cosa è simile la struttura dell’occhio?",
+        "a": "A una macchina fotografica",
+        "w": [
+         "A un microfono",
+         "A uno specchio",
+         "A un telescopio"
+        ],
+        "ref": "La fisiologia dell’occhio è simile a una macchina fotografica."
+       },
+       {
+        "p": "Che cos’è il cristallino?",
+        "a": "Una lente trasparente che modifica la sua curvatura per mettere a fuoco",
+        "w": [
+         "Un’apertura regolata dall’iride",
+         "Una membrana sul fondo dell’occhio",
+         "Un nervo che arriva al cervello"
+        ],
+        "ref": "Il cristallino mette a fuoco gli oggetti a seconda della distanza."
+       },
+       {
+        "p": "Che cosa regola la quantità di luce in ingresso?",
+        "a": "La pupilla, regolata dall’iride",
+        "w": [
+         "Il cristallino",
+         "La retina",
+         "Il nervo ottico"
+        ],
+        "ref": "L’iride dilata o restringe la pupilla."
+       },
+       {
+        "p": "A che cosa servono i bastoncelli?",
+        "a": "Alla visione con luce scarsa, anche notturna",
+        "w": [
+         "A vedere i colori con buona luce",
+         "A mettere a fuoco",
+         "A regolare la luce"
+        ],
+        "ref": "I coni vedono i colori con buona luminosità, i bastoncelli la luce scarsa."
+       },
+       {
+        "p": "Che cosa succede nel chiasma ottico?",
+        "a": "Le fibre si incrociano: la parte destra del cervello percepisce l’occhio sinistro e viceversa",
+        "w": [
+         "Gli impulsi si fermano",
+         "Il colore viene corretto",
+         "Le immagini si capovolgono"
+        ],
+        "ref": "Le fibre del nervo ottico si incrociano parzialmente."
+       }
+      ]
+     },
+     "Q5": {
+      "title": "Quiz 5 · La psicologia della Gestalt",
+      "items": [
+       {
+        "p": "Dove e quando nacque la Gestalt?",
+        "a": "In Germania, nel 1912, con Max Wertheimer",
+        "w": [
+         "In Francia, nel 1946",
+         "In Austria, nel 1958",
+         "In Inghilterra, nel 1900"
+        ],
+        "ref": "Nacque da studi sperimentali di Wertheimer sulla percezione visiva."
+       },
+       {
+        "p": "Qual è il principio fondamentale della Gestalt?",
+        "a": "Il tutto è più della somma delle singole parti",
+        "w": [
+         "Il tutto è uguale alla somma delle parti",
+         "Le parti contano più del tutto",
+         "Solo gli stimoli isolati hanno significato"
+        ],
+        "ref": "La mente organizza gli stimoli in una configurazione unitaria e dotata di significato."
+       },
+       {
+        "p": "Che cosa afferma la legge della chiusura?",
+        "a": "La mente completa i contorni mancanti di una figura",
+        "w": [
+         "Gli elementi vicini si raggruppano",
+         "Gli elementi simili si raggruppano",
+         "Preferiamo le linee continue"
+        ],
+        "ref": "Percepiamo la figura come intera."
+       },
+       {
+        "p": "Che cosa mostrano gli studi di von Senden sui ciechi nati operati?",
+        "a": "Distinguono subito la figura dallo sfondo, ma faticano a dare un nome agli oggetti",
+        "w": [
+         "Non distinguono nulla",
+         "Valutano subito le distanze",
+         "Riconoscono subito tutti gli oggetti"
+        ],
+        "ref": "La distinzione figura-sfondo è innata."
+       },
+       {
+        "p": "Quali sono gli indizi binoculari?",
+        "a": "Le due immagini leggermente diverse ricevute dai due occhi",
+        "w": [
+         "La prospettiva lineare",
+         "Il chiaroscuro",
+         "La sovrapposizione degli oggetti"
+        ],
+        "ref": "Gli indizi monoculari sono invece pittorici: prospettiva, chiaroscuro, gradiente di tessitura."
+       }
+      ]
+     },
+     "Q6": {
+      "title": "Quiz 6 · Costanze, illusioni e stimoli subliminali",
+      "items": [
+       {
+        "p": "Che cosa sono le costanze percettive?",
+        "a": "Meccanismi di correzione che mantengono stabile la percezione degli oggetti",
+        "w": [
+         "Errori sistematici della mente",
+         "Stimoli troppo deboli per la coscienza",
+         "Disturbi clinici della percezione"
+        ],
+        "ref": "Funzionano anche quando cambiano le condizioni ambientali."
+       },
+       {
+        "p": "Quale costanza ci fa vedere rettangolare una porta aperta?",
+        "a": "La costanza della forma",
+        "w": [
+         "La costanza della grandezza",
+         "La costanza del colore",
+         "La costanza della luce"
+        ],
+        "ref": "La porta proietta sulla retina un’immagine trapezoidale."
+       },
+       {
+        "p": "Che cosa sono le illusioni percettive?",
+        "a": "Errori sistematici che creano una discrepanza tra realtà fisica e realtà percepita",
+        "w": [
+         "Allucinazioni dovute a lesioni",
+         "Stimoli subliminali",
+         "Percezioni senza oggetto"
+        ],
+        "ref": "Esempi: Müller-Lyer e Ponzo."
+       },
+       {
+        "p": "Che cosa inganna la stanza di Ames?",
+        "a": "La costanza della grandezza",
+        "w": [
+         "La costanza del colore",
+         "La costanza della forma",
+         "La percezione del suono"
+        ],
+        "ref": "Le persone sembrano giganti o minuscole."
+       },
+       {
+        "p": "Che cosa sono le percezioni subliminali?",
+        "a": "Stimoli troppo deboli o rapidi per superare la soglia della coscienza",
+        "w": [
+         "Stimoli molto intensi",
+         "Stimoli sempre visibili",
+         "Illusioni ottiche"
+        ],
+        "ref": "Il cervello li registra e possono influenzare giudizi e preferenze."
+       }
+      ]
+     },
+     "Q7": {
+      "title": "Quiz 7 · I disturbi clinici della percezione",
+      "items": [
+       {
+        "p": "Come si definiscono le allucinazioni?",
+        "a": "Percezioni senza oggetto",
+        "w": [
+         "Errori di interpretazione di uno stimolo reale",
+         "Incapacità di riconoscere gli oggetti",
+         "Illusioni ottiche"
+        ],
+        "ref": "Il soggetto avverte sensazioni vivide in assenza di stimoli fisici esterni."
+       },
+       {
+        "p": "Quale allucinazione è fisiologica?",
+        "a": "Il sogno",
+        "w": [
+         "La schizofrenia",
+         "L’assunzione di sostanze",
+         "Una lesione cerebrale"
+        ],
+        "ref": "Le allucinazioni da svegli sono spesso segnali di problemi gravi."
+       },
+       {
+        "p": "Che cos’è l’agnosia?",
+        "a": "L’incapacità di riconoscere oggetti, persone o suoni familiari, con i sensi integri",
+        "w": [
+         "La percezione di cose inesistenti",
+         "La perdita della vista",
+         "Un’illusione ottica"
+        ],
+        "ref": "Gli organi di senso funzionano perfettamente."
+       },
+       {
+        "p": "Da che cosa è causata l’agnosia?",
+        "a": "Da lesioni alle aree cerebrali che integrano i dati",
+        "w": [
+         "Da difetti degli occhi",
+         "Da difetti dell’udito",
+         "Da stanchezza"
+        ],
+        "ref": "Sono lesioni alle aree responsabili dell’integrazione dei dati."
+       },
+       {
+        "p": "Che cosa scambiò per un cappello il paziente di Oliver Sacks?",
+        "a": "La testa della moglie",
+        "w": [
+         "Un guanto",
+         "Un vaso",
+         "Il proprio volto"
+        ],
+        "ref": "Il caso è nel saggio «L’uomo che scambiò sua moglie per un cappello»."
+       }
+      ]
+     }
+    }
+   },
+   "timeline": [
+    [
+     "T1",
+     88.8,
+     3.8
+    ],
+    [
+     "Q1",
+     458.6,
+     3.9
+    ],
+    [
+     "T2",
+     462.5,
+     3.8
+    ],
+    [
+     "T3",
+     727.6,
+     3.8
+    ],
+    [
+     "T4",
+     1047.033,
+     3.8
+    ],
+    [
+     "T5",
+     1314.867,
+     3.8
+    ],
+    [
+     "T6",
+     1949.133,
+     3.8
+    ],
+    [
+     "T7",
+     2327.433,
+     3.8
+    ],
+    [
+     "RF",
+     2727.733,
+     105.933
+    ]
+   ]
+  }
+ },
  "manca": "",
  "serve_master": [
   {
    "quando": "18/12 11:58",
    "testo": "Release psicologia-I-II-materiale non pubblicata (404) e Sigla_Psicologia_15s.mp4 non su main. Intanto scarico video, PDF ed Excel di lez03 e preparo trascrizione e tagli."
+  },
+  {
+   "quando": "19/12 12:49",
+   "testo": "Voci da generare: AN2 e AN4 (approfondimenti degli argomenti 2 e 4) su ramo voci- (testi_voci.json). Tutte le altre voci vecchie le riuso. Niente compiti (il prof non li ha dati). Monto intanto con segnaposto."
   }
  ],
  "domande_sara": [],
@@ -17,7 +508,19 @@
   {
    "quando": "18/12 12:10",
    "testo": "12:25 materiale scaricato, trascritta (34 min, 345 segmenti), voci Kore di novembre riusabili. Il prof salta tra le slide: sto mappando tempo/pagina. Montaggio da fare; mancano mappe del prof e sigla."
+  },
+  {
+   "quando": "19/12 13:13",
+   "testo": "19/12 montaggio in corso: pipeline pronta, 10 scene su ~50 fatte (argomento 1 completo). Mancano voci AN2 e AN4 (segnaposto). Nessuna mappa del prof, nessun compito."
+  },
+  {
+   "quando": "19/12 16:21",
+   "testo": "19/12 video pronto (49,5 min, controllo rapido OK) su revisione-psicologia-I-II-lez03; in corso controllo agente separato. Mancano solo AN2 e AN4 (voci)."
+  },
+  {
+   "quando": "19/12 16:22",
+   "testo": "19/12 consegnata su revisione-psicologia-I-II-lez03. Controllo rapido OK. Mancano AN2/AN4 (voci), mappe e compiti: da confermare. Da riascoltare i tagli D04/D05/D07."
   }
  ],
- "aggiornato": "2026-12-18 12:10:16"
+ "aggiornato": "2026-12-19 16:22:58"
 }
