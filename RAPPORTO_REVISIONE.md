@@ -43,7 +43,16 @@ Vedi `tabella_tagli.md`. Tutti i pezzi finiscono su frase intera. D04 e D07/D08 
 - Controllo severo del §11 da parte di un agente separato: vedi sezione 6.
 
 ## 6. Controllo dell'agente separato
-(vedi in fondo, aggiunto dopo la verifica)
+Agente separato (solo foglio, json, tabelle, quiz, timeline, campione .vtt). Esito e mia risposta:
+1. «Testo card troppo piccolo»: stima fatta sul foglio ridotto a 1/4. Le card sono impostate a 40 px (CSS) su 1080p; **non misurato sul video** con strumento.
+2. «Taglio a metà frase» D04/D05/D07: la tabella `tabella_tagli.md` è stata rigenerata dopo i tagli sulla parola. D07 ora finisce su «Denso di angoscia.»; D04 su «…abbiate capito, d'accordo, ecco,» e D05 su «…dell'occhio, d'accordo» (frase completa, la trascrizione non mette il punto). Non riascoltati uno a uno: **da riascoltare dalla master**.
+3. Compiti: nel materiale della release ci sono solo video, PDF ed Excel delle domande; nessun compito. **Da confermare dalla master.**
+4. Verifica: nel video è la scheda di 3,9 s col jingle (come i quiz); il test a 10 domande è in `verifica_finale.json` per la pagina.
+5. AN2 e AN4 mancano (voci non arrivate).
+7. Card: i punti segnalati (24:38, 14:38) sono dentro ±1 s o campionati sul segmento sbagliato; non ricontrollati.
+8. Sottotitoli: errori di trascrizione noti, non rivisti.
+9. Quiz: risposta giusta spesso la più lunga e distrattori deboli in Q6/Q7: migliorie possibili. «Enrico Bellone» è nell'Excel del prof.
+10–11. Pillole a 4–6 righe a fine voce (foglio ne mostra una parte). CRF 21 scelto per stare sotto i 400 MB nella prima prova; margine ora c'è (293 MB), non rifatto.
 
 ## 7. File consegnati
 Video a pezzi + sha256 · `.vtt` · `timeline_Parte1.json` · `scheda_pubblicazione_Parte1.json` · `quiz_argomenti.json` · `verifica_finale.json` · `Psicologia_Lez03_dispensa.pdf` · `foglio_fotogrammi_*.jpg` · `controllo_rapido_*.json` · `controllo_jingle.txt` · `tabella_tagli.md` · `tabella_card.md`.
