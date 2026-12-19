@@ -1,0 +1,314 @@
+{
+ "materia": "Psicologia",
+ "titolo": "Il linguaggio e le sue forme · Parte 1",
+ "durata_s": 1996.3,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Il linguaggio verbale come specificità umana",
+   "inizio_s": 95.833,
+   "quiz_s": 559.567
+  },
+  {
+   "n": 2,
+   "titolo": "Le caratteristiche del linguaggio verbale",
+   "inizio_s": 564.367,
+   "quiz_s": 810.0
+  },
+  {
+   "n": 3,
+   "titolo": "Bilinguismo e plurilinguismo",
+   "inizio_s": 814.8,
+   "quiz_s": 935.633
+  },
+  {
+   "n": 4,
+   "titolo": "Lo sviluppo del linguaggio e le principali teorie",
+   "inizio_s": 940.433,
+   "quiz_s": 1311.5
+  },
+  {
+   "n": 5,
+   "titolo": "I disturbi del linguaggio e la deprivazione",
+   "inizio_s": 1316.3,
+   "quiz_s": 1714.3
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Il linguaggio verbale come specificità umana",
+   "items": [
+    {
+     "p": "Che cos'è il linguaggio verbale per la specie umana?",
+     "a": "Una caratteristica esclusiva che la distingue dagli altri animali",
+     "w": [
+      "Una capacità che condivide con tutti i mammiferi",
+      "Una capacità che si sviluppa solo nell'età adulta",
+      "Un'abilità legata soltanto all'uso degli strumenti"
+     ],
+     "ref": "Il linguaggio verbale è una prerogativa dell'uomo che lo distingue da tutti gli altri animali."
+    },
+    {
+     "p": "Quali organi rendono possibile produrre e comprendere i messaggi?",
+     "a": "La laringe e il cervello",
+     "w": [
+      "Il cuore e i polmoni",
+      "Lo stomaco e l'intestino",
+      "Gli occhi e le orecchie"
+     ],
+     "ref": "La produzione e la comprensione dei messaggi sono possibili grazie alla laringe e al cervello."
+    },
+    {
+     "p": "Che cosa è stato decisivo per il successo evolutivo di Homo sapiens?",
+     "a": "Un cervello più ricco di connessioni neuronali e biologicamente programmato per parlare",
+     "w": [
+      "Un cervello molto più grande di quello di ogni altra specie",
+      "L'uso di ramoscelli, pietre e bastoni",
+      "La capacità di costruire dighe"
+     ],
+     "ref": "Non il volume del cervello, ma la ricchezza di connessioni neuronali e la programmazione biologica per la parola."
+    },
+    {
+     "p": "Quale area, nell'emisfero sinistro, è responsabile della produzione, della grammatica e della sintassi?",
+     "a": "L'area di Broca",
+     "w": [
+      "L'area di Wernicke",
+      "La laringe",
+      "L'emisfero destro"
+     ],
+     "ref": "L'area di Broca è responsabile della produzione logica, della grammatica e della sintassi."
+    },
+    {
+     "p": "Quale area è deputata alla comprensione dei significati?",
+     "a": "L'area di Wernicke",
+     "w": [
+      "L'area di Broca",
+      "La laringe",
+      "Il midollo allungato"
+     ],
+     "ref": "L'area di Wernicke è deputata alla comprensione dei significati."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Le caratteristiche del linguaggio verbale",
+   "items": [
+    {
+     "p": "Che cosa sono i fonemi?",
+     "a": "I suoni minimi e privi di significato che compongono le parole",
+     "w": [
+      "Le unità minime dotate di significato",
+      "Le frasi più brevi di una lingua",
+      "Le sfumature affettive di una parola"
+     ],
+     "ref": "I fonemi sono i suoni minimi e privi di significato che compongono le parole."
+    },
+    {
+     "p": "Nella parola «gatti», che cosa indica la desinenza «-i»?",
+     "a": "Il plurale",
+     "w": [
+      "L'animale",
+      "Il genere maschile",
+      "Il significato connotativo"
+     ],
+     "ref": "La radice «gatt-» indica l'animale e la desinenza «-i» indica il plurale."
+    },
+    {
+     "p": "Che cos'è il significato denotativo di una parola?",
+     "a": "Il significato oggettivo, quello che si trova sul dizionario",
+     "w": [
+      "Le sfumature soggettive, affettive o culturali",
+      "Il suono con cui la parola si pronuncia",
+      "Il significato che dipende soltanto dal contesto"
+     ],
+     "ref": "Il significato denotativo è quello oggettivo, che si trova comunemente sul dizionario."
+    },
+    {
+     "p": "Che cos'è la competenza comunicativa?",
+     "a": "La capacità di usare il linguaggio in modo appropriato alla situazione sociale e al contesto",
+     "w": [
+      "La capacità di produrre frasi corrette dal punto di vista grammaticale",
+      "La capacità di parlare tre o più lingue",
+      "La capacità di riconoscere i suoni"
+     ],
+     "ref": "La competenza comunicativa è usare il linguaggio in modo appropriato alla situazione."
+    },
+    {
+     "p": "Perché il contesto è importante?",
+     "a": "Per interpretare correttamente i messaggi e comprendere il reale significato delle frasi",
+     "w": [
+      "Perché cambia i fonemi di una parola",
+      "Perché elimina il significato connotativo",
+      "Perché serve solo nel linguaggio scritto"
+     ],
+     "ref": "Il contesto è fondamentale per interpretare correttamente i messaggi."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Bilinguismo e plurilinguismo",
+   "items": [
+    {
+     "p": "Che cos'è il plurilinguismo?",
+     "a": "La condizione di un individuo, detto poliglotta, che parla correttamente tre o più lingue",
+     "w": [
+      "La condizione di chi parla solo la lingua madre",
+      "La condizione di chi impara due lingue a scuola",
+      "La conservazione delle minoranze linguistiche"
+     ],
+     "ref": "Il plurilinguismo è parlare correttamente tre o più lingue."
+    },
+    {
+     "p": "Che cos'è il bilinguismo?",
+     "a": "La condizione di chi impara a parlare due lingue contemporaneamente fin dalla prima infanzia",
+     "w": [
+      "La condizione di chi parla tre lingue",
+      "La condizione di chi impara una lingua da adulto",
+      "La perdita della lingua madre"
+     ],
+     "ref": "Il bilinguismo è imparare due lingue contemporaneamente fin dalla prima infanzia."
+    },
+    {
+     "p": "Quale può essere un'origine del bilinguismo per scelta culturale?",
+     "a": "Genitori di nazionalità diversa",
+     "w": [
+      "La seconda generazione di immigrati",
+      "Un trauma cranico",
+      "Un disturbo dell'udito"
+     ],
+     "ref": "Può derivare da una scelta culturale, per esempio genitori di nazionalità diversa."
+    },
+    {
+     "p": "Quando il bilinguismo è imposto da circostanze esterne?",
+     "a": "Nel caso delle seconde generazioni di immigrati",
+     "w": [
+      "Quando i genitori scelgono due lingue",
+      "Quando un bambino ha la balbuzie",
+      "Quando si studia una lingua straniera a scuola"
+     ],
+     "ref": "Può essere imposto da circostanze esterne, come per le seconde generazioni di immigrati."
+    },
+    {
+     "p": "Quale vantaggio offre il bilinguismo?",
+     "a": "Un arricchimento cognitivo, una maggiore apertura sociale e la conservazione delle minoranze linguistiche",
+     "w": [
+      "Un cervello più grande",
+      "La scomparsa delle lingue minoritarie",
+      "L'eliminazione del significato connotativo"
+     ],
+     "ref": "Comporta un arricchimento cognitivo, apertura sociale e conservazione delle minoranze linguistiche."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Lo sviluppo del linguaggio e le principali teorie",
+   "items": [
+    {
+     "p": "Che cos'è la lallazione?",
+     "a": "La ripetizione sistematica di sillabe, come «baba» o «gaga»",
+     "w": [
+      "Una parola singola che esprime un'intera frase",
+      "L'uso di regole grammaticali complete",
+      "Un disturbo del linguaggio"
+     ],
+     "ref": "Verso i cinque-sei mesi inizia la lallazione."
+    },
+    {
+     "p": "Che cos'è un'olofrase?",
+     "a": "Una parola singola che esprime il significato di un'intera frase",
+     "w": [
+      "La ripetizione di sillabe",
+      "Una frase con tutti i connettivi",
+      "Un suono vegetativo"
+     ],
+     "ref": "Le olofrasi sono parole singole che esprimono il significato di un'intera frase."
+    },
+    {
+     "p": "Come è caratterizzato il linguaggio telegrafico?",
+     "a": "Da combinazioni di due o più parole prive di connettivi o verbi ausiliari",
+     "w": [
+      "Da frasi lunghe e complete",
+      "Da sillabe ripetute",
+      "Da suoni privi di significato"
+     ],
+     "ref": "Il linguaggio telegrafico è fatto di due o più parole prive di connettivi o verbi ausiliari."
+    },
+    {
+     "p": "Secondo Skinner, come si apprende il linguaggio?",
+     "a": "Per imitazione degli adulti e attraverso stimoli e rinforzi dell'ambiente",
+     "w": [
+      "Grazie a un programma biologico innato",
+      "Solo con lo studio della grammatica",
+      "Senza alcun contatto con l'ambiente"
+     ],
+     "ref": "Skinner sostiene che il linguaggio si apprenda per imitazione, stimoli e rinforzi."
+    },
+    {
+     "p": "Che cosa ipotizza Chomsky?",
+     "a": "Un programma biologico innato, il dispositivo per l'acquisizione del linguaggio",
+     "w": [
+      "Che il linguaggio nasca solo dai rinforzi",
+      "Che il linguaggio non abbia basi biologiche",
+      "Che i bambini imparino solo a scuola"
+     ],
+     "ref": "Chomsky ipotizza un dispositivo innato per l'acquisizione del linguaggio."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · I disturbi del linguaggio e la deprivazione",
+   "items": [
+    {
+     "p": "Da che cosa derivano le afasie?",
+     "a": "Da lesioni cerebrali",
+     "w": [
+      "Da carenze di cure",
+      "Da un difetto della laringe",
+      "Da un disturbo dell'udito"
+     ],
+     "ref": "Le afasie sono disturbi centrali che derivano da lesioni cerebrali."
+    },
+    {
+     "p": "Che cosa compromette il danno all'area di Broca?",
+     "a": "La sintassi e la produzione fluida",
+     "w": [
+      "La comprensione dei significati",
+      "Il riconoscimento dei suoni",
+      "La memoria visiva"
+     ],
+     "ref": "Il danno all'area di Broca compromette la sintassi e la produzione fluida."
+    },
+    {
+     "p": "Che cosa provoca il danno all'area di Wernicke?",
+     "a": "La perdita della comprensione dei significati: si parla in modo fluente ma privo di senso",
+     "w": [
+      "L'inceppamento nella produzione",
+      "La perdita dei suoni vegetativi",
+      "La ripetizione di sillabe"
+     ],
+     "ref": "Il danno all'area di Wernicke distrugge la comprensione dei significati."
+    },
+    {
+     "p": "Che cos'è la balbuzie?",
+     "a": "Un inceppamento nella produzione del linguaggio",
+     "w": [
+      "L'incapacità di riconoscere i suoni",
+      "L'incapacità di riconoscere i segni",
+      "Una lesione dell'area di Wernicke"
+     ],
+     "ref": "La balbuzie è un inceppamento nella produzione."
+    },
+    {
+     "p": "Che cosa dimostra la deprivazione linguistica dei «bambini selvaggi»?",
+     "a": "L'importanza fondamentale della vita di relazione per lo sviluppo del linguaggio",
+     "w": [
+      "Che il linguaggio è solo innato",
+      "Che le cause sono sempre organiche",
+      "Che si può sviluppare il linguaggio in solitudine"
+     ],
+     "ref": "La deprivazione dimostra l'importanza della vita di relazione per lo sviluppo del linguaggio."
+    }
+   ]
+  }
+ }
+}
