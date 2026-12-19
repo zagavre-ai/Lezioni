@@ -43,6 +43,13 @@ def info(nome):
             while k < len(par) - 1 and cp[k + 1] <= target + 0.5: k += 1
             starts.append(round(par[k][0] if par else 0, 2)); cum += len(norm(f))
         starts[0] = 0.0
+        tp = f'{VOX}/{nome}_tempi.json'
+        if os.path.exists(tp):
+            T = json.load(open(tp)); st = []
+            for k, e in enumerate(T): st += [max(0.0, e['inizio_s'] - 0.1), e['inizio_s'] - 0.1 + 1.4]
+            sv = [t for t, p in par if norm(p) == 'svolgi']
+            st.append(sv[-1] - 0.1 if sv else d - 6.0)
+            if len(st) == len(frasi): starts = st
         r = dict(path=out, dur=d, starts=starts, reale=True, trascrizione=' '.join(p for _, p in par))
     else:
         t = 0.1; starts = []

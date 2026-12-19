@@ -31,7 +31,7 @@ def jsons():
     json.dump(dict(titolo='Compiti · ' + dati.TITOLO, t_compiti=round(EV['COMPITI_INTRO'], 3), esercizi=[dict(testo=c) for c in dati.COMPITI]), open(f'{OUT}/compiti.json', 'w'), ensure_ascii=False, indent=1)
     json.dump(timeline(), open(f'{OUT}/timeline_Parte1.json', 'w'), indent=1)
 
-CORR = [(r'Thurman|Thurston|Thurstone\b', 'Thurstone'), (r'\bLewis (Thurston|Thurman|Terman)', 'Lewis Terman'), (r'Weshler|Wessler|Wechsler|Vächer|Wexler', 'Wechsler'), (r'Goldeman|Goldman', 'Goleman'),
+CORR = [(r'\bLewis (Thurston\w*|Thurman\w*|Terman\w*)', 'Lewis Terman'), (r'\bThurstone?\b|\bThurston\b|\bThurman\b', 'Thurstone'), (r'Weshler|Wessler|Wechsler|Vächer|Wexler', 'Wechsler'), (r'Goldeman|Goldman', 'Goleman'),
         (r'Störberg|Stoberg|Sternberg', 'Sternberg'), (r'Joy Paul Give for|Joy Paul Guilford', 'J. P. Guilford'), (r'Weltheimer|Wertheimer', 'Wertheimer'), (r'Hennis|Ennis', 'Ennis'),
         (r'\bintenzione\b', 'intensione'), (r'\bintención\b', 'intensione'), (r'\bE intensione', 'e intensione'), (r'deuttiv', 'deduttiv'), (r'deutt', 'deduttiv'), (r'Köhler|Kohler', 'Köhler'),
         (r'Binet', 'Binet'), (r'\bSTIM\b', 'STEM'), (r'\bQI\b', 'Q.I.'), (r'pre-percettivo', 'percettivo'), (r'intuzione', 'intuizione'), (r'\bgestalt\b', 'Gestalt'),

@@ -297,10 +297,10 @@ def mappa_pezzo(nome, mid):
         im = M.disegna(m, vn, ve, vl, lt); out.append((salva(im, f'map|{mid}|{te:.2f}'), tend - te))
     imf = M.disegna(m, {n['id'] for n in m['nodi']}, set(range(len(m['archi']))), set(range(len(m['etich']))), set())
     out.append((salva(imf, f'map|{mid}|fin'), TOT - t_fin))
-    return P(nome, TOT, out, audio=[(v['path'], 0.0, 1.0)], tipo='mappa')
+    return P(nome, TOT, out, audio=[(v['path'], 0.0, 1.0), (SUONI + 'trans.wav', t_fin + 0.1, 1.0), (SUONI + 'trans.wav', t_fin + 1.9, 1.0)], tipo='mappa')
 
 def pillola(nome, tit, sotto, R, jingle='repaso.wav'):
-    v = voci.info(R); fr = v['starts']; dur = v['dur'] + 1.6; righe = dati.V[R]
+    v = voci.info(R); fr = v['starts']; dur = v['dur'] + 0.8; righe = dati.V[R]
     def att(t):
         a = 0
         for i, s in enumerate(fr):
@@ -319,11 +319,11 @@ def titolo_arg(n):
 
 def quiz_card(n, tit):
     f = lambda t: g.scheda(dati, t, 'Pausa del video · Quiz', f'Quiz {n}', tit, ft=110, y0=300, nota='5 domande · rispondi, premi Controlla, poi Continua · serve almeno l\'80%', play=True)
-    fr = anim(f, 8.0, 0.5, f'quiz{n}')
-    return P(f'Q{n}_quiz', 8.0, fr, audio=[(SUONI + 'quiz.wav', 0.5, 0.9)], tipo='quiz')
+    fr = anim(f, 4.6, 0.5, f'quiz{n}')
+    return P(f'Q{n}_quiz', 4.6, fr, audio=[(SUONI + 'quiz.wav', 0.45, 0.9), (SUONI + 'trans.wav', 2.5, 0.9)], tipo='quiz')
 
 def glossario_pezzo():
-    v = voci.info('GLOSSARIO'); fr = v['starts']; dur = v['dur'] + 1.5; T = dati.GLOSSARIO
+    v = voci.info('GLOSSARIO'); fr = v['starts']; dur = v['dur'] + 0.8; T = dati.GLOSSARIO
     def att(t):
         a = -1
         for i, s in enumerate(fr[1:]):
@@ -336,7 +336,7 @@ def glossario_pezzo():
     return P('GLOSSARIO', dur, anim(f, dur, 0.5, 'glos'), audio=[(SUONI + 'repaso.wav', 0.2, 0.9), (v['path'], 0.9, 1.0)], tipo='glossario')
 
 def riepilogo_pezzo():
-    v = voci.info('RIEPILOGO'); fr = v['starts']; dur = v['dur'] + 1.5
+    v = voci.info('RIEPILOGO'); fr = v['starts']; dur = v['dur'] + 0.8
     righe = [f"{a['n']}. {a['titolo']}" for a in dati.ARGOMENTI]
     sub = ['Il pensiero è l\'attività cognitiva di livello più elevato: concetti e ragionamenti.', 'Produttivo o riproduttivo, divergente o convergente, critico.',
            'Binet, Terman e Wechsler: il quoziente intellettivo medio vale 100.', 'Thurstone, Gardner, Sternberg, Goleman e le life skills.']
@@ -351,7 +351,7 @@ def riepilogo_pezzo():
 def verifica_pezzo():
     f = lambda t: g.scheda(dati, t, 'Verifica di sbarramento', 'Verifica finale', 'Dieci domande · serve almeno l\'80%', ft=110, y0=300,
                            nota="Rispondi, premi Controlla, poi Continua: il video riparte con almeno l'80%", play=True)
-    return P('VERIFICA', 8.0, anim(f, 8.0, 0.5, 'verifica'), audio=[(SUONI + 'quiz.wav', 0.5, 0.9)], tipo='verifica')
+    return P('VERIFICA', 4.6, anim(f, 4.6, 0.5, 'verifica'), audio=[(SUONI + 'quiz.wav', 0.45, 0.9), (SUONI + 'trans.wav', 2.5, 0.9)], tipo='verifica')
 
 def compiti_intro():
     f = lambda t: g.scheda(dati, t, 'Per te', 'Compiti', ft=130, y0=330)
