@@ -1,0 +1,195 @@
+{
+ "materia": "Scienza e cultura dell'alimentazione",
+ "titolo": "Il mondo dell'alimentazione · Parte 2",
+ "durata_s": 1858.33,
+ "argomenti": [
+  {
+   "n": 6,
+   "titolo": "LARN e Linee guida per una sana alimentazione",
+   "inizio_s": 113.167,
+   "quiz_s": 760.5
+  },
+  {
+   "n": 7,
+   "titolo": "La Dieta Mediterranea e le altre diete",
+   "inizio_s": 764.8,
+   "quiz_s": 1369.433
+  },
+  {
+   "n": 8,
+   "titolo": "Gli enti dell'alimentazione",
+   "inizio_s": 1373.733,
+   "quiz_s": 1702.667
+  }
+ ],
+ "quiz": {
+  "Q6": {
+   "title": "Quiz 6 · LARN e Linee guida per una sana alimentazione",
+   "items": [
+    {
+     "p": "Che cosa sono i LARN?",
+     "a": "I Livelli di Assunzione di Riferimento di Nutrienti ed energia.",
+     "w": [
+      "Le Linee Alimentari per la Ristorazione Nazionale.",
+      "Un elenco di alimenti vietati.",
+      "Una classificazione degli alimenti in 21 categorie."
+     ],
+     "ref": "Nel 2014 sono state elaborate le indicazioni LARN (Livelli di Assunzione di Riferimento di Nutrienti ed energia)."
+    },
+    {
+     "p": "Chi ha elaborato i LARN nel 2014?",
+     "a": "La SINU, Società Italiana di Nutrizione Umana.",
+     "w": [
+      "L'UNESCO.",
+      "La FAO.",
+      "L'EFSA."
+     ],
+     "ref": "I LARN sono stati elaborati nel 2014 da parte della SINU (Società Italiana di Nutrizione Umana)."
+    },
+    {
+     "p": "Secondo i LARN, quante proteine servono a un adulto?",
+     "a": "0,9 g per kg di peso corporeo al giorno.",
+     "w": [
+      "9 g per kg di peso corporeo al giorno.",
+      "0,9 g al giorno in tutto.",
+      "4 g per kg di peso corporeo al giorno."
+     ],
+     "ref": "Per gli adulti: proteine pari a 0,9 g per kg di peso corporeo al giorno."
+    },
+    {
+     "p": "Secondo i LARN, entro quale limite deve restare il colesterolo?",
+     "a": "Meno di 300 mg al giorno.",
+     "w": [
+      "Meno di 30 mg al giorno.",
+      "Meno di 3 g al giorno.",
+      "Non c'è nessun limite."
+     ],
+     "ref": "L'apporto del colesterolo deve essere inferiore a 300 mg al giorno."
+    },
+    {
+     "p": "Come sono organizzate le Linee Guida del CREA?",
+     "a": "In 13 direttive raccolte in 4 blocchi.",
+     "w": [
+      "In 4 direttive raccolte in 13 blocchi.",
+      "In 5 direttive raccolte in 3 blocchi.",
+      "In 21 direttive raccolte in 5 blocchi."
+     ],
+     "ref": "Le Linee Guida per una sana alimentazione del CREA sono 13 direttive organizzate in 4 blocchi principali."
+    }
+   ]
+  },
+  "Q7": {
+   "title": "Quiz 7 · La Dieta Mediterranea e le altre diete",
+   "items": [
+    {
+     "p": "Quando la Dieta Mediterranea è stata riconosciuta dall'UNESCO patrimonio immateriale dell'umanità?",
+     "a": "Nel 2010.",
+     "w": [
+      "Nel 1960.",
+      "Nel 2003.",
+      "Nel 2015."
+     ],
+     "ref": "Riconosciuta dall'UNESCO patrimonio immateriale dell'umanità nel 2010."
+    },
+    {
+     "p": "Che cosa privilegia la Dieta Mediterranea?",
+     "a": "Alimenti vegetali, cereali integrali, pesce e olio di oliva.",
+     "w": [
+      "Carni rosse e grassi animali.",
+      "Dolci e zuccheri semplici.",
+      "Solo latte e formaggi."
+     ],
+     "ref": "La Dieta Mediterranea privilegia alimenti vegetali, cereali integrali, pesce e olio di oliva, limitando le carni rosse e i grassi animali."
+    },
+    {
+     "p": "Che cosa ammette la dieta latto vegetariana?",
+     "a": "Alimenti vegetali, latte e derivati.",
+     "w": [
+      "Alimenti vegetali e uova.",
+      "Alimenti vegetali, uova, latte e derivati.",
+      "Solo frutta fresca e secca."
+     ],
+     "ref": "Latto vegetariana: ammette consumo di alimenti vegetali, latte e derivati."
+    },
+    {
+     "p": "Che cos'è la dieta fruttariana?",
+     "a": "Il consumo esclusivo di frutta fresca e secca.",
+     "w": [
+      "Il consumo di alimenti quasi esclusivamente crudi.",
+      "Una dieta vegetariana che include ogni tanto il pesce.",
+      "Una dieta che ammette vegetali, latte e uova."
+     ],
+     "ref": "Dieta fruttariana: consumo esclusivo di frutta fresca e secca."
+    },
+    {
+     "p": "Che cos'è l'effetto yo yo?",
+     "a": "La tendenza a ingrassare di nuovo dopo il dimagrimento, anche mangiando in modo normale.",
+     "w": [
+      "L'abbassamento della pressione causato dal digiuno.",
+      "Una perdita di peso lenta e costante.",
+      "L'aumento della massa muscolare con l'allenamento."
+     ],
+     "ref": "Le diete drastiche sono causa dell'effetto yo yo: dopo il dimagrimento si tende a ingrassare sempre di più anche mangiando in modo normale."
+    }
+   ]
+  },
+  "Q8": {
+   "title": "Quiz 8 · Gli enti dell'alimentazione",
+   "items": [
+    {
+     "p": "Quali enti si occupano in Italia dello studio degli alimenti e dei processi nutrizionali?",
+     "a": "Il CREA Alimenti e Nutrizione e la SINU.",
+     "w": [
+      "L'EFSA e la FAO.",
+      "La FDA e l'UNICEF.",
+      "L'OMS e la FDA."
+     ],
+     "ref": "In Italia gli enti che si occupano dello studio degli alimenti e dei processi nutrizionali sono il CREA Alimenti e Nutrizione e la SINU (Società Italiana di Nutrizione Umana)."
+    },
+    {
+     "p": "Dove ha sede l'EFSA, l'Autorità Europea per la Sicurezza Alimentare?",
+     "a": "A Parma.",
+     "w": [
+      "A Roma.",
+      "A Milano.",
+      "A Parigi."
+     ],
+     "ref": "EFSA (European Food Safety Authority), Autorità Europea per la Sicurezza Alimentare (Parma, Italia)."
+    },
+    {
+     "p": "Dove ha sede la FAO?",
+     "a": "A Roma.",
+     "w": [
+      "A Parma.",
+      "A Parigi.",
+      "A Milano."
+     ],
+     "ref": "FAO (Food and Agriculture Organization), Roma."
+    },
+    {
+     "p": "Durante quale evento è stata elaborata la Carta di Milano?",
+     "a": "L'Expo Milano 2015.",
+     "w": [
+      "La presentazione dei LARN nel 2014.",
+      "La classificazione INRAN del 2003.",
+      "Il riconoscimento UNESCO del 2010."
+     ],
+     "ref": "Devono essere considerati la Carta di Milano elaborata durante l'Expo Milano 2015 e l'Agenda 2030 per lo sviluppo sostenibile."
+    },
+    {
+     "p": "Di quale Paese è l'ente FDA (Food and Drug Administration)?",
+     "a": "Degli Stati Uniti.",
+     "w": [
+      "Dell'Italia.",
+      "Della Francia.",
+      "Del Regno Unito."
+     ],
+     "ref": "FDA (Food and Drug Administration) (USA)."
+    }
+   ]
+  }
+ },
+ "t_verifica_s": 1842.067,
+ "t_sigla_finale_s": 1853.333,
+ "test_finale": "test_finale.xlsx"
+}
