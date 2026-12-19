@@ -1,7 +1,428 @@
 {
  "tag": "psicologia-I-II-lez07",
- "parti": {},
- "manca": "voci Kore e approvazione quiz; montaggio con segnaposto in corso",
+ "parti": {
+  "1": {
+   "titolo": "Il metodo di studio",
+   "stato": "REVISIONATA",
+   "voci": "kore",
+   "quiz_ok": "si",
+   "fermi_ok": "si",
+   "sub_ok": "si",
+   "video": "vv.mp4",
+   "durata_s": 2483.4,
+   "durata": "41:23.4",
+   "fotogrammi": 74503,
+   "fotogrammi_attesi": 74503,
+   "peso_MB": 195.4,
+   "vtt": "Psicologia_Lez7_Parte1_1080p.vtt",
+   "scheda": {
+    "materia": "Psicologia",
+    "titolo": "Il metodo di studio · Parte 1",
+    "durata_s": 2483.43,
+    "argomenti": [
+     {
+      "n": 1,
+      "titolo": "Il metodo di studio e la metacognizione",
+      "inizio_s": 108.533,
+      "quiz_s": 778.967
+     },
+     {
+      "n": 2,
+      "titolo": "Lo stile cognitivo",
+      "inizio_s": 783.667,
+      "quiz_s": 1342.933
+     },
+     {
+      "n": 3,
+      "titolo": "Organizzare il tempo e facilitare lo studio",
+      "inizio_s": 1347.633,
+      "quiz_s": 1743.5
+     },
+     {
+      "n": 4,
+      "titolo": "Il supporto della tecnologia e della rete",
+      "inizio_s": 1748.2,
+      "quiz_s": 2047.167
+     }
+    ],
+    "quiz": {
+     "Q1": {
+      "title": "Quiz 1 · Il metodo di studio e la metacognizione",
+      "items": [
+       {
+        "p": "Che cosa significa avere un metodo di studio strutturato?",
+        "a": "Saper applicare in modo intenzionale strategie mirate per apprendere in modo efficace e duraturo",
+        "w": [
+         "Memorizzare tutte le nozioni del libro senza capirle",
+         "Studiare soltanto il giorno prima della verifica",
+         "Copiare gli appunti dei compagni di classe"
+        ],
+        "ref": "Definizione: saper applicare strategie mirate per ottenere un apprendimento efficace e duraturo."
+       },
+       {
+        "p": "Che cosa significa la parola «metodo», che deriva dal greco méthodos?",
+        "a": "La strada migliore, il percorso da seguire per svolgere un'attività",
+        "w": [
+         "La capacità di ricordare tutto senza sforzo",
+         "L'insieme dei libri di testo di una materia",
+         "Uno strumento per scrivere più in fretta"
+        ],
+        "ref": "Dal greco méthodos, indica «la strada migliore» o il percorso per svolgere un'attività e ottimizzare l'apprendimento."
+       },
+       {
+        "p": "Secondo Cartesio, il metodo è…",
+        "a": "la capacità di guidare correttamente l'intelligenza per distinguere il vero dal falso",
+        "w": [
+         "una dote riservata soltanto agli scienziati",
+         "la memoria di tutte le nozioni studiate",
+         "il talento naturale per le materie scientifiche"
+        ],
+        "ref": "Il pensiero di Cartesio: il metodo è la capacità di guidare correttamente l'intelligenza per distinguere il vero dal falso."
+       },
+       {
+        "p": "Che cos'è la metacognizione?",
+        "a": "Essere consapevoli delle proprie operazioni mentali durante lo studio",
+        "w": [
+         "Memorizzare più velocemente le nozioni",
+         "Studiare sempre insieme agli stessi compagni",
+         "Usare soltanto strumenti digitali per studiare"
+        ],
+        "ref": "Metacognizione: essere consapevoli delle proprie operazioni mentali durante lo studio per scegliere il metodo più adatto."
+       },
+       {
+        "p": "Secondo Jerome Bruner, quali sono le tre modalità di rappresentazione dei concetti?",
+        "a": "Operativa, iconica e simbolica",
+        "w": [
+         "Visiva, uditiva e tattile",
+         "Globale, analitica e intuitiva",
+         "Impulsiva, riflessiva e sistematica"
+        ],
+        "ref": "Bruner: rappresentazione operativa, iconica e simbolica."
+       }
+      ]
+     },
+     "Q2": {
+      "title": "Quiz 2 · Lo stile cognitivo",
+      "items": [
+       {
+        "p": "Che cos'è lo stile cognitivo?",
+        "a": "La tendenza costante e stabile a utilizzare una determinata tipologia di strategie per elaborare le informazioni",
+        "w": [
+         "La difficoltà di un compito scolastico",
+         "Il voto ottenuto in una verifica",
+         "Il numero di ore dedicate allo studio"
+        ],
+        "ref": "Definizione: è la tendenza costante e stabile di una persona a utilizzare una determinata tipologia di strategie per elaborare le informazioni."
+       },
+       {
+        "p": "Lo stile cognitivo dipende dalla natura del compito?",
+        "a": "No: fa parte della personalità dello studente",
+        "w": [
+         "Sì: cambia a seconda della materia",
+         "Sì: dipende dall'insegnante",
+         "No: è uguale per tutti gli studenti"
+        ],
+        "ref": "Caratteristica: fa parte della personalità dello studente e non dipende dalla natura del compito."
+       },
+       {
+        "p": "Perché i docenti devono conoscere gli stili cognitivi degli alunni?",
+        "a": "Per offrire strategie didattiche alternative e flessibili",
+        "w": [
+         "Per far studiare tutti allo stesso modo",
+         "Per assegnare voti più bassi",
+         "Per eliminare le differenze tra gli alunni"
+        ],
+        "ref": "Il ruolo dei docenti: conoscere gli stili degli alunni per offrire strategie didattiche alternative e flessibili."
+       },
+       {
+        "p": "Che cosa fa chi ha uno stile indipendente dal campo?",
+        "a": "Isola i singoli elementi in modo autonomo",
+        "w": [
+         "Si fa influenzare dal contesto",
+         "Preferisce soltanto le immagini",
+         "Decide sempre molto in fretta"
+        ],
+        "ref": "Il secondo isola i singoli elementi in modo autonomo."
+       },
+       {
+        "p": "Quale coppia di stili contrappone il pensiero logico e lineare al pensiero creativo?",
+        "a": "Convergente / divergente",
+        "w": [
+         "Globale / analitico",
+         "Visuale / verbale",
+         "Impulsivo / riflessivo"
+        ],
+        "ref": "Convergente: pensiero logico e lineare per trovare un'unica soluzione; divergente: pensiero creativo per trovare risposte originali."
+       }
+      ]
+     },
+     "Q3": {
+      "title": "Quiz 3 · Organizzare il tempo e facilitare lo studio",
+      "items": [
+       {
+        "p": "Quale modo di studiare è più efficace secondo l'apprendimento distribuito?",
+        "a": "Studiare poco ogni giorno, con pause frequenti",
+        "w": [
+         "Studiare tutto in un unico giorno",
+         "Studiare soltanto il giorno prima della verifica",
+         "Studiare senza fare mai pause"
+        ],
+        "ref": "È più efficace studiare poco ogni giorno con pause frequenti rispetto allo studio massivo e concentrato in un unico giorno."
+       },
+       {
+        "p": "Che cosa vuol dire pianificare gli obiettivi?",
+        "a": "Stabilire traguardi realistici e quantificabili, procedendo per piccole tappe",
+        "w": [
+         "Studiare tutto in una sola volta",
+         "Rimandare ogni scadenza",
+         "Scegliere traguardi impossibili da raggiungere"
+        ],
+        "ref": "Pianificare gli obiettivi: stabilire traguardi realistici e quantificabili, procedendo per piccole tappe."
+       },
+       {
+        "p": "A che cosa serve il monitoraggio?",
+        "a": "A registrare periodicamente i progressi per verificare il raggiungimento degli obiettivi",
+        "w": [
+         "A studiare tutto in un giorno",
+         "A copiare gli appunti dei compagni",
+         "A scegliere i libri di testo"
+        ],
+        "ref": "Monitoraggio: registrare periodicamente i progressi compiuti per verificare il raggiungimento degli obiettivi."
+       },
+       {
+        "p": "Che cosa sono gli organizzatori anticipati?",
+        "a": "Brevi schemi o riassunti all'inizio dei capitoli, per stimolare la curiosità e attivare le conoscenze",
+        "w": [
+         "Appunti presi dopo la verifica",
+         "Elenchi di domande dell'insegnante",
+         "Il riassunto finale del libro"
+        ],
+        "ref": "Brevi schemi o riassunti presenti all'inizio dei capitoli nei libri di testo per stimolare la curiosità e attivare le conoscenze."
+       },
+       {
+        "p": "Chi ha ideato le mappe concettuali?",
+        "a": "Joseph Novak",
+        "w": [
+         "Jerome Bruner",
+         "Cartesio",
+         "Nessuno: sono nate con il web"
+        ],
+        "ref": "Mappe concettuali: strumenti compensativi ideati da Joseph Novak."
+       }
+      ]
+     },
+     "Q4": {
+      "title": "Quiz 4 · Il supporto della tecnologia e della rete",
+      "items": [
+       {
+        "p": "Come funzionano i motori di ricerca?",
+        "a": "In modo meccanico, tramite parole chiave",
+        "w": [
+         "Controllando la verità di ogni notizia",
+         "Leggendo e capendo le domande come una persona",
+         "Scegliendo sempre i siti istituzionali"
+        ],
+        "ref": "I motori di ricerca funzionano in modo meccanico tramite parole chiave."
+       },
+       {
+        "p": "Che cosa è consigliabile inserire in un motore di ricerca?",
+        "a": "Poche parole ben selezionate",
+        "w": [
+         "Frasi molto lunghe",
+         "Un'intera pagina di testo",
+         "Soltanto parole inventate"
+        ],
+        "ref": "È consigliabile inserire poche parole ben selezionate anziché frasi troppo lunghe."
+       },
+       {
+        "p": "Che cosa significa «vagliare le fonti»?",
+        "a": "Affidarsi a siti istituzionali o competenti",
+        "w": [
+         "Scegliere il primo sito che compare",
+         "Usare soltanto i social network",
+         "Fidarsi di qualsiasi video sensazionalistico"
+        ],
+        "ref": "Vagliare le fonti: affidarsi a siti istituzionali o competenti."
+       },
+       {
+        "p": "Come si può verificare la veridicità di una notizia?",
+        "a": "Controllando se più siti concordano sulla stessa notizia",
+        "w": [
+         "Leggendo un solo sito",
+         "Guardando quante volte è stata condivisa",
+         "Fidandosi del titolo"
+        ],
+        "ref": "Confrontare le fonti: verificare se più siti concordano sulla stessa notizia."
+       },
+       {
+        "p": "Perché bisogna fare attenzione all'ortografia dei testi online?",
+        "a": "Per evitare di assimilare refusi o informazioni errate",
+        "w": [
+         "Per scrivere più in fretta",
+         "Per usare meno parole chiave",
+         "Perché l'ortografia non conta online"
+        ],
+        "ref": "Attenzione agli errori: prestare attenzione all'ortografia dei testi online per evitare di assimilare refusi o informazioni errate."
+       }
+      ]
+     }
+    },
+    "verifica": {
+     "inizio_s": 2378.1,
+     "soglia": 0.8,
+     "quiz": {
+      "title": "Verifica di sbarramento · Il metodo di studio",
+      "soglia": 0.8,
+      "items": [
+       {
+        "p": "Che cosa significa, in ambito scolastico, acquisire un \"metodo di studio\"?",
+        "a": "Saper applicare strategie per un apprendimento efficace e duraturo",
+        "w": [
+         "Memorizzare acriticamente tutte le nozioni presenti nei manuali scolastici",
+         "Seguire unicamente le indicazioni fornite dai compagni di classe durante le lezioni",
+         "Sviluppare unicamente competenze informatiche legate all'uso della Rete"
+        ],
+        "ref": "Saper applicare strategie per un apprendimento efficace e duraturo"
+       },
+       {
+        "p": "Qual è il significato etimologico originario della parola \"metodo\", derivante dal greco?",
+        "a": "La strada o il percorso migliore da percorrere per svolgere una certa attività",
+        "w": [
+         "La capacità innata di superare qualsiasi prova senza alcuno sforzo mentale",
+         "L'insieme dei libri di testo e dei materiali didattici scelti dai docenti",
+         "Uno strumento tecnologico utilizzato per velocizzare la scrittura degli appunti"
+        ],
+        "ref": "La strada o il percorso migliore da percorrere per svolgere una certa attività"
+       },
+       {
+        "p": "Secondo il filosofo Cartesio, in che cosa consiste la capacità di \"giudicare correttamente e distinguere il vero dal falso\"?",
+        "a": "Nel buon senso, ovvero la ragione, che è per natura identica in tutti gli uomini",
+        "w": [
+         "In una dote speciale concessa soltanto agli scienziati e ai matematici del Seicento",
+         "Nella pura memoria visiva che permette di non commettere mai errori di ortografia",
+         "Nel possedere uno spirito retto a prescindere da come lo si applichi nella vita"
+        ],
+        "ref": "Nel buon senso, ovvero la ragione, che è per natura identica in tutti gli uomini"
+       },
+       {
+        "p": "Che cos'è la \"metacognizione\" applicata alle attività di studio?",
+        "a": "La consapevolezza delle operazioni mentali che effettuiamo durante il processo cognitivo",
+        "w": [
+         "La capacità di memorizzare interi capitoli di un libro in pochi minuti",
+         "Uno stile di apprendimento basato esclusivamente sull'ascolto passivo",
+         "Un sistema automatico di traduzione dal greco antico all'italiano moderno"
+        ],
+        "ref": "La consapevolezza delle operazioni mentali che effettuiamo durante il processo cognitivo"
+       },
+       {
+        "p": "Quali sono le tre modalità di rappresentazione teorizzate dallo psicologo Jerome Seymour Bruner?",
+        "a": "Esecutiva (operativa), iconica e simbolica",
+        "w": [
+         "Matematica, filosofica e informatica",
+         "Globale, analitica e riflessiva",
+         "Tecnologica, cartacea e digitale"
+        ],
+        "ref": "Esecutiva (operativa), iconica e simbolica"
+       },
+       {
+        "p": "Che cosa si intende per \"stile cognitivo\"?",
+        "a": "Una tendenza costante a utilizzare una certa tipologia di strategie e di procedure",
+        "w": [
+         "Il voto medio che uno studente ottiene nelle diverse discipline scolastiche",
+         "L'obbligo di utilizzare esclusivamente il computer per svolgere i compiti",
+         "Un metodo di scrittura veloce basato sull'uso di abbreviazioni personalizzate"
+        ],
+        "ref": "Una tendenza costante a utilizzare una certa tipologia di strategie e di procedure"
+       },
+       {
+        "p": "Come si comportano i soggetti con uno stile cognitivo \"indipendente dal campo\"?",
+        "a": "Non si lasciano condizionare dal contesto in cui percepiscono le informazioni",
+        "w": [
+         "Tendono a privilegiare sempre gli aspetti d'insieme trascurando i singoli dettagli",
+         "Risolvono i problemi in modo impulsivo e commettono molti errori di distrazione",
+         "Rifiutano l'uso delle mappe concettuali e preferiscono i riassunti scritti a mano"
+        ],
+        "ref": "Non si lasciano condizionare dal contesto in cui percepiscono le informazioni"
+       },
+       {
+        "p": "Nell'organizzazione del tempo, quali vantaggi offre il cosiddetto \"apprendimento distribuito\"?",
+        "a": "Produce un risultato migliore sul lungo periodo e dà luogo a un apprendimento più solido",
+        "w": [
+         "Permette di concentrare tutto lo studio di una disciplina il giorno prima della verifica",
+         "Evita allo studente di dover prendere appunti o schematizzare i testi a casa",
+         "Riduce a pochi minuti il tempo totale da dedicare settimanalmente ai compiti"
+        ],
+        "ref": "Produce un risultato migliore sul lungo periodo e dà luogo a un apprendimento più solido"
+       },
+       {
+        "p": "Secondo il testo, qual è la funzione principale degli \"organizzatori anticipati\" nei libri di testo?",
+        "a": "Anticipare brevemente i temi trattati per stimolare la curiosità dello studente",
+        "w": [
+         "Fornire le soluzioni esatte di tutti gli esercizi presenti a fine capitolo",
+         "Sostituire integralmente la spiegazione orale dell'insegnante in classe",
+         "Spiegare l'origine etimologica di tutte le parole straniere utilizzate nel brano"
+        ],
+        "ref": "Anticipare brevemente i temi trattati per stimolare la curiosità dello studente"
+       },
+       {
+        "p": "Quando si effettua una ricerca in Internet, perché è fondamentale \"confrontare più fonti\"?",
+        "a": "Per vedere se le informazioni concordano oppure no e valutarne l'attendibilità",
+        "w": [
+         "Per trovare il sito web che permette di copiare i testi in modo più rapido",
+         "Per aumentare la velocità di risposta dei motori di ricerca commerciali",
+         "Per eliminare definitivamente i virus informatici dal proprio dispositivo"
+        ],
+        "ref": "Per vedere se le informazioni concordano oppure no e valutarne l'attendibilità"
+       }
+      ]
+     }
+    }
+   },
+   "timeline": [
+    [
+     "T1",
+     108.533,
+     4.0
+    ],
+    [
+     "Q1",
+     778.967,
+     5.0
+    ],
+    [
+     "T2",
+     783.667,
+     4.0
+    ],
+    [
+     "T3",
+     1347.633,
+     4.0
+    ],
+    [
+     "T4",
+     1748.2,
+     4.0
+    ],
+    [
+     "GL",
+     2154.867,
+     70.1
+    ],
+    [
+     "RF",
+     2224.667,
+     59.1
+    ],
+    [
+     "FI",
+     2389.533,
+     5.0
+    ]
+   ]
+  }
+ },
+ "manca": "agente separato §11 non eseguito; ascoltare pronuncia Jerome Bruner; AP3 63 s; quiz da approvare",
  "serve_master": [
   {
    "quando": "18/12 22:47",
@@ -21,6 +442,11 @@
   }
  ],
  "domande_sara": [],
- "note": [],
- "aggiornato": "2026-12-18 23:09:29"
+ "note": [
+  {
+   "quando": "19/12 14:16",
+   "testo": "controllo rapido ESITO OK; consegna su revisione-psicologia-I-II-lez07; vedi RAPPORTO_REVISIONE.md"
+  }
+ ],
+ "aggiornato": "2026-12-19 14:16:36"
 }
