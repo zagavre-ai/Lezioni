@@ -36,7 +36,7 @@ Sigla Psicologia (master) · copertina con voce di benvenuto · introduzione del
 
 ## Cosa NON ho verificato
 - Ascolto diretto delle voci Kore e della pronuncia dei nomi stranieri.
-- Sincronia labbra/voce con misura separata; bordo giallo su 10 punti con la trascrizione; ampiezza dei bordi delle voci (<0,03) misurata da me.
+- Sincronia labbra/voce con misura separata; bordo giallo su 10 punti con la trascrizione; ampiezza dei bordi delle voci (<0,03): non misurata da me (solo fade di 30 ms e ritaglio del silenzio).
 - Il controllo dell'agente separato è stato fatto solo sul foglio dei fotogrammi e sui json (non ha visto copertina animata, glossario, sigle, compiti, quiz 1/3/4, dispensa): ha trovato refusi nel .vtt («Thurstonee», «Termane»), già corretti, e due migliorie (approfondimenti con poco testo e molto bianco; timeline senza gli approfondimenti).
 - Dispensa A4 (slide senza riquadro, copertina solo con materia e titolo, testo invisibile) e PDF mappe: generati, non riaperti a mano. Nella dispensa le schermate con contesto ripetono una card.
 - Immagini: nessuna foto di persone reali, nessuna immagine da archivi: solo grafica vettoriale.
