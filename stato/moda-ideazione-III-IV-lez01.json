@@ -481,6 +481,162 @@
      4.7
     ]
    ]
+  },
+  "2": {
+   "stato": "REVISIONATA",
+   "scheda": {
+    "materia": "Ideazione, progettazione e industrializzazione dei prodotti di moda",
+    "titolo": "Il costume mesopotamico · Parte 2",
+    "durata_s": 1604.07,
+    "argomenti": [
+     {
+      "n": 8,
+      "titolo": "I Persiani",
+      "inizio_s": 108.667,
+      "quiz_s": 854.8
+     },
+     {
+      "n": 9,
+      "titolo": "Arcieri e delegazioni di Persepoli",
+      "inizio_s": 858.4,
+      "quiz_s": 1444.333
+     }
+    ],
+    "quiz": {
+     "Q8": {
+      "title": "Quiz 8 · I Persiani",
+      "items": [
+       {
+        "p": "Come si chiamavano le province dell'impero persiano?",
+        "a": "Satrapie, governate da un satrapo.",
+        "w": [
+         "Patesie, governate da un patesi.",
+         "Ziggurat, amministrate dai sacerdoti.",
+         "Terrazze, amministrate da scribi."
+        ],
+        "e": "Le satrapie erano controllate dagli ispettori reali, gli occhi e le orecchie del re."
+       },
+       {
+        "p": "Quali novità sartoriali introdussero i Persiani per adattarsi al clima delle loro fredde regioni montuose d'origine?",
+        "a": "L'uso di pantaloni, tuniche con maniche applicate e copricapi in feltro.",
+        "w": [
+         "Lo scialle-mantello drappeggiato a spirale con frange a nodini.",
+         "Gonne a balze prive di cuciture realizzate in lana sbiancata.",
+         "Vesti asimmetriche che lasciavano scoperta la spalla destra."
+        ],
+        "e": "Originari di regioni montuose e fredde, i Persiani inventarono i pantaloni."
+       },
+       {
+        "p": "Che cosa sono gli anaxyrides nell'abbigliamento cerimoniale persiano?",
+        "a": "I calzoni aderenti in pelle o stoffa, chiamati successivamente dai romani stile palmireno.",
+        "w": [
+         "Le tuniche interne più strette e aderenti adagiate sotto la sopraveste.",
+         "I cappucci flosci in morbido feltro dotati di bande copriorecchie.",
+         "Le sopravesti ampie lunghe fino alle caviglie con maniche a saio e bottoni."
+        ],
+        "e": "Gli anaxyrides sono i calzoni aderenti in pelle o stoffa."
+       },
+       {
+        "p": "Come veniva fabbricato il feltro?",
+        "a": "Premendo strati di lana e crine umidi e battendoli con bastoni fino a renderli compatti.",
+        "w": [
+         "Intrecciando fili di lino sul telaio.",
+         "Cucendo strisce di pelle di pecora.",
+         "Incollando piume su un fondo di tela."
+        ],
+        "e": "Il feltro si ottiene pressando lana e crine umidi."
+       },
+       {
+        "p": "Che cos'era la strada reale persiana?",
+        "a": "Una via di comunicazione lunga 2700 km, percorsa da messaggeri a cavallo in una settimana.",
+        "w": [
+         "Una via di 270 km, percorsa in un giorno da carovane di cammelli.",
+         "Un canale navigabile tra Susa e Babilonia.",
+         "Una scalinata monumentale del Palazzo Reale."
+        ],
+        "e": "La strada reale garantiva stabilità e velocità delle comunicazioni."
+       }
+      ]
+     },
+     "Q9": {
+      "title": "Quiz 9 · Arcieri e delegazioni di Persepoli",
+      "items": [
+       {
+        "p": "In quale materiale è realizzata la raffigurazione degli arcieri della guardia reale?",
+        "a": "Mattoni vetrificati smaltati, dal Palazzo di Dario a Susa.",
+        "w": [
+         "Alabastro con bassorilievi policromi.",
+         "Diorite, alta 17 cm.",
+         "Steatite, alta 41 cm."
+        ],
+        "e": "Gli arcieri sono un capolavoro in mattoni vetrificati, alto 1,83 metri."
+       },
+       {
+        "p": "Come erano i pomoli delle lance degli Immortali?",
+        "a": "D'oro per i primi 1000 combattenti e d'argento per gli altri 9000.",
+        "w": [
+         "Tutti d'oro.",
+         "D'argento per gli ufficiali e di ferro per i soldati.",
+         "Di bronzo per i primi 9000 e d'oro per gli altri."
+        ],
+        "e": "I 10000 Immortali erano distinti dai pomoli delle lance."
+       },
+       {
+        "p": "Com'è la tunica degli arcieri della guardia reale?",
+        "a": "Ampia, in cotone o lana, con maniche voluminose riprese all'omero e cintura sotto il torace.",
+        "w": [
+         "Corta e aderente, con corazza di cuoio.",
+         "Lunga e frangiata, con scialle asimmetrico.",
+         "A scacchi rossi e azzurri con scollo a V."
+        ],
+        "e": "È una tunica ampia con maniche voluminose, fermata da una cintura sotto il torace."
+       },
+       {
+        "p": "Quale delegazione di Persepoli porta il copricapo a turbante chiamato sakkos?",
+        "a": "La delegazione di Lidia o Siria.",
+        "w": [
+         "La delegazione della Cappadocia.",
+         "La delegazione dei battriani.",
+         "La delegazione della Cilicia."
+        ],
+        "e": "Il sakkos è il turbante della delegazione di Lidia o Siria; la Cappadocia ha il bashliq."
+       },
+       {
+        "p": "Che cosa richiama la linea a trapezio dell'abito moderno del figurino?",
+        "a": "La gonna sumera, con balze sovrapposte che simulano il ritmo del kaunakès.",
+        "w": [
+         "La tunica kandys assira.",
+         "La veste persiana a saio.",
+         "Lo scialle-mantello avvolto a spirale."
+        ],
+        "e": "Il figurino reinterpreta la struttura a balze del kaunakès."
+       }
+      ]
+     }
+    }
+   },
+   "timeline": [
+    [
+     "T8",
+     108.667,
+     4.7
+    ],
+    [
+     "T9",
+     858.4,
+     4.7
+    ],
+    [
+     "GL",
+     1447.933,
+     74.4
+    ],
+    [
+     "RF",
+     1522.333,
+     72.633
+    ]
+   ]
   }
  },
  "manca": "",
@@ -515,7 +671,11 @@
   {
    "quando": "19/12 15:12",
    "testo": "Consegnata sul ramo revisione-moda-ideazione-III-IV-lez01. Controllo rapido OK. Vedi RAPPORTO_REVISIONE.md: mancano mappe e compiti (il PDF non li ha), sigla Ideazione usata al posto di Psicologia, acquerello KAUNAKES3 da controllare."
+  },
+  {
+   "quando": "19/12 15:12",
+   "testo": "Consegnata sul ramo revisione-moda-ideazione-III-IV-lez01. Controllo rapido OK. Vedi RAPPORTO_REVISIONE.md: mancano mappe e compiti (il PDF non li ha), sigla Ideazione usata al posto di Psicologia, acquerello KAUNAKES3 da controllare."
   }
  ],
- "aggiornato": "2026-12-19 15:12:09"
+ "aggiornato": "2026-12-19 15:12:12"
 }
