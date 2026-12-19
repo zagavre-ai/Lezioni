@@ -1,6 +1,10 @@
 {
  "tag": "psicologia-I-II-lez10",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -21,7 +25,11 @@
   {
    "quando": "19/12 00:33",
    "testo": "pronta, attende voci Kore: montaggio completo con segnaposto (81 pezzi, ~32 min), controllo rapido fatto sul segnaposto (solo pause mute dei segnaposto). Alla consegna delle voci: rilancio finale.py, controllo, consegna su revisione-psicologia-I-II-lez10"
+  },
+  {
+   "quando": "19/12 13:05",
+   "testo": "consegnata su revisione-psicologia-I-II-lez10: 33,3 min, 368 MB, controllo rapido ESITO OK. Da approvare: 25 domande dei quiz (scritte dalla chat). Limiti nel RAPPORTO (card 33-39 px in 8 slide, webcam morbida, sottotitoli e agente separato non verificati)"
   }
  ],
- "aggiornato": "2026-12-19 00:33:16"
+ "aggiornato": "2026-12-19 13:05:22"
 }
