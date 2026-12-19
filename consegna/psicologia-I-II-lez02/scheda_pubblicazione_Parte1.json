@@ -1,0 +1,405 @@
+{
+ "materia": "Psicologia",
+ "titolo": "La psicologia: nascita e sviluppi · Parte 1",
+ "durata_s": 3217.54,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Che cos'è la mente",
+   "inizio_s": 188.83,
+   "quiz_s": 493.7
+  },
+  {
+   "n": 2,
+   "titolo": "Le origini: il punto di vista dei filosofi",
+   "inizio_s": 498.7,
+   "quiz_s": 1113.81
+  },
+  {
+   "n": 3,
+   "titolo": "Le funzioni del cervello e i processi mentali",
+   "inizio_s": 1118.81,
+   "quiz_s": 1966.95
+  },
+  {
+   "n": 4,
+   "titolo": "Dalla fisiologia alla psicologia scientifica",
+   "inizio_s": 1971.95,
+   "quiz_s": 2498.3
+  },
+  {
+   "n": 5,
+   "titolo": "Wilhelm Wundt e lo strutturalismo",
+   "inizio_s": 2503.3,
+   "quiz_s": 2929.24
+  },
+  {
+   "n": 6,
+   "titolo": "Funzionalismo e Gestalt",
+   "inizio_s": 2934.24,
+   "quiz_s": 3212.44
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Che cos'è la mente",
+   "items": [
+    {
+     "p": "Che cosa significa letteralmente la parola «psicologia»?",
+     "a": "Scienza dell'anima",
+     "w": [
+      "Scienza del cervello",
+      "Studio delle malattie del corpo",
+      "Scienza dei comportamenti sociali"
+     ],
+     "e": "Definizione di psicologia: letteralmente significa «Scienza dell'anima» (dai termini greci psyché e lógos).",
+     "ref": "Definizione di psicologia: letteralmente significa «Scienza dell'anima» (dai termini greci psyché e lógos)."
+    },
+    {
+     "p": "Qual è la definizione scientifica di psicologia?",
+     "a": "La disciplina che studia il comportamento e i processi mentali dell'essere umano",
+     "w": [
+      "La disciplina che studia solo le funzioni biologiche del corpo",
+      "La disciplina che studia esclusivamente le malattie mentali",
+      "La disciplina che studia i fenomeni della natura"
+     ],
+     "e": "Definizione scientifica: disciplina che studia il comportamento e i processi mentali dell'essere umano.",
+     "ref": "Definizione scientifica: disciplina che studia il comportamento e i processi mentali dell'essere umano."
+    },
+    {
+     "p": "Quale tra queste è un'attività mentale?",
+     "a": "Ricordare",
+     "w": [
+      "Respirare",
+      "Digerire",
+      "Far battere il cuore"
+     ],
+     "e": "Attività mentali: operazioni intuitive come ricordare, ragionare e immaginare.",
+     "ref": "Attività mentali: operazioni intuitive come ricordare, ragionare e immaginare."
+    },
+    {
+     "p": "Quale tra queste attività mentali è citata nel testo?",
+     "a": "Immaginare",
+     "w": [
+      "Digerire",
+      "Respirare",
+      "Camminare"
+     ],
+     "e": "Attività mentali: operazioni intuitive come ricordare, ragionare e immaginare.",
+     "ref": "Attività mentali: operazioni intuitive come ricordare, ragionare e immaginare."
+    },
+    {
+     "p": "Quali sono due esempi di funzioni puramente biologiche del corpo?",
+     "a": "La respirazione e la digestione",
+     "w": [
+      "Il ragionamento e l'immaginazione",
+      "La memoria e il ragionamento",
+      "L'immaginazione e la respirazione"
+     ],
+     "e": "Le attività mentali si distinguono nettamente dalle funzioni puramente biologiche del corpo (es. respirazione, digestione).",
+     "ref": "Le attività mentali si distinguono nettamente dalle funzioni puramente biologiche del corpo (es. respirazione, digestione)."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Le origini: il punto di vista dei filosofi",
+   "items": [
+    {
+     "p": "Chi sono stati i primi a interrogarsi sulla «psiche» e sul suo rapporto con il corpo?",
+     "a": "Platone e Aristotele",
+     "w": [
+      "Cartesio e Wundt",
+      "Fechner e Donders",
+      "Piaget e Watson"
+     ],
+     "e": "Antica Grecia: Platone e Aristotele (V-IV secolo a.C.) sono i primi a interrogarsi sulla «psiche» e sul suo rapporto con il corpo.",
+     "ref": "Antica Grecia: Platone e Aristotele (V-IV secolo a.C.) sono i primi a interrogarsi sulla «psiche» e sul suo rapporto con il corpo."
+    },
+    {
+     "p": "In quale anno Cartesio formula il suo dualismo?",
+     "a": "Nel 1641",
+     "w": [
+      "Nel 1879",
+      "Nel 1913",
+      "Nel 1848"
+     ],
+     "e": "Il dualismo di Cartesio (1641).",
+     "ref": "Il dualismo di Cartesio (1641)."
+    },
+    {
+     "p": "Che cosa sostiene il dualismo di Cartesio?",
+     "a": "Esiste una netta differenza tra mente e corpo",
+     "w": [
+      "Mente e corpo sono la stessa cosa",
+      "La mente dipende solo dal cervello",
+      "Il corpo è l'unica realtà esistente"
+     ],
+     "e": "Il dualismo sostiene l'esistenza di una netta differenza tra mente e corpo.",
+     "ref": "Il dualismo sostiene l'esistenza di una netta differenza tra mente e corpo."
+    },
+    {
+     "p": "Secondo Cartesio, che cosa accade alla mente se al corpo viene tolto un arto?",
+     "a": "Non perde nulla",
+     "w": [
+      "Perde una parte delle sue facoltà",
+      "Si divide in più parti",
+      "Si indebolisce progressivamente"
+     ],
+     "e": "La mente è considerata una e medesima, un'unità indivisibile che non perde nulla anche se al corpo viene tolto un arto.",
+     "ref": "La mente è considerata una e medesima, un'unità indivisibile che non perde nulla anche se al corpo viene tolto un arto."
+    },
+    {
+     "p": "Secondo Cartesio, che cosa sono volere, sentire e comprendere?",
+     "a": "Espressioni della stessa mente unica",
+     "w": [
+      "Tre menti distinte",
+      "Funzioni puramente biologiche",
+      "Attività del solo corpo"
+     ],
+     "e": "Le facoltà come volere, sentire e comprendere sono espressioni della stessa mente unica.",
+     "ref": "Le facoltà come volere, sentire e comprendere sono espressioni della stessa mente unica."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Le funzioni del cervello e i processi mentali",
+   "items": [
+    {
+     "p": "Che cos'è il cervello per la psicologia?",
+     "a": "Lo strumento biologico della mente",
+     "w": [
+      "Un organo senza legami con la mente",
+      "Il luogo della sola attività fisica",
+      "Una funzione della digestione"
+     ],
+     "e": "Il substrato biologico: il cervello è lo strumento biologico della mente e ogni sua area presiede a una specifica attività mentale.",
+     "ref": "Il substrato biologico: il cervello è lo strumento biologico della mente e ogni sua area presiede a una specifica attività mentale."
+    },
+    {
+     "p": "A che cosa presiede ogni area del cervello?",
+     "a": "A una specifica attività mentale",
+     "w": [
+      "A tutte le attività mentali insieme",
+      "Soltanto ai movimenti del corpo",
+      "A nessuna funzione in particolare"
+     ],
+     "e": "Ogni area del cervello presiede a una specifica attività mentale.",
+     "ref": "Ogni area del cervello presiede a una specifica attività mentale."
+    },
+    {
+     "p": "Che cosa accadde all'operaio Phineas Gage nel 1848?",
+     "a": "Una barra di ferro gli trapassò il cranio ed egli sopravvisse",
+     "w": [
+      "Perse la memoria per un virus",
+      "Cadde da un'impalcatura e perse l'uso delle gambe",
+      "Fu colpito da un fulmine"
+     ],
+     "e": "Un operaio edile sopravvive a un grave incidente: una barra di ferro gli trapassa il cranio.",
+     "ref": "Un operaio edile sopravvive a un grave incidente: una barra di ferro gli trapassa il cranio."
+    },
+    {
+     "p": "Quale fu la conseguenza della lesione di Phineas Gage?",
+     "a": "Un radicale cambiamento del carattere e della personalità",
+     "w": [
+      "La perdita completa della vista",
+      "La perdita del linguaggio",
+      "Nessun cambiamento nel comportamento"
+     ],
+     "e": "La lesione al cervello provoca un radicale cambiamento del suo carattere e della sua personalità.",
+     "ref": "La lesione al cervello provoca un radicale cambiamento del suo carattere e della sua personalità."
+    },
+    {
+     "p": "Che cosa dimostra il caso di Phineas Gage?",
+     "a": "Il legame tra specifiche aree cerebrali e le dimensioni affettive, emotive e sociali del comportamento",
+     "w": [
+      "Che il cervello non incide sul comportamento",
+      "Che la mente è indipendente dal corpo",
+      "Che le emozioni nascono nel cuore"
+     ],
+     "e": "Importanza scientifica: dimostra il legame diretto tra specifiche aree cerebrali e le dimensioni affettive, emotive e sociali del comportamento.",
+     "ref": "Importanza scientifica: dimostra il legame diretto tra specifiche aree cerebrali e le dimensioni affettive, emotive e sociali del comportamento."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Dalla fisiologia alla psicologia scientifica",
+   "items": [
+    {
+     "p": "Chi pose le basi della psicologia come scienza autonoma?",
+     "a": "I fisiologi",
+     "w": [
+      "I filosofi dell'antica Grecia",
+      "I sociologi",
+      "Gli informatici"
+     ],
+     "e": "I primi a porre le basi della psicologia come scienza autonoma furono i fisiologi.",
+     "ref": "I primi a porre le basi della psicologia come scienza autonoma furono i fisiologi."
+    },
+    {
+     "p": "Che cosa cambia con i fisiologi nello studio della psicologia?",
+     "a": "L'attenzione passa dall'aspetto biologico (hardware) a quello mentale (software)",
+     "w": [
+      "Si studia solo l'aspetto biologico",
+      "Si abbandona lo studio della mente",
+      "Si passa dal software all'hardware"
+     ],
+     "e": "I fisiologi spostano l'attenzione dall'aspetto puramente biologico (hardware) a quello mentale (software).",
+     "ref": "I fisiologi spostano l'attenzione dall'aspetto puramente biologico (hardware) a quello mentale (software)."
+    },
+    {
+     "p": "Che cosa definisce Gustav Fechner?",
+     "a": "La legge psicofisica fondamentale",
+     "w": [
+      "Il metodo dei tempi di reazione",
+      "Il primo laboratorio di psicologia",
+      "Il modello del computer"
+     ],
+     "e": "Gustav Fechner definisce la legge psicofisica fondamentale.",
+     "ref": "Gustav Fechner definisce la legge psicofisica fondamentale."
+    },
+    {
+     "p": "Che relazione stabilisce la legge psicofisica?",
+     "a": "Una relazione matematica tra l'intensità di uno stimolo fisico e quella della sensazione percepita",
+     "w": [
+      "Una relazione tra mente e corpo",
+      "Una relazione tra memoria e attenzione",
+      "Una relazione tra stimolo e risposta osservabile"
+     ],
+     "e": "Stabilisce una relazione matematica tra l'intensità di uno stimolo fisico e quella della sensazione percepita.",
+     "ref": "Stabilisce una relazione matematica tra l'intensità di uno stimolo fisico e quella della sensazione percepita."
+    },
+    {
+     "p": "Che cosa introduce Franciscus Donders?",
+     "a": "Il metodo dei tempi di reazione",
+     "w": [
+      "La legge psicofisica",
+      "Lo strutturalismo",
+      "L'epistemologia genetica"
+     ],
+     "e": "Franciscus Donders introduce il metodo dei tempi di reazione per misurare la durata delle operazioni mentali necessarie a rispondere a uno stimolo.",
+     "ref": "Franciscus Donders introduce il metodo dei tempi di reazione per misurare la durata delle operazioni mentali necessarie a rispondere a uno stimolo."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Wilhelm Wundt e lo strutturalismo",
+   "items": [
+    {
+     "p": "Che cosa fa Wilhelm Wundt a Lipsia nel 1879?",
+     "a": "Inaugura il primo laboratorio di psicologia",
+     "w": [
+      "Scrive le Meditazioni metafisiche",
+      "Fonda la Gestalt",
+      "Studia il caso di Phineas Gage"
+     ],
+     "e": "Wilhelm Wundt inaugura a Lipsia nel 1879 il primo laboratorio di psicologia.",
+     "ref": "Wilhelm Wundt inaugura a Lipsia nel 1879 il primo laboratorio di psicologia."
+    },
+    {
+     "p": "Con il primo laboratorio, che cosa diventa la psicologia?",
+     "a": "Una scienza autonoma",
+     "w": [
+      "Una branca della filosofia",
+      "Una parte della medicina",
+      "Una disciplina solo pratica"
+     ],
+     "e": "Il primo laboratorio rende la disciplina una scienza autonoma.",
+     "ref": "Il primo laboratorio rende la disciplina una scienza autonoma."
+    },
+    {
+     "p": "Chi è il rappresentante dello strutturalismo citato nel testo?",
+     "a": "Edward Titchener",
+     "w": [
+      "William James",
+      "Max Wertheimer",
+      "John Watson"
+     ],
+     "e": "Lo strutturalismo (Edward Titchener).",
+     "ref": "Lo strutturalismo (Edward Titchener)."
+    },
+    {
+     "p": "Come considera la mente lo strutturalismo?",
+     "a": "Una struttura formata da un aggregato di elementi più semplici",
+     "w": [
+      "Un flusso continuo di pensiero",
+      "Un computer che elabora informazioni",
+      "Un'unità indivisibile"
+     ],
+     "e": "Lo strutturalismo considera la mente come una struttura formata da un aggregato di elementi più semplici.",
+     "ref": "Lo strutturalismo considera la mente come una struttura formata da un aggregato di elementi più semplici."
+    },
+    {
+     "p": "Qual è lo scopo dello strutturalismo?",
+     "a": "Scomporre l'esperienza cosciente per individuare le connessioni tra le singole parti",
+     "w": [
+      "Studiare solo il comportamento visibile",
+      "Misurare i tempi di reazione",
+      "Studiare lo sviluppo del bambino"
+     ],
+     "e": "Lo scopo è scomporre l'esperienza cosciente per individuare le connessioni tra le singole parti.",
+     "ref": "Lo scopo è scomporre l'esperienza cosciente per individuare le connessioni tra le singole parti."
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · Funzionalismo e Gestalt",
+   "items": [
+    {
+     "p": "Con quale corrente si contrappone il funzionalismo?",
+     "a": "Lo strutturalismo",
+     "w": [
+      "Il comportamentismo",
+      "Il cognitivismo",
+      "La psicologia clinica"
+     ],
+     "e": "Il funzionalismo (William James, 1890) si contrappone allo Strutturalismo.",
+     "ref": "Il funzionalismo (William James, 1890) si contrappone allo Strutturalismo."
+    },
+    {
+     "p": "Che cosa studia il funzionalismo?",
+     "a": "A che cosa servono i processi mentali, cioè la loro funzione",
+     "w": [
+      "Gli elementi più semplici della mente",
+      "Solo il comportamento osservabile",
+      "Lo sviluppo del linguaggio"
+     ],
+     "e": "Studia a cosa servono i processi mentali (la loro funzione).",
+     "ref": "Studia a cosa servono i processi mentali (la loro funzione)."
+    },
+    {
+     "p": "Come descrive la vita mentale il funzionalismo?",
+     "a": "Come un flusso continuo, la «corrente del pensiero»",
+     "w": [
+      "Come una somma di elementi isolati",
+      "Come un insieme di riflessi",
+      "Come un'unità indivisibile"
+     ],
+     "e": "Descrive la vita mentale come un flusso continuo («corrente del pensiero») indispensabile per l'adattamento all'ambiente.",
+     "ref": "Descrive la vita mentale come un flusso continuo («corrente del pensiero») indispensabile per l'adattamento all'ambiente."
+    },
+    {
+     "p": "Chi è l'autore della Gestalt e in quale anno?",
+     "a": "Max Wertheimer, nel 1912",
+     "w": [
+      "William James, nel 1890",
+      "John Watson, nel 1913",
+      "Edward Titchener, nel 1879"
+     ],
+     "e": "La Gestalt: la forma dei dati sensoriali (Max Wertheimer, 1912).",
+     "ref": "La Gestalt: la forma dei dati sensoriali (Max Wertheimer, 1912)."
+    },
+    {
+     "p": "Che cosa sostiene la Gestalt sulla mente?",
+     "a": "Organizza le informazioni in modo globale e strutturato: il tutto è diverso dalla somma delle parti",
+     "w": [
+      "Percepisce solo singoli elementi isolati",
+      "Funziona come un computer",
+      "Non è oggetto di studio scientifico"
+     ],
+     "e": "La mente non percepisce singoli elementi isolati, ma organizza le informazioni in modo globale e strutturato (il tutto è diverso dalla somma delle singole parti).",
+     "ref": "La mente non percepisce singoli elementi isolati, ma organizza le informazioni in modo globale e strutturato (il tutto è diverso dalla somma delle singole parti)."
+    }
+   ]
+  }
+ }
+}

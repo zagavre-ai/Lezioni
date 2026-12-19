@@ -1,0 +1,273 @@
+{
+ "materia": "Psicologia",
+ "titolo": "La psicologia: nascita e sviluppi · Parte 2",
+ "durata_s": 1891.7,
+ "argomenti": [
+  {
+   "n": 7,
+   "titolo": "Comportamentismo e cognitivismo",
+   "inizio_s": 106.46,
+   "quiz_s": 595.79
+  },
+  {
+   "n": 8,
+   "titolo": "Jean Piaget e lo sviluppo della mente",
+   "inizio_s": 600.79,
+   "quiz_s": 1004.81
+  },
+  {
+   "n": 9,
+   "titolo": "La psicologia oggi",
+   "inizio_s": 1009.81,
+   "quiz_s": 1235.0
+  },
+  {
+   "n": 10,
+   "titolo": "La psicologia dell'emergenza",
+   "inizio_s": 1240.0,
+   "quiz_s": 1706.978
+  }
+ ],
+ "quiz": {
+  "Q7": {
+   "title": "Quiz 7 · Comportamentismo e cognitivismo",
+   "items": [
+    {
+     "p": "Chi fonda il comportamentismo e in quale anno?",
+     "a": "John Watson, nel 1913",
+     "w": [
+      "Max Wertheimer, nel 1912",
+      "Jean Piaget, nel 1952",
+      "Wilhelm Wundt, nel 1879"
+     ],
+     "e": "Il comportamentismo (John Watson, 1913).",
+     "ref": "Il comportamentismo (John Watson, 1913)."
+    },
+    {
+     "p": "Che cosa deve studiare la psicologia secondo il comportamentismo?",
+     "a": "Solo ciò che è direttamente visibile e osservabile: il comportamento",
+     "w": [
+      "La mente e la coscienza",
+      "I processi interni del pensiero",
+      "Le strutture della mente"
+     ],
+     "e": "La psicologia, per essere scientifica, deve studiare solo ciò che è direttamente visibile e osservabile: il comportamento.",
+     "ref": "La psicologia, per essere scientifica, deve studiare solo ciò che è direttamente visibile e osservabile: il comportamento."
+    },
+    {
+     "p": "Che cosa esclude il comportamentismo dalla ricerca?",
+     "a": "La mente",
+     "w": [
+      "Il comportamento",
+      "Gli stimoli ambientali",
+      "Le risposte agli stimoli"
+     ],
+     "e": "Esclude la mente dalla ricerca e si concentra sul meccanismo di risposta agli stimoli ambientali.",
+     "ref": "Esclude la mente dalla ricerca e si concentra sul meccanismo di risposta agli stimoli ambientali."
+    },
+    {
+     "p": "Quando nasce il cognitivismo?",
+     "a": "Nella seconda metà del Novecento, in opposizione al comportamentismo",
+     "w": [
+      "Nell'antica Grecia",
+      "Alla fine dell'Ottocento, insieme allo strutturalismo",
+      "Nel 1641, con Cartesio"
+     ],
+     "e": "Il cognitivismo nasce nella seconda metà del Novecento in opposizione al comportamentismo.",
+     "ref": "Il cognitivismo nasce nella seconda metà del Novecento in opposizione al comportamentismo."
+    },
+    {
+     "p": "A che cosa è paragonata la mente dal cognitivismo?",
+     "a": "A un computer che riceve input, li elabora e restituisce output",
+     "w": [
+      "A una struttura di elementi semplici",
+      "A una corrente di pensiero",
+      "A una scatola nera da non studiare"
+     ],
+     "e": "La mente riceve input dal mondo esterno, li elabora e restituisce output (comportamenti o risposte).",
+     "ref": "La mente riceve input dal mondo esterno, li elabora e restituisce output (comportamenti o risposte)."
+    }
+   ]
+  },
+  "Q8": {
+   "title": "Quiz 8 · Jean Piaget e lo sviluppo della mente",
+   "items": [
+    {
+     "p": "Che cosa studia l'epistemologia genetica di Piaget?",
+     "a": "Le origini e lo sviluppo delle capacità cognitive nel corso della vita",
+     "w": [
+      "Solo le malattie mentali",
+      "I tempi di reazione agli stimoli",
+      "La struttura degli elementi della mente"
+     ],
+     "e": "Epistemologia genetica: Jean Piaget studia le origini e lo sviluppo delle capacità cognitive umane nel corso della vita.",
+     "ref": "Epistemologia genetica: Jean Piaget studia le origini e lo sviluppo delle capacità cognitive umane nel corso della vita."
+    },
+    {
+     "p": "Quanti sono gli stadi dello sviluppo descritti da Piaget?",
+     "a": "Quattro",
+     "w": [
+      "Due",
+      "Tre",
+      "Sei"
+     ],
+     "e": "I quattro stadi dello sviluppo infantile.",
+     "ref": "I quattro stadi dello sviluppo infantile."
+    },
+    {
+     "p": "Quale stadio comprende i primi due anni di vita?",
+     "a": "Lo stadio senso-motorio",
+     "w": [
+      "Lo stadio pre-operatorio",
+      "Lo stadio operatorio-concreto",
+      "Lo stadio operatorio-astratto"
+     ],
+     "e": "Stadio senso-motorio (primi due anni): attività basate su sensi e movimento.",
+     "ref": "Stadio senso-motorio (primi due anni): attività basate su sensi e movimento."
+    },
+    {
+     "p": "Che cosa caratterizza lo stadio pre-operatorio?",
+     "a": "Lo sviluppo del linguaggio e l'uso dei simboli",
+     "w": [
+      "L'uso di ragionamenti puramente astratti",
+      "Attività basate solo su sensi e movimento",
+      "Il ragionamento logico sugli oggetti concreti"
+     ],
+     "e": "Stadio pre-operatorio (dai 2 ai 6 anni circa): sviluppo del linguaggio e uso dei simboli.",
+     "ref": "Stadio pre-operatorio (dai 2 ai 6 anni circa): sviluppo del linguaggio e uso dei simboli."
+    },
+    {
+     "p": "Che cosa caratterizza lo stadio operatorio-astratto?",
+     "a": "La capacità di formulare ipotesi e sviluppare ragionamenti puramente logici e astratti",
+     "w": [
+      "Attività basate su sensi e movimento",
+      "Lo sviluppo del linguaggio",
+      "Il ragionamento logico applicato solo a oggetti concreti"
+     ],
+     "e": "Stadio operatorio-astratto (adolescenza, 11-15 anni): capacità di formulare ipotesi e sviluppare ragionamenti puramente logici e astratti.",
+     "ref": "Stadio operatorio-astratto (adolescenza, 11-15 anni): capacità di formulare ipotesi e sviluppare ragionamenti puramente logici e astratti."
+    }
+   ]
+  },
+  "Q9": {
+   "title": "Quiz 9 · La psicologia oggi",
+   "items": [
+    {
+     "p": "Quale area di ricerca studia processi mentali come la memoria e l'attenzione?",
+     "a": "La psicologia cognitiva",
+     "w": [
+      "La psicologia clinica",
+      "La psicologia sociale",
+      "La psicologia dello sviluppo"
+     ],
+     "e": "Psicologia cognitiva: processi mentali come memoria e attenzione.",
+     "ref": "Psicologia cognitiva: processi mentali come memoria e attenzione."
+    },
+    {
+     "p": "Che cosa studia la psicologia dello sviluppo?",
+     "a": "I cambiamenti psichici nel corso della vita",
+     "w": [
+      "I disturbi del comportamento",
+      "Le interazioni sociali",
+      "La memoria e l'attenzione"
+     ],
+     "e": "Psicologia dello sviluppo: cambiamenti psichici nel corso della vita.",
+     "ref": "Psicologia dello sviluppo: cambiamenti psichici nel corso della vita."
+    },
+    {
+     "p": "Di che cosa si occupa la psicologia clinica?",
+     "a": "Dello studio e del trattamento dei disturbi del comportamento",
+     "w": [
+      "Dei processi mentali come l'attenzione",
+      "Del modo in cui la mente agisce nelle interazioni sociali",
+      "Dei cambiamenti psichici nel corso della vita"
+     ],
+     "e": "Psicologia clinica: studio e trattamento dei disturbi del comportamento.",
+     "ref": "Psicologia clinica: studio e trattamento dei disturbi del comportamento."
+    },
+    {
+     "p": "Che cosa studia la psicologia sociale?",
+     "a": "Il modo in cui la mente agisce nelle interazioni sociali",
+     "w": [
+      "I disturbi del comportamento",
+      "Lo sviluppo del bambino",
+      "La memoria e l'attenzione"
+     ],
+     "e": "Psicologia sociale: studio del modo in cui la mente agisce nelle interazioni sociali.",
+     "ref": "Psicologia sociale: studio del modo in cui la mente agisce nelle interazioni sociali."
+    },
+    {
+     "p": "Quale tra questi è un ambito di applicazione pratica della psicologia?",
+     "a": "La selezione del personale in azienda",
+     "w": [
+      "La chimica dei materiali",
+      "L'astronomia",
+      "La geometria"
+     ],
+     "e": "Ambiti di applicazione pratica: contesto socio-sanitario, educativo/scolastico, aziendale (selezione del personale), marketing e psicologia dello sport.",
+     "ref": "Ambiti di applicazione pratica: contesto socio-sanitario, educativo/scolastico, aziendale (selezione del personale), marketing e psicologia dello sport."
+    }
+   ]
+  },
+  "Q10": {
+   "title": "Quiz 10 · La psicologia dell'emergenza",
+   "items": [
+    {
+     "p": "In quale ambito nasce la psicologia dell'emergenza?",
+     "a": "In ambito militare",
+     "w": [
+      "In ambito scolastico",
+      "In ambito sportivo",
+      "In ambito aziendale"
+     ],
+     "e": "Definizione: branca nata in ambito militare che interviene in situazioni straordinarie e traumatiche.",
+     "ref": "Definizione: branca nata in ambito militare che interviene in situazioni straordinarie e traumatiche."
+    },
+    {
+     "p": "In quali situazioni interviene la psicologia dell'emergenza?",
+     "a": "Straordinarie e traumatiche, come catastrofi naturali, guerre e pandemie",
+     "w": [
+      "Nella vita quotidiana, senza eventi particolari",
+      "Solo nei casi di malattia fisica",
+      "Soltanto nelle gare sportive"
+     ],
+     "e": "Interviene in situazioni straordinarie e traumatiche (es. catastrofi naturali, guerre, pandemie) che sconvolgono comunità o individui.",
+     "ref": "Interviene in situazioni straordinarie e traumatiche (es. catastrofi naturali, guerre, pandemie) che sconvolgono comunità o individui."
+    },
+    {
+     "p": "Quale esempio storico recente è analizzato?",
+     "a": "La pandemia da Covid-19",
+     "w": [
+      "La caduta dell'Impero romano",
+      "La rivoluzione industriale",
+      "L'invenzione della stampa"
+     ],
+     "e": "Esempi storici recenti analizzati: l'impatto psicologico globale della pandemia da Covid-19 e lo shock legato alla guerra in Europa nel 2022.",
+     "ref": "Esempi storici recenti analizzati: l'impatto psicologico globale della pandemia da Covid-19 e lo shock legato alla guerra in Europa nel 2022."
+    },
+    {
+     "p": "A chi sono rivolti gli interventi elaborati dalla psicologia dell'emergenza?",
+     "a": "Alle vittime dirette e ai soccorritori sottoposti a forte stress",
+     "w": [
+      "Solo ai soccorritori",
+      "Solo ai medici",
+      "Solo ai militari"
+     ],
+     "e": "Elaborare interventi efficaci sia per le vittime dirette (es. chi perde la casa) sia per i soccorritori sottoposti a forte stress.",
+     "ref": "Elaborare interventi efficaci sia per le vittime dirette (es. chi perde la casa) sia per i soccorritori sottoposti a forte stress."
+    },
+    {
+     "p": "Che cosa significa operare in funzione preventiva?",
+     "a": "Analizzare la percezione del rischio delle comunità",
+     "w": [
+      "Intervenire solo dopo l'emergenza",
+      "Curare i disturbi già manifestati",
+      "Descrivere soltanto i fenomeni passati"
+     ],
+     "e": "Operare in funzione preventiva analizzando la percezione del rischio delle comunità.",
+     "ref": "Operare in funzione preventiva analizzando la percezione del rischio delle comunità."
+    }
+   ]
+  }
+ }
+}
