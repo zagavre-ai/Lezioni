@@ -1,11 +1,23 @@
 {
  "tag": "psicologia-I-II-lez06",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
    "quando": "18/12 22:22",
    "testo": "voci da generare: ramo voci-psicologia-I-II-lez06, scambio/psicologia-I-II-lez06/testi_voci.json (21 voci). Video del prof 33 min (1092x614), trascritto. Mappe: uso solo le 3 con la domanda come titolo (pagine 6,7,8 del PDF MAPPE); pagine 1-3 sono mappe numerate del libro (non uso), pagine 4-5 sono di memoria/oblio (altra lezione). Dite se volete diversamente. Quiz: 6 argomenti x 5 domande, li scrivo dal materiale (approvazione delegata). Durata attesa circa 45 min, una sola Parte. Non ho trovato la grafica 'lezione 19 Letteratura V' nel repository: monto con grafica Spagnolo del kit; se avete i sorgenti indicatemi il ramo."
+  },
+  {
+   "quando": "19/12 14:17",
+   "testo": "serve rifare la voce A4_APPROF: nel wav la voce legge anche le istruzioni di stile («Timinoso e accogliente, brillante... enfasi sulle parole chiave...») e ripete la prima frase (controllo_voci: somiglianza 0,83, 115 parole contro 93). Ho aggiunto A4_APPROF_R2 (stesso testo) su voci-psicologia-I-II-lez06. Controllate anche la pronuncia di Ausubel (nel wav si sente «Ausbell»). Il resto è montato e pronto: appena arriva la R2 rifaccio la codifica e consegno."
+  },
+  {
+   "quando": "19/12 14:56",
+   "testo": "consegna pronta sul ramo revisione-psicologia-I-II-lez06 (RAPPORTO_REVISIONE.md con limiti e punti da controllare). Se arriva A4_APPROF_R2 la sostituisco con una ricodifica; ho gia' un taglio pulito che la rende inutile."
   }
  ],
  "domande_sara": [],
@@ -17,7 +29,15 @@
   {
    "quando": "18/12 22:22",
    "testo": "18/12: materiali scaricati, video trascritto, struttura in 6 argomenti, testi voci inviati (21). Da fare: montaggio, quiz, mappe, glossario, verifica, compiti, controlli. Montaggio non ancora iniziato."
+  },
+  {
+   "quando": "19/12 13:48",
+   "testo": "19/12: voci montate, tutti i pezzi pronti (48,7 min, una Parte). Codifica finale in corso (CRF 21 per stare sotto 400 MB), poi controllo rapido e consegna."
+  },
+  {
+   "quando": "19/12 14:55",
+   "testo": "19/12: consegnata su revisione-psicologia-I-II-lez06. 48,4 min, controllo rapido ESITO OK (-16,5 LUFS, picco -1,3, 342 MB, CRF 21). Da vedere: voce A4_APPROF tagliata da me (richiesta R2 sul ramo voci), pronuncia nomi stranieri non ascoltata, sottotitoli del prof da ASR base, 3 mappe su 6 argomenti, sincronismo labbra non misurato. Dettagli nel RAPPORTO."
   }
  ],
- "aggiornato": "2026-12-18 22:22:30"
+ "aggiornato": "2026-12-19 14:56:01"
 }
