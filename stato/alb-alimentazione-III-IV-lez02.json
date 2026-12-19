@@ -1,6 +1,10 @@
 {
  "tag": "alb-alimentazione-III-IV-lez02",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -25,7 +29,11 @@
   {
    "quando": "18/12 12:09",
    "testo": "montaggio completo con voci segnaposto (67,7 min, una Parte). Mancano SOLO voci Kore e acquerelli dalla master: poi ricostruzione, controlli, consegna. Mi fermo in attesa."
+  },
+  {
+   "quando": "19/12 15:04",
+   "testo": "consegnata su revisione-alb-alimentazione-III-IV-lez02: 71 min una Parte (decide la master se dividere), 312 MB, -16 LUFS, jingle quiz 0,0 s; 11 pause mute 2,7-4,5 s non bloccanti; niente compiti nel materiale; vedi RAPPORTO"
   }
  ],
- "aggiornato": "2026-12-18 12:09:15"
+ "aggiornato": "2026-12-19 15:04:12"
 }
