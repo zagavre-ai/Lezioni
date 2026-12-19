@@ -1,0 +1,253 @@
+{
+ "materia": "Psicologia",
+ "titolo": "Psicologia · Il pensiero e l'intelligenza",
+ "durata_s": 2809.02,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Il pensiero: concetti e ragionamenti",
+   "inizio_s": 106.5,
+   "quiz_s": 614.7
+  },
+  {
+   "n": 2,
+   "titolo": "Problem solving, creatività e pensiero critico",
+   "inizio_s": 619.3,
+   "quiz_s": 1111.0
+  },
+  {
+   "n": 3,
+   "titolo": "I test di intelligenza e il quoziente intellettivo",
+   "inizio_s": 1115.6,
+   "quiz_s": 1748.933
+  },
+  {
+   "n": 4,
+   "titolo": "Le intelligenze: differenze, teorie e life skills",
+   "inizio_s": 1753.533,
+   "quiz_s": 2529.3
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Il pensiero: concetti e ragionamenti",
+   "items": [
+    {
+     "p": "Che cosa indica l'estensione di un concetto?",
+     "a": "L'ampiezza del concetto, cioè quanti elementi vi rientrano",
+     "w": [
+      "Il grado di precisione del concetto",
+      "Il passaggio dal particolare al generale",
+      "L'ordine dal più specifico al più generico"
+     ],
+     "ref": "L'ampiezza del concetto, cioè quanti elementi vi rientrano"
+    },
+    {
+     "p": "Che cosa mostra la ricerca neurofisiologica sul cervello?",
+     "a": "Resta attivo anche nei momenti di riposo o di ozio mentale",
+     "w": [
+      "Si spegne del tutto quando non si fa nulla",
+      "Si attiva solo per calcolare formule",
+      "Dorme completamente durante la notte"
+     ],
+     "ref": "Resta attivo anche nei momenti di riposo o di ozio mentale"
+    },
+    {
+     "p": "Come procede il ragionamento induttivo?",
+     "a": "Dal particolare al generale, con conclusioni provvisorie",
+     "w": [
+      "Dal generale al particolare, con conclusioni certe",
+      "Solo per tentativi ed errori",
+      "Senza partire da nessuna esperienza"
+     ],
+     "ref": "Dal particolare al generale, con conclusioni provvisorie"
+    },
+    {
+     "p": "Quando la conclusione di un ragionamento deduttivo è necessariamente vera?",
+     "a": "Se le premesse sono vere e i passaggi logici sono corretti",
+     "w": [
+      "Sempre, anche con premesse false",
+      "Solo se è già stata verificata dall'esperienza",
+      "Quando è probabile"
+     ],
+     "ref": "Se le premesse sono vere e i passaggi logici sono corretti"
+    },
+    {
+     "p": "Come sono organizzati i concetti?",
+     "a": "In ordine gerarchico, dal più generico al più specifico",
+     "w": [
+      "In ordine casuale",
+      "Dal più specifico al più generico",
+      "Senza alcun ordine, uno per volta"
+     ],
+     "ref": "In ordine gerarchico, dal più generico al più specifico"
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Problem solving, creatività e pensiero critico",
+   "items": [
+    {
+     "p": "Che cos'è il problem solving?",
+     "a": "La capacità di trovare la strada corretta per superare un ostacolo o risolvere un quesito",
+     "w": [
+      "L'applicazione meccanica di schemi appresi",
+      "Un test per misurare il quoziente intellettivo",
+      "Un tipo di memoria di lavoro"
+     ],
+     "ref": "La capacità di trovare la strada corretta per superare un ostacolo o risolvere un quesito"
+    },
+    {
+     "p": "Che cos'è l'insight?",
+     "a": "Un'intuizione improvvisa, cioè una ristrutturazione del campo percettivo",
+     "w": [
+      "Una soluzione trovata solo per tentativi ed errori",
+      "Un errore di ragionamento",
+      "Una regola della logica deduttiva"
+     ],
+     "ref": "Un'intuizione improvvisa, cioè una ristrutturazione del campo percettivo"
+    },
+    {
+     "p": "Che cosa fa il pensiero riproduttivo?",
+     "a": "Applica schemi d'azione già appresi in passato",
+     "w": [
+      "Inventa soluzioni sempre nuove",
+      "Mette in discussione ogni informazione",
+      "Produce molte idee originali"
+     ],
+     "ref": "Applica schemi d'azione già appresi in passato"
+    },
+    {
+     "p": "Quali caratteristiche ha il pensiero divergente di Guilford?",
+     "a": "Fluidità, flessibilità e originalità di idee",
+     "w": [
+      "Logica rigida e lineare",
+      "Cerca una sola risposta corretta",
+      "È tipico solo degli artisti"
+     ],
+     "ref": "Fluidità, flessibilità e originalità di idee"
+    },
+    {
+     "p": "Che cosa fa chi pensa criticamente?",
+     "a": "Fonda le affermazioni su prove affidabili e ascolta le opinioni altrui",
+     "w": [
+      "Accetta le informazioni senza verificarle",
+      "Assume posizioni egocentriche",
+      "Decide solo d'istinto"
+     ],
+     "ref": "Fonda le affermazioni su prove affidabili e ascolta le opinioni altrui"
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · I test di intelligenza e il quoziente intellettivo",
+   "items": [
+    {
+     "p": "Chi creò in Francia i primi test di intelligenza, nel 1904?",
+     "a": "Alfred Binet",
+     "w": [
+      "Lewis Terman",
+      "David Wechsler",
+      "Howard Gardner"
+     ],
+     "ref": "Alfred Binet"
+    },
+    {
+     "p": "Quali due età confronta Binet?",
+     "a": "L'età cronologica e l'età mentale",
+     "w": [
+      "L'età scolastica e l'età fisica",
+      "L'età dei genitori e quella del figlio",
+      "L'età biologica e l'età sociale"
+     ],
+     "ref": "L'età cronologica e l'età mentale"
+    },
+    {
+     "p": "Come si calcola il quoziente intellettivo (Q.I.) secondo Terman?",
+     "a": "Età mentale diviso età cronologica, per cento",
+     "w": [
+      "Età cronologica diviso età mentale, per dieci",
+      "Età mentale più età cronologica",
+      "Età mentale per età cronologica"
+     ],
+     "ref": "Età mentale diviso età cronologica, per cento"
+    },
+    {
+     "p": "Quale valore del Q.I. è il riferimento medio?",
+     "a": "Cento",
+     "w": [
+      "Cinquanta",
+      "Centocinquanta",
+      "Dieci"
+     ],
+     "ref": "Cento"
+    },
+    {
+     "p": "A che cosa servono oggi in Italia i test di intelligenza?",
+     "a": "A diagnosticare i DSA, cioè i disturbi specifici dell'apprendimento, e a costruire piani personalizzati",
+     "w": [
+      "A selezionare gli alunni migliori",
+      "A stabilire chi può smettere di studiare",
+      "A dividere le classi per bravura"
+     ],
+     "ref": "A diagnosticare i DSA, cioè i disturbi specifici dell'apprendimento, e a costruire piani personalizzati"
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Le intelligenze: differenze, teorie e life skills",
+   "items": [
+    {
+     "p": "Quanti fattori individua Thurstone nella sua teoria multifattoriale?",
+     "a": "Sette abilità mentali primarie e indipendenti",
+     "w": [
+      "Tre abilità",
+      "Nove abilità",
+      "Un solo fattore generale"
+     ],
+     "ref": "Sette abilità mentali primarie e indipendenti"
+    },
+    {
+     "p": "Quante tipologie di intelligenza individua Gardner nelle intelligenze multiple?",
+     "a": "Nove",
+     "w": [
+      "Sette",
+      "Tre",
+      "Dieci"
+     ],
+     "ref": "Nove"
+    },
+    {
+     "p": "Quali sono le tre intelligenze di Sternberg?",
+     "a": "Critico-analitica, creativo-sintetica e pratico-contestuale",
+     "w": [
+      "Verbale, numerica e spaziale",
+      "Emotiva, sociale e musicale",
+      "Logica, corporea e naturalistica"
+     ],
+     "ref": "Critico-analitica, creativo-sintetica e pratico-contestuale"
+    },
+    {
+     "p": "Che cos'è l'intelligenza emotiva secondo Goleman?",
+     "a": "La capacità di monitorare, comprendere e gestire le proprie emozioni",
+     "w": [
+      "La capacità di fare calcoli",
+      "Una predisposizione solo maschile",
+      "La memoria di lavoro"
+     ],
+     "ref": "La capacità di monitorare, comprendere e gestire le proprie emozioni"
+    },
+    {
+     "p": "Come si coltivano preferibilmente le life skills a scuola?",
+     "a": "Con didattica attiva, lavori di gruppo e giochi di ruolo",
+     "w": [
+      "Solo con lezioni frontali",
+      "Con test e gerarchie",
+      "Non si possono sviluppare"
+     ],
+     "ref": "Con didattica attiva, lavori di gruppo e giochi di ruolo"
+    }
+   ]
+  }
+ }
+}
