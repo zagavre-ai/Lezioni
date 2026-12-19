@@ -2,7 +2,12 @@
  "tag": "psicologia-I-II-lez11",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "19/12 00:09",
+   "testo": "voci da generare: scambio/psicologia-I-II-lez11/testi_voci.json sul ramo voci-psicologia-I-II-lez11 (17 voci, tutte necessarie). Non ho ancora le immagini ma non ne servono. Intanto monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 18/12, modello approvato"
   }
  ],
- "aggiornato": "2026-12-19 00:02:46"
+ "aggiornato": "2026-12-19 00:09:35"
 }
