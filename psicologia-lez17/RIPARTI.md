@@ -1,0 +1,3 @@
+Stato 19/12: montaggio completo con voci SEGNAPOSTO (silenzio). Strumenti in strumenti/ (copiare in /home/user/w/b; serve /home/user/w/src/lez17.mp4, /home/user/w/model = scambio/strumenti di scambio-mazzotti, /tmp/whisper non serve).
+Quando arrivano le voci (ramo voci-psicologia-I-II-lez17, scambio/psicologia-I-II-lez17/vox/*.wav): copiarle in /home/user/w/vox, `python3 align_voci.py`, rifare `python3 assembla.py` (blu.py e scene si rigenerano da sole), poi controllo_rapido, sottotitoli.py, consegne.py (da completare: dispensa, mappe PDF, rapporto).
+Da fare: dispensa+mappe PDF, .vtt, rapporto, consegna su revisione-psicologia-I-II-lez17.
