@@ -17,7 +17,7 @@ ba.style.top=(ti.offsetTop+ti.offsetHeight+14)+'px';ar.style.top=(ti.offsetTop+t
 const lim=ar.clientHeight-44;
 const set=f=>{box.querySelectorAll('.c').forEach(c=>c.style.fontSize=f+'px')};set(fs);
 while(box.scrollHeight>lim&&fs>30){fs-=1;set(fs)}return fs})()"""
-def slide(kicker, title, cards, act, pg, out):
+def slide(kicker, title, cards, act, pg, out, cam=True):
     cs = ''
     for i, c in enumerate(cards):
         on = (i == act); dim = (act is not None and act >= 0 and not on)
@@ -28,7 +28,7 @@ def slide(kicker, title, cards, act, pg, out):
             a, b = c.split(':', 1); txt = f'<b style="font-weight:800">{esc(a)}:</b>{esc(b)}'
         else: txt = esc(c)
         cs += f'<div class="c" style="position:relative;background:#fff;border-radius:20px;padding:22px 32px;line-height:1.28;font-weight:500;{st}">{dot}{txt}</div>'
-    body = chrome(pg) + f"""<div class="abs" style="left:80px;top:150px;font-weight:700;font-size:26px;letter-spacing:4px;color:{BLU}">{esc(kicker)}</div>
+    body = chrome(pg, cam) + f"""<div class="abs" style="left:80px;top:150px;font-weight:700;font-size:26px;letter-spacing:4px;color:{BLU}">{esc(kicker)}</div>
 <div id="tit" class="abs" style="left:80px;top:196px;width:1290px;font-family:Bricolage Grotesque;font-weight:800;font-size:58px;line-height:1.05;color:{NOTTE}">{esc(title)}</div>
 <div id="bar" class="abs" style="left:80px;top:318px;width:90px;height:7px;border-radius:4px;background:{BLU}"></div>
 <div id="area" class="abs" style="left:80px;top:350px;width:1300px;height:610px;overflow:hidden;padding:20px 12px 12px 22px;margin:-20px 0 0 -22px"><div id="cards" style="display:flex;flex-direction:column;gap:22px;max-height:610px">{cs}</div></div>"""
@@ -61,10 +61,10 @@ def kick(t, y=200, color='#F5B72B'): return f'<div class="abs" style="left:110px
 def scheda_titolo(out, n, N, titolo):
     return blu(kick(f'ARGOMENTO {n:02d} / {N:02d}', 330) + f'<div class="abs" style="left:110px;top:390px;width:1500px;font-family:Bricolage Grotesque;font-weight:800;font-size:104px;line-height:1.05">{esc(titolo)}</div>'
         + f'<div class="abs" style="left:110px;top:760px;width:220px;height:6px;background:#F5B72B;border-radius:3px"></div>', out)
-def scheda_approf(out, titolo, steps, k, argn):
-    rail = ''.join(f'<div style="display:flex;gap:14px;align-items:flex-start;margin:0 0 16px;opacity:{1 if i==k else .6}"><div style="min-width:30px;height:30px;margin-top:4px;border-radius:50%;background:{"#F5B72B" if i==k else "#4F83C7"}"></div><div style="font-size:31px;font-weight:700;line-height:1.2">{esc(h)}</div></div>' for i, (h, s) in enumerate(steps[:k + 1]))
+def scheda_approf(out, titolo, steps, k, argn, pref='APPROFONDIMENTO · '):
+    rail = ''.join(f'<div style="display:flex;gap:14px;align-items:flex-start;margin:0 0 16px;opacity:{1 if i==k else .6}"><div style="min-width:30px;height:30px;margin-top:4px;border-radius:50%;background:{"#F5B72B" if i==k else "#4F83C7"}"></div><div style="font-size:31px;font-weight:700;line-height:1.2">{esc(h)}</div></div>' for i, (h, s) in list(enumerate(steps[:k + 1]))[-8:])
     h, s = steps[k]
-    return blu(kick(f'APPROFONDIMENTO · {titolo.upper()}', 170)
+    return blu(kick(f'{pref}{titolo.upper()}', 170)
         + f'<div class="abs" style="left:110px;top:340px;width:1080px"><div style="font-family:Bricolage Grotesque;font-weight:800;font-size:96px;line-height:1.04">{esc(h)}</div><div style="margin-top:34px;font-size:46px;line-height:1.28;color:#BFD6F5;font-weight:500">{esc(s)}</div></div>'
         + f'<div class="abs" style="left:1300px;top:250px;width:520px;padding:30px 32px;border-radius:24px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.18);max-height:700px;overflow:hidden">{rail}</div>'
         + f'<div class="abs" style="left:110px;top:960px;font-weight:700;font-size:24px;letter-spacing:3px;color:#8FB4E8">{k+1} / {len(steps)}</div>', out)

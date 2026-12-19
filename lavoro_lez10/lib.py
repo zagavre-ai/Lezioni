@@ -81,12 +81,20 @@ def parole_asr(f):
     a = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', '16000', '-f', 's16le', '-'], capture_output=True, check=True).stdout
     x = np.frombuffer(a, np.int16).astype(np.float32) / 32768
     out = []
-    for i in range(0, len(x), 16000 * 25):
-        s = _rec.create_stream(); s.accept_waveform(16000, x[i:i + 16000 * 25]); _rec.decode_stream(s); r = s.result
-        for t, tok in zip(r.timestamps, r.tokens): out.append((i / 16000 + t, tok))
+    cfg = sherpa_onnx.VadModelConfig(); cfg.silero_vad.model = f'{D}/silero_vad.onnx'
+    cfg.silero_vad.min_silence_duration = 0.35; cfg.silero_vad.max_speech_duration = 20; cfg.sample_rate = 16000
+    vad = sherpa_onnx.VoiceActivityDetector(cfg, buffer_size_in_seconds=120)
+    def svuota():
+        while not vad.empty():
+            sg = vad.front; t0 = sg.start / 16000; st = _rec.create_stream(); st.accept_waveform(16000, sg.samples); _rec.decode_stream(st); r = st.result
+            for t, tok in zip(r.timestamps, r.tokens): out.append((t0 + t, tok))
+            vad.pop()
+    for i in range(0, len(x), 512):
+        vad.accept_waveform(x[i:i + 512]); svuota()
+    vad.flush(); svuota()
     words = []
     for t, tok in out:
-        if tok.startswith('▁') or not words: words.append([t, tok.lstrip('▁')])
+        if tok.startswith('▁') or tok.startswith(' ') or not words: words.append([t, tok.lstrip('▁ ')])
         else: words[-1][1] += tok
     return words
 
@@ -124,3 +132,8 @@ def stati_a_video(stati, out, w=1920, h=1080):
     open(lst, 'w').write(''.join(L))
     sh(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-vf', f'fps={FPS},format=yuv420p', '-frames:v', str(tot), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-an', out])
     return tot / FPS
+
+VENCV = ['-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', '-r', '30', '-g', '60', '-an']
+def fr(t): return round(t * FPS) / FPS
+def out2(vlab, alab, total, out):
+    return ['-map', vlab, '-t', f'{total:.4f}'] + VENCV + [out, '-map', alab, '-t', f'{total:.4f}', '-c:a', 'pcm_s16le', '-ar', '48000', '-ac', '2', out[:-4] + '.wav']
