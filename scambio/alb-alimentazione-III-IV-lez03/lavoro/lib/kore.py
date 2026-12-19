@@ -41,7 +41,8 @@ body.blu{background:#0B1530}body.bia{background:#fff}
 #img{position:absolute;opacity:0;border-radius:18px;object-fit:contain}
 #f{position:absolute;left:60px;bottom:22px;font:600 20px Figtree;letter-spacing:.05em;color:#2060AF}.blu #f{color:#9db7e8}
 </style>"""
-def build(kind,kick,title,lines,img=None,layout='lista'):
+def build(kind,kick,title,lines,img=None,layout='lista',imgs=None):
+    if kind=='cap': return build_cap(kick,title,lines,imgs or [img]*len(lines))
     cls='blu' if kind in('pillola','ripasso','copertina') else 'bia'
     n=len(lines)
     if img: left=1000; w=800
@@ -59,10 +60,10 @@ function render(t){for(let i=0;i<9;i++){const el=document.getElementById('b'+i);
  for(let i=0;i<ST.length;i++){const el=document.getElementById('l'+i);const a=ST[i][0];const p=e((t-a)/0.45);el.style.opacity=p;el.style.transform=`translateY(${20*(1-p)}px)`;el.classList.toggle('on',i===act)}}
 </script>"""
     return f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</head><body class="{cls}"><div id="bg"></div>{bs}<div id="k">{html.escape(kick.upper())}</div><div id="t">{html.escape(title)}</div>{ls}{im}<div id="f">SCIENZA E CULTURA DELL\'ALIMENTAZIONE</div>{js}</body></html>'
-def scena(kind,kick,title,lines,voce_wav,out,img=None,lead=0.8,coda=1.5,suono=None):
+def scena(kind,kick,title,lines,voce_wav,out,img=None,lead=0.8,coda=1.5,suoni=(),imgs=None,fade=0.4):
     W,_=trascrivi(voce_wav); ons=onset(lines,W); d=dur(voce_wav); tot=lead+d+coda
     steps=[[lead+o,0] for o in ons]
-    open('/home/work/kore.html','w').write(build(kind,kick,title,lines,img))
+    open('/home/work/kore.html','w').write(build(kind,kick,title,lines,img,imgs=imgs))
     with sync_playwright() as p:
         br=p.chromium.launch(executable_path='/opt/pw-browsers/chromium',args=['--no-sandbox']); pg=br.new_page(viewport={'width':1920,'height':1080})
         pg.goto('file:///home/work/kore.html'); pg.wait_for_timeout(300); pg.evaluate(f"setSteps({json.dumps(steps)})")
@@ -71,9 +72,25 @@ def scena(kind,kick,title,lines,voce_wav,out,img=None,lead=0.8,coda=1.5,suono=No
         for i in range(int(tot*30)):
             pg.evaluate(f"render({i/30})"); ff.stdin.write(pg.screenshot(type='jpeg',quality=93))
         ff.stdin.close(); ff.wait(); br.close()
-    ins=['-i',vid,'-i',voce_wav]; fl=f'[1:a]aresample=48000,afade=t=in:d=0.03,afade=t=out:st={d-0.04:.3f}:d=0.04,adelay={int(lead*1000)}|{int(lead*1000)}[v]'
-    mix='[v]'
-    if suono:
-        ins+=['-i',suono[0]]; fl+=f';[2:a]aresample=48000,adelay={int(suono[1]*1000)}|{int(suono[1]*1000)}[s];[v][s]amix=inputs=2:normalize=0[m]'; mix='[m]'
-    subprocess.run(['ffmpeg','-v','error','-y']+ins+['-filter_complex',fl+f';{mix}apad,atrim=0:{tot:.3f}[a]','-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000',out],check=True)
+    ins=['-i',vid,'-i',voce_wav]; fl=[f'[1:a]aresample=48000,afade=t=in:d=0.03,afade=t=out:st={d-0.04:.3f}:d=0.04,adelay={int(lead*1000)}|{int(lead*1000)}[v]']; lab=['[v]']
+    for j,(sp,st,g) in enumerate(suoni):
+        st = st if st>=0 else tot+st
+        ins+=['-i',sp]; fl.append(f'[{j+2}:a]aresample=48000,volume={g},adelay={int(st*1000)}|{int(st*1000)}[s{j}]'); lab.append(f'[s{j}]')
+    fl.append(''.join(lab)+f'amix=inputs={len(lab)}:normalize=0,apad,atrim=0:{tot:.3f}[a]')
+    subprocess.run(['ffmpeg','-v','error','-y']+ins+['-filter_complex',';'.join(fl),'-map','0:v','-vf',f'fade=t=in:d={fade},fade=t=out:st={tot-fade:.3f}:d={fade}','-map','[a]','-c:v','libx264','-preset','veryfast','-crf','14','-c:a','aac','-b:a','192k','-ar','48000',out],check=True)
     os.remove(vid); return tot,steps
+
+def build_cap(kick,title,lines,imgs):
+    ims=''.join(f'<img class="im" id="im{i}" src="file://{p}" style="position:absolute;left:80px;top:290px;width:1020px;height:700px;object-fit:contain;opacity:0">' for i,p in enumerate(imgs))
+    ls=''.join(f'<div class="cp" id="l{i}">{html.escape(x)}</div>' for i,x in enumerate(lines))
+    css=CSS.replace('</style>','')+""".cp{position:absolute;left:1160px;top:300px;width:660px;box-sizing:border-box;padding:26px 32px;border-radius:18px;background:#fff;border:3px solid #2060AF;box-shadow:0 0 0 7px #FFE600;font:500 42px/1.35 Figtree;opacity:0}
+</style>"""
+    js="""<script>const e=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};let ST=[],IM=[];function setSteps(s){ST=s}
+function render(t){const k=document.getElementById('k'),T=document.getElementById('t');k.style.opacity=e((t-0.1)/0.4);T.style.opacity=e((t-0.2)/0.5);T.style.transform=`translateY(${30*(1-e((t-0.2)/0.5))}px)`;
+ let act=-1;for(let i=0;i<ST.length;i++){if(t>=ST[i][0])act=i}
+ let prevsrc=null;
+ for(let i=0;i<ST.length;i++){const el=document.getElementById('l'+i);const a=ST[i][0];const nx=i+1<ST.length?ST[i+1][0]:1e9;const on=t>=a&&t<nx;const p=on?e((t-a)/0.4):0;el.style.opacity=p;el.style.transform=`translateY(${18*(1-p)}px)`;
+  const im=document.getElementById('im'+i);const q=on?e((t-a)/0.6):0;im.style.opacity=(on||(t<a&&false))?1:0; if(on){im.style.transform=`scale(${1+0.05*Math.min(1,t/60)})`}}
+ if(act<0){const im=document.getElementById('im0');im.style.opacity=e((t-0.3)/0.6)}}
+</script>"""
+    return f'<!doctype html><html><head><meta charset="utf-8"><style>{css}</head><body class="bia"><div id="bg"></div><div id="k">{html.escape(kick.upper())}</div><div id="t" style="font-size:58px">{html.escape(title)}</div>{ims}{ls}<div id="f">SCIENZA E CULTURA DELL\'ALIMENTAZIONE</div>{js}</body></html>'
