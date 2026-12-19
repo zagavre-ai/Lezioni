@@ -2,7 +2,7 @@
  "tag": "alb-alimentazione-III-IV-lez01",
  "parti": {
   "1": {
-   "stato": "IN_MONTAGGIO"
+   "stato": "REVISIONATA"
   },
   "2": {
    "stato": "IN_MONTAGGIO"
@@ -40,7 +40,11 @@
   {
    "quando": "18/12 12:23",
    "testo": "montata con voci segnaposto (29,4 min)"
+  },
+  {
+   "quando": "19/12 15:21",
+   "testo": "Parte 1 consegnata su revisione-alb-alimentazione-III-IV-lez01: controllo rapido OK, -16,6 LUFS, picco -1,9. Vedi RAPPORTO_REVISIONE.md"
   }
  ],
- "aggiornato": "2026-12-18 12:23:52"
+ "aggiornato": "2026-12-19 15:21:26"
 }
