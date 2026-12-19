@@ -11,3 +11,5 @@
 | T7 Il mais (video 2, 10:59.6–16:28.8) | 2 | 2:00.6 | Arriviamo quindi al mais. Il mais… | 7:29.8 | …zuccheri vengono ottenuti dal mais a livello industriale. | sì |
 | T8 Orzo e cereali minori (video 2, 16:29.6–21:39.7) | 2 | 9:19.1 | Passiamo quindi all'orzo. L'orzo...… | 14:29.2 | …ci possono essere utili anche in queste circostanze. | sì |
 | T9 I tuberi (video 2, 21:40.2–26:58.9) | 2 | 16:07.9 | Adesso passiamo ai tuberi. I tuberi… | 21:26.6 | …fa capire quali possono essere i rischi alimentari. | sì |
+
+**Note.** Il pezzo «Il pane e la pasta» è un'unica sequenza continua (31:41,9–41:25 circa della Parte 1): fine del video 1 (24:14–27:00) + inizio del video 2 (0:00–6:58); le due righe sopra sono i suoi due tratti, quindi il secondo tratto comincia subito dopo la fine del primo (circa 34:28) e non a 31:41,9. Gli inizi dei pezzi sono tutti inizi di frase nella trascrizione (la colonna riporta le prime parole come le ha trascritte il riconoscimento, anche con errori).
