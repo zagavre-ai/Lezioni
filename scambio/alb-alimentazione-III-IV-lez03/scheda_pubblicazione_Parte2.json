@@ -1,0 +1,192 @@
+{
+ "materia": "Scienza e cultura dell'alimentazione",
+ "titolo": "I cereali · Parte 2",
+ "durata_s": 1518.23,
+ "argomenti": [
+  {
+   "n": 7,
+   "titolo": "Il mais",
+   "inizio_s": 115.221,
+   "quiz_s": 541.617
+  },
+  {
+   "n": 8,
+   "titolo": "Orzo e cereali minori",
+   "inizio_s": 553.684,
+   "quiz_s": 950.455
+  },
+  {
+   "n": 9,
+   "titolo": "I tuberi",
+   "inizio_s": 962.521,
+   "quiz_s": 1373.284
+  }
+ ],
+ "quiz": {
+  "Q7": {
+   "title": "Quiz 7 · Il mais",
+   "items": [
+    {
+     "p": "Perché in Italia il mais fu chiamato granoturco?",
+     "a": "Perché si definiva turco tutto ciò che veniva dall'oltremare.",
+     "w": [
+      "Perché arrivò dalla Turchia.",
+      "Perché ha i chicchi gialli.",
+      "Perché si coltivava solo al Sud."
+     ],
+     "ref": "In Italia venne chiamato granoturco, per l'usanza di definire turco qualsiasi prodotto proveniente dall'oltremare."
+    },
+    {
+     "p": "Come si chiama la struttura centrale su cui sono disposti i chicchi?",
+     "a": "Tutolo.",
+     "w": [
+      "Cariosside.",
+      "Glumella.",
+      "Spiga distica."
+     ],
+     "ref": "I chicchi sono disposti su una struttura centrale (tutolo), che insieme formano la pannocchia."
+    },
+    {
+     "p": "Quanto dura il ciclo dei mais quarantini o cinquantini?",
+     "a": "Circa 3 mesi.",
+     "w": [
+      "Circa 6 mesi.",
+      "Circa 1 anno.",
+      "Circa 2 settimane."
+     ],
+     "ref": "Quarantini o cinquantini: seminati in estate con un ciclo breve di circa 3 mesi."
+    },
+    {
+     "p": "Che cos'è la maizena?",
+     "a": "Amido di mais purificato, usato come addensante.",
+     "w": [
+      "Farina di mais per polenta.",
+      "Olio di mais.",
+      "Mais dolce in scatola."
+     ],
+     "ref": "Maizena: amido di mais purificato, usato come addensante in cucina e pasticceria."
+    },
+    {
+     "p": "Perché le proteine del mais sono di basso valore biologico?",
+     "a": "Perché sono carenti di lisina e triptofano.",
+     "w": [
+      "Perché sono troppo abbondanti.",
+      "Perché contengono glutine.",
+      "Perché si trovano solo nella crusca."
+     ],
+     "ref": "Le proteine del mais sono di basso valore biologico perché carenti di amminoacidi essenziali come la lisina e il triptofano."
+    }
+   ]
+  },
+  "Q8": {
+   "title": "Quiz 8 · Orzo e cereali minori",
+   "items": [
+    {
+     "p": "Quale varietà di orzo si usa per il malto della birra e del whisky?",
+     "a": "L'orzo distico.",
+     "w": [
+      "L'orzo esastico.",
+      "L'orzo perlato.",
+      "L'orzo tetrastico."
+     ],
+     "ref": "Distico: con 2 file di chicchi, particolarmente utilizzato per la produzione del malto."
+    },
+    {
+     "p": "Che cos'è l'orzo perlato?",
+     "a": "Un orzo privato completamente degli strati esterni.",
+     "w": [
+      "Un orzo con tutte le fibre.",
+      "Un orzo per la birra.",
+      "Un orzo tostato per il caffè."
+     ],
+     "ref": "Orzo perlato: privato completamente degli strati esterni; bianco, di facile cottura, usato in zuppe e minestre."
+    },
+    {
+     "p": "Che cosa sono i betaglucani dell'avena?",
+     "a": "Fibre solubili che aiutano ad abbassare il colesterolo.",
+     "w": [
+      "Proteine che formano il glutine.",
+      "Zuccheri semplici.",
+      "Sostanze tossiche."
+     ],
+     "ref": "L'avena contiene betaglucani, fibre solubili che aiutano ad abbassare il colesterolo."
+    },
+    {
+     "p": "Quale di questi cereali contiene glutine?",
+     "a": "La segale.",
+     "w": [
+      "Il miglio.",
+      "Il sorgo.",
+      "Il grano saraceno."
+     ],
+     "ref": "Il pane di segale, di colore scuro, si conserva a lungo ed è ricchissimo di fibre; contiene glutine."
+    },
+    {
+     "p": "Di quali piatti è ingrediente base il grano saraceno?",
+     "a": "Pizzoccheri valtellinesi e polenta taragna.",
+     "w": [
+      "Risotto e paella.",
+      "Pane azzimo e grissini.",
+      "Porridge e muesli."
+     ],
+     "ref": "Il grano saraceno è l'ingrediente base per i pizzoccheri valtellinesi IGP e la polenta taragna."
+    }
+   ]
+  },
+  "Q9": {
+   "title": "Quiz 9 · I tuberi",
+   "items": [
+    {
+     "p": "Quali patate sono perfette per gnocchi e purè?",
+     "a": "Le patate a pasta bianca.",
+     "w": [
+      "Le patate a pasta gialla.",
+      "Le patate a buccia rossa.",
+      "Le patate precoci."
+     ],
+     "ref": "Patate a pasta bianca: farinose, sono perfette per gnocchi e purè."
+    },
+    {
+     "p": "Quanto amido contengono circa le patate?",
+     "a": "Il 16%.",
+     "w": [
+      "Il 75%.",
+      "Il 2%.",
+      "Il 50%."
+     ],
+     "ref": "Contengono circa il 16% di amido, il 2% di proteine, vitamina C, vitamine del gruppo B e sali minerali."
+    },
+    {
+     "p": "Dove si trova la solanina, sostanza tossica delle patate?",
+     "a": "Nella buccia e nelle parti verdi.",
+     "w": [
+      "Solo nella polpa bianca.",
+      "Solo nell'acqua di cottura delle patate gialle.",
+      "Nei germogli della manioca."
+     ],
+     "ref": "La solanina è una sostanza tossica che si trova nella buccia e nelle parti verdi."
+    },
+    {
+     "p": "Perché la manioca va sbucciata prima di essere consumata?",
+     "a": "Perché nella buccia ci sono cianuri tossici.",
+     "w": [
+      "Perché la buccia è troppo dura da cuocere.",
+      "Perché la buccia contiene glutine.",
+      "Perché la buccia è amara ma innocua."
+     ],
+     "ref": "Prima di essere lavorata o consumata, la manioca deve essere sbucciata: nella buccia sono presenti cianuri (tossici)."
+    },
+    {
+     "p": "Che cos'è la tapioca?",
+     "a": "Una farina granulata di amido derivata dalla manioca.",
+     "w": [
+      "Una varietà di patata rossa.",
+      "Un cereale africano.",
+      "Un tipo di topinambur."
+     ],
+     "ref": "La tapioca è una farina granulata di amido (fecola) derivata dalla manioca."
+    }
+   ]
+  }
+ }
+}

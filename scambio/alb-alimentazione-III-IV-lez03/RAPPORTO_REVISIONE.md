@@ -1,0 +1,57 @@
+# RAPPORTO DI REVISIONE · Scienza e cultura dell'alimentazione · «I cereali» (modello Gonna)
+
+Tag: `alb-alimentazione-III-IV-lez03` · due Parti · stato proposto: REVISIONATA. Nessun numero di lezione nel materiale per lo studente.
+
+## 1. File consegnati
+| Parte | Durata | Peso | Fotogrammi | Volume | Picco | Controllo rapido |
+|---|---|---|---|---|---|---|
+| 1 (sei argomenti) | 48 min 56 s (2935,8 s) | 181 MB (2 pezzi da 90 MB + sha256) | 88074 = 2935,8 × 30 | −16,1 LUFS | −2,0 dBTP | ESITO OK |
+| 2 (spiegone, tre argomenti, glossario, ripasso finale, verifica) | 25 min 18 s (1518,2 s) | 98 MB (2 pezzi) | 45547 = 1518,23 × 30 | −16,1 LUFS | −2,4 dBTP | ESITO OK |
+
+1920×1080, 30 fps, x264 veryfast CRF 19, AAC 192k a 48 kHz, una sola codifica per Parte. Con ogni Parte: `.vtt` (spento all'avvio), `timeline_ParteN.json`, `scheda_pubblicazione_ParteN.json`, `quiz_ParteN.json`, foglio dei fotogrammi e json del controllo rapido (rigenerati sul video finale). In più: `verifica.json` (7 domande del test Excel), `quiz_argomenti.json`, `Dispensa_A4_I_cereali.pdf` (87 pagine, A4 orizzontale, strato di testo invisibile, copertina solo materia e titolo, piè di pagina solo materia e «Pagina N»), `tabella_tagli.md`, `controllo_10punti.md`, `refusi_nelle_slide.json`.
+- **Nessun PDF delle mappe e nessuna mappa nel video**: la prof non ne ha fatte (§6). Ogni argomento si chiude con la pillola di ripasso.
+- **Nessun `compiti.json` e nessuna intro «Compiti»**: nel materiale della prof non ci sono compiti.
+- La verifica di sbarramento (7 domande, soglia 80%) è dentro la Parte 2, subito prima della sigla finale con l'avviso dei diritti.
+- Proposta sulle Parti: la Parte 1 dura 48,9 min (poco sotto i 50), la Parte 2 25,3 min. Il totale (74 min) supera i 65 min, quindi due Parti; il taglio cade alla fine dell'argomento «Il riso». Se la master preferisce un altro taglio lo dica.
+
+## 2. Struttura montata
+Parte 1: sigla 15 s → copertina con voce di benvenuto → introduzione della prof (62 s, sotto i 3 min) → per ogni argomento 1–6: scheda titolo con jingle, prof con slide sincronizzate, approfondimento animato (Kore, acquerello), pillola di ripasso (jingle `repaso`), quiz da 5 domande (scatto `quiz.wav` a +0,5 s) → sigla finale.
+Parte 2: sigla → spiegone Kore della Parte 1 (apre con le immagini degli argomenti 1–6) → argomenti 7–9 con lo stesso ciclo → glossario animato → ripasso finale argomento per argomento → verifica di sbarramento → sigla finale. Transizione `trans.wav` più dissolvenza a ogni cambio di pezzo.
+Argomenti: 1 Struttura e classificazione dei cereali · 2 La storia dei cereali · 3 Il frumento e il valore nutritivo · 4 La molitura e le farine · 5 Il pane e la pasta · 6 Il riso · 7 Il mais · 8 Orzo e cereali minori · 9 I tuberi.
+
+## 3. Cosa è stato verificato (e come)
+- **Controllo rapido** (`controllo_rapido.py`) su entrambe le Parti finali: ESITO OK (volume, picco, nessuna pausa muta oltre 2,5 s, nessun nome del docente nel piè di pagina, nessuna scheda con fasce, nessuna schermata uguale oltre 3 min, titolo in copertina). Ho guardato i due fogli dei fotogrammi: fondo bianco, schede blu a tutto schermo, card a 40 px, tondo della prof con fascia gialla, «Parole chiave» sotto la fascia, piè di pagina corretto, tabelle intere.
+- **Timbro** (energia 4–8 kHz rispetto a oltre 100 Hz): originale −17,5 / −17,9 dB, dopo la pulizia −17,5 / −18,1 dB (video 1 / video 2). Dentro −9…−20: voce non alterata.
+- **Tagli del docente**: `tabella_tagli.md` (inizio, prime parole, fine, ultime 8 parole, frase finita). Tutti i pezzi finiscono a fine frase sulla trascrizione. L'ultimo (I tuberi) finisce dove termina la registrazione, a fine frase. Pause della prof oltre 1,2 s portate a 0,6 s solo tra due frasi (se ne sono trovate soltanto circa 7 in 54 minuti); oltre 2,5 s dentro frase portate a 1,2 s.
+- **Card e trascrizione**: `controllo_10punti.md`, 10 punti (uno per argomento + uno in più). 8 su 10 entro ±1,5 s; due (Il riso 6,0 s, Il mais 4,2 s) cadono dentro una frase lunga del docente: la card si accende alla parola corrispondente, non all'inizio della frase. Non l'ho misurato più a fondo.
+- **Voci Kore**: dal `controllo_voci.json` della master: somiglianza 0,89–1,0, bordo finale 0,0 (sotto 0,03). Numeri e anni in lettere nel testo, in cifre sullo schermo (corrispondenza fatta dal mio codice di conversione).
+- **Silenzi**: durante il montaggio ho trovato un difetto mio (audio che spariva su quiz e titoli per 19 s per un problema di unione); l'audio è stato ricostruito pezzo per pezzo e il controllo rapido è stato rilanciato sui file finali.
+
+## 4. Cosa NON è stato verificato
+- **Sincronia labbra/voce a 0,04 s non misurata separatamente**: il tondo e la voce provengono dallo stesso file originale e dallo stesso taglio, ma non c'è una misura.
+- Non ho ascoltato io le voci Kore né le ho confrontate parola per parola oltre al controllo della master (restano da riascoltare: PIL2 0,892, AP2 0,905, GLOSS 0,914). Nomi stranieri e latini nelle voci (Maillard, kamut, quechua, Chopin, parboiled, corn flakes) non ascoltati.
+- Scarto del quiz-scatto (jingle a +0,5 s) non misurato con `controllo_jingle.py`: è fissato nel montaggio.
+- Allineamento card: controllo a campione (10 punti), non su tutte le card. Alcune card restano accese più di 50 s (Il frumento tabella 61 s, La molitura 54/51/69 s, Orzo 61 s, I tuberi 78 s): non bloccante, nessuna sopra le regole del 60 s per le card ripetute salvo dove la prof parla a lungo della stessa frase/tabella.
+- Il controllo del §11 con agente separato è descritto nel messaggio alla master.
+- Sottotitoli: costruiti dal mio codice sul video finale (parti della prof dalla trascrizione con piccola correzione dei termini; frasi Kore dai testi noti); non riletti uno per uno.
+
+## 5. Anomalie del materiale della prof (da portare a Sara; restano come le dice lei)
+- PDF: «Scienze e cultura dell'alimentazione» (materia esatta usata: **Scienza e cultura dell'alimentazione**).
+- «4.000 cinquecento a.C.»: a voce riso 4000 a.C., mais 4500 a.C.
+- «400 a.C e nel 100 d.C d.C.» (doppio «d.C.»).
+- «4.000 anni di Cristo».
+- Maya e Inca (argomento storia) contro Maya e Aztechi (argomento mais).
+- Tabella farine: «ricche d parti cruscali»; note a pallini numerati 5–9 sulle tabelle non riportate.
+- «Il segale» (corretto «La segale» nella nostra slide).
+- Test Excel: la risposta «Saccarosio» compare due volte nella domanda sul topinambur; ho tolto il doppione.
+- Il testo del PDF sul mais («e il 3% di lipidi e sono concentrati») riscritto come «Il 3% di lipidi è concentrato nel germe…»; unità 179 divisa con «A differenza della patata…». Verificare.
+- Trascrizione automatica: parole sbagliate dal riconoscimento (es. «marata», «paressiti») compaiono solo nella tabella dei tagli, non nei sottotitoli.
+
+## 6. Refusi corretti nelle nostre slide (la master li ricontrolla)
+vaseline → vaselina · mentra → mentre · rizotuberi → rizotubero · virgola in più dopo «Il sorgo» / «Il grano saraceno» / «La manioca o cassava». Nomi scientifici e latini controllati, nessun altro caso.
+
+## 7. Immagini
+Acquerelli 1376×768 della master (copertina + uno per argomento), nessuno tagliato, tutti con esito OK. Le tabelle nutrizionale e delle farine sono rifatte in HTML (vettoriale) con i dati della prof; la tabella del riso usa le 4 foto della prof ingrandite 5× da un originale di 163 ppi (571×458): sono la parte meno nitida. Immagini di persone: nessuna.
+
+## 8. Proposte di taglio della prof
+Nessuna proposta: non ho trovato parti da togliere oltre alle pause.
