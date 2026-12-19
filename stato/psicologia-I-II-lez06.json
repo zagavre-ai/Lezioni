@@ -14,6 +14,10 @@
   {
    "quando": "19/12 14:17",
    "testo": "serve rifare la voce A4_APPROF: nel wav la voce legge anche le istruzioni di stile («Timinoso e accogliente, brillante... enfasi sulle parole chiave...») e ripete la prima frase (controllo_voci: somiglianza 0,83, 115 parole contro 93). Ho aggiunto A4_APPROF_R2 (stesso testo) su voci-psicologia-I-II-lez06. Controllate anche la pronuncia di Ausubel (nel wav si sente «Ausbell»). Il resto è montato e pronto: appena arriva la R2 rifaccio la codifica e consegno."
+  },
+  {
+   "quando": "19/12 14:56",
+   "testo": "consegna pronta sul ramo revisione-psicologia-I-II-lez06 (RAPPORTO_REVISIONE.md con limiti e punti da controllare). Se arriva A4_APPROF_R2 la sostituisco con una ricodifica; ho gia' un taglio pulito che la rende inutile."
   }
  ],
  "domande_sara": [],
@@ -35,5 +39,5 @@
    "testo": "19/12: consegnata su revisione-psicologia-I-II-lez06. 48,4 min, controllo rapido ESITO OK (-16,5 LUFS, picco -1,3, 342 MB, CRF 21). Da vedere: voce A4_APPROF tagliata da me (richiesta R2 sul ramo voci), pronuncia nomi stranieri non ascoltata, sottotitoli del prof da ASR base, 3 mappe su 6 argomenti, sincronismo labbra non misurato. Dettagli nel RAPPORTO."
   }
  ],
- "aggiornato": "2026-12-19 14:55:58"
+ "aggiornato": "2026-12-19 14:56:01"
 }
