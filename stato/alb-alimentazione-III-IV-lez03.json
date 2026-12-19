@@ -1,6 +1,10 @@
 {
  "tag": "alb-alimentazione-III-IV-lez03",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -21,7 +25,11 @@
   {
    "quando": "18/12 11:12",
    "testo": "18/12 11:15 FATTO: prof nel tondo ripulito + card dal PDF per tutti i 9 argomenti e l'introduzione (54 min, sincronizzate alla trascrizione), schede blu titolo/quiz/verifica, motore scene Kore provato. NON FATTO: tutto il resto, aspetto voci (23) e 10 acquerelli sul ramo voci-. Non chiude nelle 2h30: serve la generazione di domani mattina; la parte che può passare a un'altra chat non c'è, dipende solo dalle voci. Mi fermo; Sara mi risveglia quando le voci sono pronte. Codice e trascrizioni salvati sul ramo lavoro-alb-alimentazione-III-IV-lez03."
+  },
+  {
+   "quando": "19/12 14:19",
+   "testo": "Parte 1 consegnata su revisione-alb-alimentazione-III-IV-lez03: controllo rapido OK, agente separato eseguito, difetti residui nel RAPPORTO_REVISIONE.md (sez. 4 e 8)"
   }
  ],
- "aggiornato": "2026-12-18 11:12:19"
+ "aggiornato": "2026-12-19 14:19:11"
 }
