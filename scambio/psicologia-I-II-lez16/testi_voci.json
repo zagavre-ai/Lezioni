@@ -1,0 +1,90 @@
+[
+ {
+  "nome": "L16_BENVENUTO",
+  "testo": "Benvenuti alla videolezione di Psicologia. Oggi parliamo di statistica, cioè di come si misurano i fenomeni. Vedremo i caratteri e le frequenze, i modi per rappresentare i dati, gli indici che li riassumono e, alla fine, come leggerli con spirito critico. Cominciamo."
+ },
+ {
+  "nome": "L16_ARGOMENTI",
+  "testo": "In questa lezione affronteremo quattro argomenti. Primo: il carattere e le modalità. Secondo: la frequenza e la rappresentazione dei dati. Terzo: gli indici di tendenza centrale e di dispersione. Quarto: l'interpretazione critica dei dati."
+ },
+ {
+  "nome": "A_APPROF",
+  "testo": "Immagina una classe scolastica: è la nostra popolazione. Vogliamo studiare una proprietà, per esempio il tipo di sport che ogni studente preferisce. Quella proprietà è il carattere. Ogni studente risponde in modo diverso, e i diversi modi in cui il carattere si presenta sono le modalità. Lo stesso vale per il colore degli occhi. Il carattere è la domanda che ci poniamo, le modalità sono le risposte che troviamo. E i caratteri non sono tutti uguali: possono essere qualitativi, quando esprimono una qualità, oppure quantitativi, quando si esprimono con un numero."
+ },
+ {
+  "nome": "A_MAPPA",
+  "testo": "Che cos'è la statistica e di che cosa si occupa? La statistica analizza i fenomeni attraverso metodi matematici. E analizza i caratteri, proprietà di un fenomeno. Che possono essere quantitativi. Oppure qualitativi."
+ },
+ {
+  "nome": "A_PILLOLA",
+  "testo": "Una indagine statistica analizza una popolazione. Il carattere è la proprietà di un evento che si vuole rilevare. Le modalità sono i diversi modi in cui il carattere si presenta. I caratteri qualitativi, o mutabili, possono essere sconnessi oppure ordinabili. I caratteri quantitativi, o variabili, possono essere discreti oppure continui."
+ },
+ {
+  "nome": "B_APPROF",
+  "testo": "Come si passa dal numero alla percentuale? Il professore porta un esempio: il numero di libri letti in un anno. Due persone hanno letto un libro, sette persone ne hanno letti due, cinque persone ne hanno letti tre, quattro persone ne hanno letti quattro e due persone ne hanno letti cinque. Sommiamo le persone: due più sette più cinque più quattro più due. Il totale costituisce il cento per cento del campione. Due persone su venti hanno letto un libro: il dieci per cento. Sette persone su venti hanno letto due libri: il trentacinque per cento. È la frequenza percentuale, che serve per confrontare campioni di dimensioni diverse."
+ },
+ {
+  "nome": "B_MAPPA",
+  "testo": "Come vengono analizzati i caratteri e le loro modalità? La frequenza è il numero di volte in cui si presenta la modalità di un carattere. Può essere assoluta, quando misura il numero di volte in cui compaiono determinate modalità. Può essere relativa, quando misura il rapporto tra questo numero e il totale delle rilevazioni. Può assumere diverse distribuzioni, e dare origine a serie statistiche e seriazioni statistiche."
+ },
+ {
+  "nome": "B_PILLOLA",
+  "testo": "La frequenza indica quante volte una modalità si ripete nella popolazione. La frequenza assoluta è il numero puro e semplice di volte in cui si verifica un evento. La frequenza relativa è il rapporto tra la frequenza assoluta e il numero totale dei casi. La frequenza percentuale si ottiene moltiplicando la frequenza relativa per cento. Per rappresentare i dati si usano tabelle e grafici: ideogrammi, aerogrammi, cartogrammi, istogrammi e la curva di Gauss."
+ },
+ {
+  "nome": "C_APPROF1",
+  "testo": "Gli indici di tendenza centrale sono tre. La moda è la modalità che si presenta con la massima frequenza, e può essere calcolata sia per i caratteri qualitativi sia per quelli quantitativi. La mediana è il valore centrale di una serie di dati ordinati in modo crescente: lascia metà dei casi alla sua sinistra e l'altra metà alla sua destra. La media aritmetica si calcola soltanto per i caratteri quantitativi: si sommano tutti i valori rilevati e si divide il risultato per il numero totale dei casi."
+ },
+ {
+  "nome": "C_APPROF2",
+  "testo": "Ma una media da sola non basta. Il professore porta un esempio: gli italiani andati in vacanza questa estate. Il valore medio è circa trenta milioni, ma qualcuno è andato via solo qualche ora e qualcun altro per più di una giornata. Il valore massimo è trentacinque milioni, il valore minimo è venticinque milioni. La differenza grezza tra i due è il range, o campo di variazione. La deviazione standard offre la misura più precisa della dispersione: si calcola con una sequenza rigida di quattro passaggi."
+ },
+ {
+  "nome": "C_MAPPA",
+  "testo": "Che cosa sono gli indici statistici? Gli indici statistici esprimono le caratteristiche di una distribuzione di frequenza. Sono la moda, la media aritmetica, la mediana, il range, la deviazione standard."
+ },
+ {
+  "nome": "C_PILLOLA",
+  "testo": "Gli indici di tendenza centrale sintetizzano l'andamento generale dei dati. La moda è la modalità con la massima frequenza. La mediana è il valore centrale dei dati ordinati. La media aritmetica è la somma dei valori divisa per il numero dei casi. Il range è la differenza tra il valore massimo e il valore minimo. La deviazione standard si calcola con quattro passaggi: gli scarti dalla media, il quadrato di ogni scarto, la media dei quadrati e infine la radice quadrata."
+ },
+ {
+  "nome": "E_APPROF",
+  "testo": "Un esempio per leggere i dati con spirito critico. Se l'età media al primo figlio è trent'anni, non significa che la maggior parte delle donne diventi madre esattamente a quell'età. La media è un puro calcolo matematico: non rappresenta necessariamente una situazione reale o comune. C'è chi diventa madre prima e chi dopo. Per questo la media è un valore virtuale. E lo scopo della statistica non è raccogliere numeri in modo frettoloso, ma fornire un quadro ragionato dei fenomeni sociali e scientifici, per riflettere criticamente sulla realtà."
+ },
+ {
+  "nome": "E_PILLOLA",
+  "testo": "La media è un puro calcolo matematico. Non rappresenta necessariamente una situazione reale o comune. Per questo la media è un valore virtuale. La statistica non serve a raccogliere numeri in modo frettoloso. Serve a fornire un quadro ragionato dei fenomeni, per riflettere criticamente sulla realtà."
+ },
+ {
+  "nome": "GLOSSARIO",
+  "testo": "Il glossario della lezione. Popolazione: l'insieme che si studia in un'indagine statistica. Carattere: la proprietà di un evento che si vuole rilevare. Modalità: i diversi modi in cui un carattere si presenta. Frequenza: il numero di volte in cui una modalità si ripete. Moda: la modalità con la massima frequenza. Mediana: il valore centrale dei dati ordinati. Media aritmetica: la somma dei valori divisa per il numero dei casi. Range: la differenza tra il valore massimo e il minimo. Deviazione standard: la misura più precisa della dispersione."
+ },
+ {
+  "nome": "RIPASSO_FINALE",
+  "testo": "Ripassiamo, argomento per argomento. Primo: il carattere è la proprietà che si vuole rilevare, le modalità sono i modi in cui si presenta. Secondo: la frequenza dice quante volte una modalità si ripete; può essere assoluta, relativa o percentuale. Terzo: gli indici di tendenza centrale sono moda, mediana e media aritmetica; il range e la deviazione standard misurano la dispersione. Quarto: la media è un valore virtuale, e la statistica serve a riflettere criticamente sulla realtà."
+ },
+ {
+  "nome": "MAPPAF_1",
+  "testo": "I concetti di carattere e di frequenza. La statistica rileva i caratteri e la frequenza. I caratteri sono le proprietà di un evento, che assumono valori diversi in soggetti e situazioni differenti. La frequenza è il numero di volte in cui la modalità di un carattere si ripete in successive misurazioni."
+ },
+ {
+  "nome": "MAPPAF_2",
+  "testo": "Le distribuzioni di frequenze. La distribuzione di frequenze è il complesso delle modalità e delle frequenze, con cui un carattere si manifesta in una popolazione. Può riferirsi a caratteri quantitativi, cioè seriazioni statistiche, e a caratteri qualitativi, cioè serie sconnesse e serie ordinate. Può essere rappresentata con tabelle e con grafici: areogrammi, cartogrammi, istogrammi."
+ },
+ {
+  "nome": "MAPPAF_3",
+  "testo": "Gli indici statistici. Gli indici statistici esprimono i tratti salienti di una distribuzione di frequenze. Possono essere di tendenza centrale: la moda, la media aritmetica, la mediana. Oppure di dispersione: il range e la deviazione standard."
+ },
+ {
+  "nome": "VERIFICA",
+  "testo": "Verifica finale. Rispondi alle domande: per proseguire devi rispondere correttamente ad almeno l'ottanta per cento."
+ },
+ {
+  "nome": "COMPITI",
+  "testo": "Primo compito. Definisci i concetti di popolazione, carattere e modalità nell'ambito di un'indagine statistica, illustrando poi la classificazione completa dei diversi tipi di carattere: qualitativi sconnessi e ordinabili; quantitativi discreti e continui, con opportuni esempi. Secondo compito. Spiega cosa si intende per frequenza statistica, distinguendo tra frequenza assoluta, frequenza relativa e frequenza percentuale, e descrivi i principali strumenti tabellari e grafici utilizzati per rappresentare i dati, dalle tabelle a doppia entrata fino all'aerogramma, al cartogramma e alla curva di Gauss. Terzo compito. Analizza la funzione degli indici di tendenza centrale, moda, media aritmetica e mediana, e degli indici di dispersione, range e deviazione standard, spiegando in particolare i passaggi matematici necessari per calcolare la deviazione standard. Quarto compito. Illustra l'importanza dell'interpretazione critica dei dati statistici, spiegando perché la media aritmetica rappresenta un valore virtuale e chiarendo qual è lo scopo autentico della statistica nell'analisi dei fenomeni sociali e scientifici."
+ },
+ {
+  "nome": "COMPITI_FINE",
+  "testo": "Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti."
+ }
+]
