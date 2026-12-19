@@ -5,7 +5,7 @@
  },
  {
   "nome": "ARGOMENTI",
-  "testo": "Ecco di cosa parliamo oggi. Primo: l'introduzione alla ricerca. Secondo: l'osservazione. Terzo: l'inchiesta, con popolazione e campionamento, questionario e intervista. Quarto: le tecniche indirette, cioè test e questionari autodescrittivi. Quinto: l'esperimento e il metodo sperimentale."
+  "testo": "Ecco di cosa parliamo oggi. Primo: l'introduzione alla ricerca. Secondo: le tecniche dirette, cioè l'osservazione e l'inchiesta, con popolazione e campionamento, questionario e intervista. Terzo: le tecniche indirette, cioè test e questionari autodescrittivi, e il metodo sperimentale."
  },
  {
   "nome": "A1_APPROF",
@@ -20,7 +20,7 @@
   "testo": "Che cos'è la metodologia della ricerca? La metodologia della ricerca studia le procedure per giungere a conclusioni scientifiche, le quali nascono da un problema concreto o teorico, e sono guidate da un'ipotesi, che deve essere verificata."
  },
  {
-  "nome": "A1_RIPASSO",
+  "nome": "RIP_T1",
   "testo": "Ripassiamo. Primo: ogni ricerca prende avvio da un problema. Secondo: i problemi possono essere fatti concreti o questioni teoriche. Terzo: la ricerca ha tre momenti, l'analisi del problema, la formulazione di un'ipotesi e la verifica dell'ipotesi. Quarto: l'ipotesi è l'idea che guida il ricercatore. Quinto: oggettivo significa verificabile e ripetibile da altri studiosi."
  },
  {
@@ -32,10 +32,6 @@
   "testo": "L'inizio di una ricerca: l'osservazione. L'osservazione può essere non partecipante, cioè l'osservatore si mescola ai soggetti osservati. Può essere partecipante, cioè l'osservatore non si mescola ai soggetti osservati."
  },
  {
-  "nome": "A2_RIPASSO",
-  "testo": "Ripassiamo. Primo: l'osservazione è una tecnica diretta. Secondo: può avvenire in ambiente naturale o artificiale. Terzo: l'osservatore può essere partecipante o non partecipante. Quarto: offre flessibilità, ma può alterare il comportamento dei soggetti osservati."
- },
- {
   "nome": "A3_APPROF",
   "testo": "L'inchiesta interpella, su un certo argomento, una popolazione: un insieme di soggetti accomunati da una certa proprietà. Quando la popolazione è troppo numerosa si seleziona un campione, che deve riprodurre in piccolo le caratteristiche dell'intera popolazione. Per estrarlo si usano il campionamento casuale semplice, il campionamento stratificato, in cui la popolazione è divisa in sottogruppi per variabili come l'età o il genere, e il campionamento per quote. Gli strumenti sono il questionario, un elenco scritto di domande chiuse o aperte, e l'intervista, un colloquio faccia a faccia, strutturato o non strutturato."
  },
@@ -44,8 +40,8 @@
   "testo": "La tecnica dell'inchiesta. L'inchiesta raccoglie informazioni sui comportamenti o sulle opinioni personali, attraverso questionari e interviste. I questionari prevedono domande scritte, aperte o chiuse. Le interviste prevedono domande poste oralmente. L'inchiesta è in relazione a una popolazione, che è un insieme di individui accomunati da una certa caratteristica, e a un campione, che è una porzione rappresentativa della popolazione."
  },
  {
-  "nome": "A3_RIPASSO",
-  "testo": "Ripassiamo. Primo: l'inchiesta interpella una popolazione. Secondo: il campione riproduce in piccolo la popolazione. Terzo: il campionamento può essere casuale semplice, stratificato o per quote. Quarto: il questionario ha domande chiuse o aperte. Quinto: l'intervista è un colloquio faccia a faccia, strutturato o non strutturato."
+  "nome": "RIP_T2",
+  "testo": "Ripassiamo. Primo: l'osservazione è una tecnica diretta, in ambiente naturale o artificiale, partecipante o non partecipante. Secondo: l'osservazione offre flessibilità, ma può alterare il comportamento dei soggetti osservati. Terzo: l'inchiesta interpella una popolazione attraverso un campione. Quarto: il campionamento può essere casuale semplice, stratificato o per quote. Quinto: il questionario ha domande chiuse o aperte, l'intervista è un colloquio faccia a faccia."
  },
  {
   "nome": "A4_APPROF",
@@ -54,10 +50,6 @@
  {
   "nome": "A4_MAPPA",
   "testo": "Le tecniche indirette di raccolta dei dati. I test hanno lo scopo di rilevare determinati aspetti del soggetto. I questionari autodescrittivi hanno lo scopo di misurare gli atteggiamenti del soggetto. Sono procedure indirette di raccolta dei dati, che utilizzano elementi indiziari."
- },
- {
-  "nome": "A4_RIPASSO",
-  "testo": "Ripassiamo. Primo: le tecniche indirette raccolgono dati usati come indizi. Secondo: il test è uno strumento standardizzato. Terzo: i test possono essere di intelligenza, attitudinali, diagnostici e di personalità. Quarto: i test proiettivi, come quello di Rorschach, usano una situazione non strutturata. Quinto: i questionari autodescrittivi misurano gli atteggiamenti."
  },
  {
   "nome": "A5_APPROF",
@@ -72,8 +64,8 @@
   "testo": "Che cos'è l'esperimento? L'esperimento coinvolge un gruppo sperimentale, che si confronta con una variabile indipendente, manipolata, e con una variabile indipendente, non manipolata. Coinvolge un gruppo di controllo, nel quale non viene manipolato nulla."
  },
  {
-  "nome": "A5_RIPASSO",
-  "testo": "Ripassiamo. Primo: il metodo sperimentale stabilisce relazioni di causa ed effetto. Secondo: la variabile indipendente è manipolata dal ricercatore. Terzo: la variabile dipendente è l'effetto misurato alla fine. Quarto: il gruppo sperimentale subisce la manipolazione, il gruppo di controllo no. Quinto: doppio cieco ed esperimento di copertura tutelano la validità."
+  "nome": "RIP_T3",
+  "testo": "Ripassiamo. Primo: le tecniche indirette raccolgono dati usati come indizi, e il test è uno strumento standardizzato. Secondo: i questionari autodescrittivi misurano gli atteggiamenti. Terzo: il metodo sperimentale stabilisce relazioni di causa ed effetto. Quarto: la variabile indipendente è manipolata, la variabile dipendente è misurata, e il gruppo di controllo fa da termine di paragone. Quinto: doppio cieco ed esperimento di copertura tutelano la validità."
  },
  {
   "nome": "A6_GLOSSARIO",
