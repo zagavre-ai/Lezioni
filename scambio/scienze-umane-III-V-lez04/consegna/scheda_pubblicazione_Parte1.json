@@ -1,0 +1,253 @@
+{
+ "materia": "Scienze umane",
+ "titolo": "Sistemi di pensiero e forme espressive · Parte 1",
+ "durata_s": 2205.5,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "La magia",
+   "inizio_s": 75.5,
+   "quiz_s": 910.367
+  },
+  {
+   "n": 2,
+   "titolo": "Mito e scienza",
+   "inizio_s": 916.067,
+   "quiz_s": 1205.233
+  },
+  {
+   "n": 3,
+   "titolo": "L'antropologia dell'arte",
+   "inizio_s": 1210.933,
+   "quiz_s": 1480.267
+  },
+  {
+   "n": 4,
+   "titolo": "Linguaggio e comunicazione",
+   "inizio_s": 1485.967,
+   "quiz_s": 2047.333
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · La magia",
+   "items": [
+    {
+     "p": "Come si può definire la magia?",
+     "a": "La credenza di poter influenzare gli eventi con parole o gesti specifici",
+     "w": [
+      "Una forma di scienza sperimentale moderna",
+      "Una religione organizzata con una Chiesa",
+      "Un metodo di diagnosi medica"
+     ],
+     "ref": "La magia può essere definita come la credenza di poter influenzare il corso degli eventi attraverso l'uso di formule verbali o di gesti specifici."
+    },
+    {
+     "p": "Che cosa distingue la magia bianca dalla magia nera?",
+     "a": "La bianca ha fini benefici e curativi, la nera fini malefici",
+     "w": [
+      "La bianca è praticata di giorno, la nera di notte",
+      "La bianca è scritta, la nera è solo orale",
+      "La bianca è antica, la nera è moderna"
+     ],
+     "ref": "Magia bianca: finalità benefiche e curative; magia nera: finalità malefiche, distruttive o legate all'evocazione di spiriti infernali."
+    },
+    {
+     "p": "Che cosa afferma la legge di somiglianza di Frazer?",
+     "a": "Il simile produce il simile",
+     "w": [
+      "Le cose a contatto continuano ad agire a distanza",
+      "Ogni effetto ha una causa osservabile in laboratorio",
+      "La magia funziona solo tra persone vicine"
+     ],
+     "ref": "Legge di somiglianza: il simile produce il simile (es. distruggere un'immagine del nemico per colpire il nemico reale)."
+    },
+    {
+     "p": "Per Evans-Pritchard, che cosa è la magia degli Azande?",
+     "a": "Un sistema razionale chiuso, con una sua logica interna",
+     "w": [
+      "Un'ignoranza priva di regole",
+      "Una forma di scienza sperimentale",
+      "Una truffa ai danni della comunità"
+     ],
+     "ref": "Per gli Azande la magia spiega perché accadono le sventure e offre una terapia psicologica e sociale: è un sistema razionale chiuso."
+    },
+    {
+     "p": "Che cosa indica la «crisi della presenza» di Ernesto De Martino?",
+     "a": "Il rischio di smarrimento dell'individuo di fronte a eventi dolorosi o incontrollabili",
+     "w": [
+      "La scomparsa della magia dalle campagne",
+      "Il declino della medicina ufficiale",
+      "La perdita della scrittura in una cultura"
+     ],
+     "ref": "La crisi della presenza: il rischio di smarrimento dell'individuo di fronte a eventi dolorosi o incontrollabili della vita (malattie, lutti, miseria)."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Mito e scienza",
+   "items": [
+    {
+     "p": "Che cosa sono i racconti mitici per l'antropologia?",
+     "a": "Forme alternative di conoscenza che spiegano origine del mondo e legami sociali",
+     "w": [
+      "Racconti infantili senza alcuna funzione",
+      "Documenti storici verificati in laboratorio",
+      "Testi di diagnosi e terapia"
+     ],
+     "ref": "I racconti mitici sono forme alternative di conoscenza che spiegano l'origine del mondo, l'ordine cosmico e i legami sociali attraverso un linguaggio fantastico."
+    },
+    {
+     "p": "Secondo Claude Lévi-Strauss, che cosa segna il mito?",
+     "a": "Il passaggio dalla natura alla cultura",
+     "w": [
+      "Il passaggio dalla scrittura all'oralità",
+      "Il declino della scienza sperimentale",
+      "La fine dell'etnocentrismo"
+     ],
+     "ref": "Lévi-Strauss ha analizzato il mito come lo strumento fondamentale che segna il passaggio dalla natura alla cultura."
+    },
+    {
+     "p": "Su quali strutture logiche si basa la «grammatica dei miti»?",
+     "a": "Opposizioni binarie e combinazioni fisse",
+     "w": [
+      "Leggi di somiglianza e di contatto",
+      "Osservazione e metodo sperimentale",
+      "Formule fisse e proverbi"
+     ],
+     "ref": "I racconti mitici condividono le stesse strutture logiche basate su opposizioni binarie e combinazioni fisse."
+    },
+    {
+     "p": "Che cosa distingue la scienza dalla magia?",
+     "a": "Il metodo sperimentale, la condivisione pubblica e la verificabilità dei risultati",
+     "w": [
+      "La rassicurazione psicologica che offre",
+      "L'uso di formule verbali",
+      "La sua origine nell'antichità pagana"
+     ],
+     "ref": "La scienza si distingue dalla magia per il suo metodo sperimentale, la condivisione pubblica dei metodi, la verificabilità e la trasparenza dei risultati."
+    },
+    {
+     "p": "Da che cosa è validata la scienza?",
+     "a": "Dall'efficacia empirica delle sue applicazioni",
+     "w": [
+      "Dalla rassicurazione psicologica",
+      "Dall'autorità della tradizione",
+      "Dalla funzione sociale dei suoi riti"
+     ],
+     "ref": "La scienza è validata dall'efficacia empirica delle sue applicazioni e non dalla rassicurazione psicologica."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · L'antropologia dell'arte",
+   "items": [
+    {
+     "p": "Nel concetto occidentale moderno, che valore ha l'arte?",
+     "a": "Un valore puramente estetico, senza utilità pratica immediata",
+     "w": [
+      "Un valore soltanto rituale",
+      "Un valore di uso quotidiano",
+      "Un valore religioso obbligatorio"
+     ],
+     "ref": "Nel mondo moderno l'arte ha un valore puramente estetico (suscitare emozioni) ed è priva di un'utilità pratica immediata."
+    },
+    {
+     "p": "Chi decreta il valore economico delle opere nel sistema occidentale?",
+     "a": "Gli esperti, attraverso il mercato dell'arte",
+     "w": [
+      "Le comunità tradizionali che le producono",
+      "I clan che usano le maschere nei riti",
+      "Gli antropologi che le studiano"
+     ],
+     "ref": "Il mercato dell'arte: le opere nel sistema occidentale diventano merci dal valore economico altissimo decretato dagli esperti."
+    },
+    {
+     "p": "Che cosa fa l'ottica comparativa degli antropologi?",
+     "a": "Studia i manufatti di Africa, Oceania e America per capire se abbiano lo stesso significato delle opere occidentali",
+     "w": [
+      "Confronta i prezzi delle opere nei musei",
+      "Classifica le opere in primitive e avanzate",
+      "Sostituisce le opere con copie digitali"
+     ],
+     "ref": "L'ottica comparativa: gli antropologi studiano i manufatti di Africa, Oceania e America per capire se abbiano lo stesso significato delle opere occidentali."
+    },
+    {
+     "p": "A che cosa servono le maschere africane citate nella lezione?",
+     "a": "Ai riti, per sancire l'unità del clan",
+     "w": [
+      "A essere esposte nei musei",
+      "A decorare le case dei collezionisti",
+      "A rappresentare il mercato dell'arte"
+     ],
+     "ref": "I manufatti artistici hanno funzioni pratiche, politiche, religiose o magico-rituali (es. le maschere africane usate nei riti per sancire l'unità del clan)."
+    },
+    {
+     "p": "Che cosa comporta la decontestualizzazione di un oggetto rituale in un museo occidentale?",
+     "a": "La perdita del suo significato originario",
+     "w": [
+      "Un aumento della sua utilità rituale",
+      "La nascita di criteri di bellezza",
+      "Il ritorno alla oralità primaria"
+     ],
+     "ref": "Il trasferimento di un oggetto rituale in un museo occidentale comporta una perdita del suo significato originario, trasformandolo in un semplice oggetto da ammirare."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Linguaggio e comunicazione",
+   "items": [
+    {
+     "p": "Che cos'è una cultura a oralità primaria?",
+     "a": "Una cultura priva di scrittura, in cui il sapere passa solo a voce",
+     "w": [
+      "Una cultura che usa radio e televisione",
+      "Una cultura che usa solo il manoscritto",
+      "Una cultura che usa smartphone e big data"
+     ],
+     "ref": "L'oralità primaria: culture prive di scrittura in cui la trasmissione del sapere avviene solo a voce."
+    },
+    {
+     "p": "Che cosa nasce con la cultura chirografica?",
+     "a": "La scrittura, che fissa i messaggi nello spazio e nel tempo",
+     "w": [
+      "La radio, che ricrea il villaggio globale",
+      "Il telefono, che registra le tracce digitali",
+      "La memoria, che trasmette il sapere a voce"
+     ],
+     "ref": "La cultura chirografica (manoscritta) nasce con l'invenzione della scrittura, che permette di fissare i messaggi nello spazio e nel tempo."
+    },
+    {
+     "p": "Che cosa intende Marshall McLuhan con «oralità secondaria»?",
+     "a": "Il ritorno alla dimensione orale con i media elettronici, come radio e televisione",
+     "w": [
+      "La scrittura a mano dei manoscritti",
+      "L'oralità delle culture senza scrittura",
+      "La scrittura sui social network"
+     ],
+     "ref": "McLuhan introduce il concetto di oralità secondaria legata ai media elettronici (radio, televisione), che ricreano il coinvolgimento emotivo tipico delle culture orali ma su scala globale."
+    },
+    {
+     "p": "Che cosa descrive Maurizio Ferraris con la «rivoluzione documentale»?",
+     "a": "La scrittura e la registrazione di tracce diventano costanti e pervasive con smartphone e internet",
+     "w": [
+      "Il passaggio dall'oralità alla scrittura cuneiforme",
+      "La nascita dell'alfabeto dei Fenici",
+      "Il declino dei mass media elettronici"
+     ],
+     "ref": "Ferraris analizza la rivoluzione documentale introdotta dagli smartphone e da internet, dove la scrittura e la registrazione di tracce diventano costanti e pervasive."
+    },
+    {
+     "p": "Che cosa pensa l'Accademia della Crusca di asterisco e schwa nella comunicazione istituzionale?",
+     "a": "Sono soluzioni poco adatte per motivi di leggibilità",
+     "w": [
+      "Sono le soluzioni consigliate per i documenti ufficiali",
+      "Sono obbligatorie per tutte le professioni",
+      "Sono la forma corretta dei nomi invariabili"
+     ],
+     "ref": "Le proposte inclusive sono ritenute dall'Accademia della Crusca poco adatte alla comunicazione istituzionale per motivi di leggibilità."
+    }
+   ]
+  }
+ }
+}
