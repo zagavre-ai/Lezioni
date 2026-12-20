@@ -1,6 +1,10 @@
 {
  "tag": "scienze-umane-III-V-lez13",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -17,7 +21,11 @@
   {
    "quando": "20/12 17:23",
    "testo": "30': trascritta; slide, mappe, copertina, schede pronte; blocchi docente in codifica; attendo voci Kore (richieste sul ramo voci)"
+  },
+  {
+   "quando": "20/12 18:49",
+   "testo": "pronta, attende voci Kore (18 voci su ramo voci-scienze-umane-III-V-lez13). Fatti: blocchi docente, slide, mappe, schede, dispensa, PDF mappe, quiz, compiti.json. Provata una codifica completa con voci segnaposto (58 min). Dopo le voci: sostituzione, codifica unica, controllo rapido, consegna."
   }
  ],
- "aggiornato": "2026-12-20 17:23:39"
+ "aggiornato": "2026-12-20 18:49:10"
 }
