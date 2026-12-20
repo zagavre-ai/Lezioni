@@ -1,6 +1,12 @@
 {
  "tag": "scienze-umane-III-V-lez12",
- "parti": {},
+ "parti": {
+  "1": {
+   "titolo": "Norme, istituzioni, devianze e controllo",
+   "stato": "IN_MONTAGGIO",
+   "voci": "segnaposto"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -13,7 +19,11 @@
   {
    "quando": "20/12 16:50",
    "testo": "avvio 20/12, modello approvato"
+  },
+  {
+   "quando": "20/12 17:18",
+   "testo": "Fatto: trascrizione, 6 argomenti, slide sincronizzate, riquadro prof, schede e mappe BES, quiz 6x5 e testi voci sul ramo voci-. In corso: render del prof e degli inserti con voci segnaposto. Manca: voci Kore dalla master, montaggio finale, dispensa, sottotitoli, controlli."
   }
  ],
- "aggiornato": "2026-12-20 17:00:39"
+ "aggiornato": "2026-12-20 17:18:16"
 }
