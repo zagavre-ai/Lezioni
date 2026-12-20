@@ -2,7 +2,12 @@
  "tag": "scienze-umane-III-V-lez22",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "20/12 22:47",
+   "testo": "voci da generare: testi_voci.json (15 voci, circa 1450 parole) sul ramo voci-scienze-umane-III-V-lez22; nessuna immagine da generare. Intanto monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 20/12, modello approvato"
   }
  ],
- "aggiornato": "2026-12-20 22:39:16"
+ "aggiornato": "2026-12-20 22:47:25"
 }
