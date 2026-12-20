@@ -1,6 +1,10 @@
 {
  "tag": "psicologia-I-II-lez13",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -17,7 +21,11 @@
   {
    "quando": "19/12 14:35",
    "testo": "montata con voci segnaposto (37 min, 298 MB); attende le 18 voci Kore su ramo voci-psicologia-I-II-lez13; poi riassemblo, controllo rapido e consegno. Script su ramo lavoro-psicologia-I-II-lez13"
+  },
+  {
+   "quando": "20/12 09:33",
+   "testo": "Parte 1 consegnata su revisione-psicologia-I-II-lez13: 38:17, 301 MB, controllo_rapido ESITO OK, foglio+json+vtt+dispensa+mappe+compiti"
   }
  ],
- "aggiornato": "2026-12-19 14:35:10"
+ "aggiornato": "2026-12-20 09:33:24"
 }
