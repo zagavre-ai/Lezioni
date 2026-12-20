@@ -430,7 +430,12 @@
   }
  },
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "20/12 11:24",
+   "testo": "Consegnata Parte 1. Da approvare: 6 quiz (quiz_argomenti.json), verifica Excel, compiti. Da ascoltare: D1 4:55 finisce in sospeso (frase lasciata a metà dal docente); sottotitoli con frasi interpretate (Dura diciamo, monocratica, autorealizzazione, Elliott Jaques); pronuncia nomi stranieri nelle voci Kore; sync labbra non misurato con strumento."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -438,5 +443,5 @@
    "testo": "consegna su revisione-psicologia-I-II-lez14 (cartella consegna/psicologia-I-II-lez14): controllo rapido OK, foglio guardato, controllo separato fatto"
   }
  ],
- "aggiornato": "2026-12-20 11:24:04"
+ "aggiornato": "2026-12-20 11:24:07"
 }
