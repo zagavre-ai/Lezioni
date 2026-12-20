@@ -1,0 +1,288 @@
+{
+ "materia": "Scienze umane",
+ "titolo": "Storia e protagonisti dell’antropologia · Parte 1",
+ "durata_s": 2119.9,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Dai precursori all’evoluzionismo",
+   "inizio_s": 88.8,
+   "quiz_s": 780.8
+  },
+  {
+   "n": 2,
+   "titolo": "Boas, Malinowski e Lévi-Strauss",
+   "inizio_s": 785.3,
+   "quiz_s": 1258.933
+  },
+  {
+   "n": 3,
+   "titolo": "Dal secondo Novecento al nuovo millennio",
+   "inizio_s": 1263.433,
+   "quiz_s": 1973.367
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Dai precursori all’evoluzionismo",
+   "items": [
+    {
+     "p": "Quale viaggiatore veneziano soggiornò per venticinque anni in Cina?",
+     "a": "Marco Polo",
+     "w": [
+      "Ibn Battuta",
+      "Erodoto",
+      "Michel de Montaigne"
+     ],
+     "ref": "Marco Polo (1254-1324): viaggiatore veneziano che soggiornò in Cina per 25 anni."
+    },
+    {
+     "p": "Che cos’è l’etnocentrismo?",
+     "a": "La tendenza a giudicare le altre culture secondo i parametri della propria, considerandole inferiori o inadeguate",
+     "w": [
+      "La convinzione che nessuna cultura sia superiore alle altre",
+      "Il metodo di vivere a lungo tra le popolazioni studiate",
+      "Una fase dell’evoluzione delle religioni"
+     ],
+     "ref": "Etnocentrismo: la tendenza a giudicare le altre culture secondo i parametri della propria."
+    },
+    {
+     "p": "In quale saggio Montaigne descrive senza pregiudizi una comunità brasiliana?",
+     "a": "Dei cannibali",
+     "w": [
+      "Lettere persiane",
+      "Il ramo d’oro",
+      "Supplemento al viaggio di Bougainville"
+     ],
+     "ref": "Lo scritto Dei cannibali (1580) descrive senza pregiudizi una comunità brasiliana."
+    },
+    {
+     "p": "Quali sono le tre tappe dello schema evolutivo di Lewis Morgan?",
+     "a": "Selvaggia, barbarie e civiltà",
+     "w": [
+      "Animismo, politeismo e monoteismo",
+      "Magia, religione e scienza",
+      "Nomadismo, agricoltura e industria"
+     ],
+     "ref": "Morgan traccia uno schema evolutivo diviso in tre tappe: selvaggia, barbarie e civiltà."
+    },
+    {
+     "p": "Secondo James Frazer, qual è l’ultimo stadio dell’evoluzione della conoscenza?",
+     "a": "La scienza",
+     "w": [
+      "La magia",
+      "La religione",
+      "L’animismo"
+     ],
+     "ref": "La scienza rappresenta l’ultimo stadio, in cui l’uomo impara a spiegare e governare la realtà in modo efficace."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Boas, Malinowski e Lévi-Strauss",
+   "items": [
+    {
+     "p": "Che cosa afferma il particolarismo culturale di Franz Boas?",
+     "a": "Ogni cultura è unica e va studiata nel suo contesto specifico",
+     "w": [
+      "Tutte le civiltà seguono le stesse fasi evolutive",
+      "La cultura dipende solo dalla biologia",
+      "Le culture si ordinano dalla più semplice alla più complessa"
+     ],
+     "ref": "Boas rifiuta l’idea di leggi generali evolutive e introduce il particolarismo culturale."
+    },
+    {
+     "p": "Che cosa dimostrò Margaret Mead con le sue ricerche a Samoa?",
+     "a": "Che i comportamenti maschili o femminili non dipendono dalla biologia ma dalle aspettative culturali",
+     "w": [
+      "Che le culture evolvono per fasi universali",
+      "Che la magia precede la religione",
+      "Che ogni società ha le stesse regole di parentela"
+     ],
+     "ref": "I tratti considerati maschili o femminili non dipendono dalla biologia, ma dalle aspettative e dai modelli educativi della società."
+    },
+    {
+     "p": "Quale metodo introdusse Malinowski?",
+     "a": "L’osservazione partecipante",
+     "w": [
+      "L’osservazione a distanza",
+      "Il confronto tra testi letterari",
+      "La classificazione delle religioni"
+     ],
+     "ref": "Malinowski è il padre dell’osservazione partecipante."
+    },
+    {
+     "p": "Dove condusse le sue ricerche sul campo Malinowski?",
+     "a": "Nelle isole Trobriand",
+     "w": [
+      "A Samoa",
+      "In Brasile",
+      "A Tahiti"
+     ],
+     "ref": "Malinowski visse tra le popolazioni delle isole Trobriand."
+    },
+    {
+     "p": "Quale elemento universale segna, per Lévi-Strauss, il passaggio dalla natura alla cultura?",
+     "a": "La proibizione dell’incesto",
+     "w": [
+      "Il Kula",
+      "Il potlatch",
+      "L’osservazione partecipante"
+     ],
+     "ref": "Il passaggio dalla natura alla cultura avviene con la proibizione dell’incesto."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Dal secondo Novecento al nuovo millennio",
+   "items": [
+    {
+     "p": "Come misura lo sviluppo culturale Leslie White?",
+     "a": "In base alla quantità di energia prodotta per individuo e controllata dai sistemi tecnologici",
+     "w": [
+      "In base alla morale della società",
+      "In base al numero di abitanti",
+      "In base alla religione praticata"
+     ],
+     "ref": "White propone di misurare lo sviluppo culturale in base alla quantità di energia prodotta per individuo."
+    },
+    {
+     "p": "Come spiega Marvin Harris i tabù alimentari?",
+     "a": "Come risposte adattative a problemi materiali di sussistenza e di gestione delle risorse",
+     "w": [
+      "Come semplici superstizioni",
+      "Come strutture inconsce universali",
+      "Come testi da interpretare"
+     ],
+     "ref": "I tabù alimentari sono risposte adattative volte a risolvere problemi materiali di sussistenza."
+    },
+    {
+     "p": "Per Clifford Geertz la cultura è…",
+     "a": "un sistema di simboli e di significati da decifrare e interpretare dall’interno",
+     "w": [
+      "un apparato che soddisfa i bisogni biologici",
+      "una legge universale di sviluppo",
+      "un insieme di bisogni geneticamente prestabiliti"
+     ],
+     "ref": "La cultura è vista come un testo scritto, una rete di simboli che l’antropologo deve decifrare dall’interno."
+    },
+    {
+     "p": "Che cosa sono i non luoghi studiati da Marc Augé?",
+     "a": "Spazi della surmodernità privi di identità, di storia e di relazioni, come aeroporti e centri commerciali",
+     "w": [
+      "Luoghi sacri delle società isolate",
+      "Villaggi tradizionali",
+      "Antichi luoghi di scambio cerimoniale"
+     ],
+     "ref": "Non-luoghi: spazi tipici della modernità privi di identità, storia e relazioni."
+    },
+    {
+     "p": "Che cosa analizza l’antropologia postcoloniale?",
+     "a": "L’eredità coloniale e le asimmetrie di potere",
+     "w": [
+      "Il rapporto tra natura e cultura",
+      "Le tappe dell’evoluzione religiosa",
+      "I sistemi di parentela"
+     ],
+     "ref": "L’antropologia postcoloniale analizza il rapporto con i popoli ex colonizzati e le asimmetrie di potere."
+    }
+   ]
+  }
+ },
+ "verifica": {
+  "soglia": 0.8,
+  "items": [
+   {
+    "p": "Chi è l'antropologo francese considerato il principale esponente della \"antropologia della natura\"?",
+    "a": "Philippe Descola",
+    "w": [
+     "Claude Lévi-Strauss",
+     "Bronisław Malinowski",
+     "Edward Tylor"
+    ]
+   },
+   {
+    "p": "Secondo la distinzione dell'antropologia femminista, che cosa si intende per \"genere\"?",
+    "a": "L'insieme dei ruoli, dei comportamenti e delle aspettative sociali attribuiti in base al sesso",
+    "w": [
+     "L'insieme delle caratteristiche biologiche che differenziano maschi e femmine",
+     "La tendenza a giudicare le culture altrui secondo i propri parametri sociali",
+     "La classificazione dei sistemi di parentela nelle società primitive"
+    ]
+   },
+   {
+    "p": "Quale approccio teorico sostiene che nessuna cultura sia intrinsecamente superiore o detenga un valore assoluto rispetto alle altre?",
+    "a": "Il relativismo culturale",
+    "w": [
+     "L'etnocentrismo",
+     "L'evoluzionismo unilineare",
+     "Il materialismo culturale"
+    ]
+   },
+   {
+    "p": "Quale intellettuale europeo del XVI secolo inserì nel saggio \"Dei cannibali\" una riflessione senza pregiudizi sulle usanze dei brasiliani?",
+    "a": "Michel de Montaigne",
+    "w": [
+     "Charles de Montesquieu",
+     "Denis Diderot",
+     "Cristoforo Colombo"
+    ]
+   },
+   {
+    "p": "Che cosa rappresenta il rito del \"kula ring\" studiato da Malinowski nelle isole Trobriand?",
+    "a": "Uno scambio cerimoniale di tipo circolare che attiva relazioni sociali e di reciprocità",
+    "w": [
+     "Una pratica legata esclusivamente alla sussistenza economica e alla pesca",
+     "Un rito di iniziazione religiosa riservato ai soli capi tribù maschili",
+     "Un sistema di regole matrimoniali basato sull'esogamia obbligatoria"
+    ]
+   },
+   {
+    "p": "Nell'opera \"Lettere persiane\" di Montesquieu, quale espediente viene usato per criticare i costumi europei?",
+    "a": "Il racconto del viaggio di due persiani in Europa e la loro presa di coscienza della relatività dei valori",
+    "w": [
+     "La descrizione analitica delle tecniche di coltivazione dell'antico impero persiano",
+     "Il diario di viaggio di un mercante veneziano in visita alla corte dello Scià",
+     "Una raccolta di preghiere orientali tradotte in lingua francese"
+    ]
+   },
+   {
+    "p": "Secondo lo schema evolutivo della storia e della religione di Edward Tylor, qual è considerata la prima forma di spiritualità?",
+    "a": "L'animismo",
+    "w": [
+     "Il politeismo",
+     "Il monoteismo",
+     "Il feticismo"
+    ]
+   },
+   {
+    "p": "Chi è l'antropologo statunitense celebre per aver introdotto il concetto di \"particolarismo culturale\"?",
+    "a": "Franz Boas",
+    "w": [
+     "Lewis Morgan",
+     "James Frazer",
+     "Bronisław Malinowski"
+    ]
+   },
+   {
+    "p": "Nello studio della parentela, che cosa impone la \"regola dell'esogamia\"?",
+    "a": "L'obbligo di scegliere il coniuge al di fuori del proprio gruppo di appartenenza",
+    "w": [
+     "L'obbligo di sposarsi esclusivamente all'interno del proprio villaggio",
+     "La trasmissione del patrimonio familiare solo per via materna",
+     "La proibizione assoluta di contrarre più matrimoni contemporaneamente"
+    ]
+   },
+   {
+    "p": "Quale vuoto critico si è proposta di colmare l'antropologia femminista all'interno della disciplina?",
+    "a": "L'esclusivo orientamento androcentrico della ricerca, che per lungo tempo aveva ignorato i ruoli e i saperi delle donne",
+    "w": [
+     "La mancanza di studi scientifici sulle differenze biologiche e genetiche tra i sessi",
+     "La scarsità di ricerche sul campo nelle grandi metropoli occidentali contemporanee",
+     "L'assenza di modelli matematici per calcolare i tassi di natalità nelle società native"
+    ]
+   }
+  ],
+  "inizio_s": 2099.0
+ }
+}
