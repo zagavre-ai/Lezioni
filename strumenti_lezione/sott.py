@@ -3,7 +3,7 @@ from lez2 import *
 import json
 P=json.load(open(B+'/piano.json'));start={n:t for n,t,d in P['tl']}
 # scene-> nome prof
-COR=[(r'(?i)pro[sz]c?h?[iy]?ans?k[iy]',"Proshansky"),(r'(?i)pro[sz]yansky|prociansky|proszanski',"Proshansky"),(r'(?i)hittl?sson|ettelson|ittelson',"Ittelson"),(r'(?i)edward levin|edward lewin',"Edward Lewin"),(r'(?i)\bgestalt\b',"Gestalt"),(r'(?i)brundland',"Brundtland"),(r'(?i)masul',"Maslow"),(r'(?i)carosello',"Carosello"),(r'(?i)shinriu yoku',"Shinrin-yoku"),(r'(?i)\bhumboldt\b',"Humboldt"),(r'(?i)latouche',"Latouche"),(r'(?i)pacific trash vortex',"Pacific Trash Vortex"),(r'\bRAI\b',"Rai")]
+COR=[(r'The Econugi Rachel Steffen Kaplan','Rachel e Stephen Kaplan'),(r'(?i)pro[sz]c?h?[iy]?ans?k[iy]',"Proshansky"),(r'(?i)pro[sz]yansky|prociansky|proszanski',"Proshansky"),(r'(?i)hittl?sson|ettelson|ittelson',"Ittelson"),(r'(?i)edward levin|edward lewin',"Edward Lewin"),(r'(?i)\bgestalt\b',"Gestalt"),(r'(?i)brundland',"Brundtland"),(r'(?i)masul',"Maslow"),(r'(?i)carosello',"Carosello"),(r'(?i)shinriu yoku',"Shinrin-yoku"),(r'(?i)\bhumboldt\b',"Humboldt"),(r'(?i)latouche',"Latouche"),(r'(?i)pacific trash vortex',"Pacific Trash Vortex"),(r'\bRAI\b',"Rai")]
 FILL={'yeah.','um','u','yeah','card.'}
 def corr(t):
     for a,b in COR:t=re.sub(a,b,t)

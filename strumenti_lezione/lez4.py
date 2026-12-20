@@ -10,12 +10,12 @@ GLOSS=[('Psicologia ambientale','disciplina che studia le relazioni tra le perso
 ('Economia circolare','sistema che riduce gli sprechi reinserendo gli scarti nei cicli produttivi.'),
 ('Le quattro R','riduzione, riutilizzo, riciclo, recupero.')]
 def glossario():
-    fr,d=frasi_tempi('GLOSS');dur=1.0+d+1.3;layers=[];p,_=voce('GLOSS')
-    for pg,(a,b) in enumerate([(0,5),(5,10)]):
+    fr,d=frasi_tempi('GLOSS');dur=1.0+d+0.7;layers=[];p,_=voce('GLOSS')
+    for pg,(a,b) in enumerate([(0,4),(4,7),(7,10)]):
         items=[f'**{t}:** {x}' for t,x in GLOSS[a:b]]
-        base,lits,_=lista('GLOSSARIO','Parole da ricordare'+('' if pg==0 else ' (2)'),items,sz=36,y0=330,gap=18)
+        base,lits,_=lista('GLOSSARIO','Parole da ricordare'+('' if pg==0 else f' ({pg+1})'),items,sz=36,y0=300,gap=14)
         t0=0.2 if pg==0 else 1.0+fr[min(1+a,len(fr)-1)]-0.5
-        t1=(1.0+fr[min(1+b,len(fr)-1)]-0.5) if pg==0 else None
+        t1=(1.0+fr[min(1+b,len(fr)-1)]-0.5) if pg<2 else None
         layers.append(L(save(base,f'gl_b{pg}'),t0,t1,fi=0.5))
         for i,li in enumerate(lits):
             j=min(1+a+i,len(fr)-1);ta=1.0+fr[j];tb=(1.0+fr[j+1]) if j+1<len(fr) else None
@@ -27,7 +27,7 @@ RFI={1:['Humboldt e l’intima connessione tra natura e vita interiore','Gestalt
 3:['Spot americani degli anni Trenta e modello europeo','Carosello: spettacolo e comunicazione commerciale','Persuasione e scelte dei consumatori'],
 4:['Modello classico: sfruttamento delle risorse e rifiuti','Sviluppo sostenibile ed economia circolare','Le quattro R: riduzione, riutilizzo, riciclo, recupero']}
 def ripasso_fin(n):
-    voce_n=f'RF{n}';fr,d=frasi_tempi(voce_n);dur=1.0+d+1.2
+    voce_n=f'RF{n}';fr,d=frasi_tempi(voce_n);dur=1.0+d+0.6
     base,lits,_=lista('RIPASSO FINALE',ARG[n-1],RFI[n],sz=44,y0=360)
     layers=[L(save(base,f'rf{n}_b'),0.2,fi=0.5)];p,_=voce(voce_n)
     for i,li in enumerate(lits):
@@ -37,10 +37,10 @@ def ripasso_fin(n):
     aud=[snd,dict(path=p,t0=1.0,db=gain(p))]
     pref=nome_pref(f'RF{n}');render_scene(pref,dur,bgvideo=BG,layers=layers,audios=aud,dip='0x0B1530');aggiungi(f'RF{n}',pref,dur)
 def verifica():
-    p,_=voce('VERIFICA');d=dur_of(p);dur=4.2+d+1.0
+    p,_=voce('VERIFICA');d=dur_of(p);dur=2.6+d+1.0
     im=blue_head('VERIFICA FINALE','Verifica di sbarramento');dr=ImageDraw.Draw(im)
     dr.text((160,520),'10 domande',font=F('titolo',150),fill=BIANCO);dr.text((160,720),'Per continuare serve almeno l’80% di risposte corrette.',font=F('semi',48),fill=(220,230,250))
-    pref=nome_pref('VER');render_scene(pref,dur,bgvideo=BG,layers=[L(save(im,'ver'),0,fi=0.4)],audios=[dict(path=SUONI+'quiz.wav',t0=0.5,db=-3),dict(path=p,t0=4.2,db=gain(p))],dip='0x0B1530',fin=0.4)
+    pref=nome_pref('VER');render_scene(pref,dur,bgvideo=BG,layers=[L(save(im,'ver'),0,fi=0.4)],audios=[dict(path=SUONI+'quiz.wav',t0=0.5,db=-3),dict(path=p,t0=2.6,db=gain(p))],dip='0x0B1530',fin=0.4)
     aggiungi('VER',pref,dur)
 def sigla_finale():
     pref=nome_pref('SIGFIN');d=da_video(pref,'/home/user/Lezioni/kit/sigle/Sigla_finale_5s_con_avviso_diritti.mp4')
@@ -52,7 +52,7 @@ COMPITI=['Che cos’è la psicologia ambientale, quali sono le sue origini stori
 'Quali sono i limiti ambientali del modello economico classico di consumo e in che modo i concetti di sviluppo sostenibile ed economia circolare (basata sulle quattro “R”) propongono una soluzione alternativa?']
 def compiti():
     im=blue_head('COMPITI');dr=ImageDraw.Draw(im);dr.text((160,420),'Compiti',font=F('titolo',170),fill=BIANCO);dr.rectangle((160,640,420,652),fill=GIALLO)
-    pref=nome_pref('COMPINTRO');render_scene(pref,3.6,bgvideo=BG,layers=[L(save(im,'compintro'),0,fi=0.4)],audios=[dict(path=SUONI+'titolo.wav',t0=0.3,db=-4)],dip='0x0B1530',fin=0.4,fout=0.4);aggiungi('COMPINTRO',pref,3.6)
+    pref=nome_pref('COMPINTRO');render_scene(pref,3.3,bgvideo=BG,layers=[L(save(im,'compintro'),0,fi=0.4)],audios=[dict(path=SUONI+'repaso.wav',t0=0.5,db=-4)],dip='0x0B1530',fin=0.4,fout=0.4);aggiungi('COMPINTRO',pref,3.3)
     fr,d=frasi_tempi('COMPITI');p,_=voce('COMPITI');dur=1.0+d+1.5;layers=[]
     for pg,(a,b) in enumerate([(0,2),(2,4)]):
         items=[f'**Compito {a+i+1}.** {COMPITI[a+i]}' for i in range(b-a)]

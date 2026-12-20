@@ -58,7 +58,7 @@ def titolo_scena(n):
     aggiungi(f'T{n}',pref,3.4)
 # ---- approfondimento (fondo bianco, righe che entrano con la voce) ----
 def approf(n,titolo,rows):
-    nome=f'A{n}_APPROF';fr,d=frasi_tempi(nome);dur=1.0+d+1.2
+    nome=f'A{n}_APPROF';fr,d=frasi_tempi(nome);dur=1.0+d+0.7
     base=Image.new('RGBA',(W,H),(255,255,255,255));bd=ImageDraw.Draw(base);logo(base,64,36,210)
     bd.text((CX,138),'APPROFONDIMENTO',font=F('xbold',28),fill=BLU)
     ty=178

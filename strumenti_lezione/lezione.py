@@ -92,11 +92,12 @@ def lista(label,sub,items,sz=40,y0=330,lh=None,w=1560,gap=26):
         dl.rounded_rectangle((160,y,160+w,y+h),22,fill=(255,255,255,235),outline=GIALLO,width=6)
         dl.ellipse((160+18,y+h//2-11,160+40,y+h//2+11),fill=GIALLO,outline=NOTTE,width=2)
         draw_rich(dl,160+60,y+22,lines,int(sz*1.4),NOTTE);lits.append(im)
-    return base,lits,y
+    return base,lits,boxes[-1][0]+boxes[-1][1]
 BG=B+'/bg_blu.mp4'
 TL=[];T=[0.0]  # timeline
 SCENE=[]       # (prefisso, durata)
 def aggiungi(nome,pref,dur,voce_non_reale=False):
     import scene as _s
+    dur=round(dur_of(pref+'.wav')*30)/30
     SCENE.append((nome,pref,dur,[a for a in _s.LAST.get('aud',[]) if a[0] in TESTI]));TL.append([nome,round(T[0],3),round(dur,3)]);T[0]+=dur
 def nome_pref(n):return f'{SC}/{n}'

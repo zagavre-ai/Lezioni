@@ -1,0 +1,255 @@
+{
+ "materia": "Psicologia",
+ "titolo": "Psicologia ambientale e società dei consumi · Parte 1",
+ "durata_s": 1873.1,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Introduzione alla psicologia ambientale",
+   "inizio_s": 210.567,
+   "quiz_s": 764.433
+  },
+  {
+   "n": 2,
+   "titolo": "La nascita della società dei consumi",
+   "inizio_s": 767.333,
+   "quiz_s": 944.733
+  },
+  {
+   "n": 3,
+   "titolo": "Il ruolo persuasivo della pubblicità",
+   "inizio_s": 947.633,
+   "quiz_s": 1244.5
+  },
+  {
+   "n": 4,
+   "titolo": "Consumismo, sostenibilità ed economia circolare",
+   "inizio_s": 1247.4,
+   "quiz_s": 1624.3
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Introduzione alla psicologia ambientale",
+   "items": [
+    {
+     "p": "Chi, già nel 1808, parlava di un’intima connessione tra la natura e la vita interiore dell’uomo?",
+     "a": "Il naturalista Humboldt",
+     "w": [
+      "Lo psicologo Proshansky",
+      "Lo psicologo Ittelson",
+      "L’architetto Renzo Piano"
+     ],
+     "ref": "Le radici storiche: il naturalista Humboldt già nel 1808."
+    },
+    {
+     "p": "In quali ambiti teorici affonda le radici la psicologia ambientale?",
+     "a": "Nella Gestalt e nel cognitivismo",
+     "w": [
+      "Nel comportamentismo e nella psicoanalisi",
+      "Nell’urbanistica e nell’architettura",
+      "Nella geografia e nella statistica"
+     ],
+     "ref": "Origini teoriche: la Gestalt e il cognitivismo."
+    },
+    {
+     "p": "Che cosa analizzarono per la prima volta, nel 1958, Proshansky e Ittelson?",
+     "a": "Gli effetti degli spazi ospedalieri sui pazienti",
+     "w": [
+      "Gli effetti del rumore negli uffici",
+      "L’organizzazione delle periferie urbane",
+      "Le preferenze per i paesaggi naturali"
+     ],
+     "ref": "Primi studi (1958): gli effetti degli spazi ospedalieri sui pazienti."
+    },
+    {
+     "p": "Che cosa sono le mappe cognitive, teorizzate da Edward Tolman?",
+     "a": "Modelli mentali che permettono di orientarsi e muoversi nello spazio quotidiano",
+     "w": [
+      "Carte geografiche delle città",
+      "Schemi per organizzare le aule",
+      "Elenchi delle distanze tra le persone"
+     ],
+     "ref": "Le mappe cognitive sono modelli mentali per orientarsi nello spazio quotidiano."
+    },
+    {
+     "p": "Quali tonalità suggerisce la cromoterapia per le aule scolastiche?",
+     "a": "Il blu e il verde",
+     "w": [
+      "Il rosso e l’arancione",
+      "Il giallo e il bianco",
+      "Il nero e il grigio"
+     ],
+     "ref": "Cromoterapia con tonalità naturali come il blu e il verde per rilassare."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · La nascita della società dei consumi",
+   "items": [
+    {
+     "p": "Quando si afferma la società dei consumi?",
+     "a": "Nella seconda metà del Novecento, nei paesi occidentali",
+     "w": [
+      "Nell’Ottocento, in Asia",
+      "Nel Medioevo, in Europa",
+      "All’inizio del Duemila, in Africa"
+     ],
+     "ref": "Il contesto storico: seconda metà del Novecento, paesi occidentali."
+    },
+    {
+     "p": "Da che cosa è caratterizzata la società dei consumi?",
+     "a": "Dall’acquisto generalizzato di beni in realtà superflui",
+     "w": [
+      "Dalla rinuncia a ogni acquisto",
+      "Dalla sola produzione artigianale",
+      "Dallo scambio di beni senza denaro"
+     ],
+     "ref": "Modello caratterizzato dall’acquisto generalizzato di beni superflui."
+    },
+    {
+     "p": "Quale tra questi è un fattore del boom?",
+     "a": "L’aumento della produttività industriale",
+     "w": [
+      "La chiusura delle fabbriche",
+      "La diminuzione dei redditi",
+      "Il ritorno all’economia agricola"
+     ],
+     "ref": "I fattori del boom: crescita economica, urbanizzazione, produttività industriale."
+    },
+    {
+     "p": "In quali decenni si registra il boom economico che fa crescere i redditi?",
+     "a": "Negli anni Cinquanta e Sessanta",
+     "w": [
+      "Negli anni Venti e Trenta",
+      "Negli anni Novanta",
+      "Negli anni Duemila"
+     ],
+     "ref": "Aumento dei redditi durante il boom economico degli anni Cinquanta e Sessanta."
+    },
+    {
+     "p": "Che cosa spingono a fare le campagne pubblicitarie mirate?",
+     "a": "Ad acquistare beni non strettamente necessari",
+     "w": [
+      "A risparmiare su ogni spesa",
+      "A riparare i beni usati",
+      "A produrre da soli ciò che serve"
+     ],
+     "ref": "Dalle necessità al superfluo."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Il ruolo persuasivo della pubblicità",
+   "items": [
+    {
+     "p": "Dove e quando decolla la pubblicità come risposta alla crisi del 1929?",
+     "a": "Negli Stati Uniti, negli anni Trenta",
+     "w": [
+      "In Italia, negli anni Cinquanta",
+      "In Francia, nell’Ottocento",
+      "In Giappone, negli anni Ottanta"
+     ],
+     "ref": "Le origini (anni Trenta): Stati Uniti, risposta alla crisi del 1929."
+    },
+    {
+     "p": "Che cos’è lo spot?",
+     "a": "Un breve messaggio di pochi secondi che interrompe i programmi",
+     "w": [
+      "Un lungo film pubblicitario",
+      "Un giornale di annunci",
+      "Un cartellone stradale"
+     ],
+     "ref": "La tecnica dello spot: brevi messaggi di pochi secondi."
+    },
+    {
+     "p": "Com’è il modello europeo di televisione?",
+     "a": "Pubblico, gestito dallo Stato senza interferenze private",
+     "w": [
+      "Solo commerciale e privato",
+      "Gestito dalle aziende pubblicitarie",
+      "Senza alcun controllo"
+     ],
+     "ref": "Il modello europeo: televisione pubblica gestita dallo Stato."
+    },
+    {
+     "p": "Che cos’è Carosello?",
+     "a": "Uno spazio della televisione italiana che univa spettacolo e informazione commerciale",
+     "w": [
+      "Un quotidiano di annunci",
+      "Un canale televisivo americano",
+      "Un programma di notizie"
+     ],
+     "ref": "Il fenomeno Carosello: spettacolo e informazione commerciale."
+    },
+    {
+     "p": "Come agisce la pubblicità secondo i meccanismi di persuasione?",
+     "a": "Crea falsi bisogni associando il prodotto a valori come il successo o la bellezza",
+     "w": [
+      "Elenca solo le caratteristiche tecniche",
+      "Vieta l’acquisto del superfluo",
+      "Riduce i prezzi di tutti i prodotti"
+     ],
+     "ref": "Meccanismi di persuasione: falsi bisogni e valori sociali."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Consumismo, sostenibilità ed economia circolare",
+   "items": [
+    {
+     "p": "Su che cosa si basa il modello economico classico?",
+     "a": "Sullo sfruttamento indiscriminato delle risorse e sulla produzione di rifiuti tossici",
+     "w": [
+      "Sul riuso di ogni scarto",
+      "Sul consumo di sole risorse rinnovabili",
+      "Sulla riduzione dei consumi"
+     ],
+     "ref": "Il problema del modello classico."
+    },
+    {
+     "p": "Che cos’è lo sviluppo sostenibile?",
+     "a": "Un modello che soddisfa i bisogni attuali senza compromettere le generazioni future",
+     "w": [
+      "Un modello che massimizza i profitti",
+      "Un modello che blocca ogni produzione",
+      "Un modello basato sull’uso illimitato delle risorse"
+     ],
+     "ref": "Sviluppo sostenibile."
+    },
+    {
+     "p": "Che cos’è l’economia circolare?",
+     "a": "Un sistema progettato per ridurre gli sprechi reinserendo gli scarti nei cicli produttivi",
+     "w": [
+      "Un sistema che incentiva gli acquisti superflui",
+      "Un sistema che elimina il commercio",
+      "Un sistema basato sul solo smaltimento"
+     ],
+     "ref": "L’economia circolare."
+    },
+    {
+     "p": "Quali sono le quattro R?",
+     "a": "Riduzione, riutilizzo, riciclo, recupero",
+     "w": [
+      "Ricerca, riqualificazione, risparmio, rispetto",
+      "Rammendo, relazione, ricircolo, responsabilità",
+      "Rigenerazione, restauro, riduzione, rifiuto"
+     ],
+     "ref": "Le quattro R."
+    },
+    {
+     "p": "Quale economista ha proposto la teoria della decrescita serena?",
+     "a": "Serge Latouche",
+     "w": [
+      "Edward Tolman",
+      "Edward Wilson",
+      "Edward T. Hall"
+     ],
+     "ref": "Serge Latouche e la decrescita serena."
+    }
+   ]
+  }
+ },
+ "verifica_s": 1781.567,
+ "compiti_s": 1797.467
+}

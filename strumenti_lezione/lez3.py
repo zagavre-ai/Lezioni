@@ -48,7 +48,7 @@ PILL={1:["La psicologia ambientale studia le relazioni tra le persone e i contes
 2:["La società dei consumi si afferma nella seconda metà del Novecento, nei paesi occidentali.","Ogni individuo acquista beni e servizi per soddisfare i propri bisogni.","**I fattori del boom:** crescita economica, urbanizzazione e aumento della produttività industriale.","**Dalle necessità al superfluo:** le campagne pubblicitarie mirate spingono verso l’acquisto di beni non strettamente necessari."],
 3:["**Le origini:** negli anni Trenta, negli Stati Uniti, la pubblicità decolla come risposta alla crisi del 1929.","**La tecnica dello spot:** brevi messaggi di pochi secondi.","**Il modello europeo:** televisione pubblica gestita dallo Stato.","**Carosello:** lo spazio della televisione italiana che univa lo spettacolo alla comunicazione commerciale.","I meccanismi di persuasione creano falsi bisogni; le scelte dei consumatori possono essere passive oppure attive e responsabili."],
 4:["Il modello classico si basa sullo sfruttamento indiscriminato delle risorse e sulla produzione di rifiuti.","**Sviluppo sostenibile:** soddisfa i bisogni attuali senza compromettere le generazioni future.","**Economia circolare:** riduce gli sprechi reinserendo gli scarti nei cicli produttivi.","**Le quattro R:** riduzione, riutilizzo, riciclo, recupero."]}
-def lista_scena(nome_s,voce_n,label,sub,items,jingle,sentence_offset=1,sz=42,y0=330,tail=1.3):
+def lista_scena(nome_s,voce_n,label,sub,items,jingle,sentence_offset=1,sz=42,y0=330,tail=0.6):
     fr,d=frasi_tempi(voce_n);dur=1.0+d+tail
     for sz in (sz,40,38,36,34):
         base,lits,yend=lista(label,sub,items,sz=sz,y0=y0)
@@ -61,11 +61,11 @@ def lista_scena(nome_s,voce_n,label,sub,items,jingle,sentence_offset=1,sz=42,y0=
     pref=nome_pref(nome_s);render_scene(pref,dur,bgvideo=BG,layers=layers,audios=aud,dip='0x0B1530')
     return pref,dur
 def pillola(n):
-    pref,dur=lista_scena(f'P{n}',f'P{n}','RIPASSO',ARG[n-1],PILL[n],'repaso.wav');aggiungi(f'P{n}',pref,dur)
+    pref,dur=lista_scena(f'P{n}',f'P{n}','RIPASSO',ARG[n-1],PILL[n],'repaso.wav',y0=(285 if n==3 else 330));aggiungi(f'P{n}',pref,dur)
 def quiz(n):
     im=blue_head('QUIZ',ARG[n-1]);d=ImageDraw.Draw(im)
     d.text((160,520),'5 domande',font=F('titolo',150),fill=BIANCO);d.text((160,720),'Per continuare serve almeno l’80% di risposte corrette.',font=F('semi',48),fill=(220,230,250))
-    pref=nome_pref(f'Q{n}');dur=4.6
+    pref=nome_pref(f'Q{n}');dur=2.9
     render_scene(pref,dur,bgvideo=BG,layers=[L(save(im,f'quiz{n}'),0.0,fi=0.4)],audios=[dict(path=SUONI+'quiz.wav',t0=0.5,db=-3)],dip='0x0B1530',fin=0.4,fout=0.3)
     aggiungi(f'Q{n}',pref,dur)
 # ---- mappa ----
@@ -114,6 +114,6 @@ def mappa(nome_s,finale=False):
         if arr:layers.append(L(save(mappa_png(arrow=arr),f'm_{arr}'),t0-0.5,fi=0.4))
         layers.append(L(save(mappa_png(box=k),f'm_{k}'),t0-0.1,fi=0.4))
         layers.append(L(save(mappa_png(box=k,lit=True),f'm_{k}_lit'),t0-0.05,t0+dv+0.15,fi=0.15,fo=0.25))
-    aud=[dict(path=SUONI+'trans.wav',t0=0,db=-9,af=',afade=t=out:st=0.25:d=0.6')]+[vaud(v,t0) for k,arr,t0,dv,v in steps]
+    aud=[dict(path=SUONI+'trans.wav',t0=0,db=-9,af=',afade=t=out:st=0.25:d=0.6'),dict(path=SUONI+'repaso.wav',t0=steps[-1][2]+steps[-1][3]+0.6+0.8,db=-8)]+[vaud(v,t0) for k,arr,t0,dv,v in steps]
     pref=nome_pref(nome_s);render_scene(pref,dur,base=save(mappa_png(base=True),'m_base'),layers=layers,audios=aud,dip='white')
     aggiungi(nome_s,pref,dur)

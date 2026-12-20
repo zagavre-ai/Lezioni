@@ -1,5 +1,5 @@
 import sys;sys.path.insert(0,'/tmp/claude-0/w/build')
-from lez3 import *
+from lez4 import *
 from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import A4,landscape
 from reportlab.lib.utils import ImageReader
@@ -25,12 +25,11 @@ def testo_di(items):return items
 pages=[]  # (PIL image, [righe di testo invisibile])
 def add(im,txts):pages.append((im,txts))
 # copertina
-cov=blue([IMG+'/cop_a.png']+[IMG+f'/cop_i{i}.png' for i in range(4)])
-add(cov,[TITOLO]+ARG)
-for n in range(1,5):
-    add(blue([IMG+f'/tit{n}.png']),[f'Argomento {n}',ARG[n-1]])
+cov=blue([IMG+'/cop_a.png'])
+add(cov,['PSICOLOGIA',TITOLO])
 keys={1:[('S2a','T1a',20),('S2b','T1a',150),('S3a','T1a',230),('S3b','T1a',262)],2:[('S4a','T2b',10),('S4b','T2b',30)],3:[('S5a','T3a',20),('S5b','T3a',60),('S6a','T3b',60),('S6b','T3b',90)],4:[('S7a','T4a',20),('S7b','T4a',100)]}
 for n in range(1,5):
+    add(blue([IMG+f'/tit{n}.png']),[f'Argomento {n}',ARG[n-1]])
     for k,nome,t in keys[n]:
         add(pagina_slide(k,nome,t),[S[k]['t']]+[re.sub(r'\*\*','',c['t']) for c in S[k]['cards']])
     ap=Image.open(IMG+f'/apbase{n}.png').convert('RGBA')
@@ -39,8 +38,8 @@ for n in range(1,5):
     add(ap.convert('RGB'),['Approfondimento'])
     base=IMG+f'/P{n}_b.png';lits=[IMG+f'/P{n}_l{i}.png' for i in range(len(PILL[n]))]
     add(blue([base]+lits),['Ripasso',ARG[n-1]]+[re.sub(r'\*\*','',x) for x in PILL[n]])
-for pg in (0,1):
-    add(blue([IMG+f'/gl_b{pg}.png']+[IMG+f'/gl_{pg}_{i}.png' for i in range(5)]),['Glossario']+[f'{t}: {x}' for t,x in GLOSS[pg*5:pg*5+5]])
+for pg,(a,b) in enumerate([(0,4),(4,7),(7,10)]):
+    add(blue([IMG+f'/gl_b{pg}.png']+[IMG+f'/gl_{pg}_{i}.png' for i in range(b-a)]),['Glossario']+[f'{t}: {x}' for t,x in GLOSS[a:b]])
 for n in range(1,5):
     add(blue([IMG+f'/rf{n}_b.png']+[IMG+f'/rf{n}_{i}.png' for i in range(3)]),['Ripasso finale',ARG[n-1]]+RFI[n])
 add(Image.open(IMG+'/m_base.png').convert('RGBA').convert('RGB'),[MAPTITLE])
@@ -55,3 +54,10 @@ def pdf(path,pgs,footer=True):
     c.save()
 pdf('/tmp/claude-0/w/cons/Psicologia_Lez18_dispensa.pdf',pages)
 print(len(pages),'pagine')
+
+# PDF mappe
+mc=cov.convert('RGBA');dm=ImageDraw.Draw(mc);dm.text((160,170),'MAPPE',font=F('titolo',96),fill=GIALLO)
+mp=Image.open(IMG+'/m_base.png').convert('RGBA')
+for b in BOX:mp.alpha_composite(mappa_png(box=b[0]))
+for a in ('A1','A2'):mp.alpha_composite(mappa_png(arrow=a))
+pdf('/tmp/claude-0/w/cons/Psicologia_Lez18_mappe.pdf',[(mc.convert('RGB'),['MAPPE','Psicologia',TITOLO]),(mp.convert('RGB'),[MAPTITLE,'Psicologia ambientale','Nata già nell’800. Intima connessione tra uomo e natura','Può essere applicata a diversi ambiti:','Promozione della salute','Organizzazione urbanistica','Spazi di lavoro/scolastici'])])
