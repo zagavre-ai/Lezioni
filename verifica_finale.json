@@ -1,0 +1,96 @@
+{
+ "titolo": "Verifica finale · La statistica: «misurare» i fenomeni",
+ "soglia": 0.8,
+ "items": [
+  {
+   "p": "Che cos'è un \"carattere\" in statistica?",
+   "a": "Una proprietà di un evento suscettibile di rilevazione e capace di assumere diverse modalità",
+   "w": [
+    "Il numero totale di persone che partecipano a un'indagine statistica",
+    "Il grafico utilizzato per rappresentare i dati raccolti",
+    "La frequenza con cui un fenomeno si ripete nel tempo"
+   ]
+  },
+  {
+   "p": "Quale tra i seguenti è un esempio di carattere qualitativo?",
+   "a": "Il colore di un pallone",
+   "w": [
+    "Il peso di un oggetto in grammi",
+    "Il prezzo di un articolo in euro",
+    "Il numero di componenti di una famiglia"
+   ]
+  },
+  {
+   "p": "Come si dividono i caratteri quantitativi?",
+   "a": "In discreti e continui",
+   "w": [
+    "In nominali e ordinali",
+    "In assoluti e relativi",
+    "In semplici e complessi"
+   ]
+  },
+  {
+   "p": "Che cos'è la \"frequenza assoluta\"?",
+   "a": "Il numero di volte in cui si ripete la modalità a cui ci si riferisce",
+   "w": [
+    "Il rapporto tra il numero di volte in cui una modalità si presenta e il numero totale di rilevazioni",
+    "Il valore medio calcolato su tutta la popolazione indagata",
+    "La differenza tra il valore massimo e il valore minimo rilevati"
+   ]
+  },
+  {
+   "p": "In quale tipo di grafico le frequenze sono rappresentate da settori circolari con aree proporzionali alle frequenze stesse?",
+   "a": "L'aerogramma o diagramma a torta",
+   "w": [
+    "L'istogramma",
+    "Il cartogramma",
+    "L'ideogramma"
+   ]
+  },
+  {
+   "p": "Quale forma assume il grafico quando la maggior parte delle frequenze si concentra in corrispondenza dei valori centrali della distribuzione?",
+   "a": "La curva di Gauss o a campana",
+   "w": [
+    "Una retta perfettamente lineare",
+    "Una spezzata asimmetrica a due picchi",
+    "Una serie di barre separate e isolate"
+   ]
+  },
+  {
+   "p": "Quali sono i tre principali indici di tendenza centrale menzionati nel testo?",
+   "a": "La moda, la media aritmetica e la mediana",
+   "w": [
+    "La media, la deviazione standard e il range",
+    "La frequenza assoluta, la frequenza relativa e la percentuale",
+    "Il carattere quantitativo, il carattere qualitativo e la modalità"
+   ]
+  },
+  {
+   "p": "Che cos'è la \"moda\" in una distribuzione statistica?",
+   "a": "La modalità del carattere che compare con la frequenza maggiore",
+   "w": [
+    "Il valore centrale ottenuto ordinando i dati in modo crescente",
+    "La somma di tutti i valori divisi per il numero totale dei casi",
+    "La differenza tra il valore più grande e quello più piccolo"
+   ]
+  },
+  {
+   "p": "Come viene definito il \"range\" o campo di variazione tra gli indici di dispersione?",
+   "a": "La distanza tra il valore più alto e quello più basso della distribuzione",
+   "w": [
+    "La radice quadrata della media dei quadrati degli scarti",
+    "Il valore che divide esattamente a metà la popolazione indagata",
+    "Il rapporto tra la frequenza assoluta e il numero totale di soggetti"
+   ]
+  },
+  {
+   "p": "Qual è l'ultimo passaggio matematico per calcolare la deviazione standard dopo aver sommato i quadrati degli scarti e aver diviso per il numero dei valori?",
+   "a": "Estrarre la radice quadrata del risultato ottenuto",
+   "w": [
+    "Moltiplicare il valore ottenuto per cento",
+    "Sottrarre il valore della media aritmetica",
+    "Dividere il risultato per due"
+   ]
+  }
+ ]
+}

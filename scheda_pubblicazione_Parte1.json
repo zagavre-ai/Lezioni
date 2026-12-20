@@ -1,0 +1,255 @@
+{
+ "materia": "Psicologia",
+ "titolo": "La statistica: «misurare» i fenomeni · Parte 1",
+ "durata_s": 2592.5,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Il carattere e le modalità",
+   "inizio_s": 218.633,
+   "quiz_s": 692.867
+  },
+  {
+   "n": 2,
+   "titolo": "La frequenza e la rappresentazione dei dati",
+   "inizio_s": 697.067,
+   "quiz_s": 1267.033
+  },
+  {
+   "n": 3,
+   "titolo": "Gli indici di tendenza centrale e di dispersione",
+   "inizio_s": 1271.233,
+   "quiz_s": 2027.2
+  },
+  {
+   "n": 4,
+   "titolo": "L'interpretazione critica dei dati",
+   "inizio_s": 2031.4,
+   "quiz_s": 2306.267
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Il carattere e le modalità",
+   "items": [
+    {
+     "p": "Che cos'è un «carattere» in statistica?",
+     "a": "La proprietà di un evento che si vuole rilevare",
+     "w": [
+      "Il numero totale delle persone intervistate",
+      "Il grafico che rappresenta i dati",
+      "Il valore centrale dei dati"
+     ],
+     "ref": "Il carattere rappresenta la proprietà di un evento che si vuole rilevare."
+    },
+    {
+     "p": "Come si chiamano i diversi modi in cui un carattere si presenta?",
+     "a": "Modalità",
+     "w": [
+      "Popolazioni",
+      "Frequenze",
+      "Indici"
+     ],
+     "ref": "Le modalità costituiscono i diversi modi, stati o valori numerici in cui un carattere si presenta."
+    },
+    {
+     "p": "Quale tra questi è un carattere qualitativo?",
+     "a": "Il colore degli occhi",
+     "w": [
+      "Il peso",
+      "L'altezza",
+      "La temperatura"
+     ],
+     "ref": "I caratteri qualitativi esprimono una qualità non numerica: ad esempio il colore degli occhi o il tipo di sport."
+    },
+    {
+     "p": "Come si dividono i caratteri quantitativi?",
+     "a": "In discreti e continui",
+     "w": [
+      "In sconnessi e ordinabili",
+      "In assoluti e relativi",
+      "In mutabili e variabili"
+     ],
+     "ref": "I caratteri quantitativi si dividono in discreti e continui."
+    },
+    {
+     "p": "Il numero dei componenti di una famiglia è un carattere...",
+     "a": "Quantitativo discreto",
+     "w": [
+      "Quantitativo continuo",
+      "Qualitativo sconnesso",
+      "Qualitativo ordinabile"
+     ],
+     "ref": "I caratteri discreti hanno modalità espresse da numeri interi: ad esempio il numero dei componenti di una famiglia."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · La frequenza e la rappresentazione dei dati",
+   "items": [
+    {
+     "p": "Che cosa indica la frequenza?",
+     "a": "Quante volte una modalità si ripete nella popolazione",
+     "w": [
+      "Il valore centrale dei dati",
+      "La differenza tra massimo e minimo",
+      "Il numero di caratteri studiati"
+     ],
+     "ref": "La frequenza indica il numero di volte in cui una specifica modalità di un carattere si ripete all'interno della popolazione esaminata."
+    },
+    {
+     "p": "La frequenza relativa è il rapporto tra...",
+     "a": "La frequenza assoluta e il numero totale dei casi",
+     "w": [
+      "Il valore massimo e il valore minimo",
+      "La somma dei valori e la mediana",
+      "Due caratteri diversi"
+     ],
+     "ref": "La frequenza relativa consiste nel rapporto tra la frequenza assoluta e il numero totale dei casi analizzati."
+    },
+    {
+     "p": "Come si ottiene la frequenza percentuale?",
+     "a": "Moltiplicando la frequenza relativa per cento",
+     "w": [
+      "Dividendo la frequenza assoluta per due",
+      "Sommando tutte le modalità",
+      "Estraendo la radice quadrata"
+     ],
+     "ref": "La frequenza percentuale si ottiene moltiplicando la frequenza relativa per 100."
+    },
+    {
+     "p": "Quale grafico mostra la ripartizione in percentuali?",
+     "a": "L'aerogramma, o grafico a torta",
+     "w": [
+      "Il cartogramma",
+      "L'ideogramma",
+      "La curva di Gauss"
+     ],
+     "ref": "Gli aerogrammi (o grafici a torta) mostrano la ripartizione in percentuali."
+    },
+    {
+     "p": "A che cosa serve la frequenza percentuale?",
+     "a": "A confrontare campioni di dimensioni diverse",
+     "w": [
+      "A calcolare la mediana",
+      "A trovare la moda",
+      "A misurare la deviazione standard"
+     ],
+     "ref": "La frequenza percentuale è fondamentale per confrontare campioni di dimensioni diverse."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Gli indici di tendenza centrale e di dispersione",
+   "items": [
+    {
+     "p": "Che cos'è la moda?",
+     "a": "La modalità che si presenta con la massima frequenza",
+     "w": [
+      "Il valore centrale dei dati ordinati",
+      "La somma dei valori divisa per i casi",
+      "La differenza tra massimo e minimo"
+     ],
+     "ref": "La moda rappresenta la modalità del carattere che si presenta con la massima frequenza."
+    },
+    {
+     "p": "La media aritmetica si calcola...",
+     "a": "Solo per i caratteri quantitativi",
+     "w": [
+      "Solo per i caratteri qualitativi",
+      "Per tutti i caratteri",
+      "Solo per le modalità sconnesse"
+     ],
+     "ref": "La media aritmetica si calcola soltanto per i caratteri quantitativi."
+    },
+    {
+     "p": "Che cos'è la mediana?",
+     "a": "Il valore centrale di una serie di dati ordinati in modo crescente",
+     "w": [
+      "La modalità più frequente",
+      "La somma di tutti i valori",
+      "Il valore massimo"
+     ],
+     "ref": "La mediana costituisce il valore centrale di una serie di dati ordinati in modo crescente."
+    },
+    {
+     "p": "Che cos'è il range?",
+     "a": "La differenza tra il valore massimo e il valore minimo",
+     "w": [
+      "La media dei quadrati degli scarti",
+      "Il valore centrale",
+      "La modalità più frequente"
+     ],
+     "ref": "Il range è la differenza grezza tra il valore massimo e il valore minimo registrati nella distribuzione."
+    },
+    {
+     "p": "Qual è l'ultimo passaggio per calcolare la deviazione standard?",
+     "a": "Estrarre la radice quadrata",
+     "w": [
+      "Elevare al quadrato gli scarti",
+      "Calcolare gli scarti dalla media",
+      "Sommare i valori"
+     ],
+     "ref": "La deviazione standard si calcola con quattro passaggi: gli scarti dalla media, il quadrato di ogni scarto, la media dei quadrati e, infine, la radice quadrata."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · L'interpretazione critica dei dati",
+   "items": [
+    {
+     "p": "Perché la media aritmetica è un «valore virtuale»?",
+     "a": "Perché è un puro calcolo matematico e non rappresenta necessariamente una situazione reale",
+     "w": [
+      "Perché si calcola solo con i computer",
+      "Perché è sempre uguale alla moda",
+      "Perché non si può mai calcolare"
+     ],
+     "ref": "La media è un puro calcolo matematico e non rappresenta necessariamente una situazione reale o comune."
+    },
+    {
+     "p": "Se l'età media al primo figlio è trent'anni, che cosa significa?",
+     "a": "Non che la maggior parte delle donne diventi madre esattamente a quell'età",
+     "w": [
+      "Che tutte le donne diventano madri a trent'anni",
+      "Che nessuna donna diventa madre prima",
+      "Che la moda è trent'anni"
+     ],
+     "ref": "Se l'età media al primo figlio è 30 anni, non significa che la maggior parte delle donne diventi madre esattamente a quell'età."
+    },
+    {
+     "p": "Qual è lo scopo autentico della statistica?",
+     "a": "Fornire un quadro ragionato dei fenomeni per riflettere criticamente",
+     "w": [
+      "Raccogliere numeri in modo frettoloso",
+      "Evitare ogni calcolo",
+      "Sostituire la ricerca scientifica"
+     ],
+     "ref": "La statistica serve a fornire un quadro ragionato dei fenomeni sociali e scientifici per riflettere criticamente sulla realtà."
+    },
+    {
+     "p": "Quale esempio mostra che la media è un «valore virtuale»?",
+     "a": "L'età media al primo figlio di 30 anni",
+     "w": [
+      "Il colore degli occhi di una classe",
+      "Il titolo di studio più frequente",
+      "Il valore centrale di una serie ordinata"
+     ],
+     "ref": "Se l'età media al primo figlio è 30 anni, non significa che la maggior parte delle donne diventi madre esattamente a quell'età."
+    },
+    {
+     "p": "Che cosa serve per leggere bene un dato statistico?",
+     "a": "Interpretarlo criticamente",
+     "w": [
+      "Fidarsi della sola media",
+      "Ignorare la popolazione",
+      "Contare solo i valori più alti"
+     ],
+     "ref": "I dati vanno interpretati criticamente: la media è un valore virtuale."
+    }
+   ]
+  }
+ },
+ "t_verifica": 2480.5,
+ "t_compiti": 2498.367
+}
