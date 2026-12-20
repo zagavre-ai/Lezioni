@@ -1,0 +1,223 @@
+{
+ "clip": [
+  {
+   "nome": "Sigla",
+   "tipo": "n",
+   "t0": 0.0,
+   "t1": 15.018
+  },
+  {
+   "nome": "Copertina",
+   "tipo": "n",
+   "t0": 15.818,
+   "t1": 24.389
+  },
+  {
+   "nome": "Introduzione del docente",
+   "tipo": "prof",
+   "t0": 25.889,
+   "t1": 87.855
+  },
+  {
+   "nome": "Di cosa parliamo",
+   "tipo": "n",
+   "t0": 87.855,
+   "t1": 114.555
+  },
+  {
+   "nome": "Argomento 1 · titolo",
+   "tipo": "titolo",
+   "t0": 116.055,
+   "t1": 119.788
+  },
+  {
+   "nome": "Argomento 1 · docente",
+   "tipo": "prof",
+   "t0": 121.288,
+   "t1": 555.354
+  },
+  {
+   "nome": "Argomento 1 · approfondimento",
+   "tipo": "approf",
+   "t0": 556.154,
+   "t1": 604.864
+  },
+  {
+   "nome": "Argomento 1 · mappa",
+   "tipo": "mappa",
+   "t0": 605.664,
+   "t1": 624.88
+  },
+  {
+   "nome": "Argomento 1 · ripasso",
+   "tipo": "pillola",
+   "t0": 626.38,
+   "t1": 657.98
+  },
+  {
+   "nome": "Argomento 1 · quiz",
+   "tipo": "quiz",
+   "t0": 659.48,
+   "t1": 663.913
+  },
+  {
+   "nome": "Argomento 2 · titolo",
+   "tipo": "titolo",
+   "t0": 665.413,
+   "t1": 669.146
+  },
+  {
+   "nome": "Argomento 2 · docente",
+   "tipo": "prof",
+   "t0": 670.646,
+   "t1": 857.012
+  },
+  {
+   "nome": "Argomento 2 · approfondimento",
+   "tipo": "approf",
+   "t0": 857.812,
+   "t1": 913.645
+  },
+  {
+   "nome": "Argomento 2 · mappa",
+   "tipo": "mappa",
+   "t0": 914.445,
+   "t1": 942.678
+  },
+  {
+   "nome": "Argomento 2 · ripasso",
+   "tipo": "pillola",
+   "t0": 944.178,
+   "t1": 970.153
+  },
+  {
+   "nome": "Argomento 2 · quiz",
+   "tipo": "quiz",
+   "t0": 971.653,
+   "t1": 976.086
+  },
+  {
+   "nome": "Argomento 3 · titolo",
+   "tipo": "titolo",
+   "t0": 977.586,
+   "t1": 981.319
+  },
+  {
+   "nome": "Argomento 3 · docente",
+   "tipo": "prof",
+   "t0": 982.819,
+   "t1": 1352.585
+  },
+  {
+   "nome": "Argomento 3 · approfondimento",
+   "tipo": "approf",
+   "t0": 1353.385,
+   "t1": 1410.965
+  },
+  {
+   "nome": "Argomento 3 · mappa",
+   "tipo": "mappa",
+   "t0": 1411.765,
+   "t1": 1438.765
+  },
+  {
+   "nome": "Argomento 3 · ripasso",
+   "tipo": "pillola",
+   "t0": 1440.265,
+   "t1": 1468.175
+  },
+  {
+   "nome": "Argomento 3 · quiz",
+   "tipo": "quiz",
+   "t0": 1469.675,
+   "t1": 1474.108
+  },
+  {
+   "nome": "Argomento 4 · titolo",
+   "tipo": "titolo",
+   "t0": 1475.608,
+   "t1": 1479.341
+  },
+  {
+   "nome": "Argomento 4 · docente",
+   "tipo": "prof",
+   "t0": 1480.841,
+   "t1": 1959.807
+  },
+  {
+   "nome": "Argomento 4 · approfondimento",
+   "tipo": "approf",
+   "t0": 1960.607,
+   "t1": 2012.84
+  },
+  {
+   "nome": "Argomento 4 · mappa",
+   "tipo": "mappa",
+   "t0": 2013.64,
+   "t1": 2051.54
+  },
+  {
+   "nome": "Argomento 4 · ripasso",
+   "tipo": "pillola",
+   "t0": 2053.04,
+   "t1": 2088.14
+  },
+  {
+   "nome": "Argomento 4 · quiz",
+   "tipo": "quiz",
+   "t0": 2089.64,
+   "t1": 2094.073
+  },
+  {
+   "nome": "Glossario",
+   "tipo": "glossario",
+   "t0": 2094.073,
+   "t1": 2163.353
+  },
+  {
+   "nome": "Ripasso finale",
+   "tipo": "ripasso",
+   "t0": 2163.353,
+   "t1": 2203.786
+  },
+  {
+   "nome": "Verifica di sbarramento",
+   "tipo": "verifica",
+   "t0": 2205.286,
+   "t1": 2209.719
+  },
+  {
+   "nome": "Sigla finale",
+   "tipo": "n",
+   "t0": 2211.219,
+   "t1": 2216.232
+  },
+  {
+   "nome": "Compiti",
+   "tipo": "compiti_intro",
+   "t0": 2217.032,
+   "t1": 2220.765
+  },
+  {
+   "nome": "Compiti del docente",
+   "tipo": "compiti",
+   "t0": 2220.765,
+   "t1": 2288.765
+  },
+  {
+   "nome": "Compiti · consegna",
+   "tipo": "compiti_fine",
+   "t0": 2288.765,
+   "t1": 2296.879
+  }
+ ],
+ "t_verifica": 2205.286,
+ "t_compiti": 2217.032,
+ "quiz": {
+  "Q1": 659.48,
+  "Q2": 971.653,
+  "Q3": 1469.675,
+  "Q4": 2089.64
+ },
+ "durata_s": 2296.88
+}

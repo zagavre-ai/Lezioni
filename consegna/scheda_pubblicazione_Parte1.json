@@ -1,0 +1,351 @@
+{
+ "materia": "Psicologia",
+ "titolo": "Psicologia · Il mondo del lavoro",
+ "durata_s": 2296.88,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Definizione e tipologie di lavoro",
+   "inizio_s": 116.055,
+   "quiz_s": 659.48
+  },
+  {
+   "n": 2,
+   "titolo": "La rivoluzione industriale e la divisione del lavoro",
+   "inizio_s": 665.413,
+   "quiz_s": 971.653
+  },
+  {
+   "n": 3,
+   "titolo": "I modelli produttivi: da Taylor a Toyota",
+   "inizio_s": 977.586,
+   "quiz_s": 1469.675
+  },
+  {
+   "n": 4,
+   "titolo": "Il lavoro oggi",
+   "inizio_s": 1475.608,
+   "quiz_s": 2089.64
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Definizione e tipologie di lavoro",
+   "items": [
+    {
+     "p": "Che cosa distingue il lavoro umano da quello degli animali?",
+     "a": "È un’attività intenzionale volta a produrre beni o servizi",
+     "w": [
+      "Si svolge sempre all’aria aperta",
+      "Non richiede mai facoltà mentali",
+      "Serve solo al consumo immediato"
+     ],
+     "ref": "Dal materiale del docente."
+    },
+    {
+     "p": "Che cos’è un mestiere?",
+     "a": "Un’attività perlopiù manuale che si impara con la pratica e il tirocinio",
+     "w": [
+      "Un’attività intellettuale che richiede un esame di Stato",
+      "Un lavoro svolto sempre sotto un capo",
+      "Un’attività senza alcuna pratica"
+     ],
+     "ref": "Dal materiale del docente."
+    },
+    {
+     "p": "Quando una professione viene definita «libera»?",
+     "a": "Quando non dipende da un capo",
+     "w": [
+      "Quando è svolta solo all’aperto",
+      "Quando è manuale",
+      "Quando non richiede studi"
+     ],
+     "ref": "Dal materiale del docente."
+    },
+    {
+     "p": "Che cosa caratterizza il lavoro dipendente?",
+     "a": "Si compie sotto la direzione di un datore di lavoro",
+     "w": [
+      "Si svolge senza vincoli di subordinazione",
+      "Non prevede mai una retribuzione",
+      "Si basa solo sul rischio d’impresa"
+     ],
+     "ref": "Dal materiale del docente."
+    },
+    {
+     "p": "Che cosa hanno iniziato a fare gli esseri umani con la nascita dell’agricoltura?",
+     "a": "Produrre da sé i propri mezzi di sostentamento",
+     "w": [
+      "Consumare solo ciò che offre l’ambiente",
+      "Smettere di creare riserve",
+      "Dipendere di più dal clima"
+     ],
+     "ref": "Dal materiale del docente."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · La rivoluzione industriale e la divisione del lavoro",
+   "items": [
+    {
+     "p": "Dove e quando comincia la rivoluzione industriale?",
+     "a": "In Gran Bretagna, nella seconda metà del Settecento",
+     "w": [
+      "Negli Stati Uniti, all’inizio del Novecento",
+      "In Giappone, a metà Ottocento",
+      "In Francia, nel Seicento"
+     ],
+     "ref": "Dal materiale del docente."
+    },
+    {
+     "p": "Che cosa teorizza Adam Smith?",
+     "a": "La divisione del lavoro, che aumenta la produttività",
+     "w": [
+      "La catena di montaggio",
+      "Il just in time",
+      "L’alienazione dell’operaio"
+     ],
+     "ref": "Dal materiale del docente."
+    },
+    {
+     "p": "Quale esempio famoso usa Adam Smith?",
+     "a": "La fabbrica di spilli",
+     "w": [
+      "La catena di montaggio delle automobili",
+      "La bottega del fabbro",
+      "Il telaio tessile"
+     ],
+     "ref": "Dal materiale del docente."
+    },
+    {
+     "p": "Che cosa denuncia Karl Marx a proposito del lavoro di fabbrica?",
+     "a": "Il lavoro ripetitivo provoca l’alienazione dell’operaio",
+     "w": [
+      "Il lavoro di fabbrica è troppo poco ripetitivo",
+      "Le macchine aumentano la creatività",
+      "La produttività è troppo bassa"
+     ],
+     "ref": "Dal materiale del docente."
+    },
+    {
+     "p": "Che cosa cambia con la rivoluzione industriale?",
+     "a": "Si passa dal lavoro agricolo o artigianale al lavoro di fabbrica con le macchine",
+     "w": [
+      "Si torna al lavoro agricolo",
+      "Spariscono le fabbriche",
+      "Diminuisce il numero di operai"
+     ],
+     "ref": "Dal materiale del docente."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · I modelli produttivi: da Taylor a Toyota",
+   "items": [
+    {
+     "p": "Che cosa propone Frederick Taylor?",
+     "a": "Di separare il lavoro manuale da quello intellettuale",
+     "w": [
+      "Di eliminare le macchine",
+      "Di produrre solo su richiesta",
+      "Di far lavorare tutti da casa"
+     ],
+     "ref": "Dal materiale del docente."
+    },
+    {
+     "p": "Che cosa introduce Henry Ford?",
+     "a": "La catena di montaggio",
+     "w": [
+      "Il just in time",
+      "Lo smart working",
+      "I robot industriali"
+     ],
+     "ref": "Dal materiale del docente."
+    },
+    {
+     "p": "Quale limite hanno il taylorismo e il fordismo?",
+     "a": "Tolgono stimoli ai lavoratori e causano monotonia",
+     "w": [
+      "Non permettono la produzione di massa",
+      "Aumentano troppo la creatività",
+      "Eliminano ogni tensione in fabbrica"
+     ],
+     "ref": "Dal materiale del docente."
+    },
+    {
+     "p": "Che cosa introduce il modello Renault?",
+     "a": "I robot nelle fabbriche per i compiti più meccanici e ripetitivi",
+     "w": [
+      "La catena di montaggio",
+      "Il cronometro",
+      "Lo smart working"
+     ],
+     "ref": "Dal materiale del docente."
+    },
+    {
+     "p": "In che cosa consiste il just in time del modello Toyota?",
+     "a": "Si produce solo ciò che richiede il mercato",
+     "w": [
+      "Si produce il più possibile",
+      "Si lavora solo di notte",
+      "Si eliminano i controlli di qualità"
+     ],
+     "ref": "Dal materiale del docente."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Il lavoro oggi",
+   "items": [
+    {
+     "p": "In quale settore lavora oggi la maggior parte dei lavoratori nella società postindustriale?",
+     "a": "Nel settore dei servizi (terziario)",
+     "w": [
+      "Nell’agricoltura",
+      "Nelle grandi fabbriche",
+      "Nell’artigianato"
+     ],
+     "ref": "Dal materiale del docente."
+    },
+    {
+     "p": "Che cos’è lo smart working?",
+     "a": "Una modalità flessibile di lavoro, anche fuori dalla sede aziendale",
+     "w": [
+      "Un lavoro svolto solo in fabbrica",
+      "Un lavoro senza alcuna tecnologia",
+      "Un lavoro con orari rigidi in sede"
+     ],
+     "ref": "Dal materiale del docente."
+    },
+    {
+     "p": "Quali sono i tre pilastri dell’Industria 5.0?",
+     "a": "Sostenibilità, centralità dell’uomo e resilienza",
+     "w": [
+      "Velocità, profitto e standardizzazione",
+      "Cronometro, catena e magazzino",
+      "Terziario, agricoltura e artigianato"
+     ],
+     "ref": "Dal materiale del docente."
+    },
+    {
+     "p": "Che cosa significa resilienza?",
+     "a": "Capacità di superare le crisi",
+     "w": [
+      "Capacità di produrre di più",
+      "Capacità di lavorare da casa",
+      "Capacità di ridurre i rifiuti"
+     ],
+     "ref": "Dal materiale del docente."
+    },
+    {
+     "p": "Quali sono le quattro R dell’economia circolare?",
+     "a": "Riduzione, riutilizzo, riciclo e recupero",
+     "w": [
+      "Ricerca, rete, ritmo e ricavo",
+      "Rifiuto, rottura, rinvio e rimborso",
+      "Rivoluzione, regola, ruolo e ricambio"
+     ],
+     "ref": "Dal materiale del docente."
+    }
+   ]
+  }
+ },
+ "t_verifica": 2205.286,
+ "t_compiti": 2217.032,
+ "verifica": {
+  "title": "Verifica di sbarramento · Il mondo del lavoro",
+  "soglia": 0.8,
+  "items": [
+   {
+    "p": "In quale periodo storico la rivoluzione industriale ha comportato significative trasformazioni nel mondo del lavoro?",
+    "a": "Nella seconda metà del Settecento",
+    "w": [
+     "Nella prima metà del Seicento",
+     "Agli inizi del Novecento",
+     "Verso la fine dell'Ottocento"
+    ]
+   },
+   {
+    "p": "Quale caratteristica distingue l'attività del lavoro umano da quella degli animali?",
+    "a": "È un'attività intenzionale volta alla produzione di beni o servizi",
+    "w": [
+     "Viene svolta esclusivamente all'aria aperta",
+     "Non richiede mai l'uso di facoltà mentali o riflessività",
+     "È finalizzata unicamente al consumo immediato senza accumulo di riserve"
+    ]
+   },
+   {
+    "p": "Nel saggio \"L'ideologia tedesca\" (1846), cosa afferma Karl Marx riguardo all'essere umano?",
+    "a": "Conquista pienamente la propria natura soltanto nel momento in cui comincia a lavorare",
+    "w": [
+     "Raggiunge la felicità solo rifiutando ogni forma di attività manuale",
+     "Si distingue dagli animali esclusivamente per la capacità di viaggiare",
+     "Trova la sua massima realizzazione nell'isolamento dalla società"
+    ]
+   },
+   {
+    "p": "Qual è la differenza principale tra \"mestiere\" e \"professione\"?",
+    "a": "Il mestiere è un'attività perlopiù manuale appresa con la pratica, mentre la professione è un'attività intellettuale",
+    "w": [
+     "Il mestiere si svolge solo all'estero, mentre la professione è strettamente locale",
+     "Il mestiere richiede una laurea magistrale, mentre la professione si impara da bambini",
+     "Il mestiere è sempre gratuito, mentre la professione è l'unica attività retribuita"
+    ]
+   },
+   {
+    "p": "Quali sono i primi due studiosi ad aver approfondito il tema della \"divisione del lavoro\"?",
+    "a": "Adam Smith e Karl Marx",
+    "w": [
+     "Frederick Taylor e Henry Ford",
+     "Alain Touraine e Daniel Bell",
+     "Taiichi Ohno e Luciano Gallino"
+    ]
+   },
+   {
+    "p": "Su quale principio si basa il modello organizzativo della catena di montaggio introdotto da Ford?",
+    "a": "Sulla scomposizione del ciclo di fabbricazione in una serie di operazioni ripetitive e sequenziali svolte dagli operai",
+    "w": [
+     "Sulla totale eliminazione dei macchinari a favore del lavoro artigianale",
+     "Sulla libertà assoluta dell'operaio di decidere i propri orari e compiti",
+     "Sulla rotazione continua dei lavoratori tra compiti dirigenziali e manuali"
+    ]
+   },
+   {
+    "p": "Qual è l'obiettivo principale del modello Toyota (just in time)?",
+    "a": "L'azzeramento degli sprechi attraverso una produzione guidata dall'effettiva richiesta del mercato",
+    "w": [
+     "L'aumento dei tempi di attesa e l'accumulo di grandi scorte in magazzino",
+     "La sostituzione immediata di tutti i lavoratori umani con robot antropomorfi",
+     "La produzione di massa di un solo modello di automobile senza varianti di colore"
+    ]
+   },
+   {
+    "p": "Secondo il sociologo Daniel Bell, quale settore economico prevale nettamente nella \"società postindustriale\"?",
+    "a": "Il settore dei servizi (terziario)",
+    "w": [
+     "L'agricoltura tradizionale e l'allevamento",
+     "L'industria pesante e la metallurgia",
+     "L'artigianato locale e la manifattura tessile"
+    ]
+   },
+   {
+    "p": "Quali sono i tre caratteri distintivi dell'Industria 5.0 definiti nel documento della Commissione Europea del 2021?",
+    "a": "Sostenibile, incentrata sull'uomo e resiliente",
+    "w": [
+     "Meccanizzata, basata sul carbone e localizzata",
+     "Interamente automatizzata, priva di umani e focalizzata sul profitto",
+     "Globale, competitiva e focalizzata sul lavoro manuale pesante"
+    ]
+   },
+   {
+    "p": "Quali obiettivi dell'Agenda 2030 dell'ONU danno ampio spazio al tema del lavoro e della produzione sostenibile?",
+    "a": "Gli obiettivi 8, 9 e 12",
+    "w": [
+     "Gli obiettivi 1, 2 e 3",
+     "Gli obiettivi 5, 6 e 7",
+     "Gli obiettivi 14, 15 e 16"
+    ]
+   }
+  ]
+ }
+}
