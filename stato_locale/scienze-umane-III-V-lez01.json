@@ -1,0 +1,39 @@
+{
+ "tag": "scienze-umane-III-V-lez01",
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
+ "manca": "voci Kore, sigla Scienze umane, quiz da approvare, codifica finale e controlli",
+ "serve_master": [
+  {
+   "quando": "20/12 01:10",
+   "testo": "voci da generare: 17 testi sul ramo voci-scienze-umane-III-V-lez01 (scambio/scienze-umane-III-V-lez01/testi_voci.json). Nota: nel materiale manca la sigla di Scienze umane (monto con segnaposto). La mappa 'atteggiamento antropologico' del prof non e' trattata a voce: la metto nell'ultimo argomento (campo)."
+  },
+  {
+   "quando": "20/12 01:58",
+   "testo": "Sara risveglia questa chat quando le voci sono su voci-scienze-umane-III-V-lez01/scambio/scienze-umane-III-V-lez01/vox. Segnalo: (1) Napoleone II detto dal prof (3° impero?) lo lascio com'e'; (2) le 4 mappe del prof non coincidono con 4 argomenti a voce: mappa 'atteggiamento antropologico' abbinata a 'sul campo'; (3) mappa finale unica non esiste: ripasso finale a schede; (4) quiz da approvare in lavoro/dati/quiz_argomenti.json; (5) nessun compito del prof."
+  }
+ ],
+ "domande_sara": [],
+ "note": [
+  {
+   "quando": "20/12 01:00",
+   "testo": "avvio 20/12, modello approvato"
+  },
+  {
+   "quando": "20/12 01:10",
+   "testo": "montaggio in corso con voci segnaposto"
+  },
+  {
+   "quando": "20/12 01:31",
+   "testo": "montaggio completo con voci segnaposto in corso; attendo le 17 voci Kore (ramo voci-)"
+  },
+  {
+   "quando": "20/12 01:58",
+   "testo": "pronta con voci segnaposto (36,6 min); attende 17 voci Kore e sigla; sorgenti su revisione-scienze-umane-III-V-lez01/lavoro"
+  }
+ ],
+ "aggiornato": "2026-12-20 01:58:27"
+}
