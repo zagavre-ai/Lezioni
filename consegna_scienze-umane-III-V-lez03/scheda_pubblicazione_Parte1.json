@@ -1,0 +1,253 @@
+{
+ "materia": "Scienze umane",
+ "titolo": "Strategie di adattamento all'ambiente · Parte 1",
+ "durata_s": 2379.73,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "L'economia di acquisizione",
+   "inizio_s": 80.133,
+   "quiz_s": 802.631
+  },
+  {
+   "n": 2,
+   "titolo": "L'allevamento",
+   "inizio_s": 806.931,
+   "quiz_s": 1095.264
+  },
+  {
+   "n": 3,
+   "titolo": "L'agricoltura",
+   "inizio_s": 1099.564,
+   "quiz_s": 1709.529
+  },
+  {
+   "n": 4,
+   "titolo": "La produzione industriale",
+   "inizio_s": 1713.829,
+   "quiz_s": 2228.66
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · L'economia di acquisizione",
+   "items": [
+    {
+     "p": "Che cosa si intende per economia di acquisizione?",
+     "a": "Una forma di economia basata sul prelievo diretto di ciò che offre la natura",
+     "w": [
+      "Un'economia basata sulla produzione agricola",
+      "Un'economia basata sullo scambio di moneta",
+      "Un sistema di produzione di fabbrica"
+     ],
+     "ref": "L'economia di acquisizione è una strategia in cui le popolazioni traggono sostentamento direttamente dalla natura, senza tecniche produttive."
+    },
+    {
+     "p": "Quale pratica dell'economia di acquisizione è la più antica?",
+     "a": "La raccolta",
+     "w": [
+      "La caccia",
+      "La pesca",
+      "L'allevamento"
+     ],
+     "ref": "La raccolta rappresenta la pratica più antica in assoluto."
+    },
+    {
+     "p": "A chi era affidata quasi esclusivamente la raccolta?",
+     "a": "Alle donne",
+     "w": [
+      "Agli uomini cacciatori",
+      "Ai soli anziani",
+      "Ai guerrieri"
+     ],
+     "ref": "La raccolta era un compito riservato alle donne."
+    },
+    {
+     "p": "Quali sono i due momenti fondamentali della caccia?",
+     "a": "La cattura e l'uccisione",
+     "w": [
+      "La semina e il raccolto",
+      "La domesticazione e l'allevamento",
+      "La conservazione e la vendita"
+     ],
+     "ref": "Si distinguono due momenti: la cattura dell'animale e l'uccisione."
+    },
+    {
+     "p": "Che cosa ha permesso di pescare in acque aperte e profonde?",
+     "a": "L'introduzione di fiocina, reti e imbarcazioni",
+     "w": [
+      "La domesticazione dei pesci",
+      "L'uso dell'aratro",
+      "La catena di montaggio"
+     ],
+     "ref": "L'introduzione della fiocina, delle reti e delle imbarcazioni ha permesso di spingersi in acque aperte e profonde."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · L'allevamento",
+   "items": [
+    {
+     "p": "Che cosa ha determinato il passaggio verso l'allevamento?",
+     "a": "Una mutazione genetica che ha reso più docili alcune specie animali",
+     "w": [
+      "L'invenzione della macchina a vapore",
+      "La scoperta dell'elettricità",
+      "La fine delle stagioni secche"
+     ],
+     "ref": "Il passaggio verso l'allevamento è stato determinato da una mutazione genetica."
+    },
+    {
+     "p": "Che cos'è la transumanza?",
+     "a": "Lo spostamento stagionale del bestiame alla ricerca di pascoli",
+     "w": [
+      "La rotazione triennale dei campi",
+      "L'allevamento in stalle meccanizzate",
+      "La divisione della carne dopo la caccia"
+     ],
+     "ref": "Le società pastorali si spostano lungo rotte stagionali: la transumanza."
+    },
+    {
+     "p": "Quali sono i due modelli di allevamento indicati dal docente?",
+     "a": "Stanziale e pastorale",
+     "w": [
+      "Industriale e artigianale",
+      "Acquisitivo e produttivo",
+      "Biologico e verticale"
+     ],
+     "ref": "Si distinguono il modello stanziale e quello pastorale."
+    },
+    {
+     "p": "Per le società pastorali il bestiame è…",
+     "a": "La principale fonte di sostentamento e il simbolo supremo di prestigio sociale",
+     "w": [
+      "Un bene senza valore sociale",
+      "Solo una fonte di forza lavoro",
+      "Un simbolo di debolezza"
+     ],
+     "ref": "Il bestiame è la principale fonte di sostentamento ma anche il simbolo supremo di prestigio sociale."
+    },
+    {
+     "p": "Come sono, in generale, le società pastorali?",
+     "a": "Patriarcali e prive di un'autorità centrale",
+     "w": [
+      "Egualitarie e governate da uno Stato",
+      "Matriarcali e sedentarie",
+      "Industriali e centralizzate"
+     ],
+     "ref": "Sono società fortemente patriarcali, prive di una stratificazione centralizzata."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · L'agricoltura",
+   "items": [
+    {
+     "p": "Quanti anni fa circa è avvenuta la rivoluzione neolitica?",
+     "a": "Circa diecimila anni fa",
+     "w": [
+      "Circa mille anni fa",
+      "Circa centomila anni fa",
+      "Circa quattro milioni di anni fa"
+     ],
+     "ref": "Circa 10.000 anni fa l'umanità ha vissuto la rivoluzione neolitica."
+    },
+    {
+     "p": "Qual è la culla della trasformazione agricola?",
+     "a": "La Mezzaluna fertile",
+     "w": [
+      "La foresta equatoriale",
+      "I ghiacci del polo nord",
+      "La savana africana"
+     ],
+     "ref": "La culla di questa trasformazione è stata la Mezzaluna fertile."
+    },
+    {
+     "p": "Quale conseguenza ebbe la sedentarietà?",
+     "a": "La nascita dei primi villaggi e un forte aumento della popolazione",
+     "w": [
+      "La scomparsa dell'agricoltura",
+      "Il ritorno alla raccolta",
+      "La fine della divisione del lavoro"
+     ],
+     "ref": "La sedentarietà favorì una crescita demografica senza precedenti."
+    },
+    {
+     "p": "Che cosa ha permesso la nascita di artigiani, guerrieri, sacerdoti e re?",
+     "a": "La produzione di eccedenze alimentari",
+     "w": [
+      "La caccia di gruppo",
+      "La pesca in acque profonde",
+      "L'uso della fiocina"
+     ],
+     "ref": "L'accumulo di surplus alimentare ha permesso la nascita di nuove figure sociali."
+    },
+    {
+     "p": "Quali innovazioni si diffondono nel medioevo?",
+     "a": "L'aratro pesante e la rotazione triennale dei campi",
+     "w": [
+      "Il motore a vapore e i fertilizzanti",
+      "Il mais e la patata",
+      "L'agricoltura verticale"
+     ],
+     "ref": "Nel medioevo si diffondono l'aratro pesante e la rotazione triennale."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · La produzione industriale",
+   "items": [
+    {
+     "p": "Quale invenzione caratterizza la prima rivoluzione industriale?",
+     "a": "La macchina a vapore",
+     "w": [
+      "L'elettricità",
+      "L'informatica",
+      "La stampa tridimensionale"
+     ],
+     "ref": "La prima rivoluzione industriale è introdotta dalla macchina a vapore."
+    },
+    {
+     "p": "Quale rivoluzione industriale è caratterizzata da elettricità, petrolio e catena di montaggio?",
+     "a": "La seconda",
+     "w": [
+      "La prima",
+      "La terza",
+      "La quarta"
+     ],
+     "ref": "Nella seconda rivoluzione industriale domina l'elettricità, con il petrolio e la catena di montaggio."
+    },
+    {
+     "p": "Che cosa caratterizza la quarta rivoluzione industriale?",
+     "a": "Digitalizzazione, big data, intelligenza artificiale e robotica",
+     "w": [
+      "Macchina a vapore e carbone",
+      "Motore a scoppio e petrolio",
+      "Fiocina, reti e imbarcazioni"
+     ],
+     "ref": "La quarta rivoluzione è focalizzata sulla digitalizzazione pervasiva e sull'analisi dei big data."
+    },
+    {
+     "p": "Quale rapporto, nel 1987, ha introdotto il concetto di sviluppo sostenibile?",
+     "a": "Il rapporto Brundtland",
+     "w": [
+      "Il rapporto Childe",
+      "Il rapporto Radcliffe-Brown",
+      "Il rapporto Mezzaluna"
+     ],
+     "ref": "Nel 1987 il rapporto Brundtland ha introdotto il concetto di sviluppo sostenibile."
+    },
+    {
+     "p": "Su quali principi si basa l'economia circolare?",
+     "a": "Riciclo, riutilizzo e rigenerazione dei materiali",
+     "w": [
+      "Produci, usa e getta",
+      "Aumento dell'estrazione di materie prime",
+      "Acquisto continuo di nuovi capi"
+     ],
+     "ref": "L'economia circolare si basa su riciclo, riutilizzo e rigenerazione dei materiali."
+    }
+   ]
+  }
+ }
+}
