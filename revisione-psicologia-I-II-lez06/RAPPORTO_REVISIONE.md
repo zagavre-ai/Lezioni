@@ -2,8 +2,8 @@
 
 Chat di produzione, 19/12. Una sola Parte, 48,4 minuti (lezione breve: va bene, non allungata).
 
-## Esito del controllo rapido (kit/tools/controllo_rapido.py): **ESITO OK**
-Video `Psicologia_Lez6_Parte1_1080p.mp4`: 1920×1080, 30 fps, 87.135 fotogrammi (2904,5 s × 30), 342 MB (358 MiB sul disco: 342 MB decimali), −16,5 LUFS, picco −1,3 dBTP, nessuna pausa muta oltre 2,5 s, nessun nome del docente nel piè di pagina, nessuna scheda con fasce, nessuna schermata ferma oltre 3 minuti, titolo in copertina 3/3 parole. Foglio fotogrammi e json accanto al video.
+## Esito del controllo rapido (kit/tools/controllo_rapido.py): **ESITO OK** (rifatto dopo il cambio della voce A4)
+Video `Psicologia_Lez6_Parte1_1080p.mp4`: 1920×1080, 30 fps, 87.209 fotogrammi (2906,96 s × 30), 342 MB (358 MiB sul disco: 342 MB decimali), −16,5 LUFS, picco −1,3 dBTP, nessuna pausa muta oltre 2,5 s, nessun nome del docente nel piè di pagina, nessuna scheda con fasce, nessuna schermata ferma oltre 3 minuti, titolo in copertina 3/3 parole. Foglio fotogrammi e json accanto al video.
 Scatto dei quiz (`controllo_jingle`): 6 schede su 6, scarto −0,010 s (sotto il passo di misura; il jingle parte a +0,5 s dall'inizio della scheda).
 Timbro del docente (acuti >4 kHz rispetto a >100 Hz): originale −16,7 dB, finale −17,0/−18,3 dB (limite −9…−20: OK).
 
@@ -33,7 +33,7 @@ Riquadro 4:3 412×309 a x=1428,y=148 con ombra grigia e fascia gialla «Giorgio 
 - Dispensa A4 (19 pagine, identica alle slide del video senza il riquadro, con testo invisibile) e `Mappe_Psicologia_Lez6.pdf` (copertina con «MAPPE»). Sottotitoli `.vtt` sul video finale.
 
 ## Anomalie, refusi e punti da far vedere alla master
-1. **Voce `A4_APPROF`**: il wav della master leggeva anche istruzioni di stile («timbro luminoso e accogliente…») e ripeteva la prima frase (somiglianza 0,83). Ho **tagliato** quel tratto dal wav (restano solo parole del testo, trascritte e riconfrontate); la richiesta `A4_APPROF_R2` è sul ramo voci e, se arriva, basta sostituirla. Pronuncia di «Ausubel» da ascoltare (la trascrizione automatica sente «Ausbell»).
+1. **Voce `A4_APPROF`**: il primo wav leggeva anche istruzioni di stile e ripeteva una frase; la master l'ha rigenerato (`A4_APPROF_R2`, somiglianza 0,96) e ora è montato quello. Pronuncia di «Ausubel» da ascoltare (la trascrizione automatica sente «Ausubel» corretto nella R2).
 2. Excel, domanda 4: «Watson fondatore del comportamentismo nel 1913» — il 1913 non compare né nel video né nelle slide; lasciata com'è. Excel, domanda 5: «dare uno stimolo positivo»: lasciata com'è.
 3. Slide e video: nessun refuso di ortografia trovato nelle slide del docente; il docente dice «Housewell»/«Lawrence» nella trascrizione automatica ma è un errore del riconoscimento: sullo schermo compaiono i nomi corretti (Ausubel, Konrad Lorenz, Bandura, Koshima, Köhler).
 4. «B.F. Skinner» scritto come nelle slide e nei compiti.

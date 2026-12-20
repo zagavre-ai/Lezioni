@@ -1,7 +1,7 @@
 {
  "materia": "Psicologia",
  "titolo": "Le teorie sull'apprendimento · Parte 1",
- "durata_s": 2904.5,
+ "durata_s": 2906.97,
  "argomenti": [
   {
    "n": 1,
@@ -25,19 +25,19 @@
    "n": 4,
    "titolo": "Il costruttivismo e l'apprendimento significativo",
    "inizio_s": 1506.555,
-   "quiz_s": 1776.786
+   "quiz_s": 1779.253
   },
   {
    "n": 5,
    "titolo": "Le metodologie costruttiviste",
-   "inizio_s": 1783.452,
-   "quiz_s": 2058.549
+   "inizio_s": 1785.919,
+   "quiz_s": 2061.016
   },
   {
    "n": 6,
    "titolo": "L'apprendimento sociale: Lorenz e Bandura",
-   "inizio_s": 2065.215,
-   "quiz_s": 2608.346
+   "inizio_s": 2067.682,
+   "quiz_s": 2610.813
   }
  ],
  "quiz": {
@@ -373,7 +373,7 @@
   }
  },
  "verifica": {
-  "t_verifica": 2787.777,
+  "t_verifica": 2790.244,
   "soglia": 0.8,
   "items": [
    {
@@ -468,13 +468,13 @@
    }
   ]
  },
- "t_verifica": 2787.777,
- "t_compiti": 2809.456,
+ "t_verifica": 2790.244,
+ "t_compiti": 2811.923,
  "compiti": [
   "Definisci il concetto psicologico di apprendimento, spiegando perché esso vada oltre la semplice assimilazione di nozioni scolastiche e metti a confronto il condizionamento classico di Ivan Pavlov con il condizionamento operante di B.F. Skinner (soffermandoti sulla differenza tra rinforzo positivo e rinforzo negativo).",
   "Analizza il superamento del comportamentismo operato dalla prospettiva cognitivista, illustrando i concetti di apprendimento latente e mappe cognitive teorizzati da Edward Tolman e il funzionamento dell'insight studiato da Wolfgang Köhler.",
   "Spiega i principi fondamentali del costruttivismo e della teoria dell'apprendimento significativo di David Ausubel (in contrapposizione a quello meccanico), descrivendo poi come questi approcci trovino applicazione pratica nel cooperative learning e nella flipped classroom.",
   "Esamina le diverse forme di apprendimento sociale ed etologico, soffermandoti sull'imprinting di Konrad Lorenz, sull'apprendimento per tradizione nei gruppi animali e sulla teoria dell'apprendimento per imitazione di Albert Bandura (includendo il ruolo del rinforzo vicario e la formazione dei ruoli di genere)."
  ],
- "glossario_s": 2615.012
+ "glossario_s": 2617.479
 }
