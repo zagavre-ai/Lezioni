@@ -1,11 +1,19 @@
 {
  "tag": "psicologia-I-II-lez13",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
    "quando": "19/12 13:37",
    "testo": "voci da generare: 18 testi su ramo voci-psicologia-I-II-lez13 (scambio/psicologia-I-II-lez13/testi_voci.json). Note: Industria cinque punto zero e just in time (inglese) da controllare. Mappe: uso le 4 del prof con titolo-domanda (pagine 5-8 del PDF); pagine 1-4 (stesse 4 mappe, titoli non-domanda) e 9-12 (psicologia del lavoro: leader, comunicazione, disagio) NON usate perche non trattate nel video. Il prof non ha una mappa finale unica: chiudo con il ripasso finale. Nessuna foto di persone nel materiale: approfondimenti solo grafici/testo. Il video originale e 1092x614: webcam del prof ingrandita ~2x."
+  },
+  {
+   "quando": "20/12 09:33",
+   "testo": "Consegna fatta. Punti aperti: 1) nessuna mappa finale della lezione (le mappe del prof sono 4, una per argomento); 2) compito 3 del prof dice 'evolvettero': lasciato com'è, da portare a Sara; 3) webcam sorgente piccola: ingrandita 2,3x; 4) sotto la pausa di 4 s delle mappe c'è un leggero pad sonoro (anti-silenzio); 5) i quiz e la verifica sono scritti da me / dal test Excel: servono la tua approvazione; 6) sottotitoli da trascrizione automatica, dispensa e PDF mappe non riletti riga per riga. Mi fermo, aspetto il risveglio di Sara."
   }
  ],
  "domande_sara": [],
@@ -17,7 +25,11 @@
   {
    "quando": "19/12 14:35",
    "testo": "montata con voci segnaposto (37 min, 298 MB); attende le 18 voci Kore su ramo voci-psicologia-I-II-lez13; poi riassemblo, controllo rapido e consegno. Script su ramo lavoro-psicologia-I-II-lez13"
+  },
+  {
+   "quando": "20/12 09:33",
+   "testo": "Parte 1 consegnata su revisione-psicologia-I-II-lez13: 38:17, 301 MB, controllo_rapido ESITO OK, foglio+json+vtt+dispensa+mappe+compiti"
   }
  ],
- "aggiornato": "2026-12-19 14:35:10"
+ "aggiornato": "2026-12-20 09:33:26"
 }
