@@ -2,7 +2,12 @@
  "tag": "scienze-umane-III-V-lez12",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "20/12 17:00",
+   "testo": "voci da generare: ramo voci-scienze-umane-III-V-lez12, scambio/scienze-umane-III-V-lez12/testi_voci.json (23 voci, ~1600 parole). Nello stesso ramo quiz_argomenti.json (6x5 domande, da approvare). Nota: il prof rilegge le slide in ordine sparso, alcune slide tornano in piu' momenti: le mostro dove le dice (da segnalare nel rapporto). Intanto monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 20/12, modello approvato"
   }
  ],
- "aggiornato": "2026-12-20 16:50:37"
+ "aggiornato": "2026-12-20 17:00:39"
 }
