@@ -1,6 +1,10 @@
 {
  "tag": "scienze-umane-III-V-lez02",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -13,7 +17,11 @@
   {
    "quando": "20/12 01:01",
    "testo": "avvio 20/12, modello approvato"
+  },
+  {
+   "quando": "20/12 01:43",
+   "testo": "prof montato (3 argomenti, card sincronizzate), mappe/pillole/approfondimenti/quiz/glossario/ripasso/verifica montati con voci segnaposto; aspetto le voci Kore e la sigla; poi rimonto e consegno"
   }
  ],
- "aggiornato": "2026-12-20 01:09:47"
+ "aggiornato": "2026-12-20 01:43:52"
 }
