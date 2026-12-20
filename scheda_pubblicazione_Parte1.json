@@ -1,0 +1,346 @@
+{
+ "materia": "Psicologia",
+ "titolo": "Adolescenza: disturbi e dipendenze · Parte 1",
+ "durata_s": 2376.9,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "I disturbi del comportamento alimentare (DCA)",
+   "inizio_s": 120.1,
+   "quiz_s": 1054.6
+  },
+  {
+   "n": 2,
+   "titolo": "Le «vecchie» dipendenze da sostanze",
+   "inizio_s": 1057.9,
+   "quiz_s": 1384.067
+  },
+  {
+   "n": 3,
+   "titolo": "Il gioco d'azzardo patologico (GAP)",
+   "inizio_s": 1387.367,
+   "quiz_s": 1561.5
+  },
+  {
+   "n": 4,
+   "titolo": "La dipendenza da Internet (IAD)",
+   "inizio_s": 1564.8,
+   "quiz_s": 1810.567
+  },
+  {
+   "n": 5,
+   "titolo": "Prevenzione e supporto per le dipendenze digitali",
+   "inizio_s": 1813.867,
+   "quiz_s": 2161.967
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · I disturbi del comportamento alimentare (DCA)",
+   "soglia": 80,
+   "domande": [
+    {
+     "n": 1,
+     "testo": "Tra quali anni le restrizioni per il Covid-19 e la didattica a distanza hanno intensificato DCA, GAP e IAD?",
+     "opzioni": [
+      "Tra il 2020 e il 2022",
+      "Tra il 1998 e il 2000",
+      "Tra il 2025 e il 2027",
+      "Tra il 2010 e il 2012"
+     ],
+     "corretta": 0
+    },
+    {
+     "n": 2,
+     "testo": "Quale caratteristica distingue l'anoressia nervosa?",
+     "opzioni": [
+      "Restrizione drastica del cibo per la fobia di ingrassare e una visione distorta del corpo",
+      "Un'eccessiva passione per la cucina",
+      "Abbuffate compulsive senza compensazione",
+      "Abbuffate seguite da vomito indotto"
+     ],
+     "corretta": 0
+    },
+    {
+     "n": 3,
+     "testo": "Che cosa distingue il disturbo da alimentazione incontrollata dalla bulimia nervosa?",
+     "opzioni": [
+      "Non ci sono abbuffate",
+      "Le abbuffate non sono seguite da comportamenti di compensazione",
+      "Si manifesta solo con il digiuno",
+      "Compare solo negli uomini"
+     ],
+     "corretta": 1
+    },
+    {
+     "n": 4,
+     "testo": "Quali sono i quattro tipi di fattori di rischio dei DCA indicati dal docente?",
+     "opzioni": [
+      "Solo genetici",
+      "Solo scolastici",
+      "Solo economici",
+      "Predisponenti, socio-culturali, precipitanti e perpetuanti"
+     ],
+     "corretta": 3
+    },
+    {
+     "n": 5,
+     "testo": "In quanti livelli di gravità si articola la rete di cura dei DCA?",
+     "opzioni": [
+      "Due: casa e ospedale",
+      "Quattro: ambulatorio, centro diurno, trattamento residenziale e ricovero",
+      "Uno solo: il ricovero",
+      "Tre: famiglia, scuola e lavoro"
+     ],
+     "corretta": 1
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Le «vecchie» dipendenze da sostanze",
+   "soglia": 80,
+   "domande": [
+    {
+     "n": 1,
+     "testo": "Che cos'è la tolleranza?",
+     "opzioni": [
+      "La sofferenza che compare quando si smette",
+      "La capacità di sopportare le critiche",
+      "Il rispetto delle opinioni altrui",
+      "La necessità di aumentare la quantità per avere gli stessi effetti"
+     ],
+     "corretta": 3
+    },
+    {
+     "n": 2,
+     "testo": "Che cos'è l'astinenza?",
+     "opzioni": [
+      "Sofferenza fisica e psicologica quando si interrompe l'uso",
+      "Il desiderio di aumentare la dose",
+      "L'abitudine a bere in compagnia",
+      "Una cura approvata dai medici"
+     ],
+     "corretta": 0
+    },
+    {
+     "n": 3,
+     "testo": "Quali sono due sostanze legali citate dal docente?",
+     "opzioni": [
+      "Ecstasy e cocaina",
+      "Cocaina ed eroina",
+      "Eroina e alcol",
+      "Tabacco e alcol"
+     ],
+     "corretta": 3
+    },
+    {
+     "n": 4,
+     "testo": "Come sono classificate le droghe illegali?",
+     "opzioni": [
+      "In base al prezzo",
+      "In base al paese di origine",
+      "In base alla loro pericolosità",
+      "In base al colore"
+     ],
+     "corretta": 2
+    },
+    {
+     "n": 5,
+     "testo": "Che cosa spinge spesso i giovani all'uso improprio di queste sostanze?",
+     "opzioni": [
+      "La prescrizione del medico",
+      "Il desiderio di conformarsi al gruppo dei pari",
+      "L'obbligo imposto dalla scuola",
+      "La pubblicità in televisione"
+     ],
+     "corretta": 1
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Il gioco d'azzardo patologico (GAP)",
+   "soglia": 80,
+   "domande": [
+    {
+     "n": 1,
+     "testo": "Perché il gioco d'azzardo patologico è una dipendenza «nuova»?",
+     "opzioni": [
+      "Non è legato a una sostanza ma a un comportamento incontrollabile",
+      "Perché esiste solo dal 2020",
+      "Perché riguarda solo gli adulti",
+      "Perché è causato da un farmaco"
+     ],
+     "corretta": 0
+    },
+    {
+     "n": 2,
+     "testo": "Un altro nome del gioco d'azzardo patologico è:",
+     "opzioni": [
+      "Astinenza",
+      "Ludopatia",
+      "Anoressia",
+      "Assuefazione"
+     ],
+     "corretta": 1
+    },
+    {
+     "n": 3,
+     "testo": "Che cosa fa il giocatore patologico?",
+     "opzioni": [
+      "Smette appena perde",
+      "Gioca solo con i soldi che ha vinto",
+      "Gioca solo in compagnia",
+      "Perde il controllo e investe denaro per rincorrere le perdite"
+     ],
+     "corretta": 3
+    },
+    {
+     "n": 4,
+     "testo": "Quale rischio porta la diffusione dei giochi online?",
+     "opzioni": [
+      "La sparizione del gioco d'azzardo",
+      "Il solo gioco in sala",
+      "Un accesso anonimo e continuo per i giovani",
+      "Nessun rischio nuovo"
+     ],
+     "corretta": 2
+    },
+    {
+     "n": 5,
+     "testo": "Quale è un segnale di allarme nei giovani?",
+     "opzioni": [
+      "Isolamento in camera, calo del rendimento scolastico, sbalzi d'umore e bugie sul denaro",
+      "Maggiore sonno e serenità",
+      "Più tempo con gli amici",
+      "Voti sempre più alti"
+     ],
+     "corretta": 0
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · La dipendenza da Internet (IAD)",
+   "soglia": 80,
+   "domande": [
+    {
+     "n": 1,
+     "testo": "A quale periodo risalgono i primi studi sulla IAD?",
+     "opzioni": [
+      "Agli anni Cinquanta",
+      "Al Medioevo",
+      "Alla fine degli anni Novanta",
+      "Al 2022"
+     ],
+     "corretta": 2
+    },
+    {
+     "n": 2,
+     "testo": "Che cosa descrive la IAD?",
+     "opzioni": [
+      "La passione per lo studio",
+      "La paura di usare il computer",
+      "Il bisogno incontrollabile di essere costantemente connessi alla rete",
+      "Un virus informatico"
+     ],
+     "corretta": 2
+    },
+    {
+     "n": 3,
+     "testo": "Quali sintomi presenta la IAD, come le altre dipendenze?",
+     "opzioni": [
+      "Assuefazione e astinenza",
+      "Nessun sintomo",
+      "Solo allegria",
+      "Solo stanchezza"
+     ],
+     "corretta": 0
+    },
+    {
+     "n": 4,
+     "testo": "Che cos'è la dipendenza cyberrelazionale?",
+     "opzioni": [
+      "Lo shopping compulsivo",
+      "La ricerca continua di informazioni",
+      "Una passione per i videogiochi di ruolo",
+      "Relazioni nate esclusivamente online, trascurando i contatti reali"
+     ],
+     "corretta": 3
+    },
+    {
+     "n": 5,
+     "testo": "Che cos'è il sovraccarico cognitivo?",
+     "opzioni": [
+      "La memoria troppo lunga",
+      "Un eccesso di studio a scuola",
+      "Un gioco di simulazione",
+      "Una navigazione compulsiva alla ricerca continua di informazioni"
+     ],
+     "corretta": 3
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Prevenzione e supporto per le dipendenze digitali",
+   "soglia": 80,
+   "domande": [
+    {
+     "n": 1,
+     "testo": "Che cosa devono fare i genitori per prevenire i disagi?",
+     "opzioni": [
+      "Osservare i comportamenti quotidiani dei figli per cogliere i disagi in tempo",
+      "Controllare solo i voti",
+      "Aspettare che passi da solo",
+      "Evitare di parlare del problema"
+     ],
+     "corretta": 0
+    },
+    {
+     "n": 2,
+     "testo": "Qual è lo strumento principale per modificare i comportamenti profondi?",
+     "opzioni": [
+      "L'isolamento",
+      "Il digiuno",
+      "La psicoterapia cognitivo-comportamentale",
+      "Il silenzio"
+     ],
+     "corretta": 2
+    },
+    {
+     "n": 3,
+     "testo": "Quando si possono associare gli psicofarmaci?",
+     "opzioni": [
+      "Mai, in nessun caso",
+      "Solo ai bambini",
+      "Nei casi più gravi e negli adulti, sotto stretto controllo medico",
+      "Sempre e per tutti, senza medico"
+     ],
+     "corretta": 2
+    },
+    {
+     "n": 4,
+     "testo": "Che cosa offrono i SerD, i servizi pubblici per le dipendenze?",
+     "opzioni": [
+      "Informazioni, cure e riabilitazione gratuita",
+      "Solo informazioni a pagamento",
+      "Solo ricoveri a pagamento",
+      "Nessun servizio ai giovani"
+     ],
+     "corretta": 0
+    },
+    {
+     "n": 5,
+     "testo": "Chi deve collaborare in un'alleanza terapeutica ed educativa globale?",
+     "opzioni": [
+      "Famiglia, scuola, associazioni e mass media",
+      "Solo gli amici",
+      "Solo i social network",
+      "Solo i medici"
+     ],
+     "corretta": 0
+    }
+   ]
+  }
+ },
+ "t_verifica": 2291.033,
+ "t_compiti": 2299.033
+}
