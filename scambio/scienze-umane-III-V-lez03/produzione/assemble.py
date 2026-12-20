@@ -12,7 +12,7 @@ def main(encode=True):
             p=f'{PIECES}/{n}.mkv'; d=dur(p); TL.append([n,round(t,3),round(d,3)]); t+=d; f.write(f"file '{p}'\n")
     json.dump(TL,open(OUTD+'/timeline_raw.json','w'))
     if encode:
-        sh(['ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',lst,'-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',VID])
+        sh(['ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',lst,'-c:v','libx264','-preset','veryfast','-crf','21','-g','60','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',VID])
     print('durata',round(t,2),'s',round(t/60,1),'min')
     return TL
 def vtt(TL):

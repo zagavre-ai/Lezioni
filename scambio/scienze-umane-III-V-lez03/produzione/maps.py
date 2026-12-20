@@ -77,6 +77,9 @@ def render(k,out,fps=15):
     for s in M['steps']:
         p,d=voice(f'{pre}{s["v"]}'); s['t0']=round(t,2); s['t1']=round(t+d,2); ev.append((t,p,0)); t+=d+0.55
     total=t-0.55+4.0
+    ev.append((total-2.3,K+'/suoni/trans.wav',-6))
+    if os.path.exists(out) and os.path.exists(out+'_finale.png'):
+        wav=out.replace('.mp4','.wav'); audio_mix(ev,total,wav); return out,wav,total
     h=anim_head(M,k,total)
     svg='<svg style="position:absolute;left:0;top:0" width=1920 height=1080><defs><marker id=ah markerUnits=userSpaceOnUse markerWidth=20 markerHeight=20 refX=18 refY=10 orient=auto><path d="M0,1 L20,10 L0,19 z" fill="#0B1530"/></marker></defs>'
     for o in M['edges']:

@@ -28,13 +28,13 @@ def ripasso(n):
     v=blue(f'R{n}',sp,15); wav=f'{TMP}/R{n}.wav'; audio_mix([(0,SU+'repaso.wav',0),(V0,p,0)],total,wav,fade=0.03)
     return enc(f'RP{n}',['-i',v],'[0:v]null[v]','v',total,wav,fadecol='#0B1530')
 def quiz(n):
-    tit=lez.ARG[n-1]; sp=dict(type='quiz',topic=tit,tfs=(84 if len(tit)<=22 else max(54,int(84*22/len(tit)))),act=f'Quiz {n}',pts="5 domande · per continuare almeno l'80%",dur=4.6)
-    v=blue(f'Q{n}',sp,30); wav=f'{TMP}/Q{n}.wav'; audio_mix([(0.5,SU+'quiz.wav',0)],4.6,wav,fade=0.0)
-    return enc(f'Q{n}',['-i',v],'[0:v]null[v]','v',4.6,wav,fadecol='#0B1530')
+    tit=lez.ARG[n-1]; sp=dict(type='quiz',topic=tit,tfs=(84 if len(tit)<=22 else max(54,int(84*22/len(tit)))),act=f'Quiz {n}',pts="5 domande · per continuare almeno l'80%",dur=4.3)
+    v=blue(f'Q{n}',sp,30); wav=f'{TMP}/Q{n}.wav'; audio_mix([(0.5,SU+'quiz.wav',0)],4.3,wav,fade=0.0)
+    return enc(f'Q{n}',['-i',v],'[0:v]null[v]','v',4.3,wav,fadecol='#0B1530')
 def verifica():
-    sp=dict(type='quiz',topic='Strategie di adattamento',tfs=64,act='Verifica',pts="10 domande · per continuare almeno l'80%",dur=4.6)
-    v=blue('VER',sp,30); wav=f'{TMP}/VER.wav'; audio_mix([(0.5,SU+'quiz.wav',0)],4.6,wav,fade=0.0)
-    return enc('VER',['-i',v],'[0:v]null[v]','v',4.6,wav,fadecol='#0B1530')
+    sp=dict(type='quiz',topic='Strategie di adattamento',tfs=64,act='Verifica',pts="10 domande · per continuare almeno l'80%",dur=4.3)
+    v=blue('VER',sp,30); wav=f'{TMP}/VER.wav'; audio_mix([(0.5,SU+'quiz.wav',0)],4.3,wav,fade=0.0)
+    return enc('VER',['-i',v],'[0:v]null[v]','v',4.3,wav,fadecol='#0B1530')
 def riepilogo():
     p,d=voice('RIEP'); total=1.0+d+1.7
     sp=dict(type='final',kicker='Scienze umane',l1='RIEPILOGO',l2='FINALE',items=[[a,''] for a in lez.ARG],sub='Ripassiamo insieme ciò che abbiamo imparato.',dur=total)
@@ -46,7 +46,7 @@ def sigla():
     return enc('SIGLA',['-i',f'{TMP}/sigla_v.mp4'],'[0:v]null[v]','v',15.0,wav,fadecol='black',first=True)
 def sigla_finale():
     f=K+'/sigle/Sigla_finale_5s_con_avviso_diritti.mp4'; wav=f'{TMP}/sf.wav'; sh(['ffmpeg','-y','-v','error','-i',f,'-vn','-ar','48000','-ac','2','-t','5',wav])
-    return enc('SIGFIN',['-i',f],'[0:v]scale=1920:1080,fps=30[v]','v',5.0,wav,fadecol='black',last=True)
+    return enc('SIGFIN',['-i',f],'[0:v]scale=1920:1080,fps=30[v]','v',5.0,wav,fadecol='black')
 def cover_welcome():
     p,d=voice('BENVENUTO'); total=0.8+d+1.0
     with ui.R() as r: r.cover(False,f'{TMP}/cover0.png',lez.TITOLO,lez.ARG)

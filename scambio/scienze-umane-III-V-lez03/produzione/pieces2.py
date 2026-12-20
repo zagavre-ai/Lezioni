@@ -47,10 +47,10 @@ def schema(n):
     t=T0; ev=[(0,K+'/suoni/trans.wav',-6)]; rows=[]
     for k,(p,d) in enumerate(vs):
         txt=voci.V[nm[k]]; l,r=(txt.split(': ',1) if ': ' in txt else (LBL[(n,k+1)],txt))
-        ev.append((t,p,0)); rows.append(dict(l=l,r=r[0].upper()+r[1:],at=round(t,2),end=round(t+d+2.5,2))); t+=d+2.5
-    total=t+3.0
+        ev.append((t,p,0)); last=(k==len(vs)-1); rows.append(dict(l=l,r=r[0].upper()+r[1:],at=round(t,2),end=round(t+d+(2.0 if last else 1.5),2))); t+=d+(2.0 if last else 1.5)
+    total=t-0.5
     sp=dict(type='schema',kick='PILLOLA DI SCIENZE UMANE',title=lez.ARG[n-1],page=PAGE[f'SCHEMA{n}'],rows=rows,dur=total)
-    v=anim.render(sp,f'{TMP}/schema{n}.mp4'); wav=f'{TMP}/schema{n}.wav'; audio_mix(ev,total,wav)
+    v=f'{TMP}/schema{n}.mp4'; wav=f'{TMP}/schema{n}.wav'; audio_mix(ev,total,wav)
     return enc(f'SC{n}',['-i',v],'[0:v]null[v]','v',total,wav)
 GLOSS=[("Economia di acquisizione","Prelievo diretto di ciò che offre la natura, senza tecniche produttive."),
 ("Domesticazione","Processo con cui l'uomo controlla nutrizione, mobilità e riproduzione degli animali."),

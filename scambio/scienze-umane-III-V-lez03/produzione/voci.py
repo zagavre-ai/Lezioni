@@ -82,3 +82,5 @@ if __name__=='__main__':
     out=[{"nome":k,"testo":v} for k,v in V.items()]
     json.dump(out,open('testi_voci.json','w'),ensure_ascii=False,indent=1)
     print(len(out),'voci',sum(len(v.split()) for v in V.values()),'parole')
+V['COMPITI']="Che cosa si intende per economia di acquisizione e come si organizzavano la raccolta e la caccia in relazione ai ruoli di genere e alle regole di spartizione delle risorse nella comunità? Quali furono i passaggi chiave della rivoluzione neolitica e quali profonde conseguenze demografiche, economiche e sociali derivarono dal passaggio alla sedentarietà e alla produzione di eccedenze alimentari? Come si è evoluta l'agricoltura dal Medioevo fino all'età industriale e quali sono i tratti sociali, economici e organizzativi che caratterizzano l'allevamento e le società pastorali? Quali sono le caratteristiche principali delle quattro rivoluzioni industriali e in che modo soluzioni come l'economia circolare e l'agricoltura verticale rispondono oggi ai danni ecologici provocati dall'industrializzazione?"
+V['COMPITI_FINE']="Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti."
