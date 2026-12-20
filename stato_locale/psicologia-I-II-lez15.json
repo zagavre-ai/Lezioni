@@ -1,27 +1,25 @@
 {
  "tag": "psicologia-I-II-lez15",
- "parti": {},
- "manca": "",
- "serve_master": [
-  {
-   "quando": "19/12 15:17",
-   "testo": "voci da generare: 24 testi in scambio/psicologia-I-II-lez15/testi_voci.json sul ramo voci-psicologia-I-II-lez15. Lezione di 34 min, 5 argomenti. Intanto monto con segnaposto."
-  },
-  {
-   "quando": "19/12 15:18",
-   "testo": "voci aggiornate (22 testi, versione definitiva: 3 argomenti) sul ramo voci-psicologia-I-II-lez15; ignorare il messaggio precedente. Mappa 2 del prof ha partecipante/non partecipante scambiati rispetto alle sue slide; mappa 8 dice 'variabile indipendente' due volte: le riporto come sono."
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA",
+   "video": "Psicologia_Lez15_Parte1_1080p.mp4",
+   "durata_s": 2939.2,
+   "durata": "48:59.2",
+   "fotogrammi": 88175,
+   "fotogrammi_attesi": 88176,
+   "peso_MB": 363.6,
+   "vtt": "Psicologia_Lez15_Parte1.vtt"
   }
- ],
+ },
+ "manca": "niente. Da approvare: 3 quiz scritti da me; mappa 2 con partecipante/non partecipante scambiati dal docente",
+ "serve_master": [],
  "domande_sara": [],
  "note": [
   {
-   "quando": "19/12 15:08",
-   "testo": "avvio 18/12, modello approvato"
-  },
-  {
-   "quando": "19/12 16:24",
-   "testo": "pronta, attende voci Kore (22 testi su voci-psicologia-I-II-lez15). Video di prova 46,5 min montato con segnaposto; codice su lavoro-psicologia-I-II-lez15"
+   "quando": "20/12 11:57",
+   "testo": "Controllo rapido OK, consegna sul ramo revisione-psicologia-I-II-lez15"
   }
  ],
- "aggiornato": "2026-12-19 16:24:04"
+ "aggiornato": "2026-12-20 11:57:35"
 }
