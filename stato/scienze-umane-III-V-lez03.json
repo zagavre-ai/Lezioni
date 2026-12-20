@@ -2,7 +2,7 @@
  "tag": "scienze-umane-III-V-lez03",
  "parti": {
   "1": {
-   "stato": "REVISIONATA"
+   "stato": "IN_MONTAGGIO"
   }
  },
  "manca": "voci Kore; sigla Scienze umane; approvazione quiz (quiz_argomenti.json)",
@@ -14,6 +14,10 @@
   {
    "quando": "20/12 10:14",
    "testo": "consegna pronta su revisione-scienze-umane-III-V-lez03; leggi RAPPORTO_REVISIONE.md (sigla segnaposto, compiti mancanti, quiz da approvare)"
+  },
+  {
+   "quando": "20/12 11:17",
+   "testo": "voci da generare: COMPITI e COMPITI_FINE su ramo voci-scienze-umane-III-V-lez03 (testi_voci.json)"
   }
  ],
  "domande_sara": [],
@@ -33,7 +37,11 @@
   {
    "quando": "20/12 10:14",
    "testo": "consegnata su revisione-scienze-umane-III-V-lez03: 39:40, 285 MB, controllo rapido ESITO OK. Da decidere: sigla Scienze umane (segnaposto), compiti assenti nella release, quiz da approvare, anomalia Homo sapiens (vedi rapporto)."
+  },
+  {
+   "quando": "20/12 11:17",
+   "testo": "compiti: montaggio in corso, attendo 2 voci (COMPITI, COMPITI_FINE)"
   }
  ],
- "aggiornato": "2026-12-20 10:14:12"
+ "aggiornato": "2026-12-20 11:17:54"
 }
