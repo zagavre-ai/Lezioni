@@ -1,6 +1,10 @@
 {
  "tag": "scienze-umane-III-V-lez22",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -13,7 +17,11 @@
   {
    "quando": "20/12 22:39",
    "testo": "avvio 20/12, modello approvato"
+  },
+  {
+   "quando": "20/12 22:51",
+   "testo": "pronta senza voci: pezzi del prof in codifica, schede e quiz fatti; attende voci Kore"
   }
  ],
- "aggiornato": "2026-12-20 22:47:25"
+ "aggiornato": "2026-12-20 22:51:13"
 }
