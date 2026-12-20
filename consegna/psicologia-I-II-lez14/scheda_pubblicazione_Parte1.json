@@ -1,0 +1,378 @@
+{
+ "materia": "Psicologia",
+ "titolo": "Il lavoro: relazioni umane e aspetti critici · Parte 1",
+ "durata_s": 2570.7,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Le origini e il fattore umano",
+   "inizio_s": 100.467,
+   "quiz_s": 611.333
+  },
+  {
+   "n": 2,
+   "titolo": "Le scuole psicologiche e la motivazione",
+   "inizio_s": 615.333,
+   "quiz_s": 1177.6
+  },
+  {
+   "n": 3,
+   "titolo": "Leader e leadership",
+   "inizio_s": 1181.6,
+   "quiz_s": 1451.3
+  },
+  {
+   "n": 4,
+   "titolo": "Reti di comunicazione e conflitti",
+   "inizio_s": 1455.3,
+   "quiz_s": 1647.6
+  },
+  {
+   "n": 5,
+   "titolo": "Mobbing e burnout",
+   "inizio_s": 1651.6,
+   "quiz_s": 2002.567
+  },
+  {
+   "n": 6,
+   "titolo": "Le applicazioni della psicologia del lavoro",
+   "inizio_s": 2006.567,
+   "quiz_s": 2328.0
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Le origini e il fattore umano",
+   "items": [
+    {
+     "p": "In quale periodo nasce la psicologia del lavoro?",
+     "a": "Nella prima metà del Novecento",
+     "w": [
+      "Nel Settecento",
+      "Alla fine dell'Ottocento, con le prime scuole",
+      "Dopo la seconda guerra mondiale"
+     ],
+     "ref": "Nella prima metà del Novecento."
+    },
+    {
+     "p": "Chi è considerato il fondatore ufficiale della psicologia del lavoro?",
+     "a": "Elton Mayo",
+     "w": [
+      "Frederick Taylor",
+      "Carl Rogers",
+      "Kurt Lewin"
+     ],
+     "ref": "Elton Mayo."
+    },
+    {
+     "p": "Su che cosa si concentra Mayo, a differenza di Taylor?",
+     "a": "Sui sentimenti, le opinioni e le relazioni sociali dei lavoratori",
+     "w": [
+      "Sull'organizzazione dei tempi di produzione",
+      "Sul cronometro e sulla produzione in serie",
+      "Sul controllo dei profitti"
+     ],
+     "ref": "Sui sentimenti, le opinioni e le relazioni sociali dei lavoratori."
+    },
+    {
+     "p": "Che cosa dimostrano gli esperimenti alla Western Electric?",
+     "a": "Che la produttività aumenta grazie all'osservatore e all'attenzione ai lavoratori",
+     "w": [
+      "Che la produttività dipende solo dall'illuminazione",
+      "Che il salario è l'unico fattore che conta",
+      "Che i lavoratori rendono di più se non sono osservati"
+     ],
+     "ref": "Che la produttività aumenta grazie all'osservatore e all'attenzione ai lavoratori."
+    },
+    {
+     "p": "Che cosa si intende per fattore umano?",
+     "a": "La produttività dipende da variabili psicosociali, come il sentirsi parte di un gruppo",
+     "w": [
+      "La produttività dipende solo dalle condizioni economiche",
+      "La produttività dipende solo dalla forza fisica",
+      "La produttività dipende solo dall'orario di lavoro"
+     ],
+     "ref": "La produttività dipende da variabili psicosociali, come il sentirsi parte di un gruppo."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Le scuole psicologiche e la motivazione",
+   "items": [
+    {
+     "p": "Per la prospettiva psicoanalitica, che cos'è il gruppo di lavoro?",
+     "a": "Un'istituzione di difesa contro l'ansia",
+     "w": [
+      "Una macchina per produrre",
+      "Un luogo senza dinamiche inconsce",
+      "Un insieme di individui isolati"
+     ],
+     "ref": "Un'istituzione di difesa contro l'ansia."
+    },
+    {
+     "p": "Su che cosa punta la prospettiva umanistica di Carl Rogers?",
+     "a": "Sullo sviluppo delle potenzialità umane con relazioni empatiche",
+     "w": [
+      "Sui tempi di produzione",
+      "Sulle difese inconsce",
+      "Sulle reti geometriche"
+     ],
+     "ref": "Sullo sviluppo delle potenzialità umane con relazioni empatiche."
+    },
+    {
+     "p": "Che cosa analizza la prospettiva sistemico-relazionale?",
+     "a": "La comunicazione e i flussi informativi aziendali",
+     "w": [
+      "Solo i premi economici",
+      "Solo la carriera",
+      "Solo la fatica fisica"
+     ],
+     "ref": "La comunicazione e i flussi informativi aziendali."
+    },
+    {
+     "p": "Che cos'è la motivazione al lavoro?",
+     "a": "L'insieme dei fattori interni ed esterni che spingono a impegnarsi",
+     "w": [
+      "L'orario di lavoro",
+      "Il solo stipendio",
+      "La tecnica per misurare i tempi"
+     ],
+     "ref": "L'insieme dei fattori interni ed esterni che spingono a impegnarsi."
+    },
+    {
+     "p": "Quale motivazione è legata al piacere della propria attività e alla creatività?",
+     "a": "La motivazione intrinseca",
+     "w": [
+      "La motivazione estrinseca",
+      "Nessuna delle due",
+      "Solo quella legata ai premi"
+     ],
+     "ref": "La motivazione intrinseca."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Leader e leadership",
+   "items": [
+    {
+     "p": "Chi è il leader?",
+     "a": "Il punto di riferimento del gruppo, che ne influenza i comportamenti e ne gestisce le interazioni",
+     "w": [
+      "Chi lavora da solo",
+      "Chi non partecipa al gruppo",
+      "Solo chi ha lo stipendio più alto"
+     ],
+     "ref": "Il punto di riferimento del gruppo, che ne influenza i comportamenti e ne gestisce le interazioni."
+    },
+    {
+     "p": "Quanti stili di direzione individua Kurt Lewin?",
+     "a": "Tre",
+     "w": [
+      "Due",
+      "Quattro",
+      "Cinque"
+     ],
+     "ref": "Tre."
+    },
+    {
+     "p": "Nello stile autoritario, chi decide?",
+     "a": "Il capo, da solo, che assegna i compiti",
+     "w": [
+      "Tutto il gruppo",
+      "Ciascun membro per conto proprio",
+      "Nessuno"
+     ],
+     "ref": "Il capo, da solo, che assegna i compiti."
+    },
+    {
+     "p": "Quale stile si basa su partecipazione, coinvolgimento e consenso del gruppo?",
+     "a": "Lo stile democratico",
+     "w": [
+      "Lo stile autoritario",
+      "Lo stile permissivo",
+      "Nessuno dei tre"
+     ],
+     "ref": "Lo stile democratico."
+    },
+    {
+     "p": "Che cosa caratterizza lo stile permissivo?",
+     "a": "Una minima interferenza e la massima libertà ai membri",
+     "w": [
+      "Un controllo continuo del capo",
+      "Decisioni prese solo dal capo",
+      "Un gruppo che decide per consenso"
+     ],
+     "ref": "Una minima interferenza e la massima libertà ai membri."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Reti di comunicazione e conflitti",
+   "items": [
+    {
+     "p": "Chi ha individuato le reti di comunicazione a croce, a cerchio e a maglia?",
+     "a": "Bavelas",
+     "w": [
+      "Lewin",
+      "Maslow",
+      "Rogers"
+     ],
+     "ref": "Bavelas."
+    },
+    {
+     "p": "Per quali compiti sono efficienti le strutture centralizzate?",
+     "a": "Per i compiti semplici",
+     "w": [
+      "Per i compiti complessi",
+      "Per nessun compito",
+      "Solo per i compiti creativi"
+     ],
+     "ref": "Per i compiti semplici."
+    },
+    {
+     "p": "Per quali compiti sono ideali le strutture decentralizzate?",
+     "a": "Per i compiti complessi",
+     "w": [
+      "Per i compiti semplici",
+      "Per nessun compito",
+      "Solo per i compiti ripetitivi"
+     ],
+     "ref": "Per i compiti complessi."
+    },
+    {
+     "p": "Che cosa fa il conflitto costruttivo?",
+     "a": "Stimola il confronto aperto delle idee e porta a soluzioni positive",
+     "w": [
+      "Danneggia le relazioni",
+      "Alimenta l'ostilità",
+      "Riduce la produttività"
+     ],
+     "ref": "Stimola il confronto aperto delle idee e porta a soluzioni positive."
+    },
+    {
+     "p": "Qual è il ruolo chiave del leader nei conflitti?",
+     "a": "La negoziazione: mediare e trovare obiettivi comuni",
+     "w": [
+      "Ignorare il conflitto",
+      "Punire chi discute",
+      "Lasciare che il conflitto cresca"
+     ],
+     "ref": "La negoziazione: mediare e trovare obiettivi comuni."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Mobbing e burnout",
+   "items": [
+    {
+     "p": "Che cos'è il mobbing?",
+     "a": "Una persecuzione psicologica sistematica sul posto di lavoro",
+     "w": [
+      "Un premio per i lavoratori",
+      "Un tipo di contratto",
+      "Una tecnica di selezione"
+     ],
+     "ref": "Una persecuzione psicologica sistematica sul posto di lavoro."
+    },
+    {
+     "p": "Da chi può essere attuato il mobbing?",
+     "a": "Da colleghi o da superiori",
+     "w": [
+      "Solo dai clienti",
+      "Solo dai sindacati",
+      "Solo da sé stessi"
+     ],
+     "ref": "Da colleghi o da superiori."
+    },
+    {
+     "p": "Che cos'è il burnout?",
+     "a": "Una sindrome da esaurimento emotivo",
+     "w": [
+      "Una forma di motivazione",
+      "Uno stile di leadership",
+      "Una rete di comunicazione"
+     ],
+     "ref": "Una sindrome da esaurimento emotivo."
+    },
+    {
+     "p": "Chi colpisce soprattutto il burnout?",
+     "a": "Le professioni d'aiuto e chi è sottoposto a forti tensioni",
+     "w": [
+      "Solo chi non lavora",
+      "Solo i dirigenti",
+      "Nessuno"
+     ],
+     "ref": "Le professioni d'aiuto e chi è sottoposto a forti tensioni."
+    },
+    {
+     "p": "Quale tra questi è un sintomo del burnout?",
+     "a": "Cinismo e distacco mentale",
+     "w": [
+      "Entusiasmo crescente",
+      "Aumento dell'efficienza",
+      "Sentimento di grande adeguatezza"
+     ],
+     "ref": "Cinismo e distacco mentale."
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · Le applicazioni della psicologia del lavoro",
+   "items": [
+    {
+     "p": "A che cosa mira oggi la psicologia del lavoro?",
+     "a": "Al benessere globale nei luoghi di lavoro",
+     "w": [
+      "Solo all'efficienza produttiva",
+      "Solo ai profitti",
+      "Solo ai tempi di produzione"
+     ],
+     "ref": "Al benessere globale nei luoghi di lavoro."
+    },
+    {
+     "p": "Che cosa fanno orientamento, selezione e formazione?",
+     "a": "Fanno coincidere le attitudini delle persone con le esigenze dell'azienda",
+     "w": [
+      "Riducono gli stipendi",
+      "Eliminano i conflitti",
+      "Misurano i tempi di produzione"
+     ],
+     "ref": "Fanno coincidere le attitudini delle persone con le esigenze dell'azienda."
+    },
+    {
+     "p": "Che cos'è il counseling aziendale?",
+     "a": "Un servizio di ascolto per i lavoratori in momenti di difficoltà",
+     "w": [
+      "Un tipo di licenziamento",
+      "Una rete di comunicazione",
+      "Un esperimento di Mayo"
+     ],
+     "ref": "Un servizio di ascolto per i lavoratori in momenti di difficoltà."
+    },
+    {
+     "p": "Come avviene il monitoraggio del clima?",
+     "a": "Con questionari periodici",
+     "w": [
+      "Con il cronometro",
+      "Con la catena di montaggio",
+      "Con la lotteria"
+     ],
+     "ref": "Con questionari periodici."
+    },
+    {
+     "p": "A che cosa serve il monitoraggio del clima?",
+     "a": "A valutare il benessere e prevenire i rischi psicosociali",
+     "w": [
+      "A ridurre le pause",
+      "A controllare gli orari di uscita",
+      "A scegliere i colori degli uffici"
+     ],
+     "ref": "A valutare il benessere e prevenire i rischi psicosociali."
+    }
+   ]
+  }
+ },
+ "t_verifica": 2504.9,
+ "t_compiti": 2513.9,
+ "t_sigla_finale": 2508.9
+}
