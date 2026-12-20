@@ -1,0 +1,37 @@
+{
+ "tag": "scienze-umane-III-V-lez12",
+ "parti": {
+  "1": {
+   "titolo": "Norme, istituzioni, devianze e controllo",
+   "stato": "IN_MONTAGGIO",
+   "voci": "segnaposto"
+  }
+ },
+ "manca": "",
+ "serve_master": [
+  {
+   "quando": "20/12 17:00",
+   "testo": "voci da generare: ramo voci-scienze-umane-III-V-lez12, scambio/scienze-umane-III-V-lez12/testi_voci.json (23 voci, ~1600 parole). Nello stesso ramo quiz_argomenti.json (6x5 domande, da approvare). Nota: il prof rilegge le slide in ordine sparso, alcune slide tornano in piu' momenti: le mostro dove le dice (da segnalare nel rapporto). Intanto monto con segnaposto."
+  },
+  {
+   "quando": "20/12 17:53",
+   "testo": "Sono ferma in attesa delle 23 voci Kore (voci-scienze-umane-III-V-lez12/scambio/.../testi_voci.json). Appena arrivano in vox/, Sara mi risveglia e chiudo la consegna."
+  }
+ ],
+ "domande_sara": [],
+ "note": [
+  {
+   "quando": "20/12 16:50",
+   "testo": "avvio 20/12, modello approvato"
+  },
+  {
+   "quando": "20/12 17:18",
+   "testo": "Fatto: trascrizione, 6 argomenti, slide sincronizzate, riquadro prof, schede e mappe BES, quiz 6x5 e testi voci sul ramo voci-. In corso: render del prof e degli inserti con voci segnaposto. Manca: voci Kore dalla master, montaggio finale, dispensa, sottotitoli, controlli."
+  },
+  {
+   "quando": "20/12 17:53",
+   "testo": "Bozza completa con voci segnaposto (circa 51 min, 1 sola Parte): prof+slide, 6 argomenti con approfondimento, mappa, pillola, quiz; glossario, ripasso finale, mappa finale, verifica (10 domande dall'Excel), sigla finale, compiti. Pronti: compiti.json, quiz, dispensa A4, PDF mappe. Pipeline salvata sul ramo lavoro-scienze-umane-III-V-lez12. ASPETTO: le 23 voci Kore (ramo voci-) e l'ok ai quiz. Poi rifaccio gli inserti con le voci, codifica finale (sotto 400 MB), sottotitoli, controllo rapido, consegna su revisione-."
+  }
+ ],
+ "aggiornato": "2026-12-20 17:53:53"
+}
