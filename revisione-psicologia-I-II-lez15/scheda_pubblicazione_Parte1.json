@@ -1,0 +1,307 @@
+{
+ "materia": "Psicologia",
+ "titolo": "Psicologia · La ricerca nelle scienze umane: principi e procedure · Parte 1",
+ "durata_s": 2939.2,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Introduzione alla ricerca",
+   "inizio_s": 194.433,
+   "quiz_s": 1094.467
+  },
+  {
+   "n": 2,
+   "titolo": "Le tecniche dirette",
+   "inizio_s": 1099.467,
+   "quiz_s": 1854.133
+  },
+  {
+   "n": 3,
+   "titolo": "Tecniche indirette e metodo sperimentale",
+   "inizio_s": 1859.133,
+   "quiz_s": 2676.4
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Introduzione alla ricerca",
+   "items": [
+    {
+     "p": "Che cosa è, per la ricerca, un «problema»?",
+     "a": "Una situazione di mancanza o un fattore critico che richiede una soluzione",
+     "w": [
+      "Una domanda a cui nessuno potrà mai rispondere",
+      "Un errore commesso dal ricercatore",
+      "Una lite tra studiosi di discipline diverse"
+     ],
+     "ref": "Ogni indagine nasce sempre da un problema, ovvero da una situazione di «mancanza»."
+    },
+    {
+     "p": "Quali sono i tre momenti fondamentali di ogni ricerca?",
+     "a": "Analisi del problema, formulazione di un'ipotesi, verifica dell'ipotesi",
+     "w": [
+      "Raccolta dei fondi, stampa, pubblicazione",
+      "Osservazione, premio, archiviazione",
+      "Lettura, copiatura, memorizzazione"
+     ],
+     "ref": "Tre momenti fondamentali: l'analisi del problema, la formulazione di un'ipotesi e la verifica."
+    },
+    {
+     "p": "Nelle scienze umane la ricerca nasce spesso…",
+     "a": "da fattori critici che colpiscono i ricercatori, come il processo Eichmann per Milgram",
+     "w": [
+      "soltanto da emergenze sanitarie come le pandemie",
+      "soltanto dalla richiesta di un finanziatore",
+      "mai da problemi concreti"
+     ],
+     "ref": "La ricerca nasce da fattori critici, come l'esperimento di Milgram stimolato dal processo Eichmann."
+    },
+    {
+     "p": "L'ipotesi è…",
+     "a": "l'idea che guida il ricercatore, anticipando cosa cercare e in quale direzione procedere",
+     "w": [
+      "il risultato finale e definitivo della ricerca",
+      "l'elenco dei libri consultati",
+      "una legge già dimostrata da tutti"
+     ],
+     "ref": "L'ipotesi è l'idea che guida il ricercatore."
+    },
+    {
+     "p": "Un'affermazione è «oggettiva» quando…",
+     "a": "è verificabile e ripetibile da altri studiosi",
+     "w": [
+      "è definitiva e non si può discutere",
+      "è sostenuta da un'autorità",
+      "è condivisa da una sola persona"
+     ],
+     "ref": "Produrre affermazioni «verificabili e ripetibili» da altri studiosi."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Le tecniche dirette",
+   "items": [
+    {
+     "p": "L'osservazione in ambiente artificiale avviene…",
+     "a": "in laboratori attrezzati, per esempio con specchi unidirezionali",
+     "w": [
+      "nei contesti di vita quotidiana",
+      "soltanto per iscritto",
+      "senza alcun osservatore"
+     ],
+     "ref": "Ambiente artificiale: laboratori attrezzati con specchi unidirezionali."
+    },
+    {
+     "p": "Che cos'è l'osservazione partecipante?",
+     "a": "L'osservatore si mescola ai soggetti condividendone la vita",
+     "w": [
+      "L'osservatore guarda da lontano senza farsi vedere",
+      "L'osservatore fa domande scritte",
+      "L'osservatore usa solo strumenti di registrazione"
+     ],
+     "ref": "Partecipante: l'osservatore si mescola ai soggetti condividendone la vita."
+    },
+    {
+     "p": "Quale svantaggio presenta l'osservazione?",
+     "a": "Rischia di alterare il comportamento dei soggetti osservati",
+     "w": [
+      "Costa sempre troppo",
+      "Non permette mai di usare gli occhi",
+      "Funziona solo in laboratorio"
+     ],
+     "ref": "Non permette di indagare su troppi soggetti e rischia di alterare il comportamento."
+    },
+    {
+     "p": "Che cos'è il campione?",
+     "a": "Un gruppo ridotto che riproduce in piccolo le caratteristiche della popolazione",
+     "w": [
+      "L'intera popolazione di riferimento",
+      "Il primo soggetto intervistato",
+      "L'elenco delle domande"
+     ],
+     "ref": "Il campione riproduce in piccolo le caratteristiche dell'intera popolazione."
+    },
+    {
+     "p": "L'intervista è…",
+     "a": "un colloquio faccia a faccia tra ricercatore e soggetto, strutturato o non strutturato",
+     "w": [
+      "un elenco scritto di domande a risposta autonoma",
+      "un test standardizzato di intelligenza",
+      "un esperimento con gruppo di controllo"
+     ],
+     "ref": "L'intervista consiste in un colloquio faccia a faccia, strutturata o non strutturata."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Tecniche indirette e metodo sperimentale",
+   "items": [
+    {
+     "p": "Che cos'è il test in psicologia?",
+     "a": "Uno strumento standardizzato volto a misurare un tratto mentale o comportamentale",
+     "w": [
+      "Una domanda posta a voce",
+      "Un'osservazione in ambiente naturale",
+      "Un gruppo di controllo"
+     ],
+     "ref": "Il test è uno strumento standardizzato volto a misurare un determinato tratto."
+    },
+    {
+     "p": "Quale tra questi è un test proiettivo?",
+     "a": "Il test delle macchie di inchiostro di Rorschach",
+     "w": [
+      "Un test di intelligenza",
+      "Un questionario a risposta chiusa",
+      "Un'intervista strutturata"
+     ],
+     "ref": "Test proiettivi, come il celebre test di Rorschach."
+    },
+    {
+     "p": "Che cos'è la variabile indipendente?",
+     "a": "Il fattore manipolato dallo sperimentatore",
+     "w": [
+      "L'effetto misurato alla fine",
+      "Il gruppo di controllo",
+      "Il campione di soggetti"
+     ],
+     "ref": "La variabile indipendente è il fattore manipolato dallo sperimentatore."
+    },
+    {
+     "p": "Che funzione ha il gruppo di controllo?",
+     "a": "Non subisce variazioni e serve come termine di paragone",
+     "w": [
+      "Subisce la manipolazione della variabile indipendente",
+      "Sceglie le domande dell'esperimento",
+      "Raccoglie i dati al posto del ricercatore"
+     ],
+     "ref": "Il gruppo di controllo non subisce variazioni e funge da termine di paragone."
+    },
+    {
+     "p": "Che cosa evita la tecnica del doppio cieco?",
+     "a": "Che i preconcetti di soggetti e ricercatori alterino i risultati",
+     "w": [
+      "Che l'esperimento duri troppo",
+      "Che i soggetti siano troppi",
+      "Che si usi il gruppo di controllo"
+     ],
+     "ref": "Doppio cieco: né i soggetti né gli sperimentatori sanno chi è nel gruppo sperimentale."
+    }
+   ]
+  }
+ },
+ "t_verifica": 2824.967,
+ "verifica": {
+  "title": "Verifica finale · La ricerca nelle scienze umane: principi e procedure",
+  "soglia": 80,
+  "items": [
+   {
+    "p": "Da cosa prende avvio ogni tipo di ricerca?",
+    "a": "Da un problema, cioè da una situazione di mancanza",
+    "w": [
+     "Da una teoria già ampiamente dimostrata e accettata",
+     "Da un finanziamento pubblico o privato",
+     "Esclusivamente da un'emergenza planetaria o sanitaria"
+    ]
+   },
+   {
+    "p": "Qual è l'obiettivo principale di una ricerca in ogni disciplina scientifica?",
+    "a": "Incrementare le conoscenze relative ai fenomeni indagati",
+    "w": [
+     "Trovare sempre e comunque un'applicazione di tipo commerciale",
+     "Smentire sistematicamente le scoperte degli studiosi precedenti",
+     "Risolvere unicamente problemi di tipo logico e matematico"
+    ]
+   },
+   {
+    "p": "Nel percorso della ricerca, che cos'è l'ipotesi?",
+    "a": "Un'idea preliminare che guida la ricerca e che deve essere controllata empiricamente",
+    "w": [
+     "Una verità assoluta e definitiva che non ha bisogno di verifiche sul campo",
+     "L'insieme dei dati statistici raccolti alla fine dell'esperimento",
+     "Una legge scientifica universale già ampiamente approvata dalla comunità"
+    ]
+   },
+   {
+    "p": "Cosa si intende per \"metodologia della ricerca\"?",
+    "a": "Lo studio del metodo o delle procedure necessarie in una disciplina scientifica",
+    "w": [
+     "La fase finale di un esperimento in cui si redige la relazione scritta",
+     "L'analisi esclusiva dei problemi legati alla bioetica medica",
+     "La scelta del budget economico da assegnare a un team di scienziati"
+    ]
+   },
+   {
+    "p": "Quale importante fenomeno dimostrò lo psicologo Stanley Milgram con il suo celebre esperimento del 1961?",
+    "a": "Il principio di autorità può portare i soggetti a compiere azioni in contrasto con i loro valori morali",
+    "w": [
+     "La percezione visiva degli stimoli cambia a seconda dell'età dei soggetti studiati",
+     "I gemelli omozigoti sviluppano sempre la stessa identica personalità da adulti",
+     "L'apprendimento delle lingue straniere è più rapido durante l'infanzia"
+    ]
+   },
+   {
+    "p": "Quali sono le tre fasi essenziali che caratterizzano ogni ricerca secondo i concetti chiave del testo?",
+    "a": "Analisi del problema, formulazione di un'ipotesi e verifica dell'ipotesi",
+    "w": [
+     "Scelta dei partecipanti, somministrazione dei test e pubblicazione online",
+     "Raccolta dei fondi, acquisto dei macchinari e intervista ai testimoni",
+     "Studio della storia, osservazione naturalistica e sintesi dei dati numerici"
+    ]
+   },
+   {
+    "p": "Qual è la differenza fondamentale tra le tecniche \"dirette\" e quelle \"indirette\" di raccolta dei dati?",
+    "a": "Nelle tecniche dirette i dati si raccolgono dai soggetti interpellandoli o osservandoli, in quelle indirette tramite altri dati usati come indizi",
+    "w": [
+     "Le tecniche dirette si svolgono solo in laboratorio, mentre quelle indirette si fanno all'aperto",
+     "Le tecniche dirette usano i computer, mentre quelle indirette si basano solo su fogli di carta",
+     "Le tecniche dirette intervistano i bambini, mentre quelle indirette si rivolgono solo agli adulti"
+    ]
+   },
+   {
+    "p": "Nel contesto dell'esperimento, come viene definito il gruppo in cui la variabile indipendente non subisce variazioni?",
+    "a": "Gruppo di controllo",
+    "w": [
+     "Gruppo sperimentale",
+     "Gruppo proiettivo",
+     "Gruppo campione"
+    ]
+   },
+   {
+    "p": "Che cosa sono i test proiettivi in psicologia?",
+    "a": "Strumenti in cui si pone il soggetto di fronte a una situazione non strutturata chiedendogli di interpretarla liberamente",
+    "w": [
+     "Questionari a risposta chiusa utilizzati esclusivamente per calcolare il quoziente intellettivo",
+     "Esami clinici per verificare l'efficacia e la tossicità di un nuovo farmaco sul sistema nervoso",
+     "Prove fisiche ripetute per misurare i tempi di reazione agli stimoli visivi"
+    ]
+   },
+   {
+    "p": "In un esperimento, in che cosa consiste l'esperimento di copertura?",
+    "a": "Nel nascondere ai soggetti lo scopo reale dell'esperimento, celandolo sotto uno fittizio",
+    "w": [
+     "Nel proteggere gli strumenti di laboratorio da possibili interferenze elettriche",
+     "Nel ripetere la prova due volte per verificare se i risultati rimangono identici",
+     "Nel selezionare i partecipanti basandosi esclusivamente sulla loro classe sociale"
+    ]
+   }
+  ]
+ },
+ "t_compiti": 2840.633,
+ "compiti": {
+  "titolo": "Compiti",
+  "esercizi": [
+   {
+    "testo": "Spiega in cosa consiste la ricerca scientifica e quali sono i suoi tre momenti fondamentali, analizzando la differenza tra problemi concreti e teorici nelle scienze umane, il ruolo dell'ipotesi come guida preliminare e il significato di oggettività scientifica e condivisibilità dei risultati."
+   },
+   {
+    "testo": "Illustra la tecnica diretta dell'osservazione nelle scienze umane, distinguendo tra osservazione in ambiente naturale e in ambiente artificiale e tra osservazione partecipante e non partecipante, ed evidenzia quali sono i principali vantaggi e svantaggi di questo metodo."
+   },
+   {
+    "testo": "Descrivi le caratteristiche dell'inchiesta, spiegando la relazione tra popolazione e campione e le principali tecniche di campionamento (casuale semplice, stratificato e per quote), e confronta gli strumenti del questionario e dell'intervista nelle loro diverse tipologie."
+   },
+   {
+    "testo": "Analizza le tecniche indirette di indagine (test psicologici e questionari autodescrittivi) e illustra il funzionamento del metodo sperimentale, soffermandoti sulla relazione tra variabile indipendente e dipendente, sulla funzione del gruppo sperimentale e del gruppo di controllo e sulle tecniche per tutelare la validità dell'esperimento."
+   }
+  ]
+ }
+}
