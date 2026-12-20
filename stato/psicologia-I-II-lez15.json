@@ -1,19 +1,25 @@
 {
  "tag": "psicologia-I-II-lez15",
- "parti": {},
- "manca": "",
- "serve_master": [
-  {
-   "quando": "20/12 09:00",
-   "testo": "rifare 2 voci (nomi A5_APPROF_R2 e A2_MAPPA_R2, testi già sul ramo): A5_APPROF legge ad alta voce l'istruzione di stile all'inizio («per studenti BES e DSA dizione italiana cristallina…», dura 59 s invece di circa 45); A2_MAPPA ha somiglianza 0,84 e la trascrizione mostra «Linizio… l'servazione… cio losservatore»: sembra troncata. Le altre le uso."
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA",
+   "video": "Psicologia_Lez15_Parte1_1080p.mp4",
+   "durata_s": 2939.2,
+   "durata": "48:59.2",
+   "fotogrammi": 88175,
+   "fotogrammi_attesi": 88176,
+   "peso_MB": 363.6,
+   "vtt": "Psicologia_Lez15_Parte1.vtt"
   }
- ],
+ },
+ "manca": "niente. Da approvare: 3 quiz scritti da me; mappa 2 con partecipante/non partecipante scambiati dal docente",
+ "serve_master": [],
  "domande_sara": [],
  "note": [
   {
-   "quando": "20/12 09:25",
-   "testo": "montata con le voci vere; attendo solo A5_APPROF_R2 e A2_MAPPA_R2, poi codifica finale, controlli e consegna"
+   "quando": "20/12 11:57",
+   "testo": "Controllo rapido OK, consegna sul ramo revisione-psicologia-I-II-lez15"
   }
  ],
- "aggiornato": "2026-12-20 09:25:00"
+ "aggiornato": "2026-12-20 11:57:35"
 }
