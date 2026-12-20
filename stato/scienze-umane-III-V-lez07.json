@@ -2,7 +2,12 @@
  "tag": "scienze-umane-III-V-lez07",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "20/12 14:04",
+   "testo": "voci da generare: scambio/scienze-umane-III-V-lez07/testi_voci.json sul ramo voci-scienze-umane-III-V-lez07 (24 voci, Kore). Nota: il prof ha 5 mappe (non una): le disegno tutte, ognuna a fine del suo argomento; non c'è una 'mappa finale' unica e non la invento. Il quiz da 5 domande per argomento lo scrivo io dal materiale (servono approvazione)."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 20/12, modello approvato"
   }
  ],
- "aggiornato": "2026-12-20 13:57:14"
+ "aggiornato": "2026-12-20 14:04:21"
 }
