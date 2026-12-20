@@ -6,14 +6,15 @@ from core import *
 
 import content as K
 ORDER = ['SIGLA', 'COVER', 'INTRO']
-TLNAME = {'SIGLA': 'SIGLA', 'COVER': 'COVER', 'INTRO': 'INTRO1', 'GLOSS': 'GL', 'RIEPILOGO': 'RF', 'VERIFICA': 'VER', 'SIGLA_FINALE': 'SIGF'}
+TLNAME = {'SIGLA': 'SIGLA', 'COVER': 'COVER', 'INTRO': 'INTRO1', 'GLOSS': 'GL', 'RIEPILOGO': 'RF', 'VERIFICA': 'VER', 'SIGLA_FINALE': 'SIGF', 'MAPPA_M1': 'M1', 'MAPPA_MF': 'M2', 'COMPITI_INTRO': 'CI', 'COMPITI': 'CO'}
 for i in range(1, 6):
     ORDER += [f'TIT{i}']; TLNAME[f'TIT{i}'] = f'T{i}'
     for p in K.ORDINE[i]:
         nm = p if p.startswith('T') else 'APP_' + p
         ORDER.append(nm); TLNAME[nm] = ('D' + p[1:]) if p.startswith('T') else ('A%s' % p[1:])
+    if i == 5: ORDER.append('MAPPA_M1')
     ORDER += [f'RIP{i}', f'QZ{i}']; TLNAME[f'RIP{i}'] = f'P{i}'; TLNAME[f'QZ{i}'] = f'Q{i}'
-ORDER += ['GLOSS', 'RIEPILOGO', 'VERIFICA', 'SIGLA_FINALE']
+ORDER += ['GLOSS', 'RIEPILOGO', 'MAPPA_MF', 'VERIFICA', 'SIGLA_FINALE', 'COMPITI_INTRO', 'COMPITI']
 
 def meta(name):
     p = f'{PIECES}/{name}.json'

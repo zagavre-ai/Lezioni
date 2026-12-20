@@ -293,6 +293,105 @@ def build_verifica():
     out = f'{PIECES}/{name}.mp4'; video_dark(seq, N, out)
     return finish(name, N, out, mix(N, [(0.0, jingle('titolo'), 0.7), (lead + 1.0, A, 1.0)]))
 
+# ---------------- mappa del prof (una sola) ridisegnata BES ----------------
+MAP_TITLE = 'Quali sono le principali discipline delle Scienze umane?'
+PEACH = (255, 218, 196); STRAW = (255, 245, 196); MINT = (208, 240, 220); PEACH_B = (232, 140, 90); STRAW_B = (214, 180, 40); MINT_B = (70, 170, 110)
+CX = [270, 710, 1150, 1590]
+DISC = [('Psicologia', 'Comportamento\nprocessi mentali'), ('Antropologia', 'Popoli\nculture'), ('Sociologia', 'Strutture sociali\nistituzioni'), ('Metodologia della ricerca', 'Offre gli strumenti\nscientifici')]
+ROOT = (930, 330, 520, 90); L2Y = 530; L3Y = 800
+def _arrow(d, p0, p1, col=NAVY):
+    import math
+    ang = math.atan2(p1[1] - p0[1], p1[0] - p0[0]); L = 30
+    d.line([p0, (p1[0] - 22 * math.cos(ang), p1[1] - 22 * math.sin(ang))], fill=col, width=7)
+    for da in (2.6, -2.6):
+        pass
+    pts = [p1, (p1[0] - L * math.cos(ang - 0.45), p1[1] - L * math.sin(ang - 0.45)), (p1[0] - L * math.cos(ang + 0.45), p1[1] - L * math.sin(ang + 0.45))]
+    d.polygon(pts, fill=col)
+def _box(im, cx, cy, w, h, text, fill, border, on, size, kind='sb'):
+    d = ImageDraw.Draw(im); x0, y0 = cx - w // 2, cy - h // 2
+    lib.shadow(im, (x0, y0, x0 + w, y0 + h), 16, 12, (0, 6), 34)
+    d.rounded_rectangle((x0, y0, x0 + w, y0 + h), 16, fill=YEL if on else fill, outline=(255, 190, 0) if on else border, width=6 if on else 4)
+    lines = text.split('\n'); f = font(kind, size); lh = size + 10; yy = cy - len(lines) * lh // 2 + 2
+    for ln in lines:
+        d.text((cx - f.getlength(ln) / 2, yy), ln, font=f, fill=NAVY); lib.rec(ln, int(cx - f.getlength(ln) / 2), yy, size); yy += lh
+def map_frame(step=99, on=None, page=1, label='Mappa'):
+    """step: numero di elementi disegnati (0 radice, 1 disc1, 2 foglia1, ...). on: indice elemento acceso"""
+    im = lib.base(label, page, False); d = ImageDraw.Draw(im)
+    lib.title(im, MAP_TITLE, 186, maxw=1400, size=44)
+    # legenda in alto a destra
+    lx, ly = 1500, 150
+    for i, (nm, c, b) in enumerate([('Concetto centrale', PEACH, PEACH_B), ('Parole chiave', STRAW, STRAW_B), ('Esempi', MINT, MINT_B)]):
+        d.rounded_rectangle((lx, ly + i * 44, lx + 34, ly + i * 44 + 30), 8, fill=c, outline=b, width=3); d.text((lx + 48, ly + i * 44), nm, font=font('b', 26), fill=NAVY); lib.rec(nm, lx + 48, ly + i * 44, 26)
+    els = [('root',)]
+    for k in range(4): els += [('disc', k), ('leaf', k)]
+    rx, ry, rw, rh = ROOT
+    for i, e in enumerate(els):
+        if i > step: break
+        if e[0] == 'root': _box(im, rx, ry, rw, rh, 'Le scienze umane', PEACH, PEACH_B, on == i, 42, 'b')
+        elif e[0] == 'disc':
+            k = e[1]; _arrow(d, (rx + (CX[k] - rx) * 0.16, ry + rh // 2 + 8), (CX[k] - (CX[k] - rx) * 0.02, L2Y - 52 - 6)); _box(im, CX[k], L2Y, 380, 100, DISC[k][0] if k < 3 else 'Metodologia\ndella ricerca', STRAW, STRAW_B, on == i, 40, 'b')
+        else:
+            k = e[1]; _arrow(d, (CX[k], L2Y + 56), (CX[k], L3Y - 76)); _box(im, CX[k], L3Y, 380, 140, DISC[k][1], MINT, MINT_B, on == i, 38)
+    return im
+
+def build_mappa(name, vname, blocks, steps, hold=4.0, build=True):
+    """blocks: pezzi di testo in ordine; steps[k] = (step, on) mostrato quando la voce legge il blocco k"""
+    A = voice(vname); S = sentences(VOCI[vname])
+    assert ' '.join(blocks).replace('  ', ' ') == ' '.join(S), (blocks, S)
+    tm = voice_blocks(vname, blocks); lead = 0.8; page = pg(name)
+    vend = lead + len(A) / SR; N = nfr(vend + 0.6 + hold)
+    seq = Seq(name); seq.add(0, map_frame(steps[0][0], steps[0][1], page), 0)
+    for k in range(1, len(blocks)):
+        seq.add(lead + tm[k][0] - 0.1, map_frame(steps[k][0], steps[k][1], page), 3)
+    seq.add(vend + 0.3, map_frame(99, None, page), 4)
+    out = f'{PIECES}/{name}.mp4'; video_white(seq, N, out)
+    return finish(name, N, out, mix(N, [(lead, A, 1.0), (vend + 0.5, jingle('repaso'), 0.5)]))
+def build_mappa1():
+    bl = ['Le scienze umane si articolano in quattro discipline.', 'Psicologia:', 'comportamento e processi mentali.', 'Antropologia:', 'popoli e culture.', 'Sociologia:', 'strutture sociali e istituzioni.', 'Metodologia della ricerca:', 'offre gli strumenti scientifici.']
+    steps = [(0, 0), (1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 7), (8, 8)]
+    return build_mappa('MAPPA_M1', 'M1_MAPPA', bl, steps)
+def build_mappaF():
+    bl = ['Mappa finale della lezione.', 'Le scienze umane:', 'psicologia,', 'antropologia,', 'sociologia', 'e metodologia della ricerca.', 'Spiegare e comprendere la realtà con il metodo scientifico.']
+    steps = [(99, None), (99, 0), (99, 1), (99, 3), (99, 5), (99, 7), (99, None)]
+    return build_mappa('MAPPA_MF', 'MF_MAPPA', bl, steps)
+
+# ---------------- compiti ----------------
+COMPITI = ["Spiega qual è lo scopo principale dello studio delle Scienze umane e in che modo questa disciplina aiuta i giovani a comprendere le proprie esperienze quotidiane e la società contemporanea.",
+ "Metti a confronto le Scienze umane e le Scienze della natura, evidenziando sia le differenze relative al loro oggetto di studio sia gli obiettivi e i metodi che le accomunano.",
+ "Illustra il concetto di natura multi-causale del comportamento umano, descrivendo i tre fattori principali (biologici, ambientali e storici) che influenzano le azioni delle persone.",
+ "Definisci gli ambiti di indagine delle quattro discipline fondamentali che compongono le Scienze umane (Psicologia, Sociologia, Antropologia e Metodologia della ricerca) e spiega come si articola il percorso di studio nel primo biennio."]
+def build_compiti_intro():
+    name = 'COMPITI_INTRO'; N = nfr(3.5)
+    im = lib.dark_overlay_base(); d = ImageDraw.Draw(im)
+    lib.spaced(d, (160, 400), 'DA SVOLGERE', font('b', 28), (255, 200, 60, 255), 6)
+    d.text((160, 450), 'Compiti', font=font('t', 150), fill=(255, 255, 255, 255))
+    d.rounded_rectangle((160, 640, 330, 646), 3, fill=(80, 170, 255, 255))
+    seq = Seq(name); seq.add(0, im, 0)
+    out = f'{PIECES}/{name}.mp4'; video_dark(seq, N, out)
+    return finish(name, N, out, mix(N, [(0.0, jingle('titolo'), 0.8)]))
+
+def compiti_slide(pi, on, page=None):
+    im = lib.base('Compiti', page or pg(f'compiti{pi}'), False); y = lib.title(im, 'Compiti', 186, maxw=1700)
+    if pi < 2:
+        for k in (2 * pi, 2 * pi + 1):
+            h = lib.draw_card(im, 80, y, 1760, 'Compito %d' % (k + 1), COMPITI[k], 'on' if k == on else 'n'); y += h + 22
+    else:
+        h = lib.draw_card(im, 80, y, 1760, None, 'Svolgi i compiti qui sotto e premi «Consegna»: arrivano al docente nel tuo quaderno dei compiti.', 'on' if on == 4 else 'n', 44, 58); y += h
+        d = ImageDraw.Draw(im); d.rounded_rectangle((80, y + 40, 460, y + 130), 22, fill=BLUE); d.text((130, y + 62), 'Consegna', font=font('t', 46), fill=(255, 255, 255))
+    assert y < 980, (pi, y); return im
+
+def build_compiti():
+    name = 'COMPITI'; vname = 'COMPITI'; A = voice(vname); S = sentences(VOCI[vname])
+    blocks = [' '.join(S[0:2]), ' '.join(S[2:4]), ' '.join(S[4:6]), ' '.join(S[6:8]), S[8]]
+    assert len(S) == 9 and S[0] == 'Compito uno.'
+    tm = voice_blocks(vname, blocks); lead = 0.8; N = nfr(lead + len(A) / SR + 1.5)
+    seq = Seq(name); seq.add(0, compiti_slide(0, -1), 0)
+    for k in range(5):
+        pi = 0 if k < 2 else (1 if k < 4 else 2)
+        seq.add(lead + tm[k][0] - 0.1, compiti_slide(pi, k), 9 if k in (2, 4) else 3)
+    out = f'{PIECES}/{name}.mp4'; video_white(seq, N, out)
+    return finish(name, N, out, mix(N, [(lead, A, 1.0)]))
+
 # ---------------- sigle ----------------
 def build_sigla(path, name, gain=1.0):
     d = float(sh(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path]).stdout)

@@ -36,7 +36,10 @@ def pages():
                 Pz = K.PEZZI_PROF[p]
                 for si, sc in enumerate(Pz['scene']): grab(P.slide_cards(sc[1], None, Pz['label'], P.pg(f'{p}_{si}')))
             else: grab(P.approf_frame(p))
+        if i == 5: grab(P.map_frame(99, None, P.pg('MAPPA_M1')))
     for im in gloss_pages(): grab(im)
+    grab(P.map_frame(99, None, P.pg('MAPPA_MF'), 'Mappa finale'))
+    for pi in range(3): grab(P.compiti_slide(pi, -1))
     return L
 
 def pdf_from(L, path, titolo):
@@ -53,7 +56,16 @@ def pdf_from(L, path, titolo):
         c.drawText(t); c.showPage()
     c.save()
 
+def mappe_pdf():
+    lib.REC.clear(); im = P.cover_img(True, 5, None)
+    dd = ImageDraw.Draw(im); dd.rounded_rectangle((80, 196, 460, 262), 16, fill=lib.YEL)
+    dd.text((104, 200), 'MAPPE', font=lib.font('t', 56), fill=lib.NAVY); lib.rec('MAPPE', 104, 200, 56)
+    cov = list(lib.REC); lib.REC.clear()
+    mp = P.map_frame(99, None, 2, 'Mappa'); mt = list(lib.REC); lib.REC.clear()
+    pdf_from([(im, cov), (mp, mt)], f'{OUT}/Psicologia_Lez1_mappe_A4.pdf', 'Psicologia · Mappe · Introduzione alle scienze umane')
+
 if __name__ == '__main__':
     L = pages()
     pdf_from(L, f'{OUT}/Psicologia_Lez1_dispensa_A4.pdf', 'Psicologia · Introduzione alle scienze umane')
-    print('dispensa pagine', len(L))
+    print('dispensa pagine', len(L)); mappe_pdf()
+
