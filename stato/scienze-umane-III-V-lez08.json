@@ -2,7 +2,12 @@
  "tag": "scienze-umane-III-V-lez08",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "20/12 14:10",
+   "testo": "voci da generare: testi_voci.json (21 voci) sul ramo voci-scienze-umane-III-V-lez08. Note: nei MAPPE LEZIONE 8.pdf le mappe 2 (strategie di adattamento) e 3 (sviluppo industriale) non c'entrano con il video del prof: non le uso, dimmi se le vuoi. Nessuna immagine da generare. Sigla Scienze umane: uso quella del ramo scambio-mazzotti."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 20/12, modello approvato"
   }
  ],
- "aggiornato": "2026-12-20 13:57:34"
+ "aggiornato": "2026-12-20 14:10:53"
 }
