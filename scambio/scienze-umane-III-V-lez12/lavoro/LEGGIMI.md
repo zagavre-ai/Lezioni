@@ -1,0 +1,1 @@
+Lavoro di montaggio lezione 12 Scienze umane (pipeline). Ordine: trascrivi (trasc.json) → plan.py/build_prof.py → render_prof.py → build_inserts.py (con voci in work/vox/) → assemble.py → mux/loudnorm → vtt.py, deliver1.py, deliver2.py. Sorgenti dalla release scienze-umane-III-V-materiale. Percorsi di lavoro: /home/user/w (src, work, out).
