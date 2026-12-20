@@ -2,7 +2,12 @@
  "tag": "scienze-umane-III-V-lez02",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "20/12 01:09",
+   "testo": "voci da generare: 22 testi in scambio/scienze-umane-III-V-lez02/testi_voci.json sul ramo voci-scienze-umane-III-V-lez02. Nomi da pronunciare bene: Montaigne, Montesquieu, Diderot, Bougainville, Tylor, Frazer, Boas, Kwakiutl, Malinowski, Kula, Trobriand, Lévi-Strauss, Geertz, Marc Augé, Descola. Sigla Scienze umane ancora mancante: monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 20/12, modello approvato"
   }
  ],
- "aggiornato": "2026-12-20 01:01:24"
+ "aggiornato": "2026-12-20 01:09:47"
 }
