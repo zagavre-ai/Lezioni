@@ -1,11 +1,19 @@
 {
  "tag": "scienze-umane-III-V-lez03",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "voci Kore; sigla Scienze umane; approvazione quiz (quiz_argomenti.json)",
  "serve_master": [
   {
    "quando": "20/12 01:09",
    "testo": "voci da generare: 66 testi brevi (circa 1000 parole) su ramo voci-scienze-umane-III-V-lez03. Sigla Scienze umane non ancora presente: monto con segnaposto."
+  },
+  {
+   "quando": "20/12 10:14",
+   "testo": "consegna pronta su revisione-scienze-umane-III-V-lez03; leggi RAPPORTO_REVISIONE.md (sigla segnaposto, compiti mancanti, quiz da approvare)"
   }
  ],
  "domande_sara": [],
@@ -21,7 +29,11 @@
   {
    "quando": "20/12 02:00",
    "testo": "pronta, attende voci Kore (66 testi su voci-scienze-umane-III-V-lez03). Montata con segnaposto: 38 min, struttura controllata. Sigla Scienze umane: segnaposto."
+  },
+  {
+   "quando": "20/12 10:14",
+   "testo": "consegnata su revisione-scienze-umane-III-V-lez03: 39:40, 285 MB, controllo rapido ESITO OK. Da decidere: sigla Scienze umane (segnaposto), compiti assenti nella release, quiz da approvare, anomalia Homo sapiens (vedi rapporto)."
   }
  ],
- "aggiornato": "2026-12-20 02:00:52"
+ "aggiornato": "2026-12-20 10:14:12"
 }
