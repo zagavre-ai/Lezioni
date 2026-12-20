@@ -141,7 +141,7 @@ def make_all():
     add(scene('MF',dur,f'{B}/png/WHITE.png',ov,[voice_audio(vn,LEAD),TR]),'MAPPA_FINALE')
     # VERIFICA
     JOBS_R.append(mk('VER',f'<div class=eyebrow style="top:340px">Verifica finale</div><div class=big style="top:390px;font-size:88px">Verifica di sbarramento</div><div class=big style="top:620px;font-size:44px;font-weight:600;font-family:Figtree">10 domande · per continuare serve almeno l\'80% di risposte giuste</div>'))
-    add(scene('VER',6.5,'blue',[(f'{B}/png/VER.png',0.4,6.5)],[(f'{SND}/trans.wav',0,0.8,0.5,0.15),jingle('quiz',0.5,1.0)]),'VERIFICA')
+    add(scene('VER',6.0,'blue',[(f'{B}/png/VER.png',0.4,6.0)],[(f'{SND}/trans.wav',0,0.8,0.5,0.15),jingle('quiz',0.5,1.0)]),'VERIFICA')
     # SIGLA FINALE
     fin='/home/user/Lezioni/kit/sigle/Sigla_finale_5s_con_avviso_diritti.mp4'
     run(['ffmpeg','-v','error','-y','-i',fin,'-vf','scale=1920:1080,fps=30,format=yuv420p','-an','-c:v','libx264','-preset','veryfast','-crf','19','-r','30',f'{B}/seg/FIN.mp4'])

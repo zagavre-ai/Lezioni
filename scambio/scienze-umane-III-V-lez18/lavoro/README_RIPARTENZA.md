@@ -1,0 +1,4 @@
+# Ripartenza scienze-umane-III-V-lez18 (stato: montaggio con segnaposto pronto, attende le voci Kore)
+Pipeline derivata da quella della lezione 07 (stessa materia). Percorsi: /tmp/w/b (lavoro), /tmp/w/dl/video.mp4 (asset 912163110 della release scienze-umane-III-V-materiale), /tmp/w/tr/t.json (= trascrizione.json), /tmp/w/mat (PDF slide/mappe/xlsx/compiti).
+Servono anche in /tmp/w/b: bgloop.mp4 (fondo blu animato, generato con numpy), png/TRANSP.png, png/WHITE.png, sigla.mp4 (ramo scambio-mazzotti, scambio/mazzotti/sigle/Sigla_Scienze_umane_15s.mp4), clean.wav (highpass 80, afftdn nr=6, loudnorm -16 dal video).
+Passi: prof.py (pezzi del prof) -> mettere voci in vox/NOME.wav + trascrivi.py -> vox/NOME.json -> build.py -> handout.py -> subs.py -> controllo_rapido.py -> consegna su revisione-<tag>.

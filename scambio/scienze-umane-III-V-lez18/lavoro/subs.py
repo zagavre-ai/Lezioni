@@ -5,7 +5,7 @@ from prof import mapt
 prof=pickle.load(open(f'{B}/prof_res.pkl','rb'))
 tl=json.load(open(sys.argv[1])); out=sys.argv[2]
 start={n:(t,d) for n,t,d in tl}
-FIX=[(r'\bCorano\b','Corano'),(r'\bCoran\b','Corano'),(r'\bmis credente\b','miscredente'),(r'\bBuddhismo\b','buddismo'),(r'\bBuddismo\b','buddismo'),(r'\bTaoismo\b','taoismo'),(r'\bTheravada\b','Theravada'),(r'\bTerav\w+','Theravada'),(r'\bTao\b','Tao'),(r'\bShintoismo\b','shintoismo'),(r'\bcintoismo\b','shintoismo'),(r'\bcintoista\b','shintoista'),(r'\bShabbat\b','Shabbat'),(r'\bPesah\b','Pesach'),(r'\bHashanah\b','ha-Shanah'),(r'\bmaumento\b','Maometto'),(r'\bMaumento\b','Maometto'),(r'\bAmecca\b','Mecca'),(r'\bIl Nevim\b','I Nevi\'im'),(r'\bKetuvimer\b','Ketuvim'),(r'\bUpanishad\b','Upanishad'),(r'\bAllah\b','Allah')]
+FIX=[(r'\bKarl Mark\b','Karl Marx'),(r'\bMarks\b','Marx'),(r'\bDavide Riccardo\b','David Ricardo'),(r'\bLeve Ricardo\b','David Ricardo'),(r'\bRiccardo\b','Ricardo'),(r'\bGarity\b','Garraty'),(r'\bGarretti\b','Garraty'),(r'\bplus valore\b','plusvalore'),(r'\bquaternale\b','quaternario'),(r'\bdatistat\b','dati Eurostat'),(r'\bwelfare state\b','Welfare State'),(r'\bMaynar\b','Maynard'),(r'\bkeynes\b','Keynes'),(r'\bKeynesiana\b','keynesiana'),(r'\bbronze\b','bronzea'),(r'\basini in nido\b','asili nido'),(r'\basili inito\b','asili nido'),(r'\bfiudatori\b','feudatari'),(r'\bfeudatori\b','feudatari'),(r'\bTurnover\b','turn over'),(r'\bStem\b','STEM')]
 FILL=re.compile(r'^(um|uh|yeah|mm|okay|ok|allora|ecco|beh|cordo|cendo|sì|esatto|easy|la)\W*$',re.I)
 cues=[]
 def chunks(text,t0,t1):
@@ -22,7 +22,7 @@ def clean(s):
     for a,b in FIX: s=re.sub(a,b,s)
     return s.strip()
 # prof
-pc={'INTRO_PROF':0}|{f'PROF{k}':k for k in range(1,8)}
+pc={'INTRO_PROF':0}|{f'PROF{k}':k for k in range(1,5)}
 for lab,k in pc.items():
     if lab not in start: continue
     t0=start[lab][0]; r=prof[k]; a,b=__import__('prof').RANGES[k]
@@ -38,9 +38,10 @@ for lab,k in pc.items():
         chunks(tx,o0,o1)
 # Kore
 LEADS={'COPERTINA':('BENVENUTO',LEAD:=0.9),'ARGOMENTI':('ARGOMENTI',0.9),'GLOSSARIO':('GLOSSARIO',0.9),'RIPASSO_FINALE':('RIPASSO_FINALE',0.9),'COMPITI':('COMPITI',0.9)}
-for k in range(1,8):
+for k in range(1,5):
     LEADS[f'APPROF{k}']=(f'A{k}_APPROF',0.9);LEADS[f'RIPASSO{k}']=(f'P{k}_PILLOLA',3.4)
-for n,m in {1:1,2:4,3:5,4:6,5:7}.items(): LEADS[f'MAPPA{n}']=(f'M{n}_MAPPA',0.9)
+for n in range(1,5): LEADS[f'MAPPA{n}']=(f'M{n}_MAPPA',0.9)
+LEADS['MAPPA_FINALE']=('MAPPA_FINALE',0.9)
 for lab,(vn,ld) in LEADS.items():
     if lab not in start: continue
     ss=re.split(r'(?<=[.!?])\s+',VT[vn]); ts=anchor_times(vn,[' '.join(s.split()[:3]) for s in ss]) if False else None
