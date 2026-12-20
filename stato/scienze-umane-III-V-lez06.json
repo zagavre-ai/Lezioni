@@ -2,7 +2,12 @@
  "tag": "scienze-umane-III-V-lez06",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "20/12 14:05",
+   "testo": "voci da generare: 18 voci Kore su ramo voci-scienze-umane-III-V-lez06 (testi_voci.json). Intanto monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 20/12, modello approvato"
   }
  ],
- "aggiornato": "2026-12-20 13:56:59"
+ "aggiornato": "2026-12-20 14:05:41"
 }
