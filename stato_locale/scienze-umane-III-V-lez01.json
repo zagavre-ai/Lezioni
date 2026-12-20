@@ -2,7 +2,295 @@
  "tag": "scienze-umane-III-V-lez01",
  "parti": {
   "1": {
-   "stato": "IN_MONTAGGIO"
+   "stato": "REVISIONATA",
+   "voci": "kore",
+   "video": "Scienze_umane_Lez1_Parte1_1080p.mp4",
+   "durata_s": 2317.8,
+   "durata": "38:37.8",
+   "fotogrammi": 69531,
+   "fotogrammi_attesi": 69534,
+   "peso_MB": 325.6,
+   "vtt": "Scienze_umane_Lez1_Parte1_1080p.vtt",
+   "scheda": {
+    "materia": "Scienze umane",
+    "titolo": "Scienze umane · L'antropologia: lo studio degli esseri umani · Parte 1",
+    "durata_s": 2317.8,
+    "argomenti": [
+     {
+      "n": 1,
+      "titolo": "Introduzione all'antropologia",
+      "inizio_s": 104.52,
+      "quiz_s": 917.74
+     },
+     {
+      "n": 2,
+      "titolo": "Gli ambiti di indagine dell'antropologia",
+      "inizio_s": 921.74,
+      "quiz_s": 1441.0
+     },
+     {
+      "n": 3,
+      "titolo": "La cultura e la sua trasformazione",
+      "inizio_s": 1445.0,
+      "quiz_s": 1785.98
+     },
+     {
+      "n": 4,
+      "titolo": "L'antropologia sul campo",
+      "inizio_s": 1789.98,
+      "quiz_s": 2169.42
+     }
+    ],
+    "quiz": {
+     "Q1": {
+      "title": "Quiz 1 · Introduzione all'antropologia",
+      "items": [
+       {
+        "p": "Da quali termini greci deriva la parola «antropologia»?",
+        "a": "«anthropos» (uomo) e «logos» (discorso)",
+        "w": [
+         "«anthropos» (uomo) e «ethnos» (popolo)",
+         "«polis» (città) e «logos» (discorso)",
+         "«bios» (vita) e «logos» (discorso)"
+        ],
+        "ref": "La parola deriva dai termini greci anthropos («uomo») e logos («discorso»)."
+       },
+       {
+        "p": "Quale disciplina analizza il comportamento sociale della società in generale?",
+        "a": "La sociologia",
+        "w": [
+         "La psicologia",
+         "La biologia",
+         "L'antropologia"
+        ],
+        "ref": "La sociologia analizza il comportamento sociale della società in generale."
+       },
+       {
+        "p": "Che cosa significa «elaborare una cultura»?",
+        "a": "Modificare le condizioni naturali della vita introducendo regole",
+        "w": [
+         "Studiare il funzionamento del corpo umano",
+         "Raccogliere dati sul comportamento individuale",
+         "Descrivere soltanto le tradizioni popolari"
+        ],
+        "ref": "Elaborare una cultura significa modificare le condizioni naturali della vita introducendo regole matrimoniali, giuridiche, economiche, morali e religiose."
+       },
+       {
+        "p": "In quale Paese viene istituita nel 1855 la prima cattedra di antropologia?",
+        "a": "In Francia",
+        "w": [
+         "In Gran Bretagna",
+         "Negli Stati Uniti",
+         "In Italia"
+        ],
+        "ref": "Nel 1855 viene istituita in Francia la prima cattedra di antropologia, a Parigi."
+       },
+       {
+        "p": "Chi pubblica negli anni cinquanta dell'Ottocento i primi studi sui nativi americani?",
+        "a": "Henry Lewis Morgan",
+        "w": [
+         "Edward Burnett Tylor",
+         "Franz Boas",
+         "Marco Aime"
+        ],
+        "ref": "Negli Stati Uniti Henry Lewis Morgan pubblica i primi studi sui nativi americani."
+       }
+      ]
+     },
+     "Q2": {
+      "title": "Quiz 2 · Gli ambiti di indagine dell'antropologia",
+      "items": [
+       {
+        "p": "Come studia l'uomo l'antropologia fisica?",
+        "a": "Come essere biologico nel tempo e nello spazio",
+        "w": [
+         "Come produttore di cultura",
+         "Come membro di una società",
+         "Come soggetto di diritti"
+        ],
+        "ref": "L'antropologia fisica studia l'uomo come essere biologico nel tempo e nello spazio."
+       },
+       {
+        "p": "Come viene chiamata l'antropologia culturale in Francia?",
+        "a": "Etnologia",
+        "w": [
+         "Antropologia sociale",
+         "Paleoantropologia",
+         "Etnografia"
+        ],
+        "ref": "L'antropologia culturale è chiamata etnologia in Francia e antropologia sociale in Gran Bretagna."
+       },
+       {
+        "p": "Quale specializzazione studia la vita degli antichi ominidi nella preistoria?",
+        "a": "La paleoantropologia",
+        "w": [
+         "L'antropologia linguistica",
+         "L'antropologia della religione",
+         "L'antropologia urbana"
+        ],
+        "ref": "La paleoantropologia studia la vita degli antichi ominidi nella preistoria."
+       },
+       {
+        "p": "Che cosa studia l'antropologia linguistica?",
+        "a": "Il linguaggio e le relazioni tra lingua e cultura",
+        "w": [
+         "Le relazioni familiari",
+         "Le attività economiche",
+         "La religiosità e le ritualità"
+        ],
+        "ref": "L'antropologia linguistica studia il linguaggio e le relazioni tra lingua e cultura."
+       },
+       {
+        "p": "Quale di questi è un nuovo indirizzo dell'antropologia del XXI secolo?",
+        "a": "L'antropologia medica",
+        "w": [
+         "L'antropologia della parentela",
+         "La paleoantropologia",
+         "L'antropologia fisica"
+        ],
+        "ref": "Tra i nuovi filoni ci sono l'antropologia urbana, ambientale, medica e visiva."
+       }
+      ]
+     },
+     "Q3": {
+      "title": "Quiz 3 · La cultura e la sua trasformazione",
+      "items": [
+       {
+        "p": "Chi formula nel 1871 la prima definizione scientifica ed estesa di cultura?",
+        "a": "Edward Burnett Tylor",
+        "w": [
+         "Marco Aime",
+         "Henry Lewis Morgan",
+         "Bronisław Malinowski"
+        ],
+        "ref": "Nel 1871 l'antropologo britannico Edward Burnett Tylor formula la prima definizione scientifica ed estesa di cultura."
+       },
+       {
+        "p": "Che cosa si può dire dei popoli cosiddetti primitivi?",
+        "a": "Possiedono sistemi complessi di parentela, regole e visioni del mondo",
+        "w": [
+         "Sono privi di cultura",
+         "Hanno soltanto una cultura innata",
+         "Non hanno regole sociali"
+        ],
+        "ref": "Non esistono popoli privi di cultura: anche le società definite primitive possiedono sistemi complessi di parentela, regole e visioni del mondo."
+       },
+       {
+        "p": "Come si acquisisce la cultura?",
+        "a": "Viene trasmessa e appresa attraverso precisi processi",
+        "w": [
+         "È innata",
+         "Si eredita con i geni",
+         "Compare da sola con l'età"
+        ],
+        "ref": "La cultura non è innata: viene trasmessa e appresa."
+       },
+       {
+        "p": "Come si chiama la trasmissione culturale dai genitori ai figli?",
+        "a": "Verticale o discendente",
+        "w": [
+         "Orizzontale",
+         "Ascendente",
+         "Laterale"
+        ],
+        "ref": "La trasmissione verticale o discendente avviene dai genitori ai figli."
+       },
+       {
+        "p": "Che cosa dimostra il caso di Victor?",
+        "a": "Che l'essere umano ha assoluto bisogno di cultura e di socializzazione",
+        "w": [
+         "Che il linguaggio è innato",
+         "Che l'ambiente non influenza lo sviluppo",
+         "Che la cultura passa solo dai giovani agli adulti"
+        ],
+        "ref": "Il caso di Victor dimostra che l'essere umano biologico ha assoluto bisogno della cultura e della socializzazione per svilupparsi appieno."
+       }
+      ]
+     },
+     "Q4": {
+      "title": "Quiz 4 · L'antropologia sul campo",
+      "items": [
+       {
+        "p": "Quale antropologo viene citato a proposito dell'antropologia sul campo?",
+        "a": "Marco Aime",
+        "w": [
+         "Franz Boas",
+         "Edward Burnett Tylor",
+         "Henry Lewis Morgan"
+        ],
+        "ref": "Come evidenzia l'antropologo Marco Aime, l'antropologia è una disciplina di confine."
+       },
+       {
+        "p": "Su che cosa si fonda l'antropologia come disciplina di confine?",
+        "a": "Sull'esperienza diretta e sull'osservazione",
+        "w": [
+         "Su regole fisse e manuali rigidi",
+         "Soltanto sui testi scritti",
+         "Soltanto su questionari"
+        ],
+        "ref": "L'antropologia si fonda sull'esperienza diretta e sull'osservazione."
+       },
+       {
+        "p": "Perché la ricerca sul campo non può basarsi su regole fisse?",
+        "a": "Perché la costruzione di legami sociali è soggettiva, variabile e imprevedibile",
+        "w": [
+         "Perché le comunità sono tutte uguali",
+         "Perché l'osservazione è inutile",
+         "Perché il ricercatore deve restare neutrale"
+        ],
+        "ref": "La ricerca sul campo non può basarsi su regole fisse o manuali rigidi, poiché la costruzione di legami sociali è per sua natura soggettiva, variabile e imprevedibile."
+       },
+       {
+        "p": "Che cosa significa «posizionamento» del ricercatore?",
+        "a": "Essere consapevole di come vede il mondo e di come viene percepito dalla comunità ospitante",
+        "w": [
+         "Scegliere il luogo più comodo per lavorare",
+         "Non farsi mai coinvolgere",
+         "Seguire un manuale rigido"
+        ],
+        "ref": "Il ricercatore deve essere consapevole del proprio posizionamento e di come viene percepito dalla comunità ospitante."
+       },
+       {
+        "p": "Quali elementi personali possono influenzare l'accesso a una comunità?",
+        "a": "Genere, età e nazionalità",
+        "w": [
+         "Altezza, peso e colore degli occhi",
+         "Titolo di studio, reddito e professione",
+         "Lingua madre, religione e hobby"
+        ],
+        "ref": "Elementi come il genere, l'età e la nazionalità influenzano e possono favorire o ostacolare l'accesso a una comunità."
+       }
+      ]
+     }
+    }
+   },
+   "timeline": [
+    [
+     "T1",
+     104.52,
+     4.0
+    ],
+    [
+     "Q1",
+     917.74,
+     4.0
+    ],
+    [
+     "T2",
+     921.74,
+     4.0
+    ],
+    [
+     "T3",
+     1445.0,
+     4.0
+    ],
+    [
+     "T4",
+     1789.98,
+     4.0
+    ]
+   ]
   }
  },
  "manca": "voci Kore, sigla Scienze umane, quiz da approvare, codifica finale e controlli",
@@ -33,7 +321,11 @@
   {
    "quando": "20/12 01:58",
    "testo": "pronta con voci segnaposto (36,6 min); attende 17 voci Kore e sigla; sorgenti su revisione-scienze-umane-III-V-lez01/lavoro"
+  },
+  {
+   "quando": "20/12 11:06",
+   "testo": "Consegna su revisione-scienze-umane-III-V-lez01/consegna: 38,6 min, 311 MB, rapido ESITO OK (-16,4 LUFS, -1,0 dBTP), jingle quiz scarto 0,0, sigla vera inserita. Da approvare: 20 domande dei quiz scritte da me. Vedi RAPPORTO_REVISIONE.md (limiti dichiarati)."
   }
  ],
- "aggiornato": "2026-12-20 01:58:27"
+ "aggiornato": "2026-12-20 11:06:40"
 }
