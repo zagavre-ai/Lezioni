@@ -115,7 +115,7 @@ def make_all():
             add(scene(f'MAP{n}',dur,f'{B}/png/WHITE.png',ov,[voice_audio(vn,LEAD),TR]),f'MAPPA{n}')
         # pillola
         vn=f'P{k}_PILLOLA'; lines=sentences(vn,1)
-        ts,dur,ovn=lines_scene(f'PIL{k}',vn,'Ripasso',TOPICS_T[k],lines,3.4,1.2)
+        ts,dur,ovn=lines_scene(f'PIL{k}',vn,'Ripasso',TOPICS_T[k],lines,3.4,1.2,fs=40)
         add(finalize_lines(f'PIL{k}',vn,ts,dur,ovn,3.4,'repaso',trans=False),f'RIPASSO{k}')
         # quiz
         nm=f'QZ{k}'; JOBS_R.append(mk(nm,f'<div class=eyebrow style="top:330px">Quiz · 5 domande</div><div class=big style="top:380px;font-size:88px">{H.escape(TOPICS_T[k])}</div><div class=big style="top:640px;font-size:44px;font-weight:600;font-family:Figtree">Per continuare serve almeno l\'80% di risposte giuste</div>'))
@@ -172,7 +172,11 @@ def make_all():
 def assemble(out):
     lst=f'{B}/seg/concat_v.txt'; open(lst,'w').write(''.join(f"file '{s['mp4']}'\n" for s in scenes))
     lw=f'{B}/seg/concat_a.txt'; open(lw,'w').write(''.join(f"file '{s['wav']}'\n" for s in scenes))
-    run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',lw,'-c','copy',f'{B}/final_audio.wav'])
+    run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',lw,'-c','copy',f'{B}/mix_raw.wav'])
+    r=subprocess.run(['ffmpeg','-hide_banner','-i',f'{B}/mix_raw.wav','-af','loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr
+    m=json.loads(r[r.rindex('{'):r.rindex('}')+1])
+    ln=f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,alimiter=limit=0.85:level=false"
+    run(['ffmpeg','-v','error','-y','-i',f'{B}/mix_raw.wav','-af',ln,'-ar','48000',f'{B}/final_audio.wav'])
     run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',lst,'-i',f'{B}/final_audio.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',out])
 if __name__=='__main__':
     from PIL import Image
