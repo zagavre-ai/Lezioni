@@ -5,8 +5,8 @@ Chat di produzione `psicologia-I-II-lez03` · 19/12 · modello approvato (Psicol
 | Voce | Valore |
 |---|---|
 | File | `Psicologia_Lez03_Parte1_1080p.mp4`, 1920×1080, 30 fps, x264 veryfast CRF 21, AAC 192k 48 kHz |
-| Durata | 49,53 min (2971,5 s) · una sola Parte (lezione sotto i 50 min con il solo materiale del prof: non allungata) |
-| Peso | 293 MB (4 pezzi da 90 MB + `.sha256` del file intero) |
+| Durata | 50,84 min (3050,7 s) · una sola Parte (lezione sotto i 50 min con il solo materiale del prof: non allungata) |
+| Peso | 306 MB (4 pezzi da 90 MB + `.sha256` del file intero) |
 | Volume | −16,8 LUFS · picco −1,7 dBTP |
 | Controllo rapido | **ESITO OK** (nessuna pausa muta > 2,5 s, nessun nome nel piè di pagina, nessuna scheda con fasce, nessuna schermata uguale > 3 min) |
 | Scatto jingle quiz | 7 quiz su 7 a +0,003 s (`controllo_jingle.txt`) |
@@ -28,7 +28,7 @@ Vedi `tabella_tagli.md`. Tutti i pezzi finiscono su frase intera. D04 e D07/D08 
 - **Date e dati da confermare col prof:** nessun dato in contrasto tra PDF e voce. «Penrose 1958», «Gestalt 1912», «Ames 1946» riportati come dice il prof.
 
 ## 5. Cosa NON c'è / cosa NON è verificato (onestà)
-- **Approfondimenti degli argomenti 2 e 4 mancano**: voci `AN2` e `AN4` richieste alla master (ramo `voci-…`) non ancora arrivate. Scene pronte nel progetto; basta rimontare. Gli altri argomenti hanno almeno un approfondimento (AN1, AN3, AN5, AN6+AN7, AN8).
+- Approfondimenti: ora tutti e 7 gli argomenti ne hanno almeno uno (AN2 e AN4 aggiunti il 20/12 con le voci della master: somiglianza 0,99, bordo 0,0).
 - **Nessuna mappa del prof** (release `psicologia-I-II-materiale` non pubblicata): ogni argomento si chiude con la pillola di ripasso. Niente PDF mappe.
 - **Nessun compito** (il prof non ne ha dati): niente intro «Compiti», niente `compiti.json`.
 - Voci R1–R7 e FIN1 (vecchie, di novembre) non usate; nessuna lettura delle domande dei quiz.
@@ -48,11 +48,11 @@ Agente separato (solo foglio, json, tabelle, quiz, timeline, campione .vtt). Esi
 2. «Taglio a metà frase» D04/D05/D07: la tabella `tabella_tagli.md` è stata rigenerata dopo i tagli sulla parola. D07 ora finisce su «Denso di angoscia.»; D04 su «…abbiate capito, d'accordo, ecco,» e D05 su «…dell'occhio, d'accordo» (frase completa, la trascrizione non mette il punto). Non riascoltati uno a uno: **da riascoltare dalla master**.
 3. Compiti: nel materiale della release ci sono solo video, PDF ed Excel delle domande; nessun compito. **Da confermare dalla master.**
 4. Verifica: nel video è la scheda di 3,9 s col jingle (come i quiz); il test a 10 domande è in `verifica_finale.json` per la pagina.
-5. AN2 e AN4 mancano (voci non arrivate).
+5. AN2 e AN4: aggiunti il 20/12, risolto.
 7. Card: i punti segnalati (24:38, 14:38) sono dentro ±1 s o campionati sul segmento sbagliato; non ricontrollati.
 8. Sottotitoli: errori di trascrizione noti, non rivisti.
 9. Quiz: risposta giusta spesso la più lunga e distrattori deboli in Q6/Q7: migliorie possibili. «Enrico Bellone» è nell'Excel del prof.
-10–11. Pillole a 4–6 righe a fine voce (foglio ne mostra una parte). CRF 21 scelto per stare sotto i 400 MB nella prima prova; margine ora c'è (293 MB), non rifatto.
+10–11. Pillole a 4–6 righe a fine voce (foglio ne mostra una parte). CRF 21 scelto per stare sotto i 400 MB nella prima prova; margine ora c'è (306 MB), non rifatto.
 
 ## 7. File consegnati
 Video a pezzi + sha256 · `.vtt` · `timeline_Parte1.json` · `scheda_pubblicazione_Parte1.json` · `quiz_argomenti.json` · `verifica_finale.json` · `Psicologia_Lez03_dispensa.pdf` · `foglio_fotogrammi_*.jpg` · `controllo_rapido_*.json` · `controllo_jingle.txt` · `tabella_tagli.md` · `tabella_card.md`.
