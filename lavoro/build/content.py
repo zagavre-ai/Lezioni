@@ -3,7 +3,7 @@ from cards import SLIDES,ACTS,BLK
 S=json.load(open('/tmp/claude-0/w/trasc.json'))
 LEAD=0.8
 D={'D0':dict(a=0.45,b=49.9,lead=0.0),
-   'D1':dict(a=51.77,b=695.4),'D2A':dict(a=699.7,b=1212.6),'D2B':dict(a=1214.7,b=1449.0),'D3':dict(a=1451.2,b=1661.6),
+   'D1':dict(a=51.77,b=695.4),'D2A':dict(a=699.7,b=1213.0),'D2B':dict(a=1214.7,b=1449.0),'D3':dict(a=1451.2,b=1661.6),
    'D4':dict(a=1663.85,b=1949.75),'D5':dict(a=1950.7,b=2187.4)}
 SIL=json.load(open('/home/user/work/sil.json'))
 def cuts(blk):
