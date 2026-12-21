@@ -82,3 +82,49 @@ def quiz(pid,k,n,q,opts,right,tagname='QUIZ',dur=9.0,long=False):
     return scene(pid,D,dur,au,au,[0,T['q'],*T['o'],T['rev']])
 if __name__=='__main__':
     pass
+
+# ------------------------------------------------------------ altre schede
+def titolo_n(pid,title,dur=3.6,jingle='titolo'):
+    return scene(pid,{'kind':'titolo','title':title,'tag':''},dur,[],[(J(jingle),0.3,-6)],[0.3,0.4,0.9,1.5])
+def glossario(pid,voce='GLOSSARIO'):
+    s=split_sents(TESTO[voce]); lines=[]
+    for x in s[1:]:
+        a,b=x.split(':',1); lines.append('<b style="font-family:FigB;color:#FFE600">'+a+'</b>: '+b.strip())
+    d=vdur(voce); st=sent_times(voce,s,0.9)[1:]
+    steps=[[a,(st[i+1] if i+1<len(st) else 0.9+d)+0.1] for i,a in enumerate(st)]
+    D={'kind':'glossario','tag':'GLOSSARIO','title':'Le parole della lezione','lines':lines,'steps':steps}
+    au=vox_ev(voce,0.9)+[(J('repaso'),0.2,-6)]
+    return scene(pid,D,0.9+d+1.5,au,au,[0]+[x[0] for x in steps])
+def compiti(pid,voce='COMPITI'):
+    s=split_sents(TESTO[voce]); d=vdur(voce); st=sent_times(voce,s,0.9)
+    cards=[("Che cos'è il confezionamento industriale e quali sono le principali fasi che portano dalla ricezione delle sagome alla realizzazione del capo finito?",[0]),
+     ("Come vengono classificati i punti di cucitura e le cuciture? Descrivi le principali classi e le loro funzioni.",[1,2]),
+     ("Quali sono le caratteristiche e le funzioni delle impunture, delle cerniere, dei passanti e dei fascioni (cinture) nel confezionamento di un capo?",[3]),
+     ("Perché la scheda del ciclo di confezione è importante nella produzione industriale e quali elementi contribuiscono a garantire una confezione di qualità?",[4]),
+     ("Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti.",[5])]
+    steps=[]
+    for txt,ix in cards:
+        a=st[ix[0]]; nx=ix[-1]+1; b=st[nx] if nx<len(st) else 0.9+d; steps.append([a,b+0.1])
+    D={'kind':'compiti','tag':'COMPITI','lines':[c[0] for c in cards],'steps':steps,'h':170,'fs':38}
+    au=vox_ev(voce,0.9)
+    return scene(pid,D,0.9+d+1.8,au,au,[0]+[x[0] for x in steps])
+def spiegone(pid,voce='SPIEGONE',maps=None,pages=None):
+    s=split_sents(TESTO[voce]); d=vdur(voce); st=sent_times(voce,s,0.9)
+    # pagine: (titolo, indici frasi, mappa)
+    P=[];ends=[]
+    for ti,(title,ix,img) in enumerate(pages):
+        a=st[ix[0]]; nx=ix[-1]+1; b=st[nx] if nx<len(st) else 0.9+d+0.3
+        lines=[s[i] for i in ix]; steps=[[st[i],(st[i+1] if i+1<len(st) else 0.9+d)+0.1] for i in ix]
+        P.append({'title':title,'lines':lines,'steps':steps,'t0':a-0.3 if ti else 0,'t1':b,'img':img,'fs':36})
+    D={'kind':'multi','tag':'RIPASSO DELLA PARTE PRECEDENTE','pages':P}
+    au=vox_ev(voce,0.9)
+    return scene(pid,D,0.9+d+1.5,au,au,[0]+[x[0] for p in P for x in p['steps']]+[p['t0'] for p in P])
+def verifica(pid_prefix,voce='VERIFICA'):
+    V=json.load(open(W+'dati/verifica_finale.json'))['domande']; out=[]
+    out.append(linee(pid_prefix+'_intro','VERIFICA DI SBARRAMENTO','Verifica finale',voce,jingle='quiz'))
+    for k,q in enumerate(V):
+        wrong=q['sbagliate'][:2]; pos=(k*2+1)%3; opts=wrong[:pos]+[q['corretta']]+wrong[pos:]
+        L=max(len(o) for o in opts)+len(q['domanda'])
+        dur=11.0 if L<260 else (15.0 if L<520 else 19.0)
+        out.append(quiz(f'{pid_prefix}_{k+1:02d}',k+1,len(V),q['domanda'],opts,pos,tagname='VERIFICA FINALE',dur=dur,long=True))
+    return out

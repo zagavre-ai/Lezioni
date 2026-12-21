@@ -7,4 +7,7 @@ def _load():
         d[n]=[M+i for i in imgs]
     return d
 D=_load()
-def images_for(page): return D.get(page,[])
+OVR={5:[5,7],6:[],8:[14,15],13:[22,23]}
+def images_for(page):
+    if page in OVR: return [M+'image%d.png'%i for i in OVR[page]]
+    return D.get(page,[])

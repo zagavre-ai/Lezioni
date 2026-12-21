@@ -48,6 +48,13 @@ M['A5']=dict(q=Q4,voce='A5_MAPPA',nodes=[
  dict(id='H2',cls='h',t='FATTORI DI QUALITÀ',x=1360,y=290,w=520,s=1),
  dict(id='D2',cls='d',col='men',x=1360,y=395,w=520,groups=[L('Scelte tecniche',['Cucirino adeguato al tessuto','Ago proporzionato al materiale']),L('Esecuzione',['Corretta tensione del filo','Affrancatura','Assenza di fili volanti']),L('Controllo e stiro',['Stiro intermedio','Stiro finale','Collaudo finale','Verifica misure con tabella tecnica'])],gs=[1,1,1],s=3)],
  edges=[('C','H1'),('C','H2'),('H1','D1'),('H2','D2')])
+M['FIN']=dict(q="Che cos'è il confezionamento e come si arriva al capo finito?",voce='MAPPA_FINALE',nodes=[
+ dict(id='C',cls='c',t='CONFEZIONAMENTO',x=560,y=250,w=800,s=1),
+ dict(id='H1',cls='h',t='CONFEZIONAMENTO INDUSTRIALE',x=60,y=520,w=420,s=1),
+ dict(id='H2',cls='h',t='PUNTI DI CUCITURA E CUCITURE',x=520,y=520,w=420,s=1),
+ dict(id='H3',cls='h',t='MACCHINE DA CUCIRE E AUTOMAZIONE',x=980,y=520,w=420,s=1),
+ dict(id='H4',cls='h',t='COMPONENTI STANDARDIZZATI E QUALITÀ',x=1440,y=520,w=420,s=1)],
+ edges=[('C','H1'),('C','H2'),('C','H3'),('C','H4')])
 # ordine delle frasi: il gruppo D1 di A5 ha 6 gruppi con sentenze 4,2,4,1,2,1: i campi gs sono le frasi per gruppo
 
 def mappa(pid,key,jingle=None):
