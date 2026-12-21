@@ -8,12 +8,12 @@ Tag `scienze-umane-III-V-lez01` · materia esatta «Scienze umane» · docente: 
 - `quiz_argomenti.json` (4 quiz × 5 domande), `verifica_finale.json` (10 domande dal test Excel del docente, soglia 80).
 - `Scienze_umane_Lez1_dispensa_A4.pdf` (29 pagine, testo invisibile), `Scienze_umane_Lez1_MAPPE_A4.pdf` (5 pagine).
 - `foglio_fotogrammi_*.jpg`, `controllo_rapido_*.json`, `tabella_tagli.md`.
-- Compiti: **il docente non ne ha dati**, quindi niente `compiti.json` né intro «Compiti».
+- `compiti.json`: i 4 compiti del docente (`LEZIONE 1.pdf` della release), parole esatte.
 
 ## Misure (sul video finale)
-- 1920×1080, 30 fps, durata 2317,8 s (38,63 min), fotogrammi = durata × 30; peso ~310 MB.
-- Controllo rapido sul file finale: **ESITO OK**, volume −16,4 LUFS, picco −1,0 dBTP, ERRORI nessuno. Pause mute: nessuna. Schermate ferme oltre 3 min: nessuna. Titolo in copertina 5/5. Nome del docente nel piè di pagina: no.
-- Jingle `quiz.wav` a +0,5 s dall'inizio delle schede Q1–Q4: scarto +0,002 s (controllo_jingle).
+- 1920×1080, 30 fps, durata 2399,7 s (40,0 min), fotogrammi = durata × 30; peso ~328 MB.
+- Controllo rapido sul file finale: **ESITO OK**, volume −16,6 LUFS, picco −2,1 dBTP, ERRORI nessuno. Pause mute: nessuna. Schermate ferme oltre 3 min: nessuna. Titolo in copertina 5/5. Nome del docente nel piè di pagina: no.
+- Jingle `quiz.wav` a +0,5 s dall'inizio delle schede Q1–Q4: scarto +0,003 s (controllo_jingle).
 - Timbro della voce del docente (>4 kHz rispetto a >100 Hz): originale −17,6 dB, finale −18,4 dB (limite −9…−20).
 - Pause del docente: nessuna oltre 2,5 s nell'originale, nulla da accorciare.
 - Sigla: **vera** «Sigla_Scienze_umane_15s.mp4» della master (ramo `scambio-mazzotti`). Sigla finale del kit con avviso diritti.
@@ -22,7 +22,7 @@ Tag `scienze-umane-III-V-lez01` · materia esatta «Scienze umane» · docente: 
 Vedi `tabella_tagli.md`: D0 …«cominciamo dall'antropologia.» · D1 …«della materia, d'accordo?» · D2 …«concetti fondamentali.» · D3 …«definizione stessa di cultura.» · D4 …«in noi in quanto animali.» · D5 …«ritroveremo sempre di più più avanti.» Frase finita: sì per tutti.
 
 ## Struttura
-Sigla · copertina + introduzione (D0, ≤3 min) · 4 argomenti, ciascuno con titolo+jingle, docente con slide a card intere, approfondimenti animati con voce Kore (2 nel primo argomento, 1 negli altri), mappa del docente costruita ramo per ramo, pillola con `repaso.wav`, quiz da 5 domande · glossario (12 termini) · ripasso finale · verifica di sbarramento · sigla finale. Pagine numerate 1–29, identiche nella dispensa.
+Sigla · copertina + introduzione (D0, ≤3 min) · 4 argomenti, ciascuno con titolo+jingle, docente con slide a card intere, approfondimenti animati con voce Kore (2 nel primo argomento, 1 negli altri), mappa del docente costruita ramo per ramo, pillola con `repaso.wav`, quiz da 5 domande · glossario (12 termini) · ripasso finale · verifica di sbarramento · sigla finale · intro «Compiti» (3,5 s, jingle `titolo.wav`) · compiti del docente letti dalla voce Kore (una sola voce `COMPITI`), uno alla volta col bordo giallo, con la riga finale «Svolgi i compiti qui sotto e premi Consegna…». Il nome del docente non è mai detto né scritto. Pagine numerate 1–29, identiche nella dispensa.
 
 ## Anomalie e correzioni (da ricontrollare dalla master)
 - Napoleone: la trascrizione automatica dà «Napoleone II»; nei sottotitoli compare «Napoleone III» (05:54). La master controlli sull'audio cosa dice il docente.
@@ -41,3 +41,6 @@ Sigla · copertina + introduzione (D0, ≤3 min) · 4 argomenti, ciascuno con ti
 - **Controllo separato (§11):** svolto da un agente distinto, leggero (foglio, json, sha256, PDF, vtt, quiz): nessun difetto. Limite: il foglio dei fotogrammi arriva a 37:49, quindi glossario, verifica e sigla finale non sono visibili sul foglio; il controllo rapido ha però trovato sigla finale e nessuna pausa muta.
 - Immagini esterne: nessuna usata (fonti: nessuna). Le slide sono ridisegnate dal materiale del docente; le sue slide originali non sono usate.
 - Durata 38,6 min (<50): lezione col solo materiale del docente, non allungata.
+
+- Compiti: testi sullo schermo identici al PDF; nella voce «XIX» è letto «diciannovesimo». Il foglio dei fotogrammi mostra il compito 2 (39:09); le altre schede dei compiti non sono state guardate una per una. Il controllo separato (agente) è stato fatto sulla consegna precedente (senza compiti); la parte compiti è controllata solo dal controllo rapido e da me.
+- Volume: dopo il montaggio il passaggio di volume è stato rifatto con un limitatore (picco −2,1 dBTP, −16,6 LUFS).
