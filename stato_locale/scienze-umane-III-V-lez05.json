@@ -1,6 +1,10 @@
 {
  "tag": "scienze-umane-III-V-lez05",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -10,6 +14,10 @@
   {
    "quando": "20/12 14:38",
    "testo": "Ho montato tutta la lezione con voci segnaposto. Per chiudere mi servono SOLO le 18 voci Kore in scambio/scienze-umane-III-V-lez05/vox/ sul ramo voci-scienze-umane-III-V-lez05. Quando ci sono, Sara mi risveglia e faccio la codifica finale, i controlli e la consegna. La lezione dura circa 40 min con una sola Parte (materiale del prof 30 min: va bene sotto i 50)."
+  },
+  {
+   "quando": "21/12 11:19",
+   "testo": "Lezione consegnata. Da decidere: taglio 20,9-31,3 s del docente, compito 4 troncato nel PDF, elenco argomenti in copertina dispensa. Da ascoltare: voci con nomi stranieri. Dettagli nel rapporto."
   }
  ],
  "domande_sara": [],
@@ -25,7 +33,11 @@
   {
    "quando": "20/12 14:38",
    "testo": "pronta, attende voci Kore (domani mattina): tutto il resto montato con segnaposto; script e file sul ramo revisione"
+  },
+  {
+   "quando": "21/12 11:19",
+   "testo": "Consegnata su revisione-scienze-umane-III-V-lez05, cartella consegna_scienze-umane-III-V-lez05. Controllo rapido ESITO OK. Da vedere: RAPPORTO_REVISIONE.md"
   }
  ],
- "aggiornato": "2026-12-20 14:38:42"
+ "aggiornato": "2026-12-21 11:19:47"
 }
