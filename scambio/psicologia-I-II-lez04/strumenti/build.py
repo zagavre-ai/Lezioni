@@ -37,7 +37,7 @@ def encode(p,cin,cout,out):
         for png,n in k['states']:L.append("file '%s'\nduration %.5f"%(png,n/30))
         L.append("file '%s'"%k['states'][-1][0]);open(lst,'w').write('\n'.join(L))
         cmd=['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',lst]
-        if k.get('cam'):
+        if k.get('cam') is not None:
             a=k['cam'];cmd+=['-ss','%.5f'%a,'-t','%.5f'%(p.N/30+0.2),'-i',SRC,'-loop','1','-framerate','30','-i',W+'/mask.png']
             fc=('[0:v]fps=30,format=yuv420p[b];[1:v]fps=30,crop=184:138:874:343,scale=412:309:flags=lanczos,hqdn3d=1.5:1.5:3:3,cas=0.35,format=yuva420p[c];'
                 '[2:v]format=gray[m];[c][m]alphamerge[cm];[b][cm]overlay=1428:148:shortest=0,trim=end_frame=%d,setpts=PTS-STARTPTS,format=yuv420p%s[v]')%(p.N,vf)

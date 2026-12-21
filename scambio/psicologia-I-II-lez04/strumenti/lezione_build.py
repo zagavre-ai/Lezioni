@@ -59,7 +59,7 @@ for i in (1,2,3):
     aud.append((start,sg[i],1.0));states.append((pth,fr(n)));t+=n
 add('MAPFIN',t,'w','states',audio=aud+[(0.0,snd('repaso'),0.0)],states=states,code='MF')
 # verifica di sbarramento
-dark_quiz(0,act='Verifica finale',topic='Verifica di sbarramento',pts="10 domande · per continuare almeno l'80%",code='Q5',dur=5.4,name='VER')
+dark_quiz(0,act='Verifica finale',topic='Verifica di sbarramento',pts="10 domande · per continuare almeno l'80%",code='Q5',dur=4.9,name='VER')
 # sigla finale con avviso diritti, poi intro Compiti e compiti
 add('sigfin',5,'d','clip',audio=[(0,rdwav(ROOT+'/kit/sigle/Sigla_finale_5s_con_avviso_diritti.mp4'),1.0)],path=ROOT+'/kit/sigle/Sigla_finale_5s_con_avviso_diritti.mp4',code='SF')
 frames_piece('CI',dict(type='repaso',kicker='Per te',big='COMPITI',topic='Svolgi gli esercizi',tfs=84,caps=[],dur=3.5),[(0.2,snd('titolo'),1.0)],'d',15,code='CI',engine='dark')
