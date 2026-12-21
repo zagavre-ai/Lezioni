@@ -1,0 +1,253 @@
+{
+ "materia": "Scienze umane",
+ "titolo": "Lo sguardo antropologico sul sacro · Parte 1",
+ "durata_s": 2874.0,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Le scienze umane di fronte alla religione",
+   "inizio_s": 168.4,
+   "quiz_s": 655.733
+  },
+  {
+   "n": 2,
+   "titolo": "Origini e forme delle religioni",
+   "inizio_s": 660.133,
+   "quiz_s": 1594.7
+  },
+  {
+   "n": 3,
+   "titolo": "L'origine del male e i riti",
+   "inizio_s": 1599.1,
+   "quiz_s": 2151.7
+  },
+  {
+   "n": 4,
+   "titolo": "Gli elementi della pratica religiosa",
+   "inizio_s": 2156.1,
+   "quiz_s": 2612.767
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Le scienze umane di fronte alla religione",
+   "items": [
+    {
+     "p": "Quale dimensione della religione riguarda le credenze in entità soprannaturali e le spiegazioni sull'origine del mondo?",
+     "a": "La dimensione intellettuale",
+     "w": [
+      "La dimensione etica",
+      "La dimensione sociale e pubblica",
+      "La dimensione psicologica"
+     ],
+     "ref": "Dimensione intellettuale: credenze in entità soprannaturali e spiegazioni sull'origine del mondo."
+    },
+    {
+     "p": "Da chi sono condotte le indagini teologiche?",
+     "a": "Da teologi che operano all'interno di una determinata fede",
+     "w": [
+      "Da specialisti laici con un'analisi oggettiva",
+      "Da sociologi che studiano le istituzioni",
+      "Da archeologi che studiano le sepolture"
+     ],
+     "ref": "Le indagini teologiche sono condotte da teologi che operano all'interno di una determinata fede e ne interpretano i testi sacri."
+    },
+    {
+     "p": "Che cosa studia la psicologia della religione?",
+     "a": "Le motivazioni, gli aspetti cognitivi e affettivi del comportamento religioso",
+     "w": [
+      "Il rapporto tra religione e sistema socio-politico",
+      "Le religioni delle culture dette primitive",
+      "Lo sviluppo delle fedi nei contesti storici"
+     ],
+     "ref": "Psicologia della religione: studia le motivazioni, gli aspetti cognitivi e affettivi del comportamento religioso."
+    },
+    {
+     "p": "Come considera la religione la sociologia delle religioni?",
+     "a": "Come un'istituzione sociale che risponde ai bisogni umani",
+     "w": [
+      "Come un'esperienza solo interiore",
+      "Come un fenomeno privo di rapporto con la società",
+      "Come una dottrina basata sui testi sacri"
+     ],
+     "ref": "Sociologia delle religioni: considera la religione come un'istituzione sociale che risponde ai bisogni umani."
+    },
+    {
+     "p": "Su che cosa si concentra l'antropologia della religione?",
+     "a": "Sulla dimensione rituale e simbolica comune alle fedi",
+     "w": [
+      "Sull'interpretazione dei testi sacri",
+      "Sulle sole motivazioni individuali",
+      "Sul solo rapporto con il potere politico"
+     ],
+     "ref": "Antropologia della religione: studia le religioni delle culture «primitive», focalizzandosi sulla dimensione rituale e simbolica."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Origini e forme delle religioni",
+   "items": [
+    {
+     "p": "Secondo Émile Durkheim, in quali due categorie la società divide la realtà?",
+     "a": "Il sacro e il profano",
+     "w": [
+      "Il bene e il male",
+      "Il visibile e l'invisibile",
+      "Il rito e il mito"
+     ],
+     "ref": "La società divide la realtà in due categorie: il «sacro» e il «profano»."
+    },
+    {
+     "p": "Come definisce il sacro Rudolf Otto?",
+     "a": "Un'esperienza interiore, un mistero tremendo e affascinante",
+     "w": [
+      "Un fattore di coesione sociale",
+      "Una forza che divide la realtà in due categorie",
+      "Una semplice credenza degli antichi"
+     ],
+     "ref": "Il sacro secondo Rudolf Otto è una realtà anteriore al riconoscimento sociale, vissuta come esperienza interiore."
+    },
+    {
+     "p": "A quale epoca risalgono le prime testimonianze di religiosità?",
+     "a": "Al Paleolitico",
+     "w": [
+      "Al Neolitico",
+      "All'età del bronzo",
+      "All'antico Egitto"
+     ],
+     "ref": "Le prime testimonianze risalgono al Paleolitico."
+    },
+    {
+     "p": "Quale linea evolutiva proponeva Edward Tylor?",
+     "a": "Dall'animismo al politeismo e poi al monoteismo",
+     "w": [
+      "Dal monoteismo al politeismo e poi all'animismo",
+      "Dal politeismo all'animismo e poi al monoteismo",
+      "Solo il monoteismo, fin dalle origini"
+     ],
+     "ref": "Edward Tylor riteneva che il cammino religioso partisse dall'animismo per poi evolversi verso il politeismo e il monoteismo."
+    },
+    {
+     "p": "Che cosa sostiene Wilhelm Schmidt con il monoteismo primordiale?",
+     "a": "Che la credenza in un Essere supremo fosse la forma originaria di religione",
+     "w": [
+      "Che tutte le religioni nascano dall'animismo",
+      "Che il politeismo sia la prima forma di religione",
+      "Che le religioni siano nate dai riti laici"
+     ],
+     "ref": "Wilhelm Schmidt sosteneva che la credenza in un Essere supremo fosse la forma originaria di religione."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · L'origine del male e i riti",
+   "items": [
+    {
+     "p": "Che cos'è il problema del male per le religioni?",
+     "a": "Spiegare la coesistenza del male nel mondo con l'esistenza di un Dio buono",
+     "w": [
+      "Spiegare l'origine delle sepolture preistoriche",
+      "Distinguere i riti religiosi da quelli laici",
+      "Definire il genere sessuale degli dèi"
+     ],
+     "ref": "Il problema del male: le religioni cercano di spiegare la coesistenza del male nel mondo con l'esistenza di un Dio buono."
+    },
+    {
+     "p": "Secondo la teologia cristiana ed ebraica, che genere ha Dio?",
+     "a": "Nessuno: non è né maschio né femmina",
+     "w": [
+      "Maschile",
+      "Femminile",
+      "Maschile e femminile insieme"
+     ],
+     "ref": "Nella teologia cristiana ed ebraica Dio non ha un genere sessuale."
+    },
+    {
+     "p": "Che cos'è un rito?",
+     "a": "Una sequenza prestabilita di azioni con un forte significato simbolico",
+     "w": [
+      "Un'azione spontanea e sempre diversa",
+      "Un testo sacro da interpretare",
+      "Una credenza negli spiriti della natura"
+     ],
+     "ref": "Definizione di rito: sequenza prestabilita di azioni con un forte significato simbolico."
+    },
+    {
+     "p": "Qual è l'importanza sociale dei riti per Durkheim?",
+     "a": "Rinsaldano i legami sociali e integrano gli individui nella comunità",
+     "w": [
+      "Servono solo a spiegare l'origine del mondo",
+      "Separano gli individui dalla comunità",
+      "Sono presenti solo nelle società religiose"
+     ],
+     "ref": "Per Durkheim i riti rinsaldano i legami sociali, suscitano sentimenti collettivi e integrano gli individui nella comunità."
+    },
+    {
+     "p": "Quali sono le tre fasi dei riti di passaggio di Arnold van Gennep?",
+     "a": "Separazione, transizione, reintegrazione",
+     "w": [
+      "Iniziazione, lutto, festa",
+      "Nascita, maturità, morte",
+      "Credenza, rito, simbolo"
+     ],
+     "ref": "Arnold van Gennep: tre fasi, separazione, transizione e reintegrazione."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Gli elementi della pratica religiosa",
+   "items": [
+    {
+     "p": "Che differenza c'è tra segni e simboli?",
+     "a": "I segni hanno un significato univoco e convenzionale; i simboli evocano concetti complessi e astratti",
+     "w": [
+      "I segni evocano concetti astratti; i simboli hanno un significato univoco",
+      "Non c'è nessuna differenza",
+      "I segni sono solo religiosi, i simboli solo laici"
+     ],
+     "ref": "I segni hanno un significato univoco e convenzionale, mentre i simboli religiosi evocano concetti complessi e astratti."
+    },
+    {
+     "p": "Che cosa sono gli oggetti rituali?",
+     "a": "Strumenti materiali usati per mediare il rapporto con il trascendente",
+     "w": [
+      "Specialisti del sacro",
+      "Riti di passaggio",
+      "Testi sacri interpretati dai teologi"
+     ],
+     "ref": "Oggetti rituali: strumenti materiali usati per mediare il rapporto con il trascendente."
+    },
+    {
+     "p": "Chi sono i ministri del culto?",
+     "a": "Specialisti del sacro che mediano la relazione tra la comunità e il mondo soprannaturale",
+     "w": [
+      "Studiosi laici delle religioni",
+      "Persone che praticano solo riti laici",
+      "Intermediari solo delle religioni tradizionali"
+     ],
+     "ref": "I ministri del culto: specialisti del sacro che mediano la relazione tra la comunità e il mondo soprannaturale."
+    },
+    {
+     "p": "Quante persone coinvolgono circa le credenze tradizionali, secondo la lezione?",
+     "a": "Circa 400 milioni di persone",
+     "w": [
+      "Circa 4 milioni di persone",
+      "Circa 40 milioni di persone",
+      "Circa 4 miliardi di persone"
+     ],
+     "ref": "Credenze tradizionali: coinvolgono circa 400 milioni di persone nel mondo."
+    },
+    {
+     "p": "Che cos'è la seduta sciamanica?",
+     "a": "Un rito in cui lo sciamano, con canti, danze e tamburi, raggiunge l'estasi per interagire con le entità spirituali",
+     "w": [
+      "Una cerimonia civile e patriottica",
+      "Un'indagine teologica sui testi sacri",
+      "Un rito funebre della comunità"
+     ],
+     "ref": "La seduta sciamanica: rito in cui lo sciamano, attraverso canti, danze e tamburi, raggiunge l'estasi."
+    }
+   ]
+  }
+ }
+}
