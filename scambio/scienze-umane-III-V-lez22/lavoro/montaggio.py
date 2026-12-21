@@ -28,13 +28,13 @@ def specs():
     S.append(tcard(3)); S.append(('D3a','prof',{})); S.append(ap('AP3a','A3_APPROF1',approf3a(),True)); S.append(('D3b','prof',{})); S.append(ap('AP3b','A3_APPROF2',approf3b())); S.append(pil(3)); S.append(q(3))
     S.append(tcard(4)); S.append(('D4','prof',{})); S.append(ap('AP4','A4_APPROF',approf4())); S.append(pil(4)); S.append(q(4))
     ms=mappa_scene()
-    S.append(('MAP','kore',dict(name='MAP',kind='white',scene=(lambda t,B: ms(t,B)),voice='M_MAPPA',lead=1.2,tail=4.0)))
+    S.append(('MAP','kore',dict(name='MAP',kind='white',scene=(lambda t,B: ms(t,B)),voice='M_MAPPA',lead=1.2,tail=4.0,tail_trans=True)))
     S.append(('GLO','kore',dict(name='GLO',kind='dark',scene=(lambda t,B,sc=glossario(): sc(t,B)),voice='G_GLOSSARIO',lead=1.7,tail=1.2)))
     S.append(('RIP','kore',dict(name='RIP',kind='dark',scene=(lambda t,B,sc=ripasso_finale(): sc(t,B)),voice='R_RIPASSO',lead=1.7,tail=1.2)))
-    S.append(('VER','kore',dict(name='VER',kind='dark',scene=verifica_card(),dur=5.0,head=None,jingles=[('quiz',0.5,1.0)])))
+    S.append(('VER','kore',dict(name='VER',kind='dark',scene=verifica_card(),dur=4.4,head=None,jingles=[('quiz',0.5,1.0),('trans',2.3,0.55)])))
     S.append(('FINE','kore',dict(name='FINE',kind='dark',scene=fine_card(),dur=5.3,head=None,jingles=[('finale',0.0,1.0)])))
     S.append(('SIGF','sig',dict(src='/home/user/Lezioni/kit/sigle/Sigla_finale_5s_con_avviso_diritti.mp4',dur=5.0)))
-    S.append(('CI','kore',dict(name='CI',kind='dark',scene=compiti_intro(),dur=3.6,head=None,jingles=[('titolo',0.2,1.0)])))
+    S.append(('CI','kore',dict(name='CI',kind='dark',scene=compiti_intro(),dur=3.6,head=None,jingles=[('titolo',0.2,1.0),('trans',1.6,0.55)])))
     S.append(('COMP','kore',dict(name='COMP',kind='dark',scene=(lambda t,B,sc=compiti_scene(COMP): sc(t,B)),voice='C_COMPITI',lead=0.8,tail=1.5,head=None)))
     return S
 SPECS=None
