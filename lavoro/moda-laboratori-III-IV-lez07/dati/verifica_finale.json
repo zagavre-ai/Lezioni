@@ -1,0 +1,115 @@
+{
+ "soglia": 0.8,
+ "domande": [
+  {
+   "domanda": "Che cos'è il confezionamento nel settore moda?",
+   "corretta": "L’ultima fase di lavorazione che subisce il capo prima di poter essere immesso in commercio.",
+   "sbagliate": [
+    "La fase iniziale di progettazione del design e del taglio.",
+    "Il processo di lavaggio e tintura dei tessuti grezzi.",
+    "La distribuzione logistica dei capi finiti ai punti vendita.",
+    "L’operazione di marketing e packaging estetico del prodotto.",
+    "La fase di stoccaggio delle sagome tagliate nel magazzino."
+   ]
+  },
+  {
+   "domanda": "Qual è la funzione principale del punto di Classe 300 (Punto annodato)?",
+   "corretta": "È il più utilizzato per unire due lembi di tessuto in modo resistente.",
+   "sbagliate": [
+    "Viene utilizzato esclusivamente per imbastire o bloccare gli orli.",
+    "Svolge una funzione puramente ornamentale ricalcando i punti a mano.",
+    "Serve per pulire i bordi delle cuciture evitando lo sfilacciamento.",
+    "Garantisce cuciture molto elastiche specifiche per il cavallo dei pantaloni.",
+    "Viene utilizzato per la maglieria intima con funzione di copertura piana."
+   ]
+  },
+  {
+   "domanda": "In che modo la lunghezza del punto influenza la qualità della cucitura?",
+   "corretta": "In linea generale, più lungo è il punto e più scadente è considerata la qualità, poiché è meno resistente ed elastico.",
+   "sbagliate": [
+    "Più lungo è il punto, maggiore è la resistenza meccanica sui tessuti leggeri.",
+    "La lunghezza del punto non ha alcuna influenza sugli standard qualitativi industriali.",
+    "Punti molto lunghi sono obbligatori per garantire l'elasticità sui tessuti elasticizzati.",
+    "Aumentando la lunghezza del punto si migliora sempre l'estetica del diritto del capo.",
+    "Punti corti sono considerati scadenti perché consumano troppo filato cucirino."
+   ]
+  },
+  {
+   "domanda": "Che cos'è la pulitura dei margini e perché è necessaria?",
+   "corretta": "È una cucitura eseguita sui margini a taglio vivo per bloccare la fuoriuscita di fili volanti e lo sfilamento del tessuto.",
+   "sbagliate": [
+    "È l'operazione di lavaggio dei bordi prima dell'assemblaggio finale.",
+    "Consiste nella stiratura dei margini per appiattirli dopo la cucitura aperta.",
+    "È l'applicazione di asole e bottoni per chiudere i margini di apertura del capo.",
+    "È un'impuntura ornamentale eseguita a 5 millimetri dalla linea di unione.",
+    "È la rimozione manuale dei fili superflui al termine del ciclo di confezione."
+   ]
+  },
+  {
+   "domanda": "Quale caratteristica distingue le macchine per cucire a braccio (o a base cilindrica)?",
+   "corretta": "Sono adatte per cuciture tubolari, come maniche e gambe, e per lavorazioni calzaturiere.",
+   "sbagliate": [
+    "Sono le più comuni e servono per eseguire punti di classe 300 su superfici piane.",
+    "Sono caratterizzate da una struttura compatta per lavorare esclusivamente i bordi.",
+    "Vengono utilizzate solo per l'applicazione automatica di tasche a toppa.",
+    "Hanno organi inferiori contenuti in una colonna per forme tridimensionali.",
+    "Sono macchine che non permettono mai l'utilizzo di accessori bordatori."
+   ]
+  },
+  {
+   "domanda": "Perché le unioni di strati con cuciture aperte sul rovescio sono ritenute di alta sartoria?",
+   "corretta": "Perché richiedono più operazioni e garantiscono uno spessore ridotto dopo la stiratura.",
+   "sbagliate": [
+    "Perché utilizzano esclusivamente il punto a catenella semplice a un solo filo.",
+    "Perché vengono eseguite senza l'ausilio di macchinari industriali.",
+    "Perché permettono di nascondere completamente la cerniera nel labbro.",
+    "Perché sono le uniche cuciture che non necessitano mai di affrancatura.",
+    "Perché vengono realizzate solo su tessuti pesanti come il denim o la pelle."
+   ]
+  },
+  {
+   "domanda": "Come si determina la lunghezza corretta di un'asola a livello industriale?",
+   "corretta": "Sommando al diametro del bottone il suo spessore e un ulteriore margine (solitamente 2 mm).",
+   "sbagliate": [
+    "Sottraendo lo spessore del bottone dal suo diametro totale.",
+    "Utilizzando sempre una misura standard di 2 centimetri per ogni tipo di taglia.",
+    "Misurando esclusivamente la larghezza della vergolina inserita nel punto.",
+    "Moltiplicando il diametro del bottone per il numero di punti al centimetro.",
+    "Basandosi solo sulla distanza segnata dalla dima sul tessuto esterno."
+   ]
+  },
+  {
+   "domanda": "Che cosa contiene la scheda del ciclo di confezione?",
+   "corretta": "L'elenco cronologico di tutte le fasi di lavoro, le macchine utilizzate e il tempo stimato per ogni operazione.",
+   "sbagliate": [
+    "Esclusivamente l'elenco dei materiali e dei tessuti utili alla realizzazione.",
+    "Solo i figurini estetici del capo visti da diverse angolazioni.",
+    "La tabella misure con le taglie dalla XS alla XXL per il mercato globale.",
+    "Le istruzioni per il lavaggio e la manutenzione del capo da parte dell'utente.",
+    "Il codice alfanumerico che identifica il fornitore degli accessori."
+   ]
+  },
+  {
+   "domanda": "Qual è la funzione dell' affrancatura all'inizio e alla fine di una cucitura?",
+   "corretta": "Garantire la tenuta della cucitura tramite un ritorno del punto per evitare che si apra o si guasti.",
+   "sbagliate": [
+    "Misurare con precisione la densità dei punti tramite un contapunti.",
+    "Sostituire l'ago quando il tessuto è troppo pesante o cerato.",
+    "Aumentare la velocità di produzione delle unità automatiche.",
+    "Applicare un rinforzo adesivo tra i due strati di stoffa.",
+    "Eliminare i fili volanti visibili sul diritto del tessuto."
+   ]
+  },
+  {
+   "domanda": "Quale tipologia di orlo viene definita a sottopunto?",
+   "corretta": "L'orlo a sottopunto, eseguito con una macchina a catenella invisibile a punto 103, che permette di ottenere una finitura dove il punto sul diritto non risulta visibile, conferendo al capo un aspetto molto pulito.",
+   "sbagliate": [
+    "L'orlo impunturato su piegatura semplice, che prevede l'esecuzione del sopraggitto sul fondo del capo, la ripiegatura del tessuto e un'impuntura finale eseguita dal diritto con macchina lineare.",
+    "L'orlo bordato, che viene realizzato assemblando una striscia di tessuto al capo facendo aderire il materiale in modo uniforme tramite l'uso di un apposito accessorio bordatore.",
+    "L'orlo impunturato su piegatura doppia, caratterizzato da due successive ripiegature stirate del tessuto e da un'impuntura finale dal diritto a circa 1,8 centimetri dal bordo.",
+    "L'orlo per maglieria, che viene spesso eseguito utilizzando il punto piatto di copertura della classe 600 o il punto a catenella doppia a tre fili della classe 406.",
+    "L'orlo automatico per jeans, eseguito con macchine a braccio cilindrico a un ago solo che automatizzano l'orlatura del fondo delle gambe garantendo un'elevata efficienza produttiva."
+   ]
+  }
+ ]
+}

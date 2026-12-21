@@ -1,0 +1,277 @@
+[
+ {
+  "argomento": 1,
+  "domande": [
+   {
+    "domanda": "Che cosa riceve il reparto di confezione all'inizio del processo?",
+    "opzioni": [
+     "Le sagome componenti del capo, legate e divise per colore o taglia, e gli accessori",
+     "Soltanto il tessuto in rotolo",
+     "Il capo già finito da controllare"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Quale documento riporta le caratteristiche del prodotto e l'elenco dei materiali?",
+    "opzioni": [
+     "La scheda tecnica",
+     "La scheda del ciclo di confezione",
+     "Il capo campione"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Che cos'è il capo campione?",
+    "opzioni": [
+     "Il prototipo, cioè il modello di riferimento",
+     "L'elenco delle macchine usate",
+     "La tabella delle taglie"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Da quale fase comincia il lavoro operativo?",
+    "opzioni": [
+     "Dalla confezione dei particolari, come tasche, cinture e passanti",
+     "Dall'assemblaggio finale del capo",
+     "Dallo stiro finale"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Quale fase conclude il ciclo di confezione industriale?",
+    "opzioni": [
+     "L'assemblaggio delle parti per ottenere il prodotto finito",
+     "La confezione dei particolari",
+     "La ricezione delle sagome"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   }
+  ]
+ },
+ {
+  "argomento": 2,
+  "domande": [
+   {
+    "domanda": "In quante classi sono suddivisi i punti di cucitura?",
+    "opzioni": [
+     "Sei",
+     "Tre",
+     "Dieci"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Quale classe indica il punto annodato, il più utilizzato per unire due lembi di tessuto?",
+    "opzioni": [
+     "Classe trecento",
+     "Classe cento",
+     "Classe seicento"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "In linea generale, che cosa succede se il punto è più lungo?",
+    "opzioni": [
+     "La qualità è considerata più scadente, perché la cucitura è meno elastica e meno resistente",
+     "La cucitura è sempre più resistente",
+     "La qualità non cambia"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Che cosa indica la densità dei punti?",
+    "opzioni": [
+     "Quanti punti ci sono in un centimetro lineare: cinque punti al centimetro valgono più di due",
+     "La lunghezza totale del filo",
+     "Il numero di aghi della macchina"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Come si eseguono le impunture a riva?",
+    "opzioni": [
+     "A una distanza di circa due-tre millimetri dalla linea di unione dei tessuti",
+     "A una distanza fino a cinque millimetri",
+     "Su due strati con cucitura aperta"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   }
+  ]
+ },
+ {
+  "argomento": 3,
+  "domande": [
+   {
+    "domanda": "Quale macchina è la più comune e esegue punti di classe trecento e quattrocento?",
+    "opzioni": [
+     "La macchina a base piana",
+     "La macchina a colonna",
+     "La macchina a monoblocco"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "A che cosa servono le macchine a braccio, o a base cilindrica?",
+    "opzioni": [
+     "Alle cuciture tubolari, come maniche e gambe",
+     "Solo ai bordi di maglieria",
+     "Soltanto alle asole"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Che cosa fanno le tagliacuci industriali rispetto a quelle domestiche?",
+    "opzioni": [
+     "Sono costruite con materiali più resistenti per lavorare tutta la giornata",
+     "Hanno percorsi colorati per guidare l'infilatura",
+     "Permettono l'inversione di marcia per gli angoli"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Quali lavorazioni esegue l'unità automatica?",
+    "opzioni": [
+     "Lavorazioni standardizzate, come tasche a filetto, asole e attaccatura dei bottoni",
+     "Il taglio del tessuto",
+     "La stesura dei cartamodelli"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "A che cosa servono i bordatori?",
+    "opzioni": [
+     "Ad applicare fettucce sbieche che rifiniscono i bordi",
+     "A eseguire gli orli",
+     "A stirare il capo"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   }
+  ]
+ },
+ {
+  "argomento": 4,
+  "domande": [
+   {
+    "domanda": "Che cos'è il labbro di una cerniera?",
+    "opzioni": [
+     "La copertura di tessuto che nasconde i dentini",
+     "La fettuccia della cerniera",
+     "Il cursore della cerniera"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Di quanto è, solitamente, il labbro della cerniera con un labbro?",
+    "opzioni": [
+     "Un centimetro e mezzo",
+     "Zero virgola cinque centimetri",
+     "Tre centimetri"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Come si ottiene la lunghezza corretta di un'asola?",
+    "opzioni": [
+     "Sommando al diametro del bottone il suo spessore e altri due millimetri",
+     "Sottraendo lo spessore dal diametro",
+     "Con una misura fissa di due centimetri"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Che cos'è l'orlo O tre?",
+    "opzioni": [
+     "L'orlo a sottopunto, eseguito dal rovescio con macchina a catenella invisibile, punto centotré",
+     "L'orlo bordato",
+     "L'orlo impunturato su piegatura doppia"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Che cosa è il fascione, detto anche cintura?",
+    "opzioni": [
+     "Il componente applicato a gonne o pantaloni, assemblato in più tempi o con il bordatore",
+     "Il passante della cintura",
+     "La tasca del pantalone"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   }
+  ]
+ },
+ {
+  "argomento": 5,
+  "domande": [
+   {
+    "domanda": "Che cosa raccoglie la scheda del ciclo di confezione?",
+    "opzioni": [
+     "In ordine cronologico le fasi di lavoro, le macchine utilizzate e il tempo occorrente",
+     "Soltanto i materiali del capo",
+     "Il figurino del modello"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Come deve essere scelto il cucirino?",
+    "opzioni": [
+     "In relazione al tessuto da lavorare e al prodotto da realizzare",
+     "Sempre con il titolo più alto possibile",
+     "Sempre dello stesso colore del tessuto"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Che cosa si fa se la macchina salta dei punti o i punti non sono regolari?",
+    "opzioni": [
+     "Si sostituisce l'ago",
+     "Si aumenta la lunghezza del punto",
+     "Si cuce più lentamente"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Che cos'è l'affrancatura?",
+    "opzioni": [
+     "Una cucitura di ritorno a inizio e fine cucitura, con l'apposita leva della macchina",
+     "La lunghezza del punto",
+     "Il taglio dei fili volanti"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   },
+   {
+    "domanda": "Quando i fili volanti sono un difetto molto grave?",
+    "opzioni": [
+     "Quando sono visibili sul diritto del capo",
+     "Quando sono sul rovescio",
+     "Mai: non incidono sul valore"
+    ],
+    "corretta": 0,
+    "nota": "corretta = prima opzione nel file; nel video le opzioni sono mescolate dal montaggio"
+   }
+  ]
+ }
+]

@@ -1,0 +1,55 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Fig;src:url(file:///root/.fonts/Figtree-Regular.ttf)}
+@font-face{font-family:FigS;src:url(file:///root/.fonts/Figtree-SemiBold.ttf)}
+@font-face{font-family:FigB;src:url(file:///root/.fonts/Figtree-Bold.ttf)}
+@font-face{font-family:Bri;src:url(file:///root/.fonts/BricolageGrotesque-ExtraBold.ttf)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#fff;color:#0B1530;font-family:Fig}
+.k{position:absolute;left:60px;top:36px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF}
+.rule{position:absolute;left:60px;right:60px;top:78px;height:2px;background:#CBD5E1}
+.foot{position:absolute;left:60px;bottom:24px;font:600 20px FigS;color:#2060AF;letter-spacing:.05em}
+#q{position:absolute;left:60px;top:92px;width:1500px;font:400 40px/1.12 Bri;color:#2060AF}
+.leg{position:absolute;right:60px;top:26px;display:flex;gap:18px;font:600 18px FigS;color:#0B1530}
+.leg span{display:flex;align-items:center;gap:6px}.leg i{display:inline-block;width:24px;height:16px;border-radius:4px;border:3px solid}
+.n{position:absolute;box-sizing:border-box;padding:12px 22px;border-radius:16px;opacity:0;color:#0B1530}
+.n.c{font:400 46px/1.1 Bri;text-align:center;display:flex;align-items:center;justify-content:center;background:#FFDCC6;border:5px solid #C2410C}
+.n.h{font:400 38px/1.12 Bri;text-align:center;display:flex;align-items:center;justify-content:center;background:#FFF3BF;border:4px solid #A16207}
+.n.d{font:400 34px/1.22 Fig;border:4px solid}
+.n.men{background:#DDF3E4;border-color:#15803D}.n.cel{background:#DCEEFB;border-color:#1D4ED8}.n.lil{background:#EBDDF8;border-color:#7E22CE}
+.n.hl{box-shadow:0 0 0 9px #FFE600}
+.cols{display:flex;gap:26px}.cols>div{flex:1}
+.g{opacity:0;margin-bottom:8px}.g b{font-family:FigB;font-weight:700;display:block}
+.g ul{margin:2px 0 0;padding-left:30px}.g li{margin:0}
+svg{position:absolute;left:0;top:0}
+</style></head><body><div class="k" id="kk"></div><div class="rule"></div><div id="q"></div><div class="leg" id="leg"></div>
+<svg width="1920" height="1080"><g id="ln" stroke="#0B1530" stroke-width="5" fill="none" stroke-linejoin="round"></g></svg>
+<div id="root"></div><div class="foot" id="foot"></div>
+<script>
+/*DATA*/
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+document.getElementById('kk').textContent='MAPPA';document.getElementById('q').textContent=D.q;document.getElementById('foot').textContent=D.foot;
+const LEG={pes:['#FFDCC6','#C2410C','concetto centrale'],pag:['#FFF3BF','#A16207','parole chiave'],cel:['#DCEEFB','#1D4ED8','date e sequenze'],men:['#DDF3E4','#15803D','esempi e opere'],lil:['#EBDDF8','#7E22CE','conseguenze']};
+const used=new Set(['pes','pag']);D.nodes.forEach(n=>{if(n.cls=='d')used.add(n.col)});
+document.getElementById('leg').innerHTML=['pes','pag','cel','men','lil'].filter(k=>used.has(k)).map(k=>'<span><i style="background:'+LEG[k][0]+';border-color:'+LEG[k][1]+'"></i>'+LEG[k][2]+'</span>').join('');
+const root=document.getElementById('root'),E={};
+D.nodes.forEach(n=>{const d=document.createElement('div');d.className='n '+n.cls+(n.cls=='d'?' '+n.col:'');d.style.left=n.x+'px';d.style.top=n.y+'px';d.style.width=n.w+'px';
+ if(n.cls=='d'){const cols=n.cols||1;const gs=n.groups.map(g=>'<div class="g">'+g+'</div>');
+  if(cols==1)d.innerHTML=gs.join('');else{const per=n.split;d.innerHTML='<div class="cols">'+per.map(r=>'<div>'+r.map(i=>gs[i]).join('')+'</div>').join('')+'</div>'}}
+ else d.innerHTML=n.t;root.appendChild(d);E[n.id]=d});
+// archi (dopo il layout)
+const lines=[];
+function rect(id){const r=E[id].getBoundingClientRect();return {l:r.left,r:r.right,t:r.top,b:r.bottom,cx:(r.left+r.right)/2,cy:(r.top+r.bottom)/2}}
+const LN=document.getElementById('ln');
+D.edges.forEach(e=>{const p=document.createElementNS('http://www.w3.org/2000/svg','path');LN.appendChild(p);lines.push([p,e])});
+function pathOf(e){const a=rect(e[0]),b=rect(e[1]);
+ if(e[2]&&e[2].via=='right'){return 'M'+a.r+','+a.cy+' H'+e[2].x+' V'+b.cy+' H'+b.r}
+ if(e[2]&&e[2].via=='side'){return 'M'+a.cx+','+a.b+' V'+b.cy+' H'+b.l}
+ const ym=e[2]&&e[2].ym?e[2].ym:(a.b+b.t)/2;return 'M'+a.cx+','+a.b+' V'+ym+' H'+b.cx+' V'+b.t}
+lines.forEach(([p,e])=>p.setAttribute('d',pathOf(e)));
+function render(t){
+ // D.T: {id:[t_on,t_off]}; D.G: {id:[t di ogni gruppo]}
+ D.nodes.forEach(n=>{const e=E[n.id];const s=D.T[n.id]||[0,0];const p=ease((t-s[0]+0.15)/0.45);e.style.opacity=p;e.style.transform='translateY('+(14*(1-p))+'px)';
+  e.classList.toggle('hl',t>=s[0]-0.1&&t<s[1]);
+  if(n.cls=='d'){const gs=e.querySelectorAll('.g');gs.forEach((g,i)=>{const gt=(D.G[n.id]||[])[i]||0;g.style.opacity=ease((t-gt+0.1)/0.4)})}});
+ lines.forEach(([p,e])=>{const s=D.T[e[1]]||[0,0];const L=p.getTotalLength();const q=ease((t-s[0]+0.7)/0.5);p.style.strokeDasharray=L;p.style.strokeDashoffset=L*(1-q)});
+}
+</script></body></html>
