@@ -5,16 +5,16 @@
    "stato": "REVISIONATA",
    "voci": "kore",
    "video": "Scienze_umane_Lez1_Parte1_1080p.mp4",
-   "durata_s": 2317.8,
-   "durata": "38:37.8",
-   "fotogrammi": 69531,
-   "fotogrammi_attesi": 69534,
-   "peso_MB": 325.6,
+   "durata_s": 2399.7,
+   "durata": "39:59.7",
+   "fotogrammi": 71988,
+   "fotogrammi_attesi": 71991,
+   "peso_MB": 344.1,
    "vtt": "Scienze_umane_Lez1_Parte1_1080p.vtt",
    "scheda": {
     "materia": "Scienze umane",
     "titolo": "Scienze umane · L'antropologia: lo studio degli esseri umani · Parte 1",
-    "durata_s": 2317.8,
+    "durata_s": 2399.7,
     "argomenti": [
      {
       "n": 1,
@@ -262,32 +262,33 @@
        }
       ]
      }
-    }
+    },
+    "compiti_s": 2317.82
    },
    "timeline": [
     [
      "T1",
-     104.52,
+     104.538,
      4.0
     ],
     [
      "Q1",
-     917.74,
+     917.758,
      4.0
     ],
     [
      "T2",
-     921.74,
+     921.758,
      4.0
     ],
     [
      "T3",
-     1445.0,
+     1445.018,
      4.0
     ],
     [
      "T4",
-     1789.98,
+     1789.998,
      4.0
     ]
    ]
@@ -329,7 +330,11 @@
   {
    "quando": "20/12 11:06",
    "testo": "Consegna su revisione-scienze-umane-III-V-lez01/consegna: 38,6 min, 311 MB, rapido ESITO OK (-16,4 LUFS, -1,0 dBTP), jingle quiz scarto 0,0, sigla vera inserita. Da approvare: 20 domande dei quiz scritte da me. Vedi RAPPORTO_REVISIONE.md (limiti dichiarati)."
+  },
+  {
+   "quando": "21/12 09:49",
+   "testo": "Riconsegna con compiti su revisione-scienze-umane-III-V-lez01/consegna: 40,0 min, 328 MB, rapido ESITO OK (-16,6 LUFS, -2,1 dBTP), jingle quiz scarto 0,0, compiti.json + intro Compiti + voce COMPITI. Da approvare: 20 domande quiz scritte da me. Vedi RAPPORTO_REVISIONE.md."
   }
  ],
- "aggiornato": "2026-12-20 11:17:40"
+ "aggiornato": "2026-12-21 09:49:28"
 }
