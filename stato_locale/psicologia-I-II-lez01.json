@@ -2,11 +2,11 @@
  "tag": "psicologia-I-II-lez01",
  "parti": {
   "1": {
-   "stato": "IN_MONTAGGIO",
+   "stato": "REVISIONATA",
    "scheda": {
     "materia": "Psicologia",
     "titolo": "Psicologia · Introduzione alle scienze umane · Parte 1",
-    "durata_s": 2637.7,
+    "durata_s": 2743.4,
     "argomenti": [
      {
       "n": 1,
@@ -36,7 +36,7 @@
       "n": 5,
       "titolo": "Le discipline e il percorso di studio",
       "inizio_s": 2157.567,
-      "quiz_s": 2485.433
+      "quiz_s": 2508.267
      }
     ],
     "quiz": {
@@ -316,7 +316,8 @@
       ]
      }
     },
-    "t_verifica": 2623.367,
+    "t_verifica": 2664.033,
+    "t_compiti": 2677.967,
     "verifica": {
      "title": "Verifica finale · Introduzione alle scienze umane",
      "soglia": 80,
@@ -447,12 +448,12 @@
     ],
     [
      "GL",
-     2490.033,
+     2512.867,
      76.167
     ],
     [
      "RF",
-     2566.2,
+     2589.033,
      57.167
     ]
    ]
@@ -494,7 +495,11 @@
   {
    "quando": "20/12 09:42",
    "testo": "mappa del prof (1) e compiti pronti nel codice; ricostruite le schede con la numerazione pagine nuova. Attendo voci M1_MAPPA, MF_MAPPA, COMPITI (testi su ramo voci), poi montaggio finale, controlli e riconsegna."
+  },
+  {
+   "quando": "21/12 09:39",
+   "testo": "Rimontata con mappa del prof (BES, ramo per ramo, voce M1/MF), mappa finale, compiti con voce Kore, compiti.json, PDF mappe. Controllo rapido OK. Titolo mappa scritto dalla chat con parole della slide: da confermare."
   }
  ],
- "aggiornato": "2026-12-20 09:42:03"
+ "aggiornato": "2026-12-21 09:39:06"
 }
