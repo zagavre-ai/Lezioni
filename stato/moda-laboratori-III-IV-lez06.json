@@ -2,7 +2,12 @@
  "tag": "moda-laboratori-III-IV-lez06",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "21/12 20:53",
+   "testo": "Lez06 presa. Video prof 55:36 (852x480), 4 mappe, 4 argomenti: 1 Le taglie/piano taglie (0-7 min), 2 Sviluppo taglie: metodo operativo (7-27), 3 Piazzamento industriale e classi dei tessuti (27-36), 4 Tipologie e tecniche di piazzamento (36-55). Con extra viene ~85-90 min: la divido in 2 Parti (P1 = argomenti 1-3, P2 = spiegone + arg. 4 + fine). 3 dubbi, intanto procedo cosi: (a) nome materia: nel PDF 'Laboratori tecnologici - Tecnico Sistema Moda', nel tuo avvio 'Laboratori tecnologici ed esercitazioni': uso 'Laboratori tecnologici ed esercitazioni'. (b) i cartamodelli CAD (sviluppo gonna/jeans/pantaloni, piazzamenti) sono disegni molto complessi: non riesco a rifarli in vettoriale con controllo al millesimo; uso gli originali della prof ad alta risoluzione dal pptx e rifaccio in vettoriale solo tabelle e schemi semplici. Dimmi se non va. (c) il test xlsx ha 10 domande: lo uso tutto per la verifica; i quiz da 5 domande per argomento li scrivo io dal PDF e te li mando in quiz_argomenti.json sul ramo voci per approvazione. Testi voci e immagini arrivano entro stasera."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 21/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-21 20:46:26"
+ "aggiornato": "2026-12-21 20:53:26"
 }
