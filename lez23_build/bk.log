@@ -1,0 +1,3 @@
+/home/user/work/b/bk.py:28: DeprecationWarning: 'count' is passed as positional argument
+  caps=[[a+L,b+L,re.sub(r'^([^:]+):',r'<b style="color:#E3A95C">\1</b>:',disp(x),1)] for a,b,x in cu[1:]],dur=d),dur=d,voice=('GLOSSARIO',L))
+23 lavori [('TIT1', 3.0), ('APP1', 50.63333333333333), ('PIL1', 34.5), ('QUIZ1', 4.9), ('TIT2', 3.0), ('APP2', 50.93333333333333), ('PIL2', 30.833333333333332), ('QUIZ2', 4.9), ('TIT3', 3.0), ('APP3', 54.333333333333336), ('PIL3', 32.266666666666666), ('QUIZ3', 4.9), ('TIT4', 3.0), ('APP4', 51.266666666666666), ('PIL4', 35.5), ('QUIZ4', 4.9), ('GLOSS', 64.76666666666667), ('RIPFIN', 32.13333333333333), ('VERIF', 9.7), ('COMPINTRO', 3.5), ('COVER', 8.3), ('ARGS', 22.333333333333332), ('COMPITI', 83.5)]
