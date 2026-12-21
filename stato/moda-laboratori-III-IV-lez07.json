@@ -2,7 +2,12 @@
  "tag": "moda-laboratori-III-IV-lez07",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "21/12 20:58",
+   "testo": "voci e immagini da generare: ramo voci-moda-laboratori-III-IV-lez07, scambio/moda-laboratori-III-IV-lez07/testi_voci.json (27 voci, circa 2460 parole) e immagini.json (12 acquerelli). Materia: PDF dice 'Laboratori tecnologici - Tecnico Sistema Moda', uso 'Laboratori tecnologici ed esercitazioni · Tecnico Sistema Moda · III-IV anno' come lez02: confermi?. Struttura: Parte 1 = argomenti 1-3, Parte 2 = spiegone + argomenti 4-5 + verifica + compiti. Le 4 mappe del prof non hanno la domanda come titolo: scrivo io una domanda con le parole sue. Intanto monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 21/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-21 20:46:51"
+ "aggiornato": "2026-12-21 20:58:10"
 }
