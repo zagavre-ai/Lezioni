@@ -1,12 +1,12 @@
 # RAPPORTO · Psicologia · «La percezione: la mente e la realtà» · Parte 1 (unica)
-Chat di produzione `psicologia-I-II-lez03` · 19/12 · modello approvato (Psicologia lez. 11 come riferimento tecnico).
+Chat di produzione `psicologia-I-II-lez03` · 19/12, aggiornata 21/12 con mappe e compiti · modello approvato (Psicologia lez. 11 come riferimento tecnico).
 
 ## 1. Misure sul video finale (misurato)
 | Voce | Valore |
 |---|---|
 | File | `Psicologia_Lez03_Parte1_1080p.mp4`, 1920×1080, 30 fps, x264 veryfast CRF 21, AAC 192k 48 kHz |
-| Durata | 50,84 min (3050,7 s) · una sola Parte (lezione sotto i 50 min con il solo materiale del prof: non allungata) |
-| Peso | 306 MB (4 pezzi da 90 MB + `.sha256` del file intero) |
+| Durata | 55,57 min (3334,2 s) · una sola Parte (lezione sotto i 50 min con il solo materiale del prof: non allungata) |
+| Peso | 325 MB (4 pezzi da 90 MB + `.sha256` del file intero) |
 | Volume | −16,8 LUFS · picco −1,7 dBTP |
 | Controllo rapido | **ESITO OK** (nessuna pausa muta > 2,5 s, nessun nome nel piè di pagina, nessuna scheda con fasce, nessuna schermata uguale > 3 min) |
 | Scatto jingle quiz | 7 quiz su 7 a +0,003 s (`controllo_jingle.txt`) |
@@ -29,8 +29,10 @@ Vedi `tabella_tagli.md`. Tutti i pezzi finiscono su frase intera. D04 e D07/D08 
 
 ## 5. Cosa NON c'è / cosa NON è verificato (onestà)
 - Approfondimenti: ora tutti e 7 gli argomenti ne hanno almeno uno (AN2 e AN4 aggiunti il 20/12 con le voci della master: somiglianza 0,99, bordo 0,0).
-- **Nessuna mappa del prof** (release `psicologia-I-II-materiale` non pubblicata): ogni argomento si chiude con la pillola di ripasso. Niente PDF mappe.
-- **Nessun compito** (il prof non ne ha dati): niente intro «Compiti», niente `compiti.json`.
+- **Mappe del prof (21/12):** 7 mappe dalla release `psicologia-I-II-materiale` (`MAPPE LEZIONE 3.pdf`), ridisegnate in vettoriale BES, costruite ramo per ramo con la voce Kore (riquadro acceso in giallo, mappa intera ferma 4 s, jingle repaso): argomenti 1, 2, 4, 5, 6, 7 più la mappa finale dopo il ripasso finale. **L'argomento 3 non ha mappa del prof**: si chiude con la pillola. Le mappe stanno prima della pillola di ogni argomento. PDF a parte: `Psicologia_Lez03_mappe.pdf` (A4 orizzontale, copertina con «MAPPE», materia e titolo, 7 mappe).
+- **Titoli di mappa scritti da me con le parole del prof** (il suo titolo non era una domanda): «Come funziona la percezione visiva?» (era «La percezione visiva»), «Che cos’è il “malfunzionamento” della percezione?» (era «Il “malfunzionamento” della percezione»), «Qual è il significato della percezione e quali sono le sue caratteristiche?» (era «Significato e caratteristiche della percezione»).
+- Mappe: il testo dei riquadri è del prof; solo nella mappa 4 e 5 gli elenchi «principio di …» sono tenuti a capo come nella sua. Scritte 34–36 px. Colori usati: pesca (concetto centrale) e paglierino (parole chiave), legenda in alto a destra. Verificato a vista sui fotogrammi del video finale (mappa 4 e compiti); le altre mappe verificate sulle immagini prima della codifica.
+- **Compiti (21/12):** 4 compiti del prof (`LEZIONE 3.pdf`, testo identico). Intro «Compiti» 3,5 s con jingle dopo la sigla finale, poi voce `COMPITI` (Kore, una sola) con i 4 compiti letti uno alla volta con bordo giallo e, in fondo, la riga «Svolgi i compiti qui sotto…» a voce e sullo schermo. `compiti.json` consegnato. Nella voce i nomi sono scritti in fonetica (Ghèstalt, Èims, Òliver Sacs), sullo schermo giusti. **La master ha trascritto la voce con somiglianza 0,91; non l'ho riascoltata io.**
 - Voci R1–R7 e FIN1 (vecchie, di novembre) non usate; nessuna lettura delle domande dei quiz.
 - Quiz 1–7 scritti da me solo dal materiale del prof: **da approvare dalla master**.
 - Sigla: quella della master (`scambio/mazzotti/sigle/Sigla_Psicologia_15s.mp4`).
@@ -46,7 +48,7 @@ Vedi `tabella_tagli.md`. Tutti i pezzi finiscono su frase intera. D04 e D07/D08 
 Agente separato (solo foglio, json, tabelle, quiz, timeline, campione .vtt). Esito e mia risposta:
 1. «Testo card troppo piccolo»: stima fatta sul foglio ridotto a 1/4. Le card sono impostate a 40 px (CSS) su 1080p; **non misurato sul video** con strumento.
 2. «Taglio a metà frase» D04/D05/D07: la tabella `tabella_tagli.md` è stata rigenerata dopo i tagli sulla parola. D07 ora finisce su «Denso di angoscia.»; D04 su «…abbiate capito, d'accordo, ecco,» e D05 su «…dell'occhio, d'accordo» (frase completa, la trascrizione non mette il punto). Non riascoltati uno a uno: **da riascoltare dalla master**.
-3. Compiti: nel materiale della release ci sono solo video, PDF ed Excel delle domande; nessun compito. **Da confermare dalla master.**
+3. Compiti e mappe: erano nella release (la master lo ha confermato il 20/12): ora aggiunti.
 4. Verifica: nel video è la scheda di 3,9 s col jingle (come i quiz); il test a 10 domande è in `verifica_finale.json` per la pagina.
 5. AN2 e AN4: aggiunti il 20/12, risolto.
 7. Card: i punti segnalati (24:38, 14:38) sono dentro ±1 s o campionati sul segmento sbagliato; non ricontrollati.
@@ -56,3 +58,7 @@ Agente separato (solo foglio, json, tabelle, quiz, timeline, campione .vtt). Esi
 
 ## 7. File consegnati
 Video a pezzi + sha256 · `.vtt` · `timeline_Parte1.json` · `scheda_pubblicazione_Parte1.json` · `quiz_argomenti.json` · `verifica_finale.json` · `Psicologia_Lez03_dispensa.pdf` · `foglio_fotogrammi_*.jpg` · `controllo_rapido_*.json` · `controllo_jingle.txt` · `tabella_tagli.md` · `tabella_card.md`.
+
+
+## 8. Aggiornamento 21/12
+Ricodificato solo per aggiungere mappe, compiti e PDF mappe; il resto non rifatto. Misure sul nuovo video: ESITO OK del controllo rapido, −16,8 LUFS, −1,7 dBTP, nessuna pausa muta oltre 2,5 s, scatti quiz a +0,003 s (7/7). Sottotitoli rigenerati (compiti e mappe inclusi): non riletti riga per riga. La dispensa non cambia (le mappe sono nel PDF a parte). Mappe: i tempi di ogni riquadro sono proporzionali al testo della voce (non misurati parola per parola).
