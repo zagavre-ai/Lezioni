@@ -1,0 +1,422 @@
+{
+ "materia": "Scienze umane",
+ "titolo": "Il potere e la politica · Parte 1",
+ "durata_s": 2555.13,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Il potere e la sua natura",
+   "inizio_s": 52.269,
+   "quiz_s": 452.296
+  },
+  {
+   "n": 2,
+   "titolo": "Lo Stato moderno e la democrazia liberale",
+   "inizio_s": 456.496,
+   "quiz_s": 973.972
+  },
+  {
+   "n": 3,
+   "titolo": "Le degenerazioni totalitarie del Novecento",
+   "inizio_s": 978.172,
+   "quiz_s": 1250.266
+  },
+  {
+   "n": 4,
+   "titolo": "Il Welfare State",
+   "inizio_s": 1254.466,
+   "quiz_s": 1829.199
+  },
+  {
+   "n": 5,
+   "titolo": "Aspetti critici delle democrazie",
+   "inizio_s": 1833.399,
+   "quiz_s": 2313.932
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Il potere e la sua natura",
+   "items": [
+    {
+     "p": "Come viene definito il potere in sociologia?",
+     "a": "La capacità di un singolo o di un gruppo di influenzare e modificare il comportamento di altri individui",
+     "w": [
+      "Il possesso esclusivo di ricchezze materiali",
+      "L’insieme delle leggi di uno Stato",
+      "L’obbedienza basata soltanto sulla forza fisica"
+     ],
+     "ref": "La capacità di un singolo o di un gruppo di influenzare e modificare il comportamento di altri individui"
+    },
+    {
+     "p": "Che cosa afferma Foucault con l’idea di “microfisica del potere”?",
+     "a": "Il potere si diffonde in tutte le relazioni e le pratiche sociali quotidiane",
+     "w": [
+      "Il potere appartiene solo alle piccole comunità",
+      "Il potere si esercita soltanto attraverso le leggi",
+      "Il potere è limitato alle istituzioni statali visibili"
+     ],
+     "ref": "Il potere si diffonde in tutte le relazioni e le pratiche sociali quotidiane"
+    },
+    {
+     "p": "Che cos’è l’incorporazione del potere?",
+     "a": "Il disciplinamento che agisce direttamente sui corpi, sui gesti e sui comportamenti quotidiani",
+     "w": [
+      "L’acquisto di un’azienda da parte dello Stato",
+      "L’unione di più Stati in un’unica entità",
+      "La trasformazione delle leggi in una Costituzione"
+     ],
+     "ref": "Il disciplinamento che agisce direttamente sui corpi, sui gesti e sui comportamenti quotidiani"
+    },
+    {
+     "p": "Per Weber, che cosa distingue il potere legittimo dalla pura forza?",
+     "a": "Viene riconosciuto e accettato da chi obbedisce",
+     "w": [
+      "È esercitato soltanto da un monarca",
+      "Si basa esclusivamente su divieti scritti",
+      "Non richiede mai alcuna regola"
+     ],
+     "ref": "Viene riconosciuto e accettato da chi obbedisce"
+    },
+    {
+     "p": "Quale idealtipo di Weber si basa sulle doti personali straordinarie di un capo?",
+     "a": "Il potere carismatico",
+     "w": [
+      "Il potere tradizionale",
+      "Il potere legale-razionale",
+      "Il potere burocratico"
+     ],
+     "ref": "Il potere carismatico"
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Lo Stato moderno e la democrazia liberale",
+   "items": [
+    {
+     "p": "Chi introdusse il termine “Stato” nel Principe del 1513?",
+     "a": "Niccolò Machiavelli",
+     "w": [
+      "Thomas Hobbes",
+      "John Locke",
+      "Montesquieu"
+     ],
+     "ref": "Niccolò Machiavelli"
+    },
+    {
+     "p": "Quali sono le caratteristiche fondamentali dello Stato moderno?",
+     "a": "Confini definiti, apparato burocratico e monopolio dell’uso legittimo della forza",
+     "w": [
+      "Assenza di confini e di leggi scritte",
+      "Potere affidato soltanto alle consuetudini antiche",
+      "Sovranità condivisa con altri poteri esterni"
+     ],
+     "ref": "Confini definiti, apparato burocratico e monopolio dell’uso legittimo della forza"
+    },
+    {
+     "p": "Che cosa caratterizza la monarchia assoluta, per esempio quella di Luigi XIV?",
+     "a": "Il potere è accentrato interamente nelle mani del sovrano",
+     "w": [
+      "Il potere è diviso tra tre organi indipendenti",
+      "I cittadini eleggono i propri rappresentanti",
+      "Il re è soggetto al controllo del Parlamento"
+     ],
+     "ref": "Il potere è accentrato interamente nelle mani del sovrano"
+    },
+    {
+     "p": "Quali sono i tre poteri della separazione dei poteri teorizzata da Montesquieu?",
+     "a": "Legislativo, esecutivo e giudiziario",
+     "w": [
+      "Tradizionale, legale-razionale e carismatico",
+      "Statale, regionale e comunale",
+      "Politico, economico e religioso"
+     ],
+     "ref": "Legislativo, esecutivo e giudiziario"
+    },
+    {
+     "p": "Che cosa intende Tocqueville con “tirannide della maggioranza”?",
+     "a": "Il rischio che la maggioranza calpesti i diritti delle minoranze",
+     "w": [
+      "Il dominio di un unico capo carismatico",
+      "Il voto riservato alle classi più elevate",
+      "L’abolizione di ogni forma di elezione"
+     ],
+     "ref": "Il rischio che la maggioranza calpesti i diritti delle minoranze"
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Le degenerazioni totalitarie del Novecento",
+   "items": [
+    {
+     "p": "Che cosa distingue il totalitarismo dalla dittatura?",
+     "a": "Vuole modellare l’intera società, non solo il potere politico",
+     "w": [
+      "Il potere è nelle mani di più persone",
+      "Lascia libere la cultura e la vita privata",
+      "Si fonda sempre sulla tradizione"
+     ],
+     "ref": "Vuole modellare l’intera società, non solo il potere politico"
+    },
+    {
+     "p": "Quali regimi analizza in particolare Hannah Arendt?",
+     "a": "Il nazismo tedesco e lo stalinismo sovietico",
+     "w": [
+      "La monarchia assoluta francese e l’impero britannico",
+      "La democrazia ateniese e la repubblica romana",
+      "Le democrature contemporanee e il populismo"
+     ],
+     "ref": "Il nazismo tedesco e lo stalinismo sovietico"
+    },
+    {
+     "p": "Come viene considerato il capo nel totalitarismo secondo Arendt?",
+     "a": "Infallibile: la sua volontà diventa la legge suprema",
+     "w": [
+      "Un semplice garante della Costituzione",
+      "Un rappresentante eletto e revocabile",
+      "Un arbitro tra poteri indipendenti"
+     ],
+     "ref": "Infallibile: la sua volontà diventa la legge suprema"
+    },
+    {
+     "p": "Quali strumenti mantengono la popolazione in uno stato di paura e sottomissione?",
+     "a": "Propaganda e terrore sistematico",
+     "w": [
+      "Libertà di stampa e dibattito pubblico",
+      "Separazione dei poteri",
+      "Tutela delle minoranze"
+     ],
+     "ref": "Propaganda e terrore sistematico"
+    },
+    {
+     "p": "In quale anno uscì “Le origini del totalitarismo” di Hannah Arendt?",
+     "a": "1951",
+     "w": [
+      "1913",
+      "1942",
+      "1989"
+     ],
+     "ref": "1951"
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Il Welfare State",
+   "items": [
+    {
+     "p": "Che cos’è la libertà negativa?",
+     "a": "La “libertà da” ostacoli, garantita dallo Stato liberale",
+     "w": [
+      "La “libertà di” realizzare le proprie aspirazioni",
+      "La libertà di eleggere i propri rappresentanti",
+      "L’assenza di qualsiasi legge"
+     ],
+     "ref": "La “libertà da” ostacoli, garantita dallo Stato liberale"
+    },
+    {
+     "p": "Quando e dove nasce il Welfare State moderno?",
+     "a": "Nel 1942, nel Regno Unito",
+     "w": [
+      "Nel 1513, in Italia",
+      "Nel 1689, in Inghilterra",
+      "Nel 1951, in Germania"
+     ],
+     "ref": "Nel 1942, nel Regno Unito"
+    },
+    {
+     "p": "Quali sono i modelli europei di Stato sociale presentati nella lezione?",
+     "a": "Socialdemocratico, liberale e conservatore",
+     "w": [
+      "Assoluto, costituzionale e liberale",
+      "Tradizionale, legale-razionale e carismatico",
+      "Legislativo, esecutivo e giudiziario"
+     ],
+     "ref": "Socialdemocratico, liberale e conservatore"
+    },
+    {
+     "p": "Come viene finanziato il Welfare State?",
+     "a": "Attraverso un sistema fiscale di imposte e tasse",
+     "w": [
+      "Soltanto con donazioni volontarie",
+      "Con i profitti delle lobbies",
+      "Con il lavoro non retribuito dei cittadini"
+     ],
+     "ref": "Attraverso un sistema fiscale di imposte e tasse"
+    },
+    {
+     "p": "Quali sono fattori di crisi attuali del Welfare State?",
+     "a": "Invecchiamento demografico ed evasione fiscale",
+     "w": [
+      "Calo della spesa pubblica e aumento delle nascite",
+      "Riduzione dei pensionati e aumento dei lavoratori attivi",
+      "Diminuzione della burocrazia"
+     ],
+     "ref": "Invecchiamento demografico ed evasione fiscale"
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Aspetti critici delle democrazie",
+   "items": [
+    {
+     "p": "Che cosa sono le lobbies?",
+     "a": "Gruppi di pressione economicamente potenti che cercano di influenzare le decisioni politiche",
+     "w": [
+      "Partiti che governano da soli",
+      "Movimenti sociali per i diritti civili",
+      "Organi del potere giudiziario"
+     ],
+     "ref": "Gruppi di pressione economicamente potenti che cercano di influenzare le decisioni politiche"
+    },
+    {
+     "p": "Che cosa sono le revolving doors?",
+     "a": "Il passaggio continuo di persone tra settore pubblico e privato",
+     "w": [
+      "La rotazione obbligatoria dei capi di governo",
+      "L’ingresso gratuito alle assemblee",
+      "Il voto a turno nelle democrazie antiche"
+     ],
+     "ref": "Il passaggio continuo di persone tra settore pubblico e privato"
+    },
+    {
+     "p": "Quale correttivo è stato introdotto per la rappresentanza delle donne?",
+     "a": "Le quote rosa nelle liste elettorali",
+     "w": [
+      "Il voto obbligatorio",
+      "Il suffragio ristretto",
+      "Il sorteggio dei parlamentari"
+     ],
+     "ref": "Le quote rosa nelle liste elettorali"
+    },
+    {
+     "p": "Che cos’è il populismo?",
+     "a": "Una tendenza politica che esalta il popolo contro le élite, con soluzioni semplificate",
+     "w": [
+      "Il governo dei tecnici",
+      "Un sistema di partito unico",
+      "Un modello di Welfare"
+     ],
+     "ref": "Una tendenza politica che esalta il popolo contro le élite, con soluzioni semplificate"
+    },
+    {
+     "p": "Che cosa caratterizza le democrature?",
+     "a": "Mantengono la facciata democratica ma reprimono l’opposizione e controllano informazione e magistratura",
+     "w": [
+      "Rispettano pienamente la separazione dei poteri",
+      "Tutelano le minoranze con la Costituzione",
+      "Sono basate su un solo partito dichiarato"
+     ],
+     "ref": "Mantengono la facciata democratica ma reprimono l’opposizione e controllano informazione e magistratura"
+    }
+   ]
+  }
+ },
+ "t_verifica": 2447.473,
+ "t_compiti": 2461.419,
+ "verifica": {
+  "title": "Verifica finale · Il potere e la politica",
+  "items": [
+   {
+    "p": "Secondo Michel Foucault, cosa si intende per \"pervasività\" del potere?",
+    "a": "Si manifesta in tutti i rapporti e in tutte le pratiche sociali, non solo a livello statale",
+    "w": [
+     "Coincide esclusivamente con l'azione dello Stato attraverso le leggi",
+     "Riguarda unicamente lo scontro tra le diverse classi sociali",
+     "Si esercita solo attraverso sanzioni visibili ed economiche"
+    ],
+    "ref": "Si manifesta in tutti i rapporti e in tutte le pratiche sociali, non solo a livello statale"
+   },
+   {
+    "p": "Quali sono i tre \"idealtipi\" di potere legittimo individuati da Max Weber?",
+    "a": "Potere tradizionale, potere legale-razionale e potere carismatico",
+    "w": [
+     "Potere statale, potere microfisico e potere repressivo",
+     "Potere democratico, potere monarchico e potere totalitario",
+     "Potere burocratico, potere militare e potere economico"
+    ],
+    "ref": "Potere tradizionale, potere legale-razionale e potere carismatico"
+   },
+   {
+    "p": "Nel contesto del potere legale-razionale di Weber, perché si obbedisce a un'autorità?",
+    "a": "Perché si riconosce la razionalità delle leggi e di sistemi di regole generali",
+    "w": [
+     "In virtù del rispetto delle consuetudini e delle tradizioni passate",
+     "Per la devozione e la fiducia incondizionata nelle doti straordinarie del capo",
+     "Per il timore di una punizione fisica o di una minaccia armata"
+    ],
+    "ref": "Perché si riconosce la razionalità delle leggi e di sistemi di regole generali"
+   },
+   {
+    "p": "Quale filosofo teorizzò lo \"stato di natura\" come una guerra di tutti contro tutti, giustificando l'assolutismo?",
+    "a": "Thomas Hobbes",
+    "w": [
+     "John Locke",
+     "Michel Foucault",
+     "Alexis de Tocqueville"
+    ],
+    "ref": "Thomas Hobbes"
+   },
+   {
+    "p": "Su quale principio fondamentale si basa l'odierna democrazia liberale oltre che sui diritti civili?",
+    "a": "Sulla separazione dei poteri e sulla sovranità popolare",
+    "w": [
+     "Sull'accentramento di tutte le funzioni statali nella figura del monarca",
+     "Sull'eliminazione totale di qualsiasi forma di rappresentanza elettorale",
+     "Sul controllo sistematico della cultura e della vita privata da parte dello Stato"
+    ],
+    "ref": "Sulla separazione dei poteri e sulla sovranità popolare"
+   },
+   {
+    "p": "Che cosa intende Alexis de Tocqueville con l'espressione \"tirannide della maggioranza\"?",
+    "a": "Il rischio che i regimi democratici sottomettano i diritti e le voci delle minoranze",
+    "w": [
+     "La sottomissione totale dei cittadini a un unico capo carismatico",
+     "Un sistema politico in cui votano solo le classi sociali più elevate",
+     "Il governo repressivo esercitato dallo Stato attraverso la forza militare"
+    ],
+    "ref": "Il rischio che i regimi democratici sottomettano i diritti e le voci delle minoranze"
+   },
+   {
+    "p": "Secondo Hannah Arendt, quale elemento caratterizza il totalitarismo novecentesco rispetto alle tradizionali dittature?",
+    "a": "Il controllo totale della società e l'abolizione della separazione tra sfera pubblica e privata",
+    "w": [
+     "L'accentramento del potere nelle mani di una sola persona senza il supporto di un'ideologia",
+     "La tutela dei diritti civili delle minoranze all'interno di un sistema burocratico",
+     "La promozione del dibattito libero e dell'interazione tra cittadini isolati"
+    ],
+    "ref": "Il controllo totale della società e l'abolizione della separazione tra sfera pubblica e privata"
+   },
+   {
+    "p": "Qual è l'obiettivo principale del Welfare State (o Stato sociale)?",
+    "a": "Garantire a ogni cittadino l'accesso alle risorse sociali per assicurare un tenore di vita dignitoso",
+    "w": [
+     "Ridurre al minimo l'intervento pubblico lasciando che il mercato regoli l'assistenza",
+     "Limitare i diritti sociali per dare priorità esclusiva alle libertà negative",
+     "Finanziare le imprese private per azzerare la spesa pubblica dello Stato"
+    ],
+    "ref": "Garantire a ogni cittadino l'accesso alle risorse sociali per assicurare un tenore di vita dignitoso"
+   },
+   {
+    "p": "Nel dibattito sociologico sulle lobby, in che cosa consiste il meccanismo delle \"revolving doors\" (porte girevoli)?",
+    "a": "Nel passaggio di individui dal settore pubblico a quello privato e viceversa, creando potenziali conflitti di interesse",
+    "w": [
+     "Nella rotazione periodica e obbligatoria dei capi di governo all'interno delle democrazie",
+     "Nel sistema di ammissione dei cittadini alle assemblee pubbliche deliberative",
+     "Nella transizione democratica da un regime dittatoriale a uno basato sullo Stato di diritto"
+    ],
+    "ref": "Nel passaggio di individui dal settore pubblico a quello privato e viceversa, creando potenziali conflitti di interesse"
+   },
+   {
+    "p": "Che cosa si intende con il neologismo \"democratura\"?",
+    "a": "Un sistema politico formalmente democratico che presenta però caratteristiche tipiche dei regimi dittatoriali",
+    "w": [
+     "Una democrazia antica in cui la partecipazione politica era riservata ai soli cittadini maschi e liberi",
+     "Un modello di Welfare in cui i servizi sociali sono interamente gestiti dal terzo settore",
+     "Un movimento populista nato per difendere gli interessi delle masse contadine"
+    ],
+    "ref": "Un sistema politico formalmente democratico che presenta però caratteristiche tipiche dei regimi dittatoriali"
+   }
+  ]
+ },
+ "soglia_percento": 80
+}
