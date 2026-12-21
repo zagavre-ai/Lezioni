@@ -1,5 +1,5 @@
 # Rapporto di revisione · Scienze umane · «Strategie di adattamento all'ambiente» (Parte 1)
-Tag `scienze-umane-III-V-lez03` · Prof. Mazzotti · 1 Parte · 39 min 40 s (2379,7 s) · 71392 fotogrammi (= durata × 30) · 285 MB · 1920×1080 30 fps · AAC 192k 48 kHz.
+Tag `scienze-umane-III-V-lez03` · Prof. Mazzotti · 1 Parte · 40 min 47 s (2446,9 s) · 73406 fotogrammi (= durata × 30) · 305 MB · 1920×1080 30 fps · AAC 192k 48 kHz.
 Lezione più corta di 50 minuti: va bene (solo materiale del docente, regola §3.6).
 
 ## Esiti misurati
@@ -11,11 +11,11 @@ Lezione più corta di 50 minuti: va bene (solo materiale del docente, regola §3
 - Tagli del prof: tabella in `tabella_tagli.md`. Le 5 parti del prof cominciano e finiscono su frase intera (controllato sulla trascrizione); nessun taglio interno, nessuna pausa del prof superava 2,5 s.
 
 ## Struttura (minuti dal `timeline_Parte1.json`)
-Sigla (segnaposto) · copertina con voce di benvenuto · introduzione del prof (0:29–1:20, riquadro solo mentre parla) · per ognuno dei 4 argomenti: titolo con jingle, prof con slide, approfondimento animato, mappa ramo per ramo, ripasso blu (jingle) + schema guidato, quiz da 5 domande · glossario (8 voci) · riepilogo finale · mappa finale · verifica di sbarramento (10 domande, test Excel del prof, soglia 80%) · sigla finale con avviso diritti. Transizioni: `trans.wav` + dissolvenza 0,35 s a ogni cambio.
+Sigla (quella vera, 15 s) · copertina con voce di benvenuto · introduzione del prof (0:29–1:20, riquadro solo mentre parla) · per ognuno dei 4 argomenti: titolo con jingle, prof con slide, approfondimento animato, mappa ramo per ramo, ripasso blu (jingle) + schema guidato, quiz da 5 domande · glossario (8 voci) · riepilogo finale · mappa finale · verifica di sbarramento (10 domande, test Excel del prof, soglia 80%) · sigla finale con avviso diritti. Transizioni: `trans.wav` + dissolvenza 0,35 s a ogni cambio.
 
 ## Cose da sapere (la master decide)
-1. **Sigla di Scienze umane: segnaposto** (15 s, testo «SCIENZE UMANE», musica della sigla Storia). Sostituire quando c'è quella vera: stessa durata, nessun altro ritocco ai tempi.
-2. **Compiti:** non presenti nella release, quindi niente intro «Compiti» e niente `compiti.json`.
+1. **Sigla di Scienze umane: quella vera** (`Sigla_Scienze_umane_15s.mp4`, dal ramo scambio-mazzotti). Il suo audio aveva un picco vero di +4 dBTP (file già saturato): l'ho abbassato di 5,5 dB con limitatore, quindi la sigla suona circa 5 dB più piano del resto (−21,9 LUFS invece di −16,4). Picco finale del video −1,4 dBTP, −16,6 LUFS. Se la master vuole la sigla a volume pieno serve un file con più margine.
+2. **Compiti presenti** (dal PDF «LEZIONE 3.pdf»): intro «Compiti» 3,5 s con jingle, 4 compiti con le parole esatte del prof letti dalla voce Kore (una voce `COMPITI`, divisa tra le due schede alla fine del compito 2), riga finale «Svolgi i compiti qui sotto e premi Consegna…». `compiti.json` con 4 esercizi. Compiti anche nei sottotitoli e nella dispensa (3 pagine, ora 33). Le schede dei compiti hanno la card più alta del testo (non bloccante).
 3. **Quiz scritti da me** (20 domande, `quiz_argomenti.json`) solo da parole del prof: **da approvare**.
 4. **Titoli delle mappe** scritti da me come domanda con le parole del prof (il prof ha solo titoli-argomento). **Mappa finale composta**: le quattro mappe del prof riassunte con le loro parole (nessuna mappa unica del prof). Nella mappa 4 «IA» è spiegata: «IA, cioè l'intelligenza artificiale».
 5. **Slide:** testi dalle slide del prof. Correzioni: «es.» → «per esempio» (BES). La slide «Caccia» è divisa in due (4 card → 2+2), «Impatto ambientale» divisa in due, la card «Agricoltura verticale» spostata nell'argomento Agricoltura (detta lì); slide «La pesca» **nostra**, con le parole dette dal prof (non c'è slide sua). Slide «Raccolta» 182 s con due card (la card 2 resta accesa 133 s): non bloccante.
@@ -23,7 +23,7 @@ Sigla (segnaposto) · copertina con voce di benvenuto · introduzione del prof (
 7. **Webcam:** l'originale è piccola (247×139 px), ritagliata 4:3 (180×135) e ingrandita a 412×309: resa un po' morbida. Non migliorabile senza altro file.
 8. **Sottotitoli** `.vtt`: prof dalla trascrizione automatica con poche correzioni sicure (da riletta per intero non fatta); voci Kore dal testo. Non rilette tutte.
 9. **Nessuna immagine esterna e nessuna foto di persone:** animazioni solo con grafica vettoriale e testi del prof. Nessuna fonte da citare.
-10. **Dispensa A4** (30 pagine, testo invisibile selezionabile) e **PDF mappe** (copertina «MAPPE», materia e titolo, 5 mappe): fatti dalle stesse schermate del video; le pagine animate sono l'ultimo fotogramma.
+10. **Dispensa A4** (33 pagine, testo invisibile selezionabile) e **PDF mappe** (copertina «MAPPE», materia e titolo, 5 mappe): fatti dalle stesse schermate del video; le pagine animate sono l'ultimo fotogramma.
 
 ## Cosa NON è stato verificato
 - Sincronia labbra misurata (non rifatta: audio e video del prof vengono dallo stesso file e dallo stesso taglio, mai spostati).
@@ -36,3 +36,9 @@ Sigla (segnaposto) · copertina con voce di benvenuto · introduzione del prof (
 - Verifica, domanda 9 (test Excel del prof): l'opzione errata «Reti, lance e fionde» contiene «lance», che è giusta: possibile ambiguità nel test del prof, non toccato.
 - Domanda 2 della verifica (caccia introdotta da «Homo sapiens») contraddice la slide (Homo habilis ed Homo erectus): già in elenco anomalie, da portare a Sara.
 - Scatto del jingle Quiz: scarto 0,000…0,014 s (non 0,0 esatto per Q1, Q3, Q4).
+
+## Controlli sull'ultima versione (con sigla vera e compiti)
+- `controllo_rapido.py`: **ESITO OK** (nessuna pausa muta oltre 2,5 s, nessun nome del docente nel piè di pagina, nessuna scheda con fasce, nessuna schermata ferma oltre 3 minuti, titolo 4/4, −16,6 LUFS, picco −1,4 dBTP). Foglio dei fotogrammi guardato.
+- Scatto jingle quiz: Q1 −0,012 · Q2 0,000 · Q3 −0,009 · Q4 −0,014 s (soglia 0,05).
+- Fotogrammi 73406 = 2446,87 × 30. File da 305 MB. Video a pezzi da 90 MB con sha256 (anche del video intero).
+- Non verificato di nuovo sull'ultima versione: avviso dei diritti dopo la sigla finale (non ricontrollato a vista), sottotitoli dei compiti (tempi proporzionali alle frasi), il controllo dell'agente separato non è stato rifatto sul video con compiti (solo sulla prima consegna).
