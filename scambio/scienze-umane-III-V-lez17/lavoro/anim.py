@@ -46,24 +46,28 @@ def frame(kick,title,pg):
 <div class=logo>{LOGO}</div><div class=hr></div><div class=k>{kick}</div><div class=tt>{title}</div>
 <div class=foot><span>SCIENZE UMANE</span><span>Pagina {pg}</span></div>"""
 def approf(title,steps,times,dur,out,pg):
-    # steps: [(titolo,dettaglio)], times: istante di comparsa di ogni passo
-    top=280;h=(940-top)//len(steps)
+    import math
     body=frame("Approfondimento animato",title,pg)
+    hs=[64+(44 if b else 0)+40*(max(1,math.ceil(len(b)/92)) if b else 0)-(40 if not b else 0) for a,b in steps]
+    hs=[max(h,100) for h in hs]
+    gap=14;tot=sum(hs)+gap*(len(hs)-1);top=290+max(0,(930-290-tot)//2)
+    y=top
     for i,((a,b),t) in enumerate(zip(steps,times)):
-        end=times[i+1] if i+1<len(times) else dur
-        body+=f"""<div class="card an" data-t="{t}" data-m="left" data-on0="{t}" data-on1="{end}" style="left:80px;top:{top+i*h}px;width:1760px;height:{h-16}px;padding:8px 34px 0 150px">
-<div style="position:absolute;left:34px;top:{(h-16)//2-38}px;width:76px;height:76px;border-radius:50%;background:#FFE600;border:3px solid #0B1530;font-family:'Bricolage Grotesque';font-weight:800;font-size:44px;line-height:70px;text-align:center">{i+1}</div>
-<div style="font-family:'Bricolage Grotesque';font-weight:800;font-size:44px;line-height:48px;color:#2060AF">{a}</div>
-<div style="font-size:35px;line-height:40px;margin-top:0">{b}</div></div>"""
+        end=times[i+1] if i+1<len(times) else dur;h=hs[i]
+        body+=f"""<div class="card an" data-t="{t}" data-m="left" data-on0="{t}" data-on1="{end}" style="left:80px;top:{y}px;width:1760px;height:{h}px;padding:8px 34px 0 150px">
+<div style="position:absolute;left:34px;top:{h//2-38}px;width:76px;height:76px;border-radius:50%;background:#FFE600;border:3px solid #0B1530;font-family:'Bricolage Grotesque';font-weight:800;font-size:44px;line-height:70px;text-align:center">{i+1}</div>
+<div style="font-family:'Bricolage Grotesque';font-weight:800;font-size:44px;line-height:48px;color:#2060AF;{'margin-top:'+str((h-56)//2-8)+'px' if not b else ''}">{a}</div>
+<div style="font-size:35px;line-height:40px">{b}</div></div>"""
+        y+=h+gap
     render(body,dur,out)
 def glossario(terms,times,dur,out,pg):
     body=frame("Glossario animato","Le parole della lezione",pg)
-    cw=860;ch=150
+    cw=860;ch=134
     for i,((a,b),t) in enumerate(zip(terms,times)):
         end=times[i+1] if i+1<len(times) else dur
         col=i//5;row=i%5
-        body+=f"""<div class="card an" data-t="{t}" data-m="pop" data-on0="{t}" data-on1="{end}" style="left:{80+col*(cw+40)}px;top:{290+row*(ch+14)}px;width:{cw}px;height:{ch}px;padding:12px 28px">
-<div style="font-family:'Bricolage Grotesque';font-weight:800;font-size:40px;line-height:46px;color:#2060AF">{a}</div><div style="font-size:34px;line-height:40px">{b}</div></div>"""
+        body+=f"""<div class="card an" data-t="{t}" data-m="pop" data-on0="{t}" data-on1="{end}" style="left:{80+col*(cw+40)}px;top:{290+row*(ch+8)}px;width:{cw}px;height:{ch}px;padding:12px 28px">
+<div style="font-family:'Bricolage Grotesque';font-weight:800;font-size:38px;line-height:42px;color:#2060AF">{a}</div><div style="font-size:31px;line-height:36px">{b}</div></div>"""
     render(body,dur,out)
 def compiti(items,times,dur,out,pg):
     body=frame("Compiti","Svolgi i compiti qui sotto",pg)

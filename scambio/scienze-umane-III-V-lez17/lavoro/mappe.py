@@ -4,7 +4,7 @@ COL={'pesca':('#FFDCC8','#EE8A4D'),'celeste':('#D6EDFB','#3B9AD9'),'giallo':('#F
 LEG=[('pesca','Concetto centrale'),('celeste','Date e sequenze'),('giallo','Parole chiave'),('menta','Esempi e opere'),('lilla','Conseguenze')]
 def build(title,nodes,edges,tm,dur,out,pg,ttl_size=54):
     """nodes: id->(testo,colore,cx,cy,w,h,fs,peso) ; edges: (da,a,etichetta) ; tm: id->(t_inizio,t_fine)"""
-    h=anim.frame("Mappa concettuale",title,pg).replace("font-size:60px","font-size:%dpx"%ttl_size)
+    h=anim.frame("Mappa concettuale",title,pg).replace("<div class=tt>",f'<div class=tt style="width:1480px;font-size:{ttl_size}px;line-height:{ttl_size+6}px">')
     leg=''.join(f'<div style="display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px"><i style="width:26px;height:26px;border-radius:7px;background:{COL[c][0]};border:3px solid {COL[c][1]};display:inline-block"></i>{t}</div>' for c,t in LEG)
     h+=f'<div style="position:absolute;right:80px;top:140px;display:flex;flex-direction:column;gap:6px;align-items:flex-start;background:#fff;padding:8px 14px;border-radius:12px;box-shadow:0 4px 14px rgba(60,70,90,.12)">{leg}</div>'
     svg='<svg style="position:absolute;left:0;top:0" width=1920 height=1080 viewBox="0 0 1920 1080"><defs><marker id=ar markerWidth=12 markerHeight=12 refX=9 refY=6 orient=auto><path d="M1,1 L10,6 L1,11 Z" fill="#0B1530"/></marker></defs>'
@@ -47,6 +47,6 @@ def m2(tm,dur,out,pg):
        'v2':("agevola le comunicazioni e gli investimenti",'lilla',xs[3],850,340,250,34,600),
        'k2':("genera squilibri sociali e ambientali",'lilla',xs[4],850,340,250,34,600)}
     E=[('c','e','è'),('c','po',''),('c','cu',''),('c','va','presenta'),('c','cr',''),('e','e2','caratterizzata da'),('po','p2','caratterizzata da'),('cu','c2','caratterizzata da'),('va','v2','perché'),('cr','k2','perché')]
-    build("Quali sono le principali dimensioni della globalizzazione?",N,E,tm,dur,out,pg,ttl_size=50)
+    build("Quali sono le principali dimensioni della globalizzazione?",N,E,tm,dur,out,pg,ttl_size=44)
 if __name__=='__main__':
     m1({'c':(.5,3),'d':(3.5,6),'p1':(7,9),'p2':(9.5,11),'p3':(12,14),'p4':(14.5,16.5)},20,'/home/user/w/out/test_m1.mp4',9)

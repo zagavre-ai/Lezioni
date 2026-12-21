@@ -40,13 +40,12 @@ import wave
 def wr(p,x):
     x=np.clip(x,-1,1);w=wave.open(p,'wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((x*32767).astype('<i2').tobytes());w.close()
 wr(W+'audio.wav',A)
-# livello: porta a -16 LUFS integrati con un solo guadagno
-r=subprocess.run(['ffmpeg','-nostats','-i',W+'audio.wav','-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr
-I=float(r.split('Integrated loudness:')[-1].split('I:')[1].split('LUFS')[0]);g=-16-I
-print('integrato',I,'guadagno',g)
-A=A*10**(g/20);pk=np.abs(A).max()
-if pk>0.89: A=A*0.89/pk
-wr(W+'audio16.wav',A)
+# livello: loudnorm a -16 LUFS, picco vero -1.5 dBTP (a due passaggi)
+import re as _re
+r=subprocess.run(['ffmpeg','-nostats','-i',W+'audio.wav','-af','loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr
+j=json.loads(r[r.rindex('{'):])
+af=f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
+sh(['ffmpeg','-y','-loglevel','error','-i',W+'audio.wav','-af',af,'-ar','48000',W+'audio16.wav'])
 sh(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i',W+'list.txt','-i',W+'audio16.wav','-c:v','libx264','-preset','veryfast','-crf','19','-r','30','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart','-shortest',OUT+'Scienze_umane_Lez17_Parte1_1080p.mp4'])
 json.dump([[names[i],round(start[i],3),round(D[i],3)] for i in range(n)],open(OUT+'timeline_Parte1.json','w'))
 print('totale',round(total,2),'min',round(total/60,2))
