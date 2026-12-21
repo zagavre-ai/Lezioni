@@ -2,8 +2,8 @@
 Tag `scienze-umane-III-V-lez02` · 20/12/2026 · una sola Parte, 35 min 20 s (lezione breve con il solo materiale del prof: va bene, non allungata).
 
 ## Misure (sul video finale)
-- 1920×1080, 30 fps, 63 597 fotogrammi = 2119,9 s × 30; peso ~243 MB; x264 veryfast CRF 19, AAC 192k 48 kHz, una sola codifica finale.
-- Volume −16,2 LUFS, picco −2,6 dBFS (controllo rapido: picco −2,6 dBTP). Pause mute oltre 2,5 s: nessuna.
+- 1920×1080, 30 fps, 66 718 fotogrammi = 2223,9 s × 30 (37,07 min); peso 262 MB; x264 veryfast CRF 19, AAC 192k 48 kHz, una sola codifica finale.
+- Volume −16,3 LUFS, picco −2,1 dBTP. Pause mute oltre 2,5 s: nessuna.
 - `controllo_rapido.py`: **ESITO OK**, foglio dei fotogrammi e json consegnati. `controllo_jingle.py`: Q1, Q2, Q3 scarto +0,005 s (OK).
 - Agente separato (leggero, sul foglio e sui json): nessun nome del docente nel piè di pagina, schede blu a tutto schermo, riquadro 4:3 con fascia gialla, card intere ≤3, 3 quiz×5 con risposta coerente con la fonte, verifica 10 domande soglia 80%, ordine dei pezzi giusto. Un difetto trovato (approfondimento 1, ultima riga a contatto con il piè di pagina): **corretto** e rigenerato; non riesaminato dall’agente.
 
@@ -21,11 +21,10 @@ Filtro passa-alto 80 Hz, riduzione rumore leggera, guadagno unico +10,8 dB. Timb
 Sincronia labbra: audio e video del prof tagliati insieme dalla stessa sorgente senza ritardi (scarto 0 per costruzione); **non misurata con `verifica_sync`**.
 
 ## Cosa contiene
-Sigla (SEGNAPOSTO, vedi sotto) · copertina con benvenuto Kore · intro del prof sulla copertina · slide degli argomenti · 3 argomenti: titolo con jingle, prof con slide a card (bordo giallo all’inizio della frase), approfondimento animato (voce Kore, solo dal parlato del prof), mappe del prof ramo per ramo (11 mappe), pillola con jingle, quiz da 5 (scatto +0,5 s) · glossario (8 termini) · ripasso finale · verifica di sbarramento (10 domande del test Excel del prof, soglia 80%) · sigla finale con diritti.
+Sigla Scienze umane (quella vera della master, 15 s) · copertina con benvenuto Kore · intro del prof sulla copertina · slide degli argomenti · 3 argomenti: titolo con jingle, prof con slide a card (bordo giallo all’inizio della frase), approfondimento animato (voce Kore, solo dal parlato del prof), mappe del prof ramo per ramo (11 mappe), pillola con jingle, quiz da 5 (scatto +0,5 s) · glossario (8 termini) · ripasso finale · verifica di sbarramento (10 domande del test Excel del prof, soglia 80%) · sigla finale con diritti · intro «Compiti» (3,5 s con jingle) · 4 compiti del prof letti dalla voce Kore, uno alla volta con bordo giallo, riga finale «Svolgi i compiti qui sotto e premi Consegna…».
 
 ## Da sapere / non fatto
-1. **Sigla Scienze umane:** nel video c’è un segnaposto di 15 s (scheda blu con l’audio della sigla Storia). Va sostituito con `Sigla_Scienze_umane_15s.mp4` appena la master la carica (stessa durata: basta rimontare il pezzo).
-2. **Compiti:** il prof non ha mandato compiti (non c’erano nella release): nessuna intro Compiti, nessun `compiti.json`, come da istruzioni.
+1. **Compiti:** testo dei 4 compiti del prof come nel suo PDF; voce COMPITI unica, tempi presi dalla trascrizione della voce; `compiti.json` consegnato. Compiti non riascoltati da me parola per parola.
 3. **Mappa finale della lezione:** il prof non ne ha fatta una unica e non la invento: al suo posto il ripasso finale argomento per argomento.
 4. **Quiz da 5 domande:** scritti da me dal materiale del prof (`quiz_argomenti.json`), **da approvare dalla master**. Le domande non sono lette a voce.
 5. **Immagini:** nessuna immagine esterna né ritratto; gli approfondimenti sono grafiche di testo. Webcam originale 247×139 px ingrandita ~2,2× (un po’ morbida).
@@ -37,3 +36,6 @@ Sigla (SEGNAPOSTO, vedi sotto) · copertina con benvenuto Kore · intro del prof
 
 ## File consegnati
 Video in pezzi da 90 MB + sha256, `.vtt`, `timeline_Parte1.json`, `scheda_pubblicazione_Parte1.json` (con quiz e verifica), `quiz_argomenti.json`, `verifica.json`, foglio fotogrammi + json controllo rapido, dispensa A4 e PDF delle mappe (A4 orizzontale).
+
+
+**Aggiornamento v2 (21/12):** montata la sigla vera e la parte Compiti. Con la sigla vera il picco audio saliva a +0,4 dBTP (controllo rapido DA CORREGGERE): riportato a −2,1 dBTP con un limitatore più basso solo sull’audio (video non ricodificato). Ripetuto `controllo_rapido.py`: ESITO OK, nessuna pausa mute, nessuna scheda con fasce; `controllo_jingle.py` Q1–Q3 +0,005 s. Non verificato: ascolto dei compiti e della sigla vera; l’agente separato non ha riguardato la coda (compiti).
