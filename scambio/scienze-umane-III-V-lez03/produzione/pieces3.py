@@ -41,9 +41,8 @@ def riepilogo():
     v=blue('RF',sp,15); wav=f'{TMP}/RF.wav'; audio_mix([(0,SU+'trans.wav',-6),(1.0,p,0)],total,wav)
     return enc('RF',['-i',v],'[0:v]null[v]','v',total,wav,fadecol='#0B1530')
 def sigla():
-    wav=f'{TMP}/sigla.wav'; sh(['ffmpeg','-y','-v','error','-i',K+'/sigle/Sigla_Storia_15s.mp4','-vn','-ar','48000','-ac','2','-t','15',wav])
-    sh(['ffmpeg','-y','-v','error','-f','lavfi','-i','color=c=black:s=1920x1080:r=30:d=15','-vf',"drawtext=fontfile=/root/.fonts/BricolageGrotesque-ExtraBold.ttf:text='SCIENZE UMANE':fontcolor=white:fontsize=120:x=(w-tw)/2:y=(h-th)/2,drawtext=fontfile=/root/.fonts/Figtree-Bold.ttf:text='segnaposto sigla':fontcolor=0x888888:fontsize=30:x=(w-tw)/2:y=700",'-c:v','libx264','-crf','18',f'{TMP}/sigla_v.mp4'])
-    return enc('SIGLA',['-i',f'{TMP}/sigla_v.mp4'],'[0:v]null[v]','v',15.0,wav,fadecol='black',first=True)
+    f=f'{TMP}/Sigla_SU.mp4'; wav=f'{TMP}/sigla.wav'; sh(['ffmpeg','-y','-v','error','-i',f,'-vn','-af','volume=-5.5dB,alimiter=limit=0.84:level=disabled','-ar','48000','-ac','2','-t','15',wav])
+    return enc('SIGLA',['-i',f],'[0:v]scale=1920:1080,fps=30[v]','v',15.0,wav,fadecol='black',first=True)
 def sigla_finale():
     f=K+'/sigle/Sigla_finale_5s_con_avviso_diritti.mp4'; wav=f'{TMP}/sf.wav'; sh(['ffmpeg','-y','-v','error','-i',f,'-vn','-ar','48000','-ac','2','-t','5',wav])
     return enc('SIGFIN',['-i',f],'[0:v]scale=1920:1080,fps=30[v]','v',5.0,wav,fadecol='black')

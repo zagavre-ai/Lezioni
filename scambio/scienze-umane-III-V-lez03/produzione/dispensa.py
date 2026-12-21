@@ -37,6 +37,11 @@ def build():
             sc=lastframe(f'{TMP}/schema{n}.mp4',f'{P}/sc{n}.png'); pages.append((sc,'Pillola di scienze umane: '+lez.ARG[n-1]+'\n'+'\n'.join(voci.V[f'A{n}_S{k}'] for k in range(1,6))))
     gl=lastframe(f'{TMP}/gloss.mp4',P+'/gl.png'); pages.append((gl,'Glossario\n'+'\n'.join(a+': '+b for a,b in pieces2.GLOSS)))
     pages.append((f'{TMP}/map5.mp4_finale.png','Mappa finale: '+maps.MAPS[5]['title']))
+    import pieces4
+    for k in (1,2,3):
+        f=lastframe(f'{TMP}/comp{k}.mp4',f'{P}/comp{k}.png')
+        tx=('Compiti\n'+'\n'.join(pieces4.QS[i] for i in ((0,1) if k==1 else (2,3)))) if k<3 else voci.V['COMPITI_FINE']
+        pages.append((f,tx))
     pdf(pages,D+'/Scienze_umane_Lez3_dispensa_A4.pdf')
     cover_only(P+'/covermappe.png',True)
     mp=[(P+'/covermappe.png',"MAPPE\nScienze umane\n"+lez.TITOLO)]+[(f'{TMP}/map{n}.mp4_finale.png',maps.MAPS[n]['title']) for n in (1,2,3,4,5)]

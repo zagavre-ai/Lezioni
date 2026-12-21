@@ -56,6 +56,20 @@ def vtt(TL):
         add_voice(f'AP{n}',0.7,f'A{n}_APPROF')
         add_voice(f'RP{n}',2.6,f'A{n}_RIP')
         for k in range(1,len(__import__('maps').MAPS[n]['steps'])+1): pass
+    # compiti
+    import pieces4
+    stc,dc=sent_times('COMPITI',voci.V['COMPITI']); c=stc[2]-0.12; QS=pieces4.QS
+    def wrap(tx):
+        L=[];line=''
+        for w in tx.split():
+            if len(line)+len(w)+1>42 and line: L.append(line);line=w
+            else: line=(line+' '+w).strip()
+        L.append(line); return '\n'.join(L)
+    for i in range(4):
+        base=st['CO1'][0] if i<2 else st['CO2'][0]; off=0 if i<2 else c
+        t0=base+0.7+stc[i]-off; t1=(base+0.7+stc[i+1]-off-0.1) if i not in (1,3) else (base+0.7+(c if i==1 else dc)-off)
+        cues.append((t0,t1,wrap(QS[i])))
+    pf,df=voice('COMPITI_FINE'); a=st['CO3'][0]+0.7; cues.append((a,a+df,wrap(voci.V['COMPITI_FINE'])))
     cues.sort()
     with open(OUTD+'/Scienze_umane_Lez3_Parte1.vtt','w') as f:
         f.write('WEBVTT\n\n')
