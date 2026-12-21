@@ -1,14 +1,21 @@
 {
  "video": "Psicologia_Lez16_Parte1_1080p.mp4",
  "durata_min": 43.21,
- "peso_MB": 260,
  "formato": "1920x1080 30/1",
+ "peso_MB": 260,
  "LUFS": -16.0,
- "picco_dBFS": -1.1,
- "pause_mute_oltre_2_5s": [],
+ "picco_dBTP": -1.1,
+ "pause_mute": [],
+ "nome_docente_nel_pie_di_pagina": [
+  "43:00"
+ ],
  "schede_con_fasce": [],
  "schermate_ferme_oltre_3_min": [],
+ "titolo_in_copertina": "3/3 parole",
+ "foglio": "foglio_fotogrammi_Psicologia_Lez16_Parte1_1080p.jpg",
  "ERRORI": [],
- "OCR": "NON ESEGUITO (tesseract assente): piè di pagina e titolo in copertina verificati a vista sul foglio",
- "ESITO": "OK (senza OCR)"
+ "DA_GUARDARE": [
+  "Apri il foglio dei fotogrammi e controlla con gli occhi: fondo bianco; schede di titolo/quiz/ripasso in BLU SCURO a tutto schermo; card a 40 px e intere; nessun nome del docente fuori dalla fascia gialla; riquadro del docente giusto (Mazzotti 4:3, Caputi tondo); copertina con il titolo esatto; mappe del prof con la legenda BES; in fondo sigla finale con l'avviso dei diritti e intro «Compiti»."
+ ],
+ "ESITO": "OK"
 }
