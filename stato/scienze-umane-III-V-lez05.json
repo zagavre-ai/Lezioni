@@ -1,6 +1,10 @@
 {
  "tag": "scienze-umane-III-V-lez05",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -25,7 +29,11 @@
   {
    "quando": "20/12 14:38",
    "testo": "pronta, attende voci Kore (domani mattina): tutto il resto montato con segnaposto; script e file sul ramo revisione"
+  },
+  {
+   "quando": "21/12 11:19",
+   "testo": "Consegnata su revisione-scienze-umane-III-V-lez05, cartella consegna_scienze-umane-III-V-lez05. Controllo rapido ESITO OK. Da vedere: RAPPORTO_REVISIONE.md"
   }
  ],
- "aggiornato": "2026-12-20 14:38:42"
+ "aggiornato": "2026-12-21 11:19:44"
 }
