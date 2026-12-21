@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#tt{position:absolute;left:60px;top:96px;width:1440px;font:400 46px/1.1 Bri;color:#2060AF;opacity:0}
+.fig{position:absolute;left:60px;top:170px;width:1440px;height:830px;display:flex;align-items:center;justify-content:center;opacity:0}
+.fig img{max-width:1440px;max-height:830px;border-radius:10px;box-shadow:0 8px 24px rgba(80,90,110,.25)}
+</style></head><body>
+<div class="k" id="lab">LA PROFESSORESSA SPIEGA</div><div class="rule"></div><div id="tt"></div>
+<div id="stage"></div>
+<div class="ring"></div>
+<div class="strip"><b>Prof.ssa Piera Caputi</b><span>Laboratori tecnologici ed esercitazioni</span></div>
+<div class="kwl" id="kwl">PAROLE CHIAVE</div><div id="kws"></div>
+<div class="foot" id="foot"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+let D=null;
+function setData(d){D=d;
+ document.getElementById('tt').textContent=d.titolo;
+ const st=document.getElementById('stage');
+ d.slides.forEach((s,si)=>{
+   s.el=document.createElement('div');s.el.style.cssText='position:absolute;left:0;top:0;width:1920px;height:1080px;opacity:0';
+   if(s.fig){const f=document.createElement('div');f.className='fig';f.innerHTML='<img src="'+s.fig+'">';s.el.appendChild(f);s.figEl=f;}
+   else{let y=170;s.cards.forEach(c=>{const e=document.createElement('div');e.className='card';e.style.left='60px';e.style.width='1440px';e.style.top=y+'px';e.textContent=c.text;s.el.appendChild(e);c.el=e;
+     y+=0;});
+   }
+   st.appendChild(s.el);
+   if(!s.fig){let y=170;s.cards.forEach(c=>{c.el.style.top=y+'px';y+=c.el.offsetHeight+26;});}
+   s.kwEls=[];(s.kw||[]).forEach((k,i)=>{const e=document.createElement('div');e.className='kw';e.textContent=k;e.style.top=(540+i*68)+'px';document.getElementById('kws').appendChild(e);s.kwEls.push(e)});
+ });
+}
+function render(t){
+ let cur=null;
+ D.slides.forEach(s=>{const a=s.t0,b=s.t1;
+   const p=Math.min(ease((t-a)/0.4),1-ease((t-(b-0.35))/0.35));
+   s.el.style.opacity=Math.max(0,p);
+   if(t>=a-0.01&&t<b)cur=s;
+   if(!s.fig){s.cards.forEach((c,i)=>{const nxt=s.cards[i+1]?s.cards[i+1].t:b;
+     const pa=ease((t-c.t)/0.4);const act=t>=c.t&&t<nxt;
+     c.el.style.opacity=pa;c.el.style.transform='translateY('+(18*(1-pa))+'px)';
+     c.el.classList.toggle('on',act);c.el.classList.toggle('dim',pa>0.99&&!act)});}
+   else{const z=1+0.05*Math.max(0,Math.min(1,(t-a)/(b-a)));s.figEl.style.transform='scale('+z+')';s.figEl.style.opacity=1}
+   s.kwEls.forEach((e,i)=>{e.style.opacity=Math.max(0,Math.min(ease((t-a-0.3-i*0.12)/0.4),1-ease((t-(b-0.35))/0.35)))});
+ });
+ document.getElementById('kwl').style.opacity=cur&&cur.kwEls.length?Math.min(1,ease((t-cur.t0)/0.4)):0;
+ document.getElementById('foot').textContent=cur?('LABORATORI TECNOLOGICI ED ESERCITAZIONI · PAGINA '+cur.page):'';
+ document.getElementById('lab').textContent=cur&&cur.fig?'LA PROFESSORESSA MOSTRA':'LA PROFESSORESSA SPIEGA';
+ document.getElementById('tt').style.opacity=cur?1:0;
+}
+</script></body></html>
