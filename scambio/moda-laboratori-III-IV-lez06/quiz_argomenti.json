@@ -1,170 +1,222 @@
 {
- "1": [
-  {
-   "domanda": "Che cos'è lo sviluppo taglie?",
-   "corretta": "Il metodo che declina un capo prototipo collaudato nelle diverse misure necessarie alla vendita",
-   "sbagliate": [
-    "Un tipo di cucitura per i capi sportivi",
-    "Un sistema per lavare i tessuti industriali"
-   ]
-  },
-  {
-   "domanda": "Che cosa stabilisce il piano taglie?",
-   "corretta": "Quali misure produrre in base al target di riferimento",
-   "sbagliate": [
-    "Il prezzo finale del capo",
-    "Il colore dei tessuti della collezione"
-   ]
-  },
-  {
-   "domanda": "Per un pubblico giovane, qual è di solito il prototipo?",
-   "corretta": "Una taglia 40 o 42, con piano dalla 38 alla 46",
-   "sbagliate": [
-    "Una taglia 50, con piano dalla 46 alla 54",
-    "Una taglia 46, con piano dalla 44 alla 50"
-   ]
-  },
-  {
-   "domanda": "Di quanto aumenta l'altezza totale tra una taglia e l'altra?",
-   "corretta": "Di 2 cm",
-   "sbagliate": [
-    "Di 10 cm",
-    "Di 5 mm"
-   ]
-  },
-  {
-   "domanda": "Nelle semicirconferenze lo scarto di 4 cm come viene distribuito?",
-   "corretta": "In parti uguali tra i quattro quarti del modello, 1 cm per quarto",
-   "sbagliate": [
-    "Tutto su un solo lato del modello",
-    "In 4 cm sul davanti e 0 cm sul dietro"
-   ]
-  }
- ],
- "2": [
-  {
-   "domanda": "Che cosa sono le aliquote?",
-   "corretta": "Quote espresse in millimetri che spostano i punti del modello",
-   "sbagliate": [
-    "Le tasse sull'importazione dei tessuti",
-    "Le percentuali di scarto del tessuto"
-   ]
-  },
-  {
-   "domanda": "Che cosa sono le linee di start?",
-   "corretta": "Gli assi di partenza, orizzontale e verticale, che non si muovono",
-   "sbagliate": [
-    "Le linee di cucitura del capo",
-    "Le linee che dividono il tessuto in strati"
-   ]
-  },
-  {
-   "domanda": "Nel metodo F che cosa si sposta?",
-   "corretta": "La linea del fianco, mentre il centro resta linea di start fissa",
-   "sbagliate": [
-    "La linea del centro, mentre il fianco resta fermo",
-    "Tutta la sagoma, in modo bilanciato"
-   ]
-  },
-  {
-   "domanda": "Che cos'è il metodo P?",
-   "corretta": "Il sistema proporzionale: la sagoma si sposta in modo bilanciato rispetto alla mezzeria o alla ripresa",
-   "sbagliate": [
-    "Il metodo in cui si sposta solo il fianco",
-    "Il metodo in cui si sposta solo il centro"
-   ]
-  },
-  {
-   "domanda": "Ogni spostamento dei punti, rispetto al diritto filo, come deve essere?",
-   "corretta": "Parallelo o perpendicolare",
-   "sbagliate": [
-    "Sempre inclinato di 45 gradi",
-    "Libero, senza riferimenti"
-   ]
-  }
- ],
- "3": [
-  {
-   "domanda": "Qual è lo scopo del piazzamento industriale?",
-   "corretta": "Disporre le sagome nell'altezza utile del tessuto riducendo al minimo lo scarto",
-   "sbagliate": [
-    "Scegliere i colori del capo",
-    "Decidere quante taglie produrre"
-   ]
-  },
-  {
-   "domanda": "Con un tessuto a verso indifferente il consumo com'è?",
-   "corretta": "Minore, perché le sagome possono essere disposte in direzioni opposte",
-   "sbagliate": [
-    "Maggiore, perché le sagome devono avere la stessa direzione",
-    "Sempre uguale agli altri versi"
-   ]
-  },
-  {
-   "domanda": "In quante classi si dividono i tessuti in base a diritto, rovescio e verso?",
-   "corretta": "Cinque",
-   "sbagliate": [
-    "Tre",
-    "Dieci"
-   ]
-  },
-  {
-   "domanda": "Che cosa indica la sigla DF?",
-   "corretta": "Il diritto filo del tessuto",
-   "sbagliate": [
-    "La data di fornitura",
-    "Il difetto di fabbricazione"
-   ]
-  },
-  {
-   "domanda": "Come si chiama lo scarto di tessuto?",
-   "corretta": "Sfrido",
-   "sbagliate": [
-    "Cimosa",
-    "Materasso"
-   ]
-  }
- ],
- "4": [
-  {
-   "domanda": "Che cosa prevede la disposizione combaciata, o baciata?",
-   "corretta": "Due sagome uguali e speculari, per vestire il lato sinistro e il lato destro",
-   "sbagliate": [
-    "Due sagome uguali che vestono solo la parte sinistra",
-    "Sagome tutte inclinate di 45 gradi"
-   ]
-  },
-  {
-   "domanda": "Che cosa prevede il piazzamento pluritaglia?",
-   "corretta": "Il taglio di due o più taglie insieme, riducendo il consumo di tessuto",
-   "sbagliate": [
-    "Una sola taglia, con velocità di realizzazione",
-    "Il taglio di un solo capo per volta"
-   ]
-  },
-  {
-   "domanda": "Come si ottiene la lunghezza del materasso?",
-   "corretta": "Aggiungendo mediamente 3 cm all'inizio e 3 cm alla fine del piazzamento",
-   "sbagliate": [
-    "Sottraendo 3 cm dalla lunghezza netta",
-    "Aggiungendo 3 cm solo all'inizio"
-   ]
-  },
-  {
-   "domanda": "Che cosa caratterizza il procedimento a matrice?",
-   "corretta": "Sagome su carta numerata e fotocopia del piazzamento",
-   "sbagliate": [
-    "Contorni tracciati con gessi sul primo strato di tessuto",
-    "Sagome posizionate dal software in modo automatico"
-   ]
-  },
-  {
-   "domanda": "Nel report, che cosa indica Eff. (%)?",
-   "corretta": "La percentuale di efficienza raggiunta",
-   "sbagliate": [
-    "L'altezza utile del tessuto",
-    "La lunghezza totale del piazzamento"
-   ]
-  }
- ]
+ "Q1": {
+  "title": "Quiz 1 · Le taglie e il piano taglie",
+  "items": [
+   {
+    "p": "Che cos'è lo sviluppo taglie?",
+    "a": "Il metodo che permette di declinare un capo prototipo collaudato nelle diverse misure necessarie alla vendita.",
+    "w": [
+     "Un tipo di cucitura utilizzata per i capi sportivi.",
+     "Un sistema per lavare i tessuti industriali.",
+     "Un metodo per creare ogni volta un modello nuovo."
+    ],
+    "ref": "Lo sviluppo taglie è un metodo che permette di declinare un capo prototipo collaudato nelle diverse misure necessarie alla vendita."
+   },
+   {
+    "p": "Che cosa stabilisce il piano taglie?",
+    "a": "Quali misure produrre in base al target di riferimento.",
+    "w": [
+     "Il prezzo finale del capo.",
+     "Il colore dei tessuti della collezione.",
+     "Il numero di operatori in reparto."
+    ],
+    "ref": "Il piano taglie stabilisce quali misure produrre in base al target di riferimento."
+   },
+   {
+    "p": "Per un pubblico giovane, qual è solitamente il prototipo?",
+    "a": "Una taglia 40 o 42, con piano dalla 38 alla 46.",
+    "w": [
+     "Una taglia 50, con piano dalla 46 alla 54.",
+     "Una taglia 46, con piano dalla 44 alla 50.",
+     "Una taglia 38, con piano dalla 36 alla 40."
+    ],
+    "ref": "Per un pubblico giovane il prototipo è solitamente una taglia 40 o 42 e il piano copre le taglie dalla 38 alla 46."
+   },
+   {
+    "p": "Di quanto aumenta l'altezza totale tra una taglia e l'altra?",
+    "a": "Di 2 cm.",
+    "w": [
+     "Di 10 cm.",
+     "Di 5 mm.",
+     "Di 4 cm."
+    ],
+    "ref": "La variazione delle misure segue degli scatti precisi, ad esempio un incremento di 2 cm nell'altezza totale tra una taglia e l'altra."
+   },
+   {
+    "p": "Nelle semicirconferenze lo scarto di 4 cm come viene distribuito?",
+    "a": "In parti uguali tra i quattro quarti del modello, 1 cm per ogni quarto.",
+    "w": [
+     "Tutto su un solo lato del modello.",
+     "Metà sul davanti e metà sul dietro, senza i quarti.",
+     "In 2 cm sul fianco e 2 cm sul centro."
+    ],
+    "ref": "Lo scarto di 4 cm viene suddiviso in parti uguali tra i quattro quarti del modello, assegnando 1 cm per ogni quarto."
+   }
+  ]
+ },
+ "Q2": {
+  "title": "Quiz 2 · Lo sviluppo taglie: il metodo operativo",
+  "items": [
+   {
+    "p": "Che cosa sono le aliquote?",
+    "a": "Quote espresse in millimetri applicate ai punti del modello per allargare, restringere, allungare o accorciare il capo.",
+    "w": [
+     "Le tasse sull'importazione dei tessuti.",
+     "Le percentuali di scarto del tessuto.",
+     "I gradi di inclinazione delle sagome in sbieco."
+    ],
+    "ref": "I valori di spostamento, denominati aliquote, sono indicati in millimetri."
+   },
+   {
+    "p": "Che cosa sono le linee di start?",
+    "a": "Gli assi di partenza, uno orizzontale e uno verticale, che non si muovono.",
+    "w": [
+     "Le linee di cucitura del capo.",
+     "Le linee che dividono il tessuto in strati.",
+     "Le linee dei bordi del tessuto."
+    ],
+    "ref": "All'interno del modello ci sono sempre due assi che non si muovono, uno orizzontale e l'altro verticale, definiti assi di partenza o linee di start."
+   },
+   {
+    "p": "Nel metodo F che cosa si sposta?",
+    "a": "La linea del fianco, mentre la linea del centro resta linea di start fissa.",
+    "w": [
+     "La linea del centro, mentre il fianco resta fermo.",
+     "Tutta la sagoma, in modo bilanciato.",
+     "Solo la linea della ripresa."
+    ],
+    "ref": "Il metodo F è caratterizzato dalla linea del fianco che subisce lo spostamento mentre la linea del centro rimane la linea di start fissa."
+   },
+   {
+    "p": "Che cos'è il metodo P?",
+    "a": "Il sistema proporzionale: la sagoma si sposta in modo bilanciato rispetto a una linea di mezzeria o alla linea della ripresa.",
+    "w": [
+     "Il metodo in cui si sposta solo il fianco.",
+     "Il metodo in cui si sposta solo il centro.",
+     "Il metodo che non usa linee di start."
+    ],
+    "ref": "Nel metodo P, il sistema proporzionale, l'intera sagoma si sposta in modo bilanciato sui lati rispetto a una linea di mezzeria o alla linea della ripresa."
+   },
+   {
+    "p": "Ogni movimento dei punti, rispetto al diritto filo, come deve essere?",
+    "a": "Parallelo o perpendicolare.",
+    "w": [
+     "Sempre inclinato di 45 gradi.",
+     "Libero, senza riferimenti.",
+     "Solo parallelo, mai perpendicolare."
+    ],
+    "ref": "Qualunque movimento eseguito deve essere parallelo o perpendicolare al diritto filo."
+   }
+  ]
+ },
+ "Q3": {
+  "title": "Quiz 3 · Il piazzamento industriale e la classificazione dei tessuti",
+  "items": [
+   {
+    "p": "Qual è lo scopo del piazzamento industriale?",
+    "a": "Disporre le sagome nell'altezza utile del tessuto, riducendo al minimo lo scarto.",
+    "w": [
+     "Scegliere i colori del capo.",
+     "Decidere quante taglie produrre.",
+     "Calcolare il prezzo di vendita in negozio."
+    ],
+    "ref": "Il piazzamento industriale dispone con cura le sagome entro l'altezza utile del tessuto per determinare la quantità esatta di materiale riducendo al minimo lo scarto."
+   },
+   {
+    "p": "Con un tessuto a verso indifferente come è il consumo?",
+    "a": "Minore, perché le sagome possono essere disposte in direzioni opposte.",
+    "w": [
+     "Maggiore, perché le sagome devono avere la stessa direzione.",
+     "Uguale a quello del verso obbligato.",
+     "Intermedio, con un capo per verso."
+    ],
+    "ref": "I tessuti a verso indifferente permettono consumi minori, poiché le sagome possono essere disposte in direzioni opposte."
+   },
+   {
+    "p": "In quante classi sono divisi i tessuti in base al rapporto tra diritto, rovescio e verso?",
+    "a": "In cinque classi.",
+    "w": [
+     "In tre classi.",
+     "In dieci classi.",
+     "In due classi."
+    ],
+    "ref": "I tessuti vengono classificati in cinque classi in base al rapporto tra diritto, rovescio e verso."
+   },
+   {
+    "p": "Che cosa indica la sigla DF?",
+    "a": "Il diritto filo del tessuto.",
+    "w": [
+     "La data di fornitura.",
+     "Il difetto di fabbricazione.",
+     "Il disegno fisso."
+    ],
+    "ref": "La disposizione delle sagome deve rispettare il diritto filo (DF) del tessuto."
+   },
+   {
+    "p": "Come si chiama lo scarto di tessuto?",
+    "a": "Sfrido.",
+    "w": [
+     "Cimosa.",
+     "Materasso.",
+     "Aliquota."
+    ],
+    "ref": "Il piazzamento è ottimale quando c'è un buon rapporto tra il tessuto impiegato per le sagome e lo scarto, definito sfrido."
+   }
+  ]
+ },
+ "Q4": {
+  "title": "Quiz 4 · Le tipologie e le tecniche di piazzamento",
+  "items": [
+   {
+    "p": "Che cosa prevede la disposizione combaciata, o baciata?",
+    "a": "Due sagome uguali e speculari, per vestire il lato sinistro e il lato destro.",
+    "w": [
+     "Due sagome uguali che vestono solo la parte sinistra.",
+     "Sagome tutte inclinate di 45 gradi.",
+     "Una sola sagoma per tutto il capo."
+    ],
+    "ref": "La disposizione combaciata o baciata prevede due sagome uguali e speculari per vestire il lato sinistro e il lato destro della persona."
+   },
+   {
+    "p": "Che cosa prevede il piazzamento pluritaglia?",
+    "a": "Il taglio di due o più taglie insieme, riducendo il consumo di tessuto.",
+    "w": [
+     "Il taglio di una sola taglia, con maggior consumo.",
+     "Il taglio di un solo capo per volta.",
+     "Il taglio solo delle taglie estreme."
+    ],
+    "ref": "Il piazzamento pluritaglia prevede il taglio di due o più taglie insieme, permettendo di ridurre sensibilmente il consumo di tessuto."
+   },
+   {
+    "p": "Come si ottiene la lunghezza del materasso?",
+    "a": "Aggiungendo mediamente 3 cm all'inizio e 3 cm alla fine del piazzamento.",
+    "w": [
+     "Sottraendo 3 cm dalla lunghezza netta.",
+     "Aggiungendo 3 cm solo all'inizio.",
+     "Togliendo le cimose dall'altezza totale."
+    ],
+    "ref": "La lunghezza del materasso si ottiene aggiungendo mediamente 3 cm all'inizio e 3 cm alla fine del piazzamento, per un incremento totale di 6 cm."
+   },
+   {
+    "p": "Che cosa caratterizza il procedimento a matrice?",
+    "a": "Le sagome su carta numerata e la fotocopia del piazzamento.",
+    "w": [
+     "I contorni tracciati con gessi sul primo strato di tessuto.",
+     "Il posizionamento automatico fatto dal software.",
+     "L'uso della penna ottica."
+    ],
+    "ref": "Il procedimento a matrice prevede la disposizione delle sagome su carta numerata e la successiva fotocopia del piazzamento ottenuto."
+   },
+   {
+    "p": "Nel report, che cosa indica Eff. (%)?",
+    "a": "La percentuale di efficienza raggiunta.",
+    "w": [
+     "L'altezza utile del tessuto.",
+     "La lunghezza totale del piazzamento.",
+     "Il numero di sagome del capo."
+    ],
+    "ref": "Eff. (%) rappresenta la percentuale di efficienza raggiunta."
+   }
+  ]
+ }
 }
