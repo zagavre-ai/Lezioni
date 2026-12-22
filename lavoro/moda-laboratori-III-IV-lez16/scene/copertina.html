@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#k1{position:absolute;left:100px;top:150px;font:700 26px FigB;letter-spacing:.14em;color:#2060AF}
+#t1{position:absolute;left:96px;top:195px;font:400 150px/1 Bri;opacity:0;max-width:1000px}
+#s1{position:absolute;left:100px;top:395px;font:600 34px FigS;color:#2060AF;opacity:0}
+#li{position:absolute;left:100px;top:490px;width:1050px}
+.l{font:400 40px/1.35 Fig;margin-bottom:18px;opacity:0;padding:6px 18px;border-radius:12px;border:3px solid transparent}.l b{font-family:FigB}
+.l.on{background:#F4F6FA;border-color:#2060AF;box-shadow:0 0 0 6px #FFE600}
+#fig{position:absolute;right:120px;top:60px;height:960px;opacity:0;object-fit:contain}
+</style></head><body><div id="k1"></div><div id="t1"></div><div id="s1"></div><div id="li"></div><img id="fig"><div class="foot">LABORATORI TECNOLOGICI ED ESERCITAZIONI</div>
+<script src="lib.js"></script><script>
+const D=window.DATA; window.ALWAYS=true; let ls=[];
+window.INIT=function(){
+ document.getElementById('k1').textContent=D.kicker; document.getElementById('t1').textContent=D.title; document.getElementById('s1').textContent=D.sub;
+ const f=document.getElementById('fig'); if(D.image) f.src='file://'+D.image; else f.style.display='none';
+ D.items.forEach(it=>{const e=document.createElement('div');e.className='l';e.innerHTML=it.html;document.getElementById('li').appendChild(e);ls.push({e,t:it.t})});
+};
+window.render=function(t){
+ document.getElementById('t1').style.opacity=ease((t-0.2)/0.8); document.getElementById('s1').style.opacity=ease((t-0.8)/0.6); document.getElementById('fig').style.opacity=ease((t-0.4)/1.2);
+ ls.forEach((x,i)=>{const nx=ls[i+1]?ls[i+1].t:D.t_fine; const p=ease((t-x.t)/0.5); const lit=t>=x.t&&t<nx; x.e.style.opacity=p; x.e.style.transform='translateY('+(16*(1-p))+'px)'; x.e.classList.toggle('on',lit)});
+};
+</script></body></html>

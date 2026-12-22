@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.im{position:absolute;left:210px;top:100px;width:1500px;height:844px;object-fit:contain;opacity:0;border-radius:14px;box-shadow:0 10px 30px rgba(100,116,139,.28)}
+</style></head><body><div class="k" id="k"></div><div class="rule"></div><div id="g"></div><div class="foot">LABORATORI TECNOLOGICI ED ESERCITAZIONI</div><div class="pag" id="pag"></div>
+<script src="lib.js"></script><script>
+const D=window.DATA; window.ALWAYS=true; let ims=[];
+window.INIT=function(){document.getElementById('k').textContent=D.kicker;document.getElementById('pag').textContent=D.pagina?('Pagina '+D.pagina):'';
+ D.imgs.forEach(x=>{const e=document.createElement('img');e.className='im';e.src='file://'+x.src;document.getElementById('g').appendChild(e);ims.push({e,t:x.t})});};
+window.render=function(t){ims.forEach((x,i)=>{const nx=ims[i+1]?ims[i+1].t:1e9;const a=ease((t-x.t)/0.5);const b=1-ease((t-nx)/0.5);x.e.style.opacity=Math.min(a,b)})};
+</script></body></html>

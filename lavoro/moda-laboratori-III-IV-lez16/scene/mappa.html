@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.n{position:absolute;box-sizing:border-box;padding:10px 20px;border-radius:16px;font:400 34px/1.22 Fig;color:#0B1530;opacity:0;display:flex;flex-direction:column;justify-content:center}
+.n.root{font:400 40px/1.1 Bri;text-align:center;align-items:center}
+.n.head{font:700 34px/1.1 FigB;letter-spacing:.04em;text-align:center;align-items:center;text-transform:uppercase}
+.n .h{font-family:FigS;font-weight:600}.n .b,.n .s{position:relative;padding-left:26px}.n .b::before{content:"•";position:absolute;left:5px}.n .s{padding-left:50px}.n .s::before{content:"◦";position:absolute;left:28px}
+.blk{break-inside:avoid;margin-bottom:8px}.n.hl{box-shadow:0 0 0 9px #FFE600}
+.pesca{background:#FFDCC6;border:5px solid #C2410C}.cel{background:#DCEEFB;border:5px solid #1D4ED8}.pag2{background:#FFF3BF;border:5px solid #A16207}
+.men{background:#DDF3E4;border:5px solid #15803D}.lil{background:#EADDFB;border:5px solid #7C3AED}
+.leg{position:absolute;right:60px;top:20px;display:flex;gap:18px;font:700 20px FigB;color:#0B1530}
+.leg span{display:flex;align-items:center;gap:8px}.leg i{display:inline-block;width:26px;height:18px;border-radius:5px;border:4px solid}
+#tq{position:absolute;left:60px;top:90px;font:400 40px/1.1 Bri;color:#2060AF;max-width:1450px}
+</style></head><body><div class="k" id="k"></div><div class="rule"></div><div class="leg" id="leg"></div><div id="tq"></div>
+<svg width="1920" height="1080" style="position:absolute;left:0;top:0"><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0B1530"/></marker></defs><g id="ln" stroke="#0B1530" stroke-width="5" fill="none" marker-end="url(#ar)"></g></svg>
+<div id="nd"></div><div class="foot">LABORATORI TECNOLOGICI ED ESERCITAZIONI</div><div class="pag" id="pag"></div>
+<script src="lib.js"></script><script>
+const D=window.DATA; const CL={pesca:['pesca','concetto centrale'],cel:['cel','date e sequenze'],pag2:['pag2','parole chiave'],men:['men','esempi e opere'],lil:['lil','conseguenze']};
+const COL={pesca:['#FFDCC6','#C2410C'],cel:['#DCEEFB','#1D4ED8'],pag2:['#FFF3BF','#A16207'],men:['#DDF3E4','#15803D'],lil:['#EADDFB','#7C3AED']};
+let N=[],paths=[];
+window.INIT=function(){
+  document.getElementById('k').textContent=D.kicker||'LA MAPPA'; document.getElementById('tq').textContent=D.title||''; document.getElementById('pag').textContent=D.pagina?('Pagina '+D.pagina):'';
+  const used=[...new Set(D.nodes.map(n=>n.c))]; document.getElementById('leg').innerHTML=used.map(c=>'<span><i style="background:'+COL[c][0]+';border-color:'+COL[c][1]+'"></i>'+CL[c][1]+'</span>').join('');
+  const nd=document.getElementById('nd'); const ln=document.getElementById('ln'); const by={};
+  D.nodes.forEach((n,i)=>{const e=document.createElement('div');e.className='n '+n.c+(n.k?' '+n.k:'');e.style.cssText+='left:'+n.x+'px;top:'+n.y+'px;width:'+n.w+'px;height:'+n.h+'px';
+    if(n.colrows){e.style.display='grid';e.style.gridTemplateColumns='repeat('+n.colrows.length+',1fr)';e.style.columnGap='26px';e.style.alignContent='start';e.innerHTML=n.colrows.map(b=>'<div class="blk">'+b.map(r=>'<div class="'+r[0]+'">'+r[1]+'</div>').join('')+'</div>').join('')}
+      else if(n.rows&&n.cols){const bl=[[]];n.rows.forEach(r=>{if(r[0]=='|')bl.push([]);else bl[bl.length-1].push(r)});e.style.display='block';e.style.columnCount=n.cols;e.style.columnGap='26px';e.innerHTML=bl.map(b=>'<div class="blk">'+b.map(r=>'<div class="'+r[0]+'">'+r[1]+'</div>').join('')+'</div>').join('')}
+      else e.innerHTML=(n.rows||[]).map(r=>'<div class="'+(r[0]||'')+'">'+r[1]+'</div>').join('')||n.text; nd.appendChild(e); n.e=e; by[n.id]=n;});
+  D.nodes.forEach(n=>{ if(!n.p) return; const p=by[n.p]; const pa=document.createElementNS('http://www.w3.org/2000/svg','path');
+    // collegamento: dal bordo del genitore al bordo del figlio (gomito)
+    const [x1,y1]=anc(p,n,true), [x2,y2]=anc(n,p,false); let d;
+    if(Math.abs(x1-x2)<4||Math.abs(y1-y2)<4) d='M'+x1+','+y1+' L'+x2+','+y2; else if(n.vert!==false&&(n.y>p.y+p.h||n.y+n.h<p.y)){const ym=(y1+y2)/2;d='M'+x1+','+y1+' L'+x1+','+ym+' L'+x2+','+ym+' L'+x2+','+y2}else{const xm=(x1+x2)/2;d='M'+x1+','+y1+' L'+xm+','+y1+' L'+xm+','+y2+' L'+x2+','+y2}
+    pa.setAttribute('d',d); ln.appendChild(pa); n.path=pa; n.len=pa.getTotalLength(); pa.style.strokeDasharray=n.len; pa.style.strokeDashoffset=n.len; pa.style.opacity=0;});
+  D.nodes.forEach(n=>{window.EV.push([n.t-0.5,1.2]);window.EV.push([n.t_end-0.2,0.6]);}); window.EV.push([D.dur-4.5,4.5]);
+};
+function anc(a,b,from){ // punto di attacco su a verso b
+  if(b.y>a.y+a.h-1) return [a.x+a.w/2,a.y+a.h]; if(b.y+b.h<a.y+1) return [a.x+a.w/2,a.y]; if(b.x>a.x+a.w-1) return [a.x+a.w,a.y+a.h/2]; return [a.x,a.y+a.h/2];}
+window.render=function(t){
+  D.nodes.forEach(n=>{const p=ease((t-(n.t-0.25))/0.5); n.e.style.opacity=p; n.e.style.transform='translateY('+(14*(1-p))+'px)';
+    n.e.classList.toggle('hl',t>=n.t-0.1&&t<n.t_end&&t<D.dur-4.5);
+    if(n.path){const q=ease((t-(n.t-0.6))/0.6); n.path.style.strokeDashoffset=n.len*(1-q); n.path.style.opacity=q>0?1:0;}});
+};
+</script></body></html>
