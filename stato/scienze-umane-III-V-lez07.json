@@ -1,6 +1,10 @@
 {
  "tag": "scienze-umane-III-V-lez07",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -29,7 +33,11 @@
   {
    "quando": "21/12 09:11",
    "testo": "21/12: ricevute BENVENUTO e ARGOMENTI (trascritte, giuste). Aspetto le altre 20 voci di domattina; non consegno prima. Montaggio e sorgenti pronti."
+  },
+  {
+   "quando": "22/12 11:17",
+   "testo": "Consegna su revisione-scienze-umane-III-V-lez07: 51,64 min, 333 MB, ESITO OK (-16 LUFS, picco -2,4). Da vedere: quiz miei da approvare, nessuna mappa finale unica (5 mappe del prof), A7_APPROF voce con ripetizione tagliata (serve R2), intro prof timbro -20,1 dB, sottotitoli da rivedere. Vedi RAPPORTO_REVISIONE.md"
   }
  ],
- "aggiornato": "2026-12-22 08:43:30"
+ "aggiornato": "2026-12-22 11:17:02"
 }
