@@ -1,0 +1,182 @@
+[
+ {
+  "argomento": "Commessa di taglio e pianificazione",
+  "domande": [
+   {
+    "testo": "Che cosa specifica la commessa di taglio?",
+    "corretta": "Il quantitativo di capi da tagliare, suddiviso per taglia e colore",
+    "sbagliate": [
+     "Il prezzo di vendita di ogni capo",
+     "Il tipo di macchina da cucire da usare"
+    ]
+   },
+   {
+    "testo": "Nel sistema di vendita libero, l'azienda…",
+    "corretta": "non impone condizioni al cliente, che può ordinare quantità diverse per taglia e colore",
+    "sbagliate": [
+     "vincola il cliente a quantità prefissate",
+     "accetta solo ordini con lo stesso numero di capi per ogni taglia"
+    ]
+   },
+   {
+    "testo": "Quali centimetri di sicurezza si aggiungono, generalmente, al consumo netto?",
+    "corretta": "Tre all'inizio e tre alla fine del piazzamento",
+    "sbagliate": [
+     "Dieci all'inizio del piazzamento",
+     "Venti alla fine del piazzamento"
+    ]
+   },
+   {
+    "testo": "Quale percentuale si aggiunge per compensare le difettosità del tessuto?",
+    "corretta": "Tra il 3% e il 5%",
+    "sbagliate": [
+     "Il 15%",
+     "Il 50%"
+    ]
+   },
+   {
+    "testo": "Chi predispone l'effettivo ordine di taglio?",
+    "corretta": "L'ufficio tecnico",
+    "sbagliate": [
+     "Il reparto confezione",
+     "Il cliente finale"
+    ]
+   }
+  ]
+ },
+ {
+  "argomento": "Stesura del materasso",
+  "domande": [
+   {
+    "testo": "Che cos'è il materasso?",
+    "corretta": "Un letto di tessuto formato da tanti strati sovrapposti",
+    "sbagliate": [
+     "Un'imbottitura sintetica per le giacche",
+     "Un tavolo di legno per il taglio"
+    ]
+   },
+   {
+    "testo": "Qual è lo scopo principale della stesura?",
+    "corretta": "Consentire il taglio contemporaneo di molti pezzi, riducendo i tempi",
+    "sbagliate": [
+     "Lavare il tessuto prima del taglio",
+     "Stampare il piazzamento sul tessuto"
+    ]
+   },
+   {
+    "testo": "La stesura a zig-zag è adatta a tessuti con verso…",
+    "corretta": "indifferente o semiobbligato",
+    "sbagliate": [
+     "solo obbligato",
+     "solo cerato o vellutato"
+    ]
+   },
+   {
+    "testo": "A che cosa serve la carta da sottomaterasso?",
+    "corretta": "A fare attrito con il tessuto e limitare gli scivolamenti",
+    "sbagliate": [
+     "A pulire la lama della taglierina",
+     "A separare i colori diversi"
+    ]
+   },
+   {
+    "testo": "Per quali lavorazioni sono consigliati gli stenditori a culla?",
+    "corretta": "Per grossi quantitativi e rotoli molto pesanti",
+    "sbagliate": [
+     "Per i piccoli lotti con cambio frequente di pezza",
+     "Solo per i prototipi"
+    ]
+   }
+  ]
+ },
+ {
+  "argomento": "Tecniche di taglio",
+  "domande": [
+   {
+    "testo": "Come si può fissare il piazzamento al materasso?",
+    "corretta": "Con punti metallici o, su carta termoadesiva, con ferri da stiro",
+    "sbagliate": [
+     "Con la colla per il legno",
+     "Con i chiodi"
+    ]
+   },
+   {
+    "testo": "Che cos'è la spezzonatura?",
+    "corretta": "La divisione del materasso in pezzi più piccoli, più facili da lavorare",
+    "sbagliate": [
+     "La numerazione dei pezzi tagliati",
+     "La chiusura del pacco"
+    ]
+   },
+   {
+    "testo": "Da quali sagome si inizia, di prassi, il taglio manuale?",
+    "corretta": "Dalle sagome più esterne",
+    "sbagliate": [
+     "Dalle sagome più piccole",
+     "Da quelle al centro del materasso"
+    ]
+   },
+   {
+    "testo": "Qual è la macchina più diffusa per il taglio automatico?",
+    "corretta": "Quella a lama alternativa",
+    "sbagliate": [
+     "La sega a nastro",
+     "La forbice elettrica"
+    ]
+   },
+   {
+    "testo": "A che cosa serve il sottovuoto nel taglio automatico?",
+    "corretta": "A dare stabilità al materiale e più precisione al taglio",
+    "sbagliate": [
+     "A scaldare il tessuto",
+     "A leggere le etichette"
+    ]
+   }
+  ]
+ },
+ {
+  "argomento": "Post taglio e confezionamento",
+  "domande": [
+   {
+    "testo": "Che cosa riporta l'etichetta di numerazione?",
+    "corretta": "Codice del modello, colore, strato di provenienza, taglia e cliente",
+    "sbagliate": [
+     "Solo il prezzo del capo",
+     "Il nome dell'operatore"
+    ]
+   },
+   {
+    "testo": "Che cosa sono i capi fallati?",
+    "corretta": "Capi con toni di colore non omogenei",
+    "sbagliate": [
+     "Capi con troppe tasche",
+     "Capi di taglia troppo grande"
+    ]
+   },
+   {
+    "testo": "Nella formazione del pacco, che cosa si usa come base?",
+    "corretta": "Il pezzo più ampio",
+    "sbagliate": [
+     "Il pezzo più piccolo",
+     "Un foglio di carta"
+    ]
+   },
+   {
+    "testo": "Con quale attrezzatura si chiude il pacco, oltre alla legatura manuale?",
+    "corretta": "Con la reggettatrice",
+    "sbagliate": [
+     "Con la macchina da cucire",
+     "Con il ferro da stiro"
+    ]
+   },
+   {
+    "testo": "A che cosa servono i sacchi di nylon trasparente?",
+    "corretta": "A evitare che il tagliato si sporchi o si confonda con altri pacchi",
+    "sbagliate": [
+     "A stirare i pezzi",
+     "A etichettare gli strati"
+    ]
+   }
+  ]
+ }
+]
