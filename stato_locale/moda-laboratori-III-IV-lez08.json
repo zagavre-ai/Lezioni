@@ -1,11 +1,22 @@
 {
  "tag": "moda-laboratori-III-IV-lez08",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  },
+  "2": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "montaggio non iniziato. Fatto: materiali scaricati, trascrizione del video (75 min, 577 frasi), 4 mappe e test Excel (10 domande) letti. Prossimi passi: tagli, card dal PDF allineate al parlato, scene, testi_voci.json e immagini.json. Durata prevista: due Parti.",
  "serve_master": [
   {
    "quando": "22/12 08:44",
    "testo": "voci e immagini da generare: 21 voci in testi_voci.json, 5 acquerelli in immagini.json sul ramo voci-moda-laboratori-III-IV-lez08. Mancano ancora i quiz da approvare (20 domande), li mando a parte."
+  },
+  {
+   "quando": "22/12 17:47",
+   "testo": "Consegnata: 2 Parti REVISIONATE. Da confermare: nome esatto della materia (fonti discordanti); quiz da approvare; figure in vettoriale non controllate a 4x; slide della prof fino a 118 s senza cambio card. Dettagli nel rapporto."
   }
  ],
  "domande_sara": [],
@@ -21,7 +32,19 @@
   {
    "quando": "22/12 09:07",
    "testo": "Slide prof: T1 pronto, T2-T4 in rendering. Scene Kore pronte con segnaposto (copertina, titoli, inserti, mappe, pillole, quiz, glossario, verifica, compiti). Aspetto le voci per il montaggio finale."
+  },
+  {
+   "quando": "22/12 15:35",
+   "testo": "Voci e acquerelli ricevuti e controllati (trascrizione ok). Scene Kore rese con le voci vere. Slide prof rifatte (correzione schede e parole chiave). In corso: montaggio tondo+audio della prof (circa 40 min), poi codifica Parte 1 e 2, dispensa, controllo rapido."
+  },
+  {
+   "quando": "22/12 17:47",
+   "testo": "Consegna sul ramo revisione-moda-laboratori-III-IV-lez08, cartella consegna/moda-laboratori-III-IV-lez08. Controllo rapido ESITO OK. Vedi RAPPORTO_REVISIONE.md (punti non verificati)."
+  },
+  {
+   "quando": "22/12 17:47",
+   "testo": "Consegna sul ramo revisione-moda-laboratori-III-IV-lez08, cartella consegna/moda-laboratori-III-IV-lez08. Controllo rapido ESITO OK. Vedi RAPPORTO_REVISIONE.md (punti non verificati)."
   }
  ],
- "aggiornato": "2026-12-22 09:07:41"
+ "aggiornato": "2026-12-22 17:47:48"
 }
