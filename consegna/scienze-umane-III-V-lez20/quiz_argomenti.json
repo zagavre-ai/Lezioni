@@ -1,0 +1,222 @@
+{
+ "Q1": {
+  "title": "Quiz 1 · La natura della ricerca e il senso comune",
+  "items": [
+   {
+    "p": "Per il senso comune, in che cosa consiste la ricerca scientifica?",
+    "a": "Nella semplice raccolta spontanea di dati offerti dalla realtà",
+    "w": [
+     "Nella formulazione di leggi matematiche",
+     "Nella smentita di ogni dato osservato",
+     "Nella costruzione di modelli astratti senza dati"
+    ],
+    "ref": "Il senso comune tende a ridurre la ricerca scientifica a una semplice raccolta spontanea di dati tratti dalla realtà."
+   },
+   {
+    "p": "Quale corrente di pensiero del XIX secolo fu fondata da Auguste Comte?",
+    "a": "Il positivismo",
+    "w": [
+     "Lo storicismo tedesco",
+     "Il falsificazionismo",
+     "L'empirismo di Locke"
+    ],
+    "ref": "Il positivismo del XIX secolo è la corrente di pensiero fondata da Auguste Comte."
+   },
+   {
+    "p": "Che cos'è il metodo induttivo?",
+    "a": "Un procedimento che ricava conclusioni universali da casi particolari",
+    "w": [
+     "Un procedimento che parte da una legge per spiegare un caso",
+     "Un metodo che nega ogni valore all'esperienza",
+     "Una tecnica che usa solo ipotesi preliminari"
+    ],
+    "ref": "Il metodo induttivo ricava conclusioni universali partendo dall'analisi di casi particolari attestati dall'esperienza."
+   },
+   {
+    "p": "Che cosa afferma Karl Popper con il falsificazionismo?",
+    "a": "Una sola smentita empirica può distruggere una teoria",
+    "w": [
+     "Infinite conferme dimostrano una legge",
+     "La mente è un foglio bianco",
+     "Le scienze umane sono uguali a quelle della natura"
+    ],
+    "ref": "Per Popper un'unica smentita empirica può distruggere una teoria."
+   },
+   {
+    "p": "Chi rifiutò di assimilare le scienze umane a quelle della natura?",
+    "a": "Lo storicismo tedesco, con Dilthey e Windelband",
+    "w": [
+     "Il positivismo di Comte",
+     "L'empirismo di John Locke",
+     "La statistica"
+    ],
+    "ref": "Filosofi come Dilthey e Windelband rifiutano l'idea di assimilare le scienze umane a quelle della natura."
+   }
+  ]
+ },
+ "Q2": {
+  "title": "Quiz 2 · Che cosa significa fare ricerca",
+  "items": [
+   {
+    "p": "Da che cosa nasce sempre una ricerca?",
+    "a": "Da un problema, cioè da una situazione di mancanza o di disagio",
+    "w": [
+     "Da una legge già dimostrata",
+     "Da una raccolta spontanea di dati",
+     "Da una smentita di Popper"
+    ],
+    "ref": "Ogni ricerca nasce sempre da un problema, cioè da una situazione di mancanza o di disagio che richiede una risposta."
+   },
+   {
+    "p": "Che cosa si intende per effetto Matilda?",
+    "a": "L'espropriazione delle scoperte delle donne da parte di colleghi uomini",
+    "w": [
+     "L'esclusione delle donne dalle scuole",
+     "La scoperta del DNA (acido desossiribonucleico)",
+     "Un metodo di rilevazione dei dati"
+    ],
+    "ref": "Frequenti espropriazioni delle scoperte delle donne da parte di colleghi uomini (effetto Matilda)."
+   },
+   {
+    "p": "Che cos'è una teoria?",
+    "a": "Un insieme di proposizioni organicamente connesse, con alto livello di astrazione",
+    "w": [
+     "Una proposizione specifica su un fenomeno",
+     "Una raccolta di dati statistici",
+     "Un esperimento di laboratorio"
+    ],
+    "ref": "Teoria: insieme di proposizioni organicamente connesse, caratterizzate da un alto livello di astrazione."
+   },
+   {
+    "p": "Che cos'è un'ipotesi?",
+    "a": "Una proposizione specifica su un fenomeno, a un livello di astrazione minore della teoria",
+    "w": [
+     "Un insieme di teorie",
+     "Un dato già verificato",
+     "Una scala di misurazione"
+    ],
+    "ref": "Ipotesi: proposizione specifica relativa a un fenomeno, collocata a un livello di astrazione minore rispetto alla teoria."
+   },
+   {
+    "p": "Che cosa significa controllabilità empirica?",
+    "a": "L'ipotesi può essere verificata o falsificata con i dati della realtà",
+    "w": [
+     "L'ipotesi non può essere messa alla prova",
+     "L'ipotesi vale solo in laboratorio",
+     "L'ipotesi coincide con la teoria"
+    ],
+    "ref": "Un'ipotesi deve poter essere verificata o falsificata attraverso il riscontro con i dati della realtà."
+   }
+  ]
+ },
+ "Q3": {
+  "title": "Quiz 3 · Caratteri, scale e metodi di rilevazione",
+  "items": [
+   {
+    "p": "Come sono espressi i caratteri qualitativi?",
+    "a": "Da categorie",
+    "w": [
+     "Da numeri",
+     "Da percentuali",
+     "Da frequenze"
+    ],
+    "ref": "I caratteri si dividono in quantitativi (espressi da numeri) e qualitativi (espressi da categorie)."
+   },
+   {
+    "p": "Quale scala usa i numeri come semplici etichette per categorie non ordinabili?",
+    "a": "La scala nominale",
+    "w": [
+     "La scala ordinale",
+     "La scala a intervalli",
+     "La scala a rapporti"
+    ],
+    "ref": "Scala nominale: usa i numeri come semplici etichette per categorie non ordinabili (esempio: lo stato civile)."
+   },
+   {
+    "p": "Che cosa possiede la scala a rapporti?",
+    "a": "Uno zero assoluto, che indica l'assenza totale della proprietà",
+    "w": [
+     "Uno zero stabilito convenzionalmente",
+     "Un ordine tra gli oggetti",
+     "Solo etichette"
+    ],
+    "ref": "Scala a rapporti: possiede uno zero assoluto che indica l'assenza totale della proprietà (esempio: il prezzo di un oggetto)."
+   },
+   {
+    "p": "A che cosa servono gli indicatori?",
+    "a": "A misurare concetti astratti o immateriali",
+    "w": [
+     "A calcolare la frequenza relativa",
+     "A isolare un fenomeno in laboratorio",
+     "A rappresentare i dati con grafici"
+    ],
+    "ref": "Gli indicatori sono proprietà empiricamente riscontrabili utilizzate per misurare concetti astratti o immateriali."
+   },
+   {
+    "p": "Perché il metodo sperimentale trova ostacoli nelle scienze umane?",
+    "a": "Molti fenomeni sociali sono troppo complessi o impossibili da riprodurre in laboratorio",
+    "w": [
+     "Perché non usa mai dati",
+     "Perché è sempre troppo economico",
+     "Perché si basa solo su questionari"
+    ],
+    "ref": "Molti fenomeni sociali sono troppo complessi o impossibili da riprodurre in un laboratorio (esempio: la cultura di un popolo)."
+   }
+  ]
+ },
+ "Q4": {
+  "title": "Quiz 4 · Statistica e validità della ricerca",
+  "items": [
+   {
+    "p": "Che cos'è la frequenza assoluta?",
+    "a": "Il numero di volte in cui una modalità compare nella popolazione",
+    "w": [
+     "Il rapporto tra frequenza assoluta e totale delle rilevazioni",
+     "La frequenza relativa moltiplicata per cento",
+     "Un tipo di grafico"
+    ],
+    "ref": "Frequenza assoluta: il numero di volte in cui una determinata modalità compare nella popolazione."
+   },
+   {
+    "p": "Come si ottiene la frequenza percentuale?",
+    "a": "Moltiplicando per cento la frequenza relativa",
+    "w": [
+     "Dividendo per cento la frequenza assoluta",
+     "Sommando le frequenze assolute",
+     "Contando le modalità diverse"
+    ],
+    "ref": "Frequenza percentuale: la frequenza relativa moltiplicata per cento."
+   },
+   {
+    "p": "Quale di questi è un grafico per rappresentare i dati?",
+    "a": "L'areogramma",
+    "w": [
+     "La scala nominale",
+     "L'indicatore",
+     "L'ipotesi"
+    ],
+    "ref": "I dati statistici vengono comunicati visivamente attraverso tabelle o grafici come areogrammi, cartogrammi e diagrammi a canne d'organo."
+   },
+   {
+    "p": "Quando uno strumento è valido?",
+    "a": "Quando misura in modo preciso ed effettivo ciò che intende misurare",
+    "w": [
+     "Quando è molto costoso",
+     "Quando dà sempre lo stesso numero",
+     "Quando si usa solo in laboratorio"
+    ],
+    "ref": "Uno strumento è valido se misura in modo preciso ed effettivo ciò che intende misurare."
+   },
+   {
+    "p": "Che cos'è la validità esterna dei risultati?",
+    "a": "I risultati possono essere estesi ad altri contesti della vita quotidiana",
+    "w": [
+     "Le conclusioni valgono solo per lo specifico ambito studiato",
+     "Lo strumento misura ciò che deve",
+     "I dati sono tutti quantitativi"
+    ],
+    "ref": "Validità esterna: i risultati possono essere estesi e applicati a contesti e situazioni differenti della vita quotidiana."
+   }
+  ]
+ }
+}
