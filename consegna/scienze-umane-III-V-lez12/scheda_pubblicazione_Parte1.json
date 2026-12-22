@@ -1,0 +1,375 @@
+{
+ "materia": "Scienze umane",
+ "titolo": "Norme, istituzioni, devianze e controllo · Parte 1",
+ "durata_s": 3154.3,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Le norme sociali",
+   "inizio_s": 58.067,
+   "quiz_s": 489.3
+  },
+  {
+   "n": 2,
+   "titolo": "Le istituzioni, gli status e i ruoli",
+   "inizio_s": 494.3,
+   "quiz_s": 1042.867
+  },
+  {
+   "n": 3,
+   "titolo": "Le organizzazioni e la burocrazia",
+   "inizio_s": 1047.867,
+   "quiz_s": 1453.8
+  },
+  {
+   "n": 4,
+   "titolo": "La devianza",
+   "inizio_s": 1458.8,
+   "quiz_s": 1749.2
+  },
+  {
+   "n": 5,
+   "titolo": "Le teorie sulla devianza",
+   "inizio_s": 1754.2,
+   "quiz_s": 2349.9
+  },
+  {
+   "n": 6,
+   "titolo": "Il controllo sociale e le istituzioni totali",
+   "inizio_s": 2354.9,
+   "quiz_s": 2922.667
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz · Le norme sociali",
+   "items": [
+    {
+     "p": "Che cosa sono le norme sociali?",
+     "a": "Regole, scritte e non scritte, che stabiliscono come devono comportarsi individui e gruppi",
+     "w": [
+      "Usanze valide solo in alcune famiglie",
+      "Soltanto le leggi emanate dallo Stato",
+      "Regole valide solo nelle scuole"
+     ],
+     "ref": "Regole, scritte e non scritte, che stabiliscono come devono comportarsi individui e gruppi"
+    },
+    {
+     "p": "Quale sociologo ha classificato le norme in stateways, mores e folkways?",
+     "a": "William Sumner",
+     "w": [
+      "Robert Merton",
+      "Erving Goffman",
+      "Max Weber"
+     ],
+     "ref": "William Sumner"
+    },
+    {
+     "p": "Che cosa sono i mores?",
+     "a": "Norme legate alla tradizione, tramandate oralmente, con un forte valore morale",
+     "w": [
+      "Regolamenti interni di un'istituzione",
+      "Norme giuridiche scritte emanate dallo Stato",
+      "Usanze quotidiane prive di valore etico"
+     ],
+     "ref": "Norme legate alla tradizione, tramandate oralmente, con un forte valore morale"
+    },
+    {
+     "p": "Che cosa sono i folkways?",
+     "a": "Usanze e consuetudini quotidiane, orali e prive di un vero valore etico",
+     "w": [
+      "Leggi pubblicate nella Gazzetta Ufficiale",
+      "Norme con un forte valore morale",
+      "Sanzioni stabilite da un tribunale"
+     ],
+     "ref": "Usanze e consuetudini quotidiane, orali e prive di un vero valore etico"
+    },
+    {
+     "p": "Come vengono rese note alla cittadinanza le norme esplicite in Italia?",
+     "a": "Con la pubblicazione nella Gazzetta Ufficiale",
+     "w": [
+      "Con la trasmissione orale",
+      "Con un avviso inviato a ogni famiglia",
+      "Con la consuetudine"
+     ],
+     "ref": "Con la pubblicazione nella Gazzetta Ufficiale"
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz · Le istituzioni, gli status e i ruoli",
+   "items": [
+    {
+     "p": "Che cos'è un'istituzione in sociologia?",
+     "a": "Un insieme di norme tra loro coordinate che regolamentano un ambito di vita e di azione",
+     "w": [
+      "Un gruppo di persone con lo stesso lavoro",
+      "Un edificio pubblico",
+      "Una singola legge dello Stato"
+     ],
+     "ref": "Un insieme di norme tra loro coordinate che regolamentano un ambito di vita e di azione"
+    },
+    {
+     "p": "Che cos'è lo status?",
+     "a": "La posizione ricoperta da un individuo all'interno di un'istituzione",
+     "w": [
+      "L'insieme dei comportamenti attesi dalla società",
+      "La finalità dichiarata di un'istituzione",
+      "Il conflitto tra due ruoli"
+     ],
+     "ref": "La posizione ricoperta da un individuo all'interno di un'istituzione"
+    },
+    {
+     "p": "Quale tra questi è uno status acquisito?",
+     "a": "Diventare insegnante",
+     "w": [
+      "Il genere",
+      "Essere figlio di un certo genitore",
+      "L'età"
+     ],
+     "ref": "Diventare insegnante"
+    },
+    {
+     "p": "Che cos'è il conflitto inter-ruolo?",
+     "a": "Un conflitto tra due o più ruoli diversi svolti dalla stessa persona",
+     "w": [
+      "Una difficoltà interna a un singolo ruolo",
+      "Un conflitto tra due istituzioni",
+      "Un contrasto tra due status ascritti"
+     ],
+     "ref": "Un conflitto tra due o più ruoli diversi svolti dalla stessa persona"
+    },
+    {
+     "p": "Secondo Merton, che cosa sono le funzioni latenti?",
+     "a": "Gli scopi non dichiarati di un'istituzione",
+     "w": [
+      "Le finalità esplicite e dichiarate",
+      "Le funzioni stabilite dalla legge",
+      "Le funzioni che l'istituzione ha perso"
+     ],
+     "ref": "Gli scopi non dichiarati di un'istituzione"
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz · Le organizzazioni e la burocrazia",
+   "items": [
+    {
+     "p": "Che cosa sono le organizzazioni?",
+     "a": "Strutture ampie e complesse che coordinano risorse umane e materiali per perseguire fini collettivi",
+     "w": [
+      "Norme scritte di uno Stato",
+      "Insiemi di usanze quotidiane",
+      "Gruppi spontanei senza regole"
+     ],
+     "ref": "Strutture ampie e complesse che coordinano risorse umane e materiali per perseguire fini collettivi"
+    },
+    {
+     "p": "Chi ha teorizzato il modello della burocrazia?",
+     "a": "Max Weber",
+     "w": [
+      "Edwin Sutherland",
+      "William Sumner",
+      "Howard Becker"
+     ],
+     "ref": "Max Weber"
+    },
+    {
+     "p": "Da che cosa dipendono i compensi del personale in una burocrazia?",
+     "a": "Dall'incarico ricoperto e non dai risultati",
+     "w": [
+      "Dalla scelta dell'utente",
+      "Dall'anzianità familiare",
+      "Dai risultati ottenuti"
+     ],
+     "ref": "Dall'incarico ricoperto e non dai risultati"
+    },
+    {
+     "p": "Che cos'è la trasposizione delle mète?",
+     "a": "Il rispetto delle regole diventa il fine principale dell'agire del burocrate",
+     "w": [
+      "Il cambiamento degli obiettivi voluto dai cittadini",
+      "La sostituzione dei dirigenti",
+      "Il passaggio del burocrate a un altro ufficio"
+     ],
+     "ref": "Il rispetto delle regole diventa il fine principale dell'agire del burocrate"
+    },
+    {
+     "p": "Che effetto ha la burocrazia sull'utente, secondo Merton?",
+     "a": "Il cittadino è ridotto a un numero anonimo e prova frustrazione e sfiducia",
+     "w": [
+      "Il cittadino diventa un burocrate",
+      "Il cittadino ottiene risposte personalizzate",
+      "Il cittadino si sente sempre al centro"
+     ],
+     "ref": "Il cittadino è ridotto a un numero anonimo e prova frustrazione e sfiducia"
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz · La devianza",
+   "items": [
+    {
+     "p": "Che cos'è la devianza?",
+     "a": "Un comportamento che si allontana dalle norme e dalle leggi di una società",
+     "w": [
+      "Un comportamento sempre punito dalla legge",
+      "Una malattia mentale",
+      "Un comportamento tipico solo delle classi povere"
+     ],
+     "ref": "Un comportamento che si allontana dalle norme e dalle leggi di una società"
+    },
+    {
+     "p": "Perché la devianza è un concetto relativo?",
+     "a": "Perché nessun comportamento è deviante in sé, ma solo in un dato contesto",
+     "w": [
+      "Perché cambia ogni giorno",
+      "Perché riguarda poche persone",
+      "Perché dipende solo dalla legge"
+     ],
+     "ref": "Perché nessun comportamento è deviante in sé, ma solo in un dato contesto"
+    },
+    {
+     "p": "Quale esempio di relatività della devianza è citato?",
+     "a": "Il proibizionismo degli anni venti negli Stati Uniti",
+     "w": [
+      "L'abolizione della scuola",
+      "La nascita del carcere",
+      "Il divieto di guidare"
+     ],
+     "ref": "Il proibizionismo degli anni venti negli Stati Uniti"
+    },
+    {
+     "p": "Che cosa sono i reati dei colletti bianchi?",
+     "a": "Reati commessi dalle classi elevate, come evasione fiscale e corruzione",
+     "w": [
+      "Reati contro il patrimonio dei più poveri",
+      "Reati informatici",
+      "Reati commessi solo dai giovani"
+     ],
+     "ref": "Reati commessi dalle classi elevate, come evasione fiscale e corruzione"
+    },
+    {
+     "p": "Che cos'è il femminicidio?",
+     "a": "L'uccisione di una donna in quanto donna, nelle dinamiche di dominio maschile",
+     "w": [
+      "Un reato dei colletti bianchi",
+      "Qualunque omicidio",
+      "Un reato informatico"
+     ],
+     "ref": "L'uccisione di una donna in quanto donna, nelle dinamiche di dominio maschile"
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz · Le teorie sulla devianza",
+   "items": [
+    {
+     "p": "Secondo Merton, che cosa genera la devianza?",
+     "a": "Lo scarto tra i fini sociali proposti e i mezzi legali disponibili",
+     "w": [
+      "La mancanza di norme",
+      "L'etichetta imposta dalla società",
+      "Una subcultura"
+     ],
+     "ref": "Lo scarto tra i fini sociali proposti e i mezzi legali disponibili"
+    },
+    {
+     "p": "Quale tra queste NON è una risposta alla devianza secondo Merton?",
+     "a": "Stigmatizzazione",
+     "w": [
+      "Ritualismo",
+      "Ribellione",
+      "Conformismo"
+     ],
+     "ref": "Stigmatizzazione"
+    },
+    {
+     "p": "Che cos'è il ritualismo?",
+     "a": "Conformarsi alle condotte normali pur non credendo più ai valori di fondo",
+     "w": [
+      "Rifiutare fini e mezzi",
+      "Proporre nuovi valori",
+      "Accettare i fini sociali anche se difficili"
+     ],
+     "ref": "Conformarsi alle condotte normali pur non credendo più ai valori di fondo"
+    },
+    {
+     "p": "Secondo la teoria dell'etichettamento, la devianza è...",
+     "a": "Il risultato di un processo di interazione e definizione sociale",
+     "w": [
+      "Una disfunzione burocratica",
+      "Una subcultura",
+      "Una qualità intrinseca dell'azione"
+     ],
+     "ref": "Il risultato di un processo di interazione e definizione sociale"
+    },
+    {
+     "p": "Che cos'è la devianza secondaria?",
+     "a": "Quella che si attiva dopo che la società ha etichettato l'individuo come deviante",
+     "w": [
+      "L'iniziale violazione di una norma",
+      "Una bravata adolescenziale",
+      "Un reato dei colletti bianchi"
+     ],
+     "ref": "Quella che si attiva dopo che la società ha etichettato l'individuo come deviante"
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz · Il controllo sociale e le istituzioni totali",
+   "items": [
+    {
+     "p": "Che cos'è il controllo sociale?",
+     "a": "Il complesso di meccanismi che una società attiva per indurre le persone a rispettare le regole",
+     "w": [
+      "Il lavoro dei tribunali",
+      "Un tipo di istituzione totale",
+      "L'insieme delle leggi penali"
+     ],
+     "ref": "Il complesso di meccanismi che una società attiva per indurre le persone a rispettare le regole"
+    },
+    {
+     "p": "Che cos'è il controllo informale?",
+     "a": "Una sanzione spontanea, non stabilita in precedenza, legata all'emarginazione o al pettegolezzo",
+     "w": [
+      "Una sanzione scritta in un codice",
+      "Una sanzione decisa dall'autorità scolastica",
+      "Una sanzione stabilita da un tribunale"
+     ],
+     "ref": "Una sanzione spontanea, non stabilita in precedenza, legata all'emarginazione o al pettegolezzo"
+    },
+    {
+     "p": "Che cosa sono gli strumenti interiori del controllo sociale?",
+     "a": "Meccanismi che promuovono l'interiorizzazione delle norme",
+     "w": [
+      "Le multe e le sanzioni",
+      "Le leggi scritte",
+      "Il carcere"
+     ],
+     "ref": "Meccanismi che promuovono l'interiorizzazione delle norme"
+    },
+    {
+     "p": "Quali strutture Goffman chiama istituzioni totali?",
+     "a": "Ospizi, caserme, carceri",
+     "w": [
+      "Famiglie e gruppi di amici",
+      "Aziende private",
+      "Scuole e università"
+     ],
+     "ref": "Ospizi, caserme, carceri"
+    },
+    {
+     "p": "Che cosa era la punizione principale fino alla metà del Settecento?",
+     "a": "Il supplizio, cioè la sofferenza fisica pubblica",
+     "w": [
+      "La multa",
+      "La rieducazione",
+      "Il carcere"
+     ],
+     "ref": "Il supplizio, cioè la sofferenza fisica pubblica"
+    }
+   ]
+  }
+ }
+}
