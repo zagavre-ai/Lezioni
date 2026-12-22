@@ -46,6 +46,8 @@ window.INIT=function(){
       const R=[[0,0,1,1],[0,0,.58,.58],[.42,0,.58,.58],[0,.42,.58,.58],[.42,.42,.58,.58]]; f.kf=[{t:f.t0,r:R[0]}];
       let k=0; for(let tt=f.t0+8;tt<f.t1-6;tt+=17){k=(k+1)%R.length; f.kf.push({t:tt,r:R[k]});} 
       f.kf.forEach(q=>window.EV.push([q.t,1.9])); });
+  // la prima card di ogni gruppo compare attenuata appena il pezzo/figura precedente finisce, cosi' lo schermo non resta vuoto
+  groups.forEach((g,i)=>{const c0=g.cards[0]; let tv=0.5; groups.slice(0,i).forEach(h=>{tv=Math.max(tv,h.t1)}); figs.forEach(f=>{if(f.t1<=c0.t+0.01)tv=Math.max(tv,f.t1)}); if(tv<c0.t-0.2){c0.tv=tv; window.EV.push(tv);window.EV.push(tv+0.4);}});
   // schermate (per la dispensa e i numeri di pagina)
   const sc=[];groups.forEach(g=>sc.push({t:g.cards[g.cards.length-1].t+0.8,t0:g.t0}));figs.forEach(f=>sc.push({t:f.t1-0.3,t0:f.t0}));
   sc.sort((a,b)=>a.t0-b.t0); window.SCREENS=sc; window.META={screens:sc,ngroups:groups.length,nfigs:figs.length};
@@ -67,7 +69,7 @@ function zoomAt(f,t){
 window.render=function(t){
   document.getElementById('pag').textContent='Pagina '+pageAt(t);
   groups.forEach(g=>{const ex=1-ease((t-(g.t1-0.35))/0.3); g.cards.forEach(c=>{
-    const p=ease((t-c.t)/0.5)*ex; const lit=(t>=c.t-0.0&&t<c.t1)&&ex>0.99; c.el.style.opacity=lit?p:p*0.62; c.el.style.transform='translateY('+(16*(1-ease((t-c.t)/0.5)))+'px)'; c.el.classList.toggle('on',lit);});});
+    const p=ease((t-c.t)/0.5)*ex; const lit=(t>=c.t-0.0&&t<c.t1)&&ex>0.99; let o=lit?p:p*0.62; let q=ease((t-c.t)/0.5); if(c.tv!==undefined&&t<c.t){q=ease((t-c.tv)/0.5); o=0.62*q*ex;} c.el.style.opacity=o; c.el.style.transform='translateY('+(16*(1-q))+'px)'; c.el.classList.toggle('on',lit);});});
   figs.forEach(f=>{const a=ease((t-f.t0)/0.5)*(1-ease((t-(f.t1-0.4))/0.4)); f.el.style.opacity=a; if(t>=f.t0-0.1&&t<=f.t1+0.1) zoomAt(f,t);
     const cs=f.caps||[]; 
     // didascalia: card precedente fino alla prima card della figura

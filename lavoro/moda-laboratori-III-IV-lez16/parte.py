@@ -37,7 +37,7 @@ def mk_map(seq,tag,M,pnum=None):
 def mk_pill(seq,tag,voce,titolo):
     OFF=3.5; p,d,real=vox(voce); ls=C.PILL[voce]; an=anchors(voce,[a for a,_ in ls])
     lines=[{'t':round(OFF+a,2),'html':h,'n':str(i+1)} for i,(a,(_,h)) in enumerate(zip(an,ls))]
-    data={'kind':'lines','kicker':'RIPASSA IN POCHE','title':titolo,'lines':lines,'pagina':pg(seq),'fs':40}
+    data={'kind':'lines','kicker':'RIPASSA IN POCHE','title':titolo,'lines':lines,'pagina':pg(seq),'fs':36}
     dur=OFF+d+2.4
     r=scena(tag,'dark.html',data,dur,voci=[(voce,OFF)],suoni=[('repaso',0.3,0)],bed=True,bg='#0B1530'); seq.add(r,'pillola')
     seq.pagine.append(dict(n=data['pagina'],html='dark.html',data=data,t=dur-1.0,testo=titolo+' '+' '.join(l['html'] for l in lines))); return r
