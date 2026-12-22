@@ -1,0 +1,170 @@
+{
+ "Z_VERIFICA": {
+  "somiglianza": 1.0,
+  "durata_s": 5.76,
+  "bordo_fine": 0.0,
+  "trascrizione": "Verifica finale. Per continuare, serve almeno l'80% di risposte giuste.",
+  "gruppo": true
+ },
+ "Z_RITORNO": {
+  "somiglianza": 1.0,
+  "durata_s": 2.25,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ora torniamo dalla professoressa.",
+  "gruppo": true
+ },
+ "A0_BENVENUTO": {
+  "somiglianza": 1.0,
+  "durata_s": 14.22,
+  "bordo_fine": 0.0,
+  "trascrizione": "Benvenuti alla lezione Tagli e Piazzamento. Oggi vediamo come da un capo prototipo si ottengono tutte le taglie e come si dispongono le sagome sul tessuto per sprecarne il meno possibile. Cominciamo dalla professoressa.",
+  "gruppo": true
+ },
+ "A0_ARGOMENTI": {
+  "somiglianza": 1.0,
+  "durata_s": 17.34,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ecco i quattro argomenti della lezione. Primo, le taglie e il piano taglie, secondo, lo sviluppo taglie, cioè il metodo operativo, terzo, il piazzamento industriale e la classificazione dei tessuti, quarto, le tipologie e le tecniche di piazzamento.",
+  "gruppo": true
+ },
+ "A1_SAPEVI": {
+  "somiglianza": 1.0,
+  "durata_s": 16.9,
+  "bordo_fine": 0.0,
+  "trascrizione": "Lo sapevi? Tra una taglia e l'altra, l'altezza totale aumenta di 2 centimetri. Nelle semicirconferenze di torace, vita e bacino, lo scarto è di 4 cm, diviso in parti uguali tra i 4 quarti del modello, un centimetro per ogni quarto.",
+  "gruppo": true
+ },
+ "Z_MAPPE": {
+  "somiglianza": 1.0,
+  "durata_s": 13.88,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ecco le quattro mappe della lezione. Le taglie, lo sviluppo taglie, il piazzamento industriale e la classificazione dei tessuti, le tipologie e le tecniche di piazzamento.",
+  "gruppo": true
+ },
+ "A2_METODI": {
+  "somiglianza": 1.0,
+  "durata_s": 36.65,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si muove il capo quando cambia taglia? Dentro il modello ci sono sempre due assi che non si muovono, uno orizzontale e uno verticale, gli assi di partenza o linee di start. Il metodo F. La linea del fianco si sposta, mentre la linea del centro, davanti o dietro, resta ferma. Come linea di start. Il metodo C si muove la linea del centro, mentre il fianco resta fermo. Il metodo P, cioè il sistema proporzionale. Tutta la sagoma si sposta in modo bilanciato sui lati rispetto a una linea di mezzeria o alla linea della ripresa."
+ },
+ "A1_APPROF": {
+  "somiglianza": 0.966,
+  "durata_s": 45.89,
+  "bordo_fine": 0.0,
+  "trascrizione": "Sai perché ogni capo ha tante taglie? Per produrre in serie serve lo sviluppo taglie, il metodo che permette di declinare un capo protottipo collaudato nelle diverse misure necessarie. Il piano taglie stabilisce quali misure produrre in base al pubblico. Per un pubblico giovane, il prototipo è di solito una taglia 40 o 40. E il piano va dalla 38 alla 46. Per un pubblico adulto si parte da un prototipo taglia 46 per sviluppare le taglie 44, 46, 48 e 50. Per un pubblico robusto, il prototipo è una taglia 50, e il piano va dalla 46 alla 54. Si sviluppa Poche taglie sopra e sotto il prototipo, per evitare gravi difetti di vestibilità o proporzioni scorrette."
+ },
+ "A2_SCORPORO": {
+  "somiglianza": 0.977,
+  "durata_s": 33.98,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si separano le taglie a mano? Il grafico si realizza su cartoncino e lo scorporo avviene in tre modi. Rilevazione con il punteruolo si individuano i punti estremi di ogni taglia e si raccano usando le linee del prototipo, allungate o accorciate. Taglio del contorno Della taglia esterna. Si taglia la taglia maggiore, la si copia su cartoncino e si procede così per tutte le altre. Taglio e perforazione mista. Si taglia dove è possibile e si usa il punteruolo dove il taglio è difficile."
+ },
+ "A3_VERSO": {
+  "somiglianza": 0.962,
+  "durata_s": 41.05,
+  "bordo_fine": 0.0,
+  "trascrizione": "Perché il verso del tessuto cambia il consumo? Con il verso indifferente, le sagome si possono disporre in direzioni opposte e il consumo è minore. Con il verso obbligato, tutte le sagome sono rivolte nella stessa direzione e il consumo è più elevato. Con il verso semi-obbligato, le sagomo. Di un capo vanno in un verso, e quelli di un secondo capo nel verso opposto, consumo intermedio. I tessuti sono classificati in cinque classi. Dalla classe 1, senza alcun verso, alla classe 4, con disegni o riflessi di luce che impongono un verso obbligato, fino alla classe 5. I tessuti speciali che richiedono. Chiedono studi specifici."
+ },
+ "A2_ALIQUOTE": {
+  "somiglianza": 1.0,
+  "durata_s": 41.07,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si spostano i punti? Con le aliquote, cioè quote espresse in millimetri. Si muovono lungo gli assi cartesiani, i livelli sull'asse Y, in verticale, e le larghezze sull'asse X, in orizzontale. Se servono entrambi i movimenti, è preferibile muoversi prima in. Verticale e poi in orizzontale. Ogni movimento è sempre parallelo o perpendicolare al diritto filo. Se si è indecisi, si osserva la posizione del punto sulla figura umana, suddivisa in unità antropometriche. Se l'indecisione permane, si confezionano le taglie estreme, la più piccola e la più grande. Per le prove di indosso."
+ },
+ "A3_DIRITTOFILO": {
+  "somiglianza": 0.959,
+  "durata_s": 33.4,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si dispongono le sagome? Sempre rispettando il diritto filo, indicato con la sigla DF, diritto filo d'ordito, sagome parallele alle cimose, cioè in piedi. Diritto filo di trama, sagome perpendicolari alle cimose, cioè di traverso. Disposizione congiunta. Sagome in piedi e sagome di traverso nello stesso piazzamento. Disposizione in zbieco. Sagome inclinate a 45 gradi rispetto all'ordito, che migliora la vestibilità e l'estetica e rende il tessuto più elastico."
+ },
+ "A4_SICUREZZA": {
+  "somiglianza": 0.983,
+  "durata_s": 41.06,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si calcola il tessuto da acquistare? L'altezza utile si ottiene togliendo le cimose dall'altezza totale della pezza. Si tolgono poi altri 2 o 3 cm e si ottiene l'altezza di sicurezza. La lunghezza del materasso si ottiene aggiungendo mediamente 3 cm all'inizio e 3 alla fine del piazzamento, 6 centimetri in totale. Esempio, lunghezza netta 140 centimetri. Il responsabile degli acquisti calcola 140 più 3 più 3, cioè 146 centimetri. In acquisto si può considerare anche una percentuale di diffusione. affettuosità aggiuntiva."
+ },
+ "A4_REPORT": {
+  "somiglianza": 0.963,
+  "durata_s": 36.46,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si legge un report di piazzamento? Alt, cioè l'altezza utile del tessuto in centimetri, lung, cioè la lunghezza totale del piazzamento, in metri, e Φ, cioè la percentuale di efficienza raggiunta, piazz, cioè il numero di sagome che compongono il capo. Le sigle identificative includono la stagione, indicata con PE, l'anno di produzione e i cici del tessuto e del modello. In generale, a una taglia maggiore corrisponde una lunghezza maggiore, mentre le taglie minori hanno spesso un'efficienza migliore."
+ },
+ "A4_PROCEDIMENTI": {
+  "somiglianza": 0.91,
+  "durata_s": 29.7,
+  "bordo_fine": 0.0,
+  "trascrizione": "Tre modi per eseguire il piazzamento. A tratto l'esagome sul primo strato di tessuto e i contorni tracciati con gessi o matite evaniscenti. Costi bassi, ma è lento e poco preciso. A matrice l'esagome su carta numerata e poi la fotocopia del piazzamento. Segno nitido e con su. Consumo costante, computerizzato, software dedicato. Tempi ridotti, contorni precisi e consumo costante, ma costi di attrezzatura più elevati."
+ },
+ "M1_MAPPA": {
+  "somiglianza": 0.976,
+  "durata_s": 54.3,
+  "bordo_fine": 0.0,
+  "trascrizione": "Le taglie o gradazioni. Definizione. Metodo per sviluppare un capo prototipo, radice del piano, in diverse taglie destinate alla vendita. Piano taglie. Stabilisce quali misure produrre in base al target. Giovane. Prototipo 40 o 42. Piano dalla 38 alla 46. Adulto prototipo 46, piano dalla 44 alla 5. Robusto prototipo 50, piano dalla 46 alla 54. Variazioni tecniche. Scatti, cioè incrementi precisi tra una taglia e l'altra. Semici Circonferenze, con scarto totale di 4 cm distribuito sui quarti del modello. Vincoli di equilibrio. Limitare lo sviluppo a poche taglie sopra e sotto il prototipo ed evitare difetti di vestibilità e proporzioni scorrette."
+ },
+ "M4_MAPPA": {
+  "somiglianza": 0.92,
+  "durata_s": 35.53,
+  "bordo_fine": 0.0,
+  "trascrizione": "Tipologie e tecniche di piazzamento. Classificazione operativa. In base alle sagome, combaciata o baciata e non combaciata. In base alle taglie, monotlia e pluitaglia. Procedimenti di esecuzione. A tratto. Disegno diretto. Sul tessuto, economico, ma poco preciso. Amatrice, carta numerata e fotocopie, consumi costanti. Compiuterizzato. Software CAD, massima precisione, riduzione dei tempi, calcolo automatico dell'efficienza."
+ },
+ "M2_MAPPA": {
+  "somiglianza": 0.95,
+  "durata_s": 49.16,
+  "bordo_fine": 0.0,
+  "trascrizione": "Sviluppo taglie. Metodo operativo. Geometria dello spostamento. Asse X larghez, asse Y, livelli e altezze. Tutti gli spostamenti devono rispettare il diritto filo. Elementi chiave. Le linee di start, cioè gli assi fissi diritto. I punti di intersezione, cioè le parti della sagoma che vengono spostate. Le aliquote, cioè quote espresse in millimetri, che permettono di allargare o allungare il modello. Metodi principali. Metodo F, centro fisso si sposta al fianco. Metodo C, fianco fisso si sposta al centro. Metodo P, proporzionale, sviluppo equilibrato rispetto alla mezzeria o alla ripresa."
+ },
+ "M3_MAPPA": {
+  "somiglianza": 0.963,
+  "durata_s": 54.18,
+  "bordo_fine": 0.0,
+  "trascrizione": "Piazzamento industriale e classificazione dei tessuti. Obiettivo del piazzamento. Disporre le sagome sul tessuto, ridurre lo sfrido, calcolare il consumo reale di tessuto. Efficienza. Il rapporto tra tessuto utilizzato e tessuto scartato, calcolato automaticamente. Dai sistemi CAD, cioè i programmi di disegno assistito dal computer. Variabili critiche. Verso del tessuto, dritto filo, altezza utile del tessuto, lunghezza del materasso. Classi di tessuto. Classe 1, doppio diritto, verso indifferente. Classe 2, diritto. E rovescio definiti, verso indifferente. Classe 3 verso semi obbligato. Classe 4, verso obbligato, disegni o pelo. Classe 5. Righe, scozesi. Stampe piazzate."
+ },
+ "P1_PILLOLA": {
+  "somiglianza": 0.978,
+  "durata_s": 35.38,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripasso 1. Lo sviluppo taglie declina un capo prototipo nelle misure necessarie alla vendita. 2. Il piano taglie stabilisce quali misure produrre in base al pubblico. 3. Giovane prototipo 40 o 42, adulto 46, ruad. Robus 50. 4. Si sviluppano poche taglie sopra e sotto il prototipo, 5. L'altezza cresce di 2 cm a taglia, nelle semicirconferenze lo scarto è di 4 cm, un centimetro per quarto."
+ },
+ "P2_PILLOLA": {
+  "somiglianza": 1.0,
+  "durata_s": 34.97,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripasso 1. Le linee di start sono gli assi che non si muovono. 2. Le aliquote sono quote in millimetri, parallele o perpendicolari al diritto filo. 3. Metodo F si sposta il fianco, metodo C si sposta il centro. 4 Metodo P, sistema proporzionale, sviluppo bilanciato rispetto alla mezzeria o alla ripresa. 5. Per la gonna base si usa un prototipo taglia 42, con piano dalla 38 alla 48."
+ },
+ "P3_PILLOLA": {
+  "somiglianza": 0.805,
+  "durata_s": 52.33,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripasso. 1. Il piazzamento industriale edizione italiana cristallina, timbro luminoso e accogliente, brillante, chiara, coinvolgente e rassicurante, energia, calore, enfasi sulle parole chiave, scansione nitida delle parole. Ripasso 1. Piazzamento industriale dispone le sagome nell'altezza utile del tessuto per ridurre lo sfrido. 2. Verso indifferente, consumo minore. Verso obbligato, consumo maggiore, verso semi obbligato, consumo intermedio. 3. I tessuti si dividono in cinque classi. 4. Il diritto filo può essere di ordito, di trama, congiunto o inzieco. 5. L'efficienza è il rapporto tra tessuto usato e scarto ed è calcolata automaticamente dai software."
+ },
+ "P4_PILLOLA": {
+  "somiglianza": 0.838,
+  "durata_s": 33.96,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripasso. 1. Disposizione con baciata, u baciata e non combaciata. 2. Piazzamento monotagli, una sola taglia, pluridaglia, due o più tagli insieme con minor consumo. 3. Altezza utile, altezza di sicurezza e lunghità. Del materasso con 3 cm all'inizio e 3 alla fine. 4. Procedimento a tratto a matrice computerizzato. 5. Nel report Alt, Lung, F e piazza."
+ },
+ "Z_RIPASSO": {
+  "somiglianza": 0.933,
+  "durata_s": 45.46,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripasso finale. Argomento 1. Le taglie. Il piano taglie stabilisce le misure da produrre in base al pubblico, partendo dal prototipo. Argomento 2, lo sviluppo taglie. Le aliquote, i millimetri, spostano i punti rispetto alle linee di start. Con il metodo F, il metodo C. O il metodo P. Argomento 3. Il piazzamento industriale. Le sagome si dispongono nell'altezza utile del tessuto per ridurre lo sfrido, tenendo conto del verso e del diritto filo. Argomento 4. Le tipologie e le tecniche. Piazzamento combaciato o non combaciato. Monotarico. Taglia o pluri. Procedimento attratto, amatrice o computerizzato."
+ },
+ "Z_GLOSSARIO": {
+  "somiglianza": 0.942,
+  "durata_s": 67.83,
+  "bordo_fine": 0.0,
+  "trascrizione": "Glossario. Sviluppo taglie, metodo che declina un capo prototipo nelle diverse misure necessarie alla vendita. Piano taglie stabilisce quali misure produrre in base al pubblico. Protottipo detto anche radice del piano taglie, la taglia da cui si parte. Ali. Quote di spostamento, espresse in millimetri. Linee di start. G assi di partenza, che non si muovono. Diritto filo, indicato con DF, la direzione del filo tessuto, a cui si fa sempre riferimento. Piazzamento. La disposizione delle sac. Entrò l'altezza utile del tessuto. Sfrido. Lo scarto di tessuto. Verso, la presenza di motivi, contrasti di luce o pelo. Materasso gli strati di tessuto stesi per il taglio. Monotagli e pluritaglia. Piazzamento di una sola taglia oppure. Di due o più tagli insieme. Efficienza. Il rapporto tra il tessuto usato per le sagome e lo scarto, in percentuale."
+ },
+ "Z_COMPITI": {
+  "somiglianza": 0.991,
+  "durata_s": 46.01,
+  "bordo_fine": 0.0,
+  "trascrizione": "Comiti. Primo, che cosa si intende per sviluppo taglie e quale funzione svolgono il piano taglie, le aliquote e le linee di start? Secondo, descrivi i principali metodi di sviluppo taglie, metodo F, metodo C e metodo P, evidenziandone le differenze. Terzo, che cos'è il piazzamento industriale e quali fattori devono essere considerati per ottenere un buon livello di efficienza e ridurre gli sprechi di tessuto? Quarto, come vengono classificati i tessuti e i piazzamenti in base al verso del tessuto e al numero di taglie inserite nel piazzamento? Svolgi i compiti qui sotto e premi Consegna. Arrivano al docente nel tuo quaderno dei compiti."
+ },
+ "S_SPIEGONE": {
+  "somiglianza": 0.981,
+  "durata_s": 108.52,
+  "bordo_fine": 0.0,
+  "trascrizione": "Prima di continuare, ripassiamo quello che abbiamo visto nella parte precedente. Primo argomento, le taglie. Per produrre in serie capi con la stessa immagine, ma taglie differenti, si usa lo sviluppo taglie, che declina un capo prototipo collaudato nelle misure necessarie alla vendita. Il piano taglie Stabilisce quali misure produrre. Per un pubblico giovane, il prototipo è una taglia 40 o 42, e il piano va dalla 38 alla 46. Per un pubblico adulto si parte dalla 46, per un pubblico robusto si parte dalla 50, con un piano dalla 46 alla 54. Tra una taglia e l'altra, Altra l'altezza aumenta di 2 cm e nelle semicirconferenze lo scarto di 4 cm si divide in un centimetro per ogni quarto. Secondo argomento lo sviluppo taglie. Le aliquote, espresse in millimetri, spostano i punti lungo gli assi cartesiani, sempre paralleli o perpendicolari al diritto filo. Rispetto alle linee di start, che non si muovono. Il metodo F sposta il fianco, il metodo C sposta il centro. Il metodo P, proporzionale, sposta la sagoma in modo bilanciato rispetto alla mezzeria o alla ripresa. Poi le taglie si scorporano a mano, con il punteruolo o con il taglio dei contorni. Pure con il software. Terzo argomento il piazzamento industriale. Le sagome si dispongono nell'altezza utile del tessuto per ridurre lo sfrido. Il verso del tessuto decide il consumo. Minore se indifferente, intermedio se semi obbligato, maggiore se obbligato. I tessuti sono divisi in Cinque classi e le sagome rispettano il diritto filo, di ordito, di trama, congiunto o in spiego. Ora passi all'ultimo argomento."
+ }
+}
