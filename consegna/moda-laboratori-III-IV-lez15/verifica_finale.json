@@ -1,0 +1,157 @@
+{
+ "titolo": "Verifica finale",
+ "soglia": 80,
+ "fonte": "test del docente (12 domande)",
+ "items": [
+  {
+   "p": "Che cos'è il materasso nel processo industriale di stesura?",
+   "a": "Una sovrapposizione di tanti strati di tessuto con cimose e testate allineate",
+   "w": [
+    "Un tipo di imbottitura sintetica utilizzata per le giacche",
+    "Il supporto rigido su cui vengono stampati i piazzamenti cartacei",
+    "Uno strumento per misurare la tensione del filo durante la stesura",
+    "Il contenitore finale in cui vengono riposti i capi confezionati",
+    "Una tecnica di lavaggio del tessuto prima del taglio"
+   ],
+   "ref": ""
+  },
+  {
+   "p": "Nel sistema di vendita obbligato, quali sono i vincoli per l'acquirente?",
+   "a": "L'ordine di quantitativi prefissati, come multipli di cifre stabilite o capi per ogni taglia",
+   "w": [
+    "L'acquisto esclusivo di un unico colore per ogni commessa",
+    "La scelta obbligatoria di tessuti a verso indifferente",
+    "L'impossibilità di richiedere re-ordini dopo la prima consegna",
+    "Il pagamento anticipato di tutto il materiale da ordinare",
+    "L'obbligo di utilizzare solo sistemi di taglio automatico"
+   ],
+   "ref": ""
+  },
+  {
+   "p": "Quali fattori aggiuntivi vengono considerati nel calcolo del fabbisogno totale di tessuto?",
+   "a": "Centimetri di sicurezza (circa 3+3) e una percentuale per difettosità tra il 3% e il 5%",
+   "w": [
+    "Il peso totale del carrello stenditore e l'umidità dell'ambiente",
+    "Il numero di operatori presenti in sala taglio e il costo dell'energia",
+    "Una maggiorazione del 15% fissa per coprire gli errori di cucitura",
+    "La lunghezza della cimosa eliminata e lo spessore dell'etichetta",
+    "Il tempo necessario per il trasporto dal magazzino alla sala taglio"
+   ],
+   "ref": ""
+  },
+  {
+   "p": "Qual è lo spessore massimo del materasso consentito dai sistemi di taglio automatico?",
+   "a": "Circa 5-8 centimetri sotto vuoto",
+   "w": [
+    "Oltre i 30 centimetri per massimizzare la produzione",
+    "Sempre e solo un unico telo per garantire precisione millimetrica",
+    "Tra i 18 e i 20 centimetri come nei sistemi manuali",
+    "Non esiste un limite, dipende solo dalla lunghezza del tavolo",
+    "Esattamente 15 centimetri indipendentemente dal tipo di tessuto"
+   ],
+   "ref": ""
+  },
+  {
+   "p": "Qual è la caratteristica principale della stesura a zig-zag (o faldata)?",
+   "a": "È veloce ed economica perché il carrello non si muove mai a vuoto, ma cambia verso a ogni strato",
+   "w": [
+    "Permette di controllare costantemente il diritto del tessuto durante il ritorno",
+    "Richiede il taglio netto del tessuto ad ogni testata del piazzamento",
+    "È l'unico metodo utilizzabile per i tessuti a verso obbligato come il velluto",
+    "Viene eseguita esclusivamente a mano da due operatori esperti",
+    "Si utilizza solo quando si devono gestire piccoli lotti o prototipi"
+   ],
+   "ref": ""
+  },
+  {
+   "p": "Nel linguaggio simbolico della stesura, cosa rappresenta un piccolo cerchio?",
+   "a": "Il diritto dello strato di tessuto",
+   "w": [
+    "Un difetto del materiale individuato dall'operatore",
+    "Il punto esatto in cui deve iniziare il taglio automatico",
+    "La fine della pezza e la necessità di cambiare rotolo",
+    "Il verso obbligato del tessuto (alto/basso)",
+    "La presenza di un foro di posizione per le tasche"
+   ],
+   "ref": ""
+  },
+  {
+   "p": "A cosa serve la carta da sottomaterasso?",
+   "a": "A creare attrito con il tessuto per limitare gli scivolamenti e stabilizzare il materasso",
+   "w": [
+    "A proteggere il tavolo da taglio dalle lame delle taglierine verticali",
+    "A riportare le istruzioni digitali per la macchina a lama alternativa",
+    "A separare le pezze che provengono da bagni di colore diversi",
+    "A facilitare la numerazione degli strati dopo l'operazione di taglio",
+    "A pulire la testina di taglio dai residui di polvere di tessuto"
+   ],
+   "ref": ""
+  },
+  {
+   "p": "Per quale tipo di produzione sono consigliati gli stenditori a culla?",
+   "a": "Per la lavorazione di grossi quantitativi e rotoli molto pesanti",
+   "w": [
+    "Esclusivamente per il taglio di campionari e capi su misura",
+    "Per tessuti estremamente leggeri e delicati che non sopportano tensione",
+    "Solo quando è necessario cambiare pezza molto frequentemente",
+    "Per la stesura manuale eseguita da un unico operatore",
+    "Per i tessuti che devono essere tagliati solo con le forbici"
+   ],
+   "ref": ""
+  },
+  {
+   "p": "Qual è lo scopo del sottovuoto nel taglio automatico?",
+   "a": "Assicurare stabilità al materiale e aumentare la precisione del taglio comprimendo il materasso",
+   "w": [
+    "Riscaldare il tessuto per facilitare il passaggio della lama",
+    "Rimuovere le cariche elettrostatiche accumulate durante la stesura",
+    "Estrarre eventuali residui di polvere o resine adesive dalle etichette",
+    "Evitare che l'operatore debba toccare il materasso durante il lavoro",
+    "Identificare automaticamente le tacche e i fori di posizione"
+   ],
+   "ref": ""
+  },
+  {
+   "p": "Che cos'è la spezzonatura nella prassi del taglio manuale?",
+   "a": "Una divisione preliminare del materasso in pezzi più piccoli e gestibili",
+   "w": [
+    "L'operazione di fissaggio del piazzamento tramite punti metallici",
+    "Il processo di arrotolamento dei pezzi piccoli sopra il pezzo più ampio",
+    "La riparazione dei pezzi fallati tramite l'aggiunta di tessuto nuovo",
+    "La rimozione dei difetti evidenti prima di iniziare la stesura",
+    "La misurazione della lunghezza totale del tavolo da stesura"
+   ],
+   "ref": ""
+  },
+  {
+   "p": "Perché la numerazione degli strati è considerata un passaggio cruciale?",
+   "a": "Per impedire che parti di strati diversi (con toni di colore differenti) vengano assemblate nello stesso capo",
+   "w": [
+    "Per contare esattamente quanti scarti di tessuto sono stati prodotti",
+    "Per permettere al cliente finale di conoscere l'ordine di produzione del suo capo",
+    "Perché è l'unico modo per applicare il prezzo di vendita corretto",
+    "Per facilitare il lavoro della reggettatrice nella fase di chiusura del pacco",
+    "Per segnalare alla confezione quali pezzi devono essere cuciti per primi"
+   ],
+   "ref": ""
+  },
+  {
+   "p": "Qual è la prassi corretta per la formazione del pacco da inviare alla confezione?",
+   "a": "Utilizzare il pezzo più ampio come base e arrotolarvi sopra i pezzi più piccoli",
+   "w": [
+    "Inserire ogni singolo componente in un sacchetto di nylon separato",
+    "Legare i pezzi con filo metallico per evitare che si aprano durante il viaggio",
+    "Piegare tutti i pezzi in modo che l'etichetta di numerazione non sia visibile",
+    "Utilizzare esclusivamente la reggettatrice per i tessuti molto delicati",
+    "Mettere i pezzi piccoli sul fondo per proteggerli dallo sporco"
+   ],
+   "ref": ""
+  }
+ ],
+ "refusi_corretti": [
+  {
+   "prima": "Per contare esattamente quanti scarti di tessuto sono stati prodottii",
+   "dopo": "Per contare esattamente quanti scarti di tessuto sono stati prodotti"
+  }
+ ]
+}

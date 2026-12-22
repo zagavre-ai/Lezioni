@@ -1,0 +1,47 @@
+# Rapporto di controllo (agente separato) · figure vettoriali e 4 mappe · Lezione 15 Stesura e taglio
+Metodo: figure rese a 4x dal codice (figs.py), riportate all'unità dell'originale e confrontate (bounding box dei rettangoli, righe/colonne scure, vista affiancata a 3x). Mappe: PNG originali del docente guardati e confrontati riquadro per riquadro con contenuti.py e con out/map1..4.png. Nessun file di prod o originale toccato. File di appoggio in questa cartella (cmp_*.png, r_*.png, mis*.py).
+Limite: nella resa di controllo il carattere FigB non si è caricato (serif di ripiego), quindi le larghezze delle scritte nel SVG non sono giudicate; gli attributi font del codice sono Figtree Bold.
+
+## Figura consumo (image3) → consumo()
+- Difetti: (1) scritte originali mancanti: «se il piazzamento costituisce una sorta di media del consumo di un capo» (seconda parte della frase in basso). (2) Frecce diverse: nell'originale le due frecce laterali sono ORIZZONTALI, con le scritte ai lati della scatola; nel ridisegno sono verticali sopra la scatola (cambia la figura). (3) «(B)», «(C)» nell'originale hanno le parentesi: nel ridisegno «B», «C» senza parentesi («(A)» c'è). (4) Scritte originali in maiuscoletto (CENTIMETRI DI SICUREZZA, LUNGHEZZA NETTA PIAZZAMENTO, PERCENTUALE DIFETTOSITÀ): ridisegnate in minuscolo e su righe diverse («Centimetri di / sicurezza»). (5) Il ridisegno ha altezza 640 contro 384 dell'originale: scatola spostata di 135 px in giù, testo in basso a y 590 invece di ~330. (6) Geometria scatola: larghezza e divisori entro 1 px (113–710; 156; 625; 668), ma altezza 252,5 px contro 255 (−2,5 px, oltre i 1,5 px di tolleranza). (7) Nell'originale «B + A + B + C» è in grassetto e «= tessuto...» no; nel ridisegno tutto uguale (da verificare, non rilevante).
+- Scritte diverse: sì (vedi 1, 3, 4).
+- Esito: DIFETTI
+
+## Piazzamenti (image4..9): mono, cont, multicapo, multitaglia, totale, multicapo_multitaglia
+- Difetti comuni: (1) MANCA la fantasia del tessuto (cuoricini viola con ricami bianchi, motivo con verso) in TUTTI i rettangoli: ridisegnati come campo viola piatto. È la parte che mostra il verso e il tipo di stoffa: la figura non è «identica». (2) Altezza dei rettangoli: originale 85–86 px (con bordi), ridisegno 81–82 px: −3/−4 px, oltre i 1,5 px. Larghezze entro 1 px; x entro 1 px; y iniziale entro 2–3 px (sfasamento sistematico: il ridisegno comincia 2–3 px più in basso). (3) Etichette: nell'originale numeri arancio chiaro con carattere serif su riquadro bianco piccolo; nel ridisegno marrone-arancio scuro (#B45A0C), sans bold. (4) Su totale e multicapo_multitaglia i riquadri bianchi delle etichette sono ~1,8 volte più grandi dell'originale (circa 35×27 contro 19×14 in unità originale), per via di sc=1,15; su mono/cont/multicapo/multitaglia sono quasi giusti. (5) Nei piazzamenti 'multicapo_multitaglia' e 'totale' l'originale non ha bordi interni tra i pezzi (un solo blocco): coerente col ridisegno.
+- Scritte: tutte presenti e identiche come numeri. mono 40, 42, 44, 46; cont 40 ×10; multicapo 42,42 / 44,44,44; multitaglia 40,42 / 40,48; totale 40,42,44,46; multicapo_multitaglia 40,40,42,42,44. Posizioni orizzontali entro ~1 px. Nessuna scritta mancante o aggiunta.
+- Proporzioni (larghezza:altezza originale → ridisegno): mono 44:86→43:82, 82:86→81:82, 159:86→158:82, 232:86→231:82; cont 43:86→41:81 circa; multicapo 159:85→158:81, 232:86→231:82; multitaglia come multicapo; totale 309:87→308:81; multicapo_multitaglia 390:86→389:81. Rapporto altezza ridisegnato ~5% troppo basso.
+- Esito: DIFETTI (fantasia mancante; altezze −3/−4 px; etichette di colore/stile/dimensione diverse)
+
+## Simboli (image10) → simboli()
+- Difetti: (1) Il ridisegno ha 290 px di altezza contro 247 dell'originale, con 3 didascalie AGGIUNTE che nell'originale non esistono («segmento: strato di tessuto», «piccolo cerchio: diritto dello strato», «segmento obliquo: verso del tessuto»). Se la master le ha approvate è una scelta, ma non è l'originale; non sono parole del docente (nel pptx l'originale è senza testo). (2) Posizione delle 3 rette: originale y=40, 136, 233 (passo ~96,5); ridisegno 47,5, 137,5, 227,5 (passo 90): scarti +7,5, +1,5, −5,5 px, oltre 1,5 px. (3) Terzo simbolo: nell'originale il segmento obliquo è lungo e sporge sopra il cerchio (da y≈231 a ≈198, destra del cerchio); nel ridisegno è un trattino dentro il cerchio (±10 px): forma sbagliata. (4) Cerchi: raggio ~11 OK, ma centro più in alto/basso di 2–4 px rispetto all'originale. (5) Separatori arancio: originali a y≈80 e ≈170 (visibile), ridisegno a 98 e 188.
+- Scritte: nessuna nell'originale; 6 righe di scritte aggiunte nel ridisegno.
+- Esito: DIFETTI
+- Nota: la tabella «La stesura in simboli» (image11, 4 righe A/B/C/X con simboli a tratteggio) non rientra nell'elenco ma non ha nessun ridisegno in figs.py: NON ESEGUITO (fuori incarico).
+
+## Mappa 1 · Commessa di taglio e pianificazione
+- Difetti: struttura OK (centro + 5 rami: commessa di taglio, sistemi di vendita, calcolo fabbisogno tessuto, tipologie di piazzamento, pianificazione dell'ordine). Nell'originale i collegamenti sono linee senza punta; nel ridisegno frecce dal centro ai titoli e dai titoli alle schede. Nell'originale la scheda «Tipologie» sta tra il centro e il suo titolo (centro → scheda → titolo); nel ridisegno centro → titolo → scheda (ordine invertito, resta leggibile). Punte delle frecce dal titolo alla scheda in alto (D4, D5) in parte nascoste dietro i riquadri.
+- Parole: tutte identiche per tutti i riquadri (titoli, elenchi, «circa 3 cm», «3-5%», «Obiettivo: ridurre sprechi e consumi»). Nessun riquadro mancante o in più. Titolo-domanda aggiunto («Che cos'è la commessa di taglio e come si pianifica l'ordine?»): non è del docente, non è un difetto.
+- Testo: CSS 34 px (schede), 36 px (titoli), 46 px (centro): ≥34 OK. Solo legenda/etichetta di pagina più piccoli (non contenuto della mappa).
+- Esito: OK (con riserva sulle punte delle frecce nascoste)
+
+## Mappa 2 · Stesura del materasso
+- Difetti: struttura OK (centro + obiettivo, tecnologie di stesura, sistemi principali, stabilità e qualità). Il riquadro «Stabilità e qualità» si SOVRAPPONE al riquadro centrale (x 1200–1218, y 440–468): la freccia centro → Stabilità è quasi invisibile; la freccia verso «Obiettivo» ha punta minuscola. Punte dei collegamenti titolo → scheda in parte nascoste. Il riquadro «Stabilità e qualità» è lilla (conseguenze), come nell'originale.
+- Parole: identiche (Manuale: due operatori, adatta a piccole aziende; Carrelli stenditori: tensione costante, maggiore precisione; Stenditori a culla: per rotoli pesanti, produzioni elevate; Stesura a zig-zag (faldata): rapida, economica, solo per tessuti a verso indifferente; Stesura tagliata in testata: più lenta, mantiene il verso del tessuto, adatta a tessuti con verso obbligato; carta da sottomaterasso; controllo del bagno di colore; separazione delle pezze con tonalità differenti; obiettivo: riduzione dei tempi di produzione, uniformità dimensionale dei pezzi). Nessun riquadro mancante o in più. Titolo-domanda non del docente (ok).
+- Testo ≥34 px: OK.
+- Esito: DIFETTI (sovrapposizione riquadro/centro, freccia nascosta; parole OK)
+
+## Mappa 3 · Tecniche di taglio
+- Difetti: struttura OK (centro + fissaggio del piazzamento, taglio manuale, taglio automatico, prassi di taglio). Il riquadro «Prassi di taglio» si sovrappone al centro (x 1200–1218): la freccia dal centro è quasi invisibile (si vede solo la punta). Il riquadro dell'ordine consigliato è celeste (sequenza) invece che lilla come nell'originale: ammesso dal disciplinare per le sequenze, ma diverso dal docente.
+- Parole: identiche (Punti metallici; carta termoadesiva; vuoto d'aria con fogli plastici; Strumenti: forbici, taglierine circolari, taglierine verticali, sega a nastro; Spesso preceduto da: spezzonatura; lama alternativa; piazzamento digitale; sistema sottovuoto; foglio di polietilene stabilizzante; Ordine consigliato 1–5 Davanti, Dietro, Maniche, Colletti, Tasche). Nessun riquadro mancante/in più. Titolo-domanda non del docente.
+- Testo ≥34 px: OK.
+- Esito: DIFETTI (sovrapposizione, freccia quasi invisibile; parole OK)
+
+## Mappa 4 · Post taglio e confezionamento
+- Difetti: struttura OK (centro + numerazione degli strati, sistemi di etichettatura, formazione del pacco, protezione finale). Freccia dal titolo «Protezione finale» alla scheda con punta in parte nascosta; «Protezione finale» adiacente al centro (freccia corta ma visibile). Nell'originale «Chiusura mediante:» + «legatura manuale» + «reggettatrice» sono tutte voci con pallino allo stesso livello: nel ridisegno uguale.
+- Parole: identiche (Applicazione di etichette per identificare: modello, taglia, colore, strato di provenienza; resine adesive; punti metallici; cucitura; i pezzi piccoli vengono arrotolati sul pezzo principale; chiusura mediante: legatura manuale, reggettatrice; sacchi di nylon trasparente; protezione da sporco e smarrimento durante il trasporto). Nessun riquadro mancante o in più. Titolo-domanda non del docente.
+- Testo ≥34 px: OK.
+- Esito: OK (con riserva sulle punte delle frecce)
+
+## Riepilogo
+Figure: consumo DIFETTI; 6 piazzamenti DIFETTI (fantasia mancante, altezza −3/−4 px, etichette); simboli DIFETTI. Mappe: parole tutte uguali all'originale; 1 e 4 OK, 2 e 3 DIFETTI di layout (riquadro sovrapposto al centro, frecce nascoste). Testo mappe ≥34 px: OK (da CSS; non misurato sui pixel).
