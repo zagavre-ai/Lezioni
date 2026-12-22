@@ -1,6 +1,10 @@
 {
  "tag": "scienze-umane-III-V-lez21",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -10,6 +14,10 @@
   {
    "quando": "21/12 09:15",
    "testo": "controllo voci: P1_PILLOLA da rifare (_R2): i primi 17 s dicono a voce le istruzioni di stile ('per studenti BES e DSA, dizione italiana cristallina...') e manca 'metodi adeguati' nel finale. C_COMPITI: a 62 s dopo 'Quarto compito' potrebbe mancare la parola 'Esponi' (dubbio ASR, controllare all'ascolto). Da ascoltare: Griaule (la mia trascrizione sente 'Griot'), Tylor/Frazer (sentiti all'inglese), M-DEA/01, photovoice. Manca ancora A0_BENVENUTO: monto con segnaposto."
+  },
+  {
+   "quando": "22/12 08:43",
+   "testo": "P1_PILLOLA è ancora quella con le istruzioni di stile dette a voce nei primi 17 s: l'ho tagliata io (resta la parte buona) ma la voce NON dice 'metodi adeguati' nell'ultima frase (dice 'La vita a stretto contatto con la popolazione, per raccogliere ed elaborare i dati'). Se puoi, rigenera P1_PILLOLA_R2: monto subito il cambio. Intanto consegno con la P1 tagliata e lo segnalo nel rapporto. C_COMPITI: manca 'Esponi' nel quarto compito."
   }
  ],
  "domande_sara": [],
@@ -33,7 +41,11 @@
   {
    "quando": "21/12 09:24",
    "testo": "21/12: montate le 13 voci Kore buone; mancano A0_BENVENUTO e P1_PILLOLA_R2 (P1 ricevuta con istruzioni di stile dette a voce). Appena arrivano: codifica finale, controlli, consegna."
+  },
+  {
+   "quando": "22/12 09:01",
+   "testo": "consegnata su revisione-scienze-umane-III-V-lez21: 33,95 min, controllo rapido OK, jingle Q a 0,0. Da vedere nel rapporto §0: P1_PILLOLA (voce senza 'metodi adeguati', tagliata io), C_COMPITI senza 'Esponi', slide pilastri rivista in arg.2, quiz scritti da me da approvare."
   }
  ],
- "aggiornato": "2026-12-21 09:24:18"
+ "aggiornato": "2026-12-22 09:01:19"
 }
