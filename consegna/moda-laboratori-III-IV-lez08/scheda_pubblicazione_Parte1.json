@@ -1,0 +1,131 @@
+{
+ "materia": "Laboratori tecnologici ed esercitazioni",
+ "titolo": "Modellistica base · Parte 1",
+ "durata_s": 2903.17,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Antropometria e rilevamento misure",
+   "inizio_s": 75.717,
+   "quiz_s": 1186.682
+  },
+  {
+   "n": 2,
+   "titolo": "Taglie, conformazioni e vestibilità",
+   "inizio_s": 1196.315,
+   "quiz_s": 2893.546
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Antropometria e rilevamento misure",
+   "items": [
+    {
+     "p": "Che cos'è l'antropometria?",
+     "a": "La disciplina che studia e misura il corpo umano",
+     "w": [
+      "Una tecnica di cucitura dei capi",
+      "Un sistema per misurare i tessuti",
+      "Un tipo di manica"
+     ],
+     "ref": "L'antropometria è la disciplina dedicata allo studio e alla misurazione del corpo umano."
+    },
+    {
+     "p": "In quante parti uguali si divide l'altezza della figura umana secondo i principi classici?",
+     "a": "Otto",
+     "w": [
+      "Quattro",
+      "Dieci",
+      "Sedici"
+     ],
+     "ref": "La figura umana può essere ripartita in 8 parti uguali nel senso dell'altezza."
+    },
+    {
+     "p": "Che cosa rappresenta convenzionalmente una unità antropometrica (UA)?",
+     "a": "La grandezza della testa",
+     "w": [
+      "La lunghezza del braccio",
+      "La larghezza del dorso",
+      "La lunghezza del piede"
+     ],
+     "ref": "Una singola unità antropometrica rappresenta convenzionalmente la grandezza della testa."
+    },
+    {
+     "p": "Come si ricava il valore della UA?",
+     "a": "Dividendo l'altezza totale per otto",
+     "w": [
+      "Moltiplicando l'altezza per otto",
+      "Dividendo la semicirconferenza torace per due",
+      "Aggiungendo 3 cm alla taglia"
+     ],
+     "ref": "Si divide l'altezza totale per otto: 168 cm : 8 = 21 cm."
+    },
+    {
+     "p": "Come si rileva la lunghezza della manica?",
+     "a": "Sul braccio piegato ad angolo retto, dalla scapola al polso passando per il gomito",
+     "w": [
+      "Sul braccio teso lungo il fianco",
+      "Con il metro rigido fissato alla parete",
+      "Con il soggetto seduto e le braccia incrociate"
+     ],
+     "ref": "Fa eccezione la lunghezza della manica, che va rilevata sul braccio piegato ad angolo retto."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Taglie, conformazioni e vestibilità",
+   "items": [
+    {
+     "p": "A quali soggetti si rivolge il sistema scalare?",
+     "a": "A soggetti proporzionati, in cui taglia e statura crescono insieme",
+     "w": [
+      "Solo a soggetti di statura molto alta",
+      "Solo ai bambini",
+      "A soggetti con taglie superiori alla 46"
+     ],
+     "ref": "I sistemi scalari si concentrano su soggetti proporzionati."
+    },
+    {
+     "p": "Quanti casi diversi per ogni taglia si ottengono nel sistema conformato?",
+     "a": "Venti",
+     "w": [
+      "Quattro",
+      "Cinque",
+      "Nove"
+     ],
+     "ref": "Incrociando cinque categorie di altezza e quattro di conformazione si ottengono 20 casi diversi per ogni taglia."
+    },
+    {
+     "p": "Nel sistema calibrato, quale gruppo va dalla taglia 46 alla 54 con drop -2?",
+     "a": "Signora matura",
+     "w": [
+      "Ragazzina",
+      "Donna",
+      "Regolare"
+     ],
+     "ref": "Gruppo signora matura, dalla taglia 46 alla 54 con un drop -2."
+    },
+    {
+     "p": "Con +1 v.v. (grado di vestibilità), quanto vale l'unità di misura dividendo per venti?",
+     "a": "0,05 cm",
+     "w": [
+      "0,5 cm",
+      "0,25 cm",
+      "1 cm"
+     ],
+     "ref": "Con +1 v.v. l'unità di misura risulta pari a 0,05 cm."
+    },
+    {
+     "p": "Quale linea è scelta dal maggior numero di persone nello studio Size Italy?",
+     "a": "Semilenta",
+     "w": [
+      "Molto aderente",
+      "Aderente",
+      "Lenta"
+     ],
+     "ref": "Linea semilenta, scelta dal 47,9% degli uomini e dal 42,1% delle donne."
+    }
+   ]
+  }
+ }
+}

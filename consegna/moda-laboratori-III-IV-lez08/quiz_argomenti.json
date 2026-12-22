@@ -1,0 +1,222 @@
+{
+ "Q1": {
+  "title": "Quiz 1 · Antropometria e rilevamento misure",
+  "items": [
+   {
+    "p": "Che cos'è l'antropometria?",
+    "a": "La disciplina che studia e misura il corpo umano",
+    "w": [
+     "Una tecnica di cucitura dei capi",
+     "Un sistema per misurare i tessuti",
+     "Un tipo di manica"
+    ],
+    "ref": "L'antropometria è la disciplina dedicata allo studio e alla misurazione del corpo umano."
+   },
+   {
+    "p": "In quante parti uguali si divide l'altezza della figura umana secondo i principi classici?",
+    "a": "Otto",
+    "w": [
+     "Quattro",
+     "Dieci",
+     "Sedici"
+    ],
+    "ref": "La figura umana può essere ripartita in 8 parti uguali nel senso dell'altezza."
+   },
+   {
+    "p": "Che cosa rappresenta convenzionalmente una unità antropometrica (UA)?",
+    "a": "La grandezza della testa",
+    "w": [
+     "La lunghezza del braccio",
+     "La larghezza del dorso",
+     "La lunghezza del piede"
+    ],
+    "ref": "Una singola unità antropometrica rappresenta convenzionalmente la grandezza della testa."
+   },
+   {
+    "p": "Come si ricava il valore della UA?",
+    "a": "Dividendo l'altezza totale per otto",
+    "w": [
+     "Moltiplicando l'altezza per otto",
+     "Dividendo la semicirconferenza torace per due",
+     "Aggiungendo 3 cm alla taglia"
+    ],
+    "ref": "Si divide l'altezza totale per otto: 168 cm : 8 = 21 cm."
+   },
+   {
+    "p": "Come si rileva la lunghezza della manica?",
+    "a": "Sul braccio piegato ad angolo retto, dalla scapola al polso passando per il gomito",
+    "w": [
+     "Sul braccio teso lungo il fianco",
+     "Con il metro rigido fissato alla parete",
+     "Con il soggetto seduto e le braccia incrociate"
+    ],
+    "ref": "Fa eccezione la lunghezza della manica, che va rilevata sul braccio piegato ad angolo retto."
+   }
+  ]
+ },
+ "Q2": {
+  "title": "Quiz 2 · Taglie, conformazioni e vestibilità",
+  "items": [
+   {
+    "p": "A quali soggetti si rivolge il sistema scalare?",
+    "a": "A soggetti proporzionati, in cui taglia e statura crescono insieme",
+    "w": [
+     "Solo a soggetti di statura molto alta",
+     "Solo ai bambini",
+     "A soggetti con taglie superiori alla 46"
+    ],
+    "ref": "I sistemi scalari si concentrano su soggetti proporzionati."
+   },
+   {
+    "p": "Quanti casi diversi per ogni taglia si ottengono nel sistema conformato?",
+    "a": "Venti",
+    "w": [
+     "Quattro",
+     "Cinque",
+     "Nove"
+    ],
+    "ref": "Incrociando cinque categorie di altezza e quattro di conformazione si ottengono 20 casi diversi per ogni taglia."
+   },
+   {
+    "p": "Nel sistema calibrato, quale gruppo va dalla taglia 46 alla 54 con drop -2?",
+    "a": "Signora matura",
+    "w": [
+     "Ragazzina",
+     "Donna",
+     "Regolare"
+    ],
+    "ref": "Gruppo signora matura, dalla taglia 46 alla 54 con un drop -2."
+   },
+   {
+    "p": "Con +1 v.v. (grado di vestibilità), quanto vale l'unità di misura dividendo per venti?",
+    "a": "0,05 cm",
+    "w": [
+     "0,5 cm",
+     "0,25 cm",
+     "1 cm"
+    ],
+    "ref": "Con +1 v.v. l'unità di misura risulta pari a 0,05 cm."
+   },
+   {
+    "p": "Quale linea è scelta dal maggior numero di persone nello studio Size Italy?",
+    "a": "Semilenta",
+    "w": [
+     "Molto aderente",
+     "Aderente",
+     "Lenta"
+    ],
+    "ref": "Linea semilenta, scelta dal 47,9% degli uomini e dal 42,1% delle donne."
+   }
+  ]
+ },
+ "Q3": {
+  "title": "Quiz 3 · Elementi strutturali del capo",
+  "items": [
+   {
+    "p": "Per quali capi sono tipiche le maniche a due pezzi?",
+    "a": "Giacche e cappotti",
+    "w": [
+     "Camicie",
+     "T-shirt",
+     "Capi senza maniche"
+    ],
+    "ref": "Le maniche a due pezzi caratterizzano capi pesanti come giacche e cappotti."
+   },
+   {
+    "p": "Che cos'è il paramano?",
+    "a": "Un polsino doppio privo di allacciature, abbastanza largo da far passare la mano",
+    "w": [
+     "Un polsino con i gemelli",
+     "Un polsino di maglia",
+     "Un bottone elegante"
+    ],
+    "ref": "Paramano: un tipo di polsino doppio privo di allacciature."
+   },
+   {
+    "p": "Quale colletto da camiceria ha punte diagonali più aperte verso l'esterno?",
+    "a": "Colletto francese",
+    "w": [
+     "Colletto italiano",
+     "Colletto inglese (Button Down)",
+     "Colletto alla coreana"
+    ],
+    "ref": "Colletto francese, caratterizzato da punte diagonali più aperte verso l'esterno."
+   },
+   {
+    "p": "Da che cosa è composta la coulisse?",
+    "a": "Da un tubolare e da un cordoncino (o nastro) che scorre al suo interno",
+    "w": [
+     "Da un bottone e un'asola",
+     "Da una cerniera e un cursore",
+     "Da una fettuccia a strappo e un anello"
+    ],
+    "ref": "La coulisse è composta da un tubolare e da un cordoncino che scorre al suo interno."
+   },
+   {
+    "p": "Nelle allacciature da donna, quale parte sormonta l'altra?",
+    "a": "La destra sormonta la sinistra",
+    "w": [
+     "La sinistra sormonta la destra",
+     "Le parti restano sempre solo accostate",
+     "Dipende solo dal numero di bottoni"
+    ],
+    "ref": "Allacciature da donna: la parte destra sormonta la sinistra."
+   }
+  ]
+ },
+ "Q4": {
+  "title": "Quiz 4 · Fodere, interfodere e fettucce",
+  "items": [
+   {
+    "p": "Quali fibre si preferiscono per le fodere?",
+    "a": "Fibre artificiali vegetali come cupro, acetato e viscosa",
+    "w": [
+     "Lana grezza",
+     "Cotone pesante",
+     "Pelo di cammello"
+    ],
+    "ref": "Si preferiscono fibre artificiali vegetali come cupro, acetato e viscosa."
+   },
+   {
+    "p": "Fino a quale peso una fodera è considerata leggera?",
+    "a": "Fino a 60 g/m²",
+    "w": [
+     "Circa 90 g/m²",
+     "Circa 120 g/m²",
+     "Oltre 200 g/m²"
+    ],
+    "ref": "Fodere leggere (fino a 60 g/m²)."
+   },
+   {
+    "p": "Quanto sono alte, per consuetudine europea, le pezze di fodera?",
+    "a": "140 cm",
+    "w": [
+     "90 cm",
+     "110 cm",
+     "160 cm"
+    ],
+    "ref": "Le pezze di fodera presentano solitamente un'altezza di 140 cm."
+   },
+   {
+    "p": "Quale interfodera è ottenuta da veli di fibre non filate né tessute?",
+    "a": "TNT (tessuto non tessuto)",
+    "w": [
+     "Crine",
+     "Canapina",
+     "Telette"
+    ],
+    "ref": "TNT (Tessuto Non Tessuto): ottenuto da veli di fibre non filate né tessute."
+   },
+   {
+    "p": "A che cosa serve una fettuccia in diritto filo sul giromanica di un capospalla?",
+    "a": "A bloccare le parti in sbieco che tenderebbero a snervarsi",
+    "w": [
+     "A decorare il capo",
+     "A chiudere il capo",
+     "A far scorrere un cordoncino"
+    ],
+    "ref": "Una fettuccia in diritto filo sul giromanica blocca le parti in sbieco."
+   }
+  ]
+ }
+}
