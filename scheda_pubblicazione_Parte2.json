@@ -1,0 +1,74 @@
+{
+ "materia": "Laboratori tecnologici ed esercitazioni",
+ "titolo": "Tagli e piazzamento · Parte 2",
+ "durata_s": 1700.93,
+ "argomenti": [
+  {
+   "n": 4,
+   "titolo": "Le tipologie e le tecniche di piazzamento",
+   "inizio_s": 126.8,
+   "quiz_s": 1491.1
+  }
+ ],
+ "quiz": {
+  "Q4": {
+   "title": "Quiz 4 · Le tipologie e le tecniche di piazzamento",
+   "items": [
+    {
+     "p": "Che cosa prevede la disposizione combaciata, o baciata?",
+     "a": "Due sagome uguali e speculari, per vestire il lato sinistro e il lato destro.",
+     "w": [
+      "Due sagome uguali che vestono solo la parte sinistra.",
+      "Sagome tutte inclinate di 45 gradi.",
+      "Una sola sagoma per tutto il capo."
+     ],
+     "ref": "La disposizione combaciata o baciata prevede due sagome uguali e speculari per vestire il lato sinistro e il lato destro della persona."
+    },
+    {
+     "p": "Che cosa prevede il piazzamento pluritaglia?",
+     "a": "Il taglio di due o più taglie insieme, riducendo il consumo di tessuto.",
+     "w": [
+      "Il taglio di una sola taglia, con maggior consumo.",
+      "Il taglio di un solo capo per volta.",
+      "Il taglio solo delle taglie estreme."
+     ],
+     "ref": "Il piazzamento pluritaglia prevede il taglio di due o più taglie insieme, permettendo di ridurre sensibilmente il consumo di tessuto."
+    },
+    {
+     "p": "Come si ottiene la lunghezza del materasso?",
+     "a": "Aggiungendo mediamente 3 cm all'inizio e 3 cm alla fine del piazzamento.",
+     "w": [
+      "Sottraendo 3 cm dalla lunghezza netta.",
+      "Aggiungendo 3 cm solo all'inizio.",
+      "Togliendo le cimose dall'altezza totale."
+     ],
+     "ref": "La lunghezza del materasso si ottiene aggiungendo mediamente 3 cm all'inizio e 3 cm alla fine del piazzamento, per un incremento totale di 6 cm."
+    },
+    {
+     "p": "Che cosa caratterizza il procedimento a matrice?",
+     "a": "Le sagome su carta numerata e la fotocopia del piazzamento.",
+     "w": [
+      "I contorni tracciati con gessi sul primo strato di tessuto.",
+      "Il posizionamento automatico fatto dal software.",
+      "L'uso della penna ottica."
+     ],
+     "ref": "Il procedimento a matrice prevede la disposizione delle sagome su carta numerata e la successiva fotocopia del piazzamento ottenuto."
+    },
+    {
+     "p": "Nel report, che cosa indica Eff. (%)?",
+     "a": "La percentuale di efficienza raggiunta.",
+     "w": [
+      "L'altezza utile del tessuto.",
+      "La lunghezza totale del piazzamento.",
+      "Il numero di sagome del capo."
+     ],
+     "ref": "Eff. (%) rappresenta la percentuale di efficienza raggiunta."
+    }
+   ]
+  }
+ },
+ "t_verifica": 1632.9,
+ "t_sigla_finale": 1643.1,
+ "t_compiti_intro": 1649.0,
+ "t_compiti": 1653.5
+}
