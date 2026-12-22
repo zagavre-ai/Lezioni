@@ -1,0 +1,62 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#tt{position:absolute;left:60px;top:104px;width:1380px;font:400 58px/1.1 Bri;color:#0B1530;white-space:nowrap}
+.sl{position:absolute;left:0;top:0;width:1920px;height:1080px;opacity:0}
+.fig{position:absolute;opacity:1}
+#ring{position:absolute;left:1495px;top:145px;width:310px;height:310px;border-radius:50%;background:#fff;box-shadow:0 10px 30px rgba(60,72,100,.28)}
+#band{position:absolute;left:1485px;top:480px;width:330px;padding:12px 0;text-align:center;background:#FFE600;color:#0B1530;font:700 30px FigB;transform:rotate(-2deg);border-radius:4px;box-shadow:0 6px 14px rgba(60,72,100,.22)}
+#mat{position:absolute;left:1480px;top:560px;width:340px;text-align:center;font:600 22px/1.25 FigS;color:#2060AF}
+.kwt{position:absolute;left:1500px;top:660px;font:700 20px FigB;letter-spacing:.14em;color:#2060AF}
+.kw{position:absolute;left:1500px;width:380px;font:600 30px/1.15 FigS;color:#0B1530;padding-left:22px}
+.kw:before{content:'';position:absolute;left:0;top:11px;width:12px;height:12px;border-radius:50%;background:#FFE600;border:2px solid #2060AF}
+</style></head><body>
+<div class="k" id="lab"></div><div class="rule"></div><div id="tt"></div>
+<div id="ring"></div><div id="band">Prof.ssa Piera Caputi</div><div id="mat">Laboratori tecnologici ed esercitazioni</div>
+<div id="root"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+let SL=[];
+function init(){
+ document.getElementById('lab').textContent=P.label;document.getElementById('tt').textContent=P.title;
+ if(P.sezioni&&P.sezioni.length>0)document.getElementById('tt').style.fontSize='58px';
+ const root=document.getElementById('root');
+ P.slides.forEach((s,si)=>{
+  const d=document.createElement('div');d.className='sl';d.id='s'+si;
+  const W=s.fig?860:1320; let y=250;
+  const cs=[];
+  s.cards.forEach((c,ci)=>{
+   const e=document.createElement('div');e.className='card';e.style.width=W+'px';e.style.left='60px';e.style.top=y+'px';
+   e.innerHTML=c.html+'<div class="dot"></div>';d.appendChild(e);
+   cs.push({e,t0:c.t0,h:0});
+  });
+  // misura altezze
+  d.style.opacity=0;root.appendChild(d);
+  cs.forEach(c=>{c.h=c.e.offsetHeight});
+  cs.forEach((c,i)=>{c.e.style.top=y+'px';y+=c.h+26});
+  if(s.fig){const f=document.createElement('div');f.className='fig';f.style.left='960px';f.style.top='250px';f.style.width='470px';f.innerHTML=s.fig;d.appendChild(f)}
+  const ft=document.createElement('div');ft.className='foot';ft.textContent='LABORATORI TECNOLOGICI ED ESERCITAZIONI · Pagina '+s.pagina;d.appendChild(ft);
+  if(s.kw&&s.kw.length){
+   const kt=document.createElement('div');kt.className='kwt';kt.textContent='PAROLE CHIAVE';d.appendChild(kt);
+   let ky=706;s.kw.slice(0,5).forEach(k=>{const e=document.createElement('div');e.className='kw';e.style.top=ky+'px';e.textContent=k;d.appendChild(e);ky+=Math.ceil(e.offsetHeight||40)+14});
+  }
+  SL.push({d,cs,t0:s.t0,t1:s.t1});
+ });
+}
+function render(t){
+ SL.forEach((s,i)=>{
+  const a=ease((t-s.t0+0.25)/0.3), b=1-ease((t-s.t1+0.15)/0.25);
+  const o=Math.min(a,b);
+  s.d.style.opacity=o; s.d.style.visibility=o<=0.001?'hidden':'visible';
+  s.cs.forEach((c,ci)=>{
+   const nx=ci+1<s.cs.length?s.cs[ci+1].t0:s.t1;
+   const p=ease((t-c.t0+0.1)/0.45);
+   const act=t>=c.t0-0.05&&t<nx-0.05;
+   c.e.style.opacity=(p*(act?1:0.72)).toFixed(3);
+   c.e.style.transform='translateY('+(18*(1-p)).toFixed(2)+'px)';
+   c.e.style.borderColor=act?'#2060AF':'#CBD5E1';
+   c.e.style.boxShadow=act?'0 0 0 7px #FFE600':'0 0 0 0 rgba(255,230,0,0)';
+   c.e.style.background=act?'#FFFFFF':'#F4F6FA';
+   const dt=c.e.firstChild&&c.e.querySelector('.dot');if(dt)dt.style.opacity=act?1:0;
+  });
+ });
+}
+</script></body></html>

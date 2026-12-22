@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#tag{position:absolute;left:100px;top:120px;font:700 28px FigB;letter-spacing:.16em;color:#FFE600}
+#cnt{position:absolute;right:100px;top:120px;font:700 28px FigB;letter-spacing:.1em;color:#8FB6F0}
+#q{position:absolute;left:100px;top:190px;width:1720px;font:400 58px/1.18 Bri;color:#fff}
+.o{position:absolute;left:100px;width:1720px;padding:20px 30px 20px 100px;border-radius:20px;border:4px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);font:400 40px/1.28 Fig;color:#fff;opacity:0}
+.o .L{position:absolute;left:28px;top:14px;width:52px;height:52px;border-radius:50%;border:3px solid #fff;font:700 32px/46px FigB;text-align:center}
+#sp{position:absolute;left:100px;top:880px;width:1720px;font:600 36px/1.3 FigS;color:#9BE8B0;opacity:0}
+.bar{position:absolute;left:100px;bottom:110px;height:8px;border-radius:4px;background:#FFE600}
+#intro{position:absolute;left:0;top:0;width:1920px;height:1080px}
+#ia{position:absolute;left:140px;top:330px;font:700 32px FigB;letter-spacing:.2em;color:#FFE600;opacity:0}
+#ib{position:absolute;left:136px;top:390px;width:1600px;font:400 110px/1.05 Bri;color:#fff;opacity:0}
+#ic{position:absolute;left:140px;top:700px;width:1500px;font:600 38px/1.3 FigS;color:#C7D6F2;opacity:0}
+</style></head><body><div class="dk" id="dk"></div>
+<div class="k2" style="position:absolute;left:60px;top:36px;font:700 22px FigB;letter-spacing:.14em;color:#8FB6F0">LABORATORI TECNOLOGICI ED ESERCITAZIONI</div><div style="position:absolute;left:60px;right:60px;top:78px;height:2px;background:rgba(255,255,255,.22)"></div>
+<div id="intro"><div id="ia">QUIZ</div><div id="ib"></div><div id="ic"></div></div>
+<div id="qs"></div>
+<div class="foot2" style="position:absolute;left:60px;bottom:24px;font:700 20px FigB;color:#8FB6F0;letter-spacing:.05em;white-space:nowrap" id="ft"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+let BL=[],QS=[],FT=[];
+function init(){
+ document.getElementById('ib').textContent=P.titolo;document.getElementById('ia').textContent=P.tag;document.getElementById('ic').textContent=P.sotto||'';
+ const dk=document.getElementById('dk');for(let i=0;i<6;i++){const b=document.createElement('div');b.className='bl';const s=320+i*80;b.style.width=s+'px';b.style.height=s+'px';dk.appendChild(b);BL.push({b,x:(i*370)%1800,y:(i*190)%850,p:i})}
+ const root=document.getElementById('qs');
+ P.domande.forEach((q,qi)=>{
+  const d=document.createElement('div');d.style.cssText='position:absolute;left:0;top:0;width:1920px;height:1080px;opacity:0';
+  d.innerHTML='<div id="tag" style="position:absolute;left:100px;top:120px;font:700 28px FigB;letter-spacing:.16em;color:#FFE600">'+P.tag+'</div><div style="position:absolute;right:100px;top:120px;font:700 28px FigB;letter-spacing:.1em;color:#8FB6F0">DOMANDA '+(qi+1)+' DI '+P.domande.length+'</div><div style="position:absolute;left:100px;top:190px;width:1720px;font:400 56px/1.18 Bri;color:#fff">'+q.testo+'</div>';
+  const qh=d.children[2];root.appendChild(d);
+  let y=190+qh.offsetHeight+40;const os=[];
+  const sm=q.opz.length>3;q.opz.forEach((o,oi)=>{const e=document.createElement('div');e.className='o';if(sm){e.style.font='400 34px/1.2 Fig';e.style.padding='12px 30px 12px 90px'}e.style.top=y+'px';e.innerHTML='<div class="L">'+'ABCDEF'[oi]+'</div>'+o;d.appendChild(e);if(sm){e.firstChild.style.top='6px'};y+=e.offsetHeight+(sm?14:22);os.push(e)});
+  const ft=document.createElement('div');ft.className='foot2';ft.style.cssText='position:absolute;left:60px;bottom:24px;font:700 20px FigB;color:#8FB6F0;letter-spacing:.05em;white-space:nowrap';ft.textContent='LABORATORI TECNOLOGICI ED ESERCITAZIONI · Pagina '+q.pagina;d.appendChild(ft);
+  const bar=document.createElement('div');bar.className='bar';d.appendChild(bar);
+  QS.push({d,os,q,bar,ok:q.ok});
+ });
+}
+function render(t){
+ BL.forEach(o=>{o.b.style.left=(o.x+Math.sin(t*0.45+o.p)*80)+'px';o.b.style.top=(o.y+Math.cos(t*0.35+o.p)*60)+'px'});
+ const I=document.getElementById('intro');const io=Math.min(1,ease((t-0.1)/0.4))*(1-ease((t-P.t_intro+0.3)/0.3));I.style.opacity=io;
+ document.getElementById('ia').style.opacity=ease((t-0.5)/0.5);document.getElementById('ib').style.opacity=ease((t-0.8)/0.6);document.getElementById('ic').style.opacity=ease((t-1.3)/0.6);
+ QS.forEach(s=>{const q=s.q;const o=Math.min(ease((t-q.t0)/0.35),1-ease((t-q.t2+0.3)/0.3));s.d.style.opacity=o;s.d.style.visibility=o<=0.001?'hidden':'visible';
+  s.os.forEach((e,i)=>{const p=ease((t-q.t0-0.6-i*0.45)/0.4);e.style.opacity=p;e.style.transform='translateY('+(14*(1-p))+'px)';
+   const rev=t>=q.t1;const corr=(i==q.ok);
+   if(rev){e.style.background=corr?'rgba(76,200,120,.30)':'rgba(255,255,255,.04)';e.style.borderColor=corr?'#7BE0A0':'rgba(255,255,255,.12)';e.style.opacity=(p*(corr?1:0.35)).toFixed(3);e.style.boxShadow=corr?'0 0 0 6px #FFE600':'0 0 0 0 rgba(0,0,0,0)'}
+   else{e.style.background='rgba(255,255,255,.08)';e.style.borderColor='rgba(255,255,255,.28)';e.style.boxShadow='0 0 0 0 rgba(0,0,0,0)'}});
+  const f=(t-q.t0-0.6)/(q.t1-q.t0-0.6);s.bar.style.width=(1720*Math.max(0,Math.min(1,f)))+'px';s.bar.style.opacity=(t<q.t1&&t>q.t0+0.6)?1:0;
+ });
+}
+</script></body></html>

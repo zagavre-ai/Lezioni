@@ -1,0 +1,23 @@
+@font-face{font-family:Fig;src:url(file:///root/.fonts/Figtree-Regular.ttf)}
+@font-face{font-family:FigM;src:url(file:///root/.fonts/Figtree-Medium.ttf)}
+@font-face{font-family:FigS;src:url(file:///root/.fonts/Figtree-SemiBold.ttf)}
+@font-face{font-family:FigB;src:url(file:///root/.fonts/Figtree-Bold.ttf)}
+@font-face{font-family:Bri;src:url(file:///root/.fonts/BricolageGrotesque-ExtraBold.ttf)}
+*{box-sizing:border-box}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#fff;color:#0B1530;font-family:Fig}
+.k{position:absolute;left:60px;top:36px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF;white-space:nowrap}
+.rule{position:absolute;left:60px;right:60px;top:78px;height:2px;background:#CBD5E1}
+.foot{position:absolute;left:60px;bottom:24px;font:700 20px FigB;color:#2060AF;letter-spacing:.05em;white-space:nowrap}
+.t{font-family:Bri;color:#0B1530}
+.card{position:absolute;padding:22px 30px;border-radius:16px;background:#F4F6FA;border:3px solid #CBD5E1;font:400 40px/1.42 Fig;color:#0B1530;opacity:0}
+.card b{font-family:FigB;font-weight:700}
+.dot{position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:#FFE600;border:3px solid #2060AF;opacity:0}
+.leg{position:absolute;right:60px;top:26px;display:flex;gap:18px;font:600 20px FigS;white-space:nowrap}
+.leg span{display:flex;align-items:center;gap:7px}
+.leg i{display:inline-block;width:26px;height:18px;border-radius:4px;border:3px solid}
+.dark{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(135deg,#0B1530 0%,#14275A 100%);color:#fff;overflow:hidden}
+.dk{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(135deg,#0B1530 0%,#132a5e 100%);overflow:hidden}
+.dk .bl{position:absolute;border-radius:50%;opacity:.16;background:radial-gradient(circle,#4C8DE0 0%,rgba(76,141,224,0) 70%)}
+.dk .k2{position:absolute;left:60px;top:36px;font:700 22px FigB;letter-spacing:.14em;color:#8FB6F0;white-space:nowrap}
+.dk .rule2{position:absolute;left:60px;right:60px;top:78px;height:2px;background:rgba(255,255,255,.22)}
+.dk .foot2{position:absolute;left:60px;bottom:24px;font:700 20px FigB;color:#8FB6F0;letter-spacing:.05em;white-space:nowrap}

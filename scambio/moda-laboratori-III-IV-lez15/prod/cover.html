@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#k1{position:absolute;left:100px;top:170px;font:700 26px FigB;letter-spacing:.14em;color:#2060AF;opacity:0}
+#t1{position:absolute;left:96px;top:215px;font:400 118px/1 Bri;opacity:0}
+#s1{position:absolute;left:100px;top:400px;font:600 34px/1.55 FigS;color:#2060AF;opacity:0;white-space:pre-line}
+#img{position:absolute;left:1010px;top:150px;width:440px;height:800px;object-fit:contain;opacity:0}
+#ph{position:absolute;left:1010px;top:190px;width:440px;height:700px;border-radius:24px;background:linear-gradient(160deg,#EEF3FB,#FFF3E6);border:3px dashed #CBD5E1;opacity:0;font:600 26px FigS;color:#8A9BB5;display:none;align-items:center;justify-content:center;text-align:center}
+#ring{position:absolute;left:1495px;top:145px;width:310px;height:310px;border-radius:50%;background:#fff;box-shadow:0 10px 30px rgba(60,72,100,.28);opacity:0}
+#band{position:absolute;left:1485px;top:480px;width:330px;padding:12px 0;text-align:center;background:#FFE600;color:#0B1530;font:700 30px FigB;transform:rotate(-2deg);border-radius:4px;box-shadow:0 6px 14px rgba(60,72,100,.22);opacity:0}
+#mat{position:absolute;left:1480px;top:560px;width:340px;text-align:center;font:600 22px/1.25 FigS;color:#2060AF;opacity:0}
+.foot{opacity:1}
+</style></head><body>
+<div id="k1">LABORATORI TECNOLOGICI ED ESERCITAZIONI</div><div id="t1"></div><div id="s1"></div>
+<img id="img"><div id="ph">illustrazione ad acquerello<br>(segnaposto)</div>
+<div id="ring"></div><div id="band">Prof.ssa Piera Caputi</div><div id="mat">Laboratori tecnologici ed esercitazioni</div>
+<div class="foot"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+function init(){if(P.kicker)document.getElementById('k1').textContent=P.kicker;document.querySelector('.foot').textContent='LABORATORI TECNOLOGICI ED ESERCITAZIONI · Pagina '+(P.pagina||1);document.getElementById('t1').textContent=P.titolo;document.getElementById('s1').textContent=P.sotto;
+ if(P.img){document.getElementById('img').src=P.img}else{document.getElementById('ph').style.display='flex'}}
+function show(id,t0,t,d){const e=document.getElementById(id);const p=ease((t-t0)/(d||0.6));e.style.opacity=p;e.style.transform='translateY('+(16*(1-p))+'px)'}
+function render(t){show('k1',0.1,t);show('t1',0.3,t,0.9);show('s1',0.9,t);
+ const p=ease((t-0.6)/1.2);document.getElementById('img').style.opacity=p;document.getElementById('ph').style.opacity=p;
+ document.getElementById('img').style.transform='scale('+(1+0.02*t/10)+')';
+ if(P.tondo){const q=ease((t-0.0)/0.01);['ring','band','mat'].forEach(i=>{document.getElementById(i).style.opacity=1})}
+}
+</script></body></html>
