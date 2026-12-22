@@ -77,8 +77,12 @@ def quiz(pid,k,n,q,opts,right,tagname='QUIZ',dur=9.0,long=False):
     T={'q':0.6,'o':[1.2,1.7,2.2],'rev':dur-3.0}
     longq=len(q)>110; fs=46 if longq else 56
     ofs=34 if max(len(o) for o in opts)>140 else 40
-    D={'kind':'quiz','tag':'METTITI ALLA PROVA','tag2':tag,'q':q,'qfs':fs,'opts':opts,'ofs':ofs,'right':right,'T':T,'otop':380 if longq else 430,'oh':200 if not long else 220}
-    au=[(J('quiz'),0.5,-4),(J('repaso'),dur-5.2,-8),(J('trans'),dur-3.0,-8)]
+    D={'kind':'quiz','tag':'METTITI ALLA PROVA','tag2':tag,'q':q,'qfs':fs,'opts':opts,'ofs':ofs,'right':right,'T':T,'otop':380 if longq else 430,'oh':200}
+    if dur<=9.5: au=[(J('quiz'),0.5,-4),(J('repaso'),dur-5.2,-8),(J('trans'),dur-3.0,-8)]
+    else:
+        au=[(J('quiz'),0.5,-4)]; t=3.5; k=0
+        while t<dur-3.0-0.5: au.append((J('repaso' if k%2==0 else 'titolo'),t,-10)); t+=3.0; k+=1
+        au.append((J('trans'),dur-3.0,-8))
     return scene(pid,D,dur,au,au,[0,T['q'],*T['o'],T['rev']])
 if __name__=='__main__':
     pass

@@ -14,14 +14,18 @@ def assemble(nome,items,titoli,out_dir,trans_gain=-11):
     import gaps
     t=0;tl=[];starts=[];KEEP={}
     for pid in items:
-        d=min(dur(OUT+pid+'.mp4'),dur(OUT+pid+'.wav')); cuts=gaps.tagli(pid) if pid in gaps.IDX else []
+        d=min(dur(OUT+pid+'.mp4'),dur(OUT+pid+'.wav')); d=int(d*30+1e-6)/30; cuts=[(round(a*30)/30,round(b*30)/30) for a,b in gaps.tagli(pid)] if pid in gaps.IDX else []
         kept=[];cur=0.0
         for a,b in cuts: kept.append((cur,a)); cur=b
         kept.append((cur,d)); KEEP[pid]=kept
         dk=sum(b-a for a,b in kept); starts.append(t); tl.append({'id':pid,'inizio':round(t,3),'durata':round(dk,3),'titolo':titoli.get(pid,pid),'pause_accorciate':[(round(a,2),round(b,2)) for a,b in cuts]}); t+=dk
     # audio: concat wav + trans a ogni giunzione (entra 1.1 s prima del cambio)
-    lst=out_dir+'/a.txt'; open(lst,'w').write(''.join(f"file '{OUT+p}.wav'\ninpoint {a:.4f}\noutpoint {b:.4f}\n" for p in items for a,b in KEEP[p]))
-    base=out_dir+'/base.wav'; sh(f"ffmpeg -v error -y -f concat -safe 0 -i {lst} -ar 48000 -ac 1 {base}")
+    segs=[(p,a,b) for p in items for a,b in KEEP[p]]
+    ins=''.join(f"-i {OUT+p}.wav " for p,_,_ in segs)
+    fs=''.join(f"[{i}:a]atrim=start={a:.5f}:end={b:.5f},asetpts=PTS-STARTPTS,aresample=48000[s{i}];" for i,(p,a,b) in enumerate(segs))
+    fs+=''.join(f"[s{i}]" for i in range(len(segs)))+f"concat=n={len(segs)}:v=0:a=1[o]"
+    open(out_dir+'/fa.txt','w').write(fs)
+    base=out_dir+'/base.wav'; sh(f"ffmpeg -v error -y {ins} -filter_complex_script {out_dir}/fa.txt -map '[o]' -ar 48000 -ac 1 {base}")
     ev=[(K+'suoni/trans.wav',max(0,s-1.1),trans_gain) for s in starts[1:]]
     ins=f"-i {base} "+''.join(f"-i {f} " for f,_,_ in ev)
     fl=''.join(f"[{i+1}:a]aresample=48000,aformat=channel_layouts=mono,volume={g}dB,adelay={int(s*1000)}|{int(s*1000)}[t{i}];" for i,(f,s,g) in enumerate(ev))

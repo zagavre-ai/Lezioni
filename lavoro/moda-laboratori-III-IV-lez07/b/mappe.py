@@ -78,7 +78,7 @@ def mappa(pid,key,jingle=None):
     dur=math.ceil(dur*30)/30
     ev=[0]+[v[0] for v in T.values()]+[g for gl in G.values() for g in gl]
     render_track(html,ev,dur,OUT+pid+'_t.mp4',W+'tmp_'+pid)
-    au=vox_ev(m['voce'],0.9)
+    au=vox_ev(m['voce'],0.9)+[(J('repaso'),end+0.2,-10)]
     mix(au,dur,OUT+pid+'.wav')
     track=OUT+pid+'_t.mp4';vid=OUT+pid+'.mp4'
     sh(f"ffmpeg -v error -y -i {track} -vf \"fade=t=in:st=0:d=0.4:color=white,fade=t=out:st={dur-0.4:.3f}:d=0.4:color=white\" -c:v libx264 -preset veryfast -crf 18 -r 30 -pix_fmt yuv420p {vid}"); os.remove(track)

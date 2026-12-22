@@ -16,7 +16,7 @@ def snap_times(pid):
             t1=S[i+1][0] if i+1<len(S) else d['dur']
             T.append(max(s[0]+0.1,t1-0.2))
         return T
-    if pid.startswith('Q') or pid.startswith('VER_'):
+    if (pid.startswith('Q') or pid.startswith('VER_')) and 'T' in d.get('D',{}):
         D=d['D']; return [D['T']['rev']+0.6]
     if pid.startswith('MAP'): return [d.get('fine_voce',d['dur']-4)+1.5]
     return [d['dur']-0.9]
@@ -38,6 +38,10 @@ def pagine(items,cover_png,materia,titolo,out_pdf,pagine_titolo_skip=('SIGLA','S
                 pg.evaluate(f'render({t})'); pg.wait_for_timeout(30)
                 img=Image.open(io.BytesIO(pg.screenshot(type='png'))).convert('RGB')
                 txt=pg.evaluate("Array.from(document.querySelectorAll('.card,.ln,.n,.q,.opt,.h,#tt,.tg')).filter(e=>parseFloat(getComputedStyle(e).opacity)>0.3||e.id=='tt').map(e=>e.innerText).join('\\n')")
+                try:
+                    dd=json.load(open(OUT+pid+'.json')).get('D',{})
+                    if dd.get('kind')=='titolo': txt=dd['title']
+                except Exception: pass
                 pag(img,txt); n+=1
         br.close()
     c.save(); return n+1
