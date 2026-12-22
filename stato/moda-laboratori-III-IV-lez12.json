@@ -2,7 +2,12 @@
  "tag": "moda-laboratori-III-IV-lez12",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "22/12 09:02",
+   "testo": "voci e immagini da generare: ramo voci-moda-laboratori-III-IV-lez12, scambio/moda-laboratori-III-IV-lez12/testi_voci.json (19 voci, 1339 parole) e immagini.json (9 acquerelli). Pronuncia: montgomery (inglese), redingote, bouclé, revers, carré (francese); 'D T', 'D F', 'U A', 'v v', 'C A D' sono lettere separate. Nota: il PDF scrive v.v. +6\" (virgolette), la prof dice 'gradi' e le sagome '+6°': uso 'gradi'. Materia usata: 'Laboratori tecnologici ed esercitazioni' (il PDF dice 'Laboratori tecnologici - Tecnico Sistema Moda'). Intanto monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 22/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-22 08:51:28"
+ "aggiornato": "2026-12-22 09:02:26"
 }
