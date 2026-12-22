@@ -1,0 +1,551 @@
+{
+ "materia": "Scienze umane",
+ "titolo": "Scienze umane · Le grandi religioni del mondo · Parte 1",
+ "durata_s": 3098.27,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "L'esperienza religiosa",
+   "inizio_s": 90.233,
+   "quiz_s": 534.1
+  },
+  {
+   "n": 2,
+   "titolo": "L'ebraismo",
+   "inizio_s": 537.9,
+   "quiz_s": 882.367
+  },
+  {
+   "n": 3,
+   "titolo": "Il cristianesimo",
+   "inizio_s": 886.167,
+   "quiz_s": 1329.633
+  },
+  {
+   "n": 4,
+   "titolo": "L'islam",
+   "inizio_s": 1333.433,
+   "quiz_s": 1681.033
+  },
+  {
+   "n": 5,
+   "titolo": "Induismo e buddismo",
+   "inizio_s": 1684.833,
+   "quiz_s": 2113.633
+  },
+  {
+   "n": 6,
+   "titolo": "Taoismo, confucianesimo e shintoismo",
+   "inizio_s": 2117.433,
+   "quiz_s": 2481.633
+  },
+  {
+   "n": 7,
+   "titolo": "Religioni tradizionali e culti del cargo",
+   "inizio_s": 2485.433,
+   "quiz_s": 2898.667
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · L'esperienza religiosa",
+   "items": [
+    {
+     "p": "Secondo il criterio di studio adottato, come si classificano le grandi religioni mondiali?",
+     "a": "In base all'origine geografica",
+     "w": [
+      "In base al numero dei fedeli",
+      "In base all'anno di fondazione",
+      "In base ai testi sacri"
+     ],
+     "ref": "Criterio di studio: classificazione in base all'origine geografica delle grandi religioni mondiali."
+    },
+    {
+     "p": "Che cosa fa la tradizione, secondo la lezione?",
+     "a": "Conserva la parola sacra come garanzia di verità",
+     "w": [
+      "Elimina ogni rapporto con la dimensione secolare",
+      "Sostituisce i testi sacri con nuove interpretazioni",
+      "Impedisce qualsiasi mutamento storico"
+     ],
+     "ref": "Il ruolo della tradizione: conserva la parola sacra come garanzia di verità."
+    },
+    {
+     "p": "Che cosa indica il termine «miscredente»?",
+     "a": "Chi è privo di fede e mostra atteggiamenti irrispettosi o critici",
+     "w": [
+      "Chi professa una fede",
+      "Chi si astiene dal prendere posizione su Dio",
+      "Chi partecipa ai riti ma senza convinzione"
+     ],
+     "ref": "Miscredente: termine rafforzativo per descrivere chi è privo di fede e mostra atteggiamenti irrispettosi o critici."
+    },
+    {
+     "p": "Qual è la differenza tra ateo e agnostico?",
+     "a": "L'ateo nega l'esistenza di Dio, l'agnostico si astiene dal prendere posizione",
+     "w": [
+      "L'ateo si astiene dal prendere posizione, l'agnostico nega Dio",
+      "Sono due parole per la stessa posizione",
+      "L'ateo professa una fede, l'agnostico no"
+     ],
+     "ref": "Ateo e agnostico: il primo nega l'esistenza di Dio, il secondo si astiene dal prendere posizione sul tema."
+    },
+    {
+     "p": "Che cosa significa «credente non praticante»?",
+     "a": "Aderisce formalmente alla fede ma non partecipa alla vita comunitaria",
+     "w": [
+      "Partecipa attivamente ai riti e ai precetti",
+      "Nega l'esistenza di Dio",
+      "Non aderisce ad alcuna religione"
+     ],
+     "ref": "I credenti non praticanti mantengono l'adesione formale ma non partecipano alla vita comunitaria."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · L'ebraismo",
+   "items": [
+    {
+     "p": "Quale figura è alla radice storica dell'ebraismo?",
+     "a": "Il patriarca Abramo",
+     "w": [
+      "Maometto",
+      "Lutero",
+      "Confucio"
+     ],
+     "ref": "Le sue radici storiche affondano nella figura del patriarca Abramo."
+    },
+    {
+     "p": "Che cosa contiene la Torah, o Pentateuco?",
+     "a": "I primi cinque libri attribuiti a Mosè",
+     "w": [
+      "Le raccolte dei Profeti",
+      "Le norme giuridiche del Talmud",
+      "I quattro Vangeli"
+     ],
+     "ref": "La Torah (o Pentateuco) contiene i primi cinque libri attribuiti a Mosè."
+    },
+    {
+     "p": "Che cosa sono il Talmud e la Mishnah?",
+     "a": "Raccolte di interpretazioni, discussioni e norme giuridiche",
+     "w": [
+      "Raccolte dei Profeti e degli Scritti",
+      "I primi cinque libri della Bibbia",
+      "Due feste ebraiche"
+     ],
+     "ref": "Il Talmud e la Mishnah: raccolte di interpretazioni, discussioni e norme giuridiche."
+    },
+    {
+     "p": "Che cosa celebra la Pasqua ebraica (Pesach)?",
+     "a": "La liberazione dalla schiavitù in Egitto",
+     "w": [
+      "Il capodanno",
+      "Il giorno dell'espiazione",
+      "L'ingresso dei giovani nella comunità"
+     ],
+     "ref": "La Pasqua (Pesach): celebra la liberazione dalla schiavitù in Egitto."
+    },
+    {
+     "p": "Che cos'è lo Shabbat?",
+     "a": "Il sabato, giorno dedicato al riposo, alla famiglia e alla preghiera",
+     "w": [
+      "Il giorno del digiuno e dell'espiazione",
+      "Il rito di passaggio dei neonati maschi",
+      "Il capodanno ebraico"
+     ],
+     "ref": "Il sabato (Shabbat): giorno dedicato al riposo, alla famiglia e alla preghiera."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Il cristianesimo",
+   "items": [
+    {
+     "p": "Dove nasce il cristianesimo?",
+     "a": "In Palestina, dall'ebraismo",
+     "w": [
+      "In Arabia, dall'islam",
+      "In India, dall'induismo",
+      "A Roma, dal paganesimo"
+     ],
+     "ref": "Nasce in Palestina dall'ebraismo e si sviluppa intorno alla figura e al messaggio di Gesù di Nazareth."
+    },
+    {
+     "p": "Quali sono i quattro Vangeli canonici?",
+     "a": "Matteo, Marco, Luca e Giovanni",
+     "w": [
+      "Matteo, Pietro, Paolo e Giovanni",
+      "Marco, Luca, Giuda e Giacomo",
+      "Matteo, Marco, Pietro e Paolo"
+     ],
+     "ref": "I testi sacri: i quattro Vangeli canonici (Matteo, Marco, Luca, Giovanni)."
+    },
+    {
+     "p": "Che cosa afferma la dottrina della Trinità?",
+     "a": "Padre, Figlio e Spirito Santo",
+     "w": [
+      "Dio, Maria e i santi",
+      "Gesù, Mosè e Abramo",
+      "Papa, vescovi e preti"
+     ],
+     "ref": "La dottrina della Trinità (Padre, Figlio e Spirito Santo)."
+    },
+    {
+     "p": "Da che cosa sono nate le Chiese ortodosse?",
+     "a": "Dallo scisma d'Oriente",
+     "w": [
+      "Dalla Riforma del XVI secolo",
+      "Dal Concilio di Nicea",
+      "Dall'editto di Milano"
+     ],
+     "ref": "Le Chiese ortodosse: nate dallo scisma d'Oriente."
+    },
+    {
+     "p": "Che principio caratterizza le Chiese protestanti?",
+     "a": "Il libero esame delle Scritture",
+     "w": [
+      "L'autorità del papa",
+      "Il culto delle icone",
+      "I sette sacramenti"
+     ],
+     "ref": "Le Chiese protestanti si basano sul principio del libero esame delle Scritture."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · L'islam",
+   "items": [
+    {
+     "p": "Da chi e dove è stato fondato l'islam?",
+     "a": "Dal profeta Maometto, nella penisola arabica",
+     "w": [
+      "Da Abramo, in Palestina",
+      "Da Gesù, a Gerusalemme",
+      "Dal Buddha, in India"
+     ],
+     "ref": "Fondato nella penisola arabica dal profeta Maometto nel VII secolo d.C."
+    },
+    {
+     "p": "Che cos'è il Corano per i musulmani?",
+     "a": "La parola infallibile di Dio, rivelata a Maometto tramite l'angelo Gabriele",
+     "w": [
+      "Una raccolta di commenti dei teologi",
+      "Il racconto della vita di Gesù",
+      "Un testo filosofico sull'etica"
+     ],
+     "ref": "Il Corano: testo sacro ritenuto parola infallibile di Dio, rivelata a Maometto tramite l'angelo Gabriele."
+    },
+    {
+     "p": "Quante volte al giorno va compiuta la preghiera rituale (salat)?",
+     "a": "Cinque volte, verso la Mecca",
+     "w": [
+      "Una volta, verso Gerusalemme",
+      "Tre volte, verso Roma",
+      "Sette volte, verso Medina"
+     ],
+     "ref": "La preghiera rituale (salat): da compiere cinque volte al giorno verso la Mecca."
+    },
+    {
+     "p": "Che cos'è la zakat?",
+     "a": "L'elemosina, obbligo di assistenza ai poveri",
+     "w": [
+      "Il digiuno nel mese di Ramadan",
+      "Il pellegrinaggio alla Mecca",
+      "La professione di fede"
+     ],
+     "ref": "L'elemosina (zakat): obbligo di assistenza ai poveri."
+    },
+    {
+     "p": "Che cosa significa letteralmente «jihad»?",
+     "a": "Sforzo",
+     "w": [
+      "Pellegrinaggio",
+      "Preghiera",
+      "Digiuno"
+     ],
+     "ref": "La jihad è un termine che letteralmente significa sforzo."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Induismo e buddismo",
+   "items": [
+    {
+     "p": "Che cosa sono i Veda?",
+     "a": "I testi sacri più antichi dell'induismo",
+     "w": [
+      "Le quattro nobili verità",
+      "Le scuole del buddismo",
+      "Le caste indiane"
+     ],
+     "ref": "I Veda rappresentano i testi più antichi, seguiti da poemi e testi filosofici come le Upanishad."
+    },
+    {
+     "p": "Che cos'è il samsara?",
+     "a": "Il ciclo delle rinascite, regolato dalla legge del karma",
+     "w": [
+      "La liberazione dal ciclo delle rinascite",
+      "Il nobile ottuplice sentiero",
+      "La divisione in caste"
+     ],
+     "ref": "Il ciclo delle rinascite (samsara): la reincarnazione delle anime regolata dalla legge del karma."
+    },
+    {
+     "p": "Che cos'è il moksha?",
+     "a": "La liberazione dal ciclo delle rinascite",
+     "w": [
+      "Il ciclo delle rinascite",
+      "Il principio spirituale individuale",
+      "La legge delle azioni"
+     ],
+     "ref": "La liberazione (moksha): il fine ultimo dell'uomo, inteso come liberazione dal ciclo delle rinascite."
+    },
+    {
+     "p": "Secondo le quattro nobili verità, qual è l'origine della sofferenza?",
+     "a": "Il desiderio",
+     "w": [
+      "La nascita",
+      "La povertà",
+      "Il karma"
+     ],
+     "ref": "L'origine della sofferenza è il desiderio."
+    },
+    {
+     "p": "Quali sono le due correnti principali del buddismo?",
+     "a": "Theravada e Mahayana",
+     "w": [
+      "Sunniti e sciiti",
+      "Cattolici e ortodossi",
+      "Taoisti e confuciani"
+     ],
+     "ref": "Il buddismo Theravada e il buddismo Mahayana."
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · Taoismo, confucianesimo e shintoismo",
+   "items": [
+    {
+     "p": "Chi ha fondato il taoismo?",
+     "a": "Lao-Tzu",
+     "w": [
+      "Confucio",
+      "Siddhartha Gautama",
+      "Maometto"
+     ],
+     "ref": "Il taoismo: fondato da Lao-Tzu."
+    },
+    {
+     "p": "Che cosa rappresentano lo yin e lo yang?",
+     "a": "Forze cosmiche complementari",
+     "w": [
+      "Due testi sacri",
+      "Due scuole del buddismo",
+      "Due feste giapponesi"
+     ],
+     "ref": "L'equilibrio delle forze cosmiche complementari (Yin e Yang)."
+    },
+    {
+     "p": "Su che cosa si basa il taoismo?",
+     "a": "Sul concetto di Tao, principio universale",
+     "w": [
+      "Sul culto dei Kami",
+      "Sulle quattro nobili verità",
+      "Sui cinque pilastri"
+     ],
+     "ref": "Si basa sul concetto di Tao (principio universale)."
+    },
+    {
+     "p": "Che cosa promuove il confucianesimo?",
+     "a": "Il rispetto della tradizione, delle virtù morali, della gerarchia sociale e degli antenati",
+     "w": [
+      "Il distacco dal desiderio",
+      "L'attesa di navi cariche di beni",
+      "L'agire senza sforzo e la non azione"
+     ],
+     "ref": "Il confucianesimo promuove il rispetto della tradizione, delle virtù morali, della gerarchia sociale e della venerazione degli antenati."
+    },
+    {
+     "p": "Su che cosa è incentrato lo shintoismo giapponese?",
+     "a": "Sul culto dei Kami e sui riti di purificazione",
+     "w": [
+      "Sul culto del Buddha",
+      "Sul principio del libero esame",
+      "Sulla legge del karma"
+     ],
+     "ref": "Lo shintoismo: religione autoctona incentrata sul culto dei Kami e su complessi riti di purificazione legati alla natura."
+    }
+   ]
+  },
+  "Q7": {
+   "title": "Quiz 7 · Religioni tradizionali e culti del cargo",
+   "items": [
+    {
+     "p": "Dove sono diffuse le religioni tradizionali di cui parla la lezione?",
+     "a": "In Africa, Oceania e Asia",
+     "w": [
+      "Solo in Europa",
+      "Solo in America",
+      "Solo in Medio Oriente"
+     ],
+     "ref": "Diffuse in Africa, Oceania e Asia."
+    },
+    {
+     "p": "Che cosa significa «sincretici»?",
+     "a": "Frutto della fusione di culti e di altre religioni",
+     "w": [
+      "Privi di antenati",
+      "Basati su un solo Dio",
+      "Fondati su un solo testo sacro"
+     ],
+     "ref": "Sistemi religiosi tradizionali, animisti e sincretici, quindi fusione di culti e di altre religioni."
+    },
+    {
+     "p": "Come è considerata la morte in queste religioni?",
+     "a": "Un evento quasi sempre innaturale, provocato da forze divine o stregoneria",
+     "w": [
+      "Un evento sempre naturale",
+      "Una liberazione automatica",
+      "Un passaggio senza conseguenze"
+     ],
+     "ref": "Considerata un evento quasi sempre innaturale provocato da forze divine o stregoneria."
+    },
+    {
+     "p": "In che modo vanno trattati gli antenati?",
+     "a": "Onorati con offerte e preghiere",
+     "w": [
+      "Dimenticati",
+      "Evitati",
+      "Combattuti"
+     ],
+     "ref": "Richiede che gli antenati siano onorati con offerte e preghiere."
+    },
+    {
+     "p": "Quale è il significato antropologico dei culti del cargo?",
+     "a": "Resistenza alla colonizzazione e ricerca di una nuova identità culturale",
+     "w": [
+      "Un culto della natura senza significato sociale",
+      "Una forma di ateismo",
+      "Un'imitazione del cristianesimo"
+     ],
+     "ref": "Forma di resistenza alla colonizzazione, di attaccamento alle tradizioni e di ricerca di una nuova identità culturale."
+    }
+   ]
+  }
+ },
+ "t_verifica": 3010.767,
+ "t_compiti": 3090.827,
+ "verifica": {
+  "title": "Verifica finale · Le grandi religioni del mondo",
+  "soglia": 0.8,
+  "items": [
+   {
+    "p": "Secondo il criterio dell'origine geografica, in quale area geografica sono nate le religioni monoteistiche come ebraismo, cristianesimo e islam?",
+    "a": "Medio Oriente",
+    "w": [
+     "India",
+     "Cina",
+     "Giappone"
+    ]
+   },
+   {
+    "p": "Quale termine definisce colui che si astiene dal prendere una posizione sul tema dell'esistenza di dio pur non essendo indifferente alle tematiche spirituali?",
+    "a": "Agnostico",
+    "w": [
+     "Ateo",
+     "Miscredente",
+     "Non credente"
+    ]
+   },
+   {
+    "p": "In quale modo il testo descrive la figura del \"miscredente\" rispetto al semplice \"non credente\"?",
+    "a": "Come un rafforzativo che indica una persona priva di fede che assume atteggiamenti poco rispettosi, diffidenti e criticisti",
+    "w": [
+     "Come una persona del tutto indifferente e che evita qualsiasi discussione sulla spiritualità",
+     "Come un individuo che nega l'esistenza di dio esclusivamente su basi scientifiche",
+     "Come colui che cerca un compromesso pacifico tra fede e dimensione secolare"
+    ]
+   },
+   {
+    "p": "Nell'ambito delle radici dell'ebraismo, che cos'è la \"Toràh\"?",
+    "a": "Il \"Pentateuco\", ovvero i primi cinque libri della Bibbia attribuiti dalla tradizione a Mosè",
+    "w": [
+     "Una raccolta di testi divisa in tre parti: i Profeti, gli Scritti e la Legge",
+     "Una raccolta di testi storici redatta interamente in Palestina durante il IV secolo dC",
+     "Il codice delle leggi rabbiniche che regola unicamente i riti di purificazione moderni"
+    ]
+   },
+   {
+    "p": "Quale papa della Chiesa cattolica ha storicamente compiuto una visita a una sinagoga di Roma definendo gli ebrei \"fratelli maggiori\"?",
+    "a": "Giovanni Paolo II",
+    "w": [
+     "Giovanni XXIII",
+     "Benedetto XVI",
+     "Francesco"
+    ]
+   },
+   {
+    "p": "Che cosa indica l'espressione greca \"Vangeli\", centrale per la dottrina cristiana?",
+    "a": "Buon annuncio",
+    "w": [
+     "Parola dei profeti",
+     "Testimonianza dei discepoli",
+     "Nuova alleanza"
+    ]
+   },
+   {
+    "p": "Secondo il testo della dottrina buddista, che cosa produce l'eliminazione del desiderio?",
+    "a": "La cessazione del dolore",
+    "w": [
+     "L'inizio della sofferenza terrena",
+     "Il legame eterno con la materia",
+     "La nascita di nuovi bisogni individuali"
+    ]
+   },
+   {
+    "p": "Su quale principio fondamentale si fonda il Taoismo secondo la sua dottrina?",
+    "a": "Il Tao, inteso come il principio dell'universo all'origine di tutte le trasformazioni",
+    "w": [
+     "La venerazione assoluta degli antenati e il rispetto rigido delle gerarchie sociali",
+     "Il culto esclusivo di divinità guerriere nate nelle isole del Giappone",
+     "La negazione totale di qualsiasi forza vitale o spirituale all'interno del corpo umano"
+    ]
+   },
+   {
+    "p": "Nelle religioni tradizionali di Africa, Oceania e Asia, per quali ragioni la morte viene considerata quasi sempre un evento \"innaturale\"?",
+    "a": "Perché si ritiene che il trapasso avvenga per intervento divino o per opera di stregoneria, tranne in casi di vecchiaia avanzatissima",
+    "w": [
+     "Perché l'anima si dissolve immediatamente nell'ambiente circostante senza lasciare tracce",
+     "Perché spezza definitivamente e senza alcuna eccezione ogni tipo di legame spirituale con i vivi",
+     "Perché è causata esclusivamente dalle colpe morali commesse dai figli sulla Terra"
+    ]
+   },
+   {
+    "p": "Quale interpretazione hanno dato gli studiosi del secondo dopoguerra riguardo ai \"culti del cargo\" diffusi in Melanesia?",
+    "a": "Vi hanno riconosciuto una forma di resistenza alla colonizzazione, di attaccamento alle tradizioni e di ricerca di una nuova identità",
+    "w": [
+     "Li hanno liquidati definitivamente come un semplice prodotto di una mentalità ingenua e primitiva",
+     "Li hanno considerati come la prova dell'adozione totale e acritica della cultura occidentale",
+     "Li hanno definiti come culti nati esclusivamente per motivi di scambio commerciale pacifico"
+    ]
+   }
+  ]
+ },
+ "compiti": {
+  "titolo": "Le grandi religioni del mondo",
+  "esercizi": [
+   {
+    "testo": "Spiega il ruolo dell'esperienza religiosa e della tradizione nella storia umana e definisci le distinzioni lessicali tra credente, non credente, miscredente, ateo e agnostico."
+   },
+   {
+    "testo": "Confronta le tre grandi religioni monoteiste del Medio Oriente (ebraismo, cristianesimo e islam), analizzando per ciascuna le origini storiche, i testi sacri, i fondamenti dottrinali e i riti o pilastri principali."
+   },
+   {
+    "testo": "Esponi i principi fondamentali delle grandi religioni dell'Asia orientale e meridionale, soffermandoti sui concetti chiave e sui testi dell'induismo, sulle quattro nobili verità e le correnti del buddismo, e sulle caratteristiche del taoismo, del confucianesimo e dello shintoismo."
+   },
+   {
+    "testo": "Descrivi le caratteristiche antropologiche delle religioni tradizionali diffuse in Africa, Oceania e Asia, soffermandoti sul culto degli antenati, sulla concezione della morte e sul mito e il significato dei culti del cargo in Melanesia."
+   }
+  ]
+ }
+}
