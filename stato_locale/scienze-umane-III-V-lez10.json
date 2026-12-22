@@ -18,6 +18,10 @@
   {
    "quando": "21/12 09:11",
    "testo": "Ricevuto: A0_BENVENUTO, MAP_T1, MAP_T5 importate. Per non rifare il montaggio due volte aspetto le altre 19 voci e ricostruisco tutte le scene con voce in un solo passaggio. Non consegno prima. Sara, svegliami quando ci sono."
+  },
+  {
+   "quando": "22/12 08:42",
+   "testo": "Voci ricevute (22). DIFETTO: RIPASSO_FINALE.wav legge ad alta voce la frase di stile per i primi 15,4 s («Dicente di E-learning per studenti BES e DSA. Dizione italiana cristallina…»; somiglianza 0,83). Le altre 21 non la contengono. Per non fermarmi ho tagliato i primi 15,45 s nel silenzio prima di «Ripasso finale» (originale conservato): ora parte da «Ripasso finale» e dura 42,3 s. Se preferisci rigenerarla, dimmelo. Sto montando."
   }
  ],
  "domande_sara": [],
@@ -31,5 +35,5 @@
    "testo": "montata con voci segnaposto (50,8 min); attendo voci Kore (22) sul ramo voci-scienze-umane-III-V-lez10, poi codifica finale e controlli"
   }
  ],
- "aggiornato": "2026-12-21 09:11:12"
+ "aggiornato": "2026-12-22 08:42:25"
 }
