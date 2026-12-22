@@ -1,0 +1,30 @@
+{
+ "Z_MAPPE": {
+  "somiglianza": 1.0,
+  "durata_s": 9.44,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ecco le mappe della lezione. La standardizzazione e la documentazione tecnica, i componenti tecnici del capo, la confezionatura dei capi.",
+  "gruppo": true
+ },
+ "Z_VERIFICA": {
+  "somiglianza": 1.0,
+  "durata_s": 7.23,
+  "bordo_fine": 0.0,
+  "trascrizione": "Verifica di sbarramento. 12 domande. Per continuare, serve almeno l'80% di risposte corrette.",
+  "gruppo": true
+ },
+ "Z_COMPITI_FINE": {
+  "somiglianza": 1.0,
+  "durata_s": 6.4,
+  "bordo_fine": 0.0,
+  "trascrizione": "Svolgi i compiti qui sotto e premi Consegna. Arrivano al docente nel tuo quaderno dei compiti.",
+  "gruppo": true
+ },
+ "Q_INTRO": {
+  "somiglianza": 1.0,
+  "durata_s": 4.89,
+  "bordo_fine": 0.0,
+  "trascrizione": "Mettiti alla prova 5 domande. Per continuare serve almeno l'80%.",
+  "gruppo": true
+ }
+}
