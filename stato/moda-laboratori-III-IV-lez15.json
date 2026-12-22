@@ -2,7 +2,7 @@
  "tag": "moda-laboratori-III-IV-lez15",
  "parti": {
   "1": {
-   "stato": "IN_REVISIONE"
+   "stato": "REVISIONATA"
   }
  },
  "manca": "",
@@ -14,6 +14,10 @@
   {
    "quando": "22/12 11:02",
    "testo": "Lez15 moda-laboratori: montaggio provvisorio finito e controllo rapido OK. Servono voci Kore, acquerelli e ok ai quiz (ramo voci-moda-laboratori-III-IV-lez15). Quando le avete, Sara mi risveglia e consegno in circa 2 ore. Fuori dalle 2h30 per l'attesa voci."
+  },
+  {
+   "quando": "22/12 16:19",
+   "testo": "Lez15 consegnata (REVISIONATA). Leggi RAPPORTO_REVISIONE.md: difetti residui delle figure/mappe (fantasia tessuto mancante nei piazzamenti, mappe 2 e 3 con riquadro sovrapposto di 18 px), numeri da riascoltare (162/362 cm), nome materia da confermare. Se vuoi la correzione locale dimmelo."
   }
  ],
  "domande_sara": [],
@@ -29,7 +33,11 @@
   {
    "quando": "22/12 11:02",
    "testo": "stato: montaggio completo (52,9 min, 1080p, 356 MB, -16,1 LUFS, picco -1,4 dBTP) con voci segnaposto; controllo_rapido ESITO OK; foglio provvisorio sul ramo voci. Mi mancano SOLO: voci Kore, acquerelli, approvazione quiz (testi_voci.json, immagini.json, quiz_da_approvare.json). Appena arrivano: rimonto, ricontrollo, consegno (circa 2 ore). Sono fermo in attesa."
+  },
+  {
+   "quando": "22/12 16:19",
+   "testo": "consegnata sul ramo revisione-moda-laboratori-III-IV-lez15 (consegna/moda-laboratori-III-IV-lez15): 54,5 min, 386 MB, -16,1 LUFS, picco -3,8 dBTP, controllo rapido ESITO OK. Residui dichiarati nel rapporto: figure dei piazzamenti/simboli e mappe 2-3 non millesimali (controllo agente separato), da correggere solo se la master lo chiede; parlato del docente non riascoltato."
   }
  ],
- "aggiornato": "2026-12-22 11:02:23"
+ "aggiornato": "2026-12-22 16:19:53"
 }
