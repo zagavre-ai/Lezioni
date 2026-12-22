@@ -1,0 +1,314 @@
+{
+ "materia": "Scienze umane",
+ "titolo": "La società globale e il suo futuro",
+ "durata_s": 2396.27,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Le radici storiche della globalizzazione",
+   "inizio_s": 106.067,
+   "quiz_s": 416.533
+  },
+  {
+   "n": 2,
+   "titolo": "L'ambito economico",
+   "inizio_s": 421.133,
+   "quiz_s": 753.667
+  },
+  {
+   "n": 3,
+   "titolo": "L'ambito politico e culturale",
+   "inizio_s": 758.267,
+   "quiz_s": 1126.4
+  },
+  {
+   "n": 4,
+   "titolo": "Luci e ombre e crisi ambientale",
+   "inizio_s": 1131.0,
+   "quiz_s": 1614.067
+  },
+  {
+   "n": 5,
+   "titolo": "Pace, incertezza e tendenze future",
+   "inizio_s": 1618.667,
+   "quiz_s": 2126.233
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Le radici storiche della globalizzazione",
+   "items": [
+    {
+     "p": "A partire da quando la parola «globalizzazione» è entrata nell'uso comune?",
+     "a": "Dagli anni novanta del Novecento",
+     "w": [
+      "Dagli anni trenta dell'Ottocento",
+      "Dal 1848",
+      "Dagli anni cinquanta del Novecento"
+     ],
+     "ref": "La parola «globalizzazione» è entrata nell'uso comune a partire dagli anni novanta del Novecento."
+    },
+    {
+     "p": "Che cosa descrivevano Marx ed Engels nel Manifesto del partito comunista del 1848?",
+     "a": "Un'impronta cosmopolita data dalla borghesia a produzione e consumo",
+     "w": [
+      "La nascita dell'Organizzazione Mondiale del Commercio",
+      "La fine della guerra fredda",
+      "Lo sviluppo di internet"
+     ],
+     "ref": "Marx ed Engels descrivevano come la borghesia avesse dato un'impronta cosmopolita a produzione e consumo."
+    },
+    {
+     "p": "Quali erano i due blocchi del mondo bipolare?",
+     "a": "Stati Uniti e Unione Sovietica",
+     "w": [
+      "Europa e Asia",
+      "Nord e Sud del mondo",
+      "Cina e India"
+     ],
+     "ref": "Il mondo bipolare era diviso tra Stati Uniti e Unione Sovietica."
+    },
+    {
+     "p": "Che cosa ha automatizzato i processi produttivi nella terza rivoluzione industriale?",
+     "a": "Lo sviluppo dell'elettronica e dell'informatica",
+     "w": [
+      "La macchina a vapore",
+      "L'invenzione della stampa",
+      "La nascita dell'ONU"
+     ],
+     "ref": "La terza rivoluzione industriale: elettronica e informatica automatizzano i processi produttivi."
+    },
+    {
+     "p": "In quale anno nasce il WTO, cioè l'Organizzazione Mondiale del Commercio?",
+     "a": "1995",
+     "w": [
+      "1945",
+      "1957",
+      "2008"
+     ],
+     "ref": "Nascita del WTO (1995)."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · L'ambito economico",
+   "items": [
+    {
+     "p": "A partire da quale evento si abbattono le barriere doganali in Europa, secondo la lezione?",
+     "a": "Dalla creazione della Comunità Economica Europea (1957)",
+     "w": [
+      "Dalla nascita del WTO nel 1995",
+      "Dalla crisi del 2008",
+      "Dal crollo di Wall Street"
+     ],
+     "ref": "Liberalizzazione degli scambi a partire dalla Comunità Economica Europea (1957)."
+    },
+    {
+     "p": "Che cosa sono le catene globali del valore?",
+     "a": "Processi produttivi frammentati in fasi svolte in luoghi diversi del mondo",
+     "w": [
+      "Catene di negozi presenti in più paesi",
+      "Accordi tra banche centrali",
+      "Reti di organizzazioni umanitarie"
+     ],
+     "ref": "I processi produttivi sono frammentati in varie fasi svolte in luoghi diversi del mondo."
+    },
+    {
+     "p": "Quale vantaggio cerca chi delocalizza?",
+     "a": "Condizioni economiche più vantaggiose, come il minor costo del lavoro",
+     "w": [
+      "Un minor numero di consumatori",
+      "Una produzione solo nazionale",
+      "L'abolizione dei mercati finanziari"
+     ],
+     "ref": "Delocalizzazione: paesi con condizioni economiche più vantaggiose."
+    },
+    {
+     "p": "Che cos'è la speculazione finanziaria?",
+     "a": "Acquisto o vendita di prodotti finanziari con l'unico scopo di guadagnare sulle variazioni di prezzo",
+     "w": [
+      "La vendita di beni online",
+      "Il controllo degli impianti in più paesi",
+      "La riduzione delle tasse sui prodotti importati"
+     ],
+     "ref": "Speculazione finanziaria: guadagnare sulle variazioni di prezzo."
+    },
+    {
+     "p": "Quale di questi eventi è un esempio di crisi sistemica globale?",
+     "a": "La crisi finanziaria del 2008",
+     "w": [
+      "La nascita dell'e-commerce",
+      "La fondazione di Greenpeace",
+      "Il Summit della Terra"
+     ],
+     "ref": "Crisi sistemiche globali: il crollo di Wall Street del 1929 o la crisi finanziaria del 2008."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · L'ambito politico e culturale",
+   "items": [
+    {
+     "p": "Che cosa sono le organizzazioni internazionali intergovernative?",
+     "a": "Istituzioni che riuniscono i rappresentanti dei governi",
+     "w": [
+      "Enti privati di aiuto umanitario",
+      "Imprese multinazionali",
+      "Movimenti di massa dei giovani"
+     ],
+     "ref": "Istituzioni che riuniscono i rappresentanti dei governi, come l'ONU."
+    },
+    {
+     "p": "Quale di queste è una ONG, cioè un'organizzazione non governativa?",
+     "a": "Greenpeace",
+     "w": [
+      "L'UNESCO",
+      "La FAO",
+      "L'OMS"
+     ],
+     "ref": "Esempi di ONG: Greenpeace, Amnesty International, Emergency."
+    },
+    {
+     "p": "Che cosa indica la McDonaldizzazione del mondo secondo George Ritzer?",
+     "a": "L'estensione del modello del fast-food alla fruizione culturale globale",
+     "w": [
+      "La diffusione di internet",
+      "Il successo dei manga",
+      "La nascita del WTO"
+     ],
+     "ref": "Standardizzazione, ripetibilità, rapidità."
+    },
+    {
+     "p": "Che cos'è la glocalizzazione secondo Roland Robertson?",
+     "a": "La cultura globale si mescola alle tradizioni locali creando forme ibride",
+     "w": [
+      "La distruzione delle tradizioni locali",
+      "Il ritorno della produzione in patria",
+      "La sospensione delle forniture di gas"
+     ],
+     "ref": "La cultura globale non distrugge le tradizioni locali, ma si mescola con esse."
+    },
+    {
+     "p": "Che cosa significa «nuovo policentrismo culturale»?",
+     "a": "La cultura globale non è più solo di matrice statunitense",
+     "w": [
+      "La cultura globale è solo giapponese",
+      "Tutte le culture locali scompaiono",
+      "Esiste una sola lingua globale"
+     ],
+     "ref": "Successo di manga, anime, K-pop e serie tv europee."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Luci e ombre e crisi ambientale",
+   "items": [
+    {
+     "p": "Quale tra questi è un effetto positivo (una «luce») della globalizzazione?",
+     "a": "Lo sviluppo di mercati emergenti come Cina, India e Brasile",
+     "w": [
+      "L'aumento delle disuguaglianze",
+      "Il caporalato",
+      "Le bolle speculative"
+     ],
+     "ref": "Luci: aumento dei redditi, mercati emergenti, ampliamento del mercato del lavoro."
+    },
+    {
+     "p": "Che cosa significa «concorrenza verso il basso»?",
+     "a": "Si accettano condizioni di lavoro precarie e di sfruttamento",
+     "w": [
+      "I prezzi dei prodotti salgono sempre",
+      "Le imprese pagano salari più alti",
+      "Le tasse sono più alte"
+     ],
+     "ref": "Precarizzazione e sfruttamento."
+    },
+    {
+     "p": "Quali sono i due problemi ecologici principali indicati dalla lezione?",
+     "a": "Esaurimento delle risorse e riscaldamento globale",
+     "w": [
+      "Eccesso di acqua e troppo legname",
+      "Mancanza di energia nucleare",
+      "Troppe aree protette"
+     ],
+     "ref": "Risorse non rinnovabili in esaurimento e gas serra."
+    },
+    {
+     "p": "Chi ha avviato il movimento Fridays for Future?",
+     "a": "Greta Thunberg",
+     "w": [
+      "Marco Magnani",
+      "Roland Robertson",
+      "Zygmunt Bauman"
+     ],
+     "ref": "Fridays for Future, avviato da Greta Thunberg."
+    },
+    {
+     "p": "Che cos'è la sharing mobility?",
+     "a": "Mobilità condivisa di auto, bici, scooter e monopattini",
+     "w": [
+      "Un tipo di treno a levitazione magnetica",
+      "Un incentivo statale per le auto elettriche",
+      "Il riciclaggio dei rifiuti"
+     ],
+     "ref": "Sharing mobility: mobilità condivisa nelle città."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Pace, incertezza e tendenze future",
+   "items": [
+    {
+     "p": "Che cosa è diventata l'interdipendenza economica, secondo la lezione?",
+     "a": "Un'arma di ricatto economico",
+     "w": [
+      "Una garanzia di pace",
+      "Un obiettivo dell'ONU",
+      "Una forma di cooperazione tra ONG"
+     ],
+     "ref": "Esempio: le forniture di gas e grano durante la guerra russo-ucraina."
+    },
+    {
+     "p": "Quali sono nuove forme di conflitto indicate nella lezione?",
+     "a": "Droni, cyberattacchi e troll farm",
+     "w": [
+      "Solo guerre con carri armati",
+      "Solo scioperi",
+      "Solo guerre commerciali con dazi"
+     ],
+     "ref": "Tecnologie all'avanguardia e disinformazione."
+    },
+    {
+     "p": "Che cos'è il complottismo?",
+     "a": "La tendenza ad attribuire le cause degli eventi a cospirazioni di agenti occulti",
+     "w": [
+      "La fiducia nelle istituzioni",
+      "Un movimento per la sharing mobility",
+      "Una teoria economica"
+     ],
+     "ref": "Il complottismo nasce dalla ricerca di un presunto controllo sulla propria vita."
+    },
+    {
+     "p": "Che cosa significa friendshoring?",
+     "a": "Trasferire la produzione in paesi alleati",
+     "w": [
+      "Riportare la produzione in patria",
+      "Chiudere le frontiere",
+      "Vendere solo online"
+     ],
+     "ref": "Reshoring e friendshoring riducono la vulnerabilità delle catene produttive."
+    },
+    {
+     "p": "Qual è il passaggio descritto con la resilienza?",
+     "a": "Dall'obiettivo della pura efficienza alla capacità di resistere alle crisi",
+     "w": [
+      "Dalla resilienza all'efficienza",
+      "Dal locale al globale",
+      "Dalla pace alla guerra"
+     ],
+     "ref": "Resilienza e valorizzazione locale."
+    }
+   ]
+  }
+ }
+}
