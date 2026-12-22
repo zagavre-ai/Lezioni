@@ -1,0 +1,165 @@
+{
+ "VERIFICA": {
+  "somiglianza": 0.952,
+  "durata_s": 9.58,
+  "bordo_fine": 0.0,
+  "trascrizione": "Verifica finale. Rispondi a 1 domande. Per superare la verifica e continuare, serve almeno l'80% di risposte corrette.",
+  "gruppo": true
+ },
+ "B_BENVENUTO": {
+  "somiglianza": 0.989,
+  "durata_s": 22.35,
+  "bordo_fine": 0.0,
+  "trascrizione": "Benvenuti alla lezione di Laboratori Tecnologici ed Esercitazioni sul confezionamento. Oggi vediamo come si arriva al capo finito, il confezionamento industriale, i punti di cucitura e le cuciture, le macchine da cucire e l'automazione, i componenti standard. Standardizzati e la qualità della confezione."
+ },
+ "A1_MAPPA": {
+  "somiglianza": 0.976,
+  "durata_s": 46.48,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come avviene il confezionamento industriale del capo? Primo ramo, input del reparto. Sagome componenti divise per taglia e per colore, accessori necessari alla produzione. Secondo ramo, documentazione tecnica fondamentale. Scheda tecnica, caratteristiche del prodotto e materiali utilizzati. Capocampione prototipo, modello di riferimento. Scheda ciclo di confezione. Sequenza delle operazioni, macchine utilizzate e tempi di lavorazione. Terzo ramo. Fasi operative. Primo confezione dei particolari, cioè tasche, cinture e passanti. Secondo preparazione. Delle parti principali, cioè davanti, dietro ed eventuale stiro. Terzo, assemblaggio finale del capo."
+ },
+ "A1_APPROF": {
+  "somiglianza": 1.0,
+  "durata_s": 40.28,
+  "bordo_fine": 0.0,
+  "trascrizione": "Da dove parte il confezionamento industriale? Dal reparto che riceve tutte le sagome del capo, legate e divise per colore o per taglia, insieme agli accessori. Con i pezzi arriva la scheda tecnica, che riporta le caratteristiche del prodotto e i materiali. A volte c'è anche un capo campione. Cioè il prototipo e la scheda del ciclo di confezione, dove le operazioni sono elencate passo dopo passo. Il lavoro comincia dai particolari, tasche, cinture e passanti, poi si preparano il davanti e il dietro, con un eventuale stiro. L'ultima fase è l'assemblaggio che dà il prodotto. finito."
+ },
+ "A1_PILLOLA": {
+  "somiglianza": 0.977,
+  "durata_s": 28.86,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo. La confezione industriale comincia quando il reparto riceve le sagome, divise per colore o per taglia, e gli accessori. Con i pezzi arrivano la scheda tecnica, il capocampione e la scheda del ciclo di confezione. Si confezionano prima i particolari. Tasche, cinture e passanti. Poi si preparano il davanti e il dietro con un eventuale stiro. Il ciclo si chiude con l'assemblaggio."
+ },
+ "A2_APPROF": {
+  "somiglianza": 0.992,
+  "durata_s": 45.65,
+  "bordo_fine": 0.0,
+  "trascrizione": "Che cos'è un punto di cucitura? È la quantità di filo, il suo aspetto e l'evoluzione che compie tra due penetrazioni eseguite in successione dallo stesso ago nel tessuto. I punti sono divisi in sei classi. La prima cifra del codice dice la classe, le altre due la sottoclassi. E la lunghezza del punto conta. In linea generale, più lungo è il punto, più scadente è la qualità, perché la cucitura è meno elastica e meno resistente. Ma i punti lunghi fanno risparmiare tempo e filo. Per misurare la densità si usano un righello millimetrato o il contapunti. E se il conteggio è difficile, si esamina un tratto di due o più centimetri, poi si divide il totale."
+ },
+ "A2_INS_CLASSI": {
+  "somiglianza": 0.948,
+  "durata_s": 44.96,
+  "bordo_fine": 0.0,
+  "trascrizione": "Le sei classi dei punti di cucitura. Classe 100, punto a catinella semplice, un solo filo per imbastire o bloccare gli orli. Classe 200. Effetto a mano, funzione ornamentale. Classe 300. Punto annodato. Il più utilizzato per unire. Due lembi di tissuto in modo resistente. Classe 400. Punto a catenella doppia. Cusciture resistenti ed elastiche, come quelle del cavallo dei pantaloni. Classe 500, sopragitto. Pulisce i bordi o unisce la maglieria, evitando lo sfilacciamento. Classe. Lasse 600. Punto piatto di copertura. Per la maglieria esterna e intima."
+ },
+ "A2_PILLOLA": {
+  "somiglianza": 0.987,
+  "durata_s": 33.58,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo. Il punto di cucitura è il filo tra due penetrazioni dello stesso ago. I punti sono divisi in sei classi, dalla 100 alla 600. Più il punto è lungo, più la qualità scende, ma si risparmiano tempo e filo. Cinque punti al centimetro valgono più di due. Pun al centimetro. La cucitura unisce due o più strati. Può essere temporanea, permanente o decorativa. Per funzione si distinguono pulitura dei margini, unione degli strati e impunture."
+ },
+ "A2_MAPPA": {
+  "somiglianza": 0.954,
+  "durata_s": 73.01,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come vengono classificati i punti di cucitura e le cuciture. Primo ramo. Classificazione internazionale dei punti. Classe 100. Punto a catenella semplice, un solo filo, imbastiture e orli. Classe 200. Effetto mano, funzione ornamentale. Classe 300, punto annodato. Più utilizzato nella confezione. Classe 400. Punto a catenella doppia, resistente ed elastico. Classe 500. Sopragitto antifilacciamento. Classe 600, punto piatto di copertura. Mlieria. Intimo. Secondo ramo, parametri di qualità, densità dei punti, punti al centimetro, lunghezza adeguata al tessuto. Terzo ramo, tipologie di cuciture. Per durata, temporanee, permanenti, decorative. Per funzione, pulitura margini, unione. Degli strati. Cuciture aperte, cuciture chiuse, cuciture a incastro, impunture ornamentali, impunture arriva da 2 a 3 mm, a piedino fino a 5 mm."
+ },
+ "A2_INS_CUCITURE": {
+  "somiglianza": 0.994,
+  "durata_s": 36.83,
+  "bordo_fine": 0.0,
+  "trascrizione": "Le cuciture per funzione. Prima, la pulitura dei margini. Le sagome appena tagliate hanno i margini a taglio vivo, da cui escono fili che possono far sfilare il tessuto. Seconda, l'unione di strati sovrapposti, che può essere legata o chiusa sul rovescio, aperta sostano. Sul rovescio oppure a incastro. Terza. Le cuciture ornamentali, dette impunture. L'impuntura a riva si esegue a 2 o 3 mm dalla linea di unione. L'impuntura a piedino si esegue a una distanza maggiore, fino a 5 mm."
+ },
+ "A3_INS_AUTOMAZIONE": {
+  "somiglianza": 0.97,
+  "durata_s": 41.18,
+  "bordo_fine": 0.0,
+  "trascrizione": "Le unità automatiche eseguono lavorazioni standardizzate, con funzioni limitate, ma iperspecializzate, adatte ai grandi volumi. L'abbetto prepara il materiale e imposta l'unità. Attiva il ciclo, controlla che proda bene e ritira il pezzo lavorato. Si usano Per le tasche a filetto e le tasche a toppa, per i passanti e i fascioni, per le asole e per l'attaccatura dei bottoni. Gli accessori più comuni sono i bordatori, che applicano le fettuccie sbieche e vanno fino a 10 cm di altezza, e gli orlatori per orli da 0,7 cm fino a 2 o tre centimetri."
+ },
+ "A3_APPROF": {
+  "somiglianza": 0.933,
+  "durata_s": 44.5,
+  "bordo_fine": 0.0,
+  "trascrizione": "Le macchine per cucire industriali si riconoscono dalla struttura. La macch a base piana è la più comune, esegue i punti di classe 300 e 400. La macch a braccio o a base cilindrica serve per le cuciture tubolari, come maniche e gambe. La macchina a braccio roversato ha il braccio perpendicolare all'operatore. La macchina a colonna lavora le fordimensionali come le calzature. La macchina a monoblocco è compatta e lavora i bordo con i punti di classe 400 e 500. E le tagliacucci industriali. Sono costruite con materiali più resistenti per lavorare tutta la giornata."
+ },
+ "A3_MAPPA": {
+  "somiglianza": 0.924,
+  "durata_s": 53.87,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quali macchine servono per cucire e come funziona l'automazione? Concetto centrale macchine da cucire e automazione. Primo ramo. Tipologie di macchine. A base piana, le più diffuse. Punti classe 300 e 400. Abbraccio cilindrico. Maniche, gambe, calzature. Abraccio rovesciato, cuciture a incastro, forme tubolari grandi. A colonna. Lavoraz tridimensionali, calzature, monoblocco, bordi, punti classe 400 e 500. Secondo ramo. Taglia cuci industriali. Taglio e rifinitura contemporanea. Elevata resistenza. Necessaria manutenzione costante. Terzo ramo. Unità automatiche. Per lavorazioni standardizzate. Tasche a filetto, asole, applicazioni e bottoni. Quarto ramo, accessori, bordatori e orlatori."
+ },
+ "A4_APPROF_ORLI": {
+  "somiglianza": 0.93,
+  "durata_s": 43.89,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quattro orli per rifinire il fondo di un capo. Orlo o 1, impunturato su piegatura semplice, con sopragitto con punto 501, e in puntura dal diritto con punto 301, orlo o 2, piegatura doppia, un centimetro e poi altri due. 2 cm con inpuntura dal diritto a circa 1 cm 8. Orlo o 3, a sottopunto eseguito dal rovescio con macchina a catenella invisibile, punto 103. Così il punto sul diritto non si vede. Orlo o 4, bordato con una striscia di tessuto. Alta 4 volte l'altezza desiderata del bordo, meno 3 mm."
+ },
+ "A4_APPROF_CERNIERA": {
+  "somiglianza": 0.978,
+  "durata_s": 41.53,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si applica una cerniera con un labbro? Il labbro è la copertura di tessuto che nasconde i dentini. Per un labbro da un centimetro e mezzo serve un'entità di cucitura di 2 cm sul lato che forma la copertura. Si sovrappone il diritto dei due lembi, si cuce e si stira. I margini aperti. Dal rovescio si appoggia la cerniera e si cuce arriva sulla fettuccia, poi si cuce l'altro lato, tenendo la cerniera aperta. Infine si chiude la cerniera, si gira sul diritto e il labbro si piega per coprire i dentini e si ferma con un'impuntura a un centimetro e mezzo. Lungo tutta la lunghezza."
+ },
+ "A3_PILLOLA": {
+  "somiglianza": 0.952,
+  "durata_s": 30.08,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo. Le macchine si distinguono per la struttura, base piana, braccio cilindrico, braccio rovesciato, colonna e monoblocco. Le tagliacucci industriali tagliano e rifiniscono insieme, sono molto resistenti e vantoposte a manutenzione. Costante. Le unità automatiche eseguono tasche a filetto, asole e bottoni. Gli accessori più comuni sono i bordatori e gli orlatori."
+ },
+ "A4_APPROF_ASOLE": {
+  "somiglianza": 0.985,
+  "durata_s": 36.41,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si decide la lunghezza di un'asola? Si somma al diametro del bottone, il suo spessore e altri due millimetri. La distanza tra un'asola e l'altra si segna con una dima, oppure con la distanziatura automatica della macchina. Sei tipi di asola, A 1 e A2 con occhiello. Per i tessuti pesanti. A 3 e a 4 senza occhiello per i tessuti di medio peso. A 5, diritta con due travette, per i tessuti leggeri e la camiceria. A 6, in tessuto o a filetto, per i capi eleganti, sartoriali o di alta qualità."
+ },
+ "A4_PILLOLA": {
+  "somiglianza": 0.833,
+  "durata_s": 39.95,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo. I componenti standardizzati sono tasche, cerniere, passanti, fascioni, orli, asole e bottoni. La tasca è un elemento funzionale, ma anche estetico. La cerniera può avere un labbro da un centimetro e mezzo o Due labbra da 0,5 centimetri. I passanti vanno da P1 a P5, i fascioni da F1 a F4. Gli orli van da O1 a O4, le asole da A1 a A6. I bottoni si classificano per numero di fori e per tipo di attaccation."
+ },
+ "A5_APPROF": {
+  "somiglianza": 0.921,
+  "durata_s": 43.17,
+  "bordo_fine": 0.0,
+  "trascrizione": "Una gonna sfoderata dall'inizio alla fine. Prima il sopragitto sull'interno del fascione e la striscia dei passanti, poi il sopragitto dei fianchi, le riprese cucite e stirate verso i fianchi, si cuce il fianco sinistro fino all'attacca della lampo, si applica la cerniera a due labbra da zero. Si chiude il fianco destro e si stiran le cuciture aperte. Si esegue orlo a sottopunto, poi i passanti, fascione, travette, asola e bottone. In chiusura, stiro finale a vapore e collaudo con metro e tabella misure. L'entità di cuciture è di un centimetro. e la densità è di 5 punti per centimetro lineare."
+ },
+ "A5_INS_QUALITA": {
+  "somiglianza": 0.957,
+  "durata_s": 42.57,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si ottiene una confezione di qualità? Il cucerino va scelto al tessuto e al prodotto, con un titolo non troppo elevato. L'ago va scelto in base al materiale, più grosso per i jeans, più sottile per la seta o le fibre sintetiche. Mai un ago più grosso. Del dovuto potrebbe danneggiare il tessuto. Se i punti non sono regolari o la macchina salta i punti si cambia lago. La tensione dei cucirini deve essere corretta e costante. Inizio e fine delle cuciture vanno affrancati con l'apposita leva della macchina e i fili volanti. Le portante sul diritto sono un difetto molto grave."
+ },
+ "A5_PILLOLA": {
+  "somiglianza": 0.955,
+  "durata_s": 33.5,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo. La scheda del ciclo di confezione elenca in ordine le fasi di lavoro, le macchine e i tempi. Con i cicli standardizzati basta l'elenco delle operazioni e del tempo stimato. Per una confezione di qualità si scelgono con cura cucerino, ago e lungo. Del punto. Si controlla la tensione dei cucirini e si affrancano inizio e fine cucitura. Non devono esserci i fili volanti. Il collavo finale si fa con il metro e la tabella misure."
+ },
+ "A5_MAPPA": {
+  "somiglianza": 0.851,
+  "durata_s": 74.01,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si standardizzano i componenti e che cosa garantisce una confezione di qualità? Primo ramo. Standardizzazione dei componenti. Orli o 1, piegatura semplice, o due doppia piegatura, sottopunto invisibile, 4 bordato. ASO. E bottoni asole diritte o con occhiello, bottoni a due fori, a quattro fori a pressione. Fascioni e cinture. F1 due tempi. F2 automatico. F3 gonna foderata. F4 cucitura semi nascosta. Tasche a toppa. Maschili e americane. Cerniere C1, un labbro, C2 due labbre. Passanti da P1 a P5, diversi sistemi di applicazione. Secondo ramo, fattori di qualità. Scelte tecniche. Cucerino adeguato al tessuto, ago proporzionato al materiale. Esecuzione. Corretta tensione del filo. Affrancatura. Assenza di fili volanti. Controllo e stiro. Stiro intermedio. Stiro finale. Collaudo finale. Verifica misure con tabella tecnica."
+ },
+ "GLOSSARIO": {
+  "somiglianza": 0.977,
+  "durata_s": 53.85,
+  "bordo_fine": 0.0,
+  "trascrizione": "Glossario. Punto di cucitura. La quantità di filo, il suo aspetto e l'evoluzione tra due penetrazioni dello stesso ago. Cucitura, l'unione di due o più strati di tessuto eseguita con uno o più punti di cucitura. Taglio vivo, il margine di Una sagoma appena tagliata, da cui possono uscire fili. Impuntura, una cucitura ornamentale. Labro, la copertura di tessuto che nasconde i dentini della cerniera, vergolina, un filato a titolo sostenuto inserito in alcune asole. Dima, la sal. Pagoma che segna la posizione di asole e bottoni. Affrancatura: la cucitura di ritorno a inizio e fine cucitura. Tagliacuci, la macchina che taglia e rifinisce il margine nello stesso tempo."
+ },
+ "RIPASSO_FINALE": {
+  "somiglianza": 0.965,
+  "durata_s": 48.65,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripasso finale, argomento per argomento. Il confezionamento industriale parte dalle sagome e dalla documentazione tecnica e si chiude con l'assemblaggio. I punti di cucitura sono sei classi, e la qualità dipende dalla densità. Cinque punti al centimetro valgono più di due. Le cuciture si distinguono per durata e per funzione. Le macchine si riconoscono dalla struttura e le unità automatiche eseguono le lavorazizzate. I componenti standardizzati sono tasche, cerniere, passanti, fascioni, orli, asole e bottoni. Il ciclo di confezione Elenca fasi, macchine e tempi, e la qualità dipende da cucerino, ago, tensione, affrancatura e asenza di fili volanti."
+ },
+ "SPIEGONE": {
+  "somiglianza": 0.982,
+  "durata_s": 71.14,
+  "bordo_fine": 0.0,
+  "trascrizione": "Prima di continuare, ripassiamo la parte precedente. Primo argomento, il confezionamento industriale. Il reparto riceve le sagome, divise per colore o per taglia, e gli accessori. Con i pezzi arrivano la scheda tecnica, il capo campione e la scheda del ciclo di confezione. Si con I particolari, poi si preparano il davanti e il dietro, e infine si assembla il capo. Secondo argomento. I punti di cucitu e le cuciture. I punti sono divisi in sei classi, dalla 100 alla 600. Più il punto è lungo, più la qualità scende. La cucitura unisce due o più. Strati e può essere temporanea, permanente o decorativa. Per funzione si distinguono la pulitura dei margini, l'unione degli strati e le impunture, a riva o a piedino. Terzo argomento. Le macchine da cucire e l'automazione. Base piana, braccio cilindrico, braccio rovesciato, colonna e Monoblocco. Le tagliacucci industriali tagliano e rifiniscono insieme. Le unità automatiche eseguono tasche a filetto, asole e bottoni, con bordatori e orlatori."
+ },
+ "MAPPA_FINALE": {
+  "somiglianza": 1.0,
+  "durata_s": 27.93,
+  "bordo_fine": 0.0,
+  "trascrizione": "La mappa dell'intera lezione. Il confezionamento industriale comprende le fasi operative. I punti di cucitura e le cuciture si classificano per classe e per funzione. Le macchine da cucire e l'automazione servono. per le lavorazioni standardizzate. I componenti standardizzati e la qualità chiudono il ciclo di confezione."
+ },
+ "COMPITI": {
+  "somiglianza": 1.0,
+  "durata_s": 44.83,
+  "bordo_fine": 0.0,
+  "trascrizione": "Che cos'è il confezionamento industriale? E quali sono le principali fasi che portano dalla ricezione delle sagome alla realizzazione del capo finito? Come vengono classificati i punti di cucitura e le cuciture? Descrivi le principali classi e le loro funzioni. Quali sono le caratteristiche. E le funzioni delle impunture, delle cerniere, dei passanti e dei fascioni, cioè le cinture, nel confezionamento di un capo. Perché la scheda del ciclo di confezione è importante nella produzione industriale e quali elementi contribuiscono a garantire una confezione di qualità? Svolgi i compiti qui. Sotto e premi consegna. Arrivano al docente nel tuo quaderno dei compiti."
+ }
+}
