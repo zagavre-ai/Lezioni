@@ -1,0 +1,381 @@
+[
+ {
+  "id": "SIGLA",
+  "inizio": 0,
+  "durata": 15.0,
+  "titolo": "SIGLA",
+  "pause_accorciate": []
+ },
+ {
+  "id": "SPIEGONE",
+  "inizio": 15.0,
+  "durata": 73.567,
+  "titolo": "SPIEGONE",
+  "pause_accorciate": []
+ },
+ {
+  "id": "TIT_A4",
+  "inizio": 88.567,
+  "durata": 4.6,
+  "titolo": "TIT_A4",
+  "pause_accorciate": []
+ },
+ {
+  "id": "A4a",
+  "inizio": 93.167,
+  "durata": 667.433,
+  "titolo": "A4a",
+  "pause_accorciate": [
+   [
+    51.13,
+    51.9
+   ],
+   [
+    53.83,
+    54.6
+   ],
+   [
+    107.97,
+    108.63
+   ],
+   [
+    161.07,
+    162.6
+   ],
+   [
+    226.1,
+    226.73
+   ],
+   [
+    278.2,
+    278.97
+   ],
+   [
+    460.7,
+    461.43
+   ],
+   [
+    492.67,
+    493.83
+   ],
+   [
+    546.27,
+    547.2
+   ]
+  ]
+ },
+ {
+  "id": "AP_A4_APPROF_CERNIERA",
+  "inizio": 760.6,
+  "durata": 43.8,
+  "titolo": "AP_A4_APPROF_CERNIERA",
+  "pause_accorciate": []
+ },
+ {
+  "id": "A4b",
+  "inizio": 804.4,
+  "durata": 500.7,
+  "titolo": "A4b",
+  "pause_accorciate": [
+   [
+    347.37,
+    348.27
+   ]
+  ]
+ },
+ {
+  "id": "AP_A4_APPROF_ORLI",
+  "inizio": 1305.1,
+  "durata": 46.2,
+  "titolo": "AP_A4_APPROF_ORLI",
+  "pause_accorciate": []
+ },
+ {
+  "id": "A4c",
+  "inizio": 1351.3,
+  "durata": 146.333,
+  "titolo": "A4c",
+  "pause_accorciate": [
+   [
+    90.17,
+    91.13
+   ],
+   [
+    93.43,
+    94.33
+   ]
+  ]
+ },
+ {
+  "id": "AP_A4_APPROF_ASOLE",
+  "inizio": 1497.633,
+  "durata": 38.7,
+  "titolo": "AP_A4_APPROF_ASOLE",
+  "pause_accorciate": []
+ },
+ {
+  "id": "A4d",
+  "inizio": 1536.333,
+  "durata": 141.5,
+  "titolo": "A4d",
+  "pause_accorciate": []
+ },
+ {
+  "id": "PIL_A4",
+  "inizio": 1677.833,
+  "durata": 42.367,
+  "titolo": "PIL_A4",
+  "pause_accorciate": []
+ },
+ {
+  "id": "Q4_1",
+  "inizio": 1720.2,
+  "durata": 9.0,
+  "titolo": "Q4_1",
+  "pause_accorciate": []
+ },
+ {
+  "id": "Q4_2",
+  "inizio": 1729.2,
+  "durata": 9.0,
+  "titolo": "Q4_2",
+  "pause_accorciate": []
+ },
+ {
+  "id": "Q4_3",
+  "inizio": 1738.2,
+  "durata": 9.0,
+  "titolo": "Q4_3",
+  "pause_accorciate": []
+ },
+ {
+  "id": "Q4_4",
+  "inizio": 1747.2,
+  "durata": 9.0,
+  "titolo": "Q4_4",
+  "pause_accorciate": []
+ },
+ {
+  "id": "Q4_5",
+  "inizio": 1756.2,
+  "durata": 9.0,
+  "titolo": "Q4_5",
+  "pause_accorciate": []
+ },
+ {
+  "id": "TIT_A5",
+  "inizio": 1765.2,
+  "durata": 4.6,
+  "titolo": "TIT_A5",
+  "pause_accorciate": []
+ },
+ {
+  "id": "A5a",
+  "inizio": 1769.8,
+  "durata": 224.833,
+  "titolo": "A5a",
+  "pause_accorciate": [
+   [
+    5.73,
+    6.53
+   ],
+   [
+    91.17,
+    91.73
+   ],
+   [
+    125.17,
+    126.37
+   ]
+  ]
+ },
+ {
+  "id": "AP_A5_APPROF",
+  "inizio": 1994.633,
+  "durata": 45.5,
+  "titolo": "AP_A5_APPROF",
+  "pause_accorciate": []
+ },
+ {
+  "id": "A5b",
+  "inizio": 2040.133,
+  "durata": 396.2,
+  "titolo": "A5b",
+  "pause_accorciate": []
+ },
+ {
+  "id": "AP_A5_INS_QUALITA",
+  "inizio": 2436.333,
+  "durata": 44.9,
+  "titolo": "AP_A5_INS_QUALITA",
+  "pause_accorciate": []
+ },
+ {
+  "id": "MAP_A5",
+  "inizio": 2481.233,
+  "durata": 79.4,
+  "titolo": "MAP_A5",
+  "pause_accorciate": []
+ },
+ {
+  "id": "PIL_A5",
+  "inizio": 2560.633,
+  "durata": 35.9,
+  "titolo": "PIL_A5",
+  "pause_accorciate": []
+ },
+ {
+  "id": "Q5_1",
+  "inizio": 2596.533,
+  "durata": 9.0,
+  "titolo": "Q5_1",
+  "pause_accorciate": []
+ },
+ {
+  "id": "Q5_2",
+  "inizio": 2605.533,
+  "durata": 9.0,
+  "titolo": "Q5_2",
+  "pause_accorciate": []
+ },
+ {
+  "id": "Q5_3",
+  "inizio": 2614.533,
+  "durata": 9.0,
+  "titolo": "Q5_3",
+  "pause_accorciate": []
+ },
+ {
+  "id": "Q5_4",
+  "inizio": 2623.533,
+  "durata": 9.0,
+  "titolo": "Q5_4",
+  "pause_accorciate": []
+ },
+ {
+  "id": "Q5_5",
+  "inizio": 2632.533,
+  "durata": 9.0,
+  "titolo": "Q5_5",
+  "pause_accorciate": []
+ },
+ {
+  "id": "GLOSS",
+  "inizio": 2641.533,
+  "durata": 56.267,
+  "titolo": "GLOSS",
+  "pause_accorciate": []
+ },
+ {
+  "id": "RIPASSO",
+  "inizio": 2697.8,
+  "durata": 51.067,
+  "titolo": "RIPASSO",
+  "pause_accorciate": []
+ },
+ {
+  "id": "MAP_FIN",
+  "inizio": 2748.867,
+  "durata": 33.3,
+  "titolo": "MAP_FIN",
+  "pause_accorciate": []
+ },
+ {
+  "id": "VER_intro",
+  "inizio": 2782.167,
+  "durata": 12.0,
+  "titolo": "VER_intro",
+  "pause_accorciate": []
+ },
+ {
+  "id": "VER_01",
+  "inizio": 2794.167,
+  "durata": 11.0,
+  "titolo": "VER_01",
+  "pause_accorciate": []
+ },
+ {
+  "id": "VER_02",
+  "inizio": 2805.167,
+  "durata": 11.0,
+  "titolo": "VER_02",
+  "pause_accorciate": []
+ },
+ {
+  "id": "VER_03",
+  "inizio": 2816.167,
+  "durata": 11.0,
+  "titolo": "VER_03",
+  "pause_accorciate": []
+ },
+ {
+  "id": "VER_04",
+  "inizio": 2827.167,
+  "durata": 11.0,
+  "titolo": "VER_04",
+  "pause_accorciate": []
+ },
+ {
+  "id": "VER_05",
+  "inizio": 2838.167,
+  "durata": 11.0,
+  "titolo": "VER_05",
+  "pause_accorciate": []
+ },
+ {
+  "id": "VER_06",
+  "inizio": 2849.167,
+  "durata": 11.0,
+  "titolo": "VER_06",
+  "pause_accorciate": []
+ },
+ {
+  "id": "VER_07",
+  "inizio": 2860.167,
+  "durata": 11.0,
+  "titolo": "VER_07",
+  "pause_accorciate": []
+ },
+ {
+  "id": "VER_08",
+  "inizio": 2871.167,
+  "durata": 11.0,
+  "titolo": "VER_08",
+  "pause_accorciate": []
+ },
+ {
+  "id": "VER_09",
+  "inizio": 2882.167,
+  "durata": 11.0,
+  "titolo": "VER_09",
+  "pause_accorciate": []
+ },
+ {
+  "id": "VER_10",
+  "inizio": 2893.167,
+  "durata": 15.0,
+  "titolo": "VER_10",
+  "pause_accorciate": []
+ },
+ {
+  "id": "SIGLA_FIN",
+  "inizio": 2908.167,
+  "durata": 5.0,
+  "titolo": "SIGLA_FIN",
+  "pause_accorciate": []
+ },
+ {
+  "id": "COMPITI_INTRO",
+  "inizio": 2913.167,
+  "durata": 3.5,
+  "titolo": "COMPITI_INTRO",
+  "pause_accorciate": []
+ },
+ {
+  "id": "COMPITI",
+  "inizio": 2916.667,
+  "durata": 47.5,
+  "titolo": "COMPITI",
+  "pause_accorciate": []
+ }
+]

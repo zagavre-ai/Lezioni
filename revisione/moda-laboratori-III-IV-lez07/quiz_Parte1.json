@@ -1,0 +1,155 @@
+{
+ "Q1": {
+  "title": "Quiz · Il confezionamento industriale",
+  "soglia": 0.8,
+  "domande": [
+   {
+    "domanda": "Che cosa riceve il reparto di confezione all'inizio del processo?",
+    "opzioni": [
+     "Le sagome componenti del capo, legate e divise per colore o taglia, e gli accessori",
+     "Soltanto il tessuto in rotolo",
+     "Il capo già finito da controllare"
+    ],
+    "corretta": 0
+   },
+   {
+    "domanda": "Quale documento riporta le caratteristiche del prodotto e l'elenco dei materiali?",
+    "opzioni": [
+     "La scheda tecnica",
+     "La scheda del ciclo di confezione",
+     "Il capo campione"
+    ],
+    "corretta": 0
+   },
+   {
+    "domanda": "Che cos'è il capo campione?",
+    "opzioni": [
+     "Il prototipo, cioè il modello di riferimento",
+     "L'elenco delle macchine usate",
+     "La tabella delle taglie"
+    ],
+    "corretta": 0
+   },
+   {
+    "domanda": "Da quale fase comincia il lavoro operativo?",
+    "opzioni": [
+     "Dalla confezione dei particolari, come tasche, cinture e passanti",
+     "Dall'assemblaggio finale del capo",
+     "Dallo stiro finale"
+    ],
+    "corretta": 0
+   },
+   {
+    "domanda": "Quale fase conclude il ciclo di confezione industriale?",
+    "opzioni": [
+     "L'assemblaggio delle parti per ottenere il prodotto finito",
+     "La confezione dei particolari",
+     "La ricezione delle sagome"
+    ],
+    "corretta": 0
+   }
+  ]
+ },
+ "Q2": {
+  "title": "Quiz · Punti di cucitura e cuciture",
+  "soglia": 0.8,
+  "domande": [
+   {
+    "domanda": "In quante classi sono suddivisi i punti di cucitura?",
+    "opzioni": [
+     "Sei",
+     "Tre",
+     "Dieci"
+    ],
+    "corretta": 0
+   },
+   {
+    "domanda": "Quale classe indica il punto annodato, il più utilizzato per unire due lembi di tessuto?",
+    "opzioni": [
+     "Classe trecento",
+     "Classe cento",
+     "Classe seicento"
+    ],
+    "corretta": 0
+   },
+   {
+    "domanda": "In linea generale, che cosa succede se il punto è più lungo?",
+    "opzioni": [
+     "La qualità è considerata più scadente, perché la cucitura è meno elastica e meno resistente",
+     "La cucitura è sempre più resistente",
+     "La qualità non cambia"
+    ],
+    "corretta": 0
+   },
+   {
+    "domanda": "Che cosa indica la densità dei punti?",
+    "opzioni": [
+     "Quanti punti ci sono in un centimetro lineare: cinque punti al centimetro valgono più di due",
+     "La lunghezza totale del filo",
+     "Il numero di aghi della macchina"
+    ],
+    "corretta": 0
+   },
+   {
+    "domanda": "Come si eseguono le impunture a riva?",
+    "opzioni": [
+     "A una distanza di circa due-tre millimetri dalla linea di unione dei tessuti",
+     "A una distanza fino a cinque millimetri",
+     "Su due strati con cucitura aperta"
+    ],
+    "corretta": 0
+   }
+  ]
+ },
+ "Q3": {
+  "title": "Quiz · Macchine da cucire e automazione",
+  "soglia": 0.8,
+  "domande": [
+   {
+    "domanda": "Quale macchina è la più comune e esegue punti di classe trecento e quattrocento?",
+    "opzioni": [
+     "La macchina a base piana",
+     "La macchina a colonna",
+     "La macchina a monoblocco"
+    ],
+    "corretta": 0
+   },
+   {
+    "domanda": "A che cosa servono le macchine a braccio, o a base cilindrica?",
+    "opzioni": [
+     "Alle cuciture tubolari, come maniche e gambe",
+     "Solo ai bordi di maglieria",
+     "Soltanto alle asole"
+    ],
+    "corretta": 0
+   },
+   {
+    "domanda": "Che cosa fanno le tagliacuci industriali rispetto a quelle domestiche?",
+    "opzioni": [
+     "Sono costruite con materiali più resistenti per lavorare tutta la giornata",
+     "Hanno percorsi colorati per guidare l'infilatura",
+     "Permettono l'inversione di marcia per gli angoli"
+    ],
+    "corretta": 0
+   },
+   {
+    "domanda": "Quali lavorazioni esegue l'unità automatica?",
+    "opzioni": [
+     "Lavorazioni standardizzate, come tasche a filetto, asole e attaccatura dei bottoni",
+     "Il taglio del tessuto",
+     "La stesura dei cartamodelli"
+    ],
+    "corretta": 0
+   },
+   {
+    "domanda": "A che cosa servono i bordatori?",
+    "opzioni": [
+     "Ad applicare fettucce sbieche che rifiniscono i bordi",
+     "A eseguire gli orli",
+     "A stirare il capo"
+    ],
+    "corretta": 0
+   }
+  ]
+ }
+}
