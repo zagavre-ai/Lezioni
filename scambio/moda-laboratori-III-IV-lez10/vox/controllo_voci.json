@@ -1,0 +1,30 @@
+{
+ "A0_BENVENUTO": {
+  "somiglianza": 0.964,
+  "durata_s": 11.34,
+  "bordo_fine": 0.0,
+  "trascrizione": "Benvenuti alla lezione Corpini. Vedre come si progetta e si costruisce un corpino, a sacco e anatomico, con i suoi tracciati, le varianti di stile e la vestibilità.",
+  "gruppo": true
+ },
+ "A4_PILLOLA": {
+  "somiglianza": 0.979,
+  "durata_s": 19.24,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo la vestibilità è l'agio del capo rispetto al corpo in gradi. Basi a sacco da più 1 a più 5. Base anatomica da meno 1 a più 3. Corpino base anatomico e bustino 0 gradi. Il valore va sempre messo in relazione al tessuto scelto.",
+  "gruppo": true
+ },
+ "Z_VERIFICA": {
+  "somiglianza": 1.0,
+  "durata_s": 5.64,
+  "bordo_fine": 0.0,
+  "trascrizione": "Verifica finale. Rispondi alle domande. Per continuare serve almeno l'80%.",
+  "gruppo": true
+ },
+ "Z_COMPITI_INTRO": {
+  "somiglianza": 1.0,
+  "durata_s": 0.73,
+  "bordo_fine": 0.0,
+  "trascrizione": "Compiti",
+  "gruppo": true
+ }
+}
