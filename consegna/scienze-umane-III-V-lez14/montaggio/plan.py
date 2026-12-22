@@ -49,7 +49,7 @@ def build():
     def tit(n):
         D=3.5; return render_overlay('tit%d'%n,[(png(lib2.titolo_card(n,ARGS[n-1]),'tit%d'%n),D)],D,jingles=[(KIT+'suoni/titolo.wav',0.3,-4)],trans=False)
     def quiz(n):
-        D=4.7; return render_overlay('quiz%d'%n,[(png(lib2.quiz_card(n,ARGS[n-1],5),'quiz%d'%n),D)],D,jingles=[(KIT+'suoni/quiz.wav',0.5,-3)],trans=False)
+        D=3.7; return render_overlay("quiz%d"%n,[(png(lib2.quiz_card(n,ARGS[n-1],5),'quiz%d'%n),D)],D,jingles=[(KIT+'suoni/quiz.wav',0.5,-3)],trans=False)
     # ---- argomento 1
     add('T1',tit(1)); add('D1',prof_clip('D1',18.0,214.1))
     add('A1a',approf(1,'A1_APPROF',"Dalla contraddizione apparente alla merce culturale",[(1,"1947 · Max Horkheimer e Theodor Adorno · Dialettica dell'Illuminismo"),(3,"Industria: produzione seriale, standardizzata, meccanica · Cultura: unica, originale, legata all'autore"),(1,"Con la civiltà industriale cade la separazione tra tecnica e arte"),(1,"Riproduzione e diffusione più rapide, efficienti, accessibili"),(2,"Effetto diretto e indiretto: città, economia di mercato, tempo libero"),(1,"La cultura diventa una merce per un pubblico sempre più vasto")]))
@@ -83,8 +83,9 @@ def build():
     # glossario in due pagine: stati calcolati su 11 passi
     p,d,real=voice('GLOSSARIO'); tms,_=sent_times('GLOSSARIO',[1]+[2]*11,LEAD); D=LEAD+d+TAIL
     def gb(k):
-        if k<=6: return glossario_img(G[:6],k)
-        return glossario_img(G[6:],k-6,'Glossario')
+        if k<=4: return glossario_img(G[:4],k)
+        if k<=8: return glossario_img(G[4:8],k-4)
+        return glossario_img(G[8:],k-8)
     cn='GLO_%s'%tag('GLOSSARIO'); st=states_from(tms[1:],gb,D,cn)
     add('G1',render_overlay(cn,st,D,voices=[(p,LEAD)]))
     RIP=[("1 · "+ARGS[0],"Nasce nel 1947 con Horkheimer e Adorno: unione solo apparente tra industria e cultura"),("2 · "+ARGS[1],"Stampa popolare, fumetto, fotografia, musica registrata e cinema trasformano produzione e fruizione"),("3 · "+ARGS[2],"Cultura di massa; bullet theory, Scuola di Francoforte, apocalittici e integrati"),("4 · "+ARGS[3],"Nuovi media multimediali e interattivi, prosumer, fruizione on demand")]
@@ -126,8 +127,8 @@ def render_white(name,st,D,p):
     lst=B+'png/%s.txt'%name; concat_list(st,lst)
     cmd=['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',lst,'-i',KIT+'suoni/trans.wav','-i',p]
     items=[(1,0,-8,'trans'),(2,LEAD,gain_for(p),'voce')]
-    fg='[0:v]fps=30,fade=t=in:d=0.3,fade=t=out:st=%.3f:d=0.3,format=yuv420p[v];'%(D-0.3)+audio_graph(items,D,0)
-    sh(cmd+['-filter_complex',fg,'-map','[v]','-map','[aout]','-t','%.3f'%D]+ENC+[o]); return o
+    fg='[0:v]fps=30,fade=t=in:d=0.3,fade=t=out:st=%.3f:d=0.3,tpad=stop_mode=clone:stop_duration=0.6,format=yuv420p[v];'%(D-0.3)+audio_graph(items,D,0)
+    sh(cmd+['-filter_complex',fg,'-map','[v]','-map','[aout]',]+tailopt(D)+ENC+[o]); return o
 if __name__=='__main__':
     t=time.time(); C=build(); print('clip',len(C),round(time.time()-t))
     t0=0; TL=[]

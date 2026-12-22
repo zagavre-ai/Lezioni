@@ -1,0 +1,256 @@
+{
+ "materia": "Scienze umane",
+ "titolo": "L'industria culturale e la comunicazione di massa · Parte 1",
+ "durata_s": 2589.34,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "L'industria culturale e le sue origini",
+   "inizio_s": 71.051,
+   "quiz_s": 398.085
+  },
+  {
+   "n": 2,
+   "titolo": "Dalla stampa popolare al cinema e alla musica",
+   "inizio_s": 401.751,
+   "quiz_s": 1011.018
+  },
+  {
+   "n": 3,
+   "titolo": "Il Novecento: la cultura di massa e le teorie",
+   "inizio_s": 1014.685,
+   "quiz_s": 1807.218
+  },
+  {
+   "n": 4,
+   "titolo": "L'era digitale e i nuovi media",
+   "inizio_s": 1810.885,
+   "quiz_s": 2361.918
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · L'industria culturale e le sue origini",
+   "items": [
+    {
+     "p": "Perché l'unione tra industria e cultura è una contraddizione solo apparente?",
+     "a": "Perché con la civiltà industriale la tecnologia si pone al servizio della conoscenza e dell'arte",
+     "w": [
+      "Perché la cultura non ha mai avuto alcun valore economico",
+      "Perché l'industria produce solo opere uniche e originali",
+      "Perché la tecnica e l'arte sono sempre rimaste separate"
+     ],
+     "ref": "Con la civiltà industriale crolla la separazione netta tra tecnica e arte; la tecnologia si pone progressivamente al servizio della conoscenza."
+    },
+    {
+     "p": "Che cosa rappresenta l'industria culturale?",
+     "a": "L'insieme delle attività economiche legate alla produzione e alla distribuzione industrializzata di beni culturali",
+     "w": [
+      "L'insieme delle opere d'arte uniche di un autore",
+      "Il solo settore della stampa dei giornali",
+      "Un metodo per conservare i beni culturali nei musei"
+     ],
+     "ref": "Rappresenta l'insieme delle attività economiche legate alla produzione e alla distribuzione industrializzata di beni culturali."
+    },
+    {
+     "p": "A che cosa è legata l'industria, nel termine «industria culturale»?",
+     "a": "Alla produzione seriale, standardizzata e meccanica",
+     "w": [
+      "All'individualità dell'autore",
+      "All'originalità dell'opera",
+      "Al solo tempo libero"
+     ],
+     "ref": "L'industria è legata alla produzione seriale, standardizzata e meccanica."
+    },
+    {
+     "p": "In quale secolo nasce il fenomeno dell'industria culturale?",
+     "a": "Nel diciannovesimo secolo",
+     "w": [
+      "Nel diciassettesimo secolo",
+      "Nel ventunesimo secolo",
+      "Nel sedicesimo secolo"
+     ],
+     "ref": "Il fenomeno nasce nel XIX secolo."
+    },
+    {
+     "p": "Quale effetto indiretto ha l'industria culturale sulla società?",
+     "a": "Favorisce lo sviluppo urbano, l'economia di mercato e la nascita del tempo libero",
+     "w": [
+      "Impedisce la diffusione della cultura",
+      "Elimina l'economia di mercato",
+      "Riduce il tempo libero"
+     ],
+     "ref": "Agisce sulla società anche in modo indiretto, favorendo lo sviluppo urbano, l'economia di mercato e la nascita del tempo libero."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Dalla stampa popolare al cinema e alla musica",
+   "items": [
+    {
+     "p": "Che cosa distingue la stampa popolare dell'Ottocento dai giornali del Seicento?",
+     "a": "Ha una larga diffusione, mentre i giornali del Seicento erano limitati agli abbonati",
+     "w": [
+      "È destinata solo a pochi abbonati",
+      "Non pubblica mai notizie di cronaca",
+      "È venduta solo nelle biblioteche"
+     ],
+     "ref": "Nel XVII secolo i giornali erano prodotti limitati per abbonati; nell'Ottocento si sviluppa la stampa popolare a larga diffusione."
+    },
+    {
+     "p": "Perché il feuilleton è considerato antenato delle moderne serie televisive?",
+     "a": "Perché è una narrazione a puntate con personaggi ricorrenti che fidelizza il pubblico",
+     "w": [
+      "Perché è un film muto",
+      "Perché è un programma radiofonico",
+      "Perché si vende solo in volume unico"
+     ],
+     "ref": "Il romanzo d'appendice a puntate è antenato delle moderne serie TV."
+    },
+    {
+     "p": "Quali invenzioni permettono l'ascolto replicabile della musica?",
+     "a": "Il fonografo di Edison e il grammofono di Berliner",
+     "w": [
+      "Il cinematografo dei Lumière e il nickelodeon",
+      "Il dagherrotipo e il balloon",
+      "Il feuilleton e la rotativa"
+     ],
+     "ref": "Il fonografo di Thomas Edison e il grammofono di Emile Berliner permettono l'ascolto replicabile."
+    },
+    {
+     "p": "Che cosa vende l'industria discografica, a differenza di prima?",
+     "a": "Le registrazioni stesse e non più gli spartiti",
+     "w": [
+      "Soltanto gli spartiti",
+      "Soltanto i biglietti dei concerti",
+      "Soltanto gli strumenti musicali"
+     ],
+     "ref": "Si sviluppa l'industria discografica, che vende non più gli spartiti ma le registrazioni stesse."
+    },
+    {
+     "p": "Chi elabora la vera e propria grammatica cinematografica?",
+     "a": "Georges Méliès e David W. Griffith",
+     "w": [
+      "Thomas Edison e Emile Berliner",
+      "Joseph Pulitzer e Richard Outcault",
+      "Louis Daguerre e William Fox Talbot"
+     ],
+     "ref": "Grazie a Georges Méliès e a David W. Griffith nasce la vera e propria grammatica cinematografica."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Il Novecento: la cultura di massa e le teorie",
+   "items": [
+    {
+     "p": "Che cosa ha favorito la crescita dei consumi culturali nel Novecento?",
+     "a": "Il miglioramento economico delle classi popolari e l'innalzamento della scolarizzazione",
+     "w": [
+      "La chiusura delle scuole",
+      "La diminuzione del tempo libero",
+      "La fine della stampa"
+     ],
+     "ref": "Nel XX secolo i consumi culturali aumentano grazie al miglioramento economico delle classi popolari e all'innalzamento della scolarizzazione."
+    },
+    {
+     "p": "Che cosa ha creato il prolungamento degli studi?",
+     "a": "Un nuovo target specifico per il sistema produttivo: il giovane",
+     "w": [
+      "Una nuova classe sociale di aristocratici",
+      "La fine del mercato dei dischi",
+      "Un nuovo tipo di quotidiano"
+     ],
+     "ref": "Il prolungamento degli studi crea un nuovo target specifico per il sistema produttivo."
+    },
+    {
+     "p": "Che cosa sostiene la teoria della pallottola?",
+     "a": "Che i media colpiscono individui isolati e indifesi, orientandone passivamente i pensieri",
+     "w": [
+      "Che gli individui usano attivamente i media",
+      "Che i media non hanno alcun effetto",
+      "Che la cultura di massa è una democratizzazione"
+     ],
+     "ref": "I media sono messaggi che colpiscono individui isolati e indifesi, orientandone passivamente i pensieri."
+    },
+    {
+     "p": "Come considera l'industria culturale la Scuola di Francoforte?",
+     "a": "Un sistema di controllo sociale che propone prodotti mediocri per asservire l'uomo al potere",
+     "w": [
+      "Una forma di democratizzazione della cultura",
+      "Un fenomeno senza conseguenze sociali",
+      "Un ritorno al sapere aristocratico"
+     ],
+     "ref": "Critica l'industria culturale considerandola un sistema di controllo sociale che propone prodotti mediocri."
+    },
+    {
+     "p": "Per Umberto Eco, che cosa vedono gli apocalittici nella cultura di massa?",
+     "a": "La distruzione del sapere aristocratico",
+     "w": [
+      "Un allargamento democratico della base sociale",
+      "Una nuova forma di intrattenimento gratuito",
+      "Il trionfo del libro stampato"
+     ],
+     "ref": "Gli apocalittici vedono nella cultura di massa la distruzione del sapere aristocratico."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · L'era digitale e i nuovi media",
+   "items": [
+    {
+     "p": "Su che cosa si basano i nuovi media?",
+     "a": "Su tecnologie digitali e sulla connessione a una rete planetaria",
+     "w": [
+      "Su tecnologie meccaniche e sulla stampa a caratteri mobili",
+      "Sulla sola trasmissione radiofonica",
+      "Sui soli supporti cartacei"
+     ],
+     "ref": "I nuovi media si basano su tecnologie digitali e sulla connessione a una rete planetaria."
+    },
+    {
+     "p": "Che cosa significa interattività?",
+     "a": "L'utente non è più un ricevitore passivo, ma interagisce con il sistema in tempo reale",
+     "w": [
+      "L'utente può solo guardare in silenzio",
+      "L'utente usa un solo codice espressivo",
+      "L'utente riceve i contenuti solo il giorno dopo"
+     ],
+     "ref": "L'utente non è più un ricevitore passivo, ma può interagire con il sistema in tempo reale."
+    },
+    {
+     "p": "Da quali parole inglesi nasce «prosumer»?",
+     "a": "Da producer e consumer",
+     "w": [
+      "Da professional e customer",
+      "Da program e user",
+      "Da product e summer"
+     ],
+     "ref": "Parola nata dalla fusione di producer e consumer."
+    },
+    {
+     "p": "Quale rischio presenta la fruizione on demand?",
+     "a": "Il binge watching, la visione consecutiva e senza sosta di serie televisive",
+     "w": [
+      "La scomparsa dello streaming",
+      "L'obbligo di guardare un solo canale",
+      "La fine della scrittura"
+     ],
+     "ref": "Il binge watching può avere impatti negativi sull'attenzione e sulla socialità."
+    },
+    {
+     "p": "Che cos'è un ipertesto?",
+     "a": "Un testo digitale non lineare in cui si naviga seguendo i link",
+     "w": [
+      "Un testo scritto a mano",
+      "Un testo con un solo percorso di lettura",
+      "Un testo senza parole"
+     ],
+     "ref": "Ipertesti: testi digitali non lineari in cui l'utente naviga liberamente seguendo percorsi associativi attraverso il link."
+    }
+   ]
+  }
+ },
+ "t_verifica": 2514.451,
+ "t_compiti": 2529.185,
+ "parte": 1
+}

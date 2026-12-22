@@ -85,8 +85,8 @@ def prof_clip(name,a,b,states=None,cover_png=None,cover_title=None):
         fg+='[%d:v]trim=0:%.3f,setpts=PTS-STARTPTS[bg];[bg][cam]overlay=1428:148[b1];[b1][%d:v]overlay=eof_action=repeat,'%(iM+1,D,iP)
     else:
         fg+='[%d:v]fps=30,format=yuv420p[st];[st][cam]overlay=1428:148,'%iP
-    fg+='fps=30,fade=t=in:d=0.3,fade=t=out:st=%.3f:d=0.3,format=yuv420p[v];'%(D-0.3)
+    fg+='fps=30,fade=t=in:d=0.3,fade=t=out:st=%.3f:d=0.3,tpad=stop_mode=clone:stop_duration=0.6,format=yuv420p[v];'%(D-0.3)
     fg+='[ac]highpass=f=70,afftdn=nr=6:nf=-45,volume=%.2fdB,alimiter=limit=0.89:level=disabled,aformat=sample_rates=48000:channel_layouts=stereo[pa];'%srcgain()
-    fg+='[%d:a]aformat=sample_rates=48000:channel_layouts=stereo,atrim=0:1.3,afade=t=out:st=0.7:d=0.6,volume=-9dB[tr];'%iT+'[pa][tr]amix=inputs=2:normalize=0:duration=first,afade=t=out:st=%.3f:d=0.05[aout]'%(D-0.05)
-    sh(cmd+['-filter_complex',fg,'-map','[v]','-map','[aout]','-t','%.3f'%D]+ENC+[o])
+    fg+='[%d:a]aformat=sample_rates=48000:channel_layouts=stereo,atrim=0:1.3,afade=t=out:st=0.7:d=0.6,volume=-9dB[tr];'%iT+'[pa][tr]amix=inputs=2:normalize=0:duration=first,afade=t=out:st=%.3f:d=0.05,apad=pad_dur=0.2[aout]'%(D-0.05)
+    sh(cmd+['-filter_complex',fg,'-map','[v]','-map','[aout]',]+tailopt(D)+ENC+[o])
     return o

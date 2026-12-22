@@ -18,6 +18,22 @@ def voice(name):
         d=len(VT[name].split())/2.45+0.4
         sh(['ffmpeg','-v','error','-y','-f','lavfi','-i','anullsrc=r=48000:cl=stereo','-t','%.2f'%d,ph])
     return ph,dur(ph),False
+_AW={}
+def vtime(name,charpos):
+    """secondi dall'inizio della voce a cui comincia il carattere charpos del testo"""
+    t=VT[name]; p,d,real=voice(name)
+    jp=B+'vox/%s.json'%name
+    if real and os.path.exists(jp):
+        if name not in _AW:
+            W=[]
+            for sg in json.load(open(jp)):
+                for tt,w in sg['parole']:
+                    if w.startswith(' ') or not W: W.append([tt,w.strip()])
+                    else: W[-1][1]+=w
+            _AW[name]=[x for x in W if re.search(r'\w',x[1])]
+        W=_AW[name]; nw=len(t[:charpos].split()); idx=min(int(round(nw/max(1,len(t.split()))*len(W))),len(W)-1)
+        return max(0,W[idx][0]-0.08)
+    return d*charpos/max(1,len(t))
 def sent_times(name,groups,lead):
     """tempo di inizio di ogni gruppo di frasi, in secondi dall'inizio della scena (voce parte a `lead`)"""
     t=VT[name]; S=SENT(t); p,d,real=voice(name)
@@ -26,7 +42,7 @@ def sent_times(name,groups,lead):
     starts=[]
     for c in ch: starts.append(cum); cum+=c
     for n in groups:
-        out.append(lead+d*starts[k]/tot); k+=n
+        out.append(lead+vtime(name,starts[k])); k+=n
     return out,lead+d
 def png(img,name):
     p=B+'png/%s.png'%name; img.save(p); return p
@@ -43,6 +59,8 @@ def gain_for(path):
     r=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',path,'-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr
     m=re.findall(r'I:\s+(-?[\d.]+) LUFS',r); g=-16-float(m[-1]) if m and float(m[-1])>-69 else 0.0
     VOXGAIN[path]=max(-20,min(30,g)); return VOXGAIN[path]
+def tailopt(D):
+    N=int(math.ceil(D*30-1e-6)); return ['-frames:v',str(N),'-t','%.5f'%(N/30)]
 def audio_graph(items,D,first_idx):
     """items: [(input_index, delay_s, gain_db, kind)] -> filtro che dà [aout] lungo D"""
     parts=[];labs=[]
@@ -53,7 +71,7 @@ def audio_graph(items,D,first_idx):
         f+=',volume=%.2fdB'%g
         if dl>0: f+=',adelay=%d|%d'%(dl*1000,dl*1000)
         parts.append(f+'[a%d]'%k); labs.append('[a%d]'%k)
-    parts.append(''.join(labs)+'amix=inputs=%d:normalize=0:duration=longest,apad=whole_dur=%.3f,atrim=0:%.3f,afade=t=in:d=0.02,afade=t=out:st=%.3f:d=0.05[aout]'%(len(labs),D,D,D-0.05))
+    parts.append(''.join(labs)+'amix=inputs=%d:normalize=0:duration=longest,apad=whole_dur=%.3f,atrim=0:%.3f,afade=t=in:d=0.02,afade=t=out:st=%.3f:d=0.05[aout]'%(len(labs),D+0.2,D+0.2,D-0.05))
     return ';'.join(parts)
 def render_overlay(name,states,D,voices=(),jingles=(),trans=True,bg=True,cam=None,fade=True):
     """scena a schede su sfondo blu animato. states [(png,dur)], voices [(path,delay)], jingles [(path,delay,gain)]"""
@@ -71,5 +89,5 @@ def render_overlay(name,states,D,voices=(),jingles=(),trans=True,bg=True,cam=Non
     if not items:
         cmd+=['-f','lavfi','-i','anullsrc=r=48000:cl=stereo']; items.append((ai,0,0,'j'))
     fg='[0:v]trim=0:%.3f,setpts=PTS-STARTPTS[bg];[1:v]format=rgba,setpts=PTS-STARTPTS[fg];[bg][fg]overlay=eof_action=repeat,fps=30,fade=t=in:d=0.3,fade=t=out:st=%.3f:d=0.3,format=yuv420p[v];'%(D,D-0.3)+audio_graph(items,D,0)
-    sh(cmd+['-filter_complex',fg,'-map','[v]','-map','[aout]','-t','%.3f'%D]+ENC+[o])
+    sh(cmd+['-filter_complex',fg,'-map','[v]','-map','[aout]',]+tailopt(D)+ENC+[o])
     return o

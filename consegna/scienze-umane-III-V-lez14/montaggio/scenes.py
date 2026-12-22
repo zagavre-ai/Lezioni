@@ -42,9 +42,9 @@ def pillola(vn,title,groups):
 def mappa(name,vn,M,chunks,steps):
     """chunks: lista di (testo_chunk, set_da_mostrare, cur); la voce è proporzionale ai caratteri"""
     full=VT[vn]; assert ' '.join(c[0] for c in chunks)==full,(vn,' '.join(c[0] for c in chunks)[:80])
-    p,d,real=voice(vn); lead=LEAD; tot=sum(len(c[0])+1 for c in chunks); cum=0; st=[]; shown=set()
+    p,d,real=voice(vn); lead=LEAD; cum=0; st=[]; shown=set()
     for i,(t,add,cur) in enumerate(chunks):
-        shown|=add; a=lead+d*cum/tot; cum+=len(t)+1; b=lead+d*cum/tot
+        shown|=add; a=lead+vtime(vn,cum); cum+=len(t)+1; b=lead+(vtime(vn,cum) if i<len(chunks)-1 else d)
         if i==0: a=0
         st.append((png(mapimg(M,set(shown),cur).convert('RGB'),'%s_%d'%(name,i)),b-a))
     st.append((png(mapimg(M,set(shown),None).convert('RGB'),'%s_full'%name),0.7+4.0))
@@ -55,6 +55,6 @@ def mappa(name,vn,M,chunks,steps):
     lst=B+'png/%s.txt'%cname; concat_list(st,lst)
     cmd=['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',lst,'-i',KIT+'suoni/trans.wav','-i',p,'-i',KIT+'suoni/titolo.wav']
     items=[(1,0,-8,'trans'),(2,lead,gain_for(p),'voce'),(3,D-4.0+0.9,-10,'j')]
-    fg='[0:v]fps=30,fade=t=in:d=0.3,fade=t=out:st=%.3f:d=0.3,format=yuv420p[v];'%(D-0.3)+audio_graph(items,D,0)
-    sh(cmd+['-filter_complex',fg,'-map','[v]','-map','[aout]','-t','%.3f'%D]+ENC+[o]); return o
+    fg='[0:v]fps=30,fade=t=in:d=0.3,fade=t=out:st=%.3f:d=0.3,tpad=stop_mode=clone:stop_duration=0.6,format=yuv420p[v];'%(D-0.3)+audio_graph(items,D,0)
+    sh(cmd+['-filter_complex',fg,'-map','[v]','-map','[aout]',]+tailopt(D)+ENC+[o]); return o
 def maprow(M,ids_edges): return ids_edges
