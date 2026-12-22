@@ -2,7 +2,12 @@
  "tag": "moda-laboratori-III-IV-lez08",
  "parti": {},
  "manca": "montaggio non iniziato. Fatto: materiali scaricati, trascrizione del video (75 min, 577 frasi), 4 mappe e test Excel (10 domande) letti. Prossimi passi: tagli, card dal PDF allineate al parlato, scene, testi_voci.json e immagini.json. Durata prevista: due Parti.",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "22/12 08:44",
+   "testo": "voci e immagini da generare: 21 voci in testi_voci.json, 5 acquerelli in immagini.json sul ramo voci-moda-laboratori-III-IV-lez08. Mancano ancora i quiz da approvare (20 domande), li mando a parte."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -14,5 +19,5 @@
    "testo": "21/12 21:30 piano: 4 argomenti (misure, taglie e vestibilità, elementi del capo, fodere e fettucce). Titoli delle mappe non sono domande: li scriverò con parole della prof. Anomalie finora: nelle slide ';;' doppi e 'v.v..'. Voci e immagini arriveranno in un solo invio."
   }
  ],
- "aggiornato": "2026-12-21 20:56:54"
+ "aggiornato": "2026-12-22 08:44:55"
 }
