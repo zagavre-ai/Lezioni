@@ -1,0 +1,257 @@
+{
+ "materia": "Scienze umane",
+ "titolo": "La religione nella società contemporanea",
+ "durata_s": 2502.63,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "La religione come fenomeno universale",
+   "inizio_s": 76.034,
+   "quiz_s": 455.735
+  },
+  {
+   "n": 2,
+   "titolo": "La religione per i sociologi classici",
+   "inizio_s": 460.235,
+   "quiz_s": 1144.269
+  },
+  {
+   "n": 3,
+   "titolo": "La religione nella società di oggi",
+   "inizio_s": 1148.769,
+   "quiz_s": 1740.403
+  },
+  {
+   "n": 4,
+   "titolo": "Il fondamentalismo e la religione nell'epoca di Internet",
+   "inizio_s": 1744.903,
+   "quiz_s": 2209.437
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · La religione come fenomeno universale",
+   "items": [
+    {
+     "p": "Quali sono le quattro principali tipologie di religione indicate dal docente?",
+     "a": "Monoteistiche, politeistiche, animistiche e panteistiche",
+     "w": [
+      "Cristiane, islamiche, ebraiche e buddiste",
+      "Antiche, moderne, locali e globali",
+      "Naturali, scientifiche, sociali e politiche"
+     ],
+     "ref": "Le principali tipologie: monoteistiche, politeistiche, animistiche, panteistiche."
+    },
+    {
+     "p": "Che cosa afferma la religione animistica?",
+     "a": "Che ogni cosa sia animata",
+     "w": [
+      "Che esista un solo dio",
+      "Che esistano più dei",
+      "Che la divinità coincida con la natura"
+     ],
+     "ref": "Animistiche: fondate sulla convinzione che ogni cosa sia animata."
+    },
+    {
+     "p": "Quale disciplina analizza i meccanismi cognitivi ed emozionali dell'esperienza religiosa?",
+     "a": "La psicologia",
+     "w": [
+      "La sociologia",
+      "L'antropologia",
+      "La storia"
+     ],
+     "ref": "Psicologia: analizza i meccanismi cognitivi ed emozionali legati all'esperienza religiosa."
+    },
+    {
+     "p": "Che cosa è la «dimensione ultrasensibile»?",
+     "a": "La credenza in una dimensione oltre l'esperienza dei sensi, accettata per fede",
+     "w": [
+      "Una prova scientifica dell'esistenza di Dio",
+      "Un rito collettivo",
+      "Un'organizzazione sociale"
+     ],
+     "ref": "Ogni religione si caratterizza per la credenza in una dimensione che va oltre l'esperienza dei sensi."
+    },
+    {
+     "p": "Quale affermazione sulla religione come fenomeno è corretta?",
+     "a": "Non esiste alcuna società umana senza una qualche forma di religione",
+     "w": [
+      "Esiste solo nelle società antiche",
+      "Ha sempre una sola forma",
+      "È presente solo nelle società industriali"
+     ],
+     "ref": "Un fenomeno universale: non esiste alcuna società umana che non abbia elaborato una qualche forma di religione."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · La religione per i sociologi classici",
+   "items": [
+    {
+     "p": "Per Auguste Comte la religione è destinata a essere superata da quale stadio?",
+     "a": "Dallo stadio scientifico o positivo",
+     "w": [
+      "Dallo stadio teologico",
+      "Dallo stadio capitalistico",
+      "Dallo stadio rituale"
+     ],
+     "ref": "Comte: destinata a essere superata dallo stadio scientifico o positivo."
+    },
+    {
+     "p": "Quale espressione usa Karl Marx per definire la religione?",
+     "a": "L'oppio dei popoli",
+     "w": [
+      "Il sale della terra",
+      "Lo specchio della società",
+      "Il motore della storia"
+     ],
+     "ref": "Marx: la religione è definita «l'oppio dei popoli»."
+    },
+    {
+     "p": "Su quale separazione si fonda la religione secondo Émile Durkheim?",
+     "a": "Tra sacro e profano",
+     "w": [
+      "Tra ricchi e poveri",
+      "Tra chiesa e setta",
+      "Tra fede e scienza"
+     ],
+     "ref": "Durkheim: separazione tra «sacro» e «profano»."
+    },
+    {
+     "p": "Che cosa ha spinto i credenti calvinisti a cercare il successo nel lavoro, secondo Max Weber?",
+     "a": "La ricerca del segno del favore divino, per la dottrina della doppia predestinazione",
+     "w": [
+      "Il desiderio di ricchezza fine a se stessa",
+      "L'obbligo imposto dallo Stato",
+      "La paura della povertà"
+     ],
+     "ref": "Weber: la doppia predestinazione ha spinto i credenti a cercare il segno del favore divino nel successo lavorativo."
+    },
+    {
+     "p": "Come Ernst Troeltsch descrive la setta?",
+     "a": "Un gruppo di persone che si aggregano volontariamente, con un forte fervore e spesso critico verso la società",
+     "w": [
+      "Un'istituzione universale che accoglie i membri per nascita",
+      "Un'organizzazione che cerca compromessi con il mondo esterno",
+      "Un gruppo senza alcuna organizzazione"
+     ],
+     "ref": "Setta: gruppo formato da persone che si aggregano volontariamente."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · La religione nella società di oggi",
+   "items": [
+    {
+     "p": "Che cosa sancisce il principio di laicità?",
+     "a": "L'autonomia della politica e della scienza da ogni credo religioso",
+     "w": [
+      "La superiorità di una religione sulle altre",
+      "Il divieto di ogni religione",
+      "Il controllo della Chiesa sulla politica"
+     ],
+     "ref": "Laicizzazione: autonomia della politica e della scienza da ogni credo religioso."
+    },
+    {
+     "p": "Che cosa descrive la secolarizzazione?",
+     "a": "Cultura, valori e comportamenti sociali che si emancipano dal controllo delle istituzioni ecclesiastiche",
+     "w": [
+      "L'aumento dei luoghi di culto",
+      "La diffusione di una sola religione",
+      "L'uguaglianza delle religioni davanti alla legge"
+     ],
+     "ref": "Secolarizzazione: ci si emancipa dal controllo delle istituzioni ecclesiastiche."
+    },
+    {
+     "p": "Che cosa produce il pluralismo, secondo Peter Berger?",
+     "a": "La religione diventa un'opzione privata e una scelta personale",
+     "w": [
+      "La scomparsa della religione",
+      "Una religione unica per tutti",
+      "Il rafforzamento della tradizione"
+     ],
+     "ref": "Berger: la coesistenza di più fedi trasforma la religione in un'opzione privata."
+    },
+    {
+     "p": "Che cosa indica Thomas Luckmann con «religione invisibile»?",
+     "a": "Una religiosità personale, legata all'interiorità, fuori dalle istituzioni tradizionali",
+     "w": [
+      "Una religione segreta e proibita",
+      "Una religione solo online",
+      "Una religione di Stato"
+     ],
+     "ref": "Luckmann: religiosità come fatto personale, fuori dalle istituzioni tradizionali."
+    },
+    {
+     "p": "Che cos'è il «sacro fatto in casa» di Franco Ferrarotti?",
+     "a": "Un credo personale che mescola contenuti di religioni diverse",
+     "w": [
+      "Il culto praticato solo in famiglia",
+      "Il rifiuto di ogni credenza",
+      "La tradizione religiosa dei genitori"
+     ],
+     "ref": "Ferrarotti: individui che creano un proprio credo mescolando contenuti di religioni diverse."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Il fondamentalismo e la religione nell'epoca di Internet",
+   "items": [
+    {
+     "p": "Che cosa propugna il fondamentalismo religioso?",
+     "a": "Un ritorno radicale ai fondamenti di una dottrina ritenuti infallibili",
+     "w": [
+      "L'adattamento della fede alla modernità",
+      "La separazione tra Stato e Chiesa",
+      "La tolleranza tra le religioni"
+     ],
+     "ref": "Fondamentalismo: ritorno radicale ai «fondamenti» originari di una dottrina."
+    },
+    {
+     "p": "Dove si è sviluppato soprattutto il fondamentalismo cristiano?",
+     "a": "Nel protestantesimo americano",
+     "w": [
+      "Nel cattolicesimo europeo",
+      "Nel buddismo",
+      "Nell'ebraismo"
+     ],
+     "ref": "Fondamentalismo cristiano: sviluppatosi soprattutto nel protestantesimo americano."
+    },
+    {
+     "p": "Su che cosa mira a basare gli ordini politici il fondamentalismo islamico?",
+     "a": "Sulla rigida applicazione della shari'a",
+     "w": [
+      "Sulla separazione tra religione e politica",
+      "Sul pluralismo religioso",
+      "Sulla secolarizzazione"
+     ],
+     "ref": "Fondamentalismo islamico: ordini politici basati sulla rigida applicazione della shari'a."
+    },
+    {
+     "p": "Che cos'è la «religion online»?",
+     "a": "L'uso della Rete da parte delle religioni tradizionali per diffondere i propri messaggi",
+     "w": [
+      "Una nuova religiosità vissuta solo nello spazio virtuale",
+      "La Rete vista come luogo carico di significati spirituali",
+      "La fine di ogni religione tradizionale"
+     ],
+     "ref": "Religion online: l'uso della Rete da parte delle religioni tradizionali."
+    },
+    {
+     "p": "Che cosa è la «online religion»?",
+     "a": "Una nuova forma di religiosità interamente vissuta nello spazio virtuale",
+     "w": [
+      "La trasmissione in streaming delle celebrazioni",
+      "La vendita online di oggetti sacri",
+      "La pubblicazione di documenti religiosi"
+     ],
+     "ref": "Online religion: religiosità interamente vissuta nello spazio virtuale."
+    }
+   ]
+  }
+ },
+ "t_verifica": 2393.837,
+ "t_compiti": 2407.537,
+ "verifica": "verifica_finale.json",
+ "compiti": "compiti.json"
+}
