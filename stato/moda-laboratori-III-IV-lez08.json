@@ -1,6 +1,10 @@
 {
  "tag": "moda-laboratori-III-IV-lez08",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "montaggio non iniziato. Fatto: materiali scaricati, trascrizione del video (75 min, 577 frasi), 4 mappe e test Excel (10 domande) letti. Prossimi passi: tagli, card dal PDF allineate al parlato, scene, testi_voci.json e immagini.json. Durata prevista: due Parti.",
  "serve_master": [
   {
@@ -25,7 +29,11 @@
   {
    "quando": "22/12 15:35",
    "testo": "Voci e acquerelli ricevuti e controllati (trascrizione ok). Scene Kore rese con le voci vere. Slide prof rifatte (correzione schede e parole chiave). In corso: montaggio tondo+audio della prof (circa 40 min), poi codifica Parte 1 e 2, dispensa, controllo rapido."
+  },
+  {
+   "quando": "22/12 17:47",
+   "testo": "Consegna sul ramo revisione-moda-laboratori-III-IV-lez08, cartella consegna/moda-laboratori-III-IV-lez08. Controllo rapido ESITO OK. Vedi RAPPORTO_REVISIONE.md (punti non verificati)."
   }
  ],
- "aggiornato": "2026-12-22 15:35:37"
+ "aggiornato": "2026-12-22 17:47:42"
 }
