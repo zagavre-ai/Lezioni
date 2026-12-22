@@ -7,7 +7,7 @@ from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import A4, landscape
 O = '/home/user/w/out'; D = f'{O}/disp'; os.makedirs(D, exist_ok=True)
 W, H = landscape(A4)
-def plain(s): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s or ''))).strip()
+def plain(s): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'</?(b|i|em|strong|span)[^>]*>', '', s or '')))).strip()
 def lat(s): return s.encode('latin-1', 'replace').decode('latin-1').replace('?', ' ') if s else ''
 def pj(pid):
     p = f'{O}/np/{pid}.json'; return json.load(open(p if os.path.exists(p) else f'{O}/{pid}.json'))
@@ -17,6 +17,7 @@ def pagine_video(tl):
     for p, st, d in tl:
         if p in ('SIG', 'SF', 'D0'): continue
         j = pj(p); P = j.get('P', {})
+        if not P and p[0] != 'D': continue
         if p == 'C': out.append((1, st + min(6, d - 3), [P['titolo']] + P['sotto'].split('\n')))
         elif p[0] == 'D':
             sl = j['slides']
@@ -32,10 +33,9 @@ def pagine_video(tl):
                 te = max(i['t1'] for i in pg['items']) + 0.5
                 out.append((P['pagina'] + (k if p in ('G', 'CP') else 0), st + min(te, d - 2.5), tt))
         elif p[0] == 'Q' or p == 'V':
-            for q in j['domande']:
-                tq = q['t0'] + (q['t2'] - q['t0']) - 1.0 if p == 'V' else q['t0'] + (q['t2'] - q['t0']) * 0 + (q['t1'] - q['t0']) + 0.8
-                pg = (P['domande'][j['domande'].index(q)])['pagina']
-                out.append((pg, st + min(tq, d - 2.5), [q['testo']] + q['opz']))
+            for q in P['domande']:
+                tq = (q['t2'] - 1.0) if p == 'V' else q['t1'] + 0.8
+                out.append((q['pagina'], st + min(tq, d - 2.5), [q['testo']] + q['opz']))
         elif p == 'CPI': out.append((P.get('pagina', 0) or 0, st + 2.0, [P['num'], P['titolo']]))
     return out
 def dispensa(video, tl, out_pdf, materia=C.MATERIA, titolo=C.TITOLO):
@@ -68,7 +68,9 @@ def mappe_pdf(tl, out_pdf, titolo=C.TITOLO, materia=C.MATERIA):
     still_cover(f'{D}/cover_mappe.jpg', materia, titolo, 'MAPPE · ' + materia.upper(), None)
     items = [(f'{D}/cover_mappe.jpg', ['MAPPE', materia, titolo])]
     for pid in ['M1', 'M2', 'M3', 'M4', 'MF']:
-        j = pj(pid); P = j['P']; tf = max(n['t1'] for n in P['nodi']) + 1.0
+        j = pj(pid)
+        if 'P' not in j: continue
+        P = j['P']; tf = max(n['t1'] for n in P['nodi']) + 1.0
         f = f'{D}/map_{pid}.jpg'; still('/home/user/w/prod/mappa.html', P, tf, f)
         items.append((f, [P['label'], P['domanda']] + [plain(' '.join(n['righe'])) for n in P['nodi']]))
     for f, tx in items:
