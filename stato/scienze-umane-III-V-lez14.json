@@ -1,6 +1,10 @@
 {
  "tag": "scienze-umane-III-V-lez14",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -25,7 +29,11 @@
   {
    "quando": "21/12 12:01",
    "testo": "pronta, attende voci Kore (testi_voci.json su voci-scienze-umane-III-V-lez14); montaggio a segnaposto 41 min fatto"
+  },
+  {
+   "quando": "22/12 09:58",
+   "testo": "consegnata su revisione-scienze-umane-III-V-lez14: 43 min, controllo rapido OK, jingle OK, rapporto con limiti"
   }
  ],
- "aggiornato": "2026-12-21 12:02:02"
+ "aggiornato": "2026-12-22 09:58:40"
 }
