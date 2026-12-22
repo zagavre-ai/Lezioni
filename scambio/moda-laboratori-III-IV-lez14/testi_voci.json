@@ -1,0 +1,202 @@
+[
+ {
+  "nome": "W_BENVENUTO",
+  "testo": "Benvenuti alla lezione sulle taglie. Vediamo che cos'è il piano taglie e come si sviluppano le taglie con il sistema scalare, il sistema conformato e il sistema calibrato. Poi studiamo lo sviluppo manuale e lo sviluppo informatizzato, con il software CAD, cioè il software per la realizzazione digitale dei modelli."
+ },
+ {
+  "nome": "TORNA",
+  "testo": "Ora torniamo dalla professoressa."
+ },
+ {
+  "nome": "A1_APPROF",
+  "testo": "Perché le aziende scelgono un numero limitato di taglie? Perché non possono produrre capi con misure perfette per ogni singolo cliente. Scelgono poche taglie, con le loro misure anatomiche: è il piano taglie. Poi, da un capo prototipo ben collaudato, la taglia base, ottengono tutte le altre con lo sviluppo taglie. Il sistema scalare lega la taglia alla statura: se la taglia cresce, cresce anche l'altezza. Ma con l'età la statura spesso non cambia, mentre le circonferenze aumentano sensibilmente. Per questo il sistema scalare è il più usato nell'abbigliamento femminile mass-market: mantiene sostenibili i costi di produzione."
+ },
+ {
+  "nome": "A2_APPROF",
+  "testo": "Quanto cambia un capo da una taglia alla successiva? Nel sistema scalare la semicirconferenza torace varia di due centimetri, cioè venti millimetri. Questa misura si ripartisce sul perimetro del modello: di norma dieci millimetri al davanti e dieci millimetri al dietro. Per la statura, la differenza tra le taglie è di solito cinque centimetri, suddivisi per le unità antropometriche: ogni livello del corpo cresce in modo proporzionale. E i metodi? Il metodo P uno, il più diffuso, sposta il tracciato rispetto alla linea dello scollo. Il metodo P due, rispetto alla linea del petto o delle spalle. Il metodo C si muove sulla linea del centro, con il fianco fermo. Il metodo F si muove sulla linea del fianco, con il centro fermo."
+ },
+ {
+  "nome": "A3_APPROF",
+  "testo": "Come si vestono persone di altezze e corporature diverse? Con il sistema conformato, usato soprattutto nell'abbigliamento classico maschile. Si divide la popolazione per altezza: extracorta, centocinquantotto centimetri; corta, centosessantatré; regolare, centosessantotto; lunga, centosettantaquattro; extralunga, centottanta. E per conformazione, con il valore drop, la differenza tra torace e vita: snella, meno sette; normale, meno quattro; tozza, meno uno; obesa, più due. Si arriva a venti capi per ogni singola taglia, ma i costi sono più elevati. Il sistema calibrato è la via intermedia: lo usano le grandi aziende di abbigliamento classico femminile, senza regole fisse, con aliquote differenziate per le taglie superiori alla base."
+ },
+ {
+  "nome": "A4_APPROF",
+  "testo": "Come si ottengono le sagome su cartoncino? Nello sviluppo manuale la precisione è garantita da una linea obliqua di controllo, che unisce i punti ottenuti con lo spostamento verticale e con quello orizzontale. Poi, con tutte le taglie sovrapposte nel grafico, si esegue lo scorporo delle sagome. Con il metodo del punteruolo si rilevano le sagome dal grafico, segnando i punti estremi e i raccordi di ogni taglia. Con il metodo del contorno si taglia il perimetro della taglia più grande, lo si copia su cartoncino e si ripete per tutte le altre. Il metodo misto unisce i due: si tagliano le parti più semplici del contorno e si fora il grafico con il punteruolo dove il taglio è difficoltoso."
+ },
+ {
+  "nome": "A5_APPROF",
+  "testo": "E con il computer? Nello sviluppo informatizzato si sceglie prima l'orientamento della sagoma, in verticale o in orizzontale. Se la sagoma è verticale, la larghezza varia sull'asse orizzontale x e i livelli di altezza sull'asse verticale y. Se è orizzontale, le funzioni dei due assi si invertono. Il tecnico compila la scheda valori, con le aliquote di spostamento per ogni punto. Un esempio è il punto ventinove, tra giro ascella e fianco. Con la sagoma verticale: sette millimetri in larghezza, d x, e zero millimetri in altezza, d y. Con la sagoma orizzontale: zero millimetri in larghezza e sette millimetri in altezza."
+ },
+ {
+  "nome": "R_P1",
+  "testo": "Il piano taglie è l'insieme delle misure anatomiche di un numero limitato di taglie. Lo sviluppo taglie trasforma la taglia base nelle altre taglie. Il sistema scalare lega la taglia alla statura. Il sistema conformato divide la popolazione per altezza e conformazione. Il sistema calibrato è una via intermedia tra conformato e scalare."
+ },
+ {
+  "nome": "R_P2",
+  "testo": "Da una taglia alla successiva la semicirconferenza torace varia di due centimetri, cioè venti millimetri. Dieci millimetri vanno al davanti e dieci millimetri al dietro. La differenza di statura è di solito cinque centimetri, suddivisi per le unità antropometriche. Le linee verticali di riferimento si chiamano start. Il metodo P uno si muove rispetto alla linea dello scollo; il metodo P due, rispetto alla linea del petto o delle spalle. Il metodo C si muove sul centro con il fianco fermo; il metodo F si muove sul fianco con il centro fermo."
+ },
+ {
+  "nome": "R_P3",
+  "testo": "Il sistema conformato divide la popolazione per altezza e per conformazione. Il valore drop è la differenza tra torace e vita. Per il cambio di drop, l'aliquota di due centimetri si distribuisce sulla vita del dietro e sulla vita del davanti. Per il cambio di statura, cinque centimetri divisi per otto unità antropometriche: zero virgola sei centimetri per livello. Il sistema calibrato è la via intermedia, con aliquote differenziate."
+ },
+ {
+  "nome": "R_P4",
+  "testo": "Nello sviluppo manuale il diritto filo è la linea di start. Le linee verticali portano le aliquote di livello; le linee perpendicolari allo start portano le aliquote di larghezza. La linea obliqua di controllo unisce i punti ottenuti. Lo scorporo delle sagome si fa con il punteruolo, con il contorno o con il metodo misto."
+ },
+ {
+  "nome": "R_P5",
+  "testo": "Prima si sceglie l'orientamento della sagoma: verticale o orizzontale. Con la sagoma verticale, l'asse x gestisce le larghezze e l'asse y i livelli di altezza. La scheda valori contiene le aliquote di spostamento per ogni punto del modello. d x e d y sono le differenze dalla taglia base; d d x e d d y, dalla taglia immediatamente precedente. d l e d d l indicano differenze di lunghezza. Grigio o nero: progressione lineare. Rosso: taglia di rottura."
+ },
+ {
+  "nome": "GLOSSARIO",
+  "testo": "Glossario. Piano taglie: il numero limitato di taglie, con le relative misure anatomiche. Sviluppo taglie: il processo che trasforma la taglia base nelle altre taglie. Aliquota: la misura di spostamento di un punto del modello. Sistema scalare: sviluppo basato sulla proporzionalità tra taglia e statura. Sistema conformato: sviluppo che divide la popolazione per altezza e conformazione. Sistema calibrato: via intermedia tra il sistema conformato e il sistema scalare. Drop: la differenza tra torace e vita. Start: le linee verticali di riferimento dello sviluppo. Diritto filo: la linea di start dello sviluppo manuale. Scorporo delle sagome: ricavare le singole sagome su cartoncino. Scheda valori: la tabella con le aliquote di spostamento per ogni punto del modello. Taglia di rottura: il punto in cui lo sviluppo non segue una progressione costante. CAD: il software per la realizzazione digitale dei modelli."
+ },
+ {
+  "nome": "RIPASSO_FINALE",
+  "testo": "Ripasso finale. Primo argomento: il piano taglie e i tre sistemi. Il piano taglie è l'insieme delle misure di un numero limitato di taglie; il sistema scalare lega taglia e statura, il conformato divide per altezza e conformazione, il calibrato è la via intermedia. Secondo argomento: lo sviluppo scalare. Due centimetri, cioè venti millimetri, sulla semicirconferenza torace, dieci al davanti e dieci al dietro; e i metodi P uno, P due, C ed F. Terzo argomento: conformato e calibrato. Cinque altezze, il valore drop come differenza tra torace e vita, il cambio di drop e il cambio di statura, con zero virgola sei centimetri per livello. Quarto argomento: lo sviluppo manuale. Diritto filo come linea di start, linea obliqua di controllo, e lo scorporo con punteruolo, contorno o metodo misto. Quinto argomento: lo sviluppo informatizzato. Orientamento della sagoma, assi x e y, scheda valori, parametri d x, d y, d l, d d x, d d y e d d l, e taglia di rottura in rosso."
+ },
+ {
+  "nome": "MAPPA_FINALE",
+  "testo": "La mappa dei sistemi di taglie e dell'obiettivo dello sviluppo. La mappa della classificazione antropometrica e del drop. La mappa dell'esecuzione dello sviluppo taglie. La mappa dei metodi di spostamento e dei parametri CAD."
+ },
+ {
+  "nome": "COMPITI",
+  "testo": "Compito uno. Che cosa si intende per piano taglie e sviluppo taglie? Confronta i tre principali sistemi di gradazione: sistema scalare, sistema conformato e sistema calibrato, evidenziandone caratteristiche, vantaggi e limiti. Compito due. Spiega come avviene lo sviluppo nel sistema scalare, descrivendo: la distribuzione delle aliquote; la variazione delle semicirconferenze e della statura; i principali metodi di sviluppo, P uno, P due, C ed F. Compito tre. Illustra il sistema conformato, soffermandoti sulla classificazione per: altezza; conformazione, drop; differenze tra abbigliamento maschile e femminile. Spiega inoltre come si gestiscono il cambio di drop e il cambio di statura. Compito quattro. Descrivi le differenze tra sviluppo manuale e sviluppo informatizzato, CAD, delle taglie, indicando: linee di start; scheda valori; parametri d x, d y, d l, d d x, d d y e d d l; vantaggi dell'informatizzazione. Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti."
+ },
+ {
+  "nome": "M1_N01",
+  "testo": "Sistemi di taglie e obiettivo dello sviluppo."
+ },
+ {
+  "nome": "M1_N02",
+  "testo": "Obiettivo dello sviluppo."
+ },
+ {
+  "nome": "M1_N03",
+  "testo": "Trasformare una taglia base in altre taglie mantenendo: proporzioni, vestibilità, comfort."
+ },
+ {
+  "nome": "M1_N04",
+  "testo": "Sistema scalare."
+ },
+ {
+  "nome": "M1_N05",
+  "testo": "Basato sulla proporzionalità tra taglia e statura. Utilizzato soprattutto nell'abbigliamento femminile mass-market. Costi contenuti. Criticità: con l'età aumentano le circonferenze ma non la statura."
+ },
+ {
+  "nome": "M1_N06",
+  "testo": "Sistema conformato."
+ },
+ {
+  "nome": "M1_N07",
+  "testo": "Considera contemporaneamente: statura, corporatura. Tipico dell'abbigliamento maschile classico. Massima precisione. Costi elevati."
+ },
+ {
+  "nome": "M1_N08",
+  "testo": "Sistema calibrato."
+ },
+ {
+  "nome": "M1_N09",
+  "testo": "Soluzione intermedia. Molto usato nell'abbigliamento femminile classico. Utilizza aliquote differenziate. Adatto anche alle taglie forti."
+ },
+ {
+  "nome": "M2_N01",
+  "testo": "Classificazione antropometrica e drop."
+ },
+ {
+  "nome": "M2_N02",
+  "testo": "Suddivisione per altezza."
+ },
+ {
+  "nome": "M2_N03",
+  "testo": "Categorie comprese tra: extracorta, centocinquantotto centimetri; extralunga, centottanta centimetri."
+ },
+ {
+  "nome": "M2_N04",
+  "testo": "Valore drop."
+ },
+ {
+  "nome": "M2_N05",
+  "testo": "Differenza tra: torace e vita."
+ },
+ {
+  "nome": "M2_N06",
+  "testo": "Conformazioni maschili."
+ },
+ {
+  "nome": "M2_N07",
+  "testo": "Snella, meno sette. Normale, meno quattro. Tozza, meno uno. Obesa, più due."
+ },
+ {
+  "nome": "M2_N08",
+  "testo": "Conformazioni femminili."
+ },
+ {
+  "nome": "M2_N09",
+  "testo": "Longilinea, meno dieci. Armoniosa, meno otto. Regolare, meno sei. Robusta, meno quattro. Obesa, meno due."
+ },
+ {
+  "nome": "M2_N10",
+  "testo": "Variazioni tecniche."
+ },
+ {
+  "nome": "M2_N11",
+  "testo": "Cambio di drop: intervento sulla linea vita; aliquota di due centimetri distribuita tra davanti e dietro. Cambio di statura: differenza di cinque centimetri; suddivisa nelle otto unità antropometriche; circa zero virgola sei centimetri per livello."
+ },
+ {
+  "nome": "M3_N01",
+  "testo": "Esecuzione dello sviluppo taglie."
+ },
+ {
+  "nome": "M3_N02",
+  "testo": "Metodo manuale."
+ },
+ {
+  "nome": "M3_N03",
+  "testo": "Riferimento: linea di start, generalmente il diritto filo. Procedura: linee verticali, livelli; linee orizzontali, larghezze. Controllo: linea obliqua tra punti corrispondenti delle taglie."
+ },
+ {
+  "nome": "M3_N04",
+  "testo": "Scorporo delle sagome."
+ },
+ {
+  "nome": "M3_N05",
+  "testo": "Metodo del punteruolo. Metodo del contorno. Metodo misto."
+ },
+ {
+  "nome": "M3_N06",
+  "testo": "Sviluppo CAD."
+ },
+ {
+  "nome": "M3_N07",
+  "testo": "Orientamento: sagoma verticale o orizzontale. Assi cartesiani: x, larghezze; y, livelli e altezza. Scheda valori: tabella che contiene le aliquote per ogni punto."
+ },
+ {
+  "nome": "M4_N01",
+  "testo": "Metodi di spostamento e parametri CAD."
+ },
+ {
+  "nome": "M4_N02",
+  "testo": "Metodi di spostamento."
+ },
+ {
+  "nome": "M4_N03",
+  "testo": "Metodo F, fianco: centro fermo, si muove il fianco. Metodo C, centro: fianco fermo, si muove il centro. Metodo P uno, proporzionale: il più utilizzato, punto fermo la linea dello scollo. Metodo P due: movimento riferito alla linea del petto o delle spalle."
+ },
+ {
+  "nome": "M4_N04",
+  "testo": "Parametri della scheda valori."
+ },
+ {
+  "nome": "M4_N05",
+  "testo": "d x e d y: differenze rispetto alla taglia base, asse orizzontale e verticale. d d x e d d y: differenze rispetto alla taglia immediatamente precedente. d l e d d l: differenze di lunghezza, misurate su particolari tratti o spigoli."
+ },
+ {
+  "nome": "M4_N06",
+  "testo": "Codici colore."
+ },
+ {
+  "nome": "M4_N07",
+  "testo": "Grigio o nero: progressione lineare e costante. Rosso: taglia di rottura, progressione non costante."
+ }
+]
