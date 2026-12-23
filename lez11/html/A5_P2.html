@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+#tt{position:absolute;left:60px;top:100px;width:1330px;font:800 54px/1.12 Bri;color:#2060AF}
+.card{left:60px;width:1290px}
+#ring{position:absolute;left:1492px;top:127px;width:296px;height:296px;border-radius:50%;box-sizing:border-box;border:8px solid #fff;box-shadow:0 0 0 3px #CBD5E1,0 10px 28px rgba(100,116,139,.35);background:#E8EDF4}
+#nome{position:absolute;left:1455px;top:450px;width:370px;padding:10px 0;text-align:center;background:#FFE600;color:#0B1530;font:700 30px FigB;transform:rotate(-3deg);border-radius:4px;box-shadow:0 6px 14px rgba(100,116,139,.3)}
+#ruolo{position:absolute;left:1455px;top:515px;width:370px;text-align:center;font:600 21px/1.25 FigS;color:#2060AF}
+#pk{position:absolute;left:1455px;top:610px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF;opacity:0}
+.kw{width:370px;box-sizing:border-box;padding:7px 16px;border-radius:12px;background:#FFF3BF;border:3px solid #A16207;font:600 27px/1.2 FigS;color:#0B1530;opacity:0}
+</style></head><body>
+<div class="k">BIOMOLECOLE E FATTORI ANTINUTRIZIONALI</div><div class="rule"></div>
+<div id="tt"></div><div id="ring"></div><div id="nome">Prof.ssa Piera Caputi</div><div id="ruolo">Scienza e cultura dell’alimentazione</div><div id="pk">PAROLE CHIAVE</div><div id="kws" style="position:absolute;left:1455px;top:650px;width:370px;display:flex;flex-direction:column;gap:12px"></div>
+<div class="foot" id="foot"></div><div id="cont"></div>
+<script>const D={"titolo": "Antiossidanti e radicali liberi", "slides": [{"pag": 65, "cards": [{"txt": "Le molecole bioattive o biomolecole ad azione <b>antiossidante</b> e <b>anticancerogena</b> presenti nei vegetali sono costituite da 3 gruppi principali.", "h": 220, "t": 0.4600000000001273, "kw": ["Antiossidanti", "Anticancerogene"], "top": 250, "tend": 24.160000000000174}, {"txt": "<b>Carotenoidi</b>: pigmenti di colore giallo-arancio o rosso, come ad esempio il licopene dei pomodori, che possiede capacità antiossidanti.", "h": 220, "t": 24.160000000000174, "kw": ["Carotenoidi", "Licopene"], "top": 496, "tend": 34.96000000000013}, {"txt": "<b>Polifenoli</b>: oltre 8000 biomolecole che nelle piante svolgono una funzione protettiva e di pigmentazione.", "h": 164, "t": 34.96000000000013, "kw": ["Polifenoli"], "top": 742, "tend": 70.76000000000008}], "kw": [{"t": 0.4600000000001273, "k": "Antiossidanti"}, {"t": 0.4600000000001273, "k": "Anticancerogene"}, {"t": 24.160000000000174, "k": "Carotenoidi"}, {"t": 24.160000000000174, "k": "Licopene"}, {"t": 34.96000000000013, "k": "Polifenoli"}], "t0": 0.0, "t1": 70.71000000000008}, {"pag": 66, "cards": [{"txt": "<b>Glucosinolati</b>: presenti in ortaggi come broccoli e cavoli.", "h": 107, "t": 70.76000000000008, "kw": ["Glucosinolati"], "top": 250, "tend": 84.66000000000017}, {"txt": "I benefici dati dai polifenoli e dai bioflavonoidi derivano dalle loro proprietà antiossidanti, che possono agire come <b>spazzini dei radicali liberi</b>.", "h": 220, "t": 84.66000000000017, "kw": ["Spazzini dei radicali liberi"], "top": 383, "tend": 96.96000000000012}, {"txt": "I <b>radicali liberi</b> sono atomi o molecole o complessi molecolari reattivi, caratterizzati da un elettrone chiamato <b>elettrone spaiato</b>: questa caratteristica permette loro di legarsi ad altri radicali liberi o di togliere un elettrone ad altre molecole a loro vicine.", "h": 277, "t": 96.96000000000012, "kw": ["Radicali liberi", "Elettrone spaiato"], "top": 629, "tend": 125.96000000000012}], "kw": [{"t": 70.76000000000008, "k": "Glucosinolati"}, {"t": 84.66000000000017, "k": "Spazzini dei radicali liberi"}, {"t": 96.96000000000012, "k": "Radicali liberi"}, {"t": 96.96000000000012, "k": "Elettrone spaiato"}], "t0": 70.71000000000008, "t1": 125.91000000000012}, {"pag": 67, "cards": [{"txt": "Quando vi è una produzione eccessiva di radicali liberi si ottiene lo <b>stress ossidativo</b>, causando un effetto catena che comporta il danneggiamento di cellule.", "h": 220, "t": 125.96000000000012, "kw": ["Stress ossidativo"], "top": 250, "tend": 1000000000.0}], "kw": [{"t": 125.96000000000012, "k": "Stress ossidativo"}], "t0": 125.91000000000012, "t1": 1000000000.0}], "dur": 141.06000000000012};const MAT="SCIENZA E CULTURA DELL’ALIMENTAZIONE";
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+document.getElementById('tt').textContent=D.titolo;
+const cont=document.getElementById('cont');const EV=[];
+D.slides.forEach((s,si)=>{s.cards.forEach((c,ci)=>{const e=document.createElement('div');e.className='card';e.style.top=c.top+'px';e.style.height=c.h+'px';e.innerHTML=c.txt+'<div class="dot"></div>';cont.appendChild(e);c.el=e;EV.push(c.t)});
+ s.kw.forEach((k,i)=>{const e=document.createElement('div');e.className='kw';e.textContent=k.k;document.getElementById('kws').appendChild(e);k.el=e});EV.push(s.t0);});
+window.EVT=EV;
+function render(t){let pag=D.slides[0].pag,anyk=false;
+ D.slides.forEach(s=>{const vis=(t>=s.t0-0.01)&&(t<s.t1+0.45);let fo=1;if(t>=s.t1)fo=1-ease((t-s.t1)/0.4);if(t>=s.t0&&t<s.t1)pag=s.pag;
+  s.cards.forEach(c=>{const p=ease((t-c.t)/0.5);const e=c.el;const on=(t>=c.t&&t<c.tend)&&(t<s.t1);
+   e.style.opacity=vis?(on?1:(t>=c.t?0.55:0))*fo*(t>=c.t?1:0):0;if(on)e.style.opacity=fo*p;
+   e.style.transform='translateY('+(16*(1-ease((t-c.t)/0.5)))+'px)';e.classList.toggle('on',on&&vis)});
+  s.kw.forEach(k=>{const p=ease((t-k.t-0.3)/0.4);k.el.style.opacity=vis&&t>=s.t0?p*fo:0;if(vis&&t>=k.t&&p>0)anyk=true});});
+ document.getElementById('pk').style.opacity=anyk?1:0;
+ document.getElementById('foot').textContent=MAT+' · Pagina '+pag;}
+</script></body></html>

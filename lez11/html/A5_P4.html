@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+#tt{position:absolute;left:60px;top:100px;width:1330px;font:800 54px/1.12 Bri;color:#2060AF}
+.card{left:60px;width:1290px}
+#ring{position:absolute;left:1492px;top:127px;width:296px;height:296px;border-radius:50%;box-sizing:border-box;border:8px solid #fff;box-shadow:0 0 0 3px #CBD5E1,0 10px 28px rgba(100,116,139,.35);background:#E8EDF4}
+#nome{position:absolute;left:1455px;top:450px;width:370px;padding:10px 0;text-align:center;background:#FFE600;color:#0B1530;font:700 30px FigB;transform:rotate(-3deg);border-radius:4px;box-shadow:0 6px 14px rgba(100,116,139,.3)}
+#ruolo{position:absolute;left:1455px;top:515px;width:370px;text-align:center;font:600 21px/1.25 FigS;color:#2060AF}
+#pk{position:absolute;left:1455px;top:610px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF;opacity:0}
+.kw{width:370px;box-sizing:border-box;padding:7px 16px;border-radius:12px;background:#FFF3BF;border:3px solid #A16207;font:600 27px/1.2 FigS;color:#0B1530;opacity:0}
+</style></head><body>
+<div class="k">BIOMOLECOLE E FATTORI ANTINUTRIZIONALI</div><div class="rule"></div>
+<div id="tt"></div><div id="ring"></div><div id="nome">Prof.ssa Piera Caputi</div><div id="ruolo">Scienza e cultura dell’alimentazione</div><div id="pk">PAROLE CHIAVE</div><div id="kws" style="position:absolute;left:1455px;top:650px;width:370px;display:flex;flex-direction:column;gap:12px"></div>
+<div class="foot" id="foot"></div><div id="cont"></div>
+<script>const D={"titolo": "Positivo e negativo, in eccesso o in difetto", "slides": [{"pag": 77, "cards": [{"txt": "Quando parliamo di microelementi, parliamo di un funzionamento organico all’interno del nostro corpo che può essere visto da più punti di vista.", "h": 220, "t": 0.4500000000001364, "kw": [], "top": 250, "tend": 18.85000000000023}, {"txt": "Abbiamo delle situazioni positive, delle situazioni neutre e delle situazioni negative.", "h": 164, "t": 18.85000000000023, "kw": ["Positivo", "Neutro", "Negativo"], "top": 496, "tend": 81.65000000000018}, {"txt": "Viene sottovalutata la carenza di alcuni sali minerali, di vitamine, ma viene sottovalutato anche l’eccesso.", "h": 164, "t": 81.65000000000018, "kw": ["Carenza", "Eccesso"], "top": 686, "tend": 115.66999999999993}], "kw": [{"t": 18.85000000000023, "k": "Positivo"}, {"t": 18.85000000000023, "k": "Neutro"}, {"t": 18.85000000000023, "k": "Negativo"}, {"t": 81.65000000000018, "k": "Carenza"}, {"t": 81.65000000000018, "k": "Eccesso"}], "t0": 0.0, "t1": 115.61999999999993}, {"pag": 78, "cards": [{"txt": "All’interno dei microelementi vi sono anche molecole molto nocive per il nostro corpo: dobbiamo capire anche come eliminare questi fattori antinutrizionali.", "h": 220, "t": 115.66999999999993, "kw": ["Fattori antinutrizionali"], "top": 250, "tend": 1000000000.0}], "kw": [{"t": 115.66999999999993, "k": "Fattori antinutrizionali"}], "t0": 115.61999999999993, "t1": 1000000000.0}], "dur": 145.27999999999992};const MAT="SCIENZA E CULTURA DELL’ALIMENTAZIONE";
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+document.getElementById('tt').textContent=D.titolo;
+const cont=document.getElementById('cont');const EV=[];
+D.slides.forEach((s,si)=>{s.cards.forEach((c,ci)=>{const e=document.createElement('div');e.className='card';e.style.top=c.top+'px';e.style.height=c.h+'px';e.innerHTML=c.txt+'<div class="dot"></div>';cont.appendChild(e);c.el=e;EV.push(c.t)});
+ s.kw.forEach((k,i)=>{const e=document.createElement('div');e.className='kw';e.textContent=k.k;document.getElementById('kws').appendChild(e);k.el=e});EV.push(s.t0);});
+window.EVT=EV;
+function render(t){let pag=D.slides[0].pag,anyk=false;
+ D.slides.forEach(s=>{const vis=(t>=s.t0-0.01)&&(t<s.t1+0.45);let fo=1;if(t>=s.t1)fo=1-ease((t-s.t1)/0.4);if(t>=s.t0&&t<s.t1)pag=s.pag;
+  s.cards.forEach(c=>{const p=ease((t-c.t)/0.5);const e=c.el;const on=(t>=c.t&&t<c.tend)&&(t<s.t1);
+   e.style.opacity=vis?(on?1:(t>=c.t?0.55:0))*fo*(t>=c.t?1:0):0;if(on)e.style.opacity=fo*p;
+   e.style.transform='translateY('+(16*(1-ease((t-c.t)/0.5)))+'px)';e.classList.toggle('on',on&&vis)});
+  s.kw.forEach(k=>{const p=ease((t-k.t-0.3)/0.4);k.el.style.opacity=vis&&t>=s.t0?p*fo:0;if(vis&&t>=k.t&&p>0)anyk=true});});
+ document.getElementById('pk').style.opacity=anyk?1:0;
+ document.getElementById('foot').textContent=MAT+' · Pagina '+pag;}
+</script></body></html>

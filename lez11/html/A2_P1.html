@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+#tt{position:absolute;left:60px;top:100px;width:1330px;font:800 54px/1.12 Bri;color:#2060AF}
+.card{left:60px;width:1290px}
+#ring{position:absolute;left:1492px;top:127px;width:296px;height:296px;border-radius:50%;box-sizing:border-box;border:8px solid #fff;box-shadow:0 0 0 3px #CBD5E1,0 10px 28px rgba(100,116,139,.35);background:#E8EDF4}
+#nome{position:absolute;left:1455px;top:450px;width:370px;padding:10px 0;text-align:center;background:#FFE600;color:#0B1530;font:700 30px FigB;transform:rotate(-3deg);border-radius:4px;box-shadow:0 6px 14px rgba(100,116,139,.3)}
+#ruolo{position:absolute;left:1455px;top:515px;width:370px;text-align:center;font:600 21px/1.25 FigS;color:#2060AF}
+#pk{position:absolute;left:1455px;top:610px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF;opacity:0}
+.kw{width:370px;box-sizing:border-box;padding:7px 16px;border-radius:12px;background:#FFF3BF;border:3px solid #A16207;font:600 27px/1.2 FigS;color:#0B1530;opacity:0}
+</style></head><body>
+<div class="k">LE VITAMINE</div><div class="rule"></div>
+<div id="tt"></div><div id="ring"></div><div id="nome">Prof.ssa Piera Caputi</div><div id="ruolo">Scienza e cultura dell’alimentazione</div><div id="pk">PAROLE CHIAVE</div><div id="kws" style="position:absolute;left:1455px;top:650px;width:370px;display:flex;flex-direction:column;gap:12px"></div>
+<div class="foot" id="foot"></div><div id="cont"></div>
+<script>const D={"titolo": "Le vitamine liposolubili", "slides": [{"pag": 15, "cards": [{"txt": "Le vitamine <b>liposolubili</b> sono solubili nei grassi e possono essere accumulate nel fegato e nel tessuto adiposo.", "h": 164, "t": 0.4599999999999852, "kw": ["Liposolubili", "Fegato", "Tessuto adiposo"], "top": 250, "tend": 21.359999999999992}, {"txt": "<b>Vitamina D</b> (Antirachitica): comprende D2 (ergocalciferolo) e D3 (colecalciferolo); quest’ultima viene sintetizzata nella pelle grazie ai raggi UV (ultravioletti) a partire dal 7-deidrocolesterolo.", "h": 220, "t": 21.359999999999992, "kw": ["Vitamina D", "Raggi UV = ultravioletti"], "top": 440, "tend": 38.909999999999975}, {"txt": "La carenza di vitamina D porta al <b>rachitismo</b> nei bambini e all’<b>osteomalacia</b> negli adulti.", "h": 164, "t": 38.909999999999975, "kw": ["Rachitismo", "Osteomalacia"], "top": 686, "tend": 60.20999999999999}], "kw": [{"t": 0.4599999999999852, "k": "Liposolubili"}, {"t": 0.4599999999999852, "k": "Fegato"}, {"t": 0.4599999999999852, "k": "Tessuto adiposo"}, {"t": 21.359999999999992, "k": "Vitamina D"}, {"t": 21.359999999999992, "k": "Raggi UV = ultravioletti"}], "t0": 0.0, "t1": 60.15999999999999}, {"pag": 16, "cards": [{"txt": "<b>Vitamina F</b> (Acidi Grassi Essenziali): composta da acido linoleico (omega-6) e linolenico (omega-3), contrasta i depositi di colesterolo e trigliceridi.", "h": 220, "t": 60.20999999999999, "kw": ["Vitamina F", "Omega-6 e omega-3"], "top": 250, "tend": 90.45999999999998}, {"txt": "<b>Vitamina E</b> (Tocoferolo, Antisterilità): ha una potente funzione antiossidante, proteggendo le membrane cellulari dai radicali liberi.", "h": 164, "t": 90.45999999999998, "kw": ["Vitamina E", "Antiossidante"], "top": 496, "tend": 144.01999999999998}, {"txt": "<b>Vitamina K</b> (Antiemorragica): è essenziale per la coagulazione del sangue (sintesi della protrombina).", "h": 164, "t": 144.01999999999998, "kw": ["Vitamina K", "Coagulazione"], "top": 686, "tend": 1000000000.0}], "kw": [{"t": 60.20999999999999, "k": "Vitamina F"}, {"t": 60.20999999999999, "k": "Omega-6 e omega-3"}, {"t": 90.45999999999998, "k": "Vitamina E"}, {"t": 90.45999999999998, "k": "Antiossidante"}, {"t": 144.01999999999998, "k": "Vitamina K"}], "t0": 60.15999999999999, "t1": 1000000000.0}], "dur": 158.30999999999997};const MAT="SCIENZA E CULTURA DELL’ALIMENTAZIONE";
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+document.getElementById('tt').textContent=D.titolo;
+const cont=document.getElementById('cont');const EV=[];
+D.slides.forEach((s,si)=>{s.cards.forEach((c,ci)=>{const e=document.createElement('div');e.className='card';e.style.top=c.top+'px';e.style.height=c.h+'px';e.innerHTML=c.txt+'<div class="dot"></div>';cont.appendChild(e);c.el=e;EV.push(c.t)});
+ s.kw.forEach((k,i)=>{const e=document.createElement('div');e.className='kw';e.textContent=k.k;document.getElementById('kws').appendChild(e);k.el=e});EV.push(s.t0);});
+window.EVT=EV;
+function render(t){let pag=D.slides[0].pag,anyk=false;
+ D.slides.forEach(s=>{const vis=(t>=s.t0-0.01)&&(t<s.t1+0.45);let fo=1;if(t>=s.t1)fo=1-ease((t-s.t1)/0.4);if(t>=s.t0&&t<s.t1)pag=s.pag;
+  s.cards.forEach(c=>{const p=ease((t-c.t)/0.5);const e=c.el;const on=(t>=c.t&&t<c.tend)&&(t<s.t1);
+   e.style.opacity=vis?(on?1:(t>=c.t?0.55:0))*fo*(t>=c.t?1:0):0;if(on)e.style.opacity=fo*p;
+   e.style.transform='translateY('+(16*(1-ease((t-c.t)/0.5)))+'px)';e.classList.toggle('on',on&&vis)});
+  s.kw.forEach(k=>{const p=ease((t-k.t-0.3)/0.4);k.el.style.opacity=vis&&t>=s.t0?p*fo:0;if(vis&&t>=k.t&&p>0)anyk=true});});
+ document.getElementById('pk').style.opacity=anyk?1:0;
+ document.getElementById('foot').textContent=MAT+' · Pagina '+pag;}
+</script></body></html>

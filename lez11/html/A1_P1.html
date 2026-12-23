@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+#tt{position:absolute;left:60px;top:100px;width:1330px;font:800 54px/1.12 Bri;color:#2060AF}
+.card{left:60px;width:1290px}
+#ring{position:absolute;left:1492px;top:127px;width:296px;height:296px;border-radius:50%;box-sizing:border-box;border:8px solid #fff;box-shadow:0 0 0 3px #CBD5E1,0 10px 28px rgba(100,116,139,.35);background:#E8EDF4}
+#nome{position:absolute;left:1455px;top:450px;width:370px;padding:10px 0;text-align:center;background:#FFE600;color:#0B1530;font:700 30px FigB;transform:rotate(-3deg);border-radius:4px;box-shadow:0 6px 14px rgba(100,116,139,.3)}
+#ruolo{position:absolute;left:1455px;top:515px;width:370px;text-align:center;font:600 21px/1.25 FigS;color:#2060AF}
+#pk{position:absolute;left:1455px;top:610px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF;opacity:0}
+.kw{width:370px;box-sizing:border-box;padding:7px 16px;border-radius:12px;background:#FFF3BF;border:3px solid #A16207;font:600 27px/1.2 FigS;color:#0B1530;opacity:0}
+</style></head><body>
+<div class="k">I MICRONUTRIENTI</div><div class="rule"></div>
+<div id="tt"></div><div id="ring"></div><div id="nome">Prof.ssa Piera Caputi</div><div id="ruolo">Scienza e cultura dell’alimentazione</div><div id="pk">PAROLE CHIAVE</div><div id="kws" style="position:absolute;left:1455px;top:650px;width:370px;display:flex;flex-direction:column;gap:12px"></div>
+<div class="foot" id="foot"></div><div id="cont"></div>
+<script>const D={"titolo": "Che cosa sono i micronutrienti", "slides": [{"pag": 5, "cards": [{"txt": "<b>Vitamine</b>: composti organici necessari per i processi metabolici.", "h": 107, "t": 0.5100000000000108, "kw": ["Vitamine"], "top": 250, "tend": 9.110000000000005}, {"txt": "<b>Sali minerali</b>: divisi in <b>macroelementi</b> (fabbisogno > 100 mg, milligrammi, al giorno) e <b>microelementi</b> (o oligoelementi, fabbisogno < 100 mg al giorno).", "h": 220, "t": 9.110000000000005, "kw": ["Sali minerali", "Macroelementi", "Microelementi (oligoelementi)", "mg = milligrammi"], "top": 383, "tend": 45.640000000000065}, {"txt": "Le patologie correlate alle vitamine includono l’<b>avitaminosi</b> (mancanza totale), l’<b>ipovitaminosi</b> (carenza parziale) e l’<b>ipervitaminosi</b> (eccesso tossico, tipico delle vitamine liposolubili che si accumulano).", "h": 277, "t": 45.640000000000065, "kw": ["Avitaminosi", "Ipovitaminosi", "Ipervitaminosi"], "top": 629, "tend": 1000000000.0}], "kw": [{"t": 0.5100000000000108, "k": "Vitamine"}, {"t": 9.110000000000005, "k": "Sali minerali"}, {"t": 9.110000000000005, "k": "Macroelementi"}, {"t": 9.110000000000005, "k": "Microelementi (oligoelementi)"}, {"t": 9.110000000000005, "k": "mg = milligrammi"}], "t0": 0.0, "t1": 1000000000.0}], "dur": 124.28000000000009};const MAT="SCIENZA E CULTURA DELL’ALIMENTAZIONE";
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+document.getElementById('tt').textContent=D.titolo;
+const cont=document.getElementById('cont');const EV=[];
+D.slides.forEach((s,si)=>{s.cards.forEach((c,ci)=>{const e=document.createElement('div');e.className='card';e.style.top=c.top+'px';e.style.height=c.h+'px';e.innerHTML=c.txt+'<div class="dot"></div>';cont.appendChild(e);c.el=e;EV.push(c.t)});
+ s.kw.forEach((k,i)=>{const e=document.createElement('div');e.className='kw';e.textContent=k.k;document.getElementById('kws').appendChild(e);k.el=e});EV.push(s.t0);});
+window.EVT=EV;
+function render(t){let pag=D.slides[0].pag,anyk=false;
+ D.slides.forEach(s=>{const vis=(t>=s.t0-0.01)&&(t<s.t1+0.45);let fo=1;if(t>=s.t1)fo=1-ease((t-s.t1)/0.4);if(t>=s.t0&&t<s.t1)pag=s.pag;
+  s.cards.forEach(c=>{const p=ease((t-c.t)/0.5);const e=c.el;const on=(t>=c.t&&t<c.tend)&&(t<s.t1);
+   e.style.opacity=vis?(on?1:(t>=c.t?0.55:0))*fo*(t>=c.t?1:0):0;if(on)e.style.opacity=fo*p;
+   e.style.transform='translateY('+(16*(1-ease((t-c.t)/0.5)))+'px)';e.classList.toggle('on',on&&vis)});
+  s.kw.forEach(k=>{const p=ease((t-k.t-0.3)/0.4);k.el.style.opacity=vis&&t>=s.t0?p*fo:0;if(vis&&t>=k.t&&p>0)anyk=true});});
+ document.getElementById('pk').style.opacity=anyk?1:0;
+ document.getElementById('foot').textContent=MAT+' · Pagina '+pag;}
+</script></body></html>
