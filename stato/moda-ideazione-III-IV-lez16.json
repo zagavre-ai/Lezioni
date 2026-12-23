@@ -2,7 +2,12 @@
  "tag": "moda-ideazione-III-IV-lez16",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "23/12 20:15",
+   "testo": "voci e immagini da generare: sul ramo voci-moda-ideazione-III-IV-lez16 ci sono testi_voci.json (30 voci) e immagini.json (8 acquerelli). DUE DUBBI: (1) il PDF dei compiti 'Lezione 16_ Il 600 italiano' contiene domande sul CINQUECENTO (corte francese, verdugale, Lanzichenecchi, Carlo V, Elisabetta I), non sul Seicento italiano: nella voce COMPITI ho messo provvisoriamente quel testo; dite se va bene o se c'è un altro file. (2) Titolo della lezione: nel materiale della prof e 'Il costume barocco - Il 600 italiano'; uso in copertina 'Il Seicento italiano' come scritto nel prompt di avvio: confermare. Il video della prof e a 852x480: il tondo e di circa 60 px, lo ingrandisco a circa 280 px ripulito. Intanto monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 23/12 sera, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-23 20:04:41"
+ "aggiornato": "2026-12-23 20:15:46"
 }
