@@ -2,7 +2,12 @@
  "tag": "alb-alimentazione-III-IV-lez06",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "23/12 01:19",
+   "testo": "voci e immagini da generare: ramo voci-alb-alimentazione-III-IV-lez06, scambio/alb-alimentazione-III-IV-lez06/testi_voci.json (21 voci Kore, ~1860 parole) e immagini.json (11 acquerelli). Note per le voci: nomi latini da pronunciare in latino (Streptococcus thermophilus, Lactobacillus bulgaricus); sigle scritte a lettere separate (H T S T, U H T, D O P, S T G, H D, E S L). Mappe e pillole sono voci uniche: i tempi dei nodi li prendo dalla trascrizione. La lezione ha circa 64 minuti di prof: con gli inserti arriva a circa 85, quindi propongo 2 Parti: Parte 1 = uova + latte (circa 60 min), Parte 2 = spiegone + yogurt + formaggi + fine. Dimmi se va bene. Intanto monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -14,5 +19,5 @@
    "testo": "materiale scaricato (video 65:10 a 852x480, pdf 30 pag, xlsx 10 domande, 5 mappe, compiti 5). Trascrizione in corso. 4 argomenti: uova, latte, yogurt, formaggi(+ricotta/mascarpone). Mappe 1-4 per argomento, 5 sintesi finale. Anomalie finora: mappa2 'caseina 78%' vs PDF 77,9%; mappa3 'VARIETA' senza accento; mappe 2,3,5 senza domanda come titolo (la scrivo io); pptx/pdf: 'lr impurità', 'organoletticamente', 'Altri derivate', 'poichè', 'perchè' (refusi, corretti solo nelle nostre grafiche)."
   }
  ],
- "aggiornato": "2026-12-23 01:11:22"
+ "aggiornato": "2026-12-23 01:19:50"
 }
