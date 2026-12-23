@@ -1,6 +1,10 @@
 {
  "tag": "alb-alimentazione-III-IV-lez10",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -37,7 +41,11 @@
   {
    "quando": "23/12 10:15",
    "testo": "Montate: copertina, titoli, 3 approfondimenti, pillole, glossario, ripasso, mappe. In corso: pezzi del docente (rifatti con correzioni), quiz, verifica, compiti. Poi codifica finale e controlli."
+  },
+  {
+   "quando": "23/12 13:15",
+   "testo": "Consegnata sul ramo revisione-alb-alimentazione-III-IV-lez10. Controllo rapido ESITO OK. Vedi RAPPORTO_REVISIONE.md."
   }
  ],
- "aggiornato": "2026-12-23 13:15:03"
+ "aggiornato": "2026-12-23 13:15:06"
 }
