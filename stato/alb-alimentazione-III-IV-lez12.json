@@ -2,7 +2,12 @@
  "tag": "alb-alimentazione-III-IV-lez12",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "23/12 01:15",
+   "testo": "voci e immagini da generare: ramo voci-alb-alimentazione-III-IV-lez12, scambio/alb-alimentazione-III-IV-lez12/testi_voci.json (27 voci) e immagini.json (9). Quiz da approvare: scambio/alb-alimentazione-III-IV-lez12/quiz.json. Lezione lunga: parlato della prof 78 min -> propongo 3 Parti (P1 arg.1-2, P2 arg.3-4, P3 arg.5+fine) con spiegone in P2 e P3 (SP2_SPIEGONE, SP3_SPIEGONE). Intanto monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 23/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-23 01:07:41"
+ "aggiornato": "2026-12-23 01:15:59"
 }
