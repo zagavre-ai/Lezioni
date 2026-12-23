@@ -26,6 +26,10 @@
   {
    "quando": "23/12 02:34",
    "testo": "Pronta per voci e immagini: appena ci sono, Sara mi risvegli. Le pause mute del controllo rapido ora sono solo le voci segnaposto."
+  },
+  {
+   "quando": "23/12 10:25",
+   "testo": "Voci reali integrate e montate: ne mancano solo 2, C_COMPITI e R_MAPPA_FIN (nel testi_voci.json). Appena ci sono e il quiz è approvato (quiz_argomenti_DA_APPROVARE.json) faccio rimontaggio finale, dispensa, controllo e consegna. Sara mi risvegli allora."
   }
  ],
  "domande_sara": [],
@@ -41,7 +45,11 @@
   {
    "quando": "23/12 02:34",
    "testo": "video di prova 40 min con voci segnaposto: -16,5 LUFS, TP -1,5 dB, foglio visto. Fermo in attesa di voci Kore, immagini e approvazione quiz. Poi: ricostruzione, sottotitoli, dispensa, controllo, consegna."
+  },
+  {
+   "quando": "23/12 10:25",
+   "testo": "voci reali integrate (23 su 25), video 45m19s a -16,5 LUFS TP -1,5, timbro prof -13,5 dB (orig -13,1). Mancano solo C_COMPITI e R_MAPPA_FIN. Pronti sottotitoli, rimontaggio mappe (jingle nella pausa finale). Attendo le 2 voci e il quiz approvato."
   }
  ],
- "aggiornato": "2026-12-23 02:34:38"
+ "aggiornato": "2026-12-23 10:25:36"
 }
