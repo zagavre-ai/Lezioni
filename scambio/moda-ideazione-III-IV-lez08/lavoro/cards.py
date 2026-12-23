@@ -127,7 +127,7 @@ RUN['R08']=dict(slides=[
    card(1772.0,"Il tutto è completato da uno scollo ornamentale, un fondo asimmetrico e un velo bianco arricchito da preziosi ricami dorati.",'Il')],['broccato','scollo','velo bianco'],w=780,img=G14),
 ])
 G15=grp(['image15.png'],900,200,w=520)
-G16=grp(['image16.jpeg'],820,190,h=780)
+G16=grp(['image16.jpeg'],800,190,h=740)
 RUN['R09']=dict(slides=[
  sl("L'abbigliamento liturgico",[card(1806.4,"Proprio in questo contesto l'abbigliamento liturgico assunse forme peculiari che, pur trasformandosi nei secoli, sono giunte fino all'epoca contemporanea.",'Quindi'),
    card(1832.2,"Gli abiti utilizzati nelle funzioni sacre derivavano dal vestiario comune, ma venivano realizzati con tessuti nobili come la seta, la lana, il lino o filati misti arricchiti da preziosi ricami.",'Ovviamente')],['tessuti nobili','ricami']),
@@ -137,18 +137,18 @@ RUN['R09']=dict(slides=[
  sl('Piviale e stola',[card(1916.0,"Piviale, un ampio mantello di forma semicircolare lungo fino ai piedi e provvisto di cappuccio, derivato dalla paenula latina e utilizzato per le cerimonie solenni.",'piviale'),
    card(1932.1,"Stola, una lunga striscia di tessuto decorato con frange alle estremità che simboleggia il sacerdozio, portata appesa al collo dai sacerdoti e dai vescovi.",'stola')],['piviale','stola','sacerdozio'],w=820,img=G15),
  sl('Il costume del vescovo',[card(1951.9,"Nel costume del vescovo si manifestano pienamente la solennità e il decorativismo bizantino, che uniscono elementi della tradizione civile romana a paramenti altamente simbolici.",'Per'),
-   card(1962.8,"Mitria, un copricapo alto e schiacciato diviso in due punte sulla sommità con nastri decorati che scendono sulla nuca.",'mitria')],['mitria','solennità'],w=760,img=G16),
+   card(1962.8,"Mitria, un copricapo alto e schiacciato diviso in due punte sulla sommità con nastri decorati che scendono sulla nuca.",'mitria')],['mitria','solennità'],w=700,img=G16),
  sl('Pastorale e guanti',[card(1988.5,"Pastorale, un bastone alto quanto una persona con la parte superiore ricurva che rappresenta la guida dei fedeli.",'pastorale'),
-   card(2007.4,"Guanti, accessori in seta che recano una croce ricamata sul dorso della mano.",'guanti')],['pastorale','guanti'],w=760,img=G16),
- sl('Il pallio',[card(2036.0,"Pallio, una striscia di lana bianca larga 6 cm (centimetri) con croci nere in seta, riservata agli arcivescovi e appesantita da piombo per farla ricadere diritta sul petto.",'paglio')],['pallio','arcivescovi'],w=760,img=G16),
+   card(2007.4,"Guanti, accessori in seta che recano una croce ricamata sul dorso della mano.",'guanti')],['pastorale','guanti'],w=700,img=G16),
+ sl('Il pallio',[card(2036.0,"Pallio, una striscia di lana bianca larga 6 cm (centimetri) con croci nere in seta, riservata agli arcivescovi e appesantita da piombo per farla ricadere diritta sul petto.",'paglio')],['pallio','arcivescovi'],w=700,img=G16),
 ])
-G17=grp(['image17.png'],1040,190,h=760)
-G18=grp(['image18.jpeg'],975,190,h=780)
+G17=grp(['image17.png'],900,190,h=740)
+G18=grp(['image18.jpeg'],900,190,h=740)
 RUN['R10']=dict(slides=[
  sl('Dall\'arte bizantina alla moda di oggi',[card(2062.3,"Le testimonianze dell'arte bizantina offrono un ricchissimo repertorio di forme, motivi decorativi e accostamenti cromatici per la ricerca creativa.",'Per'),
-   card(2070.0,"I dettagli dei mosaici, i motivi floreali e geometrici delle vesti imperiali e i gioielli di corte vengono studiati per lo sviluppo di proposte di attualizzazione nella moda contemporanea.",'mosaici')],['mosaici','attualizzazione'],w=900,img=G17),
+   card(2070.0,"I dettagli dei mosaici, i motivi floreali e geometrici delle vesti imperiali e i gioielli di corte vengono studiati per lo sviluppo di proposte di attualizzazione nella moda contemporanea.",'mosaici')],['mosaici','attualizzazione'],w=800,img=G17),
  sl('Reinterpretazione contemporanea',[card(2094.7,"Attraverso lo sviluppo di schizzi, progetti dettagliati e disegni in piano, le silhouette maestose del passato vengono reinterpretate in chiave moderna.",'ma'),
-   card(2113.4,"Questa traduzione stilistica utilizza una cartella colori ispirata alle tonalità calde e preziose dei mosaici ravennati, combinando tessuti attuali con decorazioni geometriche e panneggi asimmetrici per creare capi d'abbigliamento eleganti che conservano l'originaria solennità spirituale.",'In')],['schizzi','disegni in piano','cartella colori'],w=900,img=G18),
+   card(2113.4,"Questa traduzione stilistica utilizza una cartella colori ispirata alle tonalità calde e preziose dei mosaici ravennati, combinando tessuti attuali con decorazioni geometriche e panneggi asimmetrici per creare capi d'abbigliamento eleganti che conservano l'originaria solennità spirituale.",'In')],['schizzi','disegni in piano','cartella colori'],w=800,img=G18),
 ])
 if __name__=='__main__':
     for r,d in RUN.items():

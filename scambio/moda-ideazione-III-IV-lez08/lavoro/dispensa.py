@@ -37,7 +37,7 @@ doc.set_metadata({'title':'Il costume bizantino – Dispensa'}); doc.save(A+'/Di
 from PIL import Image,ImageDraw,ImageFont
 cov=Image.open(mapimgs[0][1]).convert('RGB'); d=ImageDraw.Draw(cov)
 fnt=ImageFont.truetype(next(p for p in [f'/root/.fonts/{x}' for x in os.listdir('/root/.fonts')] if 'Bricolage' in p),90)
-d.text((130,520),'MAPPE',font=fnt,fill=(0x20,0x60,0xAF)); cov.save(A+'/pg/mappe_cop.jpg',quality=95)
+d.text((1500,60),'MAPPE',font=fnt,fill=(0x20,0x60,0xAF)); cov.save(A+'/pg/mappe_cop.jpg',quality=95)
 m=pymupdf.open()
 for f in [A+'/pg/mappe_cop.jpg']+[x[1] for x in mapimgs[1:]]:
     p=m.new_page(width=842,height=595); h=842*9/16; r=pymupdf.Rect(0,(595-h)/2,842,(595+h)/2); p.insert_image(r,filename=f)
