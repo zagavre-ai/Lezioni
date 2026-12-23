@@ -1,0 +1,110 @@
+[
+ {
+  "nome": "A0_BENVENUTO",
+  "testo": "Benvenuti alla lezione: Alimentazione equilibrata. Vedremo come il nostro corpo ricava energia dai nutrienti, quanta energia ci serve ogni giorno, come si valuta lo stato nutrizionale e quali modelli alimentari aiutano a stare bene. Cominciamo."
+ },
+ {
+  "nome": "RITORNO",
+  "testo": "Ora torniamo dalla professoressa."
+ },
+ {
+  "nome": "A1_APPROF",
+  "testo": "Sai qual è la corrente energetica della cellula? È l'ATP, cioè adenosina trifosfato. È formata da una base azotata, l'adenina, da uno zucchero, il ribosio, e da tre gruppi fosfato. Quando la cellula ha bisogno di energia, il legame dell'ultimo gruppo fosfato si rompe: l'ATP diventa ADP, cioè adenosina difosfato, e si libera un gruppo fosfato libero, indicato come Pi. Poi il ciclo riparte: l'energia ricavata dai nutrienti serve a legare di nuovo il Pi all'ADP, e l'ATP si ricostituisce. Per questo il ciclo energetico è un processo circolare."
+ },
+ {
+  "nome": "A2_KREBS",
+  "testo": "Il ciclo di Krebs ha tre nomi. Si chiama ciclo di Krebs, dal nome del suo scopritore, Hans Krebs. Si chiama ciclo dell'acido citrico, perché l'acido citrico è il primo intermedio che si forma. E si chiama ciclo degli acidi tricarbossilici, in sigla TCA, perché molti intermedi hanno tre gruppi carbossilici. Il ciclo comincia quando l'acetil-CoA, con due atomi di carbonio, si unisce all'acido ossalacetico, con quattro atomi di carbonio, e forma l'acido citrico, con sei atomi di carbonio. Alla fine si rigenera l'ossalacetato, e il ciclo può ripartire. Per una molecola di glucosio, il ciclo di Krebs produce sei NADH, due FADH due e due ATP."
+ },
+ {
+  "nome": "A2_LATTICO",
+  "testo": "Lo sapevi? Con l'ossigeno, l'acido piruvico entra nei mitocondri e la fosforilazione ossidativa produce, teoricamente, trentotto ATP per molecola di glucosio. Senza ossigeno, per esempio durante uno sforzo muscolare intenso, il piruvato diventa acido lattico, e si producono soltanto due ATP. L'accumulo di acido lattico nei muscoli causa dolori e crampi. In natura, la fermentazione lattica è opera dei lattobacilli, che trasformano il lattosio in acido lattico. La fermentazione alcolica, invece, è opera dei lieviti, che trasformano gli zuccheri semplici in alcol etilico e anidride carbonica."
+ },
+ {
+  "nome": "A3_ENERGIA",
+  "testo": "Come si misura l'energia degli alimenti? In chilocalorie, kcal, oppure in joule, J. Una chilocaloria è il calore che serve per innalzare di un grado, da quattordici virgola cinque a quindici virgola cinque gradi Celsius, la temperatura di mille grammi di acqua distillata. E una chilocaloria equivale a quattro virgola centottantaquattro chilojoule. Il valore fisiologico netto è: glucidi, quattro chilocalorie al grammo; protidi, quattro chilocalorie al grammo; lipidi, nove chilocalorie al grammo; alcol etilico, sette chilocalorie al grammo."
+ },
+ {
+  "nome": "A3_DISPENDIO",
+  "testo": "Il dispendio energetico totale è la somma di più voci. Il metabolismo basale, in sigla MB, è la quota fissa: dal sessanta al settanta per cento del totale. La termogenesi indotta dalla dieta, in sigla TID, vale circa dal sette al quindici per cento del fabbisogno totale. Poi c'è l'attività fisica, quantificata con il LAF, cioè livello di attività fisica, e ci sono la termoregolazione e l'accrescimento. Il fabbisogno energetico giornaliero si ottiene così: FE uguale MB per LAF."
+ },
+ {
+  "nome": "A4_VALUTAZIONE",
+  "testo": "Come si valuta lo stato nutrizionale? Con sei pilastri: la storia medica individuale, detta anamnesi; l'analisi del comportamento alimentare; gli esami biochimici di laboratorio; i dati metabolici; la determinazione della composizione corporea; il peso e l'Indice di Massa Corporea, in sigla IMC. L'IMC si calcola dividendo il peso, in chilogrammi, per la statura, in metri, al quadrato."
+ },
+ {
+  "nome": "A4_COLORI",
+  "testo": "Frutta e verdura, in cinque colori. Blu e viola, verde, bianco, giallo e arancio, rosso. Ogni colore porta benefici diversi, dalla memoria alla salute degli occhi, dal colesterolo al sistema immunitario. I composti bioattivi, cioè gli antiossidanti, sono garantiti dal consumo di ortaggi e frutta di cinque colori diversi."
+ },
+ {
+  "nome": "A5_DIETE",
+  "testo": "Attenzione ai rischi. Le diete vegane o fruttariane, se non adeguatamente integrate, possono causare carenze di proteine, acidi grassi essenziali e micronutrienti come ferro, zinco e vitamina B dodici. Le diete iperproteiche e chetogeniche portano alla formazione di corpi chetonici, come acetone e acetoacetato, e nel lungo periodo possono causare disturbi ai reni e al fegato. La dieta mediterranea resta il modello di riferimento."
+ },
+ {
+  "nome": "M1_MAPPA",
+  "testo": "Come gestisce l'energia la cellula? Bioenergetica, metabolismo e ATP. Primo ramo: bioenergetica. Studia come l'organismo gestisce l'energia a livello cellulare. Secondo ramo: metabolismo energetico. Catabolismo: degrada molecole complesse per produrre ATP. Anabolismo: sintetizza molecole complesse consumando energia. Terzo ramo: ATP, adenosina trifosfato. Composizione: adenina più ribosio più tre fosfati. Rilascio di energia: idrolisi, ATP diventa ADP più Pi. Ricarica: fosforilazione ossidativa nei mitocondri."
+ },
+ {
+  "nome": "M2_MAPPA",
+  "testo": "Come si produce energia con la respirazione cellulare e la fermentazione? Respirazione cellulare, fermentazione e produzione di energia. Primo ramo: respirazione aerobica, con O due. Glicolisi nel citoplasma: glucosio, acido piruvico. Guadagno: due ATP più due NADH. Decarbossilazione del piruvato: acetil-CoA. Ciclo di Krebs: CO due, NADH, FADH due, GTP. Catena respiratoria: O due accettore finale, acqua. Produzione totale: fino a trentotto ATP per glucosio. Secondo ramo: fermentazione anaerobica, senza O due. Lattica: piruvato, acido lattico, sforzo intenso, due ATP. Alcolica: zuccheri, alcol più CO due, lieviti. Terzo ramo: molecola chiave. Tutto il catabolismo converge verso acetil-CoA."
+ },
+ {
+  "nome": "M3_MAPPA",
+  "testo": "Quanta energia forniscono gli alimenti e quanta ne spendiamo? Valore energetico, dispendio e metabolismo basale. Primo ramo: valore energetico fisiologico. Glucidi, quattro chilocalorie al grammo. Protidi, quattro chilocalorie al grammo. Lipidi, nove chilocalorie al grammo. Alcol, sette chilocalorie al grammo. Secondo ramo: dispendio energetico totale. Metabolismo basale, MB: dal sessanta al settanta per cento. Termogenesi indotta dalla dieta, TID: dal sette al quindici per cento. Massima per le proteine: circa trenta per cento. Attività fisica: variabile, LAF. Termoregolazione e accrescimento. Terzo ramo: unità di misura. kcal, kJ."
+ },
+ {
+  "nome": "M4_MAPPA",
+  "testo": "Come si costruisce un'alimentazione equilibrata e come si valuta lo stato nutrizionale? LARN, alimentazione equilibrata e valutazione nutrizionale. Primo ramo: standard LARN. AR: fabbisogni medi. PRI: assunzioni raccomandate. Obiettivi nutrizionali per la popolazione. Secondo ramo: macronutrienti. Glucidi: dal quarantacinque al sessanta per cento; zuccheri sotto il quindici per cento, fibra da venticinque a trentacinque grammi al giorno. Lipidi: dal venti al trentacinque per cento; saturi sotto il dieci per cento, colesterolo sotto trecento milligrammi al giorno. Proteine: dal dodici al quindici per cento, circa zero virgola nove grammi per chilo di peso. Terzo ramo: cinque colori di frutta e verdura. Blu e viola: memoria, tratto urinario. Verde: occhi, ossa, denti. Bianco: colesterolo, cuore. Giallo e arancio: immunità, pelle. Rosso: memoria, tratto urinario. Ramo della valutazione dello stato nutrizionale: peso teorico, Lorenz. IMC: peso diviso statura al quadrato. Circonferenza vita: rischio cardiovascolare. Composizione corporea: massa magra e massa grassa. Metodi: bioimpedenziometria, plicometria."
+ },
+ {
+  "nome": "M5_MAPPA",
+  "testo": "Quale attività fisica e quale dieta fanno bene alla salute? Attività fisica, diete e modelli alimentari. Primo ramo: attività fisica. Quotidiana: attività leggera. Tre-cinque volte a settimana: attività aerobica. Essenziale per peso, umore, salute. Secondo ramo: diete rischiose. Vegane non integrate: carenza di B dodici, ferro. Iperproteiche e chetogeniche: corpi chetonici, stress renale ed epatico. Terzo ramo: modelli alimentari. Dieta mediterranea: riferimento nutrizionale. Piatto del mangiar sano, Harvard e USDA: metà frutta e verdura; un quarto cereali integrali; un quarto proteine sane. Doppia piramide: cibi salutari, minore impatto ambientale."
+ },
+ {
+  "nome": "P1_PILLOLA",
+  "testo": "Ricordiamo. Uno: la bioenergetica studia i processi cellulari che immagazzinano, convertono e rilasciano energia. Due: il catabolismo degrada molecole complesse e produce ATP. Tre: l'anabolismo costruisce molecole complesse e consuma energia. Quattro: l'ATP diventa ADP più Pi e libera energia. Cinque: nei mitocondri il Pi si lega di nuovo all'ADP e l'ATP si ricostituisce."
+ },
+ {
+  "nome": "P2_PILLOLA",
+  "testo": "Ricordiamo. Uno: la glicolisi avviene nel citoplasma e dà due ATP e due NADH. Due: il ciclo di Krebs produce NADH, FADH due, anidride carbonica e GTP. Tre: nella catena respiratoria l'ossigeno è l'accettore finale e si forma acqua. Quattro: con l'ossigeno si arriva a trentotto ATP per glucosio. Cinque: senza ossigeno si forma acido lattico e solo due ATP."
+ },
+ {
+  "nome": "P3_PILLOLA",
+  "testo": "Ricordiamo. Uno: glucidi e protidi quattro chilocalorie al grammo, lipidi nove, alcol sette. Due: una chilocaloria è uguale a quattro virgola centottantaquattro chilojoule. Tre: il metabolismo basale è dal sessanta al settanta per cento del dispendio totale. Quattro: la termogenesi è massima per le proteine, circa trenta per cento. Cinque: FE uguale MB per LAF."
+ },
+ {
+  "nome": "P4_PILLOLA",
+  "testo": "Ricordiamo. Uno: i LARN indicano i livelli di assunzione di riferimento di nutrienti ed energia. Due: glucidi dal quarantacinque al sessanta per cento, lipidi dal venti al trentacinque, proteine dal dodici al quindici. Tre: l'IMC è il peso diviso la statura al quadrato. Quattro: la circonferenza vita indica il rischio cardiovascolare. Cinque: ortaggi e frutta di cinque colori diversi."
+ },
+ {
+  "nome": "P5_PILLOLA",
+  "testo": "Ricordiamo. Uno: la dieta mediterranea è il modello di riferimento. Due: il piatto del mangiar sano ha quattro sezioni. Tre: nella doppia piramide i cibi più salutari hanno minore impatto ambientale. Quattro: le diete vegane non integrate e quelle chetogeniche presentano rischi. Cinque: movimento ogni giorno, e tre-cinque volte a settimana esercizi aerobici."
+ },
+ {
+  "nome": "Z_GLOSSARIO",
+  "testo": "Glossario. Bioenergetica: la disciplina che studia i processi cellulari con cui l'organismo immagazzina, converte e rilascia energia. Catabolismo: degradazione di molecole complesse per produrre energia. Anabolismo: reazioni che consumano energia per costruire molecole complesse. ATP, cioè adenosina trifosfato: il composto ad alta energia della cellula. Glicolisi: demolizione del glucosio nel citoplasma. Ciclo di Krebs: la via metabolica ciclica che produce coenzimi ridotti. Acetil-CoA, cioè acetil coenzima A: la molecola verso cui converge il catabolismo. Metabolismo basale, MB: la quota fissa di energia per mantenere le funzioni vitali. TID, cioè termogenesi indotta dalla dieta: il surplus di energia dovuto alla digestione. LAF, cioè livello di attività fisica. IMC, cioè indice di massa corporea: peso diviso statura al quadrato. LARN, cioè livelli di assunzione di riferimento di nutrienti ed energia."
+ },
+ {
+  "nome": "Z_RIPASSO",
+  "testo": "Ripasso finale. Primo argomento: l'ATP è la corrente energetica della cellula e il catabolismo converge verso l'acetil-CoA. Secondo argomento: glicolisi, ciclo di Krebs e catena respiratoria producono fino a trentotto ATP per glucosio; senza ossigeno solo due. Terzo argomento: glucidi e protidi quattro chilocalorie al grammo, lipidi nove; il fabbisogno è FE uguale MB per LAF. Quarto argomento: i LARN guidano le quote dei macronutrienti, e l'IMC e la circonferenza vita valutano lo stato nutrizionale. Quinto argomento: dieta mediterranea, movimento ogni giorno e attenzione alle diete rischiose."
+ },
+ {
+  "nome": "Z_MAPPAFINALE",
+  "testo": "La mappa della lezione: alimentazione equilibrata. Cinque rami. Bioenergetica, metabolismo e ATP. Respirazione cellulare, fermentazione e produzione di energia. Valore energetico, dispendio e metabolismo basale. LARN, alimentazione equilibrata e valutazione nutrizionale. Attività fisica, diete e modelli alimentari."
+ },
+ {
+  "nome": "Z_VERIFICA",
+  "testo": "Verifica finale. Per proseguire serve rispondere correttamente ad almeno l'ottanta per cento delle domande."
+ },
+ {
+  "nome": "Z_COMPITI",
+  "testo": "Compiti. Primo compito. Qual è il ruolo centrale dell'ATP, adenosina trifosfato, nei processi cellulari, e in che modo il catabolismo dei macronutrienti, glucidi, lipidi e protidi, converge verso la produzione comune di acetil-CoA per alimentare il ciclo di Krebs e la fosforilazione ossidativa nei mitocondri? Secondo compito. Quali sono le componenti principali che costituiscono la spesa energetica totale giornaliera di un individuo, distinguendo tra Metabolismo Basale, Termogenesi Indotta dalla Dieta e Attività Fisica, e come si calcola il Fabbisogno Energetico, FE? Terzo compito. Quali parametri e strumenti antropometrici e clinici, come la bioimpedenziometria, la plicometria, l'Indice di Massa Corporea e la misurazione della circonferenza vita, vengono impiegati per valutare la composizione corporea e individuare i rischi cardiovascolari legati al grasso viscerale? Quarto compito. Come sono ripartite le percentuali raccomandate dai LARN per l'assunzione dei macronutrienti, proteine, lipidi e glucidi, all'interno di una razione alimentare equilibrata, e quali indicazioni forniscono le linee guida per la suddivisione calorica dei pasti giornalieri? Quinto compito. Quali caratteristiche nutrizionali e salutistiche distinguono i cinque colori degli ortaggi e della frutta, e in che modo guide visive come Il piatto del mangiar sano, MyPlate, di Harvard e i modelli della doppia piramide correlano la salute umana alla sostenibilità ambientale? Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti."
+ },
+ {
+  "nome": "SP2_SPIEGONE",
+  "testo": "Ripasso della parte precedente. Primo argomento: bioenergetica, metabolismo e ATP. La bioenergetica studia i processi cellulari con cui l'organismo immagazzina, converte e rilascia energia. Il metabolismo si divide in catabolismo, che degrada molecole complesse e produce ATP, cioè adenosina trifosfato, e anabolismo, che costruisce molecole complesse consumando energia. L'ATP diventa ADP, cioè adenosina difosfato, più Pi, e libera energia; nei mitocondri l'ATP si ricostituisce. Secondo argomento: respirazione cellulare e fermentazione. La glicolisi avviene nel citoplasma e dà due ATP e due NADH. L'acido piruvico diventa acetil-CoA e alimenta il ciclo di Krebs, che produce NADH, FADH due, anidride carbonica e GTP. Nella catena respiratoria l'ossigeno è l'accettore finale e si forma acqua: si arriva fino a trentotto ATP per glucosio. Senza ossigeno, il piruvato diventa acido lattico e si producono soltanto due ATP. Tutto il catabolismo converge verso l'acetil-CoA."
+ },
+ {
+  "nome": "SP3_SPIEGONE",
+  "testo": "Ripasso della parte precedente. Primo argomento: valore energetico, dispendio e metabolismo basale. L'energia degli alimenti si misura in chilocalorie o in joule: una chilocaloria equivale a quattro virgola centottantaquattro chilojoule. Glucidi e protidi forniscono quattro chilocalorie al grammo, i lipidi nove, l'alcol etilico sette. Il dispendio energetico totale comprende il metabolismo basale, dal sessanta al settanta per cento, la termogenesi indotta dalla dieta, l'attività fisica, la termoregolazione e l'accrescimento. Il fabbisogno energetico si calcola così: FE uguale MB per LAF. Secondo argomento: LARN, alimentazione equilibrata e valutazione nutrizionale. Per valutare lo stato nutrizionale si usano la storia medica, il comportamento alimentare, gli esami di laboratorio, i dati metabolici, la composizione corporea, il peso e l'IMC, cioè l'indice di massa corporea. I LARN indicano le quote dei macronutrienti: glucidi dal quarantacinque al sessanta per cento, lipidi dal venti al trentacinque, proteine dal dodici al quindici. E frutta e verdura vanno scelte in cinque colori diversi."
+ }
+]
