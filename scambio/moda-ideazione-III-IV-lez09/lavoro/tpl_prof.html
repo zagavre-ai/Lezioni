@@ -1,0 +1,64 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Fig;src:url(file:///root/.fonts/Figtree-Regular.ttf)}
+@font-face{font-family:FigS;src:url(file:///root/.fonts/Figtree-SemiBold.ttf)}
+@font-face{font-family:FigB;src:url(file:///root/.fonts/Figtree-Bold.ttf)}
+@font-face{font-family:Bri;src:url(file:///root/.fonts/BricolageGrotesque-ExtraBold.ttf)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#fff;color:#0B1530;font-family:Fig}
+#lab{position:absolute;left:60px;top:30px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF;text-transform:uppercase}
+#tit{position:absolute;left:60px;top:62px;width:1330px;font:400 56px/1.05 Bri;color:#2060AF}
+#foot{position:absolute;left:60px;bottom:22px;font:700 20px FigB;color:#2060AF;letter-spacing:.03em}
+.card{position:absolute;box-sizing:border-box;padding:20px 28px;border-radius:16px;background:#F4F6FA;border:3px solid #CBD5E1;font:400 40px/54px Fig;color:#0B1530;opacity:0;box-shadow:0 6px 16px rgba(80,90,110,.14)}
+.card b{font-family:FigB;font-weight:700}
+.card ul{margin:0;padding-left:34px}
+.card.on{border-color:#2060AF;box-shadow:0 0 0 7px #FFE600}
+.card.on::before{content:"";position:absolute;left:-22px;top:26px;width:20px;height:20px;border-radius:50%;background:#FFE600;border:3px solid #2060AF;box-sizing:border-box}
+.img{position:absolute;object-fit:contain;opacity:0;border-radius:10px;background:#fff;box-shadow:0 6px 18px rgba(80,90,110,.22)}
+.sl{position:absolute;left:0;top:0;width:1920px;height:1080px;opacity:0}
+#ring{position:absolute;left:1560px;top:124px;width:220px;height:220px;border-radius:50%;border:6px solid #FFE600;box-sizing:border-box;box-shadow:0 8px 20px rgba(80,90,110,.3);background:#fff}
+#band{position:absolute;left:1480px;top:368px;width:380px;box-sizing:border-box;padding:14px 18px;background:#FFE600;border-radius:8px;text-align:center;box-shadow:0 6px 14px rgba(80,90,110,.25)}
+#band .n{font:700 32px/1.15 FigB;color:#0B1530}#band .m{font:600 19px/1.25 FigS;color:#0B1530;margin-top:6px}
+#kwl{position:absolute;left:1480px;top:560px;font:700 22px FigB;letter-spacing:.1em;color:#2060AF}
+.kw{position:absolute;left:1480px;width:380px;box-sizing:border-box;padding:8px 16px;border-radius:10px;background:#fff;border:2px solid #CBD5E1;font:600 28px/1.15 FigS;box-shadow:0 3px 8px rgba(80,90,110,.12)}
+</style></head><body>
+<div id="lab"></div><div id="tit"></div><div id="foot"></div>
+<div id="ring"></div><div id="band"><div class="n">Prof.ssa Piera Caputi</div><div class="m"></div></div>
+<div id="kwl">PAROLE CHIAVE</div>
+<script>/*DATA*/
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+document.getElementById('lab').textContent=D.label;document.getElementById('tit').textContent=D.title;
+document.querySelector('#band .m').textContent=D.materia;
+if(!D.tondo){document.getElementById('ring').style.display='none';document.getElementById('band').style.display='none'}
+D.kws.forEach((k,i)=>{const e=document.createElement('div');e.className='kw';e.textContent=k;e.style.top=(604+i*62)+'px';document.body.appendChild(e)});
+let laid=false;
+function layout(){
+ D.slides.forEach(s=>{
+  const sl=document.createElement('div');sl.className='sl';document.body.appendChild(sl);s.el=sl;
+  const hasImg=s.imgs.length>0;const w=hasImg?(s.wide?960:800):1340;let y=hasImg?190:190;
+  s.cards.forEach(c=>{const e=document.createElement('div');e.className='card';e.innerHTML=c.html;e.style.left=(hasImg?88:88)+'px';e.style.width=(w-28)+'px';e.style.top=y+'px';sl.appendChild(e);c.el=e;y+=e.offsetHeight+22;});
+  s.bottom=y-22;
+  const n=s.imgs.length;const px=s.wide?1110:950,py=190,pw=s.wide?330:480,ph=800;
+  s.imgs.forEach((m,i)=>{const e=document.createElement('img');e.className='img';e.src='file://'+m.src;sl.appendChild(e);m.el=e;
+    let bx,by,bw,bh;
+    if(n==1){bx=px;by=py;bw=pw;bh=ph}
+    else if(n==2){bx=px;by=py+i*(ph/2);bw=pw;bh=ph/2-14}
+    else {const c=i%2,r=Math.floor(i/2);bx=px+c*(pw/2);by=py+r*(ph/2);bw=pw/2-10;bh=ph/2-14}
+    e.style.left=bx+'px';e.style.top=by+'px';e.style.width=bw+'px';e.style.height=bh+'px';});
+ });
+ laid=true;
+}
+function render(t){
+ if(!laid)layout();
+ document.getElementById('foot').textContent='';
+ D.slides.forEach(s=>{
+  let o=ease((t-s.t0)/0.4)*(1-ease((t-s.t1+0.4)/0.4));
+  if(t<s.t0)o=0; if(s.t0==0)o=Math.min(1,1-ease((t-s.t1+0.4)/0.4));
+  s.el.style.opacity=o;
+  if(o>0.01) document.getElementById('foot').textContent=D.materia+' · Pagina '+s.page;
+  s.cards.forEach((c,i)=>{const nxt=i+1<s.cards.length?s.cards[i+1].t:1e9;
+    const p=ease((t-c.t+0.15)/0.45);const on=t>=c.t-0.0&&t<nxt;
+    c.el.style.opacity=p*(on?1:0.55);c.el.style.transform='translateY('+(14*(1-p))+'px)';c.el.classList.toggle('on',on);});
+  s.imgs.forEach(m=>{const p=ease((t-m.t)/0.6);m.el.style.opacity=p;m.el.style.transform='scale('+(0.96+0.04*p)+')'});
+ });
+}
+function info(){if(!laid)layout();return D.slides.map(s=>[s.page,Math.round(s.bottom),s.t0,s.t1,s.cards.length,s.imgs.length])}
+</script></body></html>

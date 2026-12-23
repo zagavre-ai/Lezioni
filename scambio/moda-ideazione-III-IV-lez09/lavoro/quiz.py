@@ -1,0 +1,57 @@
+import json
+Q={}
+def q(n,title,items): Q[f'Q{n}']={'title':f'Quiz {n} · {title}','items':[{'p':p,'a':a,'w':w,'e':e} for p,a,w,e in items]}
+q(1,"I Longobardi in Italia",[
+("In quale anno i Longobardi penetrano in Italia e da chi sono guidati?","Nell'anno 568, guidati dal re Alboino.",["Nell'anno 476, guidati dal re Autari.","Nell'anno 712, guidati dal re Liutprando.","Nell'anno 800, guidati dal re Desiderio."],"I Longobardi, originari della Pannonia, entrano in Italia nel 568 guidati dal re Alboino."),
+("Quale città diventa la capitale del regno longobardo?","Pavia.",["Benevento.","Cividale del Friuli.","Milano."],"La conquista porta a porre a Pavia la capitale del regno."),
+("Da quali nomi dei territori longobardi derivano Lombardia e Romagna?","Da Langobardia, la parte settentrionale, e da Romania, la parte meridionale.",["Da Pannonia, la parte settentrionale, e da Langobardia, la parte meridionale.","Da Romania, la parte settentrionale, e da Langobardia, la parte meridionale.","Da Pavia, la parte settentrionale, e da Benevento, la parte meridionale."],"Langobardia indica la parte settentrionale, da cui deriva Lombardia; Romania la parte meridionale, da cui deriva Romagna."),
+("Che cosa porta il popolo longobardo ad abbandonare l'eresia ariana?","L'influenza della principessa cattolica Teodolinda e del papa Gregorio Magno.",["La sconfitta contro il re dei Franchi Carlo Magno.","La congiura ordita dalla regina Rosmunda.","Il governo del re Liutprando."],"Sotto l'influenza di Teodolinda e di Gregorio Magno il popolo si converte al cattolicesimo circa 100 anni dopo l'arrivo in Italia."),
+("Quali motivi decorativi preferisce la cultura figurativa longobarda?","I motivi geometrici, come nodi, intrecci e nastri.",["Le scene di caccia dipinte a colori vivaci.","I grandi mosaici a fondo oro con figure di santi.","I fregi con foglie e animali fantastici."],"La cultura figurativa unisce elementi barbarici e latini e predilige nodi, intrecci e nastri."),
+])
+q(2,"L'abbigliamento dei Longobardi",[
+("Come si chiamavano le calzature di stile romano e le calze di lana?","Hosis le calzature e tubrugos le calze.",["Tubrugos le calzature e hosis le calze.","Femoralia le calzature e tibialia le calze.","Crocina le calzature e subucula le calze."],"Le calzature di stile romano si chiamano hosis e si abbinano a calze di lana dette tubrugos."),
+("Che cos'è la subucula?","Una camicia di lino ampia, con ricami e plissettature.",["Una sopravveste di pelliccia per i climi freddi.","Un mantello rettangolare fermato da una fibula.","Una fascia per sostenere il seno."],"La subucula è la camicia di lino ampia, ricamata e plissettata, dell'abito femminile."),
+("Come portavano i capelli gli uomini longobardi?","Nuca rasata, capelli lunghi sul capo con scriminatura centrale e barba lunga.",["Capelli corti e viso rasato con soli baffi.","Capelli intrecciati e tinti di biondo.","Capelli lunghissimi e sciolti con un nastro sulla fronte."],"La barba lunga era simbolo di virilità; i capelli lunghi erano divisi da una scriminatura centrale."),
+("Che cos'è lo scramasax?","Un coltello a un solo taglio, di grandi dimensioni, appeso alla cintura.",["Uno scudo rotondo di legno con umbone.","Un elmo con guanciali, nasale e guardanuca.","Una corazza di lamelle metalliche."],"Lo scramasax è il grande coltello a un solo taglio dell'exercitalis."),
+("Che cosa ha ispirato i miniabiti a lamelle di Paco Rabanne della fine degli anni 60?","L'estetica delle armature longobarde composte da piastre metalliche.",["I mantelli frangiati dei cavalieri carolingi.","I fregi a stucco di Cividale del Friuli.","Le vesti liturgiche ricamate dei monasteri."],"L'estetica delle armature a piastre metalliche ha ispirato la moda contemporanea."),
+])
+q(3,"Carlo Magno e i Carolingi",[
+("Che cosa avviene la notte di Natale dell'anno 800?","Il papa Leone III incorona Carlo Magno imperatore: nasce il Sacro Romano Impero.",["Carlo Magno sconfigge il re Desiderio e conquista Pavia.","Pipino il Breve diventa il primo re dei Franchi.","Carlo Magno muore dopo 47 anni di regno."],"Nella basilica di San Pietro a Roma Leone III incorona Carlo Magno: nasce il Sacro Romano Impero."),
+("Perché Carlo Magno introduce una legge suntuaria?","Per limitare l'ostentazione, definendo il valore delle stoffe consentite a ciascun rango sociale.",["Per vietare alla plebe l'uso del lino.","Per favorire l'importazione delle sete orientali.","Per imporre a tutti il pelliccione di castoro."],"La legge suntuaria definisce il valore delle stoffe consentite per ciascun rango sociale."),
+("Com'era l'abbigliamento quotidiano di Carlo Magno?","Camicia e brache di lino, tunica stretta da una fascia di seta e oro, corpetto di pelle di lontra e mantello gallico.",["Veste tessuta d'oro, scarpe tempestate di gemme e diadema d'oro ogni giorno.","Cappa di lana porpora fermata da una borchia e tunica giallo oro.","Clamide in broccato di seta porpora con ricami in oro."],"Carlo Magno preferiva l'abbigliamento tradizionale dei plebei; il mantello di lana gallico si chiama sago veneto."),
+("Che cos'è il glizzum?","Un lino trasparente usato per la camicia intima dei nobili franchi.",["Un mantello pesante provvisto di cappuccio.","Una calzatura alta chiamata zanche.","Una sopravveste di pelliccia."],"I nobili usano il glizzum per la camisia glizina."),
+("Quali capi compongono l'abbigliamento solenne del papa?","Camice, dalmatica minore e maggiore, pianeta con il sacro pallio.",["Tunica corta, brache bicolori e tablion.","Clamide, tunica lunga e diadema d'oro.","Casacca foderata, brache di lino e roccum."],"Il camice è in lino stretto dal cingolo; la pianeta è decorata e sormontata dal sacro pallio."),
+])
+q(4,"Soldato, corte e donne",[
+("Com'è fatta la corazza del soldato carolingio, chiamata brunìa?","In pelle rivestita di scaglie metalliche.",["Di lamelle metalliche su una doppia tunica.","Di ferro semplice che lascia scoperta la nuca.","Di seta ricamata a losanghe."],"La brunìa è una corazza in pelle rivestita di scaglie metalliche."),
+("Come si completa l'equipaggiamento del soldato?","Con scudo rotondo con umbone di ferro, lancia lunga due o tre metri e spada dritta nella cintura.",["Con scudo quadrato, arco e frecce.","Con un coltello scramasax e speroni.","Con un pugnale e un berretto con alta fascia."],"Il soldato ha elmo di ferro, brunìa, scudo con umbone, lancia e spada."),
+("Come veste il dignitario maschile dei costumi di corte?","Con cappa di lana porpora, tunica giallo oro ricamata, calze tibialia, calzari porpora, cintura e corona.",["Con clamide verde e scettro con globo.","Con camice, dalmatica e pallio.","Con casacca foderata e brache di lino."],"La cappa è fermata da una borchia preziosa; la corona è in oro e rubini."),
+("Com'è il costume femminile nobile delle stampe di corte?","Tunica di sopra svasata in broccato di seta, tunica di sotto in seta e velo leggerissimo fermato da una corona.",["Una sola tunica corta di lana grezza.","Camicia di lino e stola con cintura.","Sopravveste di pelliccia e fascia per il seno."],"Il broccato è giallo oro, a losanghe, con maniche ampie e ricami porpora."),
+("Come viene raffigurata la vedova nelle miniature?","In abiti di penitenza, con una tunica semplicissima con un foro per il capo.",["In trono, con mantello azzurro foderato e trecce sul petto.","Con vesti colorate e veli eleganti che scendono sul fianco.","Con un mantello e due tuniche sovrapposte in tessuti di pregio."],"La monaca ha mantello e due tuniche; la sapienza è in trono; la badessa ha veli eleganti."),
+])
+q(5,"La dinastia ottoniana",[
+("Che cos'è l'incastellamento?","La costruzione di fortificazioni, con ripopolamento dei villaggi e bonifica dei terreni abbandonati.",["La diffusione del millenarismo.","La nascita delle repubbliche marinare.","La divisione dell'impero in province affidate ai conti."],"È la reazione alle incursioni di Ungari, Saraceni e Normanni."),
+("Chi sono gli Ottoni?","I duchi di Sassonia: Ottone I, Ottone II e Ottone III.",["I re dei Franchi: Pipino, Carlo e Carlomanno.","I re longobardi: Alboino, Autari e Liutprando.","I papi Leone III, Gregorio Magno e Adriano."],"I loro regni danno vita alla rinascita ottoniana."),
+("Qual è nel X secolo l'indumento principale comune a laici ed ecclesiastici?","Il pallio.",["La dalmatica.","Il manipolo.","La clamide."],"L'abbigliamento quotidiano non cambia molto: il pallio è comune a tutti."),
+("Che cosa dovevano rispettare i commercianti di seta di Costantinopoli?","Risiedere nei mitata per al massimo 3 mesi, pena la rasatura della barba o la fustigazione.",["Risiedere nei mitata per almeno un anno, pena l'esilio.","Vendere le sete solo ai duchi di Sassonia.","Registrarsi nei monasteri per produrre abiti liturgici."],"Le sete porpora erano riservate alla corte bizantina."),
+("Come veste Ottone III?","Clamide verde di seta pesante con borchia, tunica corta porpora e oro, calzari neri, scettro d'oro con globo imperiale.",["Clamide in broccato di seta porpora con ricami in oro.","Tunica di seta rosa pastello e corona d'oro con gemme.","Tunica di sotto violetta e sopravveste con ricami frontali."],"La tunica di Ottone III è più corta di quella di Ottone II."),
+])
+q(6,"Dal Medioevo alla moda di oggi",[
+("Che cosa mostrano i fregi a stucco di Cividale del Friuli?","Sei figure di sante martiri con le penulae.",["Tre imperatori che si inchinano davanti al Bambino.","Tre monaci con il saio marrone.","Quattro province che offrono doni."],"La tradizione bizantina sopravvive nei fregi a stucco."),
+("Che cosa hanno ispirato ai designer moderni quei fregi?","Linee essenziali e purezza dei drappeggi, per collezioni basate sulla pulizia dei tagli geometrici.",["Colori vivaci ad acquerello.","Lamelle metalliche sostenute da agganci.","Maniche ampie e vaporose."],"Le penulae hanno ispirato collezioni di moda contemporanea."),
+("Quali tonalità accese usano i disegnatori di moda odierni per figurini e cartelle colori?","Giallo, verde, rosso e lilla.",["Bianco, nero e grigio.","Porpora, oro e rosa pastello.","Marrone, blu e azzurro carta da zucchero."],"I colori servono a progettare capispalla e completi."),
+("Che tagli hanno i capispalla e i completi ispirati alle forme del passato?","Tagli svasati e asimmetrici.",["Tagli dritti e simmetrici.","Tagli aderenti a lamelle.","Tagli a tubo senza cuciture."],"Sono ispirati direttamente alle forme del passato."),
+("Che cosa dimostrano i miniabiti a lamelle di Paco Rabanne?","Che le armature longobarde a piastre metalliche ispirano la moda contemporanea.",["Che la seta di Costantinopoli arriva in Italia.","Che il pallio è il capo comune a laici ed ecclesiastici.","Che le donne medievali lavoravano nelle campagne."],"Studiare i costumi del passato serve a trovare idee nuove."),
+])
+json.dump(Q,open('/work/build/quiz_argomenti.json','w'),ensure_ascii=False,indent=1)
+# verifica da xlsx
+import openpyxl,glob
+f=glob.glob('/work/lez/Lezione 9/*.xlsx')[0]
+ws=openpyxl.load_workbook(f).active
+items=[]
+for r in ws.iter_rows(min_row=2,values_only=True):
+    if r[0] and r[1]:
+        fix=lambda s:s.replace("avvenuta nel 800","avvenuta nell'800") if isinstance(s,str) else s
+        items.append({'p':r[0],'a':fix(r[1]),'w':[fix(x) for x in r[2:7] if x]})
+json.dump({'titolo':'Verifica di sbarramento · Il costume alto medievale','soglia':0.8,'items':items},open('/work/build/verifica_sbarramento.json','w'),ensure_ascii=False,indent=1)
+print(len(items),'domande verifica',[len(i['w']) for i in items])
