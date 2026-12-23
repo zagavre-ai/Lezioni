@@ -1,0 +1,22 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href="common.css">
+<style>
+.pn{position:absolute;background:#fff;border-radius:20px;box-shadow:0 10px 32px rgba(80,95,120,.28);overflow:hidden;opacity:0}
+.pn img{position:absolute;left:50%;top:50%;width:100%;height:100%;object-fit:contain;transform-origin:50% 50%}
+.cp{position:absolute;box-sizing:border-box;padding:18px 28px;border-radius:16px;background:#F4F6FA;border:3px solid #CBD5E1;font:500 40px/1.3 Fig;color:#0B1530;opacity:0}
+.cp .dt{position:absolute;left:-13px;top:50%;margin-top:-11px;width:22px;height:22px;border-radius:50%;background:#FFE600;border:3px solid #2060AF;opacity:0}
+.k2{position:absolute;left:60px;top:34px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF}
+</style>
+<body><div class=k id=k></div><div class=rule></div><div class=ttl id=ttl style="opacity:1"></div><div id=r></div><div class=foot id=foot></div>
+<script>
+let D=null,PN=[],CP=[];
+const ease=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);
+function setData(d){D=d;k.textContent=d.kicker;ttl.textContent=d.title;foot.textContent=d.foot||'';r.innerHTML='';PN=[];CP=[];
+ d.imgs.forEach((m,i)=>{const p=document.createElement('div');p.className='pn';p.style.cssText=`left:${m.x}px;top:${m.y}px;width:${m.w}px;height:${m.h}px`;p.innerHTML=`<img src="file://${m.src}">`;r.appendChild(p);PN.push(p)});
+ d.caps.forEach((c,i)=>{const e=document.createElement('div');e.className='cp';e.style.cssText=`left:${c.x}px;top:${c.y}px;width:${c.w}px`;e.innerHTML=c.html+'<div class=dt></div>';r.appendChild(e);CP.push(e)});}
+function render(t){if(!D)return;
+ PN.forEach((p,i)=>{const a=ease((t-0.2-i*0.2)/0.5);p.style.opacity=a;const z=1.0+0.07*(t/D.dur);const im=p.firstChild;
+   const dx=(i%2?-1:1)*18*(t/D.dur),dy=-10*(t/D.dur);im.style.transform=`translate(calc(-50% + ${dx}px),calc(-50% + ${dy}px)) scale(${z})`});
+ CP.forEach((e,i)=>{const c=D.caps[i];const a=ease((t-c.show)/0.4);const on=ease((t-c.on)/0.25)*(1-ease((t-c.off)/0.25));
+   e.style.opacity=(a*(0.62+0.38*on)).toFixed(3);e.style.transform=`translateX(${(1-a)*30}px)`;e.style.borderColor=on>0.5?'#2060AF':'#CBD5E1';
+   e.style.boxShadow=`0 0 0 ${(7*on).toFixed(1)}px rgba(255,230,0,${on.toFixed(2)}),0 6px 18px rgba(80,95,120,.14)`;e.lastChild.style.opacity=on});}
+</script>
