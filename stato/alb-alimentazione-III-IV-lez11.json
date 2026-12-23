@@ -2,7 +2,12 @@
  "tag": "alb-alimentazione-III-IV-lez11",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "23/12 01:20",
+   "testo": "voci e immagini da generare: ramo voci-alb-alimentazione-III-IV-lez11, scambio/alb-alimentazione-III-IV-lez11/testi_voci.json (27 voci, 2234 parole) e immagini.json (10 acquerelli). Voci per copertina, 9 approfondimenti, 5 mappe, 5 pillole, glossario, ripasso, mappa finale, verifica, compiti. I quiz non sono letti a voce. NOTA: nome materia nel materiale della prof diverso: pptx 'Scienze e cultura dell'alimentazione', compiti/release 'Scienza e cultura dell'alimentazione'. Uso 'Scienza e cultura dell'alimentazione' salvo diversa indicazione."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 23/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-23 01:07:20"
+ "aggiornato": "2026-12-23 01:20:22"
 }
