@@ -1,0 +1,156 @@
+{
+ "A0_BENVENUTO": {
+  "somiglianza": 1.0,
+  "durata_s": 17.01,
+  "bordo_fine": 0.0,
+  "trascrizione": "Benvenuti alla lezione Grassi e oli. Vedremo che cosa sono i lipidi, come si ottiene l'olio d'oliva, che cosa sono gli oli di semi, come si frigge in sicurezza e quali sono il burro, la margarina e gli altri grassi. Cominciamo!",
+  "gruppo": true
+ },
+ "RITORNO": {
+  "somiglianza": 1.0,
+  "durata_s": 2.37,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ora torniamo dalla professoressa.",
+  "gruppo": true
+ },
+ "QUIZ_INTRO": {
+  "somiglianza": 1.0,
+  "durata_s": 7.38,
+  "bordo_fine": 0.0,
+  "trascrizione": "Mettiti alla prova. Rispondi alle 5 domande. Per proseguire, serve almeno l'80% di risposte giuste.",
+  "gruppo": true
+ },
+ "VERIFICA_INTRO": {
+  "somiglianza": 1.0,
+  "durata_s": 6.73,
+  "bordo_fine": 0.0,
+  "trascrizione": "Verifica finale. Rispondi alle domande. Per superarla serve almeno l'80% di risposte giuste.",
+  "gruppo": true
+ },
+ "I2A_APPROF": {
+  "somiglianza": 0.989,
+  "durata_s": 55.41,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si passa dall'oliva all'olio? L'oliva è una drupa, la buccia si chiama epicarpio, la polpa ricca d'olio è il mesocarpio, il nocciolo con il seme è l'endocarpio. Prima c'è la frangitura. Si rompono le pareti delle cellule per liberare l'olio. Poi la gramolatura. La pasta viene rimescolata lentamente a temperatura controllata e le goccioline d'olio si uniscono. Infine la separazione. Per pressione, con i dischi filtranti chiamati fiscoli, oppure per centrifugazione, con il decanter. Si separano l'olio, l'acqua di vegetale. Vegetazione e la sansa, il residuo solido di bucce e frammenti di nocciolo. Con la pressione, che avviene in due tempi, si ottiene l'ol a prima spremitura a freddo. Con la centrifugazione, un metodo continuo, si ottiene l'olio estratto a freddo."
+ },
+ "I1_APPROF": {
+  "somiglianza": 0.929,
+  "durata_s": 60.31,
+  "bordo_fine": 0.0,
+  "trascrizione": "Lo sapevi? I grassi non servono solo a dare energia. Le vitamine A, D, E e K sono liposolubili, cioelgono dei grassi. Senza grassi nella dieta il corpo non riesce ad assorbirle. I lipidi forniscono anche gli acidi grassi essenziali, in Sigla age, come l'acido linoleico. E poi c'è l'energia. 9 kC per ogni grammo, cioè 37 kg. Ricorda quindi i quattro ruoli dei lipidi. Energia, riserva, assorbimento delle vitamine liposolubili e acidi grassi essenziali. Vantaggi, però, ci sono solo se i gras non vengati in eccesso. Per stato fisico, a 20 gradi, si distinguono gli oli, liquidi, e i grassi, solidi o semisolidi. Per origine possono essere vegetali, come olive, semi e frut esotici, oppure animali, come burro, lardo. E strutto."
+ },
+ "I2B_APPROF": {
+  "somiglianza": 0.986,
+  "durata_s": 54.96,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si riconosce la qualità di un olio d'oliva? Dall'acidità libera, cioè dalla percentuale di acido oleico staccato dai trigliceridi. L'oliva extravergine di oliva, in sigla Evo, ha un'acidità non superiore al 0,8% e nessun difetto. L'olio vergine Arriva fino al 2% ed è ottenuto solo con processi meccanici e fisici. L'olio di oliva, che è una miscela di olio raffinato e oli vergini, e l'olio di sansa non superano l'1%. L'olio lampante, invece, supera il 2% e non è commestibile direttamente. Prima Va rettificato. L'extravergine è il migliore perché è privo di difetti organolettici. Dopo la maturazione di 6-8 mesi, l'olio viene confezionato in bottiglie di vetro, in lattine di alluminio o di banda stagnata."
+ },
+ "I3_APPROF": {
+  "somiglianza": 0.965,
+  "durata_s": 57.38,
+  "bordo_fine": 0.0,
+  "trascrizione": "Perché gli oli di semi vanno rettificati? Perché gli oli ricavati da semi come mais, girasole e soia non sono commestibili direttamente. La rettificazione ha quattro passaggi. Primo, la diacidificazione con soda caustica per eliminare gli acidi grassi liberi. Secondo, la decorazione. Con carboni attivi per togliere i pigmenti in eccesso. Terzo, la deodorazione, in corrente di vapore per eliminare gli odori sgradevoli. Quarto, la demargarinazione, cioè il raffreddamento, che elimina i trigliceridi che solidificano a basse temperature. Alla fine otteniamo un olio di semi conmenti. Per legge, l'acidità libera di un olio di semi non deve superare 0,5%. L'arachide è un olio pregiato per condimento e fritture. Il girasole è ricco di acido linoleico e vitamina E. Il mais contiene fitosteroli ipocolesterole mizzanti."
+ },
+ "I4_APPROF": {
+  "somiglianza": 0.945,
+  "durata_s": 50.96,
+  "bordo_fine": 0.0,
+  "trascrizione": "Che cos'è il punto di fumo? È la temperatura caratteristica di un olio e dipende dalla sua acidità e dalla sua composizione. Se lo superiamo, il glicerolo si disidrata e si forma la croleina, una sostanza tossica per il fegato e irritante per la mucosa gastrica. Per friggere bene serve un olio con un punto di fumo alto, stabile al calore e all'ossidazione. Le buone opzioni sono l'olio di arachide, con un punto di fumo elevato di 180<unk>, e l'olio di oliva. E ricorda, riscalda l'olio possibile e non riutilizzarlo. At Attenzione all'olio di palma raffinato. Ha un punto di fumo di 240<unk>, ma contiene circa il 45-50% di grassi saturi che favoriscono l'aterosclerosi."
+ },
+ "I5A_APPROF": {
+  "somiglianza": 0.985,
+  "durata_s": 54.11,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si trasforma un olio liquido in un grasso solido? Con l'idrogenazione. Si mette idrogeno molecolare negli oli riscaldati, in presenza di catalizzatori come il nickel. Il processo rompe i doppi legami degli acidi gras insaturi e li trasforma in acidi grassi saturi, ma c'è Un effetto collaterale, la formazione di isomeri trans, cioè degli acidi grassi trans. Sono considerati nocivi perché aumentano il rischio di malattie cardiovascolari, rendono più rigide le membrane delle cellule e fanno salire il colesterolo cattivo nel sangue. La margarina è un prodotto industriale. Nato come sostituto del burro, un'emulsione di acqua e oli, oggi prevalentemente vegetali. Quella da tavola ha almeno l'80% di materia grassa, mentre le versioni leggere ne hanno tra il 60 e il 62%."
+ },
+ "M1_MAPPA": {
+  "somiglianza": 0.948,
+  "durata_s": 56.23,
+  "bordo_fine": 0.0,
+  "trascrizione": "Mappa. Lipidi, definizione, funzioni e classificazione. Definizione ed energia. Macronutrienti con la densità energetica più alta, 9 kC al g. Riserva energetica dell'organismo. Funzioni principali. Assorbimento delle vitamine liposolubili. A. D e K. Apporto di acidi grassi essenziali in sigla, AGE, per esempio l'acido linoleico. Struttura delle membrane cellulari. Criteri di classificazione. Stato fisico a 20 gradi. Goli sono liquidi. I grassi sono solidi o semisolidi. Origine verienza. Vegetale, cioè olive, semi, frutti esotici, animale, cioè burro, lardo, strutto. Purezza lipidica. Goli hanno 100% di lipidi, il burro circa 82%, la margarina circa 80%. Ecco la mappa completa."
+ },
+ "I5B_APPROF": {
+  "somiglianza": 0.984,
+  "durata_s": 53.89,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come nasce il burro? Si parte dalla crema ricavata dal latte o dal siero di latte. Nella burrificazione discontinua, il metodo tradizionale, ci sono la pastorizzazione, la maturazione con microorganismi e la zangolatura. La crema viene sbattuta per separare l'agglomerato di grass. Dal latticello. Seguono il lavaggio e l'impastamento, poi la formatura e il confezionamento. Nella burrificazione continua, il metodo industriale, tutto avviene a macchina. Si producono grandi quantità di burro, con risparmio di tempo e di manodopera. Per legge il Burro ha almeno 82% di materia grassa. Il burro leggero a ridotto tenore di grasso ne ha tra il 60 e il 62 %, quello a basso tenore di grasso tra il 39 e il 41%."
+ },
+ "M3_MAPPA": {
+  "somiglianza": 0.962,
+  "durata_s": 44.29,
+  "bordo_fine": 0.0,
+  "trascrizione": "Mappa oli di semi e processo di rettificazione. Rettificazione, detta anche raffinazione, è necessaria per rendere commestibili molti oli di semi e l'olio lampante. Le fasi sono deacidificazione, decolorazione, deodorazione e demargarinazione. Principali oli di semi. Arachide, ideale per la frittura, con alto punto di fumo, 180 gradi. Girasole, ricco di acido linoraico al 50% e di vitamina E. Mais, fitosteroli ipocolesterolemizzanti. Soia, il più consumato. Somato al mondo, ricco di poli insaturi. Ecco la mappa completa."
+ },
+ "M2_MAPPA": {
+  "somiglianza": 0.966,
+  "durata_s": 70.03,
+  "bordo_fine": 0.0,
+  "trascrizione": "Mappa. Olio di oliva. Tipi, raccolta ed estrazione. Estrazione meccanica, frangitura, cioè rottura delle pareti cellulari, gramulatura, cioè coalescenza delle gocce d'olio. Separazione: per pressione con i fiscoli o per centrifugazione con il Decanter, poi chiarificazione e filtrazione. Classificazione commerciale. Extravergine, in sigla Evo, con acidità fino al 0,8% e senza difetti. Vergine, con acidità fino al 2%. Lampante, con acidità oltre il 2%. Mestibile e da rettificare. Olio di oliva composto. Raffinato più vergine, olio di sansa, da residuo solido tramite solventi. Struttura dell'oliva, la druppa, epicarpio, la buccia, mesocarpio, la polpa ricca d'olio, endocarpio, il nocciolo. Metodi di raccolta. Brucatura a mano, di alta qualità. Abbacchiatura con le pertiche, pettinatura, meccanica, con gli scuotitori. Ecco la mappa completa."
+ },
+ "P1_PILLOLA": {
+  "somiglianza": 0.956,
+  "durata_s": 22.86,
+  "bordo_fine": 0.0,
+  "trascrizione": "I lipidi hanno la densità energetica più alta, 9 kcal al g. Sono una riserva di energia. Aiutano ad assorbire le vitamine liposolubili A, D e K. Danno gli acidi grassi essenziali, come l'acido linoleico. Si classificano per stato fisico, origine e purezza lipidica."
+ },
+ "M4_MAPPA": {
+  "somiglianza": 0.993,
+  "durata_s": 39.8,
+  "bordo_fine": 0.0,
+  "trascrizione": "Mappa. Frittura, punto di fumo, acroleina e tipologie. Tipologie di frittura. Frittura a immersione, in inglese deep frying, e soffritto. Buona frittura. Usare oli stabili, arachide o oliva. Non riutilizzare l'olio. Evitare il contatto prolungato con l'aria. Punto di fumo. Temperatura di decomposizione dell'olio e dipende dall'acidità e dalla composizione. Acroleina, sostanza tossica prodotta dalla disidratazione del glicerolo quando si supera il punto di fumo. Ecco la mappa completa. Yeah."
+ },
+ "M5_MAPPA": {
+  "somiglianza": 0.966,
+  "durata_s": 81.67,
+  "bordo_fine": 0.0,
+  "trascrizione": "Mappa. Grassi vegetali, animali, margarina e burro. Burro. Ottenuto da panna o crema di latte. Produzione con pastorizzazione, maturazione e zangolatura. Tipi centrifugato, leggero e animale. Nutrizione. Ricco di saturi, di vitamine liposolubili e di colesterolo. Cir 250 mg ogni 100 grammi. Grassi vegetali. Olio di cocco. 90% di acidi gras saturi. Olio di palma e di palmisto. Resistenti al calore e ricchi di saturi. Burro di cacao, solido sotto i 20 gradi. Contiene saturi e acido oleico. Margarina e idrogenazione. Processo: da oli liquidi a solidi tramite idrogeno molecolare. Rischio. Fogiti. Formazione di grassi trans. Nocivi per il cuore e per le membrane cellulari. Grassi animali. Lardo, tessuto adiposo sottocutaneo. Pancetta, tessuto adiposo ventrale. Strutto. Fusione dei tessuti adiposi interni. Sego. Bovini e ovini. Uso industriale. Ecco la mappa completa."
+ },
+ "P2_PILLOLA": {
+  "somiglianza": 0.971,
+  "durata_s": 27.59,
+  "bordo_fine": 0.0,
+  "trascrizione": "L'oliva è una drupa, epicarpio, mesocarpio, endocarpio. Estrazione, frangitura, gramolatura, separazione. La sansa è il residuo solido di bucce e frammenti di nocciolo. La qualità dipende dall'acidità libera. L'extrazione. Vergine di oliva arriva fino a 0,8%, l'olio lampante e l'olio di sansa vanno rettificati."
+ },
+ "P3_PILLOLA": {
+  "somiglianza": 0.982,
+  "durata_s": 29.18,
+  "bordo_fine": 0.0,
+  "trascrizione": "Gli oli di semi vanno rettificati per essere commestibili. Le fasi sono deacidificazione, decolorazione, deodorazione e demargarinazione. L'olio di arachide è ideale per la frittura, con punto di fumo di 180<unk>. Il Girasole è ricco di acido linoleico e di vitamina E. In etichetta va indicato il seme di origine, oppure olio di semi vari."
+ },
+ "P5_PILLOLA": {
+  "somiglianza": 0.971,
+  "durata_s": 30.93,
+  "bordo_fine": 0.0,
+  "trascrizione": "L'olio di cocco ha circa 90% di acidi gras saturi. L'idrogenazione trasforma gli oli liquidi in grassi solidi e forma grassi trans. Il burro si fa con la burrificazione discontinua o continua e ha almeno 82% di materia grassa. La panna si classifica per contenuto lipidico. Lardo, pancetta, strutto e sego sono grassi animali e il colesterolo è presente solo nei gras animali."
+ },
+ "P4_PILLOLA": {
+  "somiglianza": 0.954,
+  "durata_s": 25.01,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il punto di fumo è la temperatura di decomposiz dell'olio. Oltre il punto di fumo si forma l'acroleina, tossica e irritante. Le tecniche sono la frittura-mersione, deep frying, e il soffritto. Si usano oli stabili, come arachide o oliva. L'olio va scaldato nel minor tempo possibile e non va riutilizzato."
+ },
+ "GLOSSARIO": {
+  "somiglianza": 0.945,
+  "durata_s": 57.77,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il glossario. Lipidi. I grassi, macronutrienti con la densità energetica più alta. Drupa, il frutto formato da epicarpio, mesocarpio ed endocarpio. Sansa, il residuo solido della spremetura, fatto di bucce e frammentato. Di noccialo. Acidità libera. La percentuale di acido oleico staccato dai trigliceridi. Rettificazione. La raffinazione che rende commestibili glioli. Punto di fumo. La temperatura decomposizione dell'olio. Acroleina, sostanza tossica e Che si forma dalla disidratazione del glicerolo, oltre il punto di fumo. Idrogenazione. Il processo che trasforma gli oli liquidi in grassi solidi o semisolidi. Zangolatura. Lo sbattimento della crema per separare il grasso dal latticello."
+ },
+ "MAPPA_FINALE": {
+  "somiglianza": 0.962,
+  "durata_s": 24.53,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ed ecco le cinque mappe della lezione. Lipidi. Definizione, funzioni e classificazione. Olio di oliva, tipi, raccolta ed estrazione. Oli di semi e processo di rettificazione, frittura, punto di fumo, acroleina e tipo di. Grassi vegetali, animali, margarina e burro."
+ },
+ "RIPASSO_FINALE": {
+  "somiglianza": 0.913,
+  "durata_s": 53.73,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo la lezione, argomento per argomento. Primo, i lipidi hanno la densità energetica più alta, 9 kcal g, e si classificano per stato fisico, origine e purezza lipidica. Secondo, l'olio d'oliva. Si estrae con frangiture. Gramonatura e separazione, e la sua qualità dipende dall'acidità libera. Terzo. Goli di semi. Vanno rettificati, in quattro fasi, per diventare commestibili. Quarto, la frittura. Superato il punto di fumo, si forma la crleina, quindi si usano oli sterico. Come arachide o oliva. Quinto. Grassi vegetali, margarina, burro e grassi animali. L'idrogenazione forma grassi trans, e il colesterolo è presente solo nei grassi animali."
+ },
+ "COMPITI": {
+  "somiglianza": 0.97,
+  "durata_s": 91.37,
+  "bordo_fine": 0.0,
+  "trascrizione": "Compiti. Rispondi alle seguenti domande. | Compito 1. Come si classificano i lipidi dal punto di vista merceologico, in base allo stato fisico, all'origine e alla purezza lipidica, e quale densità energetica e funzione svolgono nell'organismo? | Compito 2. Quali sono le fasi principali del processo di estrazione meccanica dell'olio d'oliva, dalla frangitura e gramolatura, alla separazione per pressione o centrifugazione? E come si definisce la classificazione commerciale in base all'acidità libera, dall'extravergine all'olio di sanse? | Compito 3. Che cos'è il punto di fumo di un olio? Quale sostanza tossica e irritante si sviluppa se viene superato, e quali caratteristiche chimiche rendono l'olio di arachide o l'olio d'oliva idonei alla frittura? | Compito 4. Qual è il processo chimico industriale di idrogenazione utilizzato per la produzione della margarina e dei gras idrogenati, e quali problematiche per la salute sono associate alla formazione degli isomeri trans? | Compito 5. Quali sono le fasi principali della burrificazione? Clicca su pastorizzazione, maturazione, zangolatura e lavaggio. E come viene classificato il burro in base al contenuto di materia grassa e alla tipologia di lavorazione. Svolgi i compiti qui sotto e premi Consegna. Arrivano al docente nel tuo quaderno dei compiti."
+ }
+}
