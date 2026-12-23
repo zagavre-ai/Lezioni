@@ -41,7 +41,7 @@ def render_scene(html,data,dur,out,audio=(),circle=None,fps=30,fade=(0.3,0.3)):
     with sync_playwright() as p:
         br=p.chromium.launch(executable_path=EXE,args=['--no-sandbox','--allow-file-access-from-files']); pg=br.new_page(viewport={'width':1920,'height':1080})
         pg.goto('file://'+W+'scene/'+html); pg.wait_for_timeout(300)
-        pg.evaluate(f'setData({json.dumps(data)})'); pg.wait_for_timeout(700)
+        pg.evaluate(f'setData({json.dumps(data)})'); pg.wait_for_timeout(700); pg.evaluate('document.fonts.ready.then(()=>1)'); pg.evaluate('typeof relayout==="function"&&relayout()'); pg.wait_for_timeout(200)
         ff=subprocess.Popen(cmd,stdin=subprocess.PIPE)
         last=None;buf=None;shots=0
         for i in range(n):

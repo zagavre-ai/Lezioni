@@ -1,6 +1,6 @@
 # testi a schermo (cifre, grassetti) per le schede Kore
 MAT='Ideazione, progettazione e industrializzazione dei prodotti di moda'
-TIT="Il costume del ‘700"
+TIT="Il costume del ’700"
 TOP={1:"Il Settecento: contesto e Reggenza",2:"Rococò",3:"Neoclassicismo e costume veneziano",4:"Rivoluzione francese e Direttorio",5:"Età napoleonica e moda moderna"}
 R={1:["Il Settecento va dall'<b>assolutismo</b> di Luigi XIV alla Rivoluzione francese","Arrivano le <b>indiane</b> (cotoni orientali) e la prima <b>rivoluzione industriale</b>","Moda maschile della Reggenza: <b>giustacuore</b>, <b>veste</b>, <b>culottes</b>","Parrucche più corte: <b>Ramilies</b>, <b>a nodo</b>, <b>a sacco</b>","Moda femminile: <b>robe volante</b> con le <b>pieghe Watteau</b>","Il <b>panier</b> allarga i fianchi: silhouette a <b>cono rovesciato</b>"],
  2:["<b>Rococò</b>: dal francese <b>rocaille</b>, decorazioni asimmetriche e cineserie","Regna <b>Luigi XV</b>: la moda della vita di corte","Uomo: <b>habit à la française</b> = giustacuore, gilet, culottes","Donna: <b>robe à la française</b>, chiusa o aperta, con le <b>pieghe Watteau</b>","<b>Pièce d'estomac</b> (pettorina) con le <b>échelles de rubans</b>; maniche con le <b>engageantes</b>"],

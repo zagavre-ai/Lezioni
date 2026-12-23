@@ -37,5 +37,5 @@ wb=openpyxl.load_workbook('/tmp/claude-0/s/859877325679/scratchpad/lez/Lezione 1
 ws=wb.active;items=[]
 for r in ws.iter_rows(min_row=2,values_only=True):
     if r[0]: items.append({'p':r[0],'a':r[1],'w':[x for x in r[2:7] if x]})
-json.dump({'titolo':"Verifica di sbarramento · Il costume del ‘700",'soglia':0.8,'items':items},open('verifica_sbarramento.json','w'),ensure_ascii=False,indent=1)
+json.dump({'titolo':"Verifica di sbarramento · Il costume del ’700",'soglia':0.8,'items':items},open('verifica_sbarramento.json','w'),ensure_ascii=False,indent=1)
 print(len(items),[len(i['w']) for i in items])

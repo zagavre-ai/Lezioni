@@ -58,16 +58,16 @@ def appro(name):
     o=out(name)
     if done(o): return o
     tit,img,chips=C.A[name];S=kore.split_sents(voci.V[name]);vt,dv=kore.align(name,voci.V[name]);lead=1.2
-    p=pic(img);w,h=pic_size(p);bw,bh=760,880;r_=min(bw/w,bh/h);iw,ih=w*r_,h*r_
-    items=[dict(html='APPROFONDIMENTO',cls='',x=60,y=104,t=0.2,noslide=1,style='font:700 24px FigB;letter-spacing:.14em;color:#C2410C'),
-           dict(html=tit,cls='',x=60,y=150,w=1000,t=lead+vt[0][0]-0.1,noslide=1,style='font:800 58px/1.12 Bri;color:#0B1530'),
+    p=pic(img);w,h=pic_size(p);bw,bh=760,760;r_=min(bw/w,bh/h);iw,ih=w*r_,h*r_
+    items=[dict(html=tit,cls='',x=60,y=120,w=1000,t=lead+vt[0][0]-0.1,noslide=1,style='font:800 58px/1.12 Bri;color:#0B1530'),
            dict(img=p,x=1060+(bw-iw)/2,y=110+(bh-ih)/2,w=iw,h=ih,t=0.3,d=0.8,kb=dv+lead,noslide=1)]
-    y=400
+    y=290
+    import math
     for k,(si,tx) in enumerate(chips):
         t0=lead+vt[si][0];t1=lead+vt[min(si+1,len(S)-1)][0]-0.05 if k+1<len(chips) and chips[k+1][0]==si+1 else lead+vt[si][1]+0.6
-        items.append(dict(html=tx,cls='card2',x=60,y=y,w=960,t=t0-0.1,t1=t1,hl=1));y+=190
+        items.append(dict(html=tx,cls='card2',x=60,y=y,w=960,t=t0-0.1,t1=t1,hl=1,style='font:400 34px/1.35 Fig;padding:18px 28px'));y+=math.ceil(len(tx)/40)*46+36+16
     last=lead+vt[-1][0]
-    items.append(dict(html='Torniamo dalla professoressa',cls='',x=60,y=900,w=1000,t=last,noslide=1,style='font:800 46px Bri;color:#2060AF'))
+    items.append(dict(html='Torniamo dalla professoressa',cls='',x=1060,y=910,w=800,t=last,noslide=1,style='font:800 46px Bri;color:#2060AF'))
     d=dict(kicker='APPROFONDIMENTO',foot=foot(('A',name)),items=items)
     dur=lead+dv+1.5
     r=render.render_scene('light.html',d,dur,o,audio=[SIL,jing('trans',0,-12),vox(name,lead),dict(jing('trans',dur-1.7,-12),d=1.7,fo=0.3)]);fin(o,r);return o
@@ -84,7 +84,7 @@ def cover():
     spread=(vt[2][1]-vt[1][0])/5
     for i,n in enumerate(range(1,6)):
         t0=lead+vt[1][0]+spread*i
-        items.append(dict(html='<span style="display:inline-flex;width:56px;height:56px;border:3px solid #0B1530;border-radius:50%;align-items:center;justify-content:center;font:600 32px Fig;margin-right:18px">%d</span>%s'%(n,C.TOP[n]),x=100,y=520+i*84,w=1200,t=t0,noslide=1,style='font:400 40px Fig;color:#0B1530;display:flex;align-items:center'))
+        items.append(dict(html='<span style="display:inline-flex;width:56px;height:56px;border:3px solid #0B1530;border-radius:50%%;align-items:center;justify-content:center;font:600 32px Fig;margin-right:18px">%d</span>%s'%(n,C.TOP[n]),x=100,y=520+i*84,w=1200,t=t0,noslide=1,style='font:400 40px Fig;color:#0B1530;display:flex;align-items:center'))
     d=dict(kicker='',foot='',items=items)
     r=render.render_scene('light.html',d,lead+dv+1.8,o,audio=[SIL,jing('trans',0,-12),vox(name,lead)]);fin(o,r);return o
 def glossario():
@@ -94,7 +94,7 @@ def glossario():
     items=[dict(html='GLOSSARIO',x=60,y=104,t=0.2,noslide=1,style='font:700 24px FigB;letter-spacing:.14em;color:#C2410C')]
     for i,(tm,df) in enumerate(C.GL):
         col,row=divmod(i,5);t0=lead+vt[i+1][0];t1=lead+vt[i+1][1]+0.2
-        items.append(dict(html='<b>%s</b>: %s'%(tm,df),cls='card2',x=60+col*930,y=150+row*172,w=900,h=156,t=t0-0.1,t1=t1,hl=1,style='font:400 31px/1.3 Fig;padding:14px 24px;display:flex;align-items:center'))
+        items.append(dict(html='<div><b>%s</b>: %s</div>'%(tm,df),cls='card2',x=60+col*930,y=150+row*172,w=900,h=156,t=t0-0.1,t1=t1,hl=1,style='font:400 31px/1.3 Fig;padding:14px 24px;display:flex;align-items:center'))
     d=dict(kicker='',foot=foot(('G',)),items=items)
     r=render.render_scene('light.html',d,lead+dv+1.5,o,audio=[SIL,jing('trans',0,-12),vox(name,lead)]);fin(o,r);return o
 def riepilogo():
@@ -109,14 +109,11 @@ def mappa_finale():
     if done(o): return o
     vt,dv=kore.align(name,voci.V[name]);lead=1.2;vt=[(a+lead,b+lead) for a,b in vt]
     items=[dict(html=C.TIT,cls='bx c pes',x=560,y=190,w=800,h=120,t=vt[0][0]-0.1,t1=vt[0][1],hl=1),dict(html='La mappa della lezione',x=60,y=96,t=0.2,noslide=1,style='font:800 40px Bri;color:#2060AF')]
-    edges=[];xs=[(60,420),(540,420),(1020,420),(300,680),(780,680)]
+    edges=[];pos=[(60,440),(690,440),(1320,440),(375,700),(1005,700)];w=540
     for i in range(5):
-        x,y=xs[i];t=vt[i+1]
-        w=560 if i<3 else 560
-        if i>=3: x=[330,1020][i-3]
-        xs[i]=(x,y)
-        items.append(dict(html=C.TOP[i+1],cls='bx c pag',x=x,y=y,w=w if i<3 else 560,h=130,t=t[0]-0.1,t1=t[1]+0.1,hl=1))
-        edges.append(dict(pts=[[960,310],[960,370],[x+(w if i<3 else 560)//2,370],[x+(w if i<3 else 560)//2,y]],t=t[0]-0.4,d=0.6))
+        x,y=pos[i];t=vt[i+1];cx=x+w//2
+        items.append(dict(html=C.TOP[i+1],cls='bx c pag',x=x,y=y,w=w,h=130,t=t[0]-0.1,t1=t[1]+0.1,hl=1))
+        edges.append(dict(pts=[[960,310],[960,375],[cx,375],[cx,y]],t=t[0]-0.4,d=0.6))
     d=dict(kicker='MAPPA · '+C.TIT.upper(),legend=True,foot=foot(('MF',)),items=items,edges=edges)
     r=render.render_scene('light.html',d,max(t[1] for t in vt)+4.0,o,audio=[SIL,jing('trans',0,-12),vox(name,lead)]);fin(o,r);return o
 def verifica_intro():
