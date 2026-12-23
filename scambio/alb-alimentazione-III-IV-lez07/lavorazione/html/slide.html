@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#tt{position:absolute;left:60px;top:104px;width:1340px;font:800 64px/1.08 Bri;color:#2060AF;opacity:0}
+#cards{position:absolute;left:60px;top:232px;width:1340px}
+.card{position:absolute;left:0;width:1340px;padding:20px 32px;border-radius:18px;background:#F4F6FA;border:3px solid #CBD5E1;
+  font:400 40px/1.42 Fig;color:#0B1530;opacity:0;box-shadow:0 8px 22px rgba(80,90,110,.16)}
+.card b{font-family:FigB}
+.card .dot{display:none}
+.card.on{border-color:#2060AF;box-shadow:0 0 0 7px #FFE600,0 8px 22px rgba(80,90,110,.16)}
+.card.on .dot{display:block;position:absolute;left:-30px;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;background:#FFE600;border:3px solid #2060AF}
+#ring{position:absolute;left:1510px;top:110px;width:280px;height:280px;border-radius:50%;box-shadow:0 10px 28px rgba(70,80,100,.35)}
+#nome{position:absolute;left:1470px;top:408px;width:360px;padding:10px 0;text-align:center;background:#FFE600;color:#0B1530;font:700 32px FigB;transform:rotate(-3deg);border-radius:4px;box-shadow:0 6px 14px rgba(80,90,110,.25)}
+#mat{position:absolute;left:1450px;top:478px;width:400px;text-align:center;font:600 24px/1.25 FigS;color:#2060AF}
+#kw{position:absolute;left:1450px;top:590px;width:410px}
+#kw h4{margin:0 0 10px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF}
+#kw div{display:block;margin:0 0 10px;padding:8px 16px;border-radius:10px;background:#FFF6B8;border:3px solid #E6D24A;font:600 30px/1.2 FigS;color:#0B1530;opacity:0}
+</style></head><body>
+<div class="k" id="k"></div><div class="rule"></div>
+<div id="tt"></div><div id="cards"></div>
+<div id="ring"></div><div id="nome">Prof.ssa Piera Caputi</div><div id="mat">Scienza e cultura dell’alimentazione</div>
+<div id="kw"><h4>PAROLE CHIAVE</h4></div>
+<div class="foot" id="foot"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+let S=null;
+function load(spec){S=spec;document.getElementById('k').textContent=spec.kicker;document.getElementById('tt').textContent=spec.title;
+ document.getElementById('foot').innerHTML=spec.materia+'<span>Pagina '+spec.page+'</span>';
+ const c=document.getElementById('cards');c.innerHTML='';
+ let y=0;spec.cards.forEach((k,i)=>{const e=document.createElement('div');e.className='card';e.id='c'+i;e.innerHTML='<i class="dot"></i>'+k.html;e.style.top=y+'px';c.appendChild(e);y+=e.offsetHeight+22;k.h=e.offsetHeight});
+ const kw=document.getElementById('kw');[...kw.querySelectorAll('div')].forEach(d=>d.remove());
+ (spec.kw||[]).forEach((w,i)=>{const d=document.createElement('div');d.textContent=w;d.id='w'+i;kw.appendChild(d)});
+ document.getElementById('kw').style.display=(spec.kw&&spec.kw.length)?'block':'none';
+ return y}
+function draw(t){ // t assoluto
+ const sA=S.t0,sB=S.t1;
+ const fin=ease((t-sA)/0.4),fout=1-ease((t-(sB-0.3))/0.3);const g=Math.min(fin,fout);
+ document.getElementById('tt').style.opacity=g;
+ const n=S.cards.length;
+ S.cards.forEach((k,i)=>{const e=document.getElementById('c'+i);const a=k.t;const nx=(i+1<n)?S.cards[i+1].t:sB;
+  const p=ease((t-a)/0.45);e.style.opacity=Math.min(p,fout)*((t>=nx)?0.72:1);
+  e.style.transform='translateY('+(16*(1-p))+'px)';e.classList.toggle('on',t>=a&&t<nx)});
+ (S.kw||[]).forEach((w,i)=>{const e=document.getElementById('w'+i);e.style.opacity=Math.min(ease((t-sA-0.3-i*0.15)/0.4),fout)});
+ return 0}
+</script></body></html>

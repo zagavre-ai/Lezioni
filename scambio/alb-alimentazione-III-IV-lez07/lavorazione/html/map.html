@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.nd{position:absolute;border-radius:18px;opacity:0;padding:14px 24px;font:400 34px/1.26 Fig;color:#0B1530}
+.nd ul{margin:0;padding-left:34px}.nd li{margin:0 0 3px}.nd .sb{font:700 34px FigB;margin-top:6px}.nd .sb:first-child{margin-top:0}
+.nd b{font-family:FigB}
+.nd.ce{font:800 46px/1.12 Bri;text-align:center;display:flex;align-items:center;justify-content:center}
+.nd.he{font:800 36px/1.12 Bri;text-align:center;display:flex;align-items:center;justify-content:center}
+.c0{background:#FFDCC6;border:6px solid #C2410C}.c1{background:#DCEEFB;border:5px solid #1D4ED8}.c2{background:#FFF3BF;border:5px solid #A16207}
+.c3{background:#DDF3E4;border:5px solid #15803D}.c4{background:#EADCF8;border:5px solid #7E22CE}
+.nd.hl{box-shadow:0 0 0 9px #FFE600}
+svg{position:absolute;left:0;top:0}
+.leg{position:absolute;right:60px;top:20px;display:flex;gap:18px;font:600 20px FigS}
+.leg span{display:flex;align-items:center;gap:7px}.leg i{display:inline-block;width:26px;height:18px;border-radius:5px;border:3px solid}
+</style></head><body>
+<div class="k" id="k"></div><div class="rule"></div>
+<div class="leg"><span><i style="background:#FFDCC6;border-color:#C2410C"></i>concetto centrale</span><span><i style="background:#DCEEFB;border-color:#1D4ED8"></i>date e sequenze</span><span><i style="background:#FFF3BF;border-color:#A16207"></i>parole chiave</span><span><i style="background:#DDF3E4;border-color:#15803D"></i>esempi e opere</span><span><i style="background:#EADCF8;border-color:#7E22CE"></i>conseguenze</span></div>
+<svg id="sv" width="1920" height="1080"><defs><marker id="ar" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L10,6 L1,11 z" fill="#0B1530"/></marker></defs></svg>
+<div id="nodes"></div><div class="foot" id="foot"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+let M=null,R={};
+function load(m){M=m;document.getElementById('k').textContent=m.kicker;document.getElementById('foot').innerHTML=m.materia+'<span style="margin-left:18px;color:#0B1530">Pagina '+m.page+'</span>';
+ const nd=document.getElementById('nodes');nd.innerHTML='';[...document.querySelectorAll('#sv path')].forEach(p=>p.remove());
+ m.nodes.forEach(n=>{const e=document.createElement('div');e.className='nd '+(n.k||'')+' c'+n.c;e.id=n.id;e.style.left=n.x+'px';e.style.top=n.y+'px';e.style.width=n.w+'px';if(n.h)e.style.height=n.h+'px';e.innerHTML=n.html;nd.appendChild(e)});
+ m.nodes.forEach(n=>{const e=document.getElementById(n.id);R[n.id]={x:e.offsetLeft,y:e.offsetTop,w:e.offsetWidth,h:e.offsetHeight}});
+ m.nodes.forEach(n=>{if(!n.p)return;const a=R[n.p],b=R[n.id];let d;
+   if(n.route==='side'){const vx=a.x+a.w*0.8,my=b.y+b.h/2;d=`M${vx},${a.y-2} L${vx},${my} L${b.x-2},${my}`}
+   else if(n.route==='down'){const x=b.x+b.w/2>a.x+a.w?a.x+a.w/2:a.x+a.w/2;d=`M${a.x+a.w/2},${a.y+a.h} L${a.x+a.w/2},${b.y-2}`}
+   else{const x1=a.x+a.w/2,y1=a.y+a.h,x2=b.x+b.w/2,y2=b.y-2;const ym=n.ym||(y1+(y2-y1)/2);d=`M${x1},${y1} L${x1},${ym} L${x2},${ym} L${x2},${y2}`}
+   const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',d);p.setAttribute('stroke','#0B1530');p.setAttribute('stroke-width','5');p.setAttribute('fill','none');p.setAttribute('marker-end','url(#ar)');p.setAttribute('stroke-linejoin','round');p.id='L_'+n.id;
+   document.getElementById('sv').appendChild(p);p._len=p.getTotalLength();p.style.strokeDasharray=p._len;p.style.strokeDashoffset=p._len})
+}
+function draw(t){
+ M.nodes.forEach((n,i)=>{const e=document.getElementById(n.id);const p=ease((t-n.t)/0.5);e.style.opacity=p;e.style.transform='translateY('+(14*(1-p))+'px)';
+  const nx=n.t_end!==undefined?n.t_end:9999;e.classList.toggle('hl',t>=n.t&&t<nx);
+  const l=document.getElementById('L_'+n.id);if(l){const q=ease((t-n.t+0.55)/0.5);l.style.strokeDashoffset=l._len*(1-q);l.style.opacity=q>0?1:0}});
+ return 0}
+</script></body></html>
