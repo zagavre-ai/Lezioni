@@ -27,10 +27,10 @@ def cover(title,items,voc,testo,prof=False):
     D=(dv+s0+2.5) if voc else None
     it=''.join(f'<div class=i id=i{k}>{E_(x)}</div>' for k,x in enumerate(items))
     h=f'''<html><head><meta charset=utf-8><style>{BLUE_CSS}
-#t{{position:absolute;left:100px;width:1720px;top:190px;text-align:center;font:800 150px/1.05 Bri;color:#fff}}
-#m{{position:absolute;left:100px;width:1720px;top:90px;text-align:center;font:600 30px FigS;color:#ffffffcc;letter-spacing:.06em}}
-#g{{position:absolute;left:100px;width:1720px;top:420px;text-align:center;font:700 34px FigB;letter-spacing:.3em;color:#FFE600}}
-.i{{position:absolute;left:330px;width:1260px;box-sizing:border-box;padding:18px 36px;border-radius:18px;border:3px solid #ffffff55;background:#ffffff14;font:600 52px Fig;color:#fff;opacity:0}}
+#t{{position:absolute;left:60px;width:1400px;top:150px;text-align:center;font:800 120px/1.05 Bri;color:#fff}}
+#m{{position:absolute;left:60px;width:1400px;top:70px;text-align:center;font:600 28px FigS;color:#ffffffcc;letter-spacing:.06em}}
+#g{{position:absolute;left:60px;width:1400px;top:370px;text-align:center;font:700 34px FigB;letter-spacing:.3em;color:#FFE600}}
+.i{{position:absolute;left:160px;width:1200px;box-sizing:border-box;padding:18px 36px;border-radius:18px;border:3px solid #ffffff55;background:#ffffff14;font:600 52px Fig;color:#fff;opacity:0}}
 .i.on{{border-color:#FFE600;box-shadow:0 0 0 6px #FFE60088}}
 #ring{{position:absolute;left:1510px;top:120px;width:280px;height:280px;border-radius:50%;box-shadow:0 8px 24px rgba(0,0,0,.5);opacity:0}}
 #band{{position:absolute;left:1470px;top:422px;width:360px;box-sizing:border-box;padding:12px 14px;background:#FFE600;color:#0B1530;text-align:center;border-radius:6px;transform:rotate(-1.5deg);opacity:0}}
@@ -42,7 +42,7 @@ def cover(title,items,voc,testo,prof=False):
 const PROF={str(prof).lower()};const ITEMS=[{','.join(str(round(s0+dv*f,2)) for f in (0.5,0.68,0.84))}];
 function render(t){{const a=ease(t/0.8);document.getElementById('t').style.opacity=a;document.getElementById('t').style.transform='translateY('+(30*(1-a))+'px)';
 document.getElementById('m').style.opacity=a;document.getElementById('g').style.opacity=ease((t-0.6)/0.6);
-for(let k=0;k<{len(items)};k++){{const e=document.getElementById('i'+k);e.style.top=(500+k*130)+'px';const p=PROF?1:ease((t-ITEMS[k])/0.5);e.style.opacity=p;e.style.transform='translateY('+(20*(1-p))+'px)';e.classList.toggle('on',!PROF&&t>=ITEMS[k]&&t<(ITEMS[k+1]||99))}}
+for(let k=0;k<{len(items)};k++){{const e=document.getElementById('i'+k);e.style.top=(450+k*140)+'px';const p=PROF?1:ease((t-ITEMS[k])/0.5);e.style.opacity=p;e.style.transform='translateY('+(20*(1-p))+'px)';e.classList.toggle('on',!PROF&&t>=ITEMS[k]&&t<(ITEMS[k+1]||99))}}
 if(PROF){{const q=ease((t-0.15)/0.4);document.getElementById('band').style.opacity=q;document.getElementById('ring').style.opacity=q}}}}</script></body></html>'''
     return h,[[s0,dv]] if voc else [],D,([(f'{SND}/titolo.wav',0.0,0.9),(f'{VOX}/{voc}.wav',s0,1.0)] if voc else [])
 def righe(label,title,lines,voci,testi,jingle,foot=False,tsize=76,lsize=44,quizlike=False):
@@ -135,3 +135,89 @@ function render(t){{if(!ready)layout();const ctr=document.getElementById('ctr');
   h.style.opacity=ph;c.style.opacity=pc;PATHS[i].style.opacity=pc;
   h.classList.toggle('hl',t>=st[0]-0.05&&t<st[0]+HE[i]);c.classList.toggle('hl',t>=st[0]+HE[i]&&t<st[0]+st[1]+0.3)}}}}</script></body></html>'''
     return h,steps,D,aud
+
+# -------- altre schede --------
+def quiz_scheda(label,sub,n=None):
+    D=5.5
+    h=f'''<html><head><meta charset=utf-8><style>{BLUE_CSS}
+#a{{position:absolute;left:0;width:1920px;top:330px;text-align:center;font:700 40px FigB;letter-spacing:.35em;color:#FFE600;opacity:0}}
+#b{{position:absolute;left:100px;width:1720px;top:420px;text-align:center;font:800 130px/1.05 Bri;color:#fff;opacity:0}}
+#c{{position:absolute;left:100px;width:1720px;top:640px;text-align:center;font:600 48px Fig;color:#ffffffdd;opacity:0}}</style></head><body>
+<div id=a>{E_(label)}</div><div id=b>Mettiti alla prova</div><div id=c>{E_(sub)}</div>
+<script>{js_common()}
+function render(t){{for(const [id,d] of [['a',0.1],['b',0.4],['c',0.9]]){{const e=document.getElementById(id);const p=ease((t-d)/0.6);e.style.opacity=p;e.style.transform='translateY('+(24*(1-p))+'px)'}}}}</script></body></html>'''
+    return h,[],D,[(f'{SND}/quiz.wav',0.5,0.9)]
+def verifica(voc,testo):
+    dv=voce(voc,testo); D=dv+3.5
+    h,_,_,_=quiz_scheda('VERIFICA FINALE',"7 domande · per proseguire serve almeno l'80%")
+    h=h.replace('Mettiti alla prova','Verifica finale').replace('>VERIFICA FINALE<','>ULTIMO PASSO<')
+    return h,[[1.5,dv]],D,[(f'{SND}/quiz.wav',0.5,0.9),(f'{VOX}/{voc}.wav',1.5,1.0)]
+def intro_compiti():
+    h,_,_,_=quiz_scheda('','')
+    h=h.replace('Mettiti alla prova','Compiti').replace("<div id=a></div>","<div id=a>PER CASA</div>").replace('<div id=c></div>','<div id=c>Svolgi e consegna</div>')
+    return h,[],3.5,[(f'{SND}/titolo.wav',0.0,0.9)]
+def compiti(voc,testo,tasks,final,times):
+    """tasks: testi esatti; times: [t_inizio,...,t_fine_riga_finale] gia nella scala della voce (dopo 'Rispondi...')"""
+    dv=voce(voc,testo); s0=1.0; D=dv+s0+2.5
+    st=[[round(s0+a,2),round(b-a,2)] for a,b in zip(times[:-1],times[1:])]
+    cards=''.join(f'<div class=r id=r{k}><b>{k+1}</b>{E_(x)}</div>' for k,x in enumerate(tasks+[final]))
+    h=f'''<html><head><meta charset=utf-8><style>{BLUE_CSS}
+#t{{position:absolute;left:100px;top:96px;font:800 64px/1 Bri;color:#fff}}
+.r{{position:absolute;left:100px;width:1720px;box-sizing:border-box;padding:12px 30px 12px 90px;border-radius:16px;border:3px solid #ffffff44;background:#ffffff12;font:500 31px/1.25 Fig;color:#fff;opacity:0}}
+.r b{{position:absolute;left:26px;top:10px;font:800 44px Bri;color:#FFE600}}
+.r.on{{border-color:#FFE600;box-shadow:0 0 0 6px #FFE60088;background:#ffffff24}}
+#fin{{}}</style></head><body><div class=k>COMPITI</div><div id=band2></div><div id=t>Compiti</div>{cards}
+<script>{js_common()}
+function render(t){{const a=ease(t/0.6);document.getElementById('t').style.opacity=a;let y=180;
+for(let k=0;k<S.length;k++){{const e=document.getElementById('r'+k);e.style.top=y+'px';y+=e.offsetHeight+16;const p=stp(t,k);e.style.opacity=p;e.style.transform='translateY('+(18*(1-p))+'px)';e.classList.toggle('on',act(t,k))}}}}</script></body></html>'''
+    h=h.replace('<b>6</b>','<b>✓</b>')
+    return h,st,D,[(f'{VOX}/{voc}.wav',s0,1.0)]
+
+def frasi(testo): return [x.strip() for x in re.split(r'(?<=[\.\?!])\s+',testo) if x.strip()]
+def tempi_frasi(voc,testo,s0):
+    """[(inizio,dur)] per ogni frase: da ASR se la voce e reale, altrimenti proporzionale"""
+    fr=frasi(testo); dv=voce(voc,testo); res=[]
+    if voc not in PLACEHOLDER:
+        try:
+            from align import inizio_frase
+            ts=[];da=0
+            for f in fr:
+                t,j=inizio_frase(voc,f,da)
+                ts.append(t); 
+                if j is not None: da=j+1
+            if all(t is not None for t in ts):
+                ts.append(dv); return [(round(s0+ts[i],2),round(ts[i+1]-ts[i],2)) for i in range(len(fr))],fr,dv
+        except Exception as e: print('ASR non disponibile',e)
+    tot=sum(len(f) for f in fr);acc=0
+    for f in fr: res.append((round(s0+dv*acc/tot,2),round(dv*len(f)/tot,2))); acc+=len(f)
+    return res,fr,dv
+def insert(label,voc,testo,img,tit=None):
+    s0=1.0; T,fr,dv=tempi_frasi(voc,testo,s0); D=s0+dv+1.8
+    titolo=fr[0]; corpo=fr[1:]; Tc=T[1:]
+    cards=''.join(f'<div class=card id=c{i}>{E_(x)}</div>' for i,x in enumerate(corpo))
+    h=f'''<html><head><meta charset=utf-8><style>{FONTS}html,body{{background:#fff}}
+.k{{position:absolute;left:60px;top:36px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF}}
+.rule{{position:absolute;left:60px;right:60px;top:78px;height:2px;background:#CBD5E1}}
+#tt{{position:absolute;left:60px;top:104px;width:900px;font:800 54px/1.08 Bri;color:#2060AF}}
+#cards{{position:absolute;left:60px;top:300px;width:900px}}
+.card{{position:absolute;left:0;width:900px;box-sizing:border-box;padding:16px 26px;border-radius:16px;background:#F4F6FA;border:3px solid #CBD5E1;font:400 36px/1.3 Fig;opacity:0;box-shadow:0 6px 18px rgba(80,90,110,.12)}}
+.card.on{{border-color:#2060AF;box-shadow:0 0 0 7px #FFE600}}
+#im{{position:absolute;left:1020px;top:110px;width:840px;height:870px;overflow:hidden;border-radius:12px;box-shadow:0 8px 24px rgba(80,90,110,.3);background:#fff}}
+#im img{{position:absolute;left:50%;top:50%;max-width:none;height:100%;transform:translate(-50%,-50%)}}
+.foot{{position:absolute;left:60px;bottom:24px;font:600 20px FigS;color:#2060AF;letter-spacing:.05em}}</style></head><body>
+<div class=k>{E_(label)}</div><div class=rule></div><div id=tt>{E_(titolo)}</div><div id=cards>{cards}</div>
+<div id=im><img id=ii src="file://{img}"></div><div class=foot>{MAT}</div>
+<script>{js_common()}
+const TT={json.dumps([list(x) for x in Tc])};
+function render(t){{const a=ease(t/0.6);document.getElementById('tt').style.opacity=a;const z=1+0.06*Math.min(1,t/{D});document.getElementById('ii').style.transform='translate(-50%,-50%) scale('+z+')';
+let cur=-1;TT.forEach((x,i)=>{{if(t>=x[0])cur=i}});const base=Math.floor(Math.max(cur,0)/3)*3;let y=0;
+TT.forEach((x,i)=>{{const e=document.getElementById('c'+i);const grp=Math.floor(i/3)==Math.floor(Math.max(cur,0)/3);
+ if(!grp){{e.style.opacity=0;return}}
+ if(i==base)y=0;e.style.top=y+'px';y+=e.offsetHeight+20;const p=ease((t-x[0]+0.05)/0.4);e.style.opacity=p;e.style.transform='translateY('+(16*(1-p))+'px)';e.classList.toggle('on',i==cur)}})}}</script></body></html>'''
+    return h,[[s0,dv]],D,[(f'{VOX}/{voc}.wav',s0,1.0)]
+def ripasso(title,voc,testo,pag=None):
+    T,fr,dv=tempi_frasi(voc,testo,1.2); D=1.2+dv+2.0
+    # titolo = prima frase "Ripasso."? usa tutte le frasi come righe
+    h,_,_,_=righe('RIPASSO',title,fr,[voc]*len(fr),fr,'repaso',lsize=40)
+    # sostituisce i passi con i tempi per frase
+    return h,[[a,b] for a,b in T],D,[(f'{SND}/repaso.wav',0.0,0.9),(f'{VOX}/{voc}.wav',1.2,1.0)]
