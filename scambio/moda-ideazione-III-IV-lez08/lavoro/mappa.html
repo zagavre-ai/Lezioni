@@ -1,0 +1,51 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.q{position:absolute;left:60px;top:92px;width:1060px;font:400 44px/1.08 Bri;color:#2060AF}
+.leg{position:absolute;right:60px;top:26px;display:flex;gap:18px;font:700 19px FigB}
+.leg span{display:flex;align-items:center;gap:7px}.leg i{display:inline-block;width:26px;height:18px;border-radius:5px;border:3px solid}
+.nd{position:absolute;box-sizing:border-box;border-radius:18px;color:#0B1530;opacity:0;border-width:5px;border-style:solid}
+.nd.c{padding:16px 22px;font:400 46px/1.1 Bri;text-align:center;display:flex;align-items:center;justify-content:center}
+.nd.h{padding:10px 20px;font:700 38px/1.15 FigB;text-align:center;display:flex;align-items:center;justify-content:center}
+.nd.b{padding:16px 24px;font:400 34px/1.28 Fig;text-align:left}
+.nd.b div.t{font:700 34px/1.28 FigB}
+.nd.b li{margin:0 0 0 0;list-style:disc;margin-left:30px}
+.nd.b ul{margin:0;padding:0}
+.nd.hl{box-shadow:0 0 0 9px #FFE600}
+svg{position:absolute;left:0;top:0}
+</style></head><body>
+<div class="k" id="k"></div><div class="rule"></div>
+<div class="leg"><span><i style="background:#FFDCC6;border-color:#C2410C"></i>concetto centrale</span><span><i style="background:#DCEEFB;border-color:#1D4ED8"></i>date e sequenze</span><span><i style="background:#FFF3BF;border-color:#A16207"></i>parole chiave</span><span><i style="background:#DDF3E4;border-color:#15803D"></i>esempi e opere</span><span><i style="background:#EADCF8;border-color:#7E22CE"></i>conseguenze</span></div>
+<div class="q" id="q"></div>
+<svg width="1920" height="1080" id="sv"><defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="22" refX="18" refY="11" orient="auto"><path d="M0,1 L20,11 L0,21 z" fill="#0B1530"/></marker></defs></svg>
+<div class="foot" id="foot"></div><div id="root"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+const COL={pesca:['#FFDCC6','#C2410C'],celeste:['#DCEEFB','#1D4ED8'],pag:['#FFF3BF','#A16207'],menta:['#DDF3E4','#15803D'],lilla:['#EADCF8','#7E22CE']};
+let P,N={},paths=[];
+async function setup(p){P=p;await Promise.all(['34px Fig','700 34px FigB','46px Bri','700 38px FigB'].map(f=>document.fonts.load(f)));
+ document.getElementById('k').textContent=p.label;document.getElementById('q').textContent=p.q;if(p.qs)document.getElementById('q').style.fontSize=p.qs+'px';if(p.qw)document.getElementById('q').style.width=p.qw+'px';document.getElementById('foot').textContent=p.footer;
+ const root=document.getElementById('root');
+ p.nodes.forEach(n=>{const d=document.createElement('div');d.className='nd '+n.kind;const c=COL[n.col];d.style.background=c[0];d.style.borderColor=c[1];
+  d.style.left=n.x+'px';d.style.top=n.y+'px';d.style.width=n.w+'px';
+  if(n.kind==='b'){d.innerHTML=n.html}else d.textContent=n.text;
+  if(n.h)d.style.height=n.h+'px';root.appendChild(d);n.el=d;N[n.id]=n;});
+ await document.fonts.ready;
+ const out={};p.nodes.forEach(n=>{n.H=n.el.offsetHeight;out[n.id]=[n.x,n.y,n.w,n.H,n.y+n.H]});
+ // frecce
+ const sv=document.getElementById('sv');
+ p.edges.forEach(e=>{const a=N[e[0]],b=N[e[1]];const mode=e[2]||'v';let pts;
+  if(mode==='v'){const x1=a.x+a.w/2,y1=a.y+a.H,x2=b.x+b.w/2,y2=b.y;const ym=(y1+y2)/2+(e[3]||0);pts=[[x1,y1],[x1,ym],[x2,ym],[x2,y2]]}
+  else if(mode==='u'){const x1=a.x+a.w/2,y1=a.y,x2=b.x+b.w/2,y2=b.y+b.H;const ym=(y1+y2)/2+(e[3]||0);pts=[[x1,y1],[x1,ym],[x2,ym],[x2,y2]]}
+  else if(mode==='hl'){const x1=a.x,y1=a.y+a.H/2,x2=b.x+b.w,y2=b.y+b.H/2;const xm=(x1+x2)/2+(e[3]||0);pts=[[x1,y1],[xm,y1],[xm,y2],[x2,y2]]}
+  else if(mode==='hr'){const x1=a.x+a.w,y1=a.y+a.H/2,x2=b.x,y2=b.y+b.H/2;const xm=(x1+x2)/2+(e[3]||0);pts=[[x1,y1],[xm,y1],[xm,y2],[x2,y2]]}
+  else if(mode==='vh'){const x1=a.x+a.w/2,y1=a.y+a.H,x2=b.x,y2=b.y+b.H/2;pts=[[x1,y1],[x1,y2],[x2,y2]]}
+  else if(mode==='hv'){const x1=a.x,y1=a.y+a.H/2,x2=b.x+b.w/2,y2=b.y;pts=[[x1,y1],[x2,y1],[x2,y2]]}
+  else if(mode==='hu'){const x1=a.x+a.w,y1=a.y+a.H/2,x2=b.x+b.w/2,y2=b.y+b.H;pts=[[x1,y1],[x2,y1],[x2,y2]]}
+  else if(mode==='dv'){const x1=a.x+a.w/2,y1=a.y+a.H,x2=b.x+b.w/2,y2=b.y;pts=[[x1,y1],[x2,y2]]}
+  const pa=document.createElementNS('http://www.w3.org/2000/svg','path');pa.setAttribute('d','M'+pts.map(q=>q.join(' ')).join(' L'));pa.setAttribute('fill','none');pa.setAttribute('stroke','#0B1530');pa.setAttribute('stroke-width','5');pa.setAttribute('marker-end','url(#ar)');pa.setAttribute('stroke-linejoin','round');
+  sv.appendChild(pa);const L=pa.getTotalLength();pa.style.strokeDasharray=L;paths.push({pa,L,to:e[1]});});
+ return out;}
+function render(t){
+ P.nodes.forEach((n,i)=>{const a=ease((t-n.t+0.15)/0.45);const on=t>=n.t-.05&&t<n.t+n.d;n.el.classList.toggle('hl',on);n.el.style.opacity=a;n.el.style.transform='translateY('+(16*(1-a))+'px)'});
+ paths.forEach(o=>{const n=N[o.to];const a=ease((t-n.t+0.55)/0.5);o.pa.style.strokeDashoffset=o.L*(1-a);o.pa.style.opacity=a>0?1:0});
+}
+</script></body></html>

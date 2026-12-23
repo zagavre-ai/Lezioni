@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#band{position:absolute;left:1480px;top:288px;width:380px;box-sizing:border-box;padding:14px 16px;background:#FFE600;color:#0B1530;text-align:center;border-radius:6px;box-shadow:0 5px 14px rgba(80,92,120,.25)}
+#band .n{font:700 31px FigB}#band .m{font:700 22px/1.25 FigB;margin-top:6px}
+#ring{position:absolute;left:1606px;top:128px;width:128px;height:128px;border-radius:50%;box-shadow:0 6px 18px rgba(80,92,120,.35);border:3px solid #fff;box-sizing:content-box;margin:-3px}
+#kwt{position:absolute;left:1480px;top:510px;font:700 22px FigB;letter-spacing:.12em;color:#2060AF}
+.kw{position:absolute;left:1480px;width:380px;font:600 28px/1.25 FigS;color:#0B1530;opacity:0}
+.kw div{padding:4px 0 4px 20px;position:relative}.kw div:before{content:'';position:absolute;left:0;top:15px;width:10px;height:10px;border-radius:50%;background:#2060AF}
+.sl{position:absolute;left:0;top:0;width:1920px;height:1080px;opacity:0}
+.md{position:absolute;opacity:0}.md img{position:absolute;box-shadow:0 8px 22px rgba(80,92,120,.35);border-radius:6px;background:#fff}
+</style></head><body>
+<div class="k" id="k"></div><div class="rule"></div>
+<div id="ring"></div>
+<div id="band"><div class="n"></div><div class="m"></div></div>
+<div id="kwt">PAROLE CHIAVE</div>
+<div class="foot" id="foot"></div>
+<div id="root"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+let P=null,SL=[],MD=[];
+async function setup(p){if(p.noprof){["ring","band","kwt"].forEach(i=>document.getElementById(i).style.display="none")}await Promise.all(['40px Fig','700 22px FigB','58px Bri','600 28px FigS'].map(f=>document.fonts.load(f)));P=p;document.getElementById('k').textContent=P.label;
+ document.querySelector('#band .n').textContent=P.band.name;document.querySelector('#band .m').textContent=P.band.subject;
+ const root=document.getElementById('root');
+ P.slides.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='sl';root.appendChild(d);
+  d.innerHTML='<div class="ttl">'+s.title+'</div>';
+  const kw=document.createElement('div');kw.className='kw';kw.style.top='548px';if(P.noprof)kw.style.display='none';kw.innerHTML=s.kw.slice(0,5).map(x=>'<div>'+x+'</div>').join('');d.appendChild(kw);
+  const cs=[];let y=s.top||200;
+  s.cards.forEach(c=>{const e=document.createElement('div');e.className='card';e.style.left='60px';e.style.width=s.w+'px';e.style.top=y+'px';e.innerHTML='<span class="dot"></span>'+c.text;d.appendChild(e);const h=e.offsetHeight;y+=h+22;cs.push(e)});
+  s.bottom=y-22;d.dataset.bottom=s.bottom;
+  SL.push({d,cs,kw,s});
+ });
+ P.media.forEach(m=>{const d=document.createElement('div');d.className='md';let x=m.x;
+  m.files.forEach(f=>{const im=document.createElement('img');im.src='file://'+f;im.style.top=m.y+'px';im.style.left=x+'px';if(m.h)im.style.height=m.h+'px';else im.style.width=m.w+'px';d.appendChild(im);im.onload=()=>{};});
+  document.getElementById('root').appendChild(d);MD.push({d,m,ims:[...d.children]});});
+ document.getElementById('foot').textContent=P.footer;
+ return new Promise(r=>setTimeout(()=>{ // layout immagini
+  MD.forEach(o=>{let x=o.m.x;o.ims.forEach(im=>{im.style.left=x+'px';x+=im.offsetWidth+o.m.gap;});});
+  r(SL.map(o=>o.s.bottom));},700));
+}
+function render(t){
+ SL.forEach((o,i)=>{const s=o.s;const a=ease((t-s.t0)/0.4)*(1-ease((t-s.t1+0.4)/0.4));o.d.style.opacity=a;o.kw.style.opacity=a;
+  if(a>0.5)document.getElementById('foot').textContent=P.footerBase+' · Pagina '+s.pg;
+  const cs=s.cards;
+  cs.forEach((c,j)=>{const e=o.cs[j];const p=ease((t-c.t+0.1)/0.45);const nx=j+1<cs.length?cs[j+1].t:s.t1;
+   const on=(t>=c.t-0.05&&t<nx-0.05);e.classList.toggle('on',on);
+   e.style.opacity=p*(on?1:0.62);e.style.transform='translateY('+(18*(1-p))+'px)';});});
+ MD.forEach(o=>{o.d.style.opacity=ease((t-o.m.t0)/0.45)*(1-ease((t-o.m.t1+0.45)/0.45));});
+}
+</script></body></html>

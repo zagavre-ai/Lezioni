@@ -1,0 +1,16 @@
+@font-face{font-family:Fig;src:url(file:///root/.fonts/Figtree-Regular.ttf)}
+@font-face{font-family:FigS;src:url(file:///root/.fonts/Figtree-SemiBold.ttf)}
+@font-face{font-family:FigB;src:url(file:///root/.fonts/Figtree-Bold.ttf)}
+@font-face{font-family:FigX;src:url(file:///root/.fonts/Figtree-ExtraBold.ttf)}
+@font-face{font-family:Bri;src:url(file:///root/.fonts/BricolageGrotesque-ExtraBold.ttf)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#fff;color:#0B1530}
+.k{position:absolute;left:60px;top:34px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF;text-transform:uppercase}
+.rule{position:absolute;left:60px;right:60px;top:78px;height:2px;background:#CBD5E1}
+.foot{position:absolute;left:60px;bottom:22px;font:700 20px FigB;color:#2060AF;letter-spacing:.04em}
+.card{position:absolute;box-sizing:border-box;padding:18px 28px;border-radius:16px;background:#F4F6FA;border:3px solid #CBD5E1;
+      font:400 40px/1.38 Fig;color:#0B1530;opacity:0;box-shadow:0 6px 18px rgba(80,92,120,.14)}
+.card b{font-family:FigB;font-weight:700}
+.card .dot{position:absolute;left:-14px;top:-14px;width:26px;height:26px;border-radius:50%;background:#FFE600;border:3px solid #2060AF;opacity:0}
+.card.on{border-color:#FFE600;border-width:5px;padding:16px 26px;background:#FFFEF0;box-shadow:0 0 0 4px rgba(255,230,0,.5),0 6px 18px rgba(80,92,120,.18)}
+.card.on .dot{opacity:1}
+.ttl{position:absolute;left:60px;top:98px;font:400 58px/1.05 Bri;color:#2060AF;width:1340px}
