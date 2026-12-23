@@ -27,7 +27,7 @@ for parte,args in enumerate(PARTI,1):
         if a['map']: pg(a['map']); SEQ.append((parte,'mappa',a['map']))
         pg(a['rip']); SEQ.append((parte,'pillola',a['rip']))
         SEQ.append((parte,'quiz',f'Q{n}'))
-    if parte==2:
+    if parte==len(PARTI):
         pg('GL1'); SEQ.append((parte,'glossario','GL1'))
         pg('RF1'); SEQ.append((parte,'ripasso','RF1'))
         pg('MF'); SEQ.append((parte,'mappafinale','MF'))

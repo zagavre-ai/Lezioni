@@ -50,9 +50,9 @@ def assembla(parte,out):
     A=A[:int(round(tot/FPS*SR))]
     wf=f'{W}/audio_P{parte}.f32'; open(wf,'wb').write(A.astype(np.float32).tobytes()); IN=['-f','f32le','-ar',str(SR),'-ac','2']
     # loudnorm a due passate
-    m=sh(['ffmpeg','-v','info']+IN+['-i',wf,'-af','loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json','-f','null','-']).stderr
+    m=sh(['ffmpeg','-v','info']+IN+['-i',wf,'-af','loudnorm=I=-16:TP=-2.0:LRA=11:print_format=json','-f','null','-']).stderr
     j=json.loads(m[m.rfind('{'):m.rfind('}')+1]); print('audio prima',j['input_i'],j['input_tp'])
-    af=f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
+    af=f"loudnorm=I=-16:TP=-2.0:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
     wn=f'{W}/audio_P{parte}_n.wav'; sh(['ffmpeg','-v','error','-y']+IN+['-i',wf,'-af',af,'-ar','48000','-c:a','pcm_s16le',wn])
     # ---- video: corpi + dissolvenze ----
     parts=[];fc=[];ins=[]

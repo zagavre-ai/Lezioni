@@ -26,7 +26,7 @@ ARG=[
  dict(n=6,titolo='Il togato di età repubblicana',kw=['Catone il Censore','Toga virilis','Toga sinus','Umbo e sinus'],
       pezzi=[(2414.32,2669.1)],ins=['A9'],map=None,rip='R6'),
 ]
-PARTI=[[1,2,3,4,5],[6]]
+PARTI=[[1,2,3,4,5,6]]
 # pause della prof >1,2 s tra due frasi, accorciate a 0,6 s (inizio, fine del silenzio)
 PAUSE=[(894.24,896.01),(1064.71,1065.96),(1130.91,1132.58),(1220.48,1221.99),(2555.71,2557.0)]
 # immagini del PDF della prof per pagina (indice pptx)

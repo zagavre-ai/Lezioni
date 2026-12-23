@@ -71,6 +71,13 @@ class R:
         if os.path.exists(fn): return fn
         t=f'{SC}/_t{os.getpid()}.html'; open(t,'w').write(html); s.pg.goto('file://'+t); s.pg.wait_for_timeout(100)
         s.pg.screenshot(path=fn,omit_background=transp); return fn
+    def fit(s,cards,L,maxh=830):
+        for fs in (40,38,36,34,32,30):
+            h=''.join(f'<div class="card" style="position:relative;left:0;width:{L}px;font-size:{fs}px;border-width:7px">{esc(c)}</div>' for c in cards)
+            t=f'{SC}/_m{os.getpid()}.html'; open(t,'w').write(pagina(f'<div style="position:absolute;left:0;top:0;width:{L}px;display:flex;flex-direction:column;gap:24px">{h}</div>')); s.pg.goto('file://'+t); s.pg.wait_for_timeout(80)
+            H=s.pg.evaluate("document.querySelector('div').getBoundingClientRect().height")
+            if H<=maxh: return fs
+        return 30
     def chiudi(s): s.br.close(); s.p.stop()
 def hname(*a): return hashlib.md5('|'.join(map(str,a)).encode()).hexdigest()[:10]
 def bianco(inner): return pagina(inner)
@@ -121,30 +128,27 @@ def scheda_titolo(r,n):
     return dict(tipo='titolo',stati=[(0,png)],dur=3.6,voce=[],jingle=[(0.5,'titolo.wav')],bg=True)
 def scheda_ins(r,k,P):
     voc=k; fr_=VJ[voc]; d=dur_voce(voc)+0.8
-    titolo=fr_[0] if (fr_[0].endswith('?') and len(fr_[0])<80) else None
-    corpo=fr_[1:] if titolo else fr_
-    if not titolo:
-        titolo={'A4':'Lo sapevi?','A5':"Un'armatura che racconta una storia"}.get(k,'Approfondimento')
-        if k=='A4': corpo=[fr_[0].replace('Lo sapevi? ','',1)]+fr_[1:]
-    cards,idx=merge_cards(corpo,3); t0=tempi_frasi(voc); off=1 if (fr_[0].endswith('?') and len(fr_[0])<80) else 0
-    if k=='A4': off=0
+    t0=tempi_frasi(voc)
+    if k=='A4': titolo='Lo sapevi?'; corpo=[fr_[0].replace('Lo sapevi? ','',1)]+fr_[1:]; off=0
+    elif len(fr_[0])<80: titolo=fr_[0]; corpo=fr_[1:]; off=1
+    else: titolo='Approfondimento'; corpo=fr_; off=0
+    cards,idx=merge_cards(corpo,3)
     stati=stati_cards_ins(r,k,titolo,cards,P[k])
     ev=[(0.4,stati[0])]
-    for i,s in enumerate(corpo):
-        j=idx[i]+1
-        tt=0.4+t0[i+off]+0.1
-        if not ev or ev[-1][1]!=stati[j]: ev.append((tt,stati[j]))
+    for i,s_ in enumerate(corpo):
+        j=idx[i]+1; tt=0.4+t0[i+off]+0.1
+        if ev[-1][1]!=stati[j]: ev.append((tt,stati[j]))
     return dict(tipo='ins',stati=ev,dur=d,voce=[(voc,0.4)],jingle=[],bg=False)
 def stati_cards_ins(r,k,titolo,cards,pn):
-    out=[]
+    out=[]; L=1100; fs=r.fit(cards,L)
     for j in range(len(cards)+1):
         a=j-1
-        cs=''.join(f'<div class="card{" on" if i==a else ""}" style="position:relative;left:0;width:860px">{esc(c)}</div>' for i,c in enumerate(cards))
-        col=f'<div style="position:absolute;left:1000px;top:170px;width:860px;display:flex;flex-direction:column;gap:24px">{cs}</div>'
-        im=img_tag(k,'left:60px;top:170px;width:880px;height:800px')
+        cs=''.join(f'<div class="card{" on" if i==a else ""}" style="position:relative;left:0;width:{L}px;font-size:{fs}px">{esc(c)}</div>' for i,c in enumerate(cards))
+        col=f'<div style="position:absolute;left:760px;top:170px;width:{L}px;display:flex;flex-direction:column;gap:24px">{cs}</div>'
+        im=img_tag(k,'left:60px;top:170px;width:660px;height:800px')
         due=' due' if len(titolo)>46 else ''
         html=bianco(f'<div class="lab" style="color:#2060AF;font:700 28px FigB;letter-spacing:.14em">APPROFONDIMENTO</div><div class="tit{due}" style="width:1700px">{esc(titolo)}</div>'+col+im+pag_foot(pn))
-        out.append(r.shot(html,f'{SC}/{k}_{hname(titolo,cards,j,img_url(k),pn)}.png'))
+        out.append(r.shot(html,f'{SC}/{k}_{hname(titolo,cards,j,img_url(k),pn,fs)}.png'))
     return out
 def scheda_pillola(r,k,P,n):
     voc=k; fr_=VJ[voc]; d=dur_voce(voc)+0.8
@@ -344,12 +348,12 @@ def scheda_spiegone(r,P):
         voci.append((k,t)); t+=dd+0.5
     return dict(tipo='spiegone',stati=ev,dur=t+0.4,voce=voci,jingle=[],bg=False)
 def stati_cards_sp(r,k,titolo,cards,pn,imgk):
-    out=[];L=860 if imgk else 1500
+    out=[];L=1100 if imgk else 1500;fs=r.fit(cards,L)
     for j in range(len(cards)+1):
         a=j-1
-        cs=''.join(f'<div class="card{" on" if i==a else ""}" style="position:relative;left:0;width:{L}px">{esc(c)}</div>' for i,c in enumerate(cards))
-        col=f'<div style="position:absolute;left:60px;top:170px;width:{L}px;display:flex;flex-direction:column;gap:24px">{cs}</div>'
-        im=img_tag(k,'left:1000px;top:170px;width:860px;height:800px') if imgk else ''
+        cs=''.join(f'<div class="card{" on" if i==a else ""}" style="position:relative;left:0;width:{L}px;font-size:{fs}px">{esc(c)}</div>' for i,c in enumerate(cards))
+        col=f'<div style="position:absolute;left:{760 if imgk else 60}px;top:170px;width:{L}px;display:flex;flex-direction:column;gap:24px">{cs}</div>'
+        im=img_tag(k,'left:60px;top:170px;width:660px;height:800px') if imgk else ''
         html=bianco(f'<div class="lab" style="color:#2060AF;font:700 28px FigB;letter-spacing:.14em">RIPASSO</div><div class="tit" style="width:1700px">{esc(titolo)}</div>'+col+im+pag_foot(pn))
-        out.append(r.shot(html,f'{SC}/SPx_{hname(k,cards,j,img_url(k),pn)}.png'))
+        out.append(r.shot(html,f'{SC}/SPx_{hname(k,cards,j,img_url(k),pn,fs)}.png'))
     return out
