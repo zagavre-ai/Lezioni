@@ -1,0 +1,23 @@
+{
+ "A0_BENVENUTO": {
+  "somiglianza": 0.957,
+  "durata_s": 15.12,
+  "bordo_fine": 0.0,
+  "trascrizione": "Al lezione Alimentazione equilibrata. Vedremo come il nostro corpo ricava energia dai nutrienti, quanta energia ci serve ogni giorno, come si valuta lo stato nutrizionale e quali modelli alimentari aiutano a stare bene. Cominciamo!",
+  "gruppo": true
+ },
+ "RITORNO": {
+  "somiglianza": 1.0,
+  "durata_s": 2.45,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ora torniamo dalla professoressa.",
+  "gruppo": true
+ },
+ "Z_VERIFICA": {
+  "somiglianza": 1.0,
+  "durata_s": 6.97,
+  "bordo_fine": 0.0,
+  "trascrizione": "Verifica finale. Per proseguire, serve rispondere correttamente ad almeno l'80% delle domande.",
+  "gruppo": true
+ }
+}
