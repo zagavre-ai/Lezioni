@@ -1,0 +1,30 @@
+{
+ "RITORNO": {
+  "somiglianza": 1.0,
+  "durata_s": 2.0,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ora torniamo dalla professoressa.",
+  "gruppo": true
+ },
+ "MAPPA_FINALE": {
+  "somiglianza": 1.0,
+  "durata_s": 14.7,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ed ecco le mappe della lezione. Conservazione alimentare, metodi fisici, metodi chimici, chimico-fisici e impatto nutrizionale, cottura, cucina molecolare e manifesto italiano.",
+  "gruppo": true
+ },
+ "VERIFICA": {
+  "somiglianza": 0.938,
+  "durata_s": 6.81,
+  "bordo_fine": 0.0,
+  "trascrizione": "Verifica finale. Risponde alle domande. Per proseguire, serve almeno l'80% di risposte corrette.",
+  "gruppo": true
+ },
+ "CHIUSURA_P1": {
+  "somiglianza": 1.0,
+  "durata_s": 8.18,
+  "bordo_fine": 0.0,
+  "trascrizione": "Fine della prima parte. Nella prossima parte vedremo la cottura, le trasformazioni degli alimenti con il calore e la cucina molecolare.",
+  "gruppo": true
+ }
+}
