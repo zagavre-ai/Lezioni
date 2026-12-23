@@ -1,0 +1,142 @@
+{
+ "A0_BENVENUTO": {
+  "somiglianza": 1.0,
+  "durata_s": 10.02,
+  "bordo_fine": 0.0,
+  "trascrizione": "Benvenuti alla lezione Sicurezza sul lavoro. Dopo la sicurezza degli alimenti, oggi guardiamo la sicurezza dell'operatore sul suo posto di lavoro.",
+  "gruppo": true
+ },
+ "VERIFICA": {
+  "somiglianza": 1.0,
+  "durata_s": 7.72,
+  "bordo_fine": 0.0,
+  "trascrizione": "Verifica finale. Rispondi alle 5 domande. Per superarla, serve almeno l'80% di risposte corrette.",
+  "gruppo": true
+ },
+ "A0_ARGOMENTI": {
+  "somiglianza": 0.95,
+  "durata_s": 21.15,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ecco gli argomenti di oggi. Primo, il testo unico sulla sicurezza sul lavoro. Secondo, le figure della sicurezza e i documenti obbligatori, terzo, la segnaletica di sicurezza. Quarto, l'HCCP e l'albero delle decisioni. Quinto, l'etichettatura alimentaria. Cominciamo!"
+ },
+ "A1_APPROF": {
+  "somiglianza": 0.975,
+  "durata_s": 42.29,
+  "bordo_fine": 0.0,
+  "trascrizione": "Pericolo e rischio non sono sinonimi. Il pericolo è la proprietà intrinseca di un fattore che ha il potenziale di causare danni. Il rischio è la probabilità che si raggiunga quel livello potenziale di danno nelle condizioni di impiego o di esposizione a quel fattore. I rischi possono essere infortunistici, cioè. Legati alla sicurezza del lavoratore, oppure i genico-ambientali, cioè legati alla salute del lavoratore. Per gestirli, il testo Unico ha introdotto due strategie. La prevenzione, disposizioni per evitare o ridurre i rischi professionali. La protezione, misure per limitare le conseguenze dannose di un evento già manifestato. Ora torniamo dalla professoressa."
+ },
+ "A2_APPROF": {
+  "somiglianza": 0.975,
+  "durata_s": 41.44,
+  "bordo_fine": 0.0,
+  "trascrizione": "Chi si occupa della sicurezza in azienda? Il datore di lavoro, cioè il DL, ha i principali obblighi relativi all'osservanza della sicurezza sul luogo di lavoro. Lavora a stretto contatto con il responsabile del servizio di prevenzione e protezione, cioè l'RSPP. Con i preposti, con gli addetti. Del servizio di prevenzione e protezione, cioè, e con il medico competente, l'MC. Il rappresentante dei lavoratori per la sicurezza, cioè l'RLS, informa il datore di lavoro sulle problematiche riscontrate. È come un ponte. Poi il datore di lavoro stabilisce le regole per tutela. maggiormente i dipendenti."
+ },
+ "A3_APPROF": {
+  "somiglianza": 0.958,
+  "durata_s": 39.78,
+  "bordo_fine": 0.0,
+  "trascrizione": "Cinque colori, cinque forme. La segnaletica di sicurezza segue la norma Uni En ISO 7010-2012. Il rosso del divieto ha forma rotonda, con pittoramma nero su fondo bianco. Il rosso dell'antincendio ha forma quadrata o rettangolare, con pitogramma bianco. Il giallo dell'avvertimento ha forma triangolare, con pittogramma nero su fondo giallo. L'azzurro della prescrizione ha forma rotonda, con pittogramma bianco su fondo azzurro. Il verde del salvataggio ha forma quadrata o rettangolare, con pittogramma bianco su fondo verde."
+ },
+ "A4_APPROF": {
+  "somiglianza": 0.971,
+  "durata_s": 29.7,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quanto deve essere caldo un piatto per essere sicuro? Per tutelare chi mangerà il nostro piatto bisogna arrivare almeno a 70 gradi al cuore dell'alimento. Solo così si preservano le caratteristiche organolettiche e la salute del consumatore. E per la conservazione? Gli alimenti vanservati fuori. Fu dalla zona pericolosa, cioè tra 7 gradi e 65 gradi, dove i batteri si moltiplicano molto velocemente. Ora torniamo dalla professoressa."
+ },
+ "A4B_APPROF": {
+  "somiglianza": 0.991,
+  "durata_s": 42.04,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si capisce se una fase di lavoro è un punto critico di controllo, cioè un CCP? Si usa l'albero delle decisioni. Prima domanda. È possibile predisporre misure di controllo per il pericolo considerato? Seconda domanda. Questa fase elimina il pericolo o ne riduce l'entità a livelli accettati? Se la risposta è sì, è un CCP, si possono applicare subito le azioni correttive. Se invece il controllo in questa fase non è necessario per la salubrità del prodotto, non è un CCP. E se l'alimento è ormai alterato, non è più un rischio potenziale, è un pericolo e deve solo essere eliminato. Ora torniamo dalla professoressa."
+ },
+ "MAP_1": {
+  "somiglianza": 0.922,
+  "durata_s": 51.49,
+  "bordo_fine": 0.0,
+  "trascrizione": "Che cosa dice il decreto legislativo 1 del 208 sulla sicurezza sul lavoro? Al centro, obiettivi, rischi e concetti base. L'obiettivo: tutela della salute, sicurezza e dignità della persona in ogente lavorativo. La gestione, prevenzione per evitare o ridurre i rischi. Protezione per limitare i danni, con i DPI, cioè i dispositivi di protezione individuale e le divise o reca. Pericolo contro rischio. Il pericolo è la proprietà che può causare danno. Il rischio è la probabilità che il danno avvenga. Le tipologie di rischio: infortunistici, ciourezza fisica, e igienico-ambientali, cioè salute generale."
+ },
+ "MAP_2": {
+  "somiglianza": 0.948,
+  "durata_s": 55.84,
+  "bordo_fine": 0.0,
+  "trascrizione": "Chi si occupa della sicurezza e quali documenti servono? Organigramma della sicurezza e documentazione obbligatoria. Figure di riferimento. Il DL, cioè il datore di lavoro, è il responsabile principale. L'RSSP, cioè il responsabile del servizio. Servizio di prevenzione e protezione. Organizza la prevenzione. L'RLS, cioè il rappresentante dei lavoratori per la sicurezza, rappresenta i lavoratori. Il medico competente, OMC, i preposti, gli ASP, cioè gli addetti del servizio di prevenzione e protezione, e gli adetti. Detti alle emergenze, di primo soccorso e antincendio. Documenti obbligatori, il DVR, cioè il documento di valutazione dei rischi, il piano di emergenza ed evacuazione. Manuali, registri e procedure interne."
+ },
+ "A5_APPROF": {
+  "somiglianza": 0.976,
+  "durata_s": 50.09,
+  "bordo_fine": 0.0,
+  "trascrizione": "14 allergeni da riconoscere. Gli allergeni sono sostanze che possono provocare reazioni allergiche, e per questo vanno evidenziati rispetto agli altri ingredienti, in grassetto con un fondo diverso oppure sottolineati. Sono arachidi e derivati. Guscio, latte e derivati, molluschi, pesce, sesamo, soia, crostacei, glutine, lupini, senape, sedano, anidride solforosa e solfiti, uova e derivati. L'anidride solforosa si trova di. Solito nei cibi sotto aceto, sott'olio, in salamoia, nei funghi secchi, nelle conserve e anche nei vini. Ora torniamo dalla professoressa."
+ },
+ "MAP_3": {
+  "somiglianza": 0.938,
+  "durata_s": 29.4,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quali colori e forme ha la segnaletica di sicurezza? Segnaletica di sicurezza, norma 1 e N, ISO 7010-2012. Colori e significati. Rosso rotondo, divieto, rosso quadrato, antincendio. Giallo triangolare, avvertimento, azzurro rotondo, prescrizione, verde quadrato, salvataggio e uscite di emergenza."
+ },
+ "MAP_4": {
+  "somiglianza": 0.975,
+  "durata_s": 46.81,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come garantisce la sicurezza alimentare l'HHCCP? Sicurezza alimentare HHCP. Obiettivi, igiene e CCP. L'obiettivo. Garantire la sicurezza lungo tutta la filiera alimentare per l'OSA, cioè l'operatore del settore alimentare, gli strumenti, il manuali. Manuale di autocontrollo, le schede operative e l'albero delle decisioni, che identifica i CCP, cioè i punti critici di controllo, le azioni correttive, interventi immediati in caso di anomalie, come merce alterata o temperature errate, le regole di igiene, cottura almeno 70 gradi al cuore, conservazione. Evitare la zona pericolosa tra 7 e 65 gradi. Igiene personale, con il lavaggio frequente delle mani."
+ },
+ "MAP_5": {
+  "somiglianza": 0.978,
+  "durata_s": 32.11,
+  "bordo_fine": 0.0,
+  "trascrizione": "Che cosa deve riportare l'etichetta degli alimenti? Etichettatura alimentare. Regolamento UE 1169 del 2011. Requisiti. Informazioni chiare, leggibili, in lingua italiana. Indicaz obbligatorie. Denominazione di vendita. Elenco ingredienti, allergeni. 14 categorie evidenziati graficamente. Additivi con il nome o la sigla, E più numero. Tabella nutrizionale."
+ },
+ "RIP_1": {
+  "somiglianza": 0.931,
+  "durata_s": 32.15,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo. 1. Il testo unico, decreto legislativ 81 del 2008, tutela la salute e la dignità di ogni lavoratore, 2. Il pericolo può causare danni. Il rischio è la probabilità che il danno avvenga, tre, i rischi sono infortunistici o oppure igienico ambientali. 4. La prevenzione evita o riduce i rischi. 5. La protezione limita le conseguenze dannose, con i DPL e le divise oreca."
+ },
+ "RIP_2": {
+  "somiglianza": 0.955,
+  "durata_s": 33.7,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo. 1. Il datore di lavoro ha i principali obblighi sulla sicurezza. 2. L'RSSP organizza il servizio di prevenzione e protezione, 3. Il datore di lavoro lavora con i preposti, l'ASSP e il medico competente. 4. L'RLS informa il datore di lavoro sulle problematiche. 5. Il DVR è il documento di valutazione dei rischi, c'è anche il piano di emergenza e di evacuazione."
+ },
+ "RIP_4": {
+  "somiglianza": 1.0,
+  "durata_s": 31.28,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo. 1. L'HACCP garantisce la sicurezza lungo tutta la filiera, con il manuale di autocontrollo e le schede operative. 2. Si cuoce almeno a 70 gradi al cuore, 3, la zona pericolosa va da 7 a 65 gradi. 4. L'albero delle decisioni identifica i CCP, cioè i punti critici di controllo. 5. Davanti a un'anomalia si applicano subito le azioni correttive."
+ },
+ "RIP_3": {
+  "somiglianza": 0.957,
+  "durata_s": 27.65,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo 1. La norma è la Uni ISO 7010-2012, 2 rosso rotondo, difeto, 3, rosso quadrato o rettangolare, antincendio, 4 giallo triangolare, avvertimento. 5. Azzurro rotondo. Prescrizione. 6. Verde quadrato o rettangolare. Salvataggio."
+ },
+ "RIP_5": {
+  "somiglianza": 0.984,
+  "durata_s": 30.43,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo. 1. Il regolamento UE 1169 del 2011 vuole etichette chiare, leggibili e in lingua italiana. 2, tra le indicazioni obbligatorie ci sono la denominazione di vendita e l'elenco degli ingredienti. 3 allergeni sono quasi. 14 e vanno evidenziati. 4. Gli additivi si indicano con il nome o con la sigla E più un numero, 5. Serve la tabella nutrizionale."
+ },
+ "RIPASSO_FINALE": {
+  "somiglianza": 0.993,
+  "durata_s": 69.15,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripasso finale. Primo argomento. Il testo unico, il decreto legislativo 81 del 2008, tutela la salute e la dignità di ogni lavoratore. Il pericolo può causare danni, il rischio è la probabilità che il danno avvenga. Prevenzione e protezione sono le due sostituli. Strategie. Secondo argomento. Il datore di lavoro lavora con l'RSPP, i preposti, gli ASPP e il medico competente. L'RLS informa il datore di lavoro, il DVR e il piano di emergenza sono i documenti di base. Terzo argomento. La segnaletica. Segue la norma UNI EN ISO 7010-2012, con colori e forme precisi. Quarto argomento. L'HACCP garantisce la sicurezza lungo la filiera, cottura a 70 gradi al cuore, zona pericolosa tra 7 e 65 gradi, albero delle decisioni per i CCP. Argomento. L'etichetta è chiara, leggibile e in italiano, con ingredienti, 14 allergeni evidenziati, additivi e tabella nutrizionale."
+ },
+ "GLOSSARIO": {
+  "somiglianza": 0.969,
+  "durata_s": 60.2,
+  "bordo_fine": 0.0,
+  "trascrizione": "Glossario. Pericolo. Proprietà intrinseca di un fattore che ha il potenziale di causare danni. Rischio, probabilità che si raggiunga il livello potenziale di danno. Prevenzione. Disposizioni per evitare o ridurre i rischi professionali. Protezione. Misure per limitare le conseguenze dannose di un evento già manifestatosi. DPI Dispositivi di protezione individuale. OSA, operatore del settore alimentare. RSPP. Responsabile del servizio di prevenzione e protezione. RLS Rappresentante dei lavoratori per la sicurezza. DVR. Documento di valutazione dei rischi. CCP. Punti critici di controllo. Allergeni. Sostanze che possono provocare reazioni allergiche. Additivi. Sostanze aggiunariamente, come coloranti e conservatenti. Vanti."
+ },
+ "MAPPA_FINALE": {
+  "somiglianza": 0.975,
+  "durata_s": 21.53,
+  "bordo_fine": 0.0,
+  "trascrizione": "La mappa della lezione. Al centro la sicurezza sul lavoro. Da qui partono cinque rami. Il testo unico, decreto legislativo 81 del 208, l'organigramma della sicurezza e la documentazione obbligatoria, la segnaletica di sicurezza, l'HACCP. L'etichettatura alimentare."
+ },
+ "COMPITI": {
+  "somiglianza": 0.972,
+  "durata_s": 102.36,
+  "bordo_fine": 0.0,
+  "trascrizione": "Compiti. Rispondi alle seguenti domande. 1. Quali sono le differenze fondamentali tra i concetti di pericolo e rischio secondo il decreto legislativo numero 81 del 2008, testo unico sulla sicurezza sul lavoro, e in cosa si distinguono le strategie di prevenzione? E protezione. 2. Come si compone l'organigramma della sicurezza all'interno di un'azienda? E quali sono i ruoli principali rivestiti dal datore di lavoro, dal responsabile del servizio di prevenzione e protezione, dal medico competente e dal rappresentante dei lavoratori per la sicurezza. 3. Quali sono i significati, le forgeometriche e i codici cromatici associati alle diverse categorie di segnaletica di sicurezza, normate dalla norma UNIN ISO 7010-2012, diieto, antincendio, avvertimento, prescrizione e saltataggio. 4. In che modo viene utilizzato l'albero delle decisioni all'interno del sistema HACCP per identificare i CCP, punti critici di controllo, e quali azioni correttive immediate devono essere attuate in caso di anomalie, come un prodotto alterato o una temperatura di conservazione inadeguata. 5. Quali informazioni minime obbligatorie devono essere riportate in etichetta secondo il regolamento UE 1169 del 2011, con particolare attenzione alla chiara evidenzia delle categorie di allergeni alimentari e degli additivi. Svolgi i compiti qui sotto e premi consegna. Arrivano al docente nel tuo quaderno dei compiti."
+ }
+}
