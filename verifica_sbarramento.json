@@ -1,0 +1,102 @@
+{
+ "titolo": "Verifica di sbarramento · Macronutrienti",
+ "soglia": 0.8,
+ "domande": [
+  {
+   "testo": "Quante unità di zuccheri semplici compongono la struttura dei polisaccaridi?",
+   "opzioni": [
+    "Da 3 a 10 unità",
+    "Tra 10 e 15 unità",
+    "50 unità",
+    "Oltre 10 unità",
+    "Da 2 a 5 unità",
+    "Nessuna delle risposte è corretta"
+   ],
+   "corretta": 3
+  },
+  {
+   "testo": "Qual è l'intervallo di normalità della glicemia in un soggetto a digiuno?",
+   "opzioni": [
+    "40-60 mg/100 ml",
+    "100-120 mg/100 ml",
+    "120-150 mg/100 ml",
+    "50-70 mg/100 ml",
+    "70-100 mg/100 ml",
+    "150-200 mg/100 ml"
+   ],
+   "corretta": 4
+  },
+  {
+   "testo": "Quanti sono gli amminoacidi essenziali (A.A.E.) che devono essere introdotti con la dieta in un individuo adulto?",
+   "opzioni": [
+    "5",
+    "9",
+    "6",
+    "8",
+    "10",
+    "Nessuno"
+   ],
+   "corretta": 3
+  },
+  {
+   "testo": "Quanta energia forniscono i lipidi per ogni grammo consumato?",
+   "opzioni": [
+    "0.9 kcal/g",
+    "7 kcal/g",
+    "10 kcal/g",
+    "2 kcal/g",
+    "9 kcal/g",
+    "4 kcal/g"
+   ],
+   "corretta": 4
+  },
+  {
+   "testo": "Qual è la dose massima giornaliera di colesterolo raccomandata dall'OMS (Organizzazione Mondiale della Sanità) per un individuo adulto?",
+   "opzioni": [
+    "280 mg",
+    "150 mg",
+    "200 mg",
+    "100 mg",
+    "400 mg",
+    "300 mg"
+   ],
+   "corretta": 5
+  },
+  {
+   "testo": "Dove ha inizio il processo di digestione delle proteine nel corpo umano?",
+   "opzioni": [
+    "Nello stomaco",
+    "Nel fegato",
+    "Nel pancreas",
+    "Nell'esofago",
+    "Nell'intestino",
+    "Nella bocca"
+   ],
+   "corretta": 0
+  },
+  {
+   "testo": "Secondo i LARN (Livelli di Assunzione di Riferimento di Nutrienti ed energia), quale percentuale delle calorie totali giornaliere dovrebbe essere fornita dai glucidi in una dieta equilibrata?",
+   "opzioni": [
+    "45-60%",
+    "20-30%",
+    "20-56%",
+    "75-90%",
+    "60-75%",
+    "30-45%"
+   ],
+   "corretta": 0
+  },
+  {
+   "testo": "Quale di questi alimenti è una fonte principale di acidi grassi essenziali della serie Omega-6?",
+   "opzioni": [
+    "Carne rossa",
+    "Grassi di origine animale",
+    "Oli di origine vegetale",
+    "Formaggi stagionati",
+    "Pesce azzurro",
+    "Nessuna delle risposte è corretta"
+   ],
+   "corretta": 2
+  }
+ ]
+}

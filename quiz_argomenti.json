@@ -1,0 +1,155 @@
+{
+ "Q1": {
+  "title": "Quiz · I nutrienti e i glucidi",
+  "soglia": 0.8,
+  "domande": [
+   {
+    "testo": "Da quali elementi sono composti i glucidi?",
+    "opzioni": [
+     "carbonio, idrogeno, ossigeno e azoto",
+     "solo carbonio e azoto",
+     "carbonio, idrogeno e ossigeno"
+    ],
+    "corretta": 2
+   },
+   {
+    "testo": "Quale glucide è la fonte di energia più rapida per le cellule?",
+    "opzioni": [
+     "la chitina",
+     "il glucosio",
+     "la cellulosa"
+    ],
+    "corretta": 1
+   },
+   {
+    "testo": "Il saccarosio è formato da:",
+    "opzioni": [
+     "glucosio + fruttosio",
+     "glucosio + glucosio",
+     "glucosio + galattosio"
+    ],
+    "corretta": 0
+   },
+   {
+    "testo": "Quante kcal per grammo forniscono i glucidi?",
+    "opzioni": [
+     "4 kcal/g",
+     "2 kcal/g",
+     "9 kcal/g"
+    ],
+    "corretta": 0
+   },
+   {
+    "testo": "Quale polisaccaride è la riserva energetica animale?",
+    "opzioni": [
+     "l'amido",
+     "la cellulosa",
+     "il glicogeno"
+    ],
+    "corretta": 2
+   }
+  ]
+ },
+ "Q2": {
+  "title": "Quiz · I protidi",
+  "soglia": 0.8,
+  "domande": [
+   {
+    "testo": "Quali elementi compongono principalmente i protidi?",
+    "opzioni": [
+     "C, H e O",
+     "C e N",
+     "C, H, O e N"
+    ],
+    "corretta": 2
+   },
+   {
+    "testo": "Il legame peptidico unisce gli amminoacidi:",
+    "opzioni": [
+     "eliminando azoto",
+     "aggiungendo acqua",
+     "eliminando acqua"
+    ],
+    "corretta": 2
+   },
+   {
+    "testo": "Quale struttura è l'ordine degli amminoacidi uniti da legame peptidico?",
+    "opzioni": [
+     "la quaternaria",
+     "la secondaria",
+     "la primaria"
+    ],
+    "corretta": 2
+   },
+   {
+    "testo": "Le proteine dei cereali hanno valore biologico:",
+    "opzioni": [
+     "medio",
+     "basso",
+     "alto"
+    ],
+    "corretta": 1
+   },
+   {
+    "testo": "Quale proteina trasporta l'ossigeno nel sangue?",
+    "opzioni": [
+     "il collagene",
+     "l'emoglobina",
+     "l'insulina"
+    ],
+    "corretta": 1
+   }
+  ]
+ },
+ "Q3": {
+  "title": "Quiz · I lipidi",
+  "soglia": 0.8,
+  "domande": [
+   {
+    "testo": "Un trigliceride è formato da:",
+    "opzioni": [
+     "glicerolo e 1 acido grasso",
+     "3 molecole di glucosio",
+     "glicerolo e 3 acidi grassi"
+    ],
+    "corretta": 2
+   },
+   {
+    "testo": "Gli acidi grassi insaturi hanno:",
+    "opzioni": [
+     "uno o più doppi legami",
+     "nessun atomo di carbonio",
+     "solo legami semplici"
+    ],
+    "corretta": 0
+   },
+   {
+    "testo": "Quale serie ha origine dall'acido linoleico?",
+    "opzioni": [
+     "omega-3",
+     "omega-6",
+     "nessuna delle due"
+    ],
+    "corretta": 1
+   },
+   {
+    "testo": "Quale colesterolo è detto «buono»?",
+    "opzioni": [
+     "LDL (low density lipoprotein)",
+     "HDL (high density lipoprotein)",
+     "nessuno dei due"
+    ],
+    "corretta": 1
+   },
+   {
+    "testo": "In una dieta equilibrata i lipidi non devono superare:",
+    "opzioni": [
+     "il 30% delle calorie totali",
+     "il 10% delle calorie totali",
+     "il 60% delle calorie totali"
+    ],
+    "corretta": 0
+   }
+  ]
+ }
+}
