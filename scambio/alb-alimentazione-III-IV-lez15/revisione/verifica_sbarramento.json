@@ -1,0 +1,54 @@
+{
+ "titolo": "Verifica di sbarramento · Chimica e biologia",
+ "soglia_percento": 80,
+ "domande": [
+  {
+   "domanda": "Qual è la definizione corretta di reazione esotermica?",
+   "opzioni": [
+    "Una reazione che libera calore verso l'ambiente",
+    "Un processo in cui gli atomi si riorganizzano senza scambio di energia",
+    "Una reazione che assorbe calore dall'ambiente esterno",
+    "Una reazione di sintesi in cui due reagenti formano un unico prodotto",
+    "Un processo di ossidazione che avviene esclusivamente in assenza di ossigeno",
+    "Una reazione che avviene solo all'interno dello stomaco durante la digestione"
+   ],
+   "corretta": 0
+  },
+  {
+   "domanda": "Quale delle seguenti affermazioni sui miscugli e le soluzioni è corretta secondo le fonti?",
+   "opzioni": [
+    "Le leghe metalliche sono un esempio di miscuglio omogeneo",
+    "La densità è il rapporto tra la solubilità e il volume di una sostanza",
+    "Una soluzione è satura quando contiene la minima quantità di soluto possibile",
+    "Le emulsioni e le schiume sono esempi di miscugli omogenei",
+    "Il soluto è il componente prevalente in una soluzione acquosa",
+    "Nelle soluzioni i componenti sono distinguibili al microscopio"
+   ],
+   "corretta": 0
+  },
+  {
+   "domanda": "Come vengono definite le amine nella classificazione dei composti organici?",
+   "opzioni": [
+    "Sostanze che derivano dall'ammoniaca per sostituzione di atomi di idrogeno con gruppi organici",
+    "Composti caratterizzati dal gruppo ossidrilico −OH legato a un anello aromatico",
+    "Molecole prodotte dalla reazione tra un acido carbossilico e un alcol",
+    "Composti che contengono il gruppo carbonilico (C=O) in posizione terminale",
+    "Idrocarburi saturi che presentano esclusivamente legami singoli",
+    "Molecole organiche che non possono contenere azoto nella loro struttura"
+   ],
+   "corretta": 0
+  },
+  {
+   "domanda": "Quale di queste affermazioni descrive correttamente una fase della digestione umana?",
+   "opzioni": [
+    "L'assorbimento dei nutrienti avviene principalmente attraverso i villi dell'intestino tenue",
+    "Il fegato produce il succo pancreatico per regolare l'insulina nel sangue",
+    "La pepsina è un enzima della bocca che inizia la demolizione dell'amido",
+    "L'indice glicemico misura la velocità con cui i lipidi vengono emulsionati dalla bile",
+    "Gli amminoacidi essenziali sono quelli che il corpo sintetizza autonomamente senza bisogno della dieta",
+    "L'intestino crasso è il sito principale dove avviene l'attacco chimico alle proteine"
+   ],
+   "corretta": 0
+  }
+ ]
+}
