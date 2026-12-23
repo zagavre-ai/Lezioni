@@ -1,0 +1,131 @@
+{
+ "materia": "Scienza e cultura dell’alimentazione",
+ "titolo": "I derivati · Parte 2",
+ "durata_s": 1543.83,
+ "argomenti": [
+  {
+   "n": 3,
+   "titolo": "Lo yogurt",
+   "inizio_s": 118.7,
+   "quiz_s": 511.433
+  },
+  {
+   "n": 4,
+   "titolo": "I formaggi",
+   "inizio_s": 516.433,
+   "quiz_s": 1238.867
+  }
+ ],
+ "quiz": {
+  "Q3": {
+   "title": "Quiz 3 · Lo yogurt",
+   "items": [
+    {
+     "p": "Che cosa significa la parola turca «yogurt»?",
+     "a": "Latte denso",
+     "w": [
+      "Latte acido",
+      "Latte caldo",
+      "Latte puro"
+     ],
+     "ref": "Il termine yogurt deriva dalla parola turca che significa latte denso."
+    },
+    {
+     "p": "Come si chiamano le colture di batteri selezionati aggiunte al latte raffreddato a 42-45 °C?",
+     "a": "Starter",
+     "w": [
+      "Caglio",
+      "Probiotici",
+      "Lattasi"
+     ],
+     "ref": "Il latte viene raffreddato a 42 °C-45 °C e vengono inoculate le colture dei batteri selezionati, chiamate starter."
+    },
+    {
+     "p": "Che cosa fanno i batteri lattici con il lattosio?",
+     "a": "Lo scindono in glucosio e galattosio e poi lo trasformano in acido lattico",
+     "w": [
+      "Lo trasformano in caseina",
+      "Lo trasformano in alcol",
+      "Lo eliminano con il siero"
+     ],
+     "ref": "I batteri lattici scindono il lattosio in glucosio e galattosio, trasformando infine gli zuccheri in acido lattico."
+    },
+    {
+     "p": "Nel metodo a coagulo intero dove avviene la fermentazione?",
+     "a": "Direttamente nei vasetti destinati alla vendita",
+     "w": [
+      "In grandi serbatoi",
+      "Nel siero",
+      "In autoclave"
+     ],
+     "ref": "Metodo a coagulo intero: la fermentazione avviene direttamente nei vasetti destinati alla vendita."
+    },
+    {
+     "p": "Quale yogurt combina componenti probiotici e prebiotici?",
+     "a": "Lo yogurt simbiotico",
+     "w": [
+      "Lo yogurt alla frutta",
+      "Lo yogurt probiotico",
+      "Lo yogurt prebiotico"
+     ],
+     "ref": "Lo yogurt simbiotico combina componenti probiotici e prebiotici per massimizzare gli effetti benefici."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · I formaggi",
+   "items": [
+    {
+     "p": "Come si chiama il coagulo in cui si trasforma il latte nella produzione del formaggio?",
+     "a": "Cagliata",
+     "w": [
+      "Siero",
+      "Presame",
+      "Panna"
+     ],
+     "ref": "La produzione si basa sulla trasformazione del latte in un coagulo detto cagliata."
+    },
+    {
+     "p": "Che cos'è il caglio?",
+     "a": "Un complesso di enzimi estratti di solito dallo stomaco di vitelli, agnelli o capretti",
+     "w": [
+      "Un acido usato per il mascarpone",
+      "Un batterio lattico dello yogurt",
+      "Il siero rimasto dopo il formaggio"
+     ],
+     "ref": "Il caglio (o presame) è un complesso di enzimi estratti solitamente dallo stomaco di vitelli, agnelli o capretti."
+    },
+    {
+     "p": "Un formaggio è classificato «cotto» se la temperatura di cottura supera…",
+     "a": "I 48 °C",
+     "w": [
+      "I 15 °C",
+      "I 38 °C",
+      "I 6 °C"
+     ],
+     "ref": "Temperatura di cottura: crudi (sotto i 38 °C), semicotti (38 °C-48 °C) e cotti (oltre 48 °C)."
+    },
+    {
+     "p": "Quanti formaggi DOP (Denominazione d'Origine Protetta) vanta l'Italia?",
+     "a": "53",
+     "w": [
+      "35",
+      "15",
+      "500"
+     ],
+     "ref": "L'Italia vanta 53 formaggi DOP, tra cui il Parmigiano Reggiano, il Grana Padano e il Gorgonzola."
+    },
+    {
+     "p": "Perché il mascarpone non è considerato un formaggio?",
+     "a": "Perché la sua base non è il latte ma la crema del latte (panna)",
+     "w": [
+      "Perché si ottiene dal siero",
+      "Perché contiene molta caseina",
+      "Perché si ottiene con il caglio"
+     ],
+     "ref": "Il mascarpone non è considerato un formaggio poiché la sua base non è il latte ma la crema del latte (panna)."
+    }
+   ]
+  }
+ }
+}
