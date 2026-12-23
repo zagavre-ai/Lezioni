@@ -1,0 +1,45 @@
+{
+ "materia": "Laboratori tecnologici ed esercitazioni",
+ "titolo": "Sartoria · Parte 1",
+ "durata_s": 3729.77,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Figura, linea e scelta del modello",
+   "inizio_s": 214.71,
+   "quiz_s": 838.23
+  },
+  {
+   "n": 2,
+   "titolo": "Preparazione del tessuto, cartamodello e taglio",
+   "inizio_s": 909.53,
+   "quiz_s": 2078.08
+  },
+  {
+   "n": 3,
+   "titolo": "Confezione e scheda anagrafica sartoriale",
+   "inizio_s": 2149.38,
+   "quiz_s": 2692.31
+  },
+  {
+   "n": 4,
+   "titolo": "Prove d'indosso e sdifettamento",
+   "inizio_s": 2763.61,
+   "quiz_s": 3329.18
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Argomento 1 · Figura, linea e scelta del modello"
+  },
+  "Q2": {
+   "title": "Argomento 2 · Preparazione del tessuto, cartamodello e taglio"
+  },
+  "Q3": {
+   "title": "Argomento 3 · Confezione e scheda anagrafica sartoriale"
+  },
+  "Q4": {
+   "title": "Argomento 4 · Prove d'indosso e sdifettamento"
+  }
+ }
+}
