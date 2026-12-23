@@ -2,7 +2,12 @@
  "tag": "alb-alimentazione-III-IV-lez13",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "23/12 01:17",
+   "testo": "voci e immagini da generare: testi_voci.json (28 voci) e immagini.json (12 acquerelli) sul ramo voci-alb-alimentazione-III-IV-lez13. La lezione sara' in 2 Parti. Il resto lo monto con segnaposto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 23/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-23 01:07:49"
+ "aggiornato": "2026-12-23 01:17:07"
 }
