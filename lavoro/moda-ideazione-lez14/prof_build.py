@@ -42,32 +42,33 @@ def fig_path(f):
 def piece_times(p):
     a = cut_after(p['segs'][0] - 1); b = cut_after(p['segs'][1])
     return a, b
+PAD = 0.35
 def prof_data(p, page0):
     a, b = piece_times(p); ca, cb = C(a), C(b); D = cb - ca
     sl = []
     for si, s in enumerate(p['slides']):
         cards = []
         for c in s['cards']:
-            t = max(0.2, C(seg_t(c['seg'], c['frac'])) - ca); cards.append(dict(t0=round(t, 2), kw=c['kw'], html=c['html']))
+            t = max(0.2, C(seg_t(c['seg'], c['frac'])) - ca); cards.append(dict(t0=round(t + PAD, 2), kw=c['kw'], html=c['html']))
         for i in range(1, len(cards)):
             if cards[i]['t0'] < cards[i - 1]['t0'] + 1.0: cards[i]['t0'] = round(cards[i - 1]['t0'] + 1.0, 2)
         t0 = 0.0 if si == 0 else max(0.0, cards[0]['t0'] - 0.4)
         imgs = []
         for im in s.get('imgs', []):
-            t = max(0.3, C(seg_t(im['seg'], im['frac'])) - ca); imgs.append(dict(src='file://' + fig_path(im['f']), w=im['w'], h=im['h'], t0=round(t, 2), cap=im.get('cap')))
+            t = max(0.3, C(seg_t(im['seg'], im['frac'])) - ca); imgs.append(dict(src='file://' + fig_path(im['f']), w=im['w'], h=im['h'], t0=round(t + PAD, 2), cap=im.get('cap')))
         sl.append(dict(k=s['k'], title=s['title'], cards=cards, imgs=imgs, t0=round(t0, 2), page=page0 + si, cw=s.get('cw', 800)))
-    for si in range(len(sl)): sl[si]['t1'] = sl[si + 1]['t0'] if si + 1 < len(sl) else round(D + 2, 2)
+    for si in range(len(sl)): sl[si]['t1'] = sl[si + 1]['t0'] if si + 1 < len(sl) else round(D + 2 * PAD + 2, 2)
     return dict(type='prof', slides=sl), a, b, ca, cb, D
 def build_piece(p, page0):
     data, a, b, ca, cb, D = prof_data(p, page0)
     out = SEG + p['id'] + '.mkv'
     vid = SEG + p['id'] + '_scena.mp4'
-    render_video(data, D, vid)
+    render_video(data, D + 2 * PAD, vid)
     r = sh(['ffmpeg', '-v', 'error', '-y', '-i', vid, '-ss', f'{ca:.3f}', '-t', f'{D:.3f}', '-i', P + 'prof_tondo.mkv', '-i', P + 'mask.png',
-            '-filter_complex', '[1:v]format=yuv420p[a];[2:v]format=gray[m];[a]format=yuva420p[a2];[a2][m]alphamerge[tr];[0:v][tr]overlay=1480:120:format=auto,format=yuv420p[V]',
-            '-map', '[V]', '-map', '1:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '15', '-r', '30', '-c:a', 'pcm_s16le', '-t', f'{D:.3f}', out])
+            '-filter_complex', f'[1:v]tpad=start_mode=clone:start_duration={PAD}:stop_mode=clone:stop_duration={PAD},format=yuv420p[a];[2:v]format=gray[m];[a]format=yuva420p[a2];[a2][m]alphamerge[tr];[0:v][tr]overlay=1480:120:format=auto,format=yuv420p[V];[1:a]adelay={int(PAD*1000)}|{int(PAD*1000)},apad=pad_dur={PAD}[A]',
+            '-map', '[V]', '-map', '[A]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '15', '-r', '30', '-c:a', 'pcm_s16le', '-ar', '48000', '-t', f'{D + 2 * PAD:.3f}', out])
     if r.returncode: raise RuntimeError(r.stderr[-800:])
-    return dict(id=p['id'], file=out, durata=D, a=a, b=b, ca=ca, cb=cb, npages=len(p['slides']))
+    return dict(id=p['id'], file=out, durata=D + 2 * PAD, a=a, b=b, ca=ca, cb=cb, npages=len(p['slides']))
 if __name__ == '__main__':
     ids = sys.argv[1:]
     pg = 1

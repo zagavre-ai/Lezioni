@@ -11,8 +11,11 @@ def imgpath(n):
     from prof_build import placeholder_fig
     return 'file://' + placeholder_fig(n)
 
+CTX = {}
 def finish(id, data, durata, audio, extra_audio=()):
     """rende la scheda, mixa le voci e scrive il pezzo mkv. audio = [(wav, inizio, gain)]"""
+    if CTX.get('jh'): extra_audio = list(extra_audio) + [(SUONI + 'trans.wav', 0.0, 0.5)]
+    if CTX.get('jt'): extra_audio = list(extra_audio) + [(SUONI + 'trans.wav', durata - 2.2, 0.5)]
     vid = SEG + id + '_v.mp4'; render_video(data, durata, vid)
     aw = SEG + id + '_a.wav'; mix_audio(list(audio) + list(extra_audio), durata, aw)
     out = SEG + id + '.mkv'; mux(vid, aw, out)
