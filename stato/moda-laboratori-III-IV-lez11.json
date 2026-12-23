@@ -10,6 +10,10 @@
   {
    "quando": "22/12 09:09",
    "testo": "STATO dopo ~1h45: FATTO: trascrizione (30 min), pezzi della prof in 8 argomenti con tondo ripulito e audio pulito (4 pause lunghe accorciate), card intere con tempi, testi voci/quiz-schema, contenuti. IN CORSO: slide delle card (8 argomenti). NON FATTO e non chiude nelle 2h30: (1) cartamodelli in vettoriale con controllo al millesimo: la prof ha 61 disegni raster da ~600 px con scritte minuscole illeggibili; ho una vettorializzazione automatica di prova (lavoro/vec_base_prova.svg) ma il controllo con agente separato e le scritte non ci sono; (2) quiz 40 domande da far approvare, glossario, ripasso, verifica, compiti, montaggio finale, dispensa, controlli. PROPOSTA: passare a un'altra chat il lavoro dei cartamodelli (vettoriale + controllo separato, 5 figure principali: giacca base, guru, classica, Chanel, organza) e la dispensa/PDF. Script e contenuti sono sul ramo voci-moda-laboratori-III-IV-lez11 in scambio/moda-laboratori-III-IV-lez11/lavoro. Anomalie: materia nel PDF «Tecnico Sistema Moda», nel vostro avvio «Istituto Moda»; la prof dice a 1527-1530 'plastron' nel Chanel ma il PDF dice che è superfluo (da verificare ascoltando); 'corpini' a 0:02 e 'strutturate' a 5:33 (probabile 'destrutturate') da verificare."
+  },
+  {
+   "quando": "23/12 09:36",
+   "testo": "Trascritte tutte le voci. DA RIFARE (aggiunte in testi_voci.json con suffisso _R2): A1_APPROF (la voce legge a voce alta le istruzioni di stile: 'dizione italiana cristallina, timbro luminoso...'), R_FINALE (frammento 'besse ripassiamo...' all'inizio), COMPITI (il 'Terzo compito' è letto due volte, e 'vestibilità v v' è letta male), A6_APPROF, P_A6, P_A8 (sigla 'v v' letta 'www', codici G I uno c/d mangiati): nei nuovi testi ho tolto la sigla v v. Le altre voci vanno bene (confronto parola per parola fatto). Monto con quelle attuali e sostituisco appena arrivano."
   }
  ],
  "domande_sara": [],
@@ -23,5 +27,5 @@
    "testo": "22/12: acquerelli ricevuti, 3 voci su 28. Aspetto le altre 25 (domattina). Non consegno prima. Restano da fare: quiz, cartamodelli vettoriali con controllo, montaggio, dispensa, controlli."
   }
  ],
- "aggiornato": "2026-12-22 14:34:30"
+ "aggiornato": "2026-12-23 09:36:31"
 }
