@@ -1,0 +1,131 @@
+{
+ "materia": "Laboratori tecnologici ed esercitazioni",
+ "titolo": "Laboratori tecnologici ed esercitazioni · Corpini · Parte 2",
+ "durata_s": 2276.6,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "I modelli derivati dal corpino anatomico",
+   "inizio_s": 60.533,
+   "quiz_s": 1573.767
+  },
+  {
+   "n": 2,
+   "titolo": "I codici dei modelli",
+   "inizio_s": 1578.067,
+   "quiz_s": 1887.9
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · I modelli derivati dal corpino anatomico",
+   "items": [
+    {
+     "p": "Qual è la vestibilità del corpino base anatomico?",
+     "a": "0°",
+     "w": [
+      "+2°",
+      "+5°",
+      "+3°"
+     ],
+     "ref": "Corpino base anatomico: vestibilità di 0°."
+    },
+    {
+     "p": "Quanto è lungo il bustino?",
+     "a": "43,5 cm",
+     "w": [
+      "52 cm",
+      "94,5 cm",
+      "120 cm"
+     ],
+     "ref": "Il bustino ha una lunghezza di 43,5 cm."
+    },
+    {
+     "p": "Quale caratteristica ha il corpino con spalla leggermente a chimono?",
+     "a": "Il colletto a cratere e la manica parzialmente integrata nel busto",
+     "w": [
+      "La scollatura a cuore e la cerniera a tutta lunghezza",
+      "Il motivo a triangolo",
+      "La coda sagomata"
+     ],
+     "ref": "Colletto a cratere e manica parzialmente integrata nella struttura del busto."
+    },
+    {
+     "p": "Come si ottiene l’effetto volant dell’abito asimmetrico?",
+     "a": "Dividendo il fondo in sei settori uguali e ruotandoli da 3,5 a 7 cm",
+     "w": [
+      "Aggiungendo un pannello arricciato",
+      "Con tre piccole pieghe sulla manica",
+      "Con una piega a portafoglio"
+     ],
+     "ref": "Rotazione calibrata dei sei settori da 3,5 cm a 7 cm."
+    },
+    {
+     "p": "Perché si controllano le sagome sovrapponendole nell’abito da sposa?",
+     "a": "Perché i teli tagliati in sbieco tendono ad allungarsi in confezione",
+     "w": [
+      "Perché il pizzo si restringe",
+      "Perché le maniche sono lunghe",
+      "Perché la cerniera è laterale"
+     ],
+     "ref": "I teli con ampie svasature tendono ad allungarsi in fase di confezione poiché tagliati in sbieco."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · I codici dei modelli",
+   "items": [
+    {
+     "p": "Che cosa identifica la sigla CS?",
+     "a": "I capi derivati dal corpino a sacco",
+     "w": [
+      "I capi derivati dal corpino anatomico",
+      "I capi realizzati con il CAD",
+      "Le camicie di linea maschile"
+     ],
+     "ref": "CS identifica i capi derivati dal Corpino a Sacco."
+    },
+    {
+     "p": "Che cosa identifica la sigla CA?",
+     "a": "I capi basati sul corpino anatomico",
+     "w": [
+      "I capi derivati dal corpino a sacco",
+      "Gli abiti da sposa",
+      "Le camicie a foulard"
+     ],
+     "ref": "CA identifica i capi basati sul Corpino Anatomico."
+    },
+    {
+     "p": "Che cosa indica il numero 1 o 2 nel codice?",
+     "a": "La scheda operativa base: 1 per il sacco, 2 per l’anatomico",
+     "w": [
+      "La taglia del capo",
+      "Il numero di pezzi",
+      "La vestibilità in gradi"
+     ],
+     "ref": "Il numero 1 o 2 si riferisce alla scheda operativa base."
+    },
+    {
+     "p": "Che cosa indica la lettera minuscola?",
+     "a": "La variante specifica del modello base",
+     "w": [
+      "La taglia",
+      "Il tessuto",
+      "Il colore"
+     ],
+     "ref": "La lettera minuscola indica la specifica variante del modello base."
+    },
+    {
+     "p": "Che modello identifica il codice CA2c?",
+     "a": "L’abito asimmetrico, terza variante della base anatomica",
+     "w": [
+      "Il bustino",
+      "L’abito da sposa",
+      "Il tubino semilento"
+     ],
+     "ref": "La «c» di CA2c identifica l'abito asimmetrico come terza variante della base anatomica."
+    }
+   ]
+  }
+ }
+}
