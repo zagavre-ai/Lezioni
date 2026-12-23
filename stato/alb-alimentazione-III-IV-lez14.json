@@ -2,7 +2,12 @@
  "tag": "alb-alimentazione-III-IV-lez14",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "23/12 01:20",
+   "testo": "voci e immagini da generare: 23 voci (testi_voci.json) e 2 acquerelli (immagini.json) sul ramo voci-alb-alimentazione-III-IV-lez14. ANOMALIA: la prof scrive 'Scienze e cultura dell alimentazione' sulle slide, ma sigla/zip/lez01 dicono 'Scienza e cultura dell alimentazione': uso quest'ultima, confermare. Lezione unica Parte 1 (~38 min)."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 23/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-23 01:08:01"
+ "aggiornato": "2026-12-23 01:20:06"
 }
