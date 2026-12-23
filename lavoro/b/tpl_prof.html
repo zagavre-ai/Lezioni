@@ -1,0 +1,41 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href="common.css">
+<style>
+.ttl{opacity:0}
+</style>
+<body>
+<div class=k id=k></div><div class=rule></div><div class=ttl id=ttl></div>
+<div id=cards></div><div id=imgs></div>
+<div class=ring id=ring></div><div class=band id=band><div class=n>Prof.ssa Piera Caputi</div><div class=m>Ideazione, progettazione e industrializzazione dei prodotti di moda</div></div>
+<div class=pk id=pk>PAROLE CHIAVE</div><div id=chips></div>
+<div class=foot id=foot></div>
+<script>
+let D=null,EL=[],IM=[],CH=[];
+const ease=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);
+function cardCss(fs,w){return `width:${w}px;font-size:${fs}px;line-height:1.38`}
+window.measure=function(texts,w,fs){const t=document.createElement('div');document.body.appendChild(t);const r=[];
+ for(const x of texts){t.className='card';t.style.cssText='opacity:1;visibility:hidden;'+cardCss(fs,w);t.innerHTML=x;r.push(t.offsetHeight)}t.remove();return r}
+function setData(d){D=d;document.getElementById('k').textContent=d.kicker;document.getElementById('ttl').innerHTML=d.title;
+ document.getElementById('foot').textContent=d.foot;
+ const ring=document.getElementById('ring');ring.style.cssText=`left:${d.tx-70}px;top:${d.ty-70}px;width:140px;height:140px`;
+ const band=document.getElementById('band');band.style.top=(d.ty+90)+'px';
+ const pk=document.getElementById('pk');pk.style.top=(d.ty+250)+'px';
+ const c=document.getElementById('chips');c.innerHTML='';CH=[];d.kw.forEach((w,i)=>{const e=document.createElement('div');e.className='chip';e.style.top=(d.ty+290+i*54)+'px';e.textContent=w;e.style.opacity=0;c.appendChild(e);CH.push(e)});
+ const cs=document.getElementById('cards');cs.innerHTML='';EL=[];
+ d.cards.forEach(x=>{const e=document.createElement('div');e.className='card';e.style.cssText=`left:60px;top:${x.top}px;`+cardCss(d.fs,d.cw);e.innerHTML=x.html+'<div class=dot></div>';cs.appendChild(e);EL.push(e)});
+ const im=document.getElementById('imgs');im.innerHTML='';IM=[];
+ (d.images||[]).forEach(x=>{const e=document.createElement('div');e.className='imgbox';e.style.cssText=`left:${x.x}px;top:${x.y}px;width:${x.w}px;height:${x.h}px;opacity:0`;e.innerHTML=`<img src="file://${x.src}">`;im.appendChild(e);IM.push(e)});
+}
+function render(t){if(!D)return;
+ const T=document.getElementById('ttl');const F=D.first?1:0;T.style.opacity=F?ease(t/0.3):1;
+ EL.forEach((e,i)=>{const c=D.cards[i];const a=ease((t-0.1-i*0.1)/0.35);
+  // on/off
+  const on=ease((t-c.on+0.0)/0.25)*(1-ease((t-c.off)/0.25));
+  e.style.opacity=(a*(0.62+0.38*on)).toFixed(3);e.style.transform=`translateY(${(1-a)*18}px)`;
+  e.style.borderColor=on>0.5?'#2060AF':'#CBD5E1';
+  e.style.boxShadow=`0 0 0 ${(7*on).toFixed(1)}px rgba(255,230,0,${on.toFixed(2)}),0 6px 18px rgba(80,95,120,.14)`;
+  e.lastChild.style.opacity=on;
+ });
+ IM.forEach((e,i)=>{e.style.opacity=ease((t-0.2-i*0.15)/0.4)});
+ CH.forEach((e,i)=>{e.style.opacity=F?ease((t-0.3-i*0.08)/0.3):1});
+}
+</script>

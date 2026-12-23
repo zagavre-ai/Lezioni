@@ -1,0 +1,23 @@
+@font-face{font-family:Fig;src:url(file:///root/.fonts/Figtree-Regular.ttf)}
+@font-face{font-family:FigM;src:url(file:///root/.fonts/Figtree-Medium.ttf)}
+@font-face{font-family:FigS;src:url(file:///root/.fonts/Figtree-SemiBold.ttf)}
+@font-face{font-family:FigB;src:url(file:///root/.fonts/Figtree-Bold.ttf)}
+@font-face{font-family:FigX;src:url(file:///root/.fonts/Figtree-ExtraBold.ttf)}
+@font-face{font-family:Bri;src:url(file:///root/.fonts/BricolageGrotesque-ExtraBold.ttf)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#fff;color:#0B1530;font-family:Fig}
+.k{position:absolute;left:60px;top:34px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF;text-transform:uppercase}
+.rule{position:absolute;left:60px;right:60px;top:78px;height:2px;background:#CBD5E1}
+.foot{position:absolute;left:60px;bottom:22px;font:600 20px FigS;color:#2060AF;letter-spacing:.03em}
+.ttl{position:absolute;left:60px;top:96px;width:1330px;font:800 48px/1.1 Bri;color:#2060AF}
+.card{position:absolute;box-sizing:border-box;padding:20px 30px;border-radius:16px;background:#F4F6FA;border:3px solid #CBD5E1;color:#0B1530;font-family:Fig;font-weight:400;opacity:0;box-shadow:0 6px 18px rgba(80,95,120,.14)}
+.card b{font-family:FigB;font-weight:700}
+.dot{position:absolute;left:-13px;top:50%;margin-top:-11px;width:22px;height:22px;border-radius:50%;background:#FFE600;border:3px solid #2060AF;opacity:0}
+.imgbox{position:absolute;background:#fff;border-radius:16px;box-shadow:0 8px 26px rgba(80,95,120,.22);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.imgbox img{max-width:100%;max-height:100%;object-fit:contain}
+.band{position:absolute;left:1480px;width:380px;box-sizing:border-box;background:#FFE600;border-radius:12px;padding:12px 14px;text-align:center;box-shadow:0 5px 14px rgba(80,95,120,.2)}
+.band .n{font:800 26px/1.15 FigX;color:#0B1530}
+.band .m{font:700 19px/1.2 FigB;color:#0B1530;margin-top:4px}
+.ring{position:absolute;border-radius:50%;background:#fff;box-shadow:0 0 0 5px #FFE600,0 6px 16px rgba(80,95,120,.3)}
+.pk{position:absolute;left:1480px;width:380px;font:700 19px FigB;letter-spacing:.12em;color:#2060AF}
+.chip{position:absolute;left:1480px;width:380px;box-sizing:border-box;padding:7px 14px;border:2px solid #CBD5E1;border-radius:9px;background:#fff;font:600 24px FigS;color:#0B1530}
+.dark{background:linear-gradient(135deg,#0B1530 0%,#14275A 55%,#0B1530 100%)}
