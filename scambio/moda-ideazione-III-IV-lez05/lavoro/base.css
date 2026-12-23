@@ -1,0 +1,19 @@
+
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#fff;color:#0B1530;font-family:Figtree}
+.k{position:absolute;left:60px;top:36px;font:700 22px Figtree;letter-spacing:.14em;color:#2060AF}
+.rule{position:absolute;left:60px;right:60px;top:78px;height:2px;background:#CBD5E1}
+.foot{position:absolute;left:60px;bottom:24px;font:700 20px Figtree;color:#2060AF;letter-spacing:.04em}
+#tt{position:absolute;left:60px;top:100px;width:1330px;font:800 56px/1.1 "Bricolage Grotesque";color:#2060AF}
+.card{box-sizing:border-box;padding:20px 30px;border-radius:16px;background:#F4F6FA;border:3px solid #CBD5E1;font:400 40px/1.4 Figtree;color:#0B1530}
+.card.dim{opacity:.6}
+.card.on{border-color:#2060AF;box-shadow:0 0 0 7px #FFE600;background:#fff}
+.imgs{position:absolute;left:930px;top:250px;width:470px;height:760px;display:flex;flex-direction:column;gap:16px;align-items:center;justify-content:flex-start}
+.imgs img{max-width:470px;max-height:360px;object-fit:contain;border-radius:10px;box-shadow:0 8px 22px rgba(60,70,90,.28)}
+.imgs:has(img:only-child) img{max-height:700px}
+.ring{position:absolute;left:1500px;top:150px;width:280px;height:280px;border-radius:50%;box-shadow:0 10px 26px rgba(60,70,90,.35);border:5px solid #fff;box-sizing:border-box;outline:3px solid #2060AF}
+#nome{position:absolute;left:1455px;top:470px;width:370px;padding:10px 0;text-align:center;background:#FFE600;color:#0B1530;font:700 30px Figtree;transform:rotate(-2deg);border-radius:4px}
+#ruolo{position:absolute;left:1455px;top:545px;width:370px;text-align:center;font:600 22px/1.25 Figtree;color:#2060AF}
+#ruolo span{font-weight:400;color:#0B1530;font-size:20px}
+#kwt{position:absolute;left:1455px;top:700px;font:700 20px Figtree;letter-spacing:.14em;color:#2060AF}
+#kw{position:absolute;left:1455px;top:735px;width:370px;display:flex;flex-wrap:wrap;gap:10px}
+#kw span{font:700 26px Figtree;background:#FFF9C2;border:2px solid #E6D400;border-radius:10px;padding:5px 14px}

@@ -1,0 +1,47 @@
+import json
+Q = {
+1:[("Quale periodo della civiltà greca va dal 500 a.C. al 400 a.C. ed è l'età di massimo splendore artistico, di ricchezza e di democrazia?","Periodo classico",["Periodo arcaico","Medioevo ellenico","Periodo ellenistico"]),
+("Che cos'era la polis?","Una città-stato indipendente con un proprio territorio",["Un tempio sull'altura","La piazza del mercato","Un telaio verticale"]),
+("Quale ordine architettonico richiama la caduta verticale e il volume rigido del peplo dorico?","L'ordine dorico",["L'ordine ionico","L'ordine corinzio","L'ordine ellenistico"]),
+("Quale strumento rotante munito di un gancio torce il filo nella filatura della lana?","Il fuso",["La conocchia","La spoletta","Lo strigile"]),
+("Nel telaio verticale a pesi, che cosa tengono tesi i pesi di pietra o di terracotta?","I fili verticali",["I fili orizzontali","La spoletta","I montanti"])],
+2:[("Come si chiamano le vesti cucite, con una forma definita prima di essere indossate?","Endymata",["Epiblemata","Apoptygma","Kolpos"]),
+("Come si chiamano le vesti drappeggiate, semplici teli avvolti intorno al corpo?","Epiblemata",["Endymata","Exomide","Zone"]),
+("Come si chiama la mantellina ottenuta ripiegando la parte superiore del peplo dorico?","Apoptygma o diploide",["Kolpos","Klaina","Zone"]),
+("Che cos'è il peplo chiuso?","Un peplo cucito su un lato, a forma tubolare, fermato in vita da una cintura",["Un peplo senza cuciture sul lato destro","Un mantello corto di tessuto pesante","Una tunica di lino aperta su un fianco"]),
+("Come sono chiamate le ragazze spartane che portavano il peplo aperto?","Phainomerides",["Poderes","Efebi","Ancelle"])],
+3:[("Quale veste portavano gli uomini per la vita quotidiana nel periodo classico?","Il chitone corto",["Il chitone lungo","Il peplo dorico","Il coturno"]),
+("Che cos'era l'himation?","Un ampio telo di lana rettangolare, il mantello principale",["Una cintura","Un sandalo da viaggio","Un cappello di feltro"]),
+("Secondo la leggenda di Erodoto, perché fu imposto alle donne ateniesi il chitone ionico in lino?","Perché non necessitava di spilli metallici appuntiti",["Perché costava meno","Perché era più caldo","Perché era più corto"]),
+("Quale mantello, di origine tessala, veniva fissato sulla spalla destra con una fibula?","La clamide",["Il tribon","L'egkyklion","La klaina"]),
+("Quale effetto creava il panneggio fitto e aderente nel periodo ellenistico?","L'effetto bagnato sulla pelle",["L'effetto corazza","L'effetto a colonna rigida","L'effetto a strisce"])],
+4:[("Che cosa indossava il soldato in periodo classico sotto la corazza?","Un corto chitone",["Un lungo himation","Un peplo dorico","Un tribon"]),
+("Che cosa sorreggeva la corazza?","Ampie bretelle fermate sulle spalle con borchie",["Una cintura zone","Una fibula sul petto","Due spilloni sul fianco"]),
+("Che cosa sono gli schinieri?","Gambali di cuoio che coprono la parte anteriore della gamba",["Bracciali borchiati","Pendagli della corazza","Cimieri degli elmi"]),
+("Quale elmo copriva interamente la testa e il volto, lasciando due fessure per gli occhi e la bocca?","L'elmo corinzio",["L'elmo attico","L'elmo frigio","L'elmo a spazzola"]),
+("Qual era l'arma difensiva principale?","Lo scudo di bronzo",["La corazza di lana","L'arco","Il giavellotto"])],
+5:[("Quale calzatura è un sandalo robusto da viaggio con un intreccio che avvolge il tallone?","Il krepis",["L'endromis","Il coturno","Gli embades"]),
+("Quale calzatura era uno stivale sportivo esclusivamente maschile?","L'endromis",["Il krepis","Gli embades","Il coturno"]),
+("Quale cappello di feltro, paglia o cuoio, con tesa rigida, si portava contro il sole in viaggio?","Il petaso",["Il pileo","La tholia","Il berretto frigio"]),
+("Quale copricapo contro il freddo diede origine al berretto frigio?","Il pileo",["Il petaso","La tholia","La cicala"]),
+("Che cosa si cucivano nei lembi delle vesti per favorirne la caduta verticale?","Piccoli piombini",["Piccole fibule d'oro","Strisce di lino","Nappe gialle"])],
+6:[("Che cosa comunicava il drappeggio dell'himation?","Lo status sociale, l'educazione e la professione",["Soltanto il colore preferito","Il luogo di nascita","L'età del cittadino"]),
+("Quale mantello ruvido e privo di decorazioni adottavano i filosofi?","Il tribon",["La chlanis","La clamide","L'egkyklion"]),
+("Con che cosa si cospargevano gli atleti prima della gara?","Con olio",["Con vino","Con argilla","Con profumo di rosa"]),
+("Nel teatro greco, quale colore delle vesti indicava i personaggi di dubbia moralità?","Il nero",["Il rosso","Il bianco","Il blu"]),
+("Come si chiama l'ornamento formato dallo sviluppo di linee spezzate delimitate da fasce parallele?","La greca, o meandro",["La treccia","Il cane corrente","La cicala"])],
+}
+out=[{"argomento":k,"domande":[{"domanda":d,"corretta":c,"sbagliate":s} for d,c,s in v]} for k,v in Q.items()]
+json.dump(out,open('/home/user/w/pr/quiz.json','w'),ensure_ascii=False,indent=1)
+im=[
+("IMG_COPERTINA","Figurino ad acquerello: donna dell'antica Grecia con peplo dorico di lana con cintura in vita e mantellina ripiegata in alto (apoptygma), capelli raccolti in chignon con nastri, sandali. Figura intera, di tre quarti, con margine."),
+("IMG_A1_TELAIO","Telaio verticale a pesi dell'antica Grecia: due montanti, una traversa in alto, fili dell'ordito verticali con pesi di terracotta in basso, un po' di tessuto di lana già tessuto, una spoletta; accanto una conocchia con lana e un fuso. Oggetto intero, con margine."),
+("IMG_A2_PEPLO","Due figurini affiancati ad acquerello: a sinistra peplo dorico chiuso (tubolare, cintura che forma il rimbocco kolpos), a destra peplo aperto con il lato destro aperto che lascia scoperta la gamba durante il cammino; entrambi con la mantellina apoptygma ripiegata in alto. Figure intere con margine."),
+("IMG_A3_CHITONE","Figurino ad acquerello: donna greca con chitone ionico in lino bianco, fitto panneggio a pieghe sottili, fermato sulle braccia con fibule a creare finte maniche, cintura sotto il seno; figura intera con margine."),
+("IMG_A4_SOLDATO","Figurino ad acquerello: soldato greco di periodo classico con corto chitone, corazza in cuoio con bretelle sulle spalle e doppia fila di pendagli sul bordo inferiore, clamide appuntata sulla spalla destra, schinieri, bracciali di cuoio borchiati, elmo di bronzo con alto cimiero, scudo circolare. Figura intera con margine."),
+("IMG_A4_ELMI","Due elmi di bronzo greci affiancati ad acquerello: a sinistra elmo corinzio che copre tutta la testa e il volto con due fessure per occhi e bocca, a destra elmo attico che lascia scoperto il volto; entrambi con alto cimiero a spazzola. Oggetti interi con margine."),
+("IMG_A5_CALZATURE","Quattro calzature greche ad acquerello in fila, viste di lato: krepis (sandalo robusto con intreccio che avvolge il tallone), embades (scarpa chiusa a stivaletto fino a metà polpaccio), endromis (stivale sportivo maschile a metà gamba), coturno (suola molto alta, scarpa teatrale). Oggetti interi con margine."),
+("IMG_A5_COPRICAPI","Tre copricapi greci ad acquerello affiancati: petaso (cappello a cupola piatta e tesa rigida con cinghie sotto il mento), tholia (cappello femminile conico a punta), pileo (berretto a calotta conica con la punta ripiegata in avanti, berretto frigio). Oggetti interi con margine."),
+("IMG_A6_HIMATION","Figurino ad acquerello: cittadino greco con ampio himation di lana avvolto sul corpo, che copre il braccio sinistro e lascia libera la mano destra, in postura composta da oratore; figura intera con margine."),
+]
+json.dump([{"nome":n,"descrizione":d} for n,d in im],open('/home/user/w/pr/immagini.json','w'),ensure_ascii=False,indent=1)
