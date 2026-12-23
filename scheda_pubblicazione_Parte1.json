@@ -1,0 +1,314 @@
+{
+ "materia": "Scienza e cultura dell'alimentazione",
+ "titolo": "Sicurezza sul lavoro · Parte 1",
+ "durata_s": 2270.23,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Il Testo Unico sulla sicurezza sul lavoro",
+   "inizio_s": 75.933,
+   "quiz_s": 609.4
+  },
+  {
+   "n": 2,
+   "titolo": "Le figure della sicurezza e i documenti obbligatori",
+   "inizio_s": 613.2,
+   "quiz_s": 948.767
+  },
+  {
+   "n": 3,
+   "titolo": "La segnaletica di sicurezza",
+   "inizio_s": 952.567,
+   "quiz_s": 1157.933
+  },
+  {
+   "n": 4,
+   "titolo": "L'HACCP e l'albero delle decisioni",
+   "inizio_s": 1161.733,
+   "quiz_s": 1645.933
+  },
+  {
+   "n": 5,
+   "titolo": "L'etichettatura alimentare",
+   "inizio_s": 1649.733,
+   "quiz_s": 1986.167
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Il Testo Unico sulla sicurezza sul lavoro",
+   "items": [
+    {
+     "p": "Che cos'è il Decreto Legislativo n. 81/2008 (TUSL)?",
+     "a": "Il Testo Unico sulla sicurezza sul lavoro, che ne regolamenta la sicurezza.",
+     "w": [
+      "Il regolamento sull'etichettatura degli alimenti.",
+      "Il manuale di autocontrollo dell'HACCP.",
+      "La norma che regola la segnaletica di sicurezza."
+     ],
+     "ref": "Il Decreto Legislativo n. 81/2008, ovvero Testo Unico sulla sicurezza sul lavoro (TUSL), si occupa della regolamentazione della sicurezza sul lavoro."
+    },
+    {
+     "p": "A chi si applica il Testo Unico?",
+     "a": "Ad ogni lavoratore e ad ogni tipologia di lavoro.",
+     "w": [
+      "Solo ai lavoratori dell'industria alimentare.",
+      "Solo ai datori di lavoro.",
+      "Solo ai lavoratori delle grandi aziende."
+     ],
+     "ref": "Viene applicato ad ogni lavoratore e ad ogni tipologia di lavoro, con l'obiettivo di tutelare la salute e la dignità della persona."
+    },
+    {
+     "p": "Che cos'è il rischio?",
+     "a": "La probabilità che si raggiunga il livello potenziale di danno nelle condizioni di impiego o esposizione a un fattore.",
+     "w": [
+      "La proprietà intrinseca di un fattore che ha il potenziale di causare danni.",
+      "Una misura per limitare le conseguenze dannose di un evento.",
+      "L'insieme delle disposizioni per evitare i rischi professionali."
+     ],
+     "ref": "Rischio: probabilità che si raggiunga il livello potenziale di danno nelle condizioni di impiego o esposizione a tale fattore."
+    },
+    {
+     "p": "In quali due gruppi si dividono i rischi?",
+     "a": "Infortunistici (sicurezza del lavoratore) e igienico-ambientali (salute del lavoratore).",
+     "w": [
+      "Intrinseci e potenziali.",
+      "Preventivi e protettivi.",
+      "Alimentari e organolettici."
+     ],
+     "ref": "I rischi si dividono in infortunistici (sicurezza del lavoratore) e igienico-ambientali (salute del lavoratore)."
+    },
+    {
+     "p": "Che cosa fa la protezione?",
+     "a": "Limita le conseguenze dannose di un evento già manifestatosi, per esempio con i DPI.",
+     "w": [
+      "Evita o riduce i rischi professionali prima che si manifestino.",
+      "Informa il datore di lavoro sulle problematiche riscontrate.",
+      "Indica la temperatura di cottura degli alimenti."
+     ],
+     "ref": "Protezione: misure finalizzate a limitare le conseguenze dannose di un evento già manifestatosi come i Dispositivi di Protezione Individuale (DPI)."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Le figure della sicurezza e i documenti obbligatori",
+   "items": [
+    {
+     "p": "Chi ha i principali obblighi relativi all'osservanza della sicurezza sul luogo di lavoro?",
+     "a": "Il Datore di Lavoro (DL).",
+     "w": [
+      "Il Rappresentante dei Lavoratori per la Sicurezza (RLS).",
+      "Il Medico Competente (MC).",
+      "Gli addetti del Servizio di Prevenzione e Protezione (ASPP)."
+     ],
+     "ref": "Il Datore di Lavoro (DL) ha i principali obblighi relativi all'osservanza della sicurezza sul luogo del lavoro."
+    },
+    {
+     "p": "Che cosa significa RSPP?",
+     "a": "Responsabile del Servizio di Prevenzione e Protezione.",
+     "w": [
+      "Rappresentante dei lavoratori per la sicurezza e la prevenzione.",
+      "Registro dei servizi di protezione e prevenzione.",
+      "Responsabile dei sistemi di protezione personale."
+     ],
+     "ref": "Responsabile del Servizio di Prevenzione e Protezione ovvero RSPP."
+    },
+    {
+     "p": "Qual è il compito dell'RLS?",
+     "a": "Informare il datore di lavoro sulle problematiche riscontrabili sulla sicurezza.",
+     "w": [
+      "Organizzare e gestire tutti gli aspetti della sicurezza in azienda.",
+      "Sorvegliare la salute dei lavoratori come medico.",
+      "Scegliere i dispositivi di protezione individuale al posto del datore di lavoro."
+     ],
+     "ref": "Il Rappresentante dei Lavoratori per la Sicurezza ovvero RLS, deve informare il datore di lavoro sulle problematiche riscontrabili a lavoro sulla sicurezza."
+    },
+    {
+     "p": "Che cosa significa DVR?",
+     "a": "Documento di Valutazione dei Rischi.",
+     "w": [
+      "Dispositivo di Verifica dei Rischi.",
+      "Decreto di Valutazione dei Requisiti.",
+      "Documento di Vigilanza e Responsabilità."
+     ],
+     "ref": "Il Testo Unico contiene il Documento di Valutazione dei Rischi (DVR) e il Piano di Emergenza e Evacuazione."
+    },
+    {
+     "p": "Quale documento si trova nel Testo Unico insieme al DVR?",
+     "a": "Il Piano di Emergenza e Evacuazione.",
+     "w": [
+      "Il manuale di autocontrollo dell'HACCP.",
+      "La tabella nutrizionale.",
+      "L'albero delle decisioni."
+     ],
+     "ref": "Il Testo Unico contiene il Documento di Valutazione dei Rischi (DVR) e il Piano di Emergenza e Evacuazione."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · La segnaletica di sicurezza",
+   "items": [
+    {
+     "p": "Quale norma regola la segnaletica di sicurezza?",
+     "a": "La UNI EN ISO 7010:2012.",
+     "w": [
+      "Il Regolamento UE 1169/2011.",
+      "Il Decreto Legislativo n. 81/2008.",
+      "Il manuale HACCP."
+     ],
+     "ref": "La segnaletica di sicurezza è posta sotto la norma UNI EN ISO 7010:2012."
+    },
+    {
+     "p": "Come è il segnale di divieto?",
+     "a": "Rosso, di forma rotonda, con pittogramma nero su fondo bianco.",
+     "w": [
+      "Rosso, quadrato o rettangolare, con pittogramma bianco su fondo rosso.",
+      "Giallo, triangolare, con pittogramma nero su fondo giallo.",
+      "Azzurro, rotondo, con pittogramma bianco su fondo azzurro."
+     ],
+     "ref": "rosso (divieto): forma rotonda, pittogramma nero su fondo bianco."
+    },
+    {
+     "p": "Che cosa indica un segnale giallo triangolare?",
+     "a": "Un avvertimento.",
+     "w": [
+      "Un divieto.",
+      "Una prescrizione.",
+      "Un salvataggio."
+     ],
+     "ref": "giallo (avvertimento): forma triangolare, pittogramma nero su fondo giallo."
+    },
+    {
+     "p": "Come è il segnale di prescrizione?",
+     "a": "Azzurro, di forma rotonda, con pittogramma bianco su fondo azzurro.",
+     "w": [
+      "Verde, quadrato o rettangolare, con pittogramma bianco su fondo verde.",
+      "Rosso, quadrato o rettangolare, con pittogramma bianco su fondo rosso.",
+      "Giallo, triangolare, con pittogramma nero su fondo giallo."
+     ],
+     "ref": "azzurro (prescrizione): forma rotonda, pittogramma bianco su fondo azzurro."
+    },
+    {
+     "p": "Come è il segnale di salvataggio?",
+     "a": "Verde, di forma quadrata o rettangolare, con pittogramma bianco su fondo verde.",
+     "w": [
+      "Azzurro, rotondo, con pittogramma bianco su fondo azzurro.",
+      "Rosso, rotondo, con pittogramma nero su fondo bianco.",
+      "Giallo, triangolare, con pittogramma nero su fondo giallo."
+     ],
+     "ref": "verde (salvataggio): forma quadrata o rettangolare, pittogramma bianco su fondo verde."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · L'HACCP e l'albero delle decisioni",
+   "items": [
+    {
+     "p": "Che cosa permette l'HACCP all'operatore del settore alimentare (OSA)?",
+     "a": "Di garantire la sicurezza lungo tutta la filiera.",
+     "w": [
+      "Di calcolare le calorie dei piatti.",
+      "Di sostituire la segnaletica di sicurezza.",
+      "Di scegliere il fornitore più economico."
+     ],
+     "ref": "L'HACCP permette all'operatore del settore alimentare (OSA) di garantire la sicurezza lungo tutta la filiera."
+    },
+    {
+     "p": "Su che cosa si basa l'HACCP?",
+     "a": "Su un manuale di autocontrollo e su schede operative.",
+     "w": [
+      "Sul Documento di Valutazione dei Rischi e sul piano di emergenza.",
+      "Sulla tabella nutrizionale e sull'elenco degli ingredienti.",
+      "Sull'organigramma della sicurezza."
+     ],
+     "ref": "Si basa su un manuale di autocontrollo e schede operative."
+    },
+    {
+     "p": "A quale temperatura minima vanno cotti i cibi?",
+     "a": "Almeno 70 °C al cuore dell'alimento.",
+     "w": [
+      "Almeno 30 °C al cuore dell'alimento.",
+      "Almeno 7 °C al cuore dell'alimento.",
+      "Almeno 65 °C sulla superficie dell'alimento."
+     ],
+     "ref": "cuocere bene i cibi (almeno 70 °C al cuore)"
+    },
+    {
+     "p": "Qual è la zona pericolosa per la conservazione degli alimenti?",
+     "a": "Tra i 7 °C e i 65 °C.",
+     "w": [
+      "Tra i 65 °C e i 100 °C.",
+      "Tra i 10 °C e i 20 °C.",
+      "Al di sopra dei 70 °C."
+     ],
+     "ref": "conservare gli alimenti fuori dalla zona pericolosa (tra i 7 °C e i 65 °C), dove i batteri si moltiplicano molto velocemente"
+    },
+    {
+     "p": "Che cosa si fa davanti a un'anomalia, come una temperatura inadeguata?",
+     "a": "Si applicano subito azioni correttive.",
+     "w": [
+      "Si attende il controllo successivo.",
+      "Si modifica l'etichetta del prodotto.",
+      "Non si fa nulla se il prodotto sembra fresco."
+     ],
+     "ref": "Se si verifica un'anomalia come una temperatura inadeguata, è necessario applicare azioni correttive nell'immediato."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · L'etichettatura alimentare",
+   "items": [
+    {
+     "p": "Come devono essere le etichette secondo il Regolamento UE 1169/2011?",
+     "a": "Chiare, leggibili e in lingua italiana.",
+     "w": [
+      "Brevi e solo in lingua inglese.",
+      "Chiare ma senza elenco degli ingredienti.",
+      "Leggibili solo con una lente."
+     ],
+     "ref": "le etichette devono essere chiare, leggibili e in lingua italiana."
+    },
+    {
+     "p": "Quali di queste sono indicazioni obbligatorie?",
+     "a": "La denominazione di vendita e l'elenco degli ingredienti.",
+     "w": [
+      "Il nome del cuoco che ha preparato il prodotto.",
+      "Il prezzo al chilo e il nome del negozio.",
+      "Il nome scientifico di ogni ingrediente."
+     ],
+     "ref": "Le indicazioni obbligatorie includono: denominazione di vendita e elenco degli ingredienti; gli allergeni; additivi; la tabella nutrizionale."
+    },
+    {
+     "p": "Quanti sono gli allergeni riconosciuti?",
+     "a": "Quattordici.",
+     "w": [
+      "Sette.",
+      "Dieci.",
+      "Venti."
+     ],
+     "ref": "sono stati riconosciuti quattordici allergeni."
+    },
+    {
+     "p": "Come devono essere indicati gli allergeni?",
+     "a": "Evidenziati rispetto agli altri ingredienti: in grassetto, con un fondo diverso o sottolineati.",
+     "w": [
+      "Scritti più piccoli degli altri ingredienti.",
+      "Omessi se presenti in piccola quantità.",
+      "Indicati solo nella tabella nutrizionale."
+     ],
+     "ref": "gli allergeni devono essere evidenziati rispetto agli altri ingredienti."
+    },
+    {
+     "p": "Come si indicano gli additivi?",
+     "a": "Con il nome scientifico o con la sigla «E» seguita da un numero.",
+     "w": [
+      "Solo con il nome del produttore.",
+      "Con una lettera e un anno.",
+      "Non si indicano."
+     ],
+     "ref": "additivi, indicate con il loro nome scientifico o con la sigla ‘E’ seguita da un numero."
+    }
+   ]
+  }
+ }
+}
