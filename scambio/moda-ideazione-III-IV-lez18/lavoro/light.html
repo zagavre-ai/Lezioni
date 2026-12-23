@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.it{position:absolute;box-sizing:border-box;opacity:0}
+.bx{display:flex;flex-direction:column;justify-content:center;border-radius:18px;padding:10px 24px;font:400 36px/1.35 Fig;color:#0B1530}
+.bx.c{align-items:center;text-align:center}
+.bx b,.bx .h{font-family:FigB;font-weight:700}
+.bx ul{margin:0;padding-left:34px}.bx li{margin:2px 0}
+.bx.hl{box-shadow:0 0 0 9px #FFE600}
+.pes{background:#FFDCC6;border:5px solid #C2410C}.cel{background:#DCEEFB;border:5px solid #1D4ED8}
+.pag{background:#FFF3BF;border:5px solid #A16207}.men{background:#DDF3E4;border:5px solid #15803D}.lil{background:#EBDDF8;border:5px solid #7E22CE}
+.pes.c{font:800 48px/1.15 Bri}.pag.c{font:800 36px/1.2 Bri}
+.card2{background:#F4F6FA;border:3px solid #CBD5E1;border-radius:16px;padding:22px 30px;font:400 40px/1.5 Fig}
+.card2.hl{border-color:#2060AF;box-shadow:0 0 0 7px #FFE600}
+.card2 b{font-family:FigB}
+img.im{object-fit:contain}
+.leg{display:flex}
+#ttl{position:absolute;left:60px;top:92px;font:800 46px/1.15 Bri;color:#2060AF;opacity:0;width:1500px}
+.big{font:800 110px/1.05 Bri;color:#0B1530}
+</style></head><body>
+<div class="k" id="k"></div><div class="rule"></div><div class="foot" id="ft"></div>
+<div class="leg" id="leg" style="position:absolute;right:60px;top:26px;gap:14px;font:600 18px FigS"></div>
+<div id="ttl"></div>
+<svg width="1920" height="1080" style="position:absolute;left:0;top:0" id="sv"><g stroke="#0B1530" stroke-width="5" fill="none" stroke-linejoin="round" id="eg"></g></svg>
+<div id="root"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+let D,I=[],E=[],kb=false;
+function setData(d){D=d;document.getElementById('k').textContent=d.kicker||'';document.getElementById('ft').textContent=d.foot||'';
+ if(d.legend){const c={pes:['#FFDCC6','#C2410C','concetto centrale'],cel:['#DCEEFB','#1D4ED8','date e sequenze'],pag:['#FFF3BF','#A16207','parole chiave'],men:['#DDF3E4','#15803D','esempi e opere'],lil:['#EBDDF8','#7E22CE','conseguenze']};
+  document.getElementById('leg').innerHTML=Object.values(c).map(x=>'<span style="display:flex;align-items:center;gap:6px"><i style="display:inline-block;width:22px;height:16px;border-radius:4px;border:3px solid '+x[1]+';background:'+x[0]+'"></i>'+x[2]+'</span>').join('');}
+ const t=document.getElementById('ttl');if(d.title){t.textContent=d.title;}
+ const root=document.getElementById('root');
+ (d.items||[]).forEach(o=>{let e;
+  if(o.img){e=document.createElement('img');e.className='it im';e.src='file://'+o.img;}
+  else{e=document.createElement('div');e.className='it '+(o.cls||'');e.innerHTML=o.html;}
+  if(o.x!=null){e.style.left=o.x+'px';e.style.top=o.y+'px';if(o.w)e.style.width=o.w+'px';if(o.h)e.style.height=o.h+'px';}
+  if(o.style)e.style.cssText+=';'+o.style;
+  if(o.kb)kb=true;root.appendChild(e);I.push({e,o});});
+ const g=document.getElementById('eg');
+ (d.edges||[]).forEach(o=>{const p=document.createElementNS('http://www.w3.org/2000/svg','polyline');p.setAttribute('points',o.pts.map(a=>a.join(',')).join(' '));g.appendChild(p);
+  let L=0;for(let i=1;i<o.pts.length;i++)L+=Math.hypot(o.pts[i][0]-o.pts[i-1][0],o.pts[i][1]-o.pts[i-1][1]);
+  p.style.strokeDasharray=L;p.style.strokeDashoffset=L;E.push({p,o,L});});
+}
+function render(t){const s=[];
+ const tt=document.getElementById('ttl');const a=D.title?ease((t-(D.title_t||0.2))/0.6):0;tt.style.opacity=a;s.push(a.toFixed(2));
+ I.forEach(({e,o})=>{const p=ease((t-o.t)/(o.d||0.5));let op=p;const to=(o.t2!=null?o.t2:o.t1);if(to!=null&&o.out)op=Math.min(p,1-ease((t-to)/0.4));
+  e.style.opacity=op;
+  if(!o.img||!o.kb)e.style.transform='translateY('+(o.noslide?0:16*(1-p))+'px)';
+  else{const z=1+0.07*Math.min(1,Math.max(0,(t-o.t)/(o.kb)));e.style.transform='scale('+z+')';s.push(Math.floor(t*10));}
+  if(o.hl){const on=t>=o.t-0.1&&t<o.t1;e.classList.toggle('hl',on);s.push(on?1:0);}
+  s.push(op.toFixed(3));});
+ E.forEach(({p,o,L})=>{const q=ease((t-o.t)/(o.d||0.6));p.style.strokeDashoffset=L*(1-q);s.push(q.toFixed(2));});
+ return s.join(',');}
+</script></body></html>

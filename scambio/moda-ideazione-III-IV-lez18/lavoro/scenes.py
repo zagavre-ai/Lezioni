@@ -69,8 +69,8 @@ def appro(name):
     last=lead+vt[-1][0]
     items.append(dict(html='Torniamo dalla professoressa',cls='',x=60,y=900,w=1000,t=last,noslide=1,style='font:800 46px Bri;color:#2060AF'))
     d=dict(kicker='APPROFONDIMENTO',foot=foot(('A',name)),items=items)
-    dur=lead+dv+1.2
-    r=render.render_scene('light.html',d,dur,o,audio=[SIL,jing('trans',0,-12),vox(name,lead)]);fin(o,r);return o
+    dur=lead+dv+1.5
+    r=render.render_scene('light.html',d,dur,o,audio=[SIL,jing('trans',0,-12),vox(name,lead),dict(jing('trans',dur-1.7,-12),d=1.7,fo=0.3)]);fin(o,r);return o
 def cover():
     o=out('COVER')
     if done(o): return o
@@ -151,3 +151,26 @@ def compiti():
     for it in items[1:4]: it['out']=1;it['t1']=t_split
     d=dict(kicker='',foot=foot(('C',)),items=items)
     r=render.render_scene('light.html',d,lead+dv+3.0,o,audio=[SIL,jing('trans',0,-12),vox(name,lead)]);fin(o,r);return o
+def spiegone():
+    o=out('S');name='S_SPIEGONE'
+    if done(o): return o
+    import subprocess
+    S_=kore.split_sents(voci.V[name]);vt,dv=kore.align(name,voci.V[name]);lead=1.2
+    sec=[(1,4),(5,7),(8,11)];tops=[1,2,3];ims=[]
+    for n in tops:
+        p=IMG+f'mapfr{n}.png'
+        if not os.path.exists(p): subprocess.run(['ffmpeg','-v','error','-y','-sseof','-2.5','-i',out(f'M{n}'),'-frames:v','1',p],check=True)
+        ims.append(p)
+    items=[dict(html='RIPASSO DELLA PARTE PRECEDENTE',x=60,y=104,t=0.2,noslide=1,style='font:700 24px FigB;letter-spacing:.14em;color:#C2410C'),
+           dict(html='Prima di continuare',x=60,y=150,w=1000,t=lead+vt[0][0]-0.1,noslide=1,style='font:800 58px/1.12 Bri;color:#0B1530')]
+    for (a,b),n,p in zip(sec,tops,ims):
+        t0=lead+vt[a][0]-0.2;t1=lead+vt[min(b+1,len(S_)-1)][0]-0.1
+        items.append(dict(html=C.TOP[n],x=60,y=250,w=1000,t=t0,t1=t1,out=1,noslide=1,style='font:800 44px/1.15 Bri;color:#2060AF'))
+        items.append(dict(img=p,x=1000,y=150,w=860,h=484,t=t0,t1=t1,out=1,d=0.6,noslide=1))
+        y=340
+        for i in range(a,b+1):
+            ti=lead+vt[i][0];t1c=t1 if i==b else lead+vt[i+1][0]-0.05
+            items.append(dict(html=C.SP[i],cls='card2',x=60,y=y,w=900,t=ti-0.1,t1=(lead+vt[i+1][0]-0.05) if i<b else lead+vt[i][1]+0.4,t2=t1,out=1,hl=1))
+            y+=150
+    d=dict(kicker='',foot=foot(('S',)),items=items)
+    r=render.render_scene('light.html',d,lead+dv+1.2,o,audio=[SIL,jing('trans',0,-12),vox(name,lead)]);fin(o,r);return o

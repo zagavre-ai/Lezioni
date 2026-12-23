@@ -22,3 +22,15 @@ COMPITI=["Come si caratterizzò la transizione stilistica dallo sfarzo del Baroc
 "Quali funzioni strutturali ed estetiche assolvevano il panier e la pièce d'estomac (con le sue échelles de rubans) nell'abito femminile del periodo Rococò?",
 "In che modo l'influenza della Rivoluzione Francese modificò radicalmente l'abbigliamento popolare (con la divisa dei sans-culottes) e quali novità stilistiche portò l'affermazione del Neoclassicismo e del Direttorio con le Meravigliose e gli abiti a tunica d'ispirazione classica?",
 "Quali erano le caratteristiche e la particolarità del costume e del travestimento della bauta nella Venezia del Settecento, e in che modo le opere di Pietro Longhi ne hanno documentato la realtà quotidiana e mondana?"]
+
+SP={1:"Il Settecento si apre con l'assolutismo di Luigi XIV e la Reggenza di Filippo d'Orléans",
+2:"Arrivano le indiane, cioè i cotoni orientali, e le cineserie",
+3:"L'uomo indossa giustacuore, veste e culottes, con parrucche più corte",
+4:"La donna indossa la robe volante, con le pieghe Watteau, sostenuta dal panier",
+5:"Poi il Rococò, che prende il nome da rocaille",
+6:"Con Luigi XV l'uomo veste l'habit à la française, in tre pezzi",
+7:"La donna veste la robe à la française, chiusa o aperta",
+8:"Infine il Neoclassicismo, dal 1774, con Luigi XVI e Maria Antonietta",
+9:"Il frac e la redingote per l'uomo",
+10:"Per la donna, il sellino sostituisce il panier",
+11:"A Venezia, la veste patrizia, l'andrienne e la bauta"}

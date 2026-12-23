@@ -1,0 +1,64 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#hd{position:absolute;left:60px;top:36px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF;text-transform:uppercase}
+.foot{position:absolute;left:60px;bottom:24px;font:600 20px FigS;color:#2060AF;letter-spacing:.05em}
+.slide{position:absolute;left:0;top:0;width:1920px;height:1080px;opacity:0}
+.card{left:60px;width:880px;font-size:40px;line-height:1.5}
+.card.wide{width:1380px}
+.card.dim{border-color:#CBD5E1;box-shadow:none;opacity:.6}
+.fig{position:absolute;display:block;object-fit:contain}
+#ring{position:absolute;left:1556px;top:116px;width:278px;height:278px;box-sizing:border-box;border:4px solid #CBD5E1;border-radius:50%}
+#nome{position:absolute;left:1500px;top:420px;width:390px;padding:10px 0;text-align:center;background:#FFE600;color:#0B1530;font:700 30px FigB;border-radius:4px;transform:rotate(-2deg)}
+#mat{position:absolute;left:1500px;top:488px;width:390px;text-align:center;font:600 24px/1.25 FigS;color:#2060AF}
+#kwt{position:absolute;left:1500px;top:640px;width:390px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF}
+.kw{position:absolute;left:1500px;width:390px;box-sizing:border-box;padding:6px 16px;border-radius:10px;background:#FFF8C2;border:3px solid #E6C800;font:700 30px FigB;color:#0B1530;opacity:0}
+</style></head><body>
+<div id="hd"></div><div class="rule" style="top:78px"></div>
+<div class="foot" id="foot"></div>
+<div id="ring"></div>
+<div id="nome">Prof.ssa Piera Caputi</div>
+<div id="mat">Ideazione, progettazione e industrializzazione dei prodotti di moda</div>
+<div id="kwt">PAROLE CHIAVE</div>
+<div id="root"></div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+let D=null,S=[];
+function setData(d){D=d;document.getElementById('hd').textContent=D.kicker;
+ const root=document.getElementById('root');S=[];
+ D.slides.forEach((s,si)=>{
+  const el=document.createElement('div');el.className='slide';root.appendChild(el);
+  const o={s,el,cards:[],kws:[]};
+  if(s.mode=='figure'){
+    s.imgs.forEach((im,k)=>{const i=document.createElement('img');i.className='fig';i.src='file://'+im.src;
+      const n=s.imgs.length,W=1380/n-(n>1?20:0),H=900;const r=Math.min(W/im.w,H/im.h);const w=im.w*r,h=im.h*r;
+      i.style.width=w+'px';i.style.height=h+'px';i.style.left=(60+(1380/n)*k+((1380/n)-w)/2)+'px';i.style.top=(110+(H-h)/2)+'px';el.appendChild(i);});
+  }else{
+    const wide=!(s.imgs&&s.imgs.length);
+    let y=110;
+    s.cards.forEach(c=>{const d=document.createElement('div');d.className='card'+(wide?' wide':'');d.innerHTML=c.html;d.style.top='0px';el.appendChild(d);o.cards.push({d,c});});
+    o.cards.forEach(k=>{const h=k.d.offsetHeight;k.d.style.top=y+'px';y+=h+18;});
+    (s.imgs||[]).forEach((im,k)=>{const i=document.createElement('img');i.className='fig';i.src='file://'+im.src;
+      const n=s.imgs.length;const W=460,H=(900-(n-1)*20)/n;const r=Math.min(W/im.w,H/im.h);const w=im.w*r,h=im.h*r;
+      i.style.width=w+'px';i.style.height=h+'px';i.style.left=(980+(W-w)/2)+'px';i.style.top=(110+k*(H+20)+(H-h)/2)+'px';el.appendChild(i);});
+  }
+  (s.kw||[]).slice(0,5).forEach((w,k)=>{const d=document.createElement('div');d.className='kw';d.textContent=w;d.style.top=(690+k*62)+'px';el.appendChild(d);o.kws.push(d);});
+  S.push(o);});
+}
+function render(t){
+ let sig=[];let kwv=0;
+ const foot=document.getElementById('foot');
+ S.forEach((o,si)=>{const s=o.s;
+  let op=Math.min(ease((t-s.t0)/0.4),1-ease((t-(s.t1-0.4))/0.4));
+  op=Math.max(0,op);o.el.style.opacity=op;o.el.style.visibility=op>0?'visible':'hidden';sig.push(op.toFixed(3));
+  if(op>0){if(o.kws.length)kwv=Math.max(kwv,op);foot.textContent=D.materia+' · Pagina '+s.page;sig.push(s.page);
+   o.cards.forEach((k,ci)=>{const nt=(ci+1<o.cards.length)?o.cards[ci+1].c.t:s.t1;
+    const p=ease((t-k.c.t)/0.5);const on=t>=k.c.t&&t<nt;
+    k.d.style.opacity=(t<k.c.t?0:(on?p:Math.max(.6,1-ease((t-nt)/0.4)*.4)*p));
+    k.d.style.transform='translateY('+(16*(1-p))+'px)';
+    k.d.classList.toggle('on',on);k.d.classList.toggle('dim',!on&&t>=k.c.t);
+    sig.push(k.d.style.opacity,on?1:0,p.toFixed(3));});
+   o.kws.forEach((d,k)=>{const p=ease((t-s.t0-0.4-k*0.25)/0.4);d.style.opacity=p;sig.push(p.toFixed(2));});}
+ });
+ document.getElementById('kwt').style.opacity=kwv;sig.push(kwv.toFixed(2));
+ return sig.join(',');
+}
+</script></body></html>
