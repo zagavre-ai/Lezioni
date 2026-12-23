@@ -2,7 +2,12 @@
  "tag": "alb-alimentazione-III-IV-lez08",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "23/12 01:19",
+   "testo": "voci e immagini da generare: sul ramo voci-alb-alimentazione-III-IV-lez08 ci sono testi_voci.json (102 voci brevi, tutte insieme) e immagini.json (8 acquerelli). Ho messo anche quiz_proposta_per_approvazione.json (30 domande, dal materiale della prof). Monto con segnaposto intanto."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -10,5 +15,5 @@
    "testo": "avvio 23/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-23 01:06:57"
+ "aggiornato": "2026-12-23 01:19:01"
 }
