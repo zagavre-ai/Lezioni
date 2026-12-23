@@ -30,6 +30,10 @@ def mapper(iv):
             if t<=b: return acc[k]+max(0,min(t,b)-a)
         return acc[-1]
     return f,acc[-1]
+REF=[('valori nutrizionale','valori nutrizionali'),('poichè','poiché'),('perchè','perché'),('lr impurità','le impurità'),('Altri derivate','Altri derivati'),('un\'uovo','un uovo'),('un’uovo','un uovo'),(' ,',',')]
+def fix(t):
+    for a,b in REF: t=t.replace(a,b)
+    return t
 def height(c): return max(1,math.ceil(len(c)/60.0))*58+44+22
 plan={}
 page=0
@@ -56,7 +60,7 @@ for name in order:
         start=0.0 if si==0 else sl[0][1]
         end=dur if si==len(slides)-1 else slides[si+1][0][1]
         page+=1
-        cards=[cap(r['testo']) if False else r['testo'] for r,_ in sl]
+        cards=[fix(r['testo']) for r,_ in sl]
         cards=[c[0].upper()+c[1:] for c in cards]
         states=[]
         for k,(r,x) in enumerate(sl):
