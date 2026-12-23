@@ -1,6 +1,10 @@
 {
  "tag": "moda-ideazione-III-IV-lez15",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -13,7 +17,11 @@
   {
    "quando": "23/12 20:04",
    "testo": "avvio 23/12 sera, modello Gonna"
+  },
+  {
+   "quando": "23/12 20:15",
+   "testo": "23/12 21:00 trascritto, mappe e testi pronti; voci e immagini chieste alla master; stima consegna 24/12 dopo le voci"
   }
  ],
- "aggiornato": "2026-12-23 20:15:13"
+ "aggiornato": "2026-12-23 20:15:15"
 }
