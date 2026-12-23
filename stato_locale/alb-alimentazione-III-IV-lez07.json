@@ -1,7 +1,12 @@
 {
  "tag": "alb-alimentazione-III-IV-lez07",
- "parti": {},
- "manca": "voci Kore e 6 immagini dalla master; poi montaggio finale, dispensa, PDF mappe, controllo rapido, rapporto",
+ "parti": {
+  "1": {
+   "titolo": "Grassi e oli",
+   "stato": "REVISIONATA"
+  }
+ },
+ "manca": "nulla: attendo il controllo della master",
  "serve_master": [
   {
    "quando": "23/12 01:16",
@@ -29,7 +34,11 @@
   {
    "quando": "23/12 02:17",
    "testo": "Montaggio completo di prova con voci segnaposto: 47 scene, 64 min, 378 MB, una sola Parte. Script salvati sul ramo revisione. Resto fermo in attesa di voci Kore e immagini (ramo voci). Quando arrivano: controllo voci, ri-render delle scene con voce, montaggio finale, dispensa, mappe PDF, controllo rapido, consegna. Attenzione peso: con le voci vere potrebbe avvicinarsi ai 400 MB."
+  },
+  {
+   "quando": "23/12 10:44",
+   "testo": "Consegna sul ramo revisione-alb-alimentazione-III-IV-lez07 (cartella scambio/.../consegna): video 67,8 min in 5 pezzi + sha256, vtt, timeline, scheda, quiz, verifica, compiti, dispensa, PDF mappe, foglio e json controllo rapido (ESITO OK), RAPPORTO_REVISIONE.md. Decisioni per la master nel rapporto: Parte unica oltre 65 min, tune animation per stare sotto 400 MB, titolo scheda con numero, timbro voce."
   }
  ],
- "aggiornato": "2026-12-23 02:17:29"
+ "aggiornato": "2026-12-23 10:44:44"
 }
