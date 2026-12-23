@@ -1,0 +1,417 @@
+{
+ "materia": "Laboratori tecnologici ed esercitazioni",
+ "titolo": "Giacche · Parte 1",
+ "durata_s": 3308.4,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "La storia della giacca",
+   "inizio_s": 50.604,
+   "quiz_s": 412.714
+  },
+  {
+   "n": 2,
+   "titolo": "Giacche strutturate e destrutturate",
+   "inizio_s": 456.714,
+   "quiz_s": 759.134
+  },
+  {
+   "n": 3,
+   "titolo": "Misure, tracciati e vestibilità",
+   "inizio_s": 803.134,
+   "quiz_s": 1188.684
+  },
+  {
+   "n": 4,
+   "titolo": "La giacca base",
+   "inizio_s": 1232.684,
+   "quiz_s": 1507.774
+  },
+  {
+   "n": 5,
+   "titolo": "La giacca guru di linea maschile",
+   "inizio_s": 1551.774,
+   "quiz_s": 1869.444
+  },
+  {
+   "n": 6,
+   "titolo": "La giacca classica",
+   "inizio_s": 1913.444,
+   "quiz_s": 2213.184
+  },
+  {
+   "n": 7,
+   "titolo": "Il giacchino Chanel",
+   "inizio_s": 2257.184,
+   "quiz_s": 2509.994
+  },
+  {
+   "n": 8,
+   "titolo": "La giacca in organza e i codici",
+   "inizio_s": 2553.994,
+   "quiz_s": 2961.314
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz · La storia della giacca",
+   "domande": [
+    {
+     "q": "Da quale tipo di capo deriva la giacca?",
+     "giusta": "Da un capo maschile",
+     "errate": [
+      "Da un abito da sposa",
+      "Da un mantello militare"
+     ]
+    },
+    {
+     "q": "Quando la giacca entra nel guardaroba femminile?",
+     "giusta": "Alla fine del Settecento",
+     "errate": [
+      "Alla fine dell'Ottocento",
+      "Negli anni Novanta"
+     ]
+    },
+    {
+     "q": "Quale modello storico ha baschina e chiusura con lacci?",
+     "giusta": "Il caraco",
+     "errate": [
+      "Il bolero",
+      "Lo spencer"
+     ]
+    },
+    {
+     "q": "Il bolero è ispirato al mondo di…",
+     "giusta": "I toreri",
+     "errate": [
+      "I marinai",
+      "I cavalieri"
+     ]
+    },
+    {
+     "q": "Quale tessuto usa la giacca Chanel?",
+     "giusta": "Il tweed",
+     "errate": [
+      "La seta",
+      "Il velluto"
+     ]
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz · Giacche strutturate e destrutturate",
+   "domande": [
+    {
+     "q": "Che cosa rispecchia la modellistica delle giacche strutturate?",
+     "giusta": "La forma anatomica del corpo",
+     "errate": [
+      "Una forma a sacco",
+      "Una forma a trapezio"
+     ]
+    },
+    {
+     "q": "Che cosa stabilizzano feltri e termoadesivi?",
+     "giusta": "Il giromanica e la spezzatura del revers",
+     "errate": [
+      "Solo i bottoni",
+      "Solo l'orlo"
+     ]
+    },
+    {
+     "q": "Quale giacca ha una linea sciolta, a sacco?",
+     "giusta": "La giacca destrutturata",
+     "errate": [
+      "La giacca strutturata",
+      "La giacca classica"
+     ]
+    },
+    {
+     "q": "Nelle giacche destrutturate gli stiri intermedi sono…",
+     "giusta": "Quasi assenti",
+     "errate": [
+      "Molto numerosi",
+      "Eseguiti a mano"
+     ]
+    },
+    {
+     "q": "Per le versioni invernali delle destrutturate si usano tessuti…",
+     "giusta": "Lanosi e pesanti",
+     "errate": [
+      "Trasparenti",
+      "Elastici"
+     ]
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz · Misure, tracciati e vestibilità",
+   "domande": [
+    {
+     "q": "Su quale statura sono calcolate le lunghezze?",
+     "giusta": "168 cm",
+     "errate": [
+      "158 cm",
+      "178 cm"
+     ]
+    },
+    {
+     "q": "Che cosa significa UA?",
+     "giusta": "Unità antropometrica",
+     "errate": [
+      "Unità aggiuntiva",
+      "Ultima apertura"
+     ]
+    },
+    {
+     "q": "Che cosa indicano le sigle DT e DF?",
+     "giusta": "DT il dietro, DF il diritto filo",
+     "errate": [
+      "DT il davanti, DF il dietro",
+      "DT il doppio taglio, DF la dima fissa"
+     ]
+    },
+    {
+     "q": "Quali sono i livelli critici per la vestibilità?",
+     "giusta": "Scollo, torace e ascella",
+     "errate": [
+      "Orlo, polsino e tasca",
+      "Collo, bottone e fodera"
+     ]
+    },
+    {
+     "q": "Da che cosa dipende il valore della vestibilità?",
+     "giusta": "Moda, tipo di capo e tessuto",
+     "errate": [
+      "Solo dal colore",
+      "Solo dal prezzo"
+     ]
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz · La giacca base",
+   "domande": [
+    {
+     "q": "Com'è la giacca base?",
+     "giusta": "Sfoderata, dal taglio asciutto",
+     "errate": [
+      "Foderata e rigida",
+      "Corta alla cintura"
+     ]
+    },
+    {
+     "q": "Quale valore di vestibilità ha la giacca base?",
+     "giusta": "0",
+     "errate": [
+      "+2",
+      "+3"
+     ]
+    },
+    {
+     "q": "Com'è l'apertura della giacca base?",
+     "giusta": "A girocollo con alamaro",
+     "errate": [
+      "A revers con tre bottoni",
+      "Con lacci e baschina"
+     ]
+    },
+    {
+     "q": "In quanti pezzi è la manica?",
+     "giusta": "In due: sopramanica e sottomanica",
+     "errate": [
+      "In un pezzo solo",
+      "In tre pezzi"
+     ]
+    },
+    {
+     "q": "Che cosa si indica sul cartamodello definitivo?",
+     "giusta": "Margini di cucitura, tacche e diritto filo",
+     "errate": [
+      "Solo il nome",
+      "Solo il colore"
+     ]
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz · La giacca guru di linea maschile",
+   "domande": [
+    {
+     "q": "Da quale giacca nasce la giacca guru di linea maschile?",
+     "giusta": "Dalla giacca base",
+     "errate": [
+      "Dalla giacca Chanel",
+      "Dalla giacca in organza"
+     ]
+    },
+    {
+     "q": "Quale colletto ha la giacca guru?",
+     "giusta": "A solino",
+     "errate": [
+      "Con revers",
+      "All'americana"
+     ]
+    },
+    {
+     "q": "Dove si inserisce il fianchetto tecnico?",
+     "giusta": "Nella zona ascellare",
+     "errate": [
+      "Sul polsino",
+      "Sull'orlo"
+     ]
+    },
+    {
+     "q": "Dove si nasconde la ripresa del seno?",
+     "giusta": "Nella linea di taglio della tasca con pattina",
+     "errate": [
+      "Sotto il revers",
+      "Nel colletto"
+     ]
+    },
+    {
+     "q": "Quanto misurano i margini di cucitura verticali?",
+     "giusta": "1,2 cm",
+     "errate": [
+      "1 cm",
+      "4 cm"
+     ]
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz · La giacca classica",
+   "domande": [
+    {
+     "q": "Fino a dove arriva la giacca classica?",
+     "giusta": "Al bacino",
+     "errate": [
+      "Alla cintura",
+      "Al ginocchio"
+     ]
+    },
+    {
+     "q": "Quale allacciatura ha la giacca classica?",
+     "giusta": "Monopetto a tre bottoni",
+     "errate": [
+      "Bottoni automatici nascosti",
+      "Lacci"
+     ]
+    },
+    {
+     "q": "Qual è la vestibilità della giacca classica?",
+     "giusta": "+2",
+     "errate": [
+      "0",
+      "+1"
+     ]
+    },
+    {
+     "q": "A che cosa serve il plastron?",
+     "giusta": "A dare stabilità e struttura alla zona del torace",
+     "errate": [
+      "A rifinire l'orlo",
+      "A fare le tasche"
+     ]
+    },
+    {
+     "q": "Dove vengono applicate le interfodere termoadesive?",
+     "giusta": "Su tutto il davanti",
+     "errate": [
+      "Solo sulle maniche",
+      "Solo sul dietro"
+     ]
+    }
+   ]
+  },
+  "Q7": {
+   "title": "Quiz · Il giacchino Chanel",
+   "domande": [
+    {
+     "q": "Com'è il giacchino Chanel?",
+     "giusta": "Corto alla cintura, foderato e rinforzato",
+     "errate": [
+      "Lungo e sfoderato",
+      "Senza maniche"
+     ]
+    },
+    {
+     "q": "Qual è la sua vestibilità?",
+     "giusta": "+1",
+     "errate": [
+      "0",
+      "+3"
+     ]
+    },
+    {
+     "q": "Che cosa simulano i profili decorativi?",
+     "giusta": "Quattro taschini",
+     "errate": [
+      "Tre bottoni",
+      "Due revers"
+     ]
+    },
+    {
+     "q": "Quale colletto ha?",
+     "giusta": "All'americana",
+     "errate": [
+      "A solino",
+      "Alla coreana"
+     ]
+    },
+    {
+     "q": "Quanto misurano i margini di cucitura?",
+     "giusta": "1 cm su tutto il perimetro",
+     "errate": [
+      "4 cm",
+      "1,2 cm"
+     ]
+    }
+   ]
+  },
+  "Q8": {
+   "title": "Quiz · La giacca in organza e i codici",
+   "domande": [
+    {
+     "q": "Quali tessuti si sovrappongono nella giacca in organza?",
+     "giusta": "Organza e lino",
+     "errate": [
+      "Seta e lana",
+      "Tweed e cotone"
+     ]
+    },
+    {
+     "q": "Come sono i bordi del lino?",
+     "giusta": "A taglio vivo",
+     "errate": [
+      "Rifiniti in fettuccia",
+      "Chiusi con lo sbieco"
+     ]
+    },
+    {
+     "q": "Quali bottoni ha?",
+     "giusta": "Automatici nascosti",
+     "errate": [
+      "A vista dorati",
+      "Nessun bottone"
+     ]
+    },
+    {
+     "q": "Come si fermano le parti in lino?",
+     "giusta": "Con una cucitura a riva",
+     "errate": [
+      "Con la colla",
+      "Con i lacci"
+     ]
+    },
+    {
+     "q": "Che codice ha la giacca in organza?",
+     "giusta": "GI1d",
+     "errate": [
+      "GI1a",
+      "GI1b"
+     ]
+    }
+   ]
+  }
+ }
+}
