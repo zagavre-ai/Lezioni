@@ -1,0 +1,625 @@
+{
+ "A0_BENVENUTO": {
+  "somiglianza": 1.0,
+  "durata_s": 16.14,
+  "bordo_fine": 0.0,
+  "trascrizione": "Benvenuti alla lezione Dolci e condimenti. Parleremo dello zucchero e del miele, dei dolcificanti, del gelato e del cioccolato, dei dolciumi e della pasticceria, e infine dei condimenti, il sale e l'aceto. Buona visione!",
+  "gruppo": true
+ },
+ "A1_1": {
+  "somiglianza": 1.0,
+  "durata_s": 6.43,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il saccarosio è un disaccaride. È fatto da una molecola di glucosio e una molecola di fruttosio.",
+  "gruppo": true
+ },
+ "A1_2": {
+  "somiglianza": 1.0,
+  "durata_s": 8.51,
+  "bordo_fine": 0.0,
+  "trascrizione": "Nella radice della barbabietola lo zucchero va dal 10 al 20%, nel fusto della canna va dal 12 al 26%.",
+  "gruppo": true
+ },
+ "A2_1": {
+  "somiglianza": 0.913,
+  "durata_s": 10.13,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il miele è la sostanza dolce naturale prodotta dalle api, api smellifera, a partire dal nettare o dalle secrezioni di insetti, la melata.",
+  "gruppo": true
+ },
+ "A3_3": {
+  "somiglianza": 1.0,
+  "durata_s": 10.64,
+  "bordo_fine": 0.0,
+  "trascrizione": "L'aspartame ha un potere dolcificante di 200. La saccarina arriva a circa 400 volte il saccarosio, il sucralosio a circa 600.",
+  "gruppo": true
+ },
+ "A1_3": {
+  "somiglianza": 1.0,
+  "durata_s": 15.45,
+  "bordo_fine": 0.0,
+  "trascrizione": "Dalla barbabietola, lavaggio, estrazione in acqua calda a 70-80 gradi, depurazione con calce e anidride carbonica, filtrazione, solfitazione per decolorare lo sciroppo, cristallizzazione e centrifugazione.",
+  "gruppo": true
+ },
+ "A2_2": {
+  "somiglianza": 1.0,
+  "durata_s": 11.98,
+  "bordo_fine": 0.0,
+  "trascrizione": "Oggi l'estrazione ha cinque fasi. Estrazione dei favi dall'arnia, disopercolatura, smielatura, condizionamento e confezionamento in vasetti di vetro.",
+  "gruppo": true
+ },
+ "A3_4": {
+  "somiglianza": 0.935,
+  "durata_s": 12.52,
+  "bordo_fine": 0.0,
+  "trascrizione": "Lo sapevi? La saccarina fu scoperta nel 1879 ed è stato il primo dolcificante di sintesi. La dose massima è 2,5 mg per kg di peso corporeo al giorno.",
+  "gruppo": true
+ },
+ "A1_4": {
+  "somiglianza": 1.0,
+  "durata_s": 8.14,
+  "bordo_fine": 0.0,
+  "trascrizione": "Lo sapevi? La melassa della canna da zucchero è un liquido viscoso. Dalla sua distillazione si ottengono l'acquavite e il rum.",
+  "gruppo": true
+ },
+ "A2_3": {
+  "somiglianza": 1.0,
+  "durata_s": 5.04,
+  "bordo_fine": 0.0,
+  "trascrizione": "Nel condizionamento, il miele viene lasciato decantare per 10-15 giorni.",
+  "gruppo": true
+ },
+ "A4_1": {
+  "somiglianza": 1.0,
+  "durata_s": 3.28,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il cioccolato si ottiene dalla lavorazione dei semi di cacao.",
+  "gruppo": true
+ },
+ "A2_4": {
+  "somiglianza": 1.0,
+  "durata_s": 8.53,
+  "bordo_fine": 0.0,
+  "trascrizione": "Lo sapevi, il miele non pastorizzato possiede biomolecole utili, con proprietà antinfiammatorie e antimicrobiche.",
+  "gruppo": true
+ },
+ "A4_2": {
+  "somiglianza": 1.0,
+  "durata_s": 9.59,
+  "bordo_fine": 0.0,
+  "trascrizione": "Le fasi di produzione sono miscelazione, raffinazione, concaggio, aggiunta della lecitina, temperaggio e confezionamento.",
+  "gruppo": true
+ },
+ "A3_1": {
+  "somiglianza": 1.0,
+  "durata_s": 5.11,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il potere dolcificante si misura prendendo come riferimento il saccarosio, che vale uno.",
+  "gruppo": true
+ },
+ "A5_1": {
+  "somiglianza": 1.0,
+  "durata_s": 6.67,
+  "bordo_fine": 0.0,
+  "trascrizione": "Nella ristorazione, i dolci si servono al termine del pranzo o della cena e prendono il nome di dessert.",
+  "gruppo": true
+ },
+ "A4_3": {
+  "somiglianza": 0.955,
+  "durata_s": 8.45,
+  "bordo_fine": 0.0,
+  "trascrizione": "Nel concaggio, ruli pesanti muovono l'impasto avanti e indietro, fanno evaporare l'acqua e rendono l'impasto meno amaro e granuloso.",
+  "gruppo": true
+ },
+ "A3_2": {
+  "somiglianza": 1.0,
+  "durata_s": 3.72,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il fruttosio arriva a 1,73.",
+  "gruppo": true
+ },
+ "A5_2": {
+  "somiglianza": 0.93,
+  "durata_s": 12.2,
+  "bordo_fine": 0.0,
+  "trascrizione": "Gli impasti base sono friabili o perfoderare, montati, lievitati, con lievito chimico, sfogliati, molli, più le creme e le preparazioni complementari.",
+  "gruppo": true
+ },
+ "A4_4": {
+  "somiglianza": 0.913,
+  "durata_s": 11.05,
+  "bordo_fine": 0.0,
+  "trascrizione": "Lo sapevi? Nel 1870 Rudolf Lindt inventò la macchina per il concaggio. Nel 1828, Casparus van Auten creò il cacao surubile in polvere.",
+  "gruppo": true
+ },
+ "A5_3": {
+  "somiglianza": 0.905,
+  "durata_s": 10.28,
+  "bordo_fine": 0.0,
+  "trascrizione": "La piccola pasticceria, in francese petit four, cioè piccolo forno, è fatta di dolci di piccole dimensioni. Meringhe, babarum, amaretti.",
+  "gruppo": true
+ },
+ "A5_4": {
+  "somiglianza": 0.952,
+  "durata_s": 8.39,
+  "bordo_fine": 0.0,
+  "trascrizione": "Lo sapevi? Il torrone è un impasto di mandorle o nocciole tostate, miele, zucchero e albume d'ovo montato a neve.",
+  "gruppo": true
+ },
+ "A6_1": {
+  "somiglianza": 1.0,
+  "durata_s": 7.33,
+  "bordo_fine": 0.0,
+  "trascrizione": "L'aceto è ottenuto dalla fermentazione acetica dell'alcol etilico, operata dai batteri del genere Acetobacter.",
+  "gruppo": true
+ },
+ "A6_3": {
+  "somiglianza": 0.884,
+  "durata_s": 8.46,
+  "bordo_fine": 0.0,
+  "trascrizione": "Durante la farmentazione si formano sostanze volatili, come l'acetato dietile e l'etanale, che danno l'aroma tipico dell'aceto.",
+  "gruppo": true
+ },
+ "M1_5": {
+  "somiglianza": 0.979,
+  "durata_s": 21.92,
+  "bordo_fine": 0.0,
+  "trascrizione": "Produzione. Barbabietola, lavaggio, estrazione in acqua calda, depurazione con carbonatazione, filtrazione, solfitazione, cristallizzazione e centrifugazione. Canna. Schiacciamento, spremitura, lavaggio, depurazione, concetto. Concentrazione e cristallizzazione.",
+  "gruppo": true
+ },
+ "A6_2": {
+  "somiglianza": 1.0,
+  "durata_s": 5.28,
+  "bordo_fine": 0.0,
+  "trascrizione": "In presenza di ossigeno, l'alcol etilico si ossida in aldeide e poi in acido acetico.",
+  "gruppo": true
+ },
+ "A6_4": {
+  "somiglianza": 0.986,
+  "durata_s": 12.56,
+  "bordo_fine": 0.0,
+  "trascrizione": "Lo sapevi? Il sale comune non è un composto puro. È formato da cloruro di sodio, circa il 97%, e da altri sali minerali come il cloruro di magnesio e il solfato di calcio.",
+  "gruppo": true
+ },
+ "M2_1": {
+  "somiglianza": 1.0,
+  "durata_s": 6.45,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come possiamo ottenere il miele? Miele, origine, composizione e produzione.",
+  "gruppo": true
+ },
+ "M1_1": {
+  "somiglianza": 0.917,
+  "durata_s": 7.44,
+  "bordo_fine": 0.0,
+  "trascrizione": "Cosa dobbiamo sapere riguardo il saccarosio? Zuchero, saccarosio, nutrizione, tipi e produzione.",
+  "gruppo": true
+ },
+ "M2_2": {
+  "somiglianza": 0.923,
+  "durata_s": 9.98,
+  "bordo_fine": 0.0,
+  "trascrizione": "Produzione estrazione dei favi, disopercolatura, smielatura, decantazione per 1-15 giorni e confezionamento.",
+  "gruppo": true
+ },
+ "M1_2": {
+  "somiglianza": 0.884,
+  "durata_s": 12.34,
+  "bordo_fine": 0.0,
+  "trascrizione": "Definizione. Il saccarosio è un disaccaride, glucosio più fruttosio. Fornce 4 kcal grammo. Se si eccede, provoca carie, sovrappeso e obesità.",
+  "gruppo": true
+ },
+ "M1_4": {
+  "somiglianza": 1.0,
+  "durata_s": 11.77,
+  "bordo_fine": 0.0,
+  "trascrizione": "Fonti di estrazione. La barbabietola, dalla radice, con il 10-20% di zucchero. La canna da zucchero, dal fusto, con il 12-26% di zucchero.",
+  "gruppo": true
+ },
+ "M2_3": {
+  "somiglianza": 0.848,
+  "durata_s": 9.36,
+  "bordo_fine": 0.0,
+  "trascrizione": "Classificazione per origine miele di nettare e miele di melata, per provenienza botanica uniflorale e mille fiori.",
+  "gruppo": true
+ },
+ "M2_6": {
+  "somiglianza": 0.857,
+  "durata_s": 9.36,
+  "bordo_fine": 0.0,
+  "trascrizione": "Nutrizione 300-320 kcal grammi. Se è crudo, ha proprietà antimicrobiche e antinfiammatorie.",
+  "gruppo": true
+ },
+ "M2_4": {
+  "somiglianza": 1.0,
+  "durata_s": 5.95,
+  "bordo_fine": 0.0,
+  "trascrizione": "Definizione. Sostanza dolce naturale prodotta dalle api, apis mellifera.",
+  "gruppo": true
+ },
+ "M3_1": {
+  "somiglianza": 1.0,
+  "durata_s": 7.09,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quali invece possono essere le altre alternative al saccarosio? Dolcificanti, naturali e artificiali.",
+  "gruppo": true
+ },
+ "M2_5": {
+  "somiglianza": 1.0,
+  "durata_s": 12.44,
+  "bordo_fine": 0.0,
+  "trascrizione": "Composizione acqua dal 17 al 20%, fruttosio 40%, glucosio 32%, più enzimi, vitamine e sali minerali.",
+  "gruppo": true
+ },
+ "M4_1": {
+  "somiglianza": 1.0,
+  "durata_s": 6.7,
+  "bordo_fine": 0.0,
+  "trascrizione": "Qual è la particolarità del cioccolato? Cioccolato e gelato, componenti, produzione e tipi.",
+  "gruppo": true
+ },
+ "M4_2": {
+  "somiglianza": 0.925,
+  "durata_s": 16.34,
+  "bordo_fine": 0.0,
+  "trascrizione": "Gelato. Al latte o alla crema. Latte, uova e zucchero. Da 200 a 250 kcal per 100 grammi. Alla frutta. Minimo 15% di frutta, da 100 a 150 k 100 grammi.",
+  "gruppo": true
+ },
+ "M4_5": {
+  "somiglianza": 0.87,
+  "durata_s": 6.98,
+  "bordo_fine": 0.0,
+  "trascrizione": "Effetti. Favorisce la serotonina, quindi il buon umore, ha un'azione antidepressiva.",
+  "gruppo": true
+ },
+ "MF_2": {
+  "somiglianza": 0.833,
+  "durata_s": 4.59,
+  "bordo_fine": 0.0,
+  "trascrizione": "Zucero, saccarosio. Nutrizione, tipi e produzione.",
+  "gruppo": true
+ },
+ "M4_6": {
+  "somiglianza": 1.0,
+  "durata_s": 8.43,
+  "bordo_fine": 0.0,
+  "trascrizione": "Produzione del cioccolato, miscelazione, raffinazione, concaggio, temperaggio e confezionamento.",
+  "gruppo": true
+ },
+ "M4_3": {
+  "somiglianza": 1.0,
+  "durata_s": 13.31,
+  "bordo_fine": 0.0,
+  "trascrizione": "Varietà di cioccolato. Fondente. Minimo 35% di cacao. Al latte. Minimo 25% di cacao più latte. Bianco. Burro di cacao più latte.",
+  "gruppo": true
+ },
+ "M5_1": {
+  "somiglianza": 1.0,
+  "durata_s": 6.99,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come possono presentarsi i dolci nella ristorazione? Dolciumi, pasticceria, sale e aceto.",
+  "gruppo": true
+ },
+ "MF_3": {
+  "somiglianza": 1.0,
+  "durata_s": 3.82,
+  "bordo_fine": 0.0,
+  "trascrizione": "Miele, origine, composizione e produzione.",
+  "gruppo": true
+ },
+ "M4_4": {
+  "somiglianza": 0.933,
+  "durata_s": 9.2,
+  "bordo_fine": 0.0,
+  "trascrizione": "Componenti del cioccolato. Le metilzantine, cioè teobromina e caffeina, che sono stimolanti. I polifenoli, antiossidanti.",
+  "gruppo": true
+ },
+ "MF_4": {
+  "somiglianza": 1.0,
+  "durata_s": 3.33,
+  "bordo_fine": 0.0,
+  "trascrizione": "Dolcificanti, naturali e artificiali.",
+  "gruppo": true
+ },
+ "M5_2": {
+  "somiglianza": 0.879,
+  "durata_s": 18.92,
+  "bordo_fine": 0.0,
+  "trascrizione": "Dolciumi e pasticceria, piccola pasticceria. Il petit four con baignet e meringhe, dolce al cucchiaio come tiramisu e budini, prodot da forno, biscotti e merendine, caramelle dure e gommose, confetti, canditi e torrone.",
+  "gruppo": true
+ },
+ "MF_5": {
+  "somiglianza": 1.0,
+  "durata_s": 4.46,
+  "bordo_fine": 0.0,
+  "trascrizione": "Cioccolato e gelato, componenti, produzione e tipi.",
+  "gruppo": true
+ },
+ "P1_2": {
+  "somiglianza": 1.0,
+  "durata_s": 4.68,
+  "bordo_fine": 0.0,
+  "trascrizione": "Si estrae dalla barbabietola da zucchero e dalla canna da zucchero.",
+  "gruppo": true
+ },
+ "M5_3": {
+  "somiglianza": 1.0,
+  "durata_s": 12.12,
+  "bordo_fine": 0.0,
+  "trascrizione": "Pasticceria da ristorazione. Produzione artigianale con i dessert. Impasti base. Friabili, montati, lievitati, sfogliati e molli.",
+  "gruppo": true
+ },
+ "MF_6": {
+  "somiglianza": 0.8,
+  "durata_s": 3.06,
+  "bordo_fine": 0.0,
+  "trascrizione": "Dulciumi, pasticceria, sale e aceto.",
+  "gruppo": true
+ },
+ "P1_3": {
+  "somiglianza": 1.0,
+  "durata_s": 5.17,
+  "bordo_fine": 0.0,
+  "trascrizione": "Lo zucchero semolato ha purezza 99,9%.",
+  "gruppo": true
+ },
+ "MF_1": {
+  "somiglianza": 1.0,
+  "durata_s": 4.35,
+  "bordo_fine": 0.0,
+  "trascrizione": "Che cosa abbiamo visto in questa lezione? Dolci e condimenti.",
+  "gruppo": true
+ },
+ "P1_1": {
+  "somiglianza": 1.0,
+  "durata_s": 4.41,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il saccarosio è un disaccaride, glucosio più fruttosio.",
+  "gruppo": true
+ },
+ "P1_4": {
+  "somiglianza": 1.0,
+  "durata_s": 6.29,
+  "bordo_fine": 0.0,
+  "trascrizione": "Lo zucchero invertito si ottiene per idrolisi e previene la cristallizzazione.",
+  "gruppo": true
+ },
+ "P2_1": {
+  "somiglianza": 1.0,
+  "durata_s": 4.32,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il miele è prodotto dalle api, dal nettare o dalla melata.",
+  "gruppo": true
+ },
+ "P2_4": {
+  "somiglianza": 1.0,
+  "durata_s": 5.76,
+  "bordo_fine": 0.0,
+  "trascrizione": "Si distingue tra miele di nettare e miele di melata, unifloreale e millefiori.",
+  "gruppo": true
+ },
+ "P6_2": {
+  "somiglianza": 1.0,
+  "durata_s": 2.51,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il sale iodato previene il gozzo.",
+  "gruppo": true
+ },
+ "P2_5": {
+  "somiglianza": 1.0,
+  "durata_s": 4.69,
+  "bordo_fine": 0.0,
+  "trascrizione": "Se non è pastorizzato, ha proprietà antimicrobiche e antinfiammatorie.",
+  "gruppo": true
+ },
+ "P5_1": {
+  "somiglianza": 0.917,
+  "durata_s": 6.87,
+  "bordo_fine": 0.0,
+  "trascrizione": "I dolciumi sono caramelle, gome da masticare, confetti, frutti canditi e torrone.",
+  "gruppo": true
+ },
+ "P6_3": {
+  "somiglianza": 1.0,
+  "durata_s": 5.37,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il sale marino si estrae per evaporazione, il salgemma per trivellazione.",
+  "gruppo": true
+ },
+ "P3_1": {
+  "somiglianza": 0.889,
+  "durata_s": 4.63,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il saccharosio ha potere dolcificante 1 è il riferimento.",
+  "gruppo": true
+ },
+ "P5_2": {
+  "somiglianza": 1.0,
+  "durata_s": 4.65,
+  "bordo_fine": 0.0,
+  "trascrizione": "I dolci si servono a fine pasto e si chiamano dessert.",
+  "gruppo": true
+ },
+ "P6_4": {
+  "somiglianza": 1.0,
+  "durata_s": 6.45,
+  "bordo_fine": 0.0,
+  "trascrizione": "L'aceto nasce dalla fermentazione acetica dell'alcol etilico, con i batteri del genere Acetobacter.",
+  "gruppo": true
+ },
+ "P3_2": {
+  "somiglianza": 1.0,
+  "durata_s": 6.42,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il fruttosio arriva a 1,73. I polialcoli possono avere un effetto lassativo.",
+  "gruppo": true
+ },
+ "P5_3": {
+  "somiglianza": 1.0,
+  "durata_s": 5.2,
+  "bordo_fine": 0.0,
+  "trascrizione": "La piccola pasticceria è il petit four, cioè piccolo forno.",
+  "gruppo": true
+ },
+ "P3_3": {
+  "somiglianza": 1.0,
+  "durata_s": 3.71,
+  "bordo_fine": 0.0,
+  "trascrizione": "L'aspartame è controindicato per la Fenilchetonuria.",
+  "gruppo": true
+ },
+ "P6_5": {
+  "somiglianza": 1.0,
+  "durata_s": 6.08,
+  "bordo_fine": 0.0,
+  "trascrizione": "L'aceto è un disinfettante naturale, ma va limitato con gastrite o reflusso gastroesofageo.",
+  "gruppo": true
+ },
+ "P5_4": {
+  "somiglianza": 0.88,
+  "durata_s": 5.4,
+  "bordo_fine": 0.0,
+  "trascrizione": "I dolci al cucchiaio sono freddi o caldi, come tirami su e budini.",
+  "gruppo": true
+ },
+ "G0": {
+  "somiglianza": 1.0,
+  "durata_s": 2.83,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo i termini importanti della lezione.",
+  "gruppo": true
+ },
+ "P5_5": {
+  "somiglianza": 1.0,
+  "durata_s": 4.95,
+  "bordo_fine": 0.0,
+  "trascrizione": "I biscotti sono dolci secchi, le merendine sono farcite.",
+  "gruppo": true
+ },
+ "G1": {
+  "somiglianza": 1.0,
+  "durata_s": 7.41,
+  "bordo_fine": 0.0,
+  "trascrizione": "Disaccaride. È uno zucchero formato da due molecole. Il saccarosio è glucosio più fruttosio.",
+  "gruppo": true
+ },
+ "P6_1": {
+  "somiglianza": 0.909,
+  "durata_s": 6.08,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il sale non deve superare i 5 grammi al giorno, di cui circa 2 g di sodio.",
+  "gruppo": true
+ },
+ "G2": {
+  "somiglianza": 1.0,
+  "durata_s": 5.92,
+  "bordo_fine": 0.0,
+  "trascrizione": "Melassa è il residuo che contiene ancora circa il 50% di saccarosio.",
+  "gruppo": true
+ },
+ "G3": {
+  "somiglianza": 1.0,
+  "durata_s": 5.55,
+  "bordo_fine": 0.0,
+  "trascrizione": "Zucchero invertito. Si ottiene per idrolisi del saccarosio, in fruttosio e glucosio.",
+  "gruppo": true
+ },
+ "G4": {
+  "somiglianza": 1.0,
+  "durata_s": 5.44,
+  "bordo_fine": 0.0,
+  "trascrizione": "Melata. È il miele che deriva dalle secrezioni di insetti succhiatori di piante.",
+  "gruppo": true
+ },
+ "G5": {
+  "somiglianza": 1.0,
+  "durata_s": 4.79,
+  "bordo_fine": 0.0,
+  "trascrizione": "Potere dolcificante è il valore riferito al saccarosio che vale 1.",
+  "gruppo": true
+ },
+ "G8": {
+  "somiglianza": 1.0,
+  "durata_s": 5.46,
+  "bordo_fine": 0.0,
+  "trascrizione": "Petit four è la piccola pasticceria, in francese piccolo forno.",
+  "gruppo": true
+ },
+ "G6": {
+  "somiglianza": 1.0,
+  "durata_s": 4.92,
+  "bordo_fine": 0.0,
+  "trascrizione": "Fenilchetonuria è la patologia per cui l'aspartame è controindicato.",
+  "gruppo": true
+ },
+ "R3": {
+  "somiglianza": 0.947,
+  "durata_s": 13.12,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il saccharosio vale 1, fruttosio 1,73, saccarina 400, sucralosio 600. L'aspartame è controindicato per la fenilchetonuria.",
+  "gruppo": true
+ },
+ "G9": {
+  "somiglianza": 1.0,
+  "durata_s": 6.96,
+  "bordo_fine": 0.0,
+  "trascrizione": "Salgemma è il sale dei giacimenti sotterranei, estratto con trivellazione e asportazione.",
+  "gruppo": true
+ },
+ "G7": {
+  "somiglianza": 1.0,
+  "durata_s": 6.44,
+  "bordo_fine": 0.0,
+  "trascrizione": "Concaggio. È la fase in cui il cioccolato fuso viene agitato e mescolato per lunghi periodi.",
+  "gruppo": true
+ },
+ "G10": {
+  "somiglianza": 1.0,
+  "durata_s": 9.31,
+  "bordo_fine": 0.0,
+  "trascrizione": "Fermentazione acetica. L'alcol etilico si ossida in aldeide e poi in acido acetico, per opera dei batteri Acetobacter.",
+  "gruppo": true
+ },
+ "R4": {
+  "somiglianza": 0.963,
+  "durata_s": 12.15,
+  "bordo_fine": 0.0,
+  "trascrizione": "Gelato al latte e gelato alla frutta hanno valori diversi. Il cioccolato dà 500-600 kcal e contiene stimolanti. Il concaggio è una fase della sua produzione.",
+  "gruppo": true
+ },
+ "R0": {
+  "somiglianza": 1.0,
+  "durata_s": 3.24,
+  "bordo_fine": 0.0,
+  "trascrizione": "Facciamo il ripasso finale, argomento per argomento.",
+  "gruppo": true
+ },
+ "R5": {
+  "somiglianza": 0.933,
+  "durata_s": 9.95,
+  "bordo_fine": 0.0,
+  "trascrizione": "Caramelle, gomme da masticare, confetti, canditi e torrone. A fine pasto i dolci si chiamano dessert, il Pitfour è la piccola pasticceria.",
+  "gruppo": true
+ },
+ "R1": {
+  "somiglianza": 0.93,
+  "durata_s": 12.34,
+  "bordo_fine": 0.0,
+  "trascrizione": "Disaccaride di glucosio e fruttosio, dalla barbabietola e dalla canna. Lo zucchero invertito evita la cristallizzazione. 4 kcal grammo. Va limitato.",
+  "gruppo": true
+ },
+ "R6": {
+  "somiglianza": 1.0,
+  "durata_s": 11.21,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il sale non supera 5 grammi al giorno. Il sale iodato previene il gozzo. L'aceto nasce dalla fermentazione acetica e va limitato con gastrite o reflusso.",
+  "gruppo": true
+ },
+ "R2": {
+  "somiglianza": 0.955,
+  "durata_s": 10.59,
+  "bordo_fine": 0.0,
+  "trascrizione": "Prodotto dalle api, dal nettare o dalla melata. 300-320 kcal per 100 grammi. Se è crudo, ha proprietà antimicrobiche e antinfiammatorie.",
+  "gruppo": true
+ }
+}
