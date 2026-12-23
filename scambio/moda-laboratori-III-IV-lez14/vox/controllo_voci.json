@@ -236,5 +236,89 @@
   "bordo_fine": 0.0,
   "trascrizione": "Metodi di spostamento e parametri CAD",
   "gruppo": true
+ },
+ "W_BENVENUTO": {
+  "somiglianza": 0.99,
+  "durata_s": 21.88,
+  "bordo_fine": 0.0,
+  "trascrizione": "Benvenuti alla lezione sulle taglie. Vediamo che cos'è il piano taglie e come si sviluppano le taglie con il sistema scalare, il sistema conformato e il sistema calibrato. Poi studiamo lo sviluppo manuale e lo sviluppo informatizzato, con il software CAD, cioè il software per la reazione. Realizzazione digitale dei modelli."
+ },
+ "A1_APPROF": {
+  "somiglianza": 0.96,
+  "durata_s": 43.26,
+  "bordo_fine": 0.0,
+  "trascrizione": "Perché le aziende scelgono un numero limitato di taglie? Perché non possono produrre capi con misure perfette per ogni singolo cliente. Scelgono poche taglie con le loro misure anatomiche. È il piano taglie. Poi, da un capo prototipo ben collaudato. Tutte le altre con lo sviluppo taglie. Il sistema scalare lega la taglia alla statura. Se la taglia cresce, cresce anche l'altezza. Ma con l'età la statura spesso non cambia, mentre le circonferenze aumentano sensibilmente. Per questo il sistema scalare è il più usato nell'abigliamento femminile masco. Market. Mantiene sostenibili i costi di produzione."
+ },
+ "A2_APPROF": {
+  "somiglianza": 0.971,
+  "durata_s": 46.14,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quanto cambia un capo da una taglia alla successiva? Nel sistema scalare, la semicirconferenza torace varia di 2 cm, cioè 20 mm. Questa misura si ripartisce sul perimetro del modello, di norma, 10 mm al davanti e 10 mm al dietro. Per la statura, la differenza tra le taglie. Di solito 5 centimetri, suddivisi per le unità antropometriche. Ogni livello del corpo cresce in modo proporzionale. E i metodi? Il metodo P1, il più diffuso, sposta il tracciato rispetto alla linea dello scollo, il metodo P2 rispetto alla linea del petto o delle spalle. Il metodo C si muove. Sulla linea del centro con il fianco fermo. Il metodo F si muove sulla linea del fianco con il centro fermo."
+ },
+ "A4_APPROF": {
+  "somiglianza": 0.983,
+  "durata_s": 43.69,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si ottengono le sagome su cartoncino? Nello sviluppo manuale la precisione è garantita da una linea obliqua di controllo che unisce i punti ottenuti con lo spostamento verticale e con quello orizzontale. Poi, con tutte le taglie sovrapposte nel grafico, si esegue lo scorporo delle sagome. Con il metodo del Punteruolo si rilevano le sagome dal grafico, segnando i punti estremi e i raccordi di ogni taglia. Con il metodo del contorno si taglia il perimetro della taglia più grande, lo si copia su cartoncino e si ripete per tutte le altre. Il metodo misto unisce i due. Si tagliano le parti più semplici del contorno, e si fora al grafico con il puntaruolo dove il taglio è difficoltoso."
+ },
+ "A5_APPROF": {
+  "somiglianza": 0.938,
+  "durata_s": 44.46,
+  "bordo_fine": 0.0,
+  "trascrizione": "E con il computer? Nello sviluppo informatizzato si sceglie prima l'orientamento della sagoma, in verticale o in orizzontale. Se la sagoma è verticale, la larghezza varia sull'asse orizzontale X e i livelli di altezza sull'asse verticale Y. Se è orizzontale, le funzioni dei due assi Si invertono. Il tecnila la scheda valori con le aliquote di spostamento per ogni punto. Un esempio è il punto 29, tra girascella e fianco. Con la sagoma verticale, 7 mm in larghezza, di X e 0 mm in alza di Y. Con la sagoma, Goma orizzontale, 0 mm in larghezza e 7 mm in altezza."
+ },
+ "A3_APPROF": {
+  "somiglianza": 0.949,
+  "durata_s": 60.37,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si vestono persone di altezze e corporature diverse? Con il sistema conformato, usato soprattutto nell'abbigliamento classico maschile. Si divide la popolazione per altezza. Extracta, 158 cm, corta, 163, regolare, 168, lunga 170. Extralunga 180. E per conformazione con il valore drop, la differenza tra torace e vita. Snella, meno 7, normale meno 4, tozza, meno 1, obesa, più 2. Si arriva a 20 capi per ogni singola taglia, ma i costi di produzione sono più elevati. Per cambiare statura, la differenza tra due taglie è di 5 cm, divisa per le otto unità antropometriche, 0,6 cm, cioè 6 mm per ogni livello. Per cambiare drop si interviene sulla linea della vita. La liquota di 2 cm si distribuisce in parte sulla vita del dietro e in parte sulla vita di dietro di dietro. del davanti."
+ },
+ "R_P1": {
+  "somiglianza": 0.981,
+  "durata_s": 24.33,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il piano taglie è l'insieme delle misure anatomiche di un numero limitato di taglie. Lo sviluppo taglie trasforma la taglia base nelle altre taglie. Il sistema scalare lega la taglia alla statura. Il sistema conformato divide la popolazione per alza e conformazione. Il Sistema calibrato è una via intermedia tra conformato e scalare."
+ },
+ "R_P3": {
+  "somiglianza": 0.971,
+  "durata_s": 29.42,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il sistema conformato divide la popolazione per altezze e per conformazione. Il valore drop è la differenza tra torace e vita. Per il cambio di drop, l'aliquota di 2 cm si distribuisce sulla vita del dietro e sulla vita del davanti. Per il cambio di statura, 5 cm Divisi per otto unità antropometriche, 0,6 cm per livello. Il sistema calibrato è la via intermedia, con aliquate differenziate."
+ },
+ "R_P2": {
+  "somiglianza": 0.934,
+  "durata_s": 39.71,
+  "bordo_fine": 0.0,
+  "trascrizione": "Da una taglia alla successiva, la semicirconferenza torace varia di 2 cm, cioè 20 mm. 10 mm vanno al davanti e 10 mm al dietro. La differenza di statura è di solito 5 cm, suddivisi per le unità antropometriche. Le linee verte, Di riferimento si chiamano START. Il metodo P1 si muove rispetto alla linea dello scollo, il metodo P2 rispetto alla linea del petto o delle spalle. Il metodo C si muove sul centro con il fianco fermo, il metodo F si muove sul fianco con il centrofermo. Yeah."
+ },
+ "R_P4": {
+  "somiglianza": 0.982,
+  "durata_s": 23.14,
+  "bordo_fine": 0.0,
+  "trascrizione": "Nello sviluppo manuale il diritto filo è la linea di start. Le linee verticali portano le aliquote di livello, le linee perpendicolari allo start portano le aliquote di larghezza. La linea obliqua di controllo unisce i punti ottenuti. Lo scorporo delle esagome si fa con il Punteruolo, con il contorno o con il metodo misto."
+ },
+ "R_P5": {
+  "somiglianza": 0.859,
+  "durata_s": 35.32,
+  "bordo_fine": 0.0,
+  "trascrizione": "Prima si sceglie l'orientamento della sagoma, verticale o orizzontale. Con la sagoma verticale, l'asse X gestisce le larghezze e l'asse Y i livelli di alza. La scheda valori contiene le aliquote di spostamento per ogni punto del modello. DX e DY sono le Differenze dalla taglia base, DDX e DD Y dalla taglia immediatamente precedente. DL e DDL indicano differenze di lunghezza. Grigio o nero progressione lineare. Rosso taglia di rottura."
+ },
+ "GLOSSARIO": {
+  "somiglianza": 0.978,
+  "durata_s": 67.66,
+  "bordo_fine": 0.0,
+  "trascrizione": "Glossario. Piano taglie il numero limitato di taglie con le relative misure anatomiche. Sviluppo taglie. Il processo che trasforma la taglia base nelle altre taglie. Aliquota. La misura di spostamento di un punto del modello. Sistema scalare. Basato sulla proporzionalità tra taglia e statura. Sistema conformato. Sviluppo che divide la popolazione per alza e conformazione. Sistema calibrato. Via intermedia tra il sistema conformato e il sistema scalare. DROP. La differenza tra torace e vita. Start. Le linee verticali di riferimento dello sviluppo. Diritto filo, la linea start dello sviluppo manuale. Scorpolo delle sagome. Ricavare le singole sagome su cartoncino. Scheda valori. La tabella con le aliquote di spostamento per ogni punto del modello. Taglia di rottura. Il punto in cui lo sviluppo non segue una progressione costante. CAD, il software per la realizzazione digitale dei modelli."
+ },
+ "RIPASSO_FINALE": {
+  "somiglianza": 0.9,
+  "durata_s": 75.34,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripasso finale. Primo argomento. Il piano taglie è i tre sistemi. Il piano taglie è l'insieme delle misure di un numero limitato di taglie. Il sistema scalare lega taglia e statura. Il conformato divide per altezza e conformazione, il calibrato è la via intermedia. Secondo argomento, lo sviluppo scalare. 2 centimetri, cioè 20 mm, sulla semicirconferenza torace, 10 al davanti e 10 al dietro, e i metodi P1, P2, C ed F. Terzo argomento, conformato e calibrato. 5 altez, il valore drop. Come differenza tra torace e vita, il cambio di drop e il cambio di statura con 0,6 cm per livello. Quarto argomento, lo sviluppo manuale. Diritto filo come linea di start, linea obliqua di controllo e lo scorporo con punto e ruolo, contorno o metodo misto. Quinto argomento. Argomento lo sviluppo informatizzato. Orientamento della sagoma, assi X e Y, scheda valori, parametri dx, di y, dl, d dx, d dy e d d, taglia di rottura in rosso."
+ },
+ "COMPITI": {
+  "somiglianza": 0.822,
+  "durata_s": 77.04,
+  "bordo_fine": 0.0,
+  "trascrizione": "Compito 1. Che cosa si intende per piano taglie e sviluppo taglie? Confronta i tre principali sistemi di gradazione: sistema scalare, sistema conformato e sistema calibrato, evidenziandone caratteristiche, vantaggi e limiti. | Compito 2. Spiega come avviene lo sviluppo nel sistema scalare, descrivendo la distribuzione delle aliquote, la variazione delle semicirconferenze e della statura, i principali metodi di sviluppo P1, P2, C ed F. | Comp 3. Illustra il sistema conformato, soffermandoti sulla classificazione per altezza, conformazione, drop, differenze tra abbigliamento maschile e femminile. Spiega inoltre come si gestiscono il cambio di drop e il cambio di statura. | Compito 4. Descrivi le differenze tra sviluppo manuale e sviluppo informatizzato, CAD, delle taglie, indicando linee di start. Scheda valori, parametri di X, DY, DL, D di X, D di e DL. Vantaggi dell'informatizzazione. Svolgi i compiti qui sotto e premi consegna. Arrivano al docente nel tuo quaderno dei compiti."
  }
 }
