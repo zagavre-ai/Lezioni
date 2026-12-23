@@ -15,7 +15,7 @@ def mappa(k, slides=None, pages=None):
     ts = [max(0.3, t) for t in ts]
     for i, n in enumerate(m['nodes']):
         n['t'] = ts[i]; n['t_end'] = ts[i + 1] if i + 1 < len(m['nodes']) else L0 + cuet[-1]
-    tot = L0 + D + 2.35
+    tot = L0 + D + 2.0
     m.update({'kicker': 'MAPPA · ' + TOPICS[k - 1][2].upper() if False else 'MAPPA CONCETTUALE', 'materia': MAT, 'page': (pages or {}).get(f'M{k}', 0)})
     raw = f'{SEG}/raw_M{k}.mkv'; kf = raw + '.key'; key = hk(m, tot, ph)
     if os.path.exists(raw) and os.path.exists(kf) and open(kf).read() == key: return raw, ph

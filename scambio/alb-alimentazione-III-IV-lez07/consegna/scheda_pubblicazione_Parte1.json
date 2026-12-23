@@ -1,0 +1,314 @@
+{
+ "materia": "Scienza e cultura dell’alimentazione",
+ "titolo": "Scienza e cultura dell’alimentazione · Lezione 7 · Grassi e oli",
+ "durata_s": 4067.13,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "I lipidi",
+   "inizio_s": 156.238,
+   "quiz_s": 492.384
+  },
+  {
+   "n": 2,
+   "titolo": "L’olio d’oliva",
+   "inizio_s": 504.762,
+   "quiz_s": 1598.148
+  },
+  {
+   "n": 3,
+   "titolo": "Gli oli di semi",
+   "inizio_s": 1610.526,
+   "quiz_s": 2218.602
+  },
+  {
+   "n": 4,
+   "titolo": "La frittura",
+   "inizio_s": 2230.98,
+   "quiz_s": 2562.441
+  },
+  {
+   "n": 5,
+   "titolo": "Grassi vegetali, margarina, burro e grassi animali",
+   "inizio_s": 2574.819,
+   "quiz_s": 3796.089
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · I lipidi",
+   "items": [
+    {
+     "p": "Quanta energia forniscono i lipidi per ogni grammo?",
+     "a": "9 kcal (chilocalorie)",
+     "w": [
+      "4 kcal (chilocalorie)",
+      "7 kcal (chilocalorie)",
+      "12 kcal (chilocalorie)"
+     ],
+     "ref": "Definizione ed energia"
+    },
+    {
+     "p": "Quali vitamine hanno bisogno dei lipidi per essere assorbite?",
+     "a": "Le vitamine liposolubili: A, D, E, K",
+     "w": [
+      "Le vitamine idrosolubili",
+      "Solo la vitamina C",
+      "Solo le vitamine del gruppo B"
+     ],
+     "ref": "Funzioni principali"
+    },
+    {
+     "p": "Come sono gli oli a 20°C?",
+     "a": "Liquidi",
+     "w": [
+      "Solidi",
+      "Semisolidi",
+      "Gassosi"
+     ],
+     "ref": "Criteri di classificazione · stato fisico"
+    },
+    {
+     "p": "Quale di questi è un grasso di origine animale?",
+     "a": "Lardo",
+     "w": [
+      "Olio di oliva",
+      "Olio di semi di girasole",
+      "Olio di cocco"
+     ],
+     "ref": "Criteri di classificazione · origine"
+    },
+    {
+     "p": "Quanti lipidi contiene un olio, in percentuale?",
+     "a": "100%",
+     "w": [
+      "82%",
+      "80%",
+      "50%"
+     ],
+     "ref": "Criteri di classificazione · purezza lipidica"
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · L’olio d’oliva",
+   "items": [
+    {
+     "p": "Quale parte dell’oliva è la polpa ricca d’olio?",
+     "a": "Il mesocarpio",
+     "w": [
+      "L’epicarpio",
+      "L’endocarpio",
+      "Il nocciolo"
+     ],
+     "ref": "Struttura dell’oliva (drupa)"
+    },
+    {
+     "p": "Come si chiama la fase che rompe le pareti cellulari delle olive?",
+     "a": "Frangitura",
+     "w": [
+      "Gramolatura",
+      "Separazione",
+      "Filtrazione"
+     ],
+     "ref": "Estrazione meccanica"
+    },
+    {
+     "p": "Quale metodo di raccolta garantisce la massima qualità?",
+     "a": "Brucatura, cioè a mano",
+     "w": [
+      "Abbacchiatura, cioè con le pertiche",
+      "Pettinatura",
+      "Meccanica, con gli scuotitori"
+     ],
+     "ref": "Metodi di raccolta"
+    },
+    {
+     "p": "Qual è il limite di acidità dell’olio extravergine (EVO)?",
+     "a": "Fino a 0,8%",
+     "w": [
+      "Fino a 2%",
+      "Fino a 5%",
+      "Oltre il 2%"
+     ],
+     "ref": "Classificazione commerciale"
+    },
+    {
+     "p": "L’olio di sansa da che cosa si ottiene?",
+     "a": "Dal residuo solido, tramite solventi",
+     "w": [
+      "Dalla sola pressione a freddo",
+      "Da olive raccolte a mano",
+      "Dalla miscela di olio raffinato e olio vergine"
+     ],
+     "ref": "Classificazione commerciale"
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Gli oli di semi",
+   "items": [
+    {
+     "p": "Come si chiama anche la rettificazione?",
+     "a": "Raffinazione",
+     "w": [
+      "Gramolatura",
+      "Brucatura",
+      "Idrogenazione"
+     ],
+     "ref": "Rettificazione"
+    },
+    {
+     "p": "Quale di queste NON è una fase della rettificazione?",
+     "a": "Frangitura",
+     "w": [
+      "Deacidificazione",
+      "Decolorazione",
+      "Demargarinazione"
+     ],
+     "ref": "Rettificazione · le fasi"
+    },
+    {
+     "p": "Quale olio di semi è ideale per la frittura, con punto di fumo di 180°C?",
+     "a": "Olio di arachide",
+     "w": [
+      "Olio di soia",
+      "Olio di mais",
+      "Olio di lino"
+     ],
+     "ref": "Principali oli di semi"
+    },
+    {
+     "p": "Di quale vitamina è ricco l’olio di girasole?",
+     "a": "Vitamina E",
+     "w": [
+      "Vitamina C",
+      "Vitamina B12",
+      "Vitamina D"
+     ],
+     "ref": "Principali oli di semi"
+    },
+    {
+     "p": "Quale olio di semi è il più consumato al mondo?",
+     "a": "Olio di soia",
+     "w": [
+      "Olio di arachide",
+      "Olio di girasole",
+      "Olio di mais"
+     ],
+     "ref": "Principali oli di semi"
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · La frittura",
+   "items": [
+    {
+     "p": "Che cos’è il punto di fumo?",
+     "a": "La temperatura di decomposizione dell’olio",
+     "w": [
+      "La temperatura di fusione del grasso",
+      "La temperatura dell’acqua che bolle",
+      "La temperatura di conservazione dell’olio"
+     ],
+     "ref": "Punto di fumo"
+    },
+    {
+     "p": "Quale sostanza tossica si forma oltre il punto di fumo?",
+     "a": "L’acroleina",
+     "w": [
+      "L’acido linoleico",
+      "Il fitosterolo",
+      "Il glicerolo"
+     ],
+     "ref": "Acroleina"
+    },
+    {
+     "p": "Da quale processo deriva l’acroleina?",
+     "a": "Dalla disidratazione del glicerolo",
+     "w": [
+      "Dalla filtrazione dell’olio",
+      "Dalla zangolatura",
+      "Dalla decolorazione"
+     ],
+     "ref": "Acroleina"
+    },
+    {
+     "p": "Quale di questi oli è stabile e adatto alla frittura?",
+     "a": "L’olio di arachide",
+     "w": [
+      "Un olio già usato più volte",
+      "Un olio lasciato a lungo a contatto con l’aria",
+      "Un olio con alta acidità"
+     ],
+     "ref": "Buona frittura"
+    },
+    {
+     "p": "Come si chiama la frittura in olio abbondante, in inglese?",
+     "a": "Deep frying, cioè frittura a immersione",
+     "w": [
+      "Soffritto",
+      "Pettinatura",
+      "Brucatura"
+     ],
+     "ref": "Tipologie di frittura"
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Grassi vegetali, margarina, burro e grassi animali",
+   "items": [
+    {
+     "p": "Quanti acidi grassi saturi contiene l’olio di cocco?",
+     "a": "Circa il 90%",
+     "w": [
+      "Circa il 10%",
+      "Circa il 50%",
+      "Nessuno"
+     ],
+     "ref": "Grassi vegetali"
+    },
+    {
+     "p": "Che cosa fa l’idrogenazione?",
+     "a": "Trasforma gli oli liquidi in grassi solidi",
+     "w": [
+      "Rende liquidi i grassi solidi",
+      "Toglie l’acidità all’olio",
+      "Separa il grasso dal latticello"
+     ],
+     "ref": "Margarina e idrogenazione"
+    },
+    {
+     "p": "Quale rischio c’è con l’idrogenazione?",
+     "a": "La formazione di grassi trans, nocivi per il cuore",
+     "w": [
+      "La formazione di acroleina",
+      "La perdita di tutto il grasso",
+      "La formazione di vitamina E"
+     ],
+     "ref": "Margarina e idrogenazione"
+    },
+    {
+     "p": "Come si chiama la fase di sbattimento della crema per fare il burro?",
+     "a": "Zangolatura",
+     "w": [
+      "Pastorizzazione",
+      "Maturazione",
+      "Centrifugazione"
+     ],
+     "ref": "Burro"
+    },
+    {
+     "p": "Che cos’è lo strutto?",
+     "a": "Il grasso ottenuto dalla fusione dei tessuti adiposi interni",
+     "w": [
+      "Il grasso sottocutaneo",
+      "Il grasso ventrale",
+      "Un grasso dei bovini per uso industriale"
+     ],
+     "ref": "Grassi animali"
+    }
+   ]
+  }
+ }
+}

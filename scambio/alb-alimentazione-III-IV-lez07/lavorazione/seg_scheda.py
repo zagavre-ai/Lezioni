@@ -33,7 +33,7 @@ def quiz(k):
     sp = {'mode': 'none', 'kicker': 'METTITI ALLA PROVA', 'title': f'Quiz · {full}', 'sub': '', 'size': 84, 't0': 0.9,
           'badge': "5 domande · serve almeno l’80% per continuare", 'badgetop': 560}
     tot = 4.0 + vd + 1.0
-    return scheda(f'Q{k}', sp, tot, [(f'{SU}/quiz.wav', 0.5, 1.0), (vf, 4.0, 1.0)], [S(0.9, 1.8)])
+    return scheda(f'Q{k}', sp, tot, [(f'{SU}/quiz.wav', 0.455, 1.0), (vf, 4.0, 1.0)], [S(0.9, 1.8)])
 
 def pillola(k):
     n, kick, full = TOPICS[k - 1]
@@ -103,7 +103,7 @@ def verifica_scheda():
     sp = {'mode': 'none', 'kicker': 'VERIFICA FINALE', 'title': 'Verifica di sbarramento', 'size': 100, 't0': 0.9,
           'badge': "serve almeno l’80% per proseguire", 'badgetop': 520}
     tot = 4.0 + vd + 1.0
-    return scheda('VERIFICA', sp, tot, [(f'{SU}/quiz.wav', 0.5, 1.0), (vf, 4.0, 1.0)], [S(0.9, 1.8)])
+    return scheda('VERIFICA', sp, tot, [(f'{SU}/quiz.wav', 0.455, 1.0), (vf, 4.0, 1.0)], [S(0.9, 1.8)])
 
 if __name__ == '__main__':
     print(titolo(1))

@@ -30,7 +30,7 @@ FIGJS = '''window.figdraw=function(t){const T=S.figT;const e=x=>Math.max(0,Math.
  const p=e((t-T)/1.6);const h1=document.getElementById('h1'),h2=document.getElementById('h2');
  document.getElementById('lb').textContent=t<T?'Acido grasso insaturo: ha un doppio legame':(p<1?'Si aggiunge idrogeno (H)':'Acido grasso saturo: legame semplice');
  const x1=330+(1-p)*0,y1=250-(1-p)*100+p*40;
- h1.setAttribute('transform','translate('+(300+0*p)+','+(150+p*170)+')');h2.setAttribute('transform','translate('+(450)+','+(150+p*170)+')');
+ h1.setAttribute('transform','translate(330,'+(80+p*205)+')');h2.setAttribute('transform','translate(420,'+(720-p*185)+')');
  h1.setAttribute('opacity',t<T?0:1);h2.setAttribute('opacity',t<T?0:1);
  document.getElementById('dbl').setAttribute('opacity',1-p);
  document.getElementById('lb2').textContent=p>=1?'Il grasso diventa solido':''}'''
@@ -94,7 +94,7 @@ def mappafin(pages=None):
         th = f'{W}/thumbs/M{k}.png'
         if not os.path.exists(th): sh(['ffmpeg', '-v', 'error', '-y', '-sseof', '-2.0', '-i', f'{SEG}/raw_M{k}.mkv', '-frames:v', '1', th])
         cards.append({'t': L0 + st[k], 'html': sents[k].rstrip('.'), 'img': th})
-    tot = L0 + D + 2.4
+    tot = L0 + D + 2.0
     sp = {'mode': 'thumbs', 'kicker': 'LE MAPPE DELLA LEZIONE', 'title': '', 'cards': cards, 'materia': MAT, 'page': (pages or {}).get('MAPPAFIN', 0), 't0': 0.3, 't1': tot + 1}
     raw = f'{SEG}/raw_MAPPAFIN.mkv'; kf = raw + '.key'; key = hk(sp, tot, ph)
     if os.path.exists(raw) and os.path.exists(kf) and open(kf).read() == key: return raw, ph

@@ -1,4 +1,4 @@
-import json, sys, os, subprocess
+import json, sys, os, subprocess, re
 sys.path.insert(0, '/tmp/w/prod')
 from engine import *
 OUTD = f'{W}/fin'; os.makedirs(OUTD, exist_ok=True)
@@ -18,7 +18,7 @@ def run(parte='Parte1', only=None):
         out = f'{OUTD}/{n}.mp4'
         if not os.path.exists(out) or os.path.getmtime(out) < os.path.getmtime(src(n)):
             prev_png = prev if (prev and n != 'SIGLA') else None
-            finalize(src(n), out, prev_png, trans=(n != 'SIGLA'))
+            finalize(src(n), out, prev_png, trans=(n != 'SIGLA'), gain=(-0.7 if n in ('P2a','P2b','P3b','P5a','P2c') else 0), tune=(None if re.fullmatch(r'P[0-5][abc]?', n) else 'animation'))
         else:
             pass
         prev = out.replace('.mp4', '_last.png'); d = dur(out)

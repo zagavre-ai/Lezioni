@@ -82,7 +82,7 @@ def render_frames(page, drawfn, total, wins, outdir, trasp=True):
     return f'{outdir}/list.txt', len(pl)
 
 RAWV = ['-c:v', 'libx264', '-preset', 'ultrafast', '-crf', '12', '-pix_fmt', 'yuv420p', '-r', '30']
-def finalize(raw, out, prev_png=None, trans=True, xf=0.4, last=None):
+def finalize(raw, out, prev_png=None, trans=True, xf=0.4, last=None, tune=None, gain=0):
     """dissolvenza dal fotogramma finale del pezzo precedente + trans.wav; codifica finale"""
     D = dur(raw)
     ins = ['-i', raw]; vf = '[0:v]setsar=1,format=yuv420p[v]'; maps = ['-map', '[v]']
@@ -98,8 +98,10 @@ def finalize(raw, out, prev_png=None, trans=True, xf=0.4, last=None):
         af += f';[{k}:a]atrim=0:1.2,afade=t=out:st=0.8:d=0.4,aresample=48000,aformat=channel_layouts=stereo,volume=0.8[tr];[a0][tr]amix=inputs=2:normalize=0:duration=first[a]'
     else: af += ';[a0]anull[a]'
     fc = vf + ';' + af
-    sh(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', fc, '-map', '[v]', '-map', '[a]', '-t', f'{D:.3f}',
-        '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', '-r', '30', '-g', '60', '-keyint_min', '30', '-sc_threshold', '0',
+    amap = '[a]'
+    if gain: fc += f';[a]volume={gain}dB[ag]'; amap = '[ag]'
+    sh(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', fc, '-map', '[v]', '-map', amap, '-t', f'{D:.3f}',
+        '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19'] + (['-tune', tune] if tune else []) + ['-pix_fmt', 'yuv420p', '-r', '30', '-g', '60', '-keyint_min', '30', '-sc_threshold', '0',
         '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-movflags', '+faststart', out])
     # ultimo fotogramma per la dissolvenza del pezzo che segue
     lp = out.replace('.mp4', '_last.png')
