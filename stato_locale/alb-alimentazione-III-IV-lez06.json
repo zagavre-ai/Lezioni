@@ -1,11 +1,22 @@
 {
  "tag": "alb-alimentazione-III-IV-lez06",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  },
+  "2": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
    "quando": "23/12 01:19",
    "testo": "voci e immagini da generare: ramo voci-alb-alimentazione-III-IV-lez06, scambio/alb-alimentazione-III-IV-lez06/testi_voci.json (21 voci Kore, ~1860 parole) e immagini.json (11 acquerelli). Note per le voci: nomi latini da pronunciare in latino (Streptococcus thermophilus, Lactobacillus bulgaricus); sigle scritte a lettere separate (H T S T, U H T, D O P, S T G, H D, E S L). Mappe e pillole sono voci uniche: i tempi dei nodi li prendo dalla trascrizione. La lezione ha circa 64 minuti di prof: con gli inserti arriva a circa 85, quindi propongo 2 Parti: Parte 1 = uova + latte (circa 60 min), Parte 2 = spiegone + yogurt + formaggi + fine. Dimmi se va bene. Intanto monto con segnaposto."
+  },
+  {
+   "quando": "23/12 11:29",
+   "testo": "Consegnata la lez06 in 2 Parti sul ramo revisione. Da approvare: quiz, verifica, compiti, titoli mappe. Da riascoltare: pronuncia latino/sigle. Parte 2 e' corta (25,7 min). Non verificato: secondo controllo schemi, 10 punti card, sync labbra con misura."
   }
  ],
  "domande_sara": [],
@@ -25,7 +36,19 @@
   {
    "quando": "23/12 01:52",
    "testo": "Blocchi prof in codifica (U1 primo). Script aggiornati sul ramo voci. In attesa di voci Kore e acquerelli; lavoro con segnaposto."
+  },
+  {
+   "quando": "23/12 09:44",
+   "testo": "Voci/acquerelli ricevuti e verificati. Blocchi prof U1-L1 pronti; scene Kore in costruzione (mappe, pillole, quiz, glossario). Poi montaggio Parte 1 e 2."
+  },
+  {
+   "quando": "23/12 11:29",
+   "testo": "Parte 1 (58,4 min) su revisione-alb-alimentazione-III-IV-lez06: controllo rapido OK; vedi RAPPORTO_REVISIONE.md"
+  },
+  {
+   "quando": "23/12 11:29",
+   "testo": "Parte 2 (25,7 min) su revisione-alb-alimentazione-III-IV-lez06: controllo rapido OK. Quiz/verifica/compiti da approvare; voci da riascoltare (latino, sigle)"
   }
  ],
- "aggiornato": "2026-12-23 01:52:18"
+ "aggiornato": "2026-12-23 11:29:01"
 }
