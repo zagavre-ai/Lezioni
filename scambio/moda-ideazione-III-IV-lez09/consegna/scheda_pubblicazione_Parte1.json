@@ -1,0 +1,375 @@
+{
+ "materia": "Ideazione, progettazione e industrializzazione dei prodotti di moda",
+ "titolo": "Il costume alto medievale · Parte 1",
+ "durata_s": 3264.5,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "I Longobardi in Italia",
+   "inizio_s": 47.133,
+   "quiz_s": 358.767
+  },
+  {
+   "n": 2,
+   "titolo": "L'abbigliamento dei Longobardi",
+   "inizio_s": 363.167,
+   "quiz_s": 988.533
+  },
+  {
+   "n": 3,
+   "titolo": "Carlo Magno e i Carolingi",
+   "inizio_s": 992.933,
+   "quiz_s": 1733.467
+  },
+  {
+   "n": 4,
+   "titolo": "Soldato, corte e donne",
+   "inizio_s": 1737.867,
+   "quiz_s": 2154.133
+  },
+  {
+   "n": 5,
+   "titolo": "La dinastia ottoniana",
+   "inizio_s": 2158.533,
+   "quiz_s": 2784.533
+  },
+  {
+   "n": 6,
+   "titolo": "Dal Medioevo alla moda di oggi",
+   "inizio_s": 2788.933,
+   "quiz_s": 3015.867
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · I Longobardi in Italia",
+   "items": [
+    {
+     "p": "In quale anno i Longobardi penetrano in Italia e da chi sono guidati?",
+     "a": "Nell'anno 568, guidati dal re Alboino.",
+     "w": [
+      "Nell'anno 476, guidati dal re Autari.",
+      "Nell'anno 712, guidati dal re Liutprando.",
+      "Nell'anno 800, guidati dal re Desiderio."
+     ],
+     "e": "I Longobardi, originari della Pannonia, entrano in Italia nel 568 guidati dal re Alboino."
+    },
+    {
+     "p": "Quale città diventa la capitale del regno longobardo?",
+     "a": "Pavia.",
+     "w": [
+      "Benevento.",
+      "Cividale del Friuli.",
+      "Milano."
+     ],
+     "e": "La conquista porta a porre a Pavia la capitale del regno."
+    },
+    {
+     "p": "Da quali nomi dei territori longobardi derivano Lombardia e Romagna?",
+     "a": "Da Langobardia, la parte settentrionale, e da Romania, la parte meridionale.",
+     "w": [
+      "Da Pannonia, la parte settentrionale, e da Langobardia, la parte meridionale.",
+      "Da Romania, la parte settentrionale, e da Langobardia, la parte meridionale.",
+      "Da Pavia, la parte settentrionale, e da Benevento, la parte meridionale."
+     ],
+     "e": "Langobardia indica la parte settentrionale, da cui deriva Lombardia; Romania la parte meridionale, da cui deriva Romagna."
+    },
+    {
+     "p": "Che cosa porta il popolo longobardo ad abbandonare l'eresia ariana?",
+     "a": "L'influenza della principessa cattolica Teodolinda e del papa Gregorio Magno.",
+     "w": [
+      "La sconfitta contro il re dei Franchi Carlo Magno.",
+      "La congiura ordita dalla regina Rosmunda.",
+      "Il governo del re Liutprando."
+     ],
+     "e": "Sotto l'influenza di Teodolinda e di Gregorio Magno il popolo si converte al cattolicesimo circa 100 anni dopo l'arrivo in Italia."
+    },
+    {
+     "p": "Quali motivi decorativi preferisce la cultura figurativa longobarda?",
+     "a": "I motivi geometrici, come nodi, intrecci e nastri.",
+     "w": [
+      "Le scene di caccia dipinte a colori vivaci.",
+      "I grandi mosaici a fondo oro con figure di santi.",
+      "I fregi con foglie e animali fantastici."
+     ],
+     "e": "La cultura figurativa unisce elementi barbarici e latini e predilige nodi, intrecci e nastri."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · L'abbigliamento dei Longobardi",
+   "items": [
+    {
+     "p": "Come si chiamavano le calzature di stile romano e le calze di lana?",
+     "a": "Hosis le calzature e tubrugos le calze.",
+     "w": [
+      "Tubrugos le calzature e hosis le calze.",
+      "Femoralia le calzature e tibialia le calze.",
+      "Crocina le calzature e subucula le calze."
+     ],
+     "e": "Le calzature di stile romano si chiamano hosis e si abbinano a calze di lana dette tubrugos."
+    },
+    {
+     "p": "Che cos'è la subucula?",
+     "a": "Una camicia di lino ampia, con ricami e plissettature.",
+     "w": [
+      "Una sopravveste di pelliccia per i climi freddi.",
+      "Un mantello rettangolare fermato da una fibula.",
+      "Una fascia per sostenere il seno."
+     ],
+     "e": "La subucula è la camicia di lino ampia, ricamata e plissettata, dell'abito femminile."
+    },
+    {
+     "p": "Come portavano i capelli gli uomini longobardi?",
+     "a": "Nuca rasata, capelli lunghi sul capo con scriminatura centrale e barba lunga.",
+     "w": [
+      "Capelli corti e viso rasato con soli baffi.",
+      "Capelli intrecciati e tinti di biondo.",
+      "Capelli lunghissimi e sciolti con un nastro sulla fronte."
+     ],
+     "e": "La barba lunga era simbolo di virilità; i capelli lunghi erano divisi da una scriminatura centrale."
+    },
+    {
+     "p": "Che cos'è lo scramasax?",
+     "a": "Un coltello a un solo taglio, di grandi dimensioni, appeso alla cintura.",
+     "w": [
+      "Uno scudo rotondo di legno con umbone.",
+      "Un elmo con guanciali, nasale e guardanuca.",
+      "Una corazza di lamelle metalliche."
+     ],
+     "e": "Lo scramasax è il grande coltello a un solo taglio dell'exercitalis."
+    },
+    {
+     "p": "Che cosa ha ispirato i miniabiti a lamelle di Paco Rabanne della fine degli anni 60?",
+     "a": "L'estetica delle armature longobarde composte da piastre metalliche.",
+     "w": [
+      "I mantelli frangiati dei cavalieri carolingi.",
+      "I fregi a stucco di Cividale del Friuli.",
+      "Le vesti liturgiche ricamate dei monasteri."
+     ],
+     "e": "L'estetica delle armature a piastre metalliche ha ispirato la moda contemporanea."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Carlo Magno e i Carolingi",
+   "items": [
+    {
+     "p": "Che cosa avviene la notte di Natale dell'anno 800?",
+     "a": "Il papa Leone III incorona Carlo Magno imperatore: nasce il Sacro Romano Impero.",
+     "w": [
+      "Carlo Magno sconfigge il re Desiderio e conquista Pavia.",
+      "Pipino il Breve diventa il primo re dei Franchi.",
+      "Carlo Magno muore dopo 47 anni di regno."
+     ],
+     "e": "Nella basilica di San Pietro a Roma Leone III incorona Carlo Magno: nasce il Sacro Romano Impero."
+    },
+    {
+     "p": "Perché Carlo Magno introduce una legge suntuaria?",
+     "a": "Per limitare l'ostentazione, definendo il valore delle stoffe consentite a ciascun rango sociale.",
+     "w": [
+      "Per vietare alla plebe l'uso del lino.",
+      "Per favorire l'importazione delle sete orientali.",
+      "Per imporre a tutti il pelliccione di castoro."
+     ],
+     "e": "La legge suntuaria definisce il valore delle stoffe consentite per ciascun rango sociale."
+    },
+    {
+     "p": "Com'era l'abbigliamento quotidiano di Carlo Magno?",
+     "a": "Camicia e brache di lino, tunica stretta da una fascia di seta e oro, corpetto di pelle di lontra e mantello gallico.",
+     "w": [
+      "Veste tessuta d'oro, scarpe tempestate di gemme e diadema d'oro ogni giorno.",
+      "Cappa di lana porpora fermata da una borchia e tunica giallo oro.",
+      "Clamide in broccato di seta porpora con ricami in oro."
+     ],
+     "e": "Carlo Magno preferiva l'abbigliamento tradizionale dei plebei; il mantello di lana gallico si chiama sago veneto."
+    },
+    {
+     "p": "Che cos'è il glizzum?",
+     "a": "Un lino trasparente usato per la camicia intima dei nobili franchi.",
+     "w": [
+      "Un mantello pesante provvisto di cappuccio.",
+      "Una calzatura alta chiamata zanche.",
+      "Una sopravveste di pelliccia."
+     ],
+     "e": "I nobili usano il glizzum per la camisia glizina."
+    },
+    {
+     "p": "Quali capi compongono l'abbigliamento solenne del papa?",
+     "a": "Camice, dalmatica minore e maggiore, pianeta con il sacro pallio.",
+     "w": [
+      "Tunica corta, brache bicolori e tablion.",
+      "Clamide, tunica lunga e diadema d'oro.",
+      "Casacca foderata, brache di lino e roccum."
+     ],
+     "e": "Il camice è in lino stretto dal cingolo; la pianeta è decorata e sormontata dal sacro pallio."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Soldato, corte e donne",
+   "items": [
+    {
+     "p": "Com'è fatta la corazza del soldato carolingio, chiamata brunìa?",
+     "a": "In pelle rivestita di scaglie metalliche.",
+     "w": [
+      "Di lamelle metalliche su una doppia tunica.",
+      "Di ferro semplice che lascia scoperta la nuca.",
+      "Di seta ricamata a losanghe."
+     ],
+     "e": "La brunìa è una corazza in pelle rivestita di scaglie metalliche."
+    },
+    {
+     "p": "Come si completa l'equipaggiamento del soldato?",
+     "a": "Con scudo rotondo con umbone di ferro, lancia lunga due o tre metri e spada dritta nella cintura.",
+     "w": [
+      "Con scudo quadrato, arco e frecce.",
+      "Con un coltello scramasax e speroni.",
+      "Con un pugnale e un berretto con alta fascia."
+     ],
+     "e": "Il soldato ha elmo di ferro, brunìa, scudo con umbone, lancia e spada."
+    },
+    {
+     "p": "Come veste il dignitario maschile dei costumi di corte?",
+     "a": "Con cappa di lana porpora, tunica giallo oro ricamata, calze tibialia, calzari porpora, cintura e corona.",
+     "w": [
+      "Con clamide verde e scettro con globo.",
+      "Con camice, dalmatica e pallio.",
+      "Con casacca foderata e brache di lino."
+     ],
+     "e": "La cappa è fermata da una borchia preziosa; la corona è in oro e rubini."
+    },
+    {
+     "p": "Com'è il costume femminile nobile delle stampe di corte?",
+     "a": "Tunica di sopra svasata in broccato di seta, tunica di sotto in seta e velo leggerissimo fermato da una corona.",
+     "w": [
+      "Una sola tunica corta di lana grezza.",
+      "Camicia di lino e stola con cintura.",
+      "Sopravveste di pelliccia e fascia per il seno."
+     ],
+     "e": "Il broccato è giallo oro, a losanghe, con maniche ampie e ricami porpora."
+    },
+    {
+     "p": "Come viene raffigurata la vedova nelle miniature?",
+     "a": "In abiti di penitenza, con una tunica semplicissima con un foro per il capo.",
+     "w": [
+      "In trono, con mantello azzurro foderato e trecce sul petto.",
+      "Con vesti colorate e veli eleganti che scendono sul fianco.",
+      "Con un mantello e due tuniche sovrapposte in tessuti di pregio."
+     ],
+     "e": "La monaca ha mantello e due tuniche; la sapienza è in trono; la badessa ha veli eleganti."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · La dinastia ottoniana",
+   "items": [
+    {
+     "p": "Che cos'è l'incastellamento?",
+     "a": "La costruzione di fortificazioni, con ripopolamento dei villaggi e bonifica dei terreni abbandonati.",
+     "w": [
+      "La diffusione del millenarismo.",
+      "La nascita delle repubbliche marinare.",
+      "La divisione dell'impero in province affidate ai conti."
+     ],
+     "e": "È la reazione alle incursioni di Ungari, Saraceni e Normanni."
+    },
+    {
+     "p": "Chi sono gli Ottoni?",
+     "a": "I duchi di Sassonia: Ottone I, Ottone II e Ottone III.",
+     "w": [
+      "I re dei Franchi: Pipino, Carlo e Carlomanno.",
+      "I re longobardi: Alboino, Autari e Liutprando.",
+      "I papi Leone III, Gregorio Magno e Adriano."
+     ],
+     "e": "I loro regni danno vita alla rinascita ottoniana."
+    },
+    {
+     "p": "Qual è nel X secolo l'indumento principale comune a laici ed ecclesiastici?",
+     "a": "Il pallio.",
+     "w": [
+      "La dalmatica.",
+      "Il manipolo.",
+      "La clamide."
+     ],
+     "e": "L'abbigliamento quotidiano non cambia molto: il pallio è comune a tutti."
+    },
+    {
+     "p": "Che cosa dovevano rispettare i commercianti di seta di Costantinopoli?",
+     "a": "Risiedere nei mitata per al massimo 3 mesi, pena la rasatura della barba o la fustigazione.",
+     "w": [
+      "Risiedere nei mitata per almeno un anno, pena l'esilio.",
+      "Vendere le sete solo ai duchi di Sassonia.",
+      "Registrarsi nei monasteri per produrre abiti liturgici."
+     ],
+     "e": "Le sete porpora erano riservate alla corte bizantina."
+    },
+    {
+     "p": "Come veste Ottone III?",
+     "a": "Clamide verde di seta pesante con borchia, tunica corta porpora e oro, calzari neri, scettro d'oro con globo imperiale.",
+     "w": [
+      "Clamide in broccato di seta porpora con ricami in oro.",
+      "Tunica di seta rosa pastello e corona d'oro con gemme.",
+      "Tunica di sotto violetta e sopravveste con ricami frontali."
+     ],
+     "e": "La tunica di Ottone III è più corta di quella di Ottone II."
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · Dal Medioevo alla moda di oggi",
+   "items": [
+    {
+     "p": "Che cosa mostrano i fregi a stucco di Cividale del Friuli?",
+     "a": "Sei figure di sante martiri con le penulae.",
+     "w": [
+      "Tre imperatori che si inchinano davanti al Bambino.",
+      "Tre monaci con il saio marrone.",
+      "Quattro province che offrono doni."
+     ],
+     "e": "La tradizione bizantina sopravvive nei fregi a stucco."
+    },
+    {
+     "p": "Che cosa hanno ispirato ai designer moderni quei fregi?",
+     "a": "Linee essenziali e purezza dei drappeggi, per collezioni basate sulla pulizia dei tagli geometrici.",
+     "w": [
+      "Colori vivaci ad acquerello.",
+      "Lamelle metalliche sostenute da agganci.",
+      "Maniche ampie e vaporose."
+     ],
+     "e": "Le penulae hanno ispirato collezioni di moda contemporanea."
+    },
+    {
+     "p": "Quali tonalità accese usano i disegnatori di moda odierni per figurini e cartelle colori?",
+     "a": "Giallo, verde, rosso e lilla.",
+     "w": [
+      "Bianco, nero e grigio.",
+      "Porpora, oro e rosa pastello.",
+      "Marrone, blu e azzurro carta da zucchero."
+     ],
+     "e": "I colori servono a progettare capispalla e completi."
+    },
+    {
+     "p": "Che tagli hanno i capispalla e i completi ispirati alle forme del passato?",
+     "a": "Tagli svasati e asimmetrici.",
+     "w": [
+      "Tagli dritti e simmetrici.",
+      "Tagli aderenti a lamelle.",
+      "Tagli a tubo senza cuciture."
+     ],
+     "e": "Sono ispirati direttamente alle forme del passato."
+    },
+    {
+     "p": "Che cosa dimostrano i miniabiti a lamelle di Paco Rabanne?",
+     "a": "Che le armature longobarde a piastre metalliche ispirano la moda contemporanea.",
+     "w": [
+      "Che la seta di Costantinopoli arriva in Italia.",
+      "Che il pallio è il capo comune a laici ed ecclesiastici.",
+      "Che le donne medievali lavoravano nelle campagne."
+     ],
+     "e": "Studiare i costumi del passato serve a trovare idee nuove."
+    }
+   ]
+  }
+ }
+}
