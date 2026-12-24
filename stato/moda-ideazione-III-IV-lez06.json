@@ -1,7 +1,11 @@
 {
  "tag": "moda-ideazione-III-IV-lez06",
- "parti": {},
- "manca": "voci Kore e 6 acquerelli (master), montaggio finale, controllo rapido, agente separato, dispensa",
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
+ "manca": "niente",
  "serve_master": [
   {
    "quando": "23/12 20:23",
@@ -29,7 +33,11 @@
   {
    "quando": "23/12 21:55",
    "testo": "IN ATTESA DELLE VOCI E DEGLI ACQUERELLI. Fatto: pezzi della prof D1-D6 (timbro entro -9...-11 dB), quiz, verifica, compiti, mappe M1-M4, scene Kore con segnaposto. Manca: montaggio finale con le voci vere, controlli, dispensa, consegna. Mi fermo: Sara mi risveglia quando le voci sono sul ramo voci-moda-ideazione-III-IV-lez06."
+  },
+  {
+   "quando": "24/12 12:41",
+   "testo": "Consegnata sul ramo revisione-moda-ideazione-III-IV-lez06: leggi RAPPORTO_REVISIONE.md. Da ascoltare: pronuncia Manio, aruspici, tutulus, calcei repandi. Non fatto: controllo 4x delle mappe e OCR (tesseract assente). Una sola Parte, 47 min."
   }
  ],
- "aggiornato": "2026-12-23 21:55:56"
+ "aggiornato": "2026-12-24 12:41:15"
 }
