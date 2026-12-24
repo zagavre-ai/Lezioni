@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#q{position:absolute;left:60px;top:26px;width:1150px;font:700 36px/1.15 FigB;color:#2060AF}
+.leg{position:absolute;right:50px;top:24px;display:flex;flex-wrap:wrap;gap:6px 18px;width:620px;justify-content:flex-end;font:600 19px FigS}
+.leg span{display:flex;align-items:center;gap:7px}.leg i{display:inline-block;width:26px;height:18px;border-radius:5px;border:3px solid}
+#w{position:absolute;left:50px;right:50px;top:118px;bottom:40px;display:flex;flex-direction:column;justify-content:space-between}
+.top{display:flex;align-items:center;gap:60px;justify-content:space-between}
+.kids{display:flex;gap:40px;justify-content:space-between;align-items:flex-start}
+.col{display:flex;flex-direction:column;align-items:center;gap:34px;flex:1 1 0}
+.tb{display:flex;flex-direction:column;align-items:center;gap:30px}
+.bx{border-width:4px;border-style:solid;border-radius:18px;padding:12px 22px;color:#0B1530;opacity:0;transition:none}
+.hd{font:700 34px/1.12 FigB;text-align:center;text-transform:uppercase;letter-spacing:.01em}
+.rt{font:800 46px/1.1 Bri;text-align:center;text-transform:uppercase;padding:22px 30px}
+.ls{font:400 34px/1.22 Fig;text-align:left;min-width:300px}.ls ul{margin:0;padding-left:34px}.ls li{margin:1px 0}.ls .sb{font:700 34px FigB;margin-top:4px}
+.two{display:flex;gap:40px}
+svg{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none}
+</style></head><body>
+<div id="q"></div><div class="leg" id="leg"></div><svg id="sv"></svg><div id="w"></div>
+<div class="foot" id="foot"></div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x));
+const COL={peach:['#FFDCC2','#E8875A'],sky:['#CFEBFB','#3E9BD6'],straw:['#FFF3B3','#C9A800'],mint:['#CDEFD9','#3DAA68'],lilac:['#E6D6F6','#9560C8']};
+let S,EL={},LN=[];
+function box(id,cls,html,c){const d=document.createElement('div');d.className='bx '+cls;d.id=id;d.dataset.c=c;d.style.background=COL[c][0];d.style.borderColor=COL[c][1];d.innerHTML=html;EL[id]=d;return d}
+function listHtml(items){if(items.length&&typeof items[0]==='object')return '<div class="ls two">'+items.map(g=>'<div><div class="sb">'+g.sub+'</div><ul>'+g.items.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>').join('')+'</div>';
+ return '<div class="ls"><ul>'+items.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>'}
+function branch(id,b){const w=document.createElement('div');w.className='tb';w.appendChild(box(id+'h','hd',b.head,b.c));w.appendChild(box(id+'l','',listHtml(b.items),b.c));LN.push([id+'h',id+'l','v']);return w}
+window.setMap=function(s){S=s;EL={};LN=[];document.getElementById('q').textContent=s.q;document.getElementById('foot').textContent=s.foot;
+ document.getElementById('leg').innerHTML=[['peach','concetto centrale'],['sky','date e sequenze'],['straw','parole chiave'],['mint','esempi e opere'],['lilac','conseguenze']].map(x=>'<span><i style="background:'+COL[x[0]][0]+';border-color:'+COL[x[0]][1]+'"></i>'+x[1]+'</span>').join('');
+ const W=document.getElementById('w');W.innerHTML='';
+ const top=document.createElement('div');top.className='top';const rt=box('root','rt',s.root,'peach');top.appendChild(rt);
+ (s.top||[]).forEach((b,i)=>{top.appendChild(branch('t'+i,b));LN.push(['root','t'+i+'h','h'])});
+ if(!(s.top||[]).length){top.style.justifyContent='center'}
+ W.appendChild(top);const kids=document.createElement('div');kids.className='kids';
+ s.kids.forEach((b,i)=>{const c=document.createElement('div');c.className='col';c.appendChild(box('k'+i+'h','hd',b.head,b.c));c.appendChild(box('k'+i+'l','',listHtml(b.items),b.c));LN.push(['k'+i+'h','k'+i+'l','v']);LN.push(['root','k'+i+'h','b']);kids.appendChild(c)});
+ W.appendChild(kids);
+ return document.fonts.ready.then(()=>{const sv=document.getElementById('sv');sv.innerHTML='';
+  LN.forEach((l,i)=>{const a=EL[l[0]].getBoundingClientRect(),b=EL[l[1]].getBoundingClientRect();let d;
+   if(l[2]==='v'){const x=b.left+b.width/2;d=`M${x},${a.bottom} L${x},${b.top}`}
+   else if(l[2]==='h'){d=`M${a.right},${a.top+a.height/2} L${b.left+b.width/2},${a.top+a.height/2} L${b.left+b.width/2},${b.top}`; if(b.top<a.top+a.height/2) d=`M${a.right},${a.top+a.height/2} L${b.left+b.width/2},${a.top+a.height/2} L${b.left+b.width/2},${b.top}`;}
+   else{const x0=a.left+a.width/2,y0=a.bottom,x1=b.left+b.width/2,y1=b.top,ym=y0+(S.bus||30);d=`M${x0},${y0} L${x0},${ym} L${x1},${ym} L${x1},${y1}`}
+   const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',d);p.setAttribute('stroke','#0B1530');p.setAttribute('stroke-width','4');p.setAttribute('fill','none');p.setAttribute('stroke-linejoin','round');p.id='ln'+i;sv.appendChild(p);l.push(p)})})};
+window.render=function(t){const st=S.steps;
+ Object.keys(EL).forEach(id=>{const e=EL[id];const k=st.findIndex(x=>x.id===id);if(k<0){e.style.opacity=1;return}
+  const p=cl((t-st[k].t)/0.35);e.style.opacity=p;e.style.transform='translateY('+(14*(1-p))+'px)';
+  const end=k+1<st.length?st[k+1].t:(S.endAct);const on=t>=st[k].t&&t<end;e.style.background=on?'#FFE600':COL[e.dataset.c][0];});
+ LN.forEach(l=>{const k=st.findIndex(x=>x.id===l[1]);const p=k<0?1:cl((t-st[k].t)/0.35);l[3].style.opacity=p;});
+};
+</script></body></html>

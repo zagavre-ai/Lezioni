@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+#cards{position:absolute;left:60px;top:190px;width:960px}
+#imgs{position:absolute;left:1050px;top:190px;width:520px;height:810px;display:flex;flex-direction:column;gap:18px;justify-content:flex-start;align-items:center}
+#imgs.w{left:60px;top:640px;width:960px;height:370px;flex-direction:row;justify-content:center}
+#imgs img{max-width:100%;min-height:0;object-fit:contain;border-radius:10px;box-shadow:0 8px 22px rgba(80,90,110,.25);flex:0 1 auto}
+#imgs.w img{max-height:100%}
+#col{position:absolute;left:1610px;top:100px;width:270px}
+#ring{position:absolute;left:1607px;top:112px;width:136px;height:136px;border-radius:50%;border:4px solid #fff;box-shadow:0 8px 20px rgba(80,90,110,.35);display:none}
+#band{position:absolute;left:1600px;top:264px;width:280px;padding:14px 16px;border-radius:12px;background:#FFE600;color:#0B1530;display:none}
+#band .n{font:700 26px/1.15 FigB}#band .m{font:600 20px/1.25 FigS;margin-top:6px}
+#kw{position:absolute;left:1600px;top:520px;width:280px}
+#kw h4{margin:0 0 10px;font:700 22px FigB;color:#2060AF;letter-spacing:.08em;text-transform:uppercase}
+#kw div{font:700 28px/1.2 FigB;margin-bottom:12px;padding-left:16px;border-left:6px solid #FFE600}
+.card .dot{position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:#FFE600;border:3px solid #2060AF;opacity:0}
+</style></head><body>
+<div class="k" id="k"></div><div class="rule"></div><div class="ttl" id="ttl"></div>
+<div id="cards"></div><div id="imgs"></div>
+<div id="ring"></div><div id="band"><div class="n">Prof.ssa Piera Caputi</div><div class="m" id="mat"></div></div>
+<div id="kw"></div>
+<div class="foot" id="foot"></div>
+<script>
+let P=null;
+const cl=(x)=>Math.max(0,Math.min(1,x));
+window.setPage=function(p){P=p;
+ document.getElementById('k').textContent=p.label;
+ document.getElementById('ttl').textContent=p.title;
+ document.getElementById('foot').textContent=p.materia+' · Pagina '+p.pagina;
+ document.getElementById('mat').textContent=p.materia;
+ document.getElementById('ring').style.display=p.tondo?'block':'none';
+ document.getElementById('band').style.display=p.tondo?'block':'none';
+ const c=document.getElementById('cards');c.innerHTML='';
+ p.cards.forEach((cd,i)=>{const d=document.createElement('div');d.className='card';d.innerHTML=cd.html+'<span class="dot"></span>';c.appendChild(d);});
+ const im=document.getElementById('imgs');im.innerHTML='';im.className=p.wide?'w':'';
+ p.imgs.forEach(s=>{const e=document.createElement('img');e.src='file://'+s;im.appendChild(e);});
+ const kw=document.getElementById('kw');kw.innerHTML='';
+ if(p.kw&&p.kw.length&&p.tondo){kw.innerHTML='<h4>Parole chiave</h4>'+p.kw.map(x=>'<div>'+x+'</div>').join('');}
+ const kwTop=document.getElementById('kw');
+ return new Promise(r=>{const ims=[...document.images];Promise.all(ims.map(i=>i.decode?i.decode().catch(()=>{}):0)).then(()=>document.fonts.ready.then(()=>r(true)))});
+};
+window.measure=function(){return [...document.getElementById('cards').children].map(e=>e.getBoundingClientRect().height+22)};
+window.render=function(t){ // t = secondi dall'inizio della pagina
+ const cs=document.getElementById('cards').children;
+ let act=-1;P.cards.forEach((cd,i)=>{if(t>=cd.t)act=i});
+ P.cards.forEach((cd,i)=>{const e=cs[i];const p=cl((t-cd.t)/0.3);
+  const on=(i==act);const ring=on?cl((t-cd.t)/0.25):cl(1-(t-(P.cards[i+1]?P.cards[i+1].t:1e9))/0.3);
+  e.style.opacity=(t<cd.t)?0:(on?1:0.62+0.38*(1-cl((t-(P.cards[i+1]?P.cards[i+1].t:1e9))/0.3)));
+  e.style.transform='translateY('+(16*(1-p))+'px)';
+  e.style.borderColor=on?'#2060AF':'#CBD5E1';
+  e.style.boxShadow=on?('0 0 0 7px rgba(255,230,0,'+cl((t-cd.t)/0.25)+'),0 6px 18px rgba(80,90,110,.12)'):'0 6px 18px rgba(80,90,110,.12)';
+  e.querySelector('.dot').style.opacity=on?cl((t-cd.t)/0.25):0;
+ });
+};
+</script></body></html>
