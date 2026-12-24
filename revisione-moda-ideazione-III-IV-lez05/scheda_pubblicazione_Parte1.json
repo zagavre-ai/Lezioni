@@ -1,0 +1,253 @@
+{
+ "materia": "Ideazione, progettazione e industrializzazione dei prodotti di moda",
+ "titolo": "Il costume greco · Parte 1",
+ "durata_s": 2580.9,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Civiltà greca, arte e tessuti",
+   "inizio_s": 41.033,
+   "quiz_s": 1240.957
+  },
+  {
+   "n": 2,
+   "titolo": "Costume arcaico e classificazione degli abiti",
+   "inizio_s": 1244.257,
+   "quiz_s": 1691.918
+  },
+  {
+   "n": 3,
+   "titolo": "Costume classico ed ellenistico",
+   "inizio_s": 1695.218,
+   "quiz_s": 2268.375
+  },
+  {
+   "n": 4,
+   "titolo": "Equipaggiamento militare",
+   "inizio_s": 2271.675,
+   "quiz_s": 2577.226
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Civiltà greca, arte e tessuti",
+   "items": [
+    {
+     "p": "Quale periodo della civiltà greca va dal 500 a.C. al 400 a.C. ed è l'età di massimo splendore artistico, di ricchezza e di democrazia?",
+     "a": "Periodo classico",
+     "w": [
+      "Periodo arcaico",
+      "Medioevo ellenico",
+      "Periodo ellenistico"
+     ],
+     "e": "Periodo classico"
+    },
+    {
+     "p": "Che cos'era la polis?",
+     "a": "Una città-stato indipendente con un proprio territorio",
+     "w": [
+      "Un tempio sull'altura",
+      "La piazza del mercato",
+      "Un telaio verticale"
+     ],
+     "e": "Una città-stato indipendente con un proprio territorio"
+    },
+    {
+     "p": "Quale ordine architettonico richiama la caduta verticale e il volume rigido del peplo dorico?",
+     "a": "L'ordine dorico",
+     "w": [
+      "L'ordine ionico",
+      "L'ordine corinzio",
+      "L'ordine ellenistico"
+     ],
+     "e": "L'ordine dorico"
+    },
+    {
+     "p": "Quale strumento rotante munito di un gancio torce il filo nella filatura della lana?",
+     "a": "Il fuso",
+     "w": [
+      "La conocchia",
+      "La spoletta",
+      "Lo strigile"
+     ],
+     "e": "Il fuso"
+    },
+    {
+     "p": "Nel telaio verticale a pesi, che cosa tengono tesi i pesi di pietra o di terracotta?",
+     "a": "I fili verticali",
+     "w": [
+      "I fili orizzontali",
+      "La spoletta",
+      "I montanti"
+     ],
+     "e": "I fili verticali"
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Costume arcaico e classificazione degli abiti",
+   "items": [
+    {
+     "p": "Come si chiamano le vesti cucite, con una forma definita prima di essere indossate?",
+     "a": "Endymata",
+     "w": [
+      "Epiblemata",
+      "Apoptygma",
+      "Kolpos"
+     ],
+     "e": "Endymata"
+    },
+    {
+     "p": "Come si chiamano le vesti drappeggiate, semplici teli avvolti intorno al corpo?",
+     "a": "Epiblemata",
+     "w": [
+      "Endymata",
+      "Exomide",
+      "Zone"
+     ],
+     "e": "Epiblemata"
+    },
+    {
+     "p": "Come si chiama la mantellina ottenuta ripiegando la parte superiore del peplo dorico?",
+     "a": "Apoptygma o diploide",
+     "w": [
+      "Kolpos",
+      "Klaina",
+      "Zone"
+     ],
+     "e": "Apoptygma o diploide"
+    },
+    {
+     "p": "Che cos'è il peplo chiuso?",
+     "a": "Un peplo cucito su un lato, a forma tubolare, fermato in vita da una cintura",
+     "w": [
+      "Un peplo senza cuciture sul lato destro",
+      "Un mantello corto di tessuto pesante",
+      "Una tunica di lino aperta su un fianco"
+     ],
+     "e": "Un peplo cucito su un lato, a forma tubolare, fermato in vita da una cintura"
+    },
+    {
+     "p": "Come sono chiamate le ragazze spartane che portavano il peplo aperto?",
+     "a": "Phainomerides",
+     "w": [
+      "Poderes",
+      "Efebi",
+      "Ancelle"
+     ],
+     "e": "Phainomerides"
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Costume classico ed ellenistico",
+   "items": [
+    {
+     "p": "Quale veste portavano gli uomini per la vita quotidiana nel periodo classico?",
+     "a": "Il chitone corto",
+     "w": [
+      "Il chitone lungo",
+      "Il peplo dorico",
+      "Il coturno"
+     ],
+     "e": "Il chitone corto"
+    },
+    {
+     "p": "Che cos'era l'himation?",
+     "a": "Un ampio telo di lana rettangolare, il mantello principale",
+     "w": [
+      "Una cintura",
+      "Un sandalo da viaggio",
+      "Un cappello di feltro"
+     ],
+     "e": "Un ampio telo di lana rettangolare, il mantello principale"
+    },
+    {
+     "p": "Secondo la leggenda di Erodoto, perché fu imposto alle donne ateniesi il chitone ionico in lino?",
+     "a": "Perché non necessitava di spilli metallici appuntiti",
+     "w": [
+      "Perché costava meno",
+      "Perché era più caldo",
+      "Perché era più corto"
+     ],
+     "e": "Perché non necessitava di spilli metallici appuntiti"
+    },
+    {
+     "p": "Quale mantello, di origine tessala, veniva fissato sulla spalla destra con una fibula?",
+     "a": "La clamide",
+     "w": [
+      "Il tribon",
+      "L'egkyklion",
+      "La klaina"
+     ],
+     "e": "La clamide"
+    },
+    {
+     "p": "Quale effetto creava il panneggio fitto e aderente nel periodo ellenistico?",
+     "a": "L'effetto bagnato sulla pelle",
+     "w": [
+      "L'effetto corazza",
+      "L'effetto a colonna rigida",
+      "L'effetto a strisce"
+     ],
+     "e": "L'effetto bagnato sulla pelle"
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Equipaggiamento militare",
+   "items": [
+    {
+     "p": "Che cosa indossava il soldato in periodo classico sotto la corazza?",
+     "a": "Un corto chitone",
+     "w": [
+      "Un lungo himation",
+      "Un peplo dorico",
+      "Un tribon"
+     ],
+     "e": "Un corto chitone"
+    },
+    {
+     "p": "Che cosa sorreggeva la corazza?",
+     "a": "Ampie bretelle fermate sulle spalle con borchie",
+     "w": [
+      "Una cintura zone",
+      "Una fibula sul petto",
+      "Due spilloni sul fianco"
+     ],
+     "e": "Ampie bretelle fermate sulle spalle con borchie"
+    },
+    {
+     "p": "Che cosa sono gli schinieri?",
+     "a": "Gambali di cuoio che coprono la parte anteriore della gamba",
+     "w": [
+      "Bracciali borchiati",
+      "Pendagli della corazza",
+      "Cimieri degli elmi"
+     ],
+     "e": "Gambali di cuoio che coprono la parte anteriore della gamba"
+    },
+    {
+     "p": "Quale elmo copriva interamente la testa e il volto, lasciando due fessure per gli occhi e la bocca?",
+     "a": "L'elmo corinzio",
+     "w": [
+      "L'elmo attico",
+      "L'elmo frigio",
+      "L'elmo a spazzola"
+     ],
+     "e": "L'elmo corinzio"
+    },
+    {
+     "p": "Qual era l'arma difensiva principale?",
+     "a": "Lo scudo di bronzo",
+     "w": [
+      "La corazza di lana",
+      "L'arco",
+      "Il giavellotto"
+     ],
+     "e": "Lo scudo di bronzo"
+    }
+   ]
+  }
+ }
+}

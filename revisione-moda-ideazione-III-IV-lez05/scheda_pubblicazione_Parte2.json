@@ -1,0 +1,131 @@
+{
+ "materia": "Ideazione, progettazione e industrializzazione dei prodotti di moda",
+ "titolo": "Il costume greco · Parte 2",
+ "durata_s": 1898.5,
+ "argomenti": [
+  {
+   "n": 5,
+   "titolo": "Accessori, capelli e cura del corpo",
+   "inizio_s": 88.6,
+   "quiz_s": 626.665
+  },
+  {
+   "n": 6,
+   "titolo": "Mantelli, figure e ornamenti",
+   "inizio_s": 629.965,
+   "quiz_s": 1658.527
+  }
+ ],
+ "quiz": {
+  "Q5": {
+   "title": "Quiz 5 · Accessori, capelli e cura del corpo",
+   "items": [
+    {
+     "p": "Quale calzatura è un sandalo robusto da viaggio con un intreccio che avvolge il tallone?",
+     "a": "Il krepis",
+     "w": [
+      "L'endromis",
+      "Il coturno",
+      "Gli embades"
+     ],
+     "e": "Il krepis"
+    },
+    {
+     "p": "Quale calzatura era uno stivale sportivo esclusivamente maschile?",
+     "a": "L'endromis",
+     "w": [
+      "Il krepis",
+      "Gli embades",
+      "Il coturno"
+     ],
+     "e": "L'endromis"
+    },
+    {
+     "p": "Quale cappello di feltro, paglia o cuoio, con tesa rigida, si portava contro il sole in viaggio?",
+     "a": "Il petaso",
+     "w": [
+      "Il pileo",
+      "La tholia",
+      "Il berretto frigio"
+     ],
+     "e": "Il petaso"
+    },
+    {
+     "p": "Quale copricapo contro il freddo diede origine al berretto frigio?",
+     "a": "Il pileo",
+     "w": [
+      "Il petaso",
+      "La tholia",
+      "La cicala"
+     ],
+     "e": "Il pileo"
+    },
+    {
+     "p": "Che cosa si cucivano nei lembi delle vesti per favorirne la caduta verticale?",
+     "a": "Piccoli piombini",
+     "w": [
+      "Piccole fibule d'oro",
+      "Strisce di lino",
+      "Nappe gialle"
+     ],
+     "e": "Piccoli piombini"
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · Mantelli, figure e ornamenti",
+   "items": [
+    {
+     "p": "Che cosa comunicava il drappeggio dell'himation?",
+     "a": "Lo status sociale, l'educazione e la professione",
+     "w": [
+      "Soltanto il colore preferito",
+      "Il luogo di nascita",
+      "L'età del cittadino"
+     ],
+     "e": "Lo status sociale, l'educazione e la professione"
+    },
+    {
+     "p": "Quale mantello ruvido e privo di decorazioni adottavano i filosofi?",
+     "a": "Il tribon",
+     "w": [
+      "La chlanis",
+      "La clamide",
+      "L'egkyklion"
+     ],
+     "e": "Il tribon"
+    },
+    {
+     "p": "Con che cosa si cospargevano gli atleti prima della gara?",
+     "a": "Con olio",
+     "w": [
+      "Con vino",
+      "Con argilla",
+      "Con profumo di rosa"
+     ],
+     "e": "Con olio"
+    },
+    {
+     "p": "Nel teatro greco, quale colore delle vesti indicava i personaggi di dubbia moralità?",
+     "a": "Il nero",
+     "w": [
+      "Il rosso",
+      "Il bianco",
+      "Il blu"
+     ],
+     "e": "Il nero"
+    },
+    {
+     "p": "Come si chiama l'ornamento formato dallo sviluppo di linee spezzate delimitate da fasce parallele?",
+     "a": "La greca, o meandro",
+     "w": [
+      "La treccia",
+      "Il cane corrente",
+      "La cicala"
+     ],
+     "e": "La greca, o meandro"
+    }
+   ]
+  }
+ }
+}
