@@ -1,6 +1,10 @@
 {
  "tag": "alb-alimentazione-III-IV-lez16",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -30,6 +34,10 @@
   {
    "quando": "23/12 10:25",
    "testo": "Voci reali integrate e montate: ne mancano solo 2, C_COMPITI e R_MAPPA_FIN (nel testi_voci.json). Appena ci sono e il quiz è approvato (quiz_argomenti_DA_APPROVARE.json) faccio rimontaggio finale, dispensa, controllo e consegna. Sara mi risvegli allora."
+  },
+  {
+   "quando": "24/12 11:36",
+   "testo": "Consegnata lezione 16 Alimenti Parte 1. Da decidere: nome materia (Scienze/Scienza), approvazione quiz, tagli proposti nel rapporto."
   }
  ],
  "domande_sara": [],
@@ -49,7 +57,11 @@
   {
    "quando": "23/12 10:25",
    "testo": "voci reali integrate (23 su 25), video 45m19s a -16,5 LUFS TP -1,5, timbro prof -13,5 dB (orig -13,1). Mancano solo C_COMPITI e R_MAPPA_FIN. Pronti sottotitoli, rimontaggio mappe (jingle nella pausa finale). Attendo le 2 voci e il quiz approvato."
+  },
+  {
+   "quando": "24/12 11:36",
+   "testo": "consegnata su revisione-alb-alimentazione-III-IV-lez16 (cartella scambio/alb-alimentazione-III-IV-lez16): controllo rapido ESITO OK, jingle quiz 0,0 s, rapporto con tagli proposti, anomalie e non verificato. Quiz in attesa di approvazione."
   }
  ],
- "aggiornato": "2026-12-23 10:25:36"
+ "aggiornato": "2026-12-24 11:36:04"
 }
