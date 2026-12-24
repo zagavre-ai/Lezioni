@@ -1,6 +1,6 @@
 # RAPPORTO DI REVISIONE · Laboratori tecnologici ed esercitazioni · «Giacche» · Parte 1
 
-**STATO: BOZZA, NON DEFINITIVA.** Sei voci Kore sono da rifare (vedi sotto, nomi `_R2`): finché non arrivano, il video non va caricato. Tutto il resto è montato e controllato.
+**STATO: consegna con residui dichiarati** (cartamodelli, sottotitoli, controlli non fatti: vedi «NON verificato»). Le sei voci `_R2` sono arrivate e montate.
 
 ## Cosa c'è
 - Video unico, 55 min, 1920×1080, 30 fps, 342 MB circa, in pezzi da 90 MB con sha256. Una sola Parte (sotto i 65 min).
@@ -18,8 +18,9 @@ Trovati dall'agente separato (prima versione): contorni blu notte spessi al post
 Corretti: colore del contorno ripreso dall'originale, titoli arancioni e nomi dei pezzi riletti con OCR e riscritti nel vettoriale, titoli troncati eliminati.
 **Residui, non verificati di nuovo da un secondo controllo:** scarto massimo fino a 3 px su 5 pezzi (soglia 2 px curve, 1,5 px rette non rispettata, le rette non sono state misurate a parte); tacche minute non tutte riprodotte; nomi dei pezzi dall'OCR, non confrontati uno a uno con l'originale; l'elenco puntato sotto le figure non è riprodotto. **Il controllo al millesimo richiesto non è concluso: propongo di passarlo a un'altra chat.** Inoltre i cartamodelli compaiono negli inserti dopo la spiegazione, non sotto le slide della docente mentre parla.
 
-## Voci da rifare (confrontate con i testi, scritte alla master)
-`A1_APPROF` (Kore legge il prompt di stile), `R_FINALE` (frammento «besse ripassiamo»), `COMPITI` («Terzo compito» due volte; «v v» storpiato), `A6_APPROF`, `P_A6`, `P_A8` (sigla «v v» letta «www», codici GI1c/GI1d inghiottiti). Il montaggio usa i file `_R2` appena ci sono.
+## Voci rifatte (R2): trascritte e confrontate con i testi, ora a posto (restano solo errori della mia trascrizione automatica; i codici GI1a–GI1d in P_A8 non sono chiari nella trascrizione, da ascoltare)
+Difetti delle voci originali:
+`A1_APPROF` (Kore legge il prompt di stile), `R_FINALE` (frammento «besse ripassiamo»), `COMPITI` («Terzo compito» due volte; «v v» storpiato), `A6_APPROF`, `P_A6`, `P_A8` (sigla «v v» letta «www», codici GI1c/GI1d inghiottiti). 
 
 ## Anomalie nel materiale della docente
 - Materia: «Tecnico Sistema Moda» nel PDF, «Tecnico Istituto Moda» nel prompt di avvio. Ho usato «Laboratori tecnologici ed esercitazioni».
@@ -42,9 +43,11 @@ Pezzi della docente interi: T1 2,0–270,4 · T2 271,3–492,1 · T3 492,9–797
 
 ## NON verificato
 - Sincronia labbra/voce (non misurata: audio e video del pezzo derivano dallo stesso taglio).
-- Controllo agente separato del §11 sul foglio (non fatto: attendo le voci R2).
+- Controllo separato §11 (agente leggero su foglio e json): nessun difetto bloccante; non verificabili da lui: schede titolo e copertina (non sul foglio), avviso diritti, pixel dei 40 px. Rapporto `controllo_separato.md`. Il difetto segnalato di testo a filo del bordo card (sovrapposizione di card) è stato corretto e il video rifatto.
 - `controllo_jingle.py` e `controllo_finale.py` (non lanciati: richiedono percorsi del vecchio kit).
+- Verifica: soglia 80% = almeno 6 risposte giuste su 7 (nel video e nel json).
+- Quiz da approvare dalla master (`quiz_argomenti.json`).
 - Voci Kore: nomi stranieri e numeri controllati solo con la mia trascrizione, non ascoltati.
 - Sottotitoli: bozza dalla trascrizione automatica con tempi proporzionali per frase, NON fatta col sub_finale.py (manca la sua libreria): da rifare sul video finale. Nella trascrizione restano errori (es. «colpini»).
-- Dispensa: pagine = fotogrammi del video (84 + copertina), formato 832×588 pt circa (rapporto A4, non esattamente 842×595); testo invisibile da OCR.
+- Dispensa: 85 pagine A4 orizzontale = fotogrammi del video (copertina + slide finali di ogni schermata); testo invisibile da OCR italiano (non riletto).
 - Acquerelli piccoli nello schermo degli approfondimenti (immagine intera con margine, ma poco grande).
