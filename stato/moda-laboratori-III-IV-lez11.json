@@ -1,6 +1,10 @@
 {
  "tag": "moda-laboratori-III-IV-lez11",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -18,6 +22,10 @@
   {
    "quando": "23/12 11:50",
    "testo": "BOZZA pronta sul ramo revisione-moda-laboratori-III-IV-lez11 (55 min, una Parte, controllo_rapido ESITO OK, LUFS -16,7). NON definitiva: mancano le 6 voci R2 (A1_APPROF, R_FINALE, COMPITI, A6_APPROF, P_A6, P_A8): appena ci sono monto di nuovo solo i pezzi toccati e consegno. Non ancora fatti/aperti, vedi RAPPORTO_REVISIONE.md: controllo al millesimo dei cartamodelli (l'agente separato ha trovato scarti fino a 3 px, corretti colori/titoli/nomi, il resto da passare a un'altra chat), sottotitoli da rifare sul finale, controllo separato del par.11. Quiz da approvare: quiz_argomenti.json. Mi fermo in attesa."
+  },
+  {
+   "quando": "24/12 10:17",
+   "testo": "CONSEGNATA sul ramo revisione-moda-laboratori-III-IV-lez11: 54,6 min, voci R2 montate, controllo_rapido ESITO OK (-16,7 LUFS, nessuna pausa muta), controllo separato leggero senza difetti bloccanti, card corrette (sovrapposizioni risolte). Residui nel RAPPORTO: cartamodelli senza controllo al millesimo finito (scarti fino a 3 px, da passare ad altra chat), sottotitoli da bozza (da rifare sul finale), controllo_jingle/controllo_finale non lanciati, quiz da approvare. Mi fermo."
   }
  ],
  "domande_sara": [],
@@ -31,5 +39,5 @@
    "testo": "22/12: acquerelli ricevuti, 3 voci su 28. Aspetto le altre 25 (domattina). Non consegno prima. Restano da fare: quiz, cartamodelli vettoriali con controllo, montaggio, dispensa, controlli."
   }
  ],
- "aggiornato": "2026-12-23 11:50:17"
+ "aggiornato": "2026-12-24 10:17:21"
 }
