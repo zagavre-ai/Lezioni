@@ -1,0 +1,50 @@
+{
+ "titolo": "Verifica di sbarramento · Alimenti",
+ "soglia_percento": 80,
+ "domande": [
+  {
+   "testo": "Secondo la classificazione standard dello stato di nutrizione, come viene definito un individuo con un IMC compreso tra 25,0 e 29,9?",
+   "corretta": "Sovrappeso",
+   "errate": [
+    "Normopeso",
+    "Sottopeso",
+    "Obesità moderata (Classe I)",
+    "Obesità severa (Classe II)",
+    "Obesità morbigena (Classe III)"
+   ]
+  },
+  {
+   "testo": "Quale reattivo (o sostanza) deve essere utilizzato in laboratorio per identificare la presenza di proteine e quale colorazione produce?",
+   "corretta": "Reattivo di biureto - colorazione viola",
+   "errate": [
+    "Iodio - colorazione blu-nero",
+    "Reattivo di Fehling - colorazione rossa",
+    "Bromelina - colorazione gialla",
+    "Alizarina - colorazione verde",
+    "Lecitina - macchia traslucida"
+   ]
+  },
+  {
+   "testo": "In una dieta equilibrata e varia, quante porzioni giornaliere sono consigliate per il gruppo di frutta e verdura?",
+   "corretta": "3 - 5 porzioni",
+   "errate": [
+    "2 - 4 porzioni",
+    "6 - 8 porzioni",
+    "Non vi è un limite",
+    "8 - 10 porzioni",
+    "Più di 10 porzioni"
+   ]
+  },
+  {
+   "testo": "Quale tra i seguenti è elencato come uno dei cinque gusti base rilevabili dalla lingua, specificamente legato al glutammato monosodico?",
+   "corretta": "Umami",
+   "errate": [
+    "Mentolato",
+    "Metallico",
+    "Piccante",
+    "Grasso",
+    "Nessuna delle risposte è corretta"
+   ]
+  }
+ ]
+}
