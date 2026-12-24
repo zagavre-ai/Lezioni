@@ -1,0 +1,51 @@
+{
+ "TIT1": {
+  "somiglianza": 1.0,
+  "durata_s": 2.82,
+  "bordo_fine": 0.0,
+  "trascrizione": "Primo argomento. Il contesto storico.",
+  "gruppo": true
+ },
+ "TIT2": {
+  "somiglianza": 1.0,
+  "durata_s": 2.98,
+  "bordo_fine": 0.0,
+  "trascrizione": "Secondo argomento, la moda francese.",
+  "gruppo": true
+ },
+ "TIT3": {
+  "somiglianza": 1.0,
+  "durata_s": 2.67,
+  "bordo_fine": 0.0,
+  "trascrizione": "Terzo argomento, la moda tedesca.",
+  "gruppo": true
+ },
+ "TIT4": {
+  "somiglianza": 1.0,
+  "durata_s": 2.62,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quarto argomento, la moda spagnola.",
+  "gruppo": true
+ },
+ "VERIFICA": {
+  "somiglianza": 1.0,
+  "durata_s": 7.17,
+  "bordo_fine": 0.0,
+  "trascrizione": "Verifica finale. Rispondi alle 8 domande. Per superarla serve almeno l'80%.",
+  "gruppo": true
+ },
+ "TIT5": {
+  "somiglianza": 1.0,
+  "durata_s": 2.83,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quinto argomento. La moda inglese.",
+  "gruppo": true
+ },
+ "RITORNO": {
+  "somiglianza": 1.0,
+  "durata_s": 2.05,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ora torniamo dalla professoressa.",
+  "gruppo": true
+ }
+}
