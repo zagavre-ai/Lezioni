@@ -1,0 +1,72 @@
+{
+ "titolo": "Verifica di sbarramento · Micronutrienti",
+ "soglia": 0.8,
+ "domande": [
+  {
+   "testo": "Come vengono classificati i sali minerali il cui fabbisogno giornaliero è superiore a 100 mg?",
+   "corretta": "Macroelementi",
+   "sbagliate": [
+    "Microelementi",
+    "Oligoelementi",
+    "Vitamine liposolubili",
+    "Fitocomposti",
+    "Fattori vitaminosimili"
+   ]
+  },
+  {
+   "testo": "Quale patologia è causata specificamente dalla carenza di Vitamina D nei bambini?",
+   "corretta": "Rachitismo",
+   "sbagliate": [
+    "Pellagra",
+    "Scorbuto",
+    "Beri-beri",
+    "Anemia perniciosa",
+    "Malattia delle 3 D"
+   ]
+  },
+  {
+   "testo": "Quale di queste vitamine è definita antiemorragica ed è essenziale per la coagulazione del sangue?",
+   "corretta": "Vitamina K",
+   "sbagliate": [
+    "Vitamina A",
+    "Vitamina E",
+    "Vitamina F",
+    "Vitamina Q",
+    "Vitamina B12"
+   ]
+  },
+  {
+   "testo": "Nell'organismo umano adulto, l'acqua rappresenta mediamente quale percentuale del peso corporeo?",
+   "corretta": "60%",
+   "sbagliate": [
+    "45%",
+    "50%",
+    "75%",
+    "85%",
+    "70%"
+   ]
+  },
+  {
+   "testo": "Quale principio attivo, presente nell'aglio, si sviluppa quando questo viene pestato e possiede effetti antibiotici?",
+   "corretta": "Allicina",
+   "sbagliate": [
+    "Carvacrolo",
+    "Capsidiolo",
+    "Tomatina",
+    "Umulone",
+    "Lisozima"
+   ]
+  },
+  {
+   "testo": "Quale fattore antinutrizionale è presente nell'albume d'uovo crudo e impedisce l'assorbimento della biotina?",
+   "corretta": "Avidina",
+   "sbagliate": [
+    "Acido ossalico",
+    "Amigdalina",
+    "Fitati",
+    "Solanina",
+    "Quercetina"
+   ]
+  }
+ ]
+}

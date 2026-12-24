@@ -1,0 +1,282 @@
+{
+ "Q1": {
+  "title": "Quiz · I micronutrienti",
+  "soglia": 0.8,
+  "domande": [
+   {
+    "testo": "Che cosa fanno i micronutrienti?",
+    "opzioni": [
+     "Forniscono molta energia",
+     "Non forniscono energia ma svolgono funzioni indispensabili per il metabolismo",
+     "Servono solo in grandi quantità"
+    ],
+    "corretta": 1,
+    "spiegazione": "Sono principi nutritivi essenziali, necessari in piccole quantità."
+   },
+   {
+    "testo": "Come si chiama la mancanza totale di una vitamina?",
+    "opzioni": [
+     "Avitaminosi",
+     "Ipovitaminosi",
+     "Ipervitaminosi"
+    ],
+    "corretta": 0,
+    "spiegazione": "Avitaminosi: mancanza totale. Ipovitaminosi: carenza parziale."
+   },
+   {
+    "testo": "Che cos’è l’ipervitaminosi?",
+    "opzioni": [
+     "Una carenza parziale",
+     "Un eccesso tossico",
+     "Una mancanza totale"
+    ],
+    "corretta": 1,
+    "spiegazione": "È tipica delle vitamine liposolubili, che si accumulano."
+   },
+   {
+    "testo": "Come si dividono i sali minerali?",
+    "opzioni": [
+     "In liposolubili e idrosolubili",
+     "In macroelementi e microelementi",
+     "In fitocomposti e fattori antinutrizionali"
+    ],
+    "corretta": 1,
+    "spiegazione": "I microelementi si chiamano anche oligoelementi."
+   },
+   {
+    "testo": "Qual è il fabbisogno dei macroelementi?",
+    "opzioni": [
+     "Più di 100 mg (milligrammi) al giorno",
+     "Meno di 100 mg al giorno",
+     "Nessun fabbisogno"
+    ],
+    "corretta": 0,
+    "spiegazione": "I microelementi, invece, sono sotto i 100 mg al giorno."
+   }
+  ]
+ },
+ "Q2": {
+  "title": "Quiz · Le vitamine",
+  "soglia": 0.8,
+  "domande": [
+   {
+    "testo": "Dove si accumulano le vitamine liposolubili?",
+    "opzioni": [
+     "Nel fegato e nel tessuto adiposo",
+     "Nei reni",
+     "Nelle ossa"
+    ],
+    "corretta": 0,
+    "spiegazione": "Sono solubili nei grassi e possono essere accumulate."
+   },
+   {
+    "testo": "Quale malattia causa la carenza di vitamina C?",
+    "opzioni": [
+     "Rachitismo",
+     "Scorbuto",
+     "Pellagra"
+    ],
+    "corretta": 1,
+    "spiegazione": "La vitamina C serve alla sintesi del collagene."
+   },
+   {
+    "testo": "Quale vitamina è essenziale per la coagulazione del sangue?",
+    "opzioni": [
+     "Vitamina K",
+     "Vitamina E",
+     "Vitamina D"
+    ],
+    "corretta": 0,
+    "spiegazione": "La vitamina K è antiemorragica."
+   },
+   {
+    "testo": "Quale vitamina contiene un atomo di cobalto?",
+    "opzioni": [
+     "Vitamina C",
+     "Vitamina B12",
+     "Vitamina PP"
+    ],
+    "corretta": 1,
+    "spiegazione": "La carenza di B12 causa l’anemia perniciosa."
+   },
+   {
+    "testo": "Che cosa provoca nei bambini la carenza di vitamina D?",
+    "opzioni": [
+     "Rachitismo",
+     "Beri-beri",
+     "Scorbuto"
+    ],
+    "corretta": 0,
+    "spiegazione": "Negli adulti provoca l’osteomalacia."
+   }
+  ]
+ },
+ "Q3": {
+  "title": "Quiz · I sali minerali",
+  "soglia": 0.8,
+  "domande": [
+   {
+    "testo": "Quanto pesano i sali minerali, circa, sul peso del corpo?",
+    "opzioni": [
+     "Il 4%",
+     "Il 40%",
+     "Il 14%"
+    ],
+    "corretta": 0,
+    "spiegazione": "Si trovano nelle ossa, nelle sostanze organiche e nei liquidi organici."
+   },
+   {
+    "testo": "Dove si trova il 99% del calcio?",
+    "opzioni": [
+     "Nel sangue",
+     "Nello scheletro",
+     "Nei muscoli"
+    ],
+    "corretta": 1,
+    "spiegazione": "Sotto forma di fosfati e carbonato."
+   },
+   {
+    "testo": "La carenza di quale elemento causa gozzo e cretinismo?",
+    "opzioni": [
+     "Iodio",
+     "Fluoro",
+     "Ferro"
+    ],
+    "corretta": 0,
+    "spiegazione": "Lo iodio fa parte degli ormoni tiroidei."
+   },
+   {
+    "testo": "Quale minerale previene la carie?",
+    "opzioni": [
+     "Potassio",
+     "Fluoro",
+     "Magnesio"
+    ],
+    "corretta": 1,
+    "spiegazione": "Il fluoro è importante per lo smalto dei denti."
+   },
+   {
+    "testo": "Quali ormoni regolano il calcio?",
+    "opzioni": [
+     "Calcitonina e paratormone",
+     "Tiroxina e triiodotironina",
+     "Insulina e glucagone"
+    ],
+    "corretta": 0,
+    "spiegazione": "Sono la calcitonina e il paratormone."
+   }
+  ]
+ },
+ "Q4": {
+  "title": "Quiz · L’acqua",
+  "soglia": 0.8,
+  "domande": [
+   {
+    "testo": "Quanta acqua c’è, circa, in un adulto?",
+    "opzioni": [
+     "Il 30%",
+     "Il 60%",
+     "Il 90%"
+    ],
+    "corretta": 1,
+    "spiegazione": "In un neonato circa il 75%."
+   },
+   {
+    "testo": "Come si distribuisce l’acqua nel corpo?",
+    "opzioni": [
+     "2/3 intracellulare e 1/3 extracellulare",
+     "1/3 intracellulare e 2/3 extracellulare",
+     "Metà e metà"
+    ],
+    "corretta": 0,
+    "spiegazione": "L’acqua extracellulare è quella plasmatica e interstiziale."
+   },
+   {
+    "testo": "Dove si trova il centro della sete?",
+    "opzioni": [
+     "Nei reni",
+     "Nell’ipotalamo",
+     "Nello stomaco"
+    ],
+    "corretta": 1,
+    "spiegazione": "L’ormone antidiuretico (ADH) fa riassorbire acqua nel rene."
+   },
+   {
+    "testo": "Quale acqua è incongelabile?",
+    "opzioni": [
+     "L’acqua legata",
+     "L’acqua libera",
+     "L’acqua endogena"
+    ],
+    "corretta": 0,
+    "spiegazione": "È legata chimicamente alle molecole del tessuto."
+   },
+   {
+    "testo": "Quale acqua serve alla crescita dei microrganismi?",
+    "opzioni": [
+     "L’acqua legata",
+     "L’acqua libera",
+     "Nessuna delle due"
+    ],
+    "corretta": 1,
+    "spiegazione": "Per questo conta nella sicurezza igienica degli alimenti."
+   }
+  ]
+ },
+ "Q5": {
+  "title": "Quiz · Biomolecole, fitocomposti e fattori antinutrizionali",
+  "soglia": 0.8,
+  "domande": [
+   {
+    "testo": "Quale composto si sviluppa quando l’aglio viene pestato?",
+    "opzioni": [
+     "Solanina",
+     "Allicina",
+     "Avidina"
+    ],
+    "corretta": 1,
+    "spiegazione": "L’allicina ha effetti antibiotici e antifungini."
+   },
+   {
+    "testo": "Che cosa fa il lisozima?",
+    "opzioni": [
+     "Lega la biotina",
+     "Rompe la parete di alcuni batteri",
+     "Libera acido cianidrico"
+    ],
+    "corretta": 1,
+    "spiegazione": "Si trova nell’albume d’uovo, nella saliva e nelle lacrime."
+   },
+   {
+    "testo": "Che cosa hanno i radicali liberi?",
+    "opzioni": [
+     "Un elettrone spaiato",
+     "Un atomo di cobalto",
+     "Una parete batterica"
+    ],
+    "corretta": 0,
+    "spiegazione": "Se sono troppi causano stress ossidativo."
+   },
+   {
+    "testo": "Dove si trova la solanina?",
+    "opzioni": [
+     "Nelle mandorle amare",
+     "Nelle parti verdi delle patate",
+     "Nell’albume crudo"
+    ],
+    "corretta": 1,
+    "spiegazione": "È un alcaloide tossico."
+   },
+   {
+    "testo": "Che cosa sono i fattori vitaminosimili?",
+    "opzioni": [
+     "Coenzimi che aiutano il metabolismo",
+     "Molecole che limitano l’assorbimento dei nutrienti",
+     "Vitamine liposolubili"
+    ],
+    "corretta": 0,
+    "spiegazione": "Non hanno il ruolo delle vitamine, ma una funzione simile."
+   }
+  ]
+ }
+}
