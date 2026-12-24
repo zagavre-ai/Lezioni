@@ -1,0 +1,30 @@
+{
+ "B1": {
+  "somiglianza": 1.0,
+  "durata_s": 1.83,
+  "bordo_fine": 0.0,
+  "trascrizione": "Torniamo dalla professoressa.",
+  "gruppo": true
+ },
+ "SP1": {
+  "somiglianza": 1.0,
+  "durata_s": 3.88,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripassiamo insieme quello che abbiamo visto nella parte precedente.",
+  "gruppo": true
+ },
+ "VER1": {
+  "somiglianza": 1.0,
+  "durata_s": 5.98,
+  "bordo_fine": 0.0,
+  "trascrizione": "Verifica finale. Rispondi alle 7 domande. Per superarla serve almeno l'80%.",
+  "gruppo": true
+ },
+ "FIN1": {
+  "somiglianza": 1.0,
+  "durata_s": 4.08,
+  "bordo_fine": 0.0,
+  "trascrizione": "Fine della lezione. Grazie per l'attenzione e buono studio.",
+  "gruppo": true
+ }
+}
