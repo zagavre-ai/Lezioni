@@ -21,7 +21,7 @@ def main():
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{OUT}/lista.txt', '-vn', '-ac', '2', '-ar', '48000', f'{OUT}/audio_tot.wav'], check=True)
     r = subprocess.run(['ffmpeg', '-nostats', '-i', f'{OUT}/audio_tot.wav', '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
     I = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', r)[-1]); print('volume integrato', I)
-    g = -16.0 - I; af = f'volume={g:.2f}dB,alimiter=limit=0.89:level=disabled' if abs(g) > 0.2 else 'anull'
+    g = -16.0 - I; af = f'volume={g:.2f}dB,alimiter=limit=0.6:level=disabled'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{OUT}/lista.txt', '-vf', 'fps=30,format=yuv420p', '-af', af, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', f'{OUT}/{NOME}'], check=True)
     print('fatto', NOME, round(os.path.getsize(f'{OUT}/{NOME}') / 1e6), 'MB', round(t / 60, 1), 'min')
 if __name__ == '__main__': main()

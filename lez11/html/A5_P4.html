@@ -22,7 +22,7 @@ function render(t){let pag=D.slides[0].pag,anyk=false;
   s.cards.forEach(c=>{const p=ease((t-c.t)/0.5);const e=c.el;const on=(t>=c.t&&t<c.tend)&&(t<s.t1);
    e.style.opacity=vis?(on?1:(t>=c.t?0.55:0))*fo*(t>=c.t?1:0):0;if(on)e.style.opacity=fo*p;
    e.style.transform='translateY('+(16*(1-ease((t-c.t)/0.5)))+'px)';e.classList.toggle('on',on&&vis)});
-  s.kw.forEach(k=>{const p=ease((t-k.t-0.3)/0.4);k.el.style.opacity=vis&&t>=s.t0?p*fo:0;if(vis&&t>=k.t&&p>0)anyk=true});});
+  s.kw.forEach(k=>{const p=ease((t-k.t-0.3)/0.4);k.el.style.display=vis?'':'none';k.el.style.opacity=vis&&t>=s.t0?p*fo:0;if(vis&&t>=k.t&&p>0)anyk=true});});
  document.getElementById('pk').style.opacity=anyk?1:0;
  document.getElementById('foot').textContent=MAT+' · Pagina '+pag;}
 </script></body></html>

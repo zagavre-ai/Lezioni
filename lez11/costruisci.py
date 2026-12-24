@@ -43,11 +43,14 @@ def piano():
         p['npag'] = n; pag += n
     return L
 def mix_audio(audio, dur, out):
-    ins = []; flt = []
-    for k, (t, w, db) in enumerate(audio):
+    """mix delle voci/suoni + un letto continuo molto basso (mai pause mute) """
+    ins = ['-stream_loop', '-1', '-i', f'{W}/suoni/bed.wav']; flt = ['[0:a]aresample=48000,aformat=channel_layouts=stereo,volume=20dB[a0]']
+    for k, (t, w, db) in enumerate(audio, 1):
         ins += ['-i', w]; ms = int(round(t * 1000))
+        if 'tic.wav' in w: db += 14
         flt.append(f'[{k}:a]aresample=48000,aformat=channel_layouts=stereo,volume={db}dB,adelay={ms}|{ms}[a{k}]')
-    fc = ';'.join(flt) + ';' + ''.join(f'[a{i}]' for i in range(len(audio))) + f'amix=inputs={len(audio)}:normalize=0:dropout_transition=0,apad=whole_dur={dur:.3f},atrim=0:{dur:.3f}[a]'
+    n = len(audio) + 1
+    fc = ';'.join(flt) + ';' + ''.join(f'[a{i}]' for i in range(n)) + f'amix=inputs={n}:normalize=0:dropout_transition=0,atrim=0:{dur:.3f},apad=whole_dur={dur:.3f}[a]'
     subprocess.run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', fc, '-map', '[a]', '-c:a', 'pcm_s16le', out], check=True)
 def scena(cid, tipo, p):
     n = f'S_{cid}'; pag = p['pag0']
