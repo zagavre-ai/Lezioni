@@ -19,5 +19,29 @@
   "bordo_fine": 0.0,
   "trascrizione": "Verifica finale. Per proseguire, serve rispondere correttamente ad almeno l'80% delle domande.",
   "gruppo": true
+ },
+ "A1_APPROF": {
+  "somiglianza": 0.964,
+  "durata_s": 41.78,
+  "bordo_fine": 0.0,
+  "trascrizione": "Sai qual è la corrente energetica della cellula? È l'ATP, cioè adenosina trifosfato. È formata da una base azotata, l'adenina, da uno zucchero, il ribosio, e da tre gruppi fosfato. Quando la cellula ha bisogno di energia, il legame dell'ultimo gruppo fosfato si rompe. L'ATP diventa ADP, cioè adenosina di fosfato e si libera un gruppo fosfato libero, indicato come PI. Poi il ciclo riparte. L'energia ricavata dai nutrienti serve a legare di nuovo il P all'AD e l'ATP si ricostituisce. Per questo il ciclo. Energetico è un processo circolare."
+ },
+ "A2_KREBS": {
+  "somiglianza": 0.961,
+  "durata_s": 53.84,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il ciclo di Krebs ha tre nomi. Si chiama ciclo di Krebs, dal nome del suo scopritore, Hans Krebs. Si chiama ciclo dell'acido citrico, perché l'acido citrico è il primo intermedio che si forma e si chiama ciclo degli acidi tricarbossilici in sigre. La TCA, perché molti intermedi hanno tre gruppi carbossilici. Il ciclo comincia quando l'acetil Coa, con due atomi di carbonio, si unisce all'acido ossalacetico, con quattro atomi di carbonio, e forma l'acido citrico, con sei atomi di carbonio. Alla fine si rigenera l'ossa acetato e il ciclo può ripartire. Per una molecola di glucosio, il ciclo di Krebs produce 6 NaDH, 2 FADH2 e 2 ATP."
+ },
+ "A3_ENERGIA": {
+  "somiglianza": 0.81,
+  "durata_s": 39.23,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come si misura l'energia degli alimenti? In chilocalie, chilocalie, oppure in joule. J. Una chilocalia è il calore che serve per innalzare di un grado, da 14,5 a 15,5 gradi Celsius, la temperatura di 1000 grammi di acqua distillata. E una chalia equivale a 4,184 kilo, il valore fisiologico netto è glucidi, 4 kcal g, protidi, 4 kcal g, lipidi 9 km, alcol etilico, 7 kcal g."
+ },
+ "A2_LATTICO": {
+  "somiglianza": 0.978,
+  "durata_s": 41.53,
+  "bordo_fine": 0.0,
+  "trascrizione": "Lo sapevi? Con l'ossigeno l'acido piruvico entra nei mitocondri e la fosforilazione ossidativa produce, teoricamente, 38 ATP per molecola di glucosio. Senza ossigeno, per esempio durante uno sforzo muscolare intenso, il piruvato diventa acido lattico e si producono. Soltanto due ATP. L'accumulo di acido lattico nei muscoli causa dolori e crampi. In natura la fermentazione latti è opera dei lattobacilli, che trasformano il lattosio in acido lattico. La fermentazione alcolica, invece, è opera dei lieviti, che trasformano gli zuccheri semplici in alcol letti. e anidride carbonica."
  }
 }
