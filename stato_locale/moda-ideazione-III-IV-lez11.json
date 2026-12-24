@@ -1,6 +1,373 @@
 {
  "tag": "moda-ideazione-III-IV-lez11",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA",
+   "video": "Ideazione_Lez11_Parte1_1080p.mp4",
+   "durata_s": 3600.2,
+   "durata": "60:00.2",
+   "fotogrammi": 108006,
+   "fotogrammi_attesi": 108006,
+   "peso_MB": 224.2,
+   "vtt": "Ideazione_Lez11_Parte1.vtt",
+   "scheda": {
+    "materia": "Ideazione, progettazione e industrializzazione dei prodotti di moda",
+    "titolo": "Il costume medievale · Parte 1",
+    "durata_s": 3600.2,
+    "argomenti": [
+     {
+      "n": 1,
+      "titolo": "Civiltà medievale e società",
+      "inizio_s": 53.539,
+      "quiz_s": 717.016
+     },
+     {
+      "n": 2,
+      "titolo": "Il costume romanico (XI–XII secolo)",
+      "inizio_s": 721.116,
+      "quiz_s": 1523.892
+     },
+     {
+      "n": 3,
+      "titolo": "Dal romanico al gotico e la manifattura della lana",
+      "inizio_s": 1527.992,
+      "quiz_s": 2097.441
+     },
+     {
+      "n": 4,
+      "titolo": "Il costume gotico (XIV secolo)",
+      "inizio_s": 2101.541,
+      "quiz_s": 3049.65
+     },
+     {
+      "n": 5,
+      "titolo": "Ispirazione e design contemporaneo",
+      "inizio_s": 3053.75,
+      "quiz_s": 3317.45
+     }
+    ],
+    "quiz": {
+     "Q1": {
+      "title": "Quiz 1 · Civiltà medievale e società",
+      "items": [
+       {
+        "p": "Quando si avvia la rinascita economica, politica e culturale europea?",
+        "a": "Agli albori dell'XI secolo.",
+        "w": [
+         "Alla fine del XIV secolo.",
+         "Nell'anno 1820.",
+         "Subito dopo la peste nera."
+        ],
+        "e": "La rinascita si avvia agli albori dell'XI secolo, superando l'immobilismo precedente e la paura associata all'anno 1000."
+       },
+       {
+        "p": "Perché le immagini dipinte e scolpite nelle chiese sono così importanti?",
+        "a": "Perché gran parte della popolazione è analfabeta e le immagini raccontano le storie sacre.",
+        "w": [
+         "Perché sostituiscono i documenti dei mercanti.",
+         "Perché servono solo a decorare le piazze.",
+         "Perché mostrano le mode dei sovrani stranieri."
+        ],
+        "e": "Poiché la maggior parte della popolazione è analfabeta, le immagini nelle chiese sono un mezzo di comunicazione visiva fondamentale."
+       },
+       {
+        "p": "Che cos'è l'arazzo di Bayeux?",
+        "a": "Un capolavoro ricamato del 1070, lungo 70 metri e alto 50 centimetri.",
+        "w": [
+         "Un affresco di Giotto nella cappella degli Scrovegni.",
+         "Una scultura in oro e smalto di Godefroid de Huy.",
+         "Una tavola dipinta a tempera del 1342."
+        ],
+        "e": "L'arazzo di Bayeux, ricamato nell'anno 1070, è lungo 70 metri e alto 50 centimetri e illustra la vita del tempo."
+       },
+       {
+        "p": "Quale via di comunicazione sicura percorrono i mercanti?",
+        "a": "La via Francigena.",
+        "w": [
+         "La via Appia.",
+         "La via della seta marittima.",
+         "La via Emilia dei pellegrini romani."
+        ],
+        "e": "I mercanti percorrono vie sicure come la via Francigena, espandendo i commerci fino ai mercati europei e asiatici."
+       },
+       {
+        "p": "Come si esprimono i ricchi mercanti nel vestire?",
+        "a": "Con il lusso e la quantità delle stoffe impiegate.",
+        "w": [
+         "Con abiti semplici e logori.",
+         "Con la camicia e le braghe di tela grezza.",
+         "Con le sole sopravvesti del clero."
+        ],
+        "e": "I ricchi mercanti manifestano la propria affermazione sociale attraverso il lusso e la quantità delle stoffe; le classi popolari vestono abiti semplici e logori."
+       }
+      ]
+     },
+     "Q2": {
+      "title": "Quiz 2 · Il costume romanico (XI–XII secolo)",
+      "items": [
+       {
+        "p": "Che cos'è la crosna nell'abbigliamento maschile dell'XI secolo?",
+        "a": "Un caldo mantello foderato di pellami comuni o pregiati.",
+        "w": [
+         "Una camicia di tela finissima lunga fino ai piedi.",
+         "Un copricapo di feltro.",
+         "Un indumento aderente di due pezzi per le gambe."
+        ],
+        "e": "La crosna è un caldo mantello foderato di pellami comuni o pregiati come il vaio, la martora e l'ermellino."
+       },
+       {
+        "p": "Che cosa sono le calze-brache?",
+        "a": "Indumenti aderenti formati da due pezzi distinti che fasciano le gambe.",
+        "w": [
+         "Scarpe con punte lunghissime.",
+         "Mantelli impermeabili.",
+         "Cappucci di maglia."
+        ],
+        "e": "Le calze-brache sono formate da due pezzi distinti che fasciano le gambe e si collegano sul bacino."
+       },
+       {
+        "p": "Che cos'è lo scapolare indossato dai cavalieri?",
+        "a": "Un capo con aperture sui fianchi che mostra sul petto lo stemma di famiglia.",
+        "w": [
+         "Una borsa di pelle appesa alla cintura.",
+         "Un velo di lino per le spose.",
+         "Una scarpa di seta con suola di sughero."
+        ],
+        "e": "I cavalieri indossano lo scapolare, un capo con aperture sui fianchi che mostra sul petto lo stemma di famiglia."
+       },
+       {
+        "p": "Quale significato ha il colore blu dal dodicesimo secolo?",
+        "a": "Diventa colore nobiliare e regale.",
+        "w": [
+         "Indica la codardia e la pazzia.",
+         "Richiama il boia e la marginalità.",
+         "Resta un colore di scarso valore."
+        ],
+        "e": "Il blu, considerato inizialmente di scarso valore, dal dodicesimo secolo diventa colore nobiliare e regale."
+       },
+       {
+        "p": "Che cos'è la chainse?",
+        "a": "Una camicia di tela finissima lunga fino ai piedi.",
+        "w": [
+         "Un soprabito foderato di pelliccia.",
+         "Una piccola borsa appesa alla cintura.",
+         "Un mantello impermeabile."
+        ],
+        "e": "Sotto gli abiti si indossa la chainse, una camicia di tela finissima lunga fino ai piedi."
+       }
+      ]
+     },
+     "Q3": {
+      "title": "Quiz 3 · Dal romanico al gotico e la manifattura della lana",
+      "items": [
+       {
+        "p": "In quali aree si concentra la lavorazione della lana, motore economico europeo?",
+        "a": "In Inghilterra, nelle Fiandre e in Italia.",
+        "w": [
+         "Solo nel Mediterraneo orientale.",
+         "In Spagna e in Portogallo.",
+         "Nell'Europa del Nord e in Russia."
+        ],
+        "e": "L'industria tessile è il motore economico europeo, concentrata in Inghilterra, nelle Fiandre e in Italia."
+       },
+       {
+        "p": "Come si lava la lana grezza nella fase di lavatura?",
+        "a": "Con acqua calda, sapone, urina e liscivia.",
+        "w": [
+         "Con acqua fredda e sale.",
+         "Con bastoni e scuotimenti.",
+         "Con pettini metallici."
+        ],
+        "e": "La lavatura si esegue con acqua calda, sapone, urina e liscivia per eliminare il grasso naturale della tosatura."
+       },
+       {
+        "p": "Che cos'è la follatura?",
+        "a": "Un processo di infeltrimento in vasche d'acqua che rende il panno compatto e impermeabile.",
+        "w": [
+         "La selezione iniziale della lana grezza.",
+         "La rimozione dei nodi residui.",
+         "L'eliminazione della peluria in eccesso."
+        ],
+        "e": "La follatura è il processo di infeltrimento in vasche d'acqua per rendere il panno compatto e impermeabile."
+       },
+       {
+        "p": "A che cosa serve la cardatura?",
+        "a": "A districare e allineare le fibre corte con pettini metallici.",
+        "w": [
+         "A colorare i tessuti.",
+         "A intrecciare i fili al telaio.",
+         "A purificare le fibre al sole."
+        ],
+        "e": "La cardatura si svolge con pettini metallici per districare e allineare le fibre corte."
+       },
+       {
+        "p": "Qual è l'ultima operazione della manifattura della lana?",
+        "a": "La tintura, affidata a maestri tintori.",
+        "w": [
+         "La cernita.",
+         "La battitura.",
+         "La filatura."
+        ],
+        "e": "La tintura è l'ultima e complessa operazione, affidata a maestri tintori per colorare i tessuti con pigmenti preziosi."
+       }
+      ]
+     },
+     "Q4": {
+      "title": "Quiz 4 · Il costume gotico (XIV secolo)",
+      "items": [
+       {
+        "p": "Che cos'è il mi-parti o abito divisato?",
+        "a": "Un abito con tessuti di colori diversi per le due metà dello stesso capo.",
+        "w": [
+         "Un corpetto imbottito e trapuntato.",
+         "Una scarpa con la punta lunga.",
+         "Un cappuccio di maglia."
+        ],
+        "e": "Il mi-parti, o abito divisato, usa tessuti di colori diversi per le due metà dello stesso capo."
+       },
+       {
+        "p": "Come si chiamano i bottoni dell'abbigliamento gotico?",
+        "a": "Pomelli o maspilli.",
+        "w": [
+         "Scarselle.",
+         "Fimbrie.",
+         "Smerli."
+        ],
+        "e": "I bottoni sono chiamati pomelli o maspilli, prima ornamentali e poi funzionali."
+       },
+       {
+        "p": "Che cos'è il farsetto o zuparello?",
+        "a": "Un corpetto imbottito e trapuntato che modella il busto e sostiene le calze.",
+        "w": [
+         "Una sopravveste ampia con maniche aperte.",
+         "Un lungo abito civile drappeggiato.",
+         "Un copricapo con la punta allungata."
+        ],
+        "e": "Il farsetto, o zuparello, è un corpetto imbottito e trapuntato che modella il busto e sostiene le calze."
+       },
+       {
+        "p": "Come sono le scarpe polonais?",
+        "a": "Hanno punte lunghissime riempite di crine.",
+        "w": [
+         "Hanno alti zoccoli di legno.",
+         "Sono di seta con suola di sughero.",
+         "Hanno la punta tonda e bassa."
+        ],
+        "e": "Le scarpe polonais hanno punte lunghissime riempite di crine."
+       },
+       {
+        "p": "Che cos'è la cipriana?",
+        "a": "Un abito raffinato con scollatura pronunciata e maniche pendenti che toccano il suolo.",
+        "w": [
+         "Una veste informale in lana o cotone.",
+         "Un panno di lino bianco ripiegato.",
+         "Un cappotto con ampio cappuccio."
+        ],
+        "e": "La cipriana è un abito raffinato con scollatura pronunciata e maniche pendenti che toccano il suolo."
+       }
+      ]
+     },
+     "Q5": {
+      "title": "Quiz 5 · Ispirazione e design contemporaneo",
+      "items": [
+       {
+        "p": "Che cosa offre la ricca iconografia medievale alla moda contemporanea?",
+        "a": "Straordinari spunti di ispirazione.",
+        "w": [
+         "Soltanto regole da copiare.",
+         "Nessun elemento utile.",
+         "Soltanto tessuti antichi da riprodurre."
+        ],
+        "e": "La ricca iconografia medievale, tramandata da miniature e codici, offre straordinari spunti di ispirazione per la moda contemporanea."
+       },
+       {
+        "p": "Quale stilista è citato come esempio di ricerca storica fusa con il design d'avanguardia?",
+        "a": "Stephan Janson.",
+        "w": [
+         "Giotto.",
+         "Wiligelmo.",
+         "Benedetto Antelami."
+        ],
+        "e": "Tra gli stilisti moderni spicca Stephan Janson, che fonde ricerca storica e design d'avanguardia."
+       },
+       {
+        "p": "Che cosa riprendono i capi della collezione ispirata al medioevo?",
+        "a": "Panneggi fluidi, cappotti con ampi cappucci e blocchi di colore intensi.",
+        "w": [
+         "Solo abiti cortissimi e senza maniche.",
+         "Soltanto strascichi lunghi.",
+         "Soltanto cinture preziose."
+        ],
+        "e": "Gli elementi del passato tornano in abiti dai panneggi fluidi, caldi cappotti con ampi cappucci e blocchi di colore intensi."
+       },
+       {
+        "p": "Come sono le calzature attuali che riprendono l'epoca?",
+        "a": "Scarpe con tacchi a zeppa geometrici e forti contrasti cromatici.",
+        "w": [
+         "Scarpe con la punta riempita di crine.",
+         "Zoccoli di legno senza tacco.",
+         "Scarpe di seta con suola di sughero."
+        ],
+        "e": "Le calzature attuali propongono scarpe con tacchi a zeppa geometrici e forti contrasti cromatici."
+       },
+       {
+        "p": "Da che cosa è ispirata la palette della collezione?",
+        "a": "Dai pigmenti del passato, in tonalità come verde salvia, tiglio, malva e blu ardesia.",
+        "w": [
+         "Dai colori fluorescenti attuali.",
+         "Solo dal bianco e dal nero.",
+         "Dai colori dei tessuti sintetici."
+        ],
+        "e": "La palette si ispira ai pigmenti del passato: verde salvia, tiglio, grigio-verde, malva e blu ardesia."
+       }
+      ]
+     }
+    }
+   },
+   "timeline": [
+    [
+     "T1",
+     53.539,
+     5.4
+    ],
+    [
+     "Q1",
+     717.016,
+     4.6
+    ],
+    [
+     "T2",
+     721.116,
+     5.4
+    ],
+    [
+     "T3",
+     1527.992,
+     5.4
+    ],
+    [
+     "T4",
+     2101.541,
+     5.4
+    ],
+    [
+     "T5",
+     3053.75,
+     5.4
+    ],
+    [
+     "GL",
+     3321.55,
+     83.04
+    ],
+    [
+     "RF",
+     3404.09,
+     63.566
+    ]
+   ]
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -21,7 +388,11 @@
   {
    "quando": "23/12 20:03",
    "testo": "avvio 23/12 sera, modello Gonna"
+  },
+  {
+   "quando": "24/12 14:05",
+   "testo": "Consegnata sul ramo revisione-moda-ideazione-III-IV-lez11. Controllo rapido ESITO OK. Una sola Parte, 60 min. Difetto noto da decidere: card-elenco con iniziale minuscola (vedi RAPPORTO). Pronuncia dei nomi stranieri non verificata all'ascolto."
   }
  ],
- "aggiornato": "2026-12-23 21:34:01"
+ "aggiornato": "2026-12-24 14:05:07"
 }
