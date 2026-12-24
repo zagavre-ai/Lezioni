@@ -25,8 +25,8 @@ def tempi_frasi(nome,lead=0.25):
     for l in L: out.append(round(t/s*tot,3)); t+=l
     return out
 # ---------------- immagini ----------------
-IMGMAP=dict(COPERTINA='IMG_COPERTINA',A1='IMG_TERME',A2='IMG_SETA',A3='IMG_TOGA',A4='IMG_CAPSAE',A5='IMG_PRIMAPORTA',A6='IMG_TUNICHE',A7='IMG_LORICA',A8='IMG_GIOIELLI',A9='IMG_VESTIZIONE',
-            R2='IMG_MANTELLI',R3='IMG_STOLA',R5='IMG_CALZATURE',R1='IMG_SETA',R4='IMG_PRIMAPORTA',R6='IMG_VESTIZIONE')
+IMGMAP=dict(COPERTINA='IMG_COPERTINA',A1='IMG_TERME',A2='IMG_SETA',A3='IMG_TOGA',A4='IMG_CAPSAE',A5='IMG_LORICA',A6='IMG_TUNICHE',A7='IMG_LORICA',A8='IMG_GIOIELLI',A9='IMG_VESTIZIONE',
+            R2='IMG_MANTELLI',R3='IMG_STOLA',R5='IMG_CALZATURE',R1='IMG_SETA',R6='IMG_VESTIZIONE')
 def img_url(k,w=0,h=0):
     n=IMGMAP.get(k)
     for e in ('png','jpg','jpeg','webp'):
