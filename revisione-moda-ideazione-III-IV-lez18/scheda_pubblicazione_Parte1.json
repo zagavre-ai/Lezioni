@@ -1,0 +1,192 @@
+{
+ "materia": "Ideazione, progettazione e industrializzazione dei prodotti di moda",
+ "titolo": "Il costume del ’700 · Parte 1",
+ "durata_s": 3099.69,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Il Settecento: contesto e Reggenza",
+   "inizio_s": 36.718,
+   "quiz_s": 1263.083
+  },
+  {
+   "n": 2,
+   "titolo": "Rococò",
+   "inizio_s": 1266.683,
+   "quiz_s": 1875.815
+  },
+  {
+   "n": 3,
+   "titolo": "Neoclassicismo e costume veneziano",
+   "inizio_s": 1879.415,
+   "quiz_s": 3096.045
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Il Settecento: contesto e Reggenza",
+   "items": [
+    {
+     "p": "Quali due grandi eventi di risonanza storica si verificano nel Settecento?",
+     "a": "La prima rivoluzione industriale e l'affermazione dell'Illuminismo.",
+     "w": [
+      "La scoperta dell'America e la Riforma protestante.",
+      "La caduta dell'Impero romano e le crociate.",
+      "Le guerre napoleoniche e l'Unità d'Italia."
+     ],
+     "e": "La prima rivoluzione industriale (macchina a vapore e spoletta mobile) e l'Illuminismo, culminato nell'Enciclopedia di Diderot e d'Alembert."
+    },
+    {
+     "p": "Da chi prende il nome lo stile della Reggenza?",
+     "a": "Da Filippo d'Orléans, reggente tra il 1715 e il 1722 per il sovrano ancora minorenne.",
+     "w": [
+      "Da Luigi XVI, reggente durante la Rivoluzione francese.",
+      "Dalla marchesa di Pompadour, reggente del regno di Luigi XV.",
+      "Da Napoleone Bonaparte, reggente durante il Consolato."
+     ],
+     "e": "Il periodo prende il nome dalla reggenza di Filippo d'Orléans, tra il 1715 e il 1722."
+    },
+    {
+     "p": "Quali sono i tre pezzi dell'abbigliamento maschile della Reggenza?",
+     "a": "Giustacuore (marsina), veste (sottomarsina) e culottes (calzoni).",
+     "w": [
+      "Frac, redingote e pantalon.",
+      "Tabarro, soggolo e larva.",
+      "Carmagnola, gilet a righe e berretto frigio."
+     ],
+     "e": "Lo schema in tre pezzi è giustacuore o marsina, veste o sottomarsina e culottes o calzoni."
+    },
+    {
+     "p": "Che cos'è la parrucca Ramilies?",
+     "a": "Una parrucca con i capelli pettinati all'indietro e raccolti in un lungo codino fermato da due fiocchi neri.",
+     "w": [
+      "Una parrucca con i capelli divisi in tre ciocche arricciate in su, di origine militare.",
+      "Una parrucca con il codino inserito in un sacchetto di seta nera.",
+      "Una parrucca corta con un nastro nero detto solitaire attorno al collo."
+     ],
+     "e": "La Ramilies fu introdotta dopo la vittoria militare del 1706."
+    },
+    {
+     "p": "Come si caratterizza la robe volante?",
+     "a": "È un abito fluttuante con ampie e morbide pieghe sulla schiena, le pieghe Watteau.",
+     "w": [
+      "È un abito rigido con il corsetto e la chiusura a bottoni sul davanti.",
+      "È un abito in leggera mussola bianca, senza corsetto, stretto da una fascia colorata.",
+      "È un abito corto con una piccola baschina posteriore."
+     ],
+     "e": "La robe volante (negligé, contouche, andrienne in Italia) ha pieghe morbide che scendono dalle spalle: le robe à plis Watteau."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Rococò",
+   "items": [
+    {
+     "p": "Da quale termine francese deriva il nome Rococò?",
+     "a": "Da rocaille, che descrive decorazioni asimmetriche ispirate a conchiglie e rocce naturali.",
+     "w": [
+      "Da rococo-ré, il nome del primo sarto di corte.",
+      "Da roc-à-cour, che indica il cortile del palazzo reale.",
+      "Da rocambole, il dolce preferito della marchesa di Pompadour."
+     ],
+     "e": "Rococò viene dal francese rocaille."
+    },
+    {
+     "p": "Quali sono i tre componenti dell'habit à la française maschile?",
+     "a": "Giustacuore o marsina, gilet o sottomarsina e culottes.",
+     "w": [
+      "Frac, redingote e calzoni lunghi.",
+      "Tabarro, mantellina e maschera.",
+      "Carmagnola, panciotto e berretto frigio."
+     ],
+     "e": "L'habit à la française si basa su una struttura formale in tre pezzi, indossata nelle occasioni cerimoniali di corte."
+    },
+    {
+     "p": "Che cos'è la pièce d'estomac?",
+     "a": "La pettorina rigida che copre il busto, decorata con una fila di fiocchi detta échelles de rubans.",
+     "w": [
+      "Il volant di pizzo a strati che termina le maniche al gomito.",
+      "La sottostruttura di stecche di balena che sostiene la gonna.",
+      "La mantellina di seta munita di cappuccio."
+     ],
+     "e": "La pettorina, nota come pièce d'estomac, è decorata con le échelles de rubans."
+    },
+    {
+     "p": "Che funzione ha il panier nell'abito femminile?",
+     "a": "Sostiene l'ampiezza della gonna: allarga i fianchi e si appiattisce sul davanti.",
+     "w": [
+      "Stringe la vita con stecche di balena rendendo il busto rigido.",
+      "Copre il busto con una fila di fiocchi decorativi.",
+      "Protegge dal freddo come una mantellina."
+     ],
+     "e": "Il panier è una sottostruttura rigida di rami o osso di balena che allarga i fianchi."
+    },
+    {
+     "p": "Che cosa simboleggia la figura del cicisbeo sotto Luigi XV?",
+     "a": "Una vita cortigiana raffinata e dedita allo svago.",
+     "w": [
+      "La severità dell'etichetta di corte.",
+      "La nascita della borghesia industriale.",
+      "L'ideale di semplicità del Neoclassicismo."
+     ],
+     "e": "Sotto Luigi XV la moda rispecchia l'ideale di una vita cortigiana raffinata e dedita allo svago, simboleggiata dal cicisbeo."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Neoclassicismo e costume veneziano",
+   "items": [
+    {
+     "p": "Da che cosa fu stimolata la nascita del Neoclassicismo a partire dal 1774?",
+     "a": "Dalle scoperte archeologiche di Ercolano e Pompei.",
+     "w": [
+      "Dalla scoperta dell'America.",
+      "Dai commerci con la Compagnia delle Indie.",
+      "Dalla pubblicazione dell'Enciclopedia."
+     ],
+     "e": "Con Luigi XVI e Maria Antonietta il Neoclassicismo è stimolato dalle scoperte archeologiche di Ercolano e Pompei."
+    },
+    {
+     "p": "Quali sono i due capispalla maschili del Neoclassicismo?",
+     "a": "Il frac e la redingote.",
+     "w": [
+      "Il giustacuore e la veste.",
+      "Il tabarro e il tabarrino.",
+      "La carmagnola e il pantalon."
+     ],
+     "e": "Nel guardaroba maschile si impone l'influenza inglese con il frac e la redingote."
+    },
+    {
+     "p": "Che cos'è la chemise à la reine?",
+     "a": "Un abito in leggera mussola bianca introdotto nel 1783, privo di corsetto rigido e stretto in vita da una fascia colorata.",
+     "w": [
+      "Un abito con panier ellittico e pieghe Watteau.",
+      "Una giacchetta aderente con una piccola baschina posteriore.",
+      "Una sopraveste drappeggiata sul retro in tre parti con cordoncini."
+     ],
+     "e": "È uno dei modelli femminili di questa fase, insieme alla robe à la polonaise e alla robe à l'anglaise."
+    },
+    {
+     "p": "Che cosa indossa il maestro di danza nel dipinto di Pietro Longhi del 1741?",
+     "a": "Una velada aderente al busto con ampie pieghe posteriori.",
+     "w": [
+      "Un frac scuro con il colletto alto.",
+      "Una carmagnola e un berretto frigio.",
+      "Una veste patrizia con la stola."
+     ],
+     "e": "Nel dipinto della lezione di danza il maestro indossa una velada, mentre il suonatore di violino porta una modesta marsina."
+    },
+    {
+     "p": "Che cosa indossano i patrizi veneziani nelle occasioni ufficiali?",
+     "a": "La veste patrizia, una toga in damasco scuro con la stola sulla spalla.",
+     "w": [
+      "La bauta con il tabarro e la larva.",
+      "Il frac con la redingote.",
+      "La carmagnola con il berretto frigio."
+     ],
+     "e": "Le occasioni ufficiali impongono ancora ai patrizi la tradizionale veste patrizia."
+    }
+   ]
+  }
+ }
+}
