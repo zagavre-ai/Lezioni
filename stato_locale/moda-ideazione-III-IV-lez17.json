@@ -1,6 +1,17 @@
 {
  "tag": "moda-ideazione-III-IV-lez17",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA",
+   "video": "Ideazione_Lez17_Parte1_1080p.mp4",
+   "durata_s": 3686.6,
+   "durata": "61:26.6",
+   "fotogrammi": 110595,
+   "fotogrammi_attesi": 110598,
+   "peso_MB": 353.5,
+   "vtt": "Ideazione_Lez17_Parte1_1080p.vtt"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -25,7 +36,15 @@
   {
    "quando": "23/12 20:24",
    "testo": "20:50 voci/immagini/quiz richiesti alla master. Fatto: trascrizione, 114 card con tempi, 51 pagine slide, motore pezzi prof (tondo, pause, audio). In corso: rendering dei 6 pezzi della prof. Poi: schede blu, mappe BES, approfondimenti con segnaposto; voci attese domattina."
+  },
+  {
+   "quando": "25/12 22:27",
+   "testo": "x"
+  },
+  {
+   "quando": "25/12 22:27",
+   "testo": "Consegna sul ramo revisione-moda-ideazione-III-IV-lez17. 61,4 min, 353 MB, CRF 20 (con 19 pesava 419 MB). Controllo rapido ESITO OK, -16,4 LUFS, picco -2,1. Scatto quiz +0,02/+0,04 s. Da riascoltare le voci. Vedi RAPPORTO_REVISIONE.md."
   }
  ],
- "aggiornato": "2026-12-24 10:53:07"
+ "aggiornato": "2026-12-25 22:27:07"
 }
