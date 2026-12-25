@@ -1,0 +1,314 @@
+{
+ "materia": "Ideazione, progettazione e industrializzazione dei prodotti di moda",
+ "titolo": "Il ’600 europeo · Parte 1",
+ "durata_s": 3686.6,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Il costume spagnolo",
+   "inizio_s": 152.66,
+   "quiz_s": 931.323
+  },
+  {
+   "n": 2,
+   "titolo": "Il costume olandese",
+   "inizio_s": 1006.323,
+   "quiz_s": 1422.508
+  },
+  {
+   "n": 3,
+   "titolo": "Il costume inglese",
+   "inizio_s": 1497.508,
+   "quiz_s": 2150.555
+  },
+  {
+   "n": 4,
+   "titolo": "Il costume francese",
+   "inizio_s": 2225.555,
+   "quiz_s": 2900.518
+  },
+  {
+   "n": 5,
+   "titolo": "La reinterpretazione contemporanea",
+   "inizio_s": 2975.518,
+   "quiz_s": 3189.408
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Il costume spagnolo",
+   "items": [
+    {
+     "p": "Che cosa eredita la moda spagnola del Seicento dal secolo precedente?",
+     "a": "Una struttura rigida e innaturale che altera le proporzioni del corpo",
+     "w": [
+      "Una linea morbida, priva di costrizioni fisiche",
+      "La silhouette a botte, senza verdugale",
+      "Un completo maschile con giustacuore e culottes"
+     ],
+     "ref": "La moda spagnola eredita dal 1500 una struttura rigida e innaturale che altera le proporzioni del corpo umano."
+    },
+    {
+     "p": "Come si chiama il telaio metallico su cui è montata la gorgiera femminile?",
+     "a": "El rabado",
+     "w": [
+      "Il tambour",
+      "La golilla",
+      "La criade"
+     ],
+     "ref": "La gorgiera è montata sul telaio metallico chiamato el rabado."
+    },
+    {
+     "p": "Che cos'è la golilla?",
+     "a": "Un colletto montante dalle dimensioni ridotte",
+     "w": [
+      "Una gabbia interna per sostenere la gonna",
+      "Un calzone a palloncino ricamato",
+      "Una corta cappa appoggiata sulle spalle"
+     ],
+     "ref": "La golilla è il colletto montante dalle dimensioni ridotte, che sostituisce la gorgiera."
+    },
+    {
+     "p": "Fino a quale anno resiste in Spagna il verdugale?",
+     "a": "Fino al 1630",
+     "w": [
+      "Fino al 1602",
+      "Fino al 1649",
+      "Fino al 1661"
+     ],
+     "ref": "In Spagna il verdugale resiste fino al 1630, nonostante fosse già in disuso nel resto d'Europa."
+    },
+    {
+     "p": "Com'è il verdugale a tambour?",
+     "a": "Piatto sul davanti e sporgente sui fianchi",
+     "w": [
+      "Conico e uguale da ogni lato",
+      "Morbido e privo di struttura",
+      "Con lo strascico sostenuto dalla criade"
+     ],
+     "ref": "Il tambour è piatto sul davanti e sporgente sui fianchi, con proporzioni gigantesche."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Il costume olandese",
+   "items": [
+    {
+     "p": "Chi guida la società olandese del Seicento?",
+     "a": "La ricca borghesia mercantile",
+     "w": [
+      "La corte reale",
+      "Il clero",
+      "I puritani"
+     ],
+     "ref": "In Olanda, priva di corte reale, la ricca borghesia mercantile assume la guida della società."
+    },
+    {
+     "p": "In quale anno viene fondata la Compagnia delle Indie Orientali?",
+     "a": "Nel 1602",
+     "w": [
+      "Nel 1618",
+      "Nel 1620",
+      "Nel 1661"
+     ],
+     "ref": "La Compagnia delle Indie Orientali è fondata nel 1602."
+    },
+    {
+     "p": "Che cosa sono i rhingrave?",
+     "a": "Calzoni estremamente ampi, simili a gonne arricciate",
+     "w": [
+      "Colletti piatti di lino ricamato",
+      "Ornamenti di pizzo sotto il ginocchio",
+      "Una sopraveste scura aperta davanti"
+     ],
+     "ref": "I rhingrave sono calzoni estremamente ampi, simili a gonne arricciate, indossati sopra calzoncini aderenti."
+    },
+    {
+     "p": "Come si chiama la sopraveste scura, aperta davanti e a forma di campana?",
+     "a": "Vlieger",
+     "w": [
+      "Manteau",
+      "Canons",
+      "Golilla"
+     ],
+     "ref": "La vlieger è la sopraveste scura e aperta sul davanti, che scende dalle spalle con foggia a campana."
+    },
+    {
+     "p": "Quale silhouette ha l'abito femminile olandese?",
+     "a": "La linea a botte, senza verdugale",
+     "w": [
+      "Una forma conica sostenuta dal verdugale",
+      "Una gonna piatta davanti e sporgente sui fianchi",
+      "Una veste con strascico sostenuto dalla criade"
+     ],
+     "ref": "L'abito femminile olandese ha la linea volumetrica a botte, priva del verdugale spagnolo."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Il costume inglese",
+   "items": [
+    {
+     "p": "Chi guida il Commonwealth dopo la decapitazione di Carlo I Stuart?",
+     "a": "Il puritano Oliver Cromwell",
+     "w": [
+      "Carlo II Stuart",
+      "Luigi XIV",
+      "Enrico IV"
+     ],
+     "ref": "La decapitazione di Carlo I Stuart nel 1649 segna l'inizio del Commonwealth guidato dal puritano Oliver Cromwell."
+    },
+    {
+     "p": "Come si chiamano i sostenitori del re, dallo stile elegante e sofisticato?",
+     "a": "Cavalieri",
+     "w": [
+      "Puritani",
+      "Cortigiani di Versailles",
+      "Mercanti"
+     ],
+     "ref": "I sostenitori del re, chiamati cavalieri, prediligono uno stile estremamente sofisticato ed elegante."
+    },
+    {
+     "p": "Come si vestono i puritani?",
+     "a": "Vesti senza decorazioni, colletti di lino bianco e cappelli a calotta alta",
+     "w": [
+      "Farsetti attillati con maniche vaporose e grandi colletti flosci",
+      "Stivali con risvolti a imbuto e cappelli con piume vistose",
+      "Parrucche voluminose e tricorno"
+     ],
+     "ref": "I puritani scelgono vesti prive di decorazioni, con colletti lineari di lino bianco e cappelli a calotta alta privi di piume."
+    },
+    {
+     "p": "Quale cappello si diffonde con Carlo II Stuart?",
+     "a": "Il tricorno, nero a tre punte",
+     "w": [
+      "Il cappello a calotta alta senza piume",
+      "Il cappello di feltro a cono",
+      "Il cappello con piume vistose"
+     ],
+     "ref": "Con la restaurazione si diffonde il tricorno, il cappello nero a tre punte spesso tenuto sotto il braccio."
+    },
+    {
+     "p": "Come si chiama lo stile disinvolto e apparentemente trascurato, portato dall'influenza francese?",
+     "a": "Deshabillé",
+     "w": [
+      "Vlieger",
+      "Verdugale",
+      "Rhingrave"
+     ],
+     "ref": "L'influenza francese favorisce uno stile più disinvolto e apparentemente trascurato, definito deshabillé."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Il costume francese",
+   "items": [
+    {
+     "p": "Tra quali anni regna Enrico IV?",
+     "a": "Tra il 1594 e il 1610",
+     "w": [
+      "Tra il 1610 e il 1643",
+      "Tra il 1625 e il 1649",
+      "Tra il 1643 e il 1661"
+     ],
+     "ref": "Il regno di Enrico IV va dal 1594 al 1610."
+    },
+    {
+     "p": "Che cosa limitano le leggi suntuarie sotto Enrico IV?",
+     "a": "L'importazione di stoffe costose e l'ostentazione di oro e argento",
+     "w": [
+      "L'uso delle parrucche",
+      "La lunghezza dei calzoni",
+      "L'uso dei colletti di pizzo"
+     ],
+     "ref": "Le leggi suntuarie limitano l'importazione di stoffe costose e l'ostentazione di oro e argento."
+    },
+    {
+     "p": "Quali sono i tre elementi del completo maschile moderno sotto Luigi XIV?",
+     "a": "Giustacuore, gilet senza maniche e culottes",
+     "w": [
+      "Farsetto, brache e cappa",
+      "Giubbone, camicia d'argento e golilla",
+      "Casacca, rhingrave e stivali alti"
+     ],
+     "ref": "Il completo maschile moderno si compone di giustacuore, gilet o veste privo di maniche e culottes attillate."
+    },
+    {
+     "p": "Perché diventa celebre la parrucca monumentale?",
+     "a": "Il re la usa per nascondere la calvizie precoce ed è simbolo di prestigio sociale",
+     "w": [
+      "Serve a sostenere la gorgiera",
+      "È imposta dalle leggi suntuarie",
+      "Sostituisce il tricorno"
+     ],
+     "ref": "La parrucca monumentale è resa celebre dal re per nascondere la calvizie precoce ed è simbolo di prestigio sociale."
+    },
+    {
+     "p": "Che cos'è la criade?",
+     "a": "Un'imbottitura rigida che sostiene lo strascico posteriore",
+     "w": [
+      "Un telaio metallico per la gorgiera",
+      "Una balza di pizzo sulle maniche",
+      "Una passamaneria del giustacuore"
+     ],
+     "ref": "La criade è l'imbottitura rigida che sostiene internamente lo strascico posteriore della robe-manteau."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · La reinterpretazione contemporanea",
+   "items": [
+    {
+     "p": "Su che cosa si concentra la reinterpretazione moderna?",
+     "a": "Sulla scomposizione e sul rimontaggio degli elementi storici chiave",
+     "w": [
+      "Sulla copia identica degli abiti storici",
+      "Sull'eliminazione di ogni dettaglio storico",
+      "Sul solo uso dei colori scuri"
+     ],
+     "ref": "La reinterpretazione moderna si focalizza sulla scomposizione e sul rimontaggio degli elementi storici chiave."
+    },
+    {
+     "p": "Quale stilista si ispira ai volumi spagnoli nei suoi abiti da sera in organza?",
+     "a": "Balenciaga",
+     "w": [
+      "Filippo IV",
+      "Madame Bemberg",
+      "Endymion Porter"
+     ],
+     "ref": "Balenciaga si ispira ai volumi spagnoli nei suoi abiti da sera in organza."
+    },
+    {
+     "p": "Quale creazione di Balenciaga risale al 1939?",
+     "a": "La creazione per Madame Bemberg",
+     "w": [
+      "Gli abiti da sera in organza della collezione",
+      "Il ritratto di Filippo IV",
+      "Il bozzetto con balze sovrapposte"
+     ],
+     "ref": "La creazione per Madame Bemberg risale al 1939."
+    },
+    {
+     "p": "Che cosa propone il primo bozzetto?",
+     "a": "Un abito corto con linea a palloncino, scollo a barca e balze sovrapposte",
+     "w": [
+      "Un abito con le arricciature della rhingrave e pelliccia sintetica",
+      "Un abito con corpetto stringato, gonna fluida e tessuti trasparenti",
+      "Un abito da sera in organza con verdugale"
+     ],
+     "ref": "Il primo progetto propone un abito corto che rivisita la linea a palloncino e lo scollo a barca attraverso balze sovrapposte."
+    },
+    {
+     "p": "Che cosa riprende il secondo bozzetto?",
+     "a": "La svasatura dei fianchi e le arricciature della rhingrave, con pelliccia sintetica",
+     "w": [
+      "Lo scollo a barca e la linea a palloncino",
+      "Il contrasto tra corpetto stringato e gonna fluida",
+      "Il colletto montante e la cappa corta"
+     ],
+     "ref": "Il secondo studio riprende la svasatura dei fianchi e le arricciature della rhingrave, con dettagli in pelliccia sintetica."
+    }
+   ]
+  }
+ }
+}
