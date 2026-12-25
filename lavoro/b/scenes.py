@@ -36,8 +36,8 @@ def scene_title(br,k):
     return run_scene(br,'tpl_dark.html',d,[],total,f'title{k}',[(SU+'/trans.wav',0,-6),(SU+'/titolo.wav',2.0,-3)],'0x0B1530',full=True),total
 def scene_quiz(br,k,name=None,label='Quiz',sub='5 domande · per continuare serve almeno l\'80%'):
     d={'kind':'title','label':label,'title':(TOPICS[k-1] if k else name),'sub':sub,'t0':0.2}
-    total=4.0
-    return run_scene(br,'tpl_dark.html',d,[],total,f'quiz{k}' if k else 'verifica',[(SU+'/quiz.wav',0.5,-3)],'0x0B1530',full=True),total
+    total=3.0
+    return run_scene(br,'tpl_dark.html',d,[],total,f'quiz{k}' if k else 'verifica',[(SU+'/quiz.wav',0.5,-3,1.5)],'0x0B1530',full=True),total
 def scene_pill(br,k):
     v=V(f'R{k}'); lines=PIL[k]; lead=2.3; total=lead+v['dur']+1.8
     # istanti: frasi della voce dopo «Ripassiamo.»

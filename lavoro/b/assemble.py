@@ -32,11 +32,11 @@ def build(part,force=False):
         if part==1:
             seq.append(('sigla_in',fixed(SIGLA_IN,'sigla_in'),15.0))
             K('cover',scene_cover); prof(0); K('args',scene_args)
-            for k in (1,2,3,4): topic(k,True)
+            for k in (1,2,3,4,5): topic(k,True)
         else:
             seq.append(('sigla_in',fixed(SIGLA_IN,'sigla_in'),15.0))
-            for k in (1,2,3,4): K(f'SP{k}',scene_sp,k)
-            topic(5,True); topic(6,False); topic(7,False)
+            for k in (1,2,3,4,5): K(f'SP{k}',scene_sp,k)
+            topic(6,False); topic(7,False)
             K('GL',scene_gloss); K('RF',scene_rf)
             K('VER',scene_quiz,0,TITLE,'Verifica di sbarramento','10 domande · per continuare serve almeno l\'80%')
             seq.append(('sigla_fin',fixed(SIGLA_FIN,'sigla_fin'),5.0))

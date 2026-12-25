@@ -24,7 +24,7 @@ def scene_rf(br):
         items.append({'x':x,'y':y,'w':w,'html':TOPICS[i],'show':0.5+i*0.12,'on':on,'off':off})
     d={'kind':'lines','label':'Ripasso finale','title':'Che cosa abbiamo visto','items':items,'fs':44,'t0':0.2}
     return run_scene(br,'tpl_dark.html',d,[],total,'rf',[(SU+'/trans.wav',0,-6),(v['path'],lead,0)],'0x0B1530',full=True),total
-SPCAP={1:["L'Egitto: dono del Nilo","La società: una piramide","I colori e il lino"],2:["Perizoma e skentis","Kalasiris del Nuovo Regno","Visir, sacerdoti, soldati"],3:["Antico Regno: kalasiris fasciante","Nuovo Regno: doppia veste","Maniche a pipistrello"],4:["Tab-tebs e hosokh","Corone e scettri","Natron, suabu, khol"]}
+SPCAP={1:["L'Egitto: dono del Nilo","La società: una piramide","I colori e il lino"],2:["Perizoma e skentis","Kalasiris del Nuovo Regno","Visir, sacerdoti, soldati"],3:["Antico Regno: kalasiris fasciante","Nuovo Regno: doppia veste","Maniche a pipistrello"],4:["Tab-tebs e hosokh","Corone e scettri","Natron, suabu, khol"],5:["Il trono di Tutankhamon","Il sovrano e la regina","L'abito dice il ruolo"]}
 def scene_sp(br,k):
     v=V(f'SP{k}'); lead=1.7; total=lead+v['dur']+1.4
     mp=f'{W}/s/map{k}_final.png'
