@@ -1,0 +1,253 @@
+{
+ "materia": "Ideazione, progettazione e industrializzazione dei prodotti di moda",
+ "titolo": "Il costume extraeuropeo · Parte 1",
+ "durata_s": 3750.27,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "La civiltà indiana",
+   "inizio_s": 73.4,
+   "quiz_s": 894.367
+  },
+  {
+   "n": 2,
+   "titolo": "La civiltà cinese: storia, arte e seta",
+   "inizio_s": 898.767,
+   "quiz_s": 1455.967
+  },
+  {
+   "n": 3,
+   "titolo": "Il costume cinese: dalla veste a draghi al vestito di giada",
+   "inizio_s": 1460.367,
+   "quiz_s": 2689.4
+  },
+  {
+   "n": 4,
+   "titolo": "Il Giappone: storia, tintura e kimono",
+   "inizio_s": 2693.8,
+   "quiz_s": 3746.667
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · La civiltà indiana",
+   "items": [
+    {
+     "p": "Come si chiamano le caste in cui si struttura la società indiana?",
+     "a": "Varna.",
+     "w": [
+      "Veda.",
+      "Nirvana.",
+      "Kosode."
+     ],
+     "e": "La società indiana si struttura in modo rigido attraverso le caste, chiamate varna."
+    },
+    {
+     "p": "Chi sono i brahmini?",
+     "a": "I sacerdoti, posti al vertice sociale.",
+     "w": [
+      "I guerrieri e i nobili.",
+      "I mercanti e gli artigiani.",
+      "I servitori, alla base della società."
+     ],
+     "e": "I brahmini sono i sacerdoti, al vertice sociale."
+    },
+    {
+     "p": "Che cos'è il dhoti?",
+     "a": "Un perizoma, una striscia di stoffa avvolta intorno ai fianchi e fatta passare tra le gambe.",
+     "w": [
+      "Una tunica cerimoniale con la parte inferiore simile a una gonna.",
+      "Un soprabito a forma di mantello.",
+      "Un corpetto aderente da indossare con il sari."
+     ],
+     "e": "Il dhoti era indossato dalle classi più umili."
+    },
+    {
+     "p": "Quale tunica maschile da cerimonia ha una parte superiore chiusa lateralmente con lacci?",
+     "a": "La jama.",
+     "w": [
+      "L'angarkha.",
+      "La chuga.",
+      "La kurta."
+     ],
+     "e": "La jama ha la parte superiore chiusa con lacci e la parte inferiore simile a una gonna."
+    },
+    {
+     "p": "Com'è fatto il sari?",
+     "a": "Una lunga striscia di stoffa di cotone o seta, lunga oltre tre metri, drappeggiata intorno alla vita e passata sopra la spalla.",
+     "w": [
+      "Una tunica cucita con i pantaloni, riservata alle sovrane.",
+      "Una fascia rigida avvolta intorno ai fianchi.",
+      "Un mantello di lana con due grandi spilloni di metallo."
+     ],
+     "e": "Il sari è l'abito femminile tradizionale per eccellenza."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · La civiltà cinese: storia, arte e seta",
+   "items": [
+    {
+     "p": "In quale dinastia il primo imperatore unificò il territorio cinese e avviò la costruzione della Grande Muraglia?",
+     "a": "Nella dinastia Qin.",
+     "w": [
+      "Nella dinastia Zhou.",
+      "Nella dinastia Han.",
+      "Nella dinastia Tang."
+     ],
+     "e": "Nella dinastia Qin il primo imperatore unificò il territorio e avviò la Grande Muraglia."
+    },
+    {
+     "p": "A chi è attribuita, secondo la leggenda, la scoperta della seta?",
+     "a": "All'imperatrice Xi-Ling, moglie dell'imperatore Giallo.",
+     "w": [
+      "All'imperatore Qin Shihuang.",
+      "Al filosofo Confucio.",
+      "A un governatore giapponese."
+     ],
+     "e": "La leggenda la fa risalire al 2677 a.C."
+    },
+    {
+     "p": "Che cosa erano i kakemono?",
+     "a": "Rotoli verticali con paesaggi naturali.",
+     "w": [
+      "Rotoli orizzontali con scene narrative.",
+      "Paraventi decorati per le case.",
+      "Ideogrammi tracciati con il pennello."
+     ],
+     "e": "I rotoli orizzontali si chiamano makemono, quelli verticali kakemono."
+    },
+    {
+     "p": "Quale colore era riservato unicamente al sovrano cinese?",
+     "a": "Il giallo imperiale.",
+     "w": [
+      "Il nero.",
+      "L'azzurro.",
+      "Il rosso corallo."
+     ],
+     "e": "I sudditi potevano vestire solo con colori scuri."
+    },
+    {
+     "p": "Quale ricamo imperiale simboleggia la pace e la prosperità ed è associato all'imperatrice?",
+     "a": "La fenice.",
+     "w": [
+      "Il drago.",
+      "Il felino.",
+      "Il serpente."
+     ],
+     "e": "La fenice è la regina degli uccelli; il drago simboleggia il potere imperiale."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Il costume cinese: dalla veste a draghi al vestito di giada",
+   "items": [
+    {
+     "p": "Come si chiamava la veste a draghi?",
+     "a": "Pao.",
+     "w": [
+      "Liangdang.",
+      "Obi.",
+      "Kesa."
+     ],
+     "e": "Il pao era l'indumento maschile più prezioso."
+    },
+    {
+     "p": "Che cosa insegue il drago nella parte superiore del pao?",
+     "a": "La perla, simbolo di perfezione e conoscenza.",
+     "w": [
+      "La fenice.",
+      "Le onde dell'oceano.",
+      "Un picco montuoso."
+     ],
+     "e": "La perla simboleggia la perfezione e la conoscenza."
+    },
+    {
+     "p": "Che cosa simboleggiava lo scollo del pao?",
+     "a": "La porta del cielo.",
+     "w": [
+      "L'asse dell'universo.",
+      "L'oceano universale.",
+      "La terra."
+     ],
+     "e": "Lo scollo separava il mondo materiale da quello spirituale."
+    },
+    {
+     "p": "Come si chiamavano i paramani a semicerchio usati per cavalcare?",
+     "a": "Maniche a zoccolo di cavallo.",
+     "w": [
+      "Maniche pendenti.",
+      "Liangdang.",
+      "Maniche a pagoda."
+     ],
+     "e": "Proteggevano le mani dal freddo."
+    },
+    {
+     "p": "Con quale filo erano cuciti i vestiti di giada dei sovrani di massimo rango?",
+     "a": "Filo d'oro.",
+     "w": [
+      "Filo d'argento.",
+      "Filo di bronzo.",
+      "Filo di seta rossa."
+     ],
+     "e": "Argento per l'aristocrazia intermedia e bronzo per i gradi inferiori."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Il Giappone: storia, tintura e kimono",
+   "items": [
+    {
+     "p": "In quale secolo fu introdotto il buddhismo in Giappone, accanto allo shintoismo?",
+     "a": "Nel VI secolo d.C.",
+     "w": [
+      "Nel IV secolo a.C.",
+      "Nel XVI secolo d.C.",
+      "Nel XIX secolo d.C."
+     ],
+     "e": "Il buddhismo si affiancò allo shintoismo, l'antica religione autoctona."
+    },
+    {
+     "p": "Quali sono le dimensioni standard del tatami?",
+     "a": "2 metri per 1 metro.",
+     "w": [
+      "3 metri per 1 metro.",
+      "4 metri per 2 metri.",
+      "5 metri per 35 centimetri."
+     ],
+     "e": "Il tatami è una stuoia di paglia e riso."
+    },
+    {
+     "p": "Come si chiama il motivo circolare dello shibori ottenuto legando il tessuto in una protuberanza verticale?",
+     "a": "Kanoko.",
+     "w": [
+      "Arrotolamento.",
+      "Arricciatura.",
+      "Katazome."
+     ],
+     "e": "Kanoko, arrotolamento, arricciatura e piegatura a fisarmonica sono i metodi dello shibori."
+    },
+    {
+     "p": "Come si chiude il kimono, che non ha né bottoni né asole?",
+     "a": "Con una fascia rigida chiamata obi.",
+     "w": [
+      "Con due grandi spilloni di metallo.",
+      "Con lacci sul fianco.",
+      "Con un fermaglio sulla spalla destra."
+     ],
+     "e": "L'obi è avvolto intorno ai fianchi."
+    },
+    {
+     "p": "Quale lato del kimono si sovrappone all'altro nella vestizione dei vivi?",
+     "a": "Il sinistro sul destro.",
+     "w": [
+      "Il destro sul sinistro.",
+      "Nessuno: il kimono si indossa aperto.",
+      "Quello posteriore su quello anteriore."
+     ],
+     "e": "Il contrario era riservato alla vestizione dei defunti."
+    }
+   ]
+  }
+ }
+}
