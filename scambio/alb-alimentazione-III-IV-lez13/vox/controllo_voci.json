@@ -26,5 +26,155 @@
   "bordo_fine": 0.0,
   "trascrizione": "Fine della prima parte. Nella prossima parte vedremo la cottura, le trasformazioni degli alimenti con il calore e la cucina molecolare.",
   "gruppo": true
+ },
+ "BENVENUTO": {
+  "somiglianza": 1.0,
+  "durata_s": 18.57,
+  "bordo_fine": 0.0,
+  "trascrizione": "Benvenuti. In questa lezione parliamo di conservazione e cottura degli alimenti. Vedremo perché i cibi si alterano, come si conservano con il freddo, con il calore e con le sostanze chimiche, che cosa succede quando li cuociamo e che cos'è la cucina molecolare."
+ },
+ "ARGOMENTI": {
+  "somiglianza": 0.959,
+  "durata_s": 35.38,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ecco gli argomenti della lezione. 1. Obiettivi della conservazione, alterazioni e fattori di crescita dei microorganismi. 2 i metodi fisici di conservazione. 3, i metodi chimici e chimicofisici. 4. La cottura. La trasmissione del calore e le tecniche innovative. 5. Le trasformazioni degli alimenti in cottura e l'impatto nutrizionale. 6. La cucina molecolare e il manifesto della cucina molecolare italiana."
+ },
+ "A2_FREDDO": {
+  "somiglianza": 0.942,
+  "durata_s": 38.95,
+  "bordo_fine": 0.0,
+  "trascrizione": "Dalla fabbrica al tuo fritzer la catena del freddo. Alla produzione il surgelato viene stabilizzato tra meno 25 e meno 30 gradi. Nel trasporto e nello stoccaggio intermedio resta tra meno 25 e meno 30 gradi. Vers i negozi la temperatura deve essere di circa meno 2 gradi. La legge tollera brevi oscillazioni verso l'alto di massimo 3 gradi e rispetto al limite di meno 18, nei negozi circa meno 2 gradi. A casa nel fritzer almeno meno 18 gradi. Se la catena si interrompe, il prodotto può non essere più idoneo al consumo."
+ },
+ "A1_OSTACOLI": {
+  "somiglianza": 0.953,
+  "durata_s": 37.63,
+  "bordo_fine": 0.0,
+  "trascrizione": "Sai come si rende un alimento difficile da attaccare per i microbi? Con la tecnologia degli ostacoli, in inglese Herdal Technology. Ogni fattore è un ostacolo. La temperatura, il pH, cioè l'acidità, e l'attività dell'acqua. Un solo ostacolo può non bastare. Combinandoli si crea un ambiente sfavorevole alla vita microbica e il prodotto resta sicuro. Lo sapevi? Alcuni alimenti hanno già i loro ostacoli naturali, l'isozima nell'uovo e le lattinine nel latte. Sono sostanze che inibiscono la crescita dei microbi."
+ },
+ "A3_CHIMICI": {
+  "somiglianza": 0.936,
+  "durata_s": 48.74,
+  "bordo_fine": 0.0,
+  "trascrizione": "Sale, zucchero, aceto e olio. Come proteggono il cibo? Il sale disidrata l'alimento e rice l'attività dell'acqua. Lo zucchero agisce per osmosi, ma per essere efficace serve in concentrazioni elevate dal 40 al 50%, come nelle marmellate. Altrimenti Ti può favorire la fermentazione. L'aceto abbassa il pH. L'olio non uccide i microbi, isola l'alimento dall'ossigeno e blocca gli aerobi, ma non protegge dagli anaerobi, come il clostri di un botulinum. Per questo i sottoli richiedono spesso la pastorizzazione. Lo sapevi? Anche gli additivi hanno un coso. Da E 100 a E 290 gli antimicrobici. Da E 300 a E 341 gli antiossidanti."
+ },
+ "A2B_CALORE": {
+  "somiglianza": 0.978,
+  "durata_s": 63.12,
+  "bordo_fine": 0.0,
+  "trascrizione": "Pastorizzazione e sterilizzazione. Che differenza c'è? La pastorizzazione, che prende il nome da Louis Pasteur, distrugge i germi patogeni senza alterare in modo significativo l'alimento. Bassa da 60 a 65 gradi per 20 o 30 minuti, alta da 70. 75 a 85 gradi per 2 o 5 minuti. HTST cioè high temperature, short time, alta temperatura per poco tempo. Da 75 a 85 gradi per 15 o 20 secondi. La sterilizzazione supera i 100 gradi e distrugge tutti i microorganismi. E le spore. La classica, detta appertizzazione, da 100 a 120 gradi per 10 o 1uti su alimenti già confezionati in contenitori ermetici. UHT, cioè ultra high temperature, ultra alta temperatura, da 140 a 150 gradi per 3 o 4 secondi. Con una conservazione di tre o sei mesi a temperatura ambiente."
+ },
+ "A5_MAILLARD": {
+  "somiglianza": 0.964,
+  "durata_s": 33.03,
+  "bordo_fine": 0.0,
+  "trascrizione": "Perché la crosta del pane è dorata e profumata? Tra 140 e 180 gradi avviene la reazione di Maillard. I gruppi amminici delle proteine, specialmente quelli della lesina, reagiscono con gli zuccheri riducenti. Si formano le melanoidine, responsabili del L'imbrunimento e dell'aroma tipico del cotto. C'è però un prezzo. La reazione può degradare la lisina, un amminoacido essenziale, e ridurre leggermente il valore biologico della proteina."
+ },
+ "A5B_FUMO": {
+  "somiglianza": 0.945,
+  "durata_s": 33.78,
+  "bordo_fine": 0.0,
+  "trascrizione": "Quando un grasso fuma, si sta decomponendo. Il punto di fumo è la temperatura alla quale un grasso inizia a decomporsi visibilmente, con un fumo bianco azzurrognolo dovuto alla croleina, una sostanza volatile, dall'odore pungente, tossica per il fegato e irritante per le mucose. Più un olio è acido, cioè contiene acidi gras liberi, più il punto di fumo è basso. L'olio di palma arriva a 223 gradi, l'olio di arachide a 207, l'olio di cocco a 194<unk>."
+ },
+ "A4_CALORE": {
+  "somiglianza": 0.948,
+  "durata_s": 39.29,
+  "bordo_fine": 0.0,
+  "trascrizione": "Come arriva il calore al cibo? Per conduzione, contatto diretto tra due corpi solidi, come la bistecca sulla piastra. Per convezione, tramite un fluido, acqua, olio o aria, che crea modi convettivi, come nella bollitura e nella frittura. Rirragiamento, con onde elettromagnetiche, come nel grill a infrarossi o nelle microonde. Lo sapevi? Nel forma a microonde le onde agitano le molecole d'acqua, cioè i dipoli, e generano calore dall'interno del cibo, ma non avviene la reazione di maiar, quindi non si forma la crosticina."
+ },
+ "A6_MOLECOLARE": {
+  "somiglianza": 0.92,
+  "durata_s": 35.08,
+  "bordo_fine": 0.0,
+  "trascrizione": "Cucina e scienza. La cucina molecolare. Nasce verso la fine degli anni Ottanta. Studia le proprietà fisiche e chimiche degli ingredienti e le trasformazioni che avvengono durante la lavorazione. L'obiettivo non è solo estetico, crea nuove texture e architetture microcciche. Che negli alimenti. Sviluppu armonie di sapori e aromi e approfondisce ciò che accade durante la cottura. In Italia è stata formalizzata da Davide Cassi e detto Rebocchia nel Manifesto della cucina molecolare italiana."
+ },
+ "M1_MAPPA": {
+  "somiglianza": 0.971,
+  "durata_s": 47.76,
+  "bordo_fine": 0.0,
+  "trascrizione": "Conservazione alimentare. Obiettivi. Alterazioni e fattori microbici. Obiettivo. Estendere la shelf life mantenendo igiene, qualità sensoriale e valori nutrizionale. Cause di alterazione. Fisico-chimiche, cioè ossigeno, radiazione. Calore e umidità, biologiche, cioè enzimi, microrganismi, insetti e roditori. Fattori di crescita microbica. Temperatura con mesofili e psicrofili. PH, perché i batteri preferiscono la neutralità e muffe e Lieviti tollerano l'acidità, attività dell'acqua, potenziale redox, cioè aerobi contro anaerobi."
+ },
+ "M2_MAPPA": {
+  "somiglianza": 0.926,
+  "durata_s": 63.78,
+  "bordo_fine": 0.0,
+  "trascrizione": "Metodi fisici. Freddo, calore, sottrazione d'acqua e tecnologie mild. Uso del freddo microbiostatico. Refrigerazione da 1 a 5 gradi, congelamento da meno 5 a meno 12 gradi, surgelazione a meno 18 gradi al cuore con microcriticazione. Liofilizzazione per sublimazione del ghiaccio. Uso del calore microbicida. Pastorizzazione da 60 a 65<unk>C la bassa e da 75 a 85<unk> l'alta. Sterilizzazione oltre i 100 gradi. Con appertizzazione, UHT e uperizzazione. Sottrazione d'acqua. Concentrazione a caldo, a freddo e con membrane. Essicazione naturale o spray drying. Altre tecniche fisiche: radiazioni ultraviolette e ionizzanti, atmosfera modificata, sottovuoto, microfazione. e tecnologie MID come HPP e confezionamento assettico."
+ },
+ "M5_MAPPA": {
+  "somiglianza": 0.979,
+  "durata_s": 26.77,
+  "bordo_fine": 0.0,
+  "trascrizione": "Cucina molecolare in manifesto italiano. Obiettivo. Studiare le proprietà chimico-fisiche degli ingredienti per creare nuove texture e sapori. I quattro pilastri del manifesto italiano. Rispetto della tradizione gastronomica italiana, qualità degli ingredienti naturali. Attenzione alla salute e ai valori nutrizionali. Ricerca scientifica per nuove modalità di degustazione."
+ },
+ "M4_MAPPA": {
+  "somiglianza": 0.898,
+  "durata_s": 36.37,
+  "bordo_fine": 0.0,
+  "trascrizione": "Cottura obiettivi, trasmissione del calore e tecniche innovative. Obiettivi della cottura: commestibilità, appetibilità, digeribilità, sicurezza igienica, inattivazione degli antinutrienti. Trasmissione del calore conduzione a continuità. Diretto, convezione tramite fluidi, irragiamento con onde. Tecniche innovative: microonde con agitazione dei dipoli, induzione con campo magnetico, suvi a bassa temperatura sotto vuoto."
+ },
+ "M3_MAPPA": {
+  "somiglianza": 0.9,
+  "durata_s": 76.73,
+  "bordo_fine": 0.0,
+  "trascrizione": "Metodi chimici, chimico-fisici e impatto nutrizionale. Sostanze naturali. Sale per osmosi, zucchero, dal 40 al 50%, che inibisce i microbi. Aceto che abbassa il pH, olio, barriera all'ossigeno, alcol. Per la frutta sottospirito. Additivi chimici. Antimicrobici da E200 a E290, antiossidanti da E300 a 341. Metodi combinati: affumicamento e fermentazione lattica, alcolica e acetica. Impatto nutrizionale della cottura. Vitamine termolabili come la B1 e la C. Sali minerali che si perdono per lisci viazione. Proteine con denaturazione tra 60 e 70 gradi e rischio di composti mutageni oltre i 200 gradi. Cidi con caramellizzazione a 170 gradi, gelatinizzazione tra 65 e 70 gradi e destrinizzazione. Lipidi con ossidazione e acroleina. Reazione di majar tra 140 e 18 gradi."
+ },
+ "P3_PILLOLA": {
+  "somiglianza": 0.829,
+  "durata_s": 30.76,
+  "bordo_fine": 0.0,
+  "trascrizione": "Sale, zucchero, aceto, olio e alcol. Proteggono gli alimen con meccanismi diversi. Gli additivi si riconoscono dal codice. Da E200 a E290 i conservanti. Da E300 a E141 gli antiossidanti. La funziona. Umicamente unisce calore e sostanze chimiche del legno. La fermentazione è un metodo biologico. Produce acido lattico, alcol etilico o acido acetico."
+ },
+ "P2_PILLOLA": {
+  "somiglianza": 0.967,
+  "durata_s": 34.23,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il freddo è microbiostatico, rallenta i microbi. Refrigerazione, congelamento e sorgelazione a meno 18 gradi al cuore del prodotto, con la catena del freddo mai interrotta. Il calore è microbicida. La pastorizzazione distrugge i patogeni, la sterilizzazione. Distrugge anche le spore. Si può anche sottrarre acqua con concentrazione, essiccazione e liofilizzazione. Radiazioni, atmosfera modificata, sottovuoto e criovac completano i metodi fisici."
+ },
+ "P1_PILLOLA": {
+  "somiglianza": 0.963,
+  "durata_s": 43.84,
+  "bordo_fine": 0.0,
+  "trascrizione": "La conservazione rallenta o impedisce le alterazioni che gli alimenti subiscono nel tempo. Le cause sono fisico-chimiche, come ossigeno, radiazioni, calore e umidità, e biologiche, come enzimi, microrganismi, insetti e roditori. La shell flare Cioè la vita commerciale, è il periodo in cui l'alimento mantiene le sue proprietà igienico-sanitarie, sensoriali e nutrizionali. I microorganismi crescono in base a temperatura, PH, attività dell'acqua, potenziale redox e sostanze antimicrobiche. Combinare Più fattori significa usare la tecnologia degli ostacoli."
+ },
+ "P5_PILLOLA": {
+  "somiglianza": 0.963,
+  "durata_s": 35.44,
+  "bordo_fine": 0.0,
+  "trascrizione": "Il calore denatura le proteine e le rende più digeribili. La reazione di Maillard dà colore e aroma, ma può degradare la lesina. Lo zucchero caramellizza a circa 170 gradi, l'amido gelatinizza in acqua e si destrinizza a secco. I grassi sidoli. E si ossidano, oltre il punto di fumo si forma acroleina. L'acrilammide si forma negli alimenti ricchi di amido cotti ad alta temperatura. Le vitamine termolabili si perdono, i sali minerali passano nell'acqua di cottura."
+ },
+ "P4_PILLOLA": {
+  "somiglianza": 0.913,
+  "durata_s": 35.77,
+  "bordo_fine": 0.0,
+  "trascrizione": "La cottura rende commestibile, appetibile e digeribile l'alimento. Ne garantisce la sicurezza igienica e inattiva gli antinutrienti. Il calore si propaga per conduzione, convezione e irraggiamento. Tra le tecniche innovative ci sono microonde. Induzione, su vid e bassa densità di calore. Il recipiente va scelto alla conducibilità termica. La quantità di calore si calcola con la formula Q uguale C per m per T2 meno T1."
+ },
+ "P6_PILLOLA": {
+  "somiglianza": 0.991,
+  "durata_s": 24.04,
+  "bordo_fine": 0.0,
+  "trascrizione": "La cucina molecolare studia le proprietà fisiche e chimiche degli ingredienti, crea nuove texture, nuove armonie di sapori, e approfondisce ciò che accade in cottura. Il manifesto della cucina molecolare è stato formalizzato da Davide Cassi ed Ettore Bocchia. Si fonda su quattro pilastri. Rispetto della tradizione. Qualità degli ingredienti, attenzione alla salute, ricerca scientifica."
+ },
+ "RIPASSO_FINALE": {
+  "somiglianza": 0.989,
+  "durata_s": 71.85,
+  "bordo_fine": 0.0,
+  "trascrizione": "Ripasso finale. Primo argomento. La conservazione ha l'obiettivo di estendere la shelf life. Le alterazioni sono fisico-chimiche e biologiche, e la crescita dei microbi dipende da temperatura, PH, attività dell'acqua, potenziale redox e sostanze antimicrobiche. Secondo, I metodi fisici usano il freddo, il calore, la sottrazione d'acqua, le radiazioni e la modificazione dell'atmosfera. Terzo. I metodi chimici e chimicofisici usano sale, zucchero, aceto, olio, alcol, additivi, affumicamento e fermentazione. Quarto. La cottura rende l'alimento commestibile, appetibile, digeribile e sicuro. Il calore si trasmette per conduzione, convezione e irraggiamento. Quinto. In cottura le proteine si denaturano, i glucidi caramellizzano o gelatinizzano. I grassi si idrolizzano e si ossidano, le vitamine termolabili si perdono. Sesto, la cucina molecolare studia gli ingredienti, e il manifesto italiano si fonda su quattro pilastri."
+ },
+ "GLOSSARIO": {
+  "somiglianza": 0.94,
+  "durata_s": 81.49,
+  "bordo_fine": 0.0,
+  "trascrizione": "Glossario. Shelf Life, la vita commerciale, il periodo in cui l'alimento mantiene le sue proprietà. Huddle Technology, la tecnologia degli ostacoli che combina più fattori limitanti. Batterioostatico, che blocca o limita lo sviluppo dei batteri. Batterio. Ricida, che distruge i microbi e le spore. Mesofili. Batteri con crescita ottimale tra 30 e 37 gradi. Attività dell'acqua la disponibilità di acqua libera per i microorganismi. Sorgelazione. Congelamento ultrarapido a meno 18 gradi al cuore del prodotto. Pastorizzazione trattamento che distrugge i germi patogeni. Sterilizzazione. Tratamento oltre i 100 gradi che distrugge tutti i microrganismi e le spore. Liofilizzazione. Eliminazione dell'acqua per sublimazione. Denaturazione. Modifica della Struttura delle proteine, per esempio con il calore. Gelatinizzazione. Rigonfiamento dei granuli di amido in acqua calda. Reazione di maiar. Reazione tra proteine e zuccheri riducenti che dà imbrunimento e aroma. Punto di fumo. La temperatura alla quale un grasso i Inizia a decomporsi visibilmente."
+ },
+ "SPIEGONE_P2": {
+  "somiglianza": 0.977,
+  "durata_s": 94.08,
+  "bordo_fine": 0.0,
+  "trascrizione": "Prima di continuare, ripassiamo quello che abbiamo visto nella parte precedente. Primo argomento. La conservazione ha l'obiettivo di rallentare o impedire le alterazioni degli alimenti ed estendere la shelf life, cioè la vita commerciale. Le cause sono fisico-chimiche, come ossigeno, radiazioni, calore e. Umidità e biologiche, come enzimi, microorganismi, insetti e roditori. I microbi crescono in base a temperatura, pH, attività dell'acqua, potenziale redox e sostanze antimicrobiche. Combinando più fattori si usa la tecnologia degli ostacoli, in inglese hurdle technology. Secondo Argomento. I metodi fisici. Il freddo è microbiostatico. Refrigerazione, congelamento e surgelazione a meno 18 gradi al cuore del prodotto, con la catena del freddo mai interrotta. Il calore è microbicida, la pastorizzazione distrugge i germi patogeni, la sterilizzazione distrugge anche le spore. UHT, cioè ultra high temperature, ultra alta temperatura, da 140 a 150 gradi per pochi secondi. Poi la sottrazione d'acqua con concentrazione, essicazione e liofilizzazione. Le radiazioni e la modificazione dell'atmosfera, cioè K, atmosfera controllata, MAP. Atmosfera modificata, sottovuoto e cryovac. Terzo argomento. I metodi chimici. Con sale, zucchero, aceto, olio e alcol. Gdivi codificati con la lettera E, l'affumicamento e la fermentazione."
+ },
+ "COMPITI": {
+  "somiglianza": 0.972,
+  "durata_s": 100.54,
+  "bordo_fine": 0.0,
+  "trascrizione": "Compiti. Rispondi alle seguenti domande. | Primo compito. Quali sono le principali cause fisico-chimiche e biologiche del deterioramento degli alimenti, e in che cosa consiste la tecnologia degli ostacoli, Hurdle Technology, per prolungare la shelf-life di un prodotto. | Secondo compito. In che modo si differenziano i metodi fisici basati sul freddo, come la refrigerazione, il congelamento e la surgelazione ultralapida, e perché è fondamentale rispettare la catena del freddo durante tutte le fasi di stoccaggio e distribuzione. | Terzo compito. Quali sono le principali differenze tra i trattamenti termici di pastorizzazione e sterilizzazione, inclusi i sistemi UHT, cioè Ultra High Temperature, e il confezionamento assettico, in termini di tempo, temperatura. e impatto sui microrganismi. | Quarto compito. Quali modifiche chimiche e strutturali subiscono le proteine e i glucidi durante la cottura? E in che modo avvengono la denaturazione termica, la gelatinizzazione dell'amido e la reazione di Maillard. | Quinto compito. Che cos'è il punto di fumo di un grasso? E quale sostanza tossica e irritante si forma in seguito alla sua decomposizione? E quali sono i quattro pilastri fondamentali su cui si fon il manifesto della cucina molecolare italiana? Svolgi i compiti qui sotto e premi. Consegna. Arrivano al docente nel tuo quaderno dei compiti."
  }
 }
