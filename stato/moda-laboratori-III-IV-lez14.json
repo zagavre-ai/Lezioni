@@ -1,6 +1,10 @@
 {
  "tag": "moda-laboratori-III-IV-lez14",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -37,7 +41,11 @@
   {
    "quando": "22/12 08:52",
    "testo": "avvio 22/12, modello Gonna"
+  },
+  {
+   "quando": "25/12 22:37",
+   "testo": "Consegnata su revisione-moda-laboratori-III-IV-lez14. 60,4 min, 214 MB, -16,5 LUFS, picco -1,2 dBTP, nessuna pausa muta, jingle quiz 0,002 s. Controllo rapido: unico punto DA CORREGGERE = schermata uguale oltre 3 min (9 tratti 3,2-7,2 min nei pezzi lunghi della prof): servono altre animazioni Kore, decide la master. Non fatti: controllo al millesimo e agente separato; disegni pptx non ridisegnati; voci non ascoltate. Dettagli in RAPPORTO_REVISIONE.md"
   }
  ],
- "aggiornato": "2026-12-24 09:43:31"
+ "aggiornato": "2026-12-25 22:37:28"
 }
