@@ -30,16 +30,244 @@
  ],
  "quiz": {
   "Q1": {
-   "title": "Argomento 1 · Figura, linea e scelta del modello"
+   "title": "Argomento 1 · Figura, linea e scelta del modello",
+   "items": [
+    {
+     "domanda": "Che cosa si consiglia, in generale, per la corporatura a cerchio?",
+     "opzioni": [
+      "Capi aderenti sia nella parte superiore che in quella inferiore",
+      "Casacche o magliette morbide in vita e gonne sopra il ginocchio",
+      "Capi aderenti per la parte superiore e gonne lunghe",
+      "Soprattutto pantaloni e casacche"
+     ],
+     "corretta": 1,
+     "spiegazione": "Per il cerchio si consigliano casacche o magliette morbide in vita e gonne sopra il ginocchio."
+    },
+    {
+     "domanda": "Come si presenta la corporatura a triangolo invertito?",
+     "opzioni": [
+      "Parte superiore stretta e fianchi più ampi",
+      "Corporatura piena e rotondeggiante",
+      "Proporzioni armoniose in linea con i parametri classici",
+      "Parte superiore più ampia e bacino più stretto"
+     ],
+     "corretta": 3,
+     "spiegazione": "Triangolo invertito: parte superiore più ampia e bacino più stretto."
+    },
+    {
+     "domanda": "Quali linee sono considerate versatili e si adattano a tutte le corporature?",
+     "opzioni": [
+      "Linea ad A e linea impero",
+      "Linea a campana e linea a sirena",
+      "Linea a guaina e linea a sirena",
+      "Linea a campana e linea a guaina"
+     ],
+     "corretta": 0,
+     "spiegazione": "La linea ad A e la linea impero sono versatili e si adattano a tutte le corporature."
+    },
+    {
+     "domanda": "Per quali corporature la linea a guaina non è indicata?",
+     "opzioni": [
+      "Solo clessidra",
+      "Rettangolo e clessidra",
+      "Cerchio, triangolo e triangolo invertito",
+      "Nessuna corporatura"
+     ],
+     "corretta": 2,
+     "spiegazione": "La linea a guaina non è indicata per le figure a cerchio, a triangolo o a triangolo invertito."
+    },
+    {
+     "domanda": "Per quale corporatura è sconsigliata la linea a campana?",
+     "opzioni": [
+      "Clessidra",
+      "Cerchio",
+      "Rettangolo",
+      "Triangolo invertito"
+     ],
+     "corretta": 1,
+     "spiegazione": "La linea a campana è sconsigliata per chi ha una corporatura a cerchio."
+    }
+   ]
   },
   "Q2": {
-   "title": "Argomento 2 · Preparazione del tessuto, cartamodello e taglio"
+   "title": "Argomento 2 · Preparazione del tessuto, cartamodello e taglio",
+   "items": [
+    {
+     "domanda": "Quale altezza del tessuto si considera solitamente per l'acquisto?",
+     "opzioni": [
+      "100 cm",
+      "120 cm",
+      "150 cm",
+      "180 cm"
+     ],
+     "corretta": 2,
+     "spiegazione": "L'altezza del tessuto è solitamente considerata di 150 cm."
+    },
+    {
+     "domanda": "Per una camicetta o una giacca quante lunghezze servono?",
+     "opzioni": [
+      "Due: lunghezza del capo più lunghezza della manica",
+      "Tre: vita, parte inferiore e manica",
+      "Una sola: la lunghezza del capo",
+      "Quattro: davanti, dietro e due maniche"
+     ],
+     "corretta": 0,
+     "spiegazione": "Per camicette e giacche occorrono le due lunghezze: capo più manica."
+    },
+    {
+     "domanda": "Quale piegatura ha due piegature, tessuto completamente doppio e cimose accostate al centro?",
+     "opzioni": [
+      "Piegatura 1A",
+      "Piegatura 2B",
+      "Piegatura 2C",
+      "Piegatura 2A"
+     ],
+     "corretta": 3,
+     "spiegazione": "Piegatura 2A: due piegature, tessuto completamente doppio, cimose accostate al centro."
+    },
+    {
+     "domanda": "A che cosa serve la carta goffrata?",
+     "opzioni": [
+      "A segnare il contorno delle sagome",
+      "A creare attrito con tessuti scivolosi, come seta e fibre sintetiche",
+      "A marcare le sagome con fili lenti",
+      "A stabilizzare le dimensioni del tessuto"
+     ],
+     "corretta": 1,
+     "spiegazione": "La carta goffrata crea attrito e limita l'instabilità dei tessuti scivolosi."
+    },
+    {
+     "domanda": "Quali sono le due regole generali di un buon piazzamento?",
+     "opzioni": [
+      "Usare sempre una sola piegatura e tessuto doppio",
+      "Tagliare solo con forbici elettriche e segnare con il gessetto",
+      "Ottimizzare i consumi e mantenere il diritto filo",
+      "Lasciare le sagome attaccate, senza margini"
+     ],
+     "corretta": 2,
+     "spiegazione": "Un buon piazzamento ottimizza i consumi e mantiene il diritto filo."
+    }
+   ]
   },
   "Q3": {
-   "title": "Argomento 3 · Confezione e scheda anagrafica sartoriale"
+   "title": "Argomento 3 · Confezione e scheda anagrafica sartoriale",
+   "items": [
+    {
+     "domanda": "Come sono i punti dell'imbastitura?",
+     "opzioni": [
+      "Lunghi e poco resistenti",
+      "Corti e molto resistenti",
+      "Eseguiti solo con il tagliacuci",
+      "Decorativi, come alamari e martingala"
+     ],
+     "corretta": 0,
+     "spiegazione": "L'imbastitura è una cucitura abbozzata e provvisoria, a punti lunghi e poco resistenti."
+    },
+    {
+     "domanda": "A che cosa serve la seconda prova di indosso?",
+     "opzioni": [
+      "A tagliare le sagome sul tessuto",
+      "A calcolare il tessuto necessario",
+      "A verificare che le correzioni abbiano risolto i problemi senza averne creati altri",
+      "A scegliere la linea del capo"
+     ],
+     "corretta": 2,
+     "spiegazione": "La seconda prova, generalmente quella definitiva, verifica le correzioni apportate."
+    },
+    {
+     "domanda": "Che cosa sostituisce l'imbastitura nella confezione vera e propria?",
+     "opzioni": [
+      "I fili lenti",
+      "Le cuciture permanenti",
+      "Gli spilli",
+      "La carta goffrata"
+     ],
+     "corretta": 1,
+     "spiegazione": "Nella confezione l'imbastitura è sostituita da cuciture permanenti."
+    },
+    {
+     "domanda": "Quali sono elementi funzionali e decorativi applicati al capo completato?",
+     "opzioni": [
+      "Gessetto, forbici e fili lenti",
+      "Cimose e carta goffrata",
+      "Piegature 1A e 2B",
+      "Fodere, bottoni, cerniere, alamari e martingala"
+     ],
+     "corretta": 3,
+     "spiegazione": "Si applicano fodere, interfodere, mercerie, alamari e martingala."
+    },
+    {
+     "domanda": "Che cosa trova spazio nella scheda anagrafica sartoriale?",
+     "opzioni": [
+      "Schizzo tecnico, campioni di tessuto e misure del cliente",
+      "Solo il nome del cliente",
+      "Soltanto la piegatura del tessuto",
+      "Solo il prezzo, senza i tempi di lavorazione"
+     ],
+     "corretta": 0,
+     "spiegazione": "La scheda raccoglie schizzo tecnico, campioni, misure, operazioni e tempi."
+    }
+   ]
   },
   "Q4": {
-   "title": "Argomento 4 · Prove d'indosso e sdifettamento"
+   "title": "Argomento 4 · Prove d'indosso e sdifettamento",
+   "items": [
+    {
+     "domanda": "Quale tipo di difetto dipende dall'andatura o dalla postura dell'individuo?",
+     "opzioni": [
+      "Difetto di modello",
+      "Difetto di conformazione",
+      "Difetto di taglio",
+      "Difetto di portamento"
+     ],
+     "corretta": 3,
+     "spiegazione": "I difetti di portamento dipendono dall'andatura o dalla postura."
+    },
+    {
+     "domanda": "Che effetto ha un centro dietro più corto?",
+     "opzioni": [
+      "Genera pieghe di rifiuto nell'incavo della vita",
+      "Fa alzare il fondo del capo",
+      "Sposta i punti di appiombo della manica",
+      "Rende le spalle troppo larghe"
+     ],
+     "corretta": 1,
+     "spiegazione": "Un centro dietro più corto fa alzare il fondo del capo."
+    },
+    {
+     "domanda": "Come appare il capo nel portamento curvo?",
+     "opzioni": [
+      "Corto e staccato davanti, lungo con pieghe dietro",
+      "Corto su tutti i lati",
+      "Lungo e panciuto sul davanti, dietro corto e staccato dalla vita",
+      "Troppo largo sulle spalle"
+     ],
+     "corretta": 2,
+     "spiegazione": "Nel portamento curvo il capo è lungo e panciuto davanti, corto e staccato dietro."
+    },
+    {
+     "domanda": "Come si risolvono i difetti di modello?",
+     "opzioni": [
+      "Intervenendo sul cartamodello: aggiungendo, togliendo o spostando parti del tracciato",
+      "Cambiando il tessuto con uno più pesante",
+      "Applicando subito le mercerie",
+      "Eliminando la seconda prova"
+     ],
+     "corretta": 0,
+     "spiegazione": "Si interviene sul cartamodello, aggiungendo, togliendo o spostando parti del tracciato."
+    },
+    {
+     "domanda": "Su che cosa si concentra lo sdifettamento industriale?",
+     "opzioni": [
+      "Conformazioni e portamenti individuali",
+      "Solo i difetti di portamento",
+      "Solo la scheda anagrafica",
+      "Difetti di modello e problematiche di produzione e tessuti"
+     ],
+     "corretta": 3,
+     "spiegazione": "Lo sdifettamento industriale non considera conformazioni o portamenti individuali."
+    }
+   ]
   }
  }
 }
