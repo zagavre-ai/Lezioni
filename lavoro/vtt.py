@@ -3,6 +3,7 @@ import json,re,sys,difflib,subprocess
 from lezione import *
 from prof import pausa_map,tmap
 from scene import VJ,tempi_frasi,dur_voce
+from grafica import schermo
 TERMINI="Indumenta Amictus Toga Clavi Vestipicium Lorica Galea Gladio Subucula Subligaculum Colobium Pallium Clamide Paenula Lacerna Laena Birro Abolla Strophium Mammillare Stola Palla Flammeus Supparus Rica Tutulus Vittae Focale Flabellum Sudarium Calamistrum Capsae Mundus Muliebris Sculponea Soleae Socci Calcei Caligae Petaso Pileus Bulla Armilla Crotalia Lunula Paludamentum Doriforo Arringatore Diploide Praetexta Virilis Pulla Sordida Candida Purpurea Picta Contabulata Sinus Umbo Apodyterium Strigile Caracalla Cingulum Militiae Tevere Bisso Fibule Gallia Crasso Parti Augusto Ottaviano Catone Censore Pompei Cesare Marziale Galla Prima Porta Pero Tunica Interior Exterior Femoralia Cucullus Lacernae Subarmalis Pilo Giavellotto".split()
 VL={w.lower():w for w in TERMINI}
 EXPL={'friggio':'frigio'}
@@ -57,11 +58,11 @@ def main(timeline,out):
                 if seg['inizio']>=pp['da']-0.3 and seg['fine']<=pp['a']+0.3:
                     par=[(t,corr(w)) for t,w in parole(seg)]
                     if par: cues+=blocchi(par,f,base,base+f(min(seg['fine']+0.2,pp['a'])))
-        elif n in VJ or (n[0] in 'AMR' and n in VJ):
-            fr_=VJ[n]; st=tempi_frasi(n)
+        elif {'cover':'INTRO1','VER':'VER1','FIN':None}.get(n,n) in VJ:
+            n=({'cover':'INTRO1','VER':'VER1'}).get(n,n); fr_=VJ[n]; st=tempi_frasi(n)
             for i,s in enumerate(fr_):
                 a=t0+0.4+st[i]; b=t0+0.4+(st[i+1] if i+1<len(st) else dur_voce(n))
-                w=s.split(); 
+                w=schermo(s).split(); 
                 # blocchi da max 84 caratteri
                 parts=[];cur=''
                 for x in w:

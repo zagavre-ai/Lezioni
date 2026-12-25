@@ -116,16 +116,15 @@ def stati_cards(r,chiave,titolo,lab,cards,att,pagina_n,immag_key,kw=None,band=Fa
     return out
 # ---------------- singole schede ----------------
 # ogni funzione ritorna dict(tipo, stati=[(t,png)], dur, voce=[nomi], jingle=[(t,nome)], bg=bool)
-def scheda_cover(r,P,mappe=False):
+def scheda_cover(r,P,mappe=False,solo=False):
     voc='INTRO1'; fr_=VJ[voc]; d=dur_voce(voc)+0.8
     args=[a for a in ARG]
     ul=''.join(f'<div style="margin:10px 0;font:600 42px/1.2 FigS;color:#0B1530"><span style="display:inline-block;width:60px;height:60px;border-radius:30px;background:#FFE600;text-align:center;line-height:60px;font:800 36px FigB;margin-right:22px">{a["n"]}</span>{esc(a["titolo"])}</div>' for a in args)
     html=bianco(f'<div style="position:absolute;left:90px;top:70px;width:1100px;display:flex;flex-direction:column">'
       f'<div style="font:700 28px FigB;letter-spacing:.12em;color:#2060AF;white-space:nowrap">{esc(MATERIA.upper())}</div>'
       +(f'<div style="margin-top:20px;font:800 70px/1.0 Bri;color:#FFB400;letter-spacing:.08em">MAPPE</div>' if mappe else '')+f'<div style="margin-top:36px;font:800 128px/1.0 Bri;color:#0B1530">{esc(TITOLO)}</div>'
-      f'<div style="margin-top:26px;font:600 40px FigS;color:#2060AF">Tecnico Sistema Moda · III e IV anno</div>'
-      f'<div style="margin-top:40px">{ul}</div></div>'+img_tag('COPERTINA','left:1230px;top:120px;width:640px;height:840px'))
-    png=r.shot(html,f'{SC}/cover_{hname("c",img_url("COPERTINA"),mappe)}.png')
+      +('' if (solo or mappe) else f'<div style="margin-top:26px;font:600 40px FigS;color:#2060AF">Tecnico Sistema Moda · III e IV anno</div><div style="margin-top:40px">{ul}</div>')+'</div>'+img_tag('COPERTINA','left:1230px;top:120px;width:640px;height:840px'))
+    png=r.shot(html,f'{SC}/cover_{hname("c",img_url("COPERTINA"),mappe,solo)}.png')
     return dict(tipo='cover',stati=[(0,png)],dur=d,voce=[(voc,0.4)],jingle=[],bg=False)
 def scheda_titolo(r,n):
     a=[x for x in ARG if x['n']==n][0]
@@ -211,12 +210,13 @@ def mappa_html(k,passo,att,pn,mini=False):
     CX,CY=60,260
     elems=[]
     # layout verticale: ogni ramo una riga alta h_i
-    Lx,Lw=560,520; Cx,Cw=1160,700
+    Lx,Lw=440,430; Cx=940; Cw=920
     hs=[]
     for l,c in rami:
-        hl=len(textwrap_(l,18))*46+34; hc=len(textwrap_(c,26))*46+34 if c else 0
-        hs.append(max(hl,hc,90))
-    tot=sum(hs)+22*(nr-1); top=180+(820-tot)/2 if tot<820 else 180
+        hl=len(textwrap_(l,int((Lw-40)/19)))*44+28; hc=len(textwrap_(c,int((Cw-40)/17.5)))*44+28 if c else 0
+        hs.append(max(hl,hc,80))
+    GAPY=16
+    tot=sum(hs)+GAPY*(nr-1); top=205+(800-tot)/2 if tot<800 else 205
     sc=1.0
     if tot>840: sc=840/tot
     y=top; boxes=[]; arrows=[]
@@ -228,7 +228,7 @@ def mappa_html(k,passo,att,pn,mini=False):
     lg=''.join(f'<div style="display:flex;align-items:center;gap:10px;margin:3px 0;font:600 25px FigS"><span style="width:30px;height:20px;border-radius:5px;background:{COL[c][0]};border:3px solid {COL[c][1]}"></span>{t}</div>' for c,t in LEG)
     html+=f'<div style="position:absolute;right:50px;top:18px;text-align:left;background:#fff;padding:6px 12px;border-radius:10px;box-shadow:0 4px 12px rgba(80,96,130,.15)">{lg}</div>'
     # centro
-    ch=len(textwrap_(centro,12))*52+50
+    ch=len(textwrap_(centro,11))*52+50
     vis=lambda e: passo>e
     ac=lambda e: att==e
     def box(x,yy,w,h,cat,txt,e):
@@ -236,7 +236,7 @@ def mappa_html(k,passo,att,pn,mini=False):
         bs=f'border:6px solid {"#FFE600" if on else brd};background:{"#FFF6A8" if on else fill};box-shadow:0 6px 16px rgba(80,96,130,.18)'
         return f'<div style="position:absolute;left:{x}px;top:{yy}px;width:{w}px;height:{h}px;border-radius:18px;{bs};display:flex;align-items:center;justify-content:center;text-align:center;padding:6px 14px;font:{"700" if cat in ("centro","chiave") else "500"} 34px/46px {"FigB" if cat in ("centro","chiave") else "FigM"};color:#0B1530">{esc(txt)}</div>'
     e=0
-    cw_,chh=340,ch
+    cw_,chh=330,ch
     cyy=cy-chh/2
     arrows_svg=''
     items=[]
@@ -252,7 +252,7 @@ def mappa_html(k,passo,att,pn,mini=False):
             cat=cat_ramo(l,c)
             arrows_svg+=f'<path d="M{Lx+Lw} {mid} L {Cx-6} {mid}" stroke="#0B1530" stroke-width="5" fill="none" marker-end="url(#ar)"/>'
             items.append(box(Cx,yy,Cw,h,cat,c,ec))
-        yy+=h+22
+        yy+=h+GAPY
     svg=f'<svg style="position:absolute;left:0;top:0" width="1920" height="1080"><defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0 0 L18 9 L0 18 z" fill="#0B1530"/></marker></defs>{arrows_svg}</svg>'
     html+=svg+''.join(items)+pag_foot(pn)
     return pagina(html)

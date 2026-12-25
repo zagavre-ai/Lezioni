@@ -1,7 +1,15 @@
 # CSS/HTML condivisi (modello Gonna / lez01: fondo bianco, blu notte, blu Telesio, giallo)
 from lezione import *
 import html as _h
-def esc(s): return _h.escape(s,quote=False)
+import re as _re
+_SCH=[("duemilatrecento","2300"),("settecentocinquantatré avanti Cristo","753 a.C."),("ventuno aprile","21 aprile"),
+ ("tra il dodici e l'otto avanti Cristo","tra il 12 e l'8 a.C."),("primo secolo dopo Cristo","1° secolo d.C."),("un chilogrammo di oro","1 chilogrammo di oro"),
+ ("centocinquanta per centocinquanta centimetri","150 × 150 centimetri"),("duecento per centocinquanta","200 × 150"),("seicento per duecentotrenta centimetri","600 × 230 centimetri"),
+ ("diciassette anni","17 anni"),("quattordici anni","14 anni"),("ha tre periodi","ha 3 periodi"),("ha due classi","ha 2 classi"),("un terzo dell'asse","1/3 dell'asse"),("due volte","2 volte"),("Il tre ","3 "),]
+def schermo(s):
+    for a,b in _SCH: s=s.replace(a,b)
+    return s
+def esc(s): return _h.escape(schermo(s),quote=False)
 CSS='''
 @font-face{font-family:Fig;src:url(file:///root/.fonts/Figtree-Regular.ttf)}
 @font-face{font-family:FigM;src:url(file:///root/.fonts/Figtree-Medium.ttf)}

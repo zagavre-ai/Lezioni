@@ -55,11 +55,11 @@ def aggiungi(c,png,testo,H=None):
     w,h=landscape(A4); iw=w; ih=w*1080/1920; y=(h-ih)/2
     c.drawImage(png,0,y,iw,ih)
     t=c.beginText(20,h-30); t.setTextRenderMode(3); t.setFont('Fig',8)
-    for line in testo:
+    for line in [schermo(x) for x in testo]:
         for ch in [line[i:i+140] for i in range(0,len(line),140)]: t.textLine(ch)
     c.drawText(t); c.showPage()
 def build():
-    r=R(); cov=scheda_cover(r,P)['stati'][0][1]; covm=scheda_cover(r,P,mappe=True)['stati'][0][1]; r.chiudi()
+    r=R(); cov=scheda_cover(r,P,solo=True)['stati'][0][1]; covm=scheda_cover(r,P,mappe=True)['stati'][0][1]; r.chiudi()
     pp=pagine_dispensa()
     c=canvas.Canvas(f'{W}/Dispensa.pdf',pagesize=landscape(A4)); c.setTitle(f'{TITOLO}'); c.setAuthor('')
     aggiungi(c,cov,[MATERIA,TITOLO])
