@@ -1,0 +1,332 @@
+{
+ "Q1": {
+  "title": "Quiz 1 · Conservazione alimentare: obiettivi, alterazioni e fattori microbici",
+  "items": [
+   {
+    "p": "Qual è l'obiettivo primario della conservazione degli alimenti?",
+    "a": "Rallentare o impedire le alterazioni che i cibi subiscono nel tempo",
+    "w": [
+     "Aumentare la quantità di acqua libera nell'alimento",
+     "Rendere gli alimenti più saporiti con la cottura",
+     "Eliminare soltanto gli insetti dalle derrate"
+    ],
+    "ref": "La conservazione degli alimenti ha come obiettivo primario il rallentamento o l'impedimento delle alterazioni che i cibi subiscono naturalmente nel tempo."
+   },
+   {
+    "p": "Che cos'è la shelf-life?",
+    "a": "La vita commerciale: il periodo in cui l'alimento mantiene le sue proprietà in condizioni ottimali",
+    "w": [
+     "La temperatura massima di conservazione",
+     "Il numero di microrganismi presenti nell'alimento",
+     "Il tempo necessario per cuocere un alimento"
+    ],
+    "ref": "Shelf-life (vita commerciale): il periodo durante il quale un alimento mantiene le sue proprietà igienico-sanitarie, sensoriali e nutrizionali in condizioni di conservazione ottimali."
+   },
+   {
+    "p": "Quale tra queste è una causa biologica di alterazione?",
+    "a": "I microrganismi: batteri, lieviti e muffe",
+    "w": [
+     "L'ossigeno",
+     "La luce e i raggi UV",
+     "L'assorbimento di umidità"
+    ],
+    "ref": "Cause biologiche: enzimi, microrganismi, macroorganismi."
+   },
+   {
+    "p": "Un metodo di conservazione ha effetto battericida quando…",
+    "a": "distrugge i microbi e le spore presenti sull'alimento",
+    "w": [
+     "blocca o limita soltanto l'attività dei batteri",
+     "favorisce lo sviluppo dei batteri",
+     "non modifica la carica microbica"
+    ],
+    "ref": "Effetto batteriostatico: bloccano o limitano l'attività e lo sviluppo dei batteri; battericida: distruggono i microbi e le spore."
+   },
+   {
+    "p": "In che cosa consiste la tecnologia degli ostacoli (hurdle technology)?",
+    "a": "Combinare più fattori limitanti, come temperatura, pH e attività dell'acqua, per inibire i microbi",
+    "w": [
+     "Usare un solo metodo drastico di sterilizzazione",
+     "Aumentare la temperatura oltre i cento gradi",
+     "Eliminare ogni confezionamento"
+    ],
+    "ref": "La combinazione di questi parametri è alla base della tecnologia degli ostacoli (hurdle technology)."
+   }
+  ]
+ },
+ "Q2": {
+  "title": "Quiz 2 · Metodi fisici: freddo, calore, sottrazione d'acqua e tecnologie mild",
+  "items": [
+   {
+    "p": "A quale temperatura devono essere mantenuti i surgelati durante tutta la loro vita commerciale?",
+    "a": "Sempre sotto i -18°C",
+    "w": [
+     "Tra 1 e 5°C",
+     "Tra -5°C e -12°C",
+     "Sopra i 0°C ma sotto i 10°C"
+    ],
+    "ref": "È fondamentale che i surgelati rimangano sempre a temperature inferiori ai -18°C per tutta la durata della loro vita commerciale."
+   },
+   {
+    "p": "Che cosa distingue la surgelazione dal congelamento?",
+    "a": "Raggiunge -18°C al cuore del prodotto in massimo 4 ore, con microcristalli che non danneggiano le membrane",
+    "w": [
+     "Si fa a temperatura ambiente",
+     "Usa il calore invece del freddo",
+     "Elimina il 95-98% dell'acqua"
+    ],
+    "ref": "Surgelazione: una forma di congelamento ultrarapido che raggiunge i -18°C al cuore del prodotto in un tempo massimo di 4 ore, favorendo la formazione di microcristalli."
+   },
+   {
+    "p": "Quale trattamento termico usa 140-150 °C per 3-4 secondi?",
+    "a": "Il sistema UHT (ultra high temperature)",
+    "w": [
+     "La pastorizzazione bassa",
+     "La pastorizzazione alta",
+     "L'appertizzazione classica"
+    ],
+    "ref": "Sistema UHT (Ultra High Temperature) (140-150 °C per 3-4 secondi, permette una conservazione di 3-6 mesi a temperatura ambiente)."
+   },
+   {
+    "p": "Come funziona la liofilizzazione?",
+    "a": "Il prodotto congelato viene riscaldato sottovuoto e il ghiaccio passa direttamente allo stato gassoso (sublimazione)",
+    "w": [
+     "Il prodotto viene bollito a lungo",
+     "L'acqua viene eliminata per osmosi con il sale",
+     "Il prodotto viene irradiato con raggi gamma"
+    ],
+    "ref": "La liofilizzazione elimina il 95 - 98% dell'acqua attraverso sublimazione."
+   },
+   {
+    "p": "Qual è la differenza tra atmosfera controllata (CAP) e atmosfera modificata (MAP)?",
+    "a": "Nella CAP la miscela di gas resta costante; nella MAP cambia nel tempo per la respirazione del prodotto",
+    "w": [
+     "La CAP si usa solo per la carne, la MAP solo per il pesce",
+     "Nella CAP si usa solo ossigeno",
+     "Non c'è alcuna differenza"
+    ],
+    "ref": "Nell'atmosfera controllata la miscela gassosa viene mantenuta costante; nell'atmosfera modificata tende a modificarsi nel tempo a causa della respirazione del prodotto."
+   }
+  ]
+ },
+ "Q3": {
+  "title": "Quiz 3 · Metodi chimici e chimico-fisici",
+  "items": [
+   {
+    "p": "In che modo il sale conserva gli alimenti?",
+    "a": "Disidrata l'alimento e riduce l'attività dell'acqua",
+    "w": [
+     "Aumenta l'acqua libera disponibile",
+     "Abbassa il pH come l'aceto",
+     "Isola l'alimento dall'ossigeno"
+    ],
+    "ref": "Sale (Salagione): il cloruro di sodio disidrata l'alimento e riduce l'attività dell'acqua."
+   },
+   {
+    "p": "Per essere efficace, in quale concentrazione deve essere presente lo zucchero?",
+    "a": "Elevata, 40-50%, come nelle marmellate",
+    "w": [
+     "Bassa, circa 1-2%",
+     "Mai oltre il 5%",
+     "Non conta la concentrazione"
+    ],
+    "ref": "Zucchero: per essere efficace deve essere presente in concentrazioni elevate (40-50%), come nelle marmellate."
+   },
+   {
+    "p": "Perché i sott'oli richiedono spesso trattamenti aggiuntivi come la pastorizzazione?",
+    "a": "Perché l'olio non protegge dagli anaerobi come il Clostridium botulinum",
+    "w": [
+     "Perché l'olio uccide i batteri aerobi",
+     "Perché l'olio aumenta l'acqua libera",
+     "Perché l'olio abbassa il pH"
+    ],
+    "ref": "Olio: non protegge però dagli anaerobi come il Clostridium botulinum, per questo i sott'oli richiedono spesso trattamenti aggiuntivi come la pastorizzazione."
+   },
+   {
+    "p": "Quali codici identificano gli antiossidanti?",
+    "a": "Da E300 a E341",
+    "w": [
+     "Da E200 a E290",
+     "Da E100 a E199",
+     "Da E400 a E500"
+    ],
+    "ref": "Antiossidanti: (codificati da E300 a E341), come l'acido ascorbico."
+   },
+   {
+    "p": "Che cosa produce la fermentazione lattica?",
+    "a": "Acido lattico, per esempio nello yogurt e nei crauti",
+    "w": [
+     "Anidride solforosa",
+     "Acido acetico per i sottaceti",
+     "Aldeidi e fenoli dal legno"
+    ],
+    "ref": "Fermentazione: microrganismi buoni producono sostanze conservanti naturali come acido lattico (yogurt e crauti), alcol etilico o acido acetico."
+   }
+  ]
+ },
+ "Q4": {
+  "title": "Quiz 4 · Cottura: obiettivi, trasmissione del calore e tecniche innovative",
+  "items": [
+   {
+    "p": "Che cosa significa che la cottura rende l'alimento «commestibile»?",
+    "a": "Rende edibili alimenti che altrimenti non lo sarebbero, come cereali e legumi secchi",
+    "w": [
+     "Ne aumenta la shelf-life",
+     "Ne riduce sempre il valore nutritivo",
+     "Lo rende più freddo"
+    ],
+    "ref": "Commestibilità: rende edibili alimenti che altrimenti non lo sarebbero, come i cereali o i legumi secchi."
+   },
+   {
+    "p": "Quale modalità di propagazione del calore avviene tramite un fluido?",
+    "a": "La convezione",
+    "w": [
+     "La conduzione",
+     "L'irraggiamento",
+     "L'induzione"
+    ],
+    "ref": "Convezione: trasferimento tramite un fluido (acqua, olio, aria) che crea moti convettivi."
+   },
+   {
+    "p": "Che cosa non permette il forno a microonde?",
+    "a": "La reazione di Maillard, cioè la crosticina",
+    "w": [
+     "Di cuocere in modo rapido",
+     "Di agitare le molecole di acqua",
+     "Di scaldare dall'interno"
+    ],
+    "ref": "Microonde: non permette la reazione di Maillard (non forma la crosticina)."
+   },
+   {
+    "p": "Come funziona la cottura a induzione?",
+    "a": "Un campo magnetico scalda direttamente il fondo ferroso della pentola",
+    "w": [
+     "Le onde agitano le molecole di acqua",
+     "Il cibo è sigillato sottovuoto a bassa temperatura",
+     "Un forno con alta umidità scalda a 120-125 °C"
+    ],
+    "ref": "Induzione: piastra in vetroceramica con generatore elettronico crea un campo magnetico che scalda direttamente il fondo ferroso della pentola."
+   },
+   {
+    "p": "Quale tra questi materiali è un ottimo conduttore ma deve essere stagnato per evitare tossicità?",
+    "a": "Il rame",
+    "w": [
+     "L'alluminio",
+     "L'acciaio inox",
+     "Il vetro"
+    ],
+    "ref": "Rame: eccellente conduttore ma reattivo; deve essere stagnato per evitare tossicità."
+   }
+  ]
+ },
+ "Q5": {
+  "title": "Quiz 5 · Le trasformazioni degli alimenti in cottura e l'impatto nutrizionale",
+  "items": [
+   {
+    "p": "Che cosa succede alle proteine nella denaturazione?",
+    "a": "Si modificano le strutture secondaria, terziaria e quaternaria, mentre la struttura primaria resta intatta",
+    "w": [
+     "Si spezza la sequenza di amminoacidi",
+     "Aumenta la solubilità",
+     "Perdono tutti gli amminoacidi essenziali"
+    ],
+    "ref": "La denaturazione è una modifica della struttura secondaria, terziaria e quaternaria delle proteine, mentre la struttura primaria rimane intatta."
+   },
+   {
+    "p": "Tra quali temperature avviene la reazione di Maillard?",
+    "a": "Tra 140°C e 180°C",
+    "w": [
+     "Tra 65°C e 70°C",
+     "Tra 60°C e 70°C",
+     "Oltre 200°C soltanto"
+    ],
+    "ref": "Reazione di Maillard: tra i 140°C e i 180°C."
+   },
+   {
+    "p": "Che cos'è la gelatinizzazione dell'amido?",
+    "a": "Il gonfiarsi dei granuli di amido in acqua calda, tra 65 e 70°C",
+    "w": [
+     "La scomposizione dell'amido a secco a 160°C",
+     "La formazione del caramello",
+     "La formazione di acrilammide"
+    ],
+    "ref": "Cottura in acqua (gelatinizzazione): tra i 65 e i 70°C i granuli di amido iniziano a gonfiare assorbendo acqua."
+   },
+   {
+    "p": "Che cos'è il punto di fumo di un grasso?",
+    "a": "La temperatura alla quale il grasso inizia a decomporsi visibilmente, formando acroleina",
+    "w": [
+     "La temperatura a cui il grasso solidifica",
+     "La temperatura di congelamento dell'olio",
+     "La quantità di acidi grassi insaturi"
+    ],
+    "ref": "Il punto di fumo è la temperatura alla quale un grasso inizia a decomporsi visibilmente, sprigionando un fumo bianco-azzurrognolo dovuto alla formazione di acroleina."
+   },
+   {
+    "p": "Quale vitamina è la più instabile ai trattamenti termici?",
+    "a": "La vitamina B1 (tiamina)",
+    "w": [
+     "La vitamina PP (niacina)",
+     "I sali minerali",
+     "La vitamina D"
+    ],
+    "ref": "Vitamina B1 (tiamina): la più instabile ai trattamenti termici."
+   }
+  ]
+ },
+ "Q6": {
+  "title": "Quiz 6 · Cucina molecolare e Manifesto italiano",
+  "items": [
+   {
+    "p": "Quando nasce la cucina molecolare?",
+    "a": "Verso la fine degli anni Ottanta",
+    "w": [
+     "All'inizio del Novecento",
+     "Negli anni Cinquanta",
+     "Nel 1996"
+    ],
+    "ref": "Verso la fine degli anni ‘80 si è sviluppata una disciplina scientifica applicata alla cucina: cucina molecolare."
+   },
+   {
+    "p": "Qual è l'obiettivo della cucina molecolare?",
+    "a": "Studiare le proprietà fisiche e chimiche degli ingredienti e le trasformazioni durante la lavorazione",
+    "w": [
+     "Eliminare ogni ingrediente naturale",
+     "Dare importanza solo all'aspetto estetico",
+     "Sostituire la cucina tradizionale"
+    ],
+    "ref": "Ha come obiettivo studiare le proprietà fisiche e chimiche degli ingredienti e le trasformazioni che avvengono durante la loro lavorazione."
+   },
+   {
+    "p": "Chi ha formalizzato la tendenza in Italia?",
+    "a": "Davide Cassi ed Ettore Bocchia",
+    "w": [
+     "Louis Pasteur",
+     "Davide Pasteur ed Ettore Cassi",
+     "Nicolas Appert"
+    ],
+    "ref": "In Italia questa tendenza è stata formalizzata da Davide Cassi e Ettore Bocchia nel Manifesto della cucina molecolare italiana."
+   },
+   {
+    "p": "Quanti sono i pilastri del Manifesto della cucina molecolare italiana?",
+    "a": "Quattro",
+    "w": [
+     "Due",
+     "Tre",
+     "Sei"
+    ],
+    "ref": "Il Manifesto si fonda su quattro pilastri fondamentali."
+   },
+   {
+    "p": "Quale tra questi è uno dei quattro pilastri del Manifesto?",
+    "a": "La ricerca scientifica",
+    "w": [
+     "L'abolizione della tradizione",
+     "L'uso esclusivo di additivi",
+     "La cottura sempre a più di 200°C"
+    ],
+    "ref": "Ricerca scientifica: i nuovi piatti sono il risultato dello studio delle proprietà fisiche e chimiche degli ingredienti."
+   }
+  ]
+ }
+}

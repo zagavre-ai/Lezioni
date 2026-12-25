@@ -1,0 +1,192 @@
+{
+ "materia": "Scienza e cultura dell’alimentazione",
+ "titolo": "Scienza e cultura dell’alimentazione · Lezione 13 · Conservazione e cottura · Parte 2",
+ "durata_s": 2567.82,
+ "argomenti": [
+  {
+   "n": 4,
+   "titolo": "Cottura: obiettivi, trasmissione del calore e tecniche innovative",
+   "inizio_s": 111.118,
+   "quiz_s": 870.418
+  },
+  {
+   "n": 5,
+   "titolo": "Le trasformazioni degli alimenti in cottura e l'impatto nutrizionale",
+   "inizio_s": 873.418,
+   "quiz_s": 1987.618
+  },
+  {
+   "n": 6,
+   "titolo": "Cucina molecolare e Manifesto italiano",
+   "inizio_s": 1990.618,
+   "quiz_s": 2261.385
+  }
+ ],
+ "quiz": {
+  "Q4": {
+   "title": "Quiz 4 · Cottura: obiettivi, trasmissione del calore e tecniche innovative",
+   "items": [
+    {
+     "p": "Che cosa significa che la cottura rende l'alimento «commestibile»?",
+     "a": "Rende edibili alimenti che altrimenti non lo sarebbero, come cereali e legumi secchi",
+     "w": [
+      "Ne aumenta la shelf-life",
+      "Ne riduce sempre il valore nutritivo",
+      "Lo rende più freddo"
+     ],
+     "ref": "Commestibilità: rende edibili alimenti che altrimenti non lo sarebbero, come i cereali o i legumi secchi."
+    },
+    {
+     "p": "Quale modalità di propagazione del calore avviene tramite un fluido?",
+     "a": "La convezione",
+     "w": [
+      "La conduzione",
+      "L'irraggiamento",
+      "L'induzione"
+     ],
+     "ref": "Convezione: trasferimento tramite un fluido (acqua, olio, aria) che crea moti convettivi."
+    },
+    {
+     "p": "Che cosa non permette il forno a microonde?",
+     "a": "La reazione di Maillard, cioè la crosticina",
+     "w": [
+      "Di cuocere in modo rapido",
+      "Di agitare le molecole di acqua",
+      "Di scaldare dall'interno"
+     ],
+     "ref": "Microonde: non permette la reazione di Maillard (non forma la crosticina)."
+    },
+    {
+     "p": "Come funziona la cottura a induzione?",
+     "a": "Un campo magnetico scalda direttamente il fondo ferroso della pentola",
+     "w": [
+      "Le onde agitano le molecole di acqua",
+      "Il cibo è sigillato sottovuoto a bassa temperatura",
+      "Un forno con alta umidità scalda a 120-125 °C"
+     ],
+     "ref": "Induzione: piastra in vetroceramica con generatore elettronico crea un campo magnetico che scalda direttamente il fondo ferroso della pentola."
+    },
+    {
+     "p": "Quale tra questi materiali è un ottimo conduttore ma deve essere stagnato per evitare tossicità?",
+     "a": "Il rame",
+     "w": [
+      "L'alluminio",
+      "L'acciaio inox",
+      "Il vetro"
+     ],
+     "ref": "Rame: eccellente conduttore ma reattivo; deve essere stagnato per evitare tossicità."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Le trasformazioni degli alimenti in cottura e l'impatto nutrizionale",
+   "items": [
+    {
+     "p": "Che cosa succede alle proteine nella denaturazione?",
+     "a": "Si modificano le strutture secondaria, terziaria e quaternaria, mentre la struttura primaria resta intatta",
+     "w": [
+      "Si spezza la sequenza di amminoacidi",
+      "Aumenta la solubilità",
+      "Perdono tutti gli amminoacidi essenziali"
+     ],
+     "ref": "La denaturazione è una modifica della struttura secondaria, terziaria e quaternaria delle proteine, mentre la struttura primaria rimane intatta."
+    },
+    {
+     "p": "Tra quali temperature avviene la reazione di Maillard?",
+     "a": "Tra 140°C e 180°C",
+     "w": [
+      "Tra 65°C e 70°C",
+      "Tra 60°C e 70°C",
+      "Oltre 200°C soltanto"
+     ],
+     "ref": "Reazione di Maillard: tra i 140°C e i 180°C."
+    },
+    {
+     "p": "Che cos'è la gelatinizzazione dell'amido?",
+     "a": "Il gonfiarsi dei granuli di amido in acqua calda, tra 65 e 70°C",
+     "w": [
+      "La scomposizione dell'amido a secco a 160°C",
+      "La formazione del caramello",
+      "La formazione di acrilammide"
+     ],
+     "ref": "Cottura in acqua (gelatinizzazione): tra i 65 e i 70°C i granuli di amido iniziano a gonfiare assorbendo acqua."
+    },
+    {
+     "p": "Che cos'è il punto di fumo di un grasso?",
+     "a": "La temperatura alla quale il grasso inizia a decomporsi visibilmente, formando acroleina",
+     "w": [
+      "La temperatura a cui il grasso solidifica",
+      "La temperatura di congelamento dell'olio",
+      "La quantità di acidi grassi insaturi"
+     ],
+     "ref": "Il punto di fumo è la temperatura alla quale un grasso inizia a decomporsi visibilmente, sprigionando un fumo bianco-azzurrognolo dovuto alla formazione di acroleina."
+    },
+    {
+     "p": "Quale vitamina è la più instabile ai trattamenti termici?",
+     "a": "La vitamina B1 (tiamina)",
+     "w": [
+      "La vitamina PP (niacina)",
+      "I sali minerali",
+      "La vitamina D"
+     ],
+     "ref": "Vitamina B1 (tiamina): la più instabile ai trattamenti termici."
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · Cucina molecolare e Manifesto italiano",
+   "items": [
+    {
+     "p": "Quando nasce la cucina molecolare?",
+     "a": "Verso la fine degli anni Ottanta",
+     "w": [
+      "All'inizio del Novecento",
+      "Negli anni Cinquanta",
+      "Nel 1996"
+     ],
+     "ref": "Verso la fine degli anni ‘80 si è sviluppata una disciplina scientifica applicata alla cucina: cucina molecolare."
+    },
+    {
+     "p": "Qual è l'obiettivo della cucina molecolare?",
+     "a": "Studiare le proprietà fisiche e chimiche degli ingredienti e le trasformazioni durante la lavorazione",
+     "w": [
+      "Eliminare ogni ingrediente naturale",
+      "Dare importanza solo all'aspetto estetico",
+      "Sostituire la cucina tradizionale"
+     ],
+     "ref": "Ha come obiettivo studiare le proprietà fisiche e chimiche degli ingredienti e le trasformazioni che avvengono durante la loro lavorazione."
+    },
+    {
+     "p": "Chi ha formalizzato la tendenza in Italia?",
+     "a": "Davide Cassi ed Ettore Bocchia",
+     "w": [
+      "Louis Pasteur",
+      "Davide Pasteur ed Ettore Cassi",
+      "Nicolas Appert"
+     ],
+     "ref": "In Italia questa tendenza è stata formalizzata da Davide Cassi e Ettore Bocchia nel Manifesto della cucina molecolare italiana."
+    },
+    {
+     "p": "Quanti sono i pilastri del Manifesto della cucina molecolare italiana?",
+     "a": "Quattro",
+     "w": [
+      "Due",
+      "Tre",
+      "Sei"
+     ],
+     "ref": "Il Manifesto si fonda su quattro pilastri fondamentali."
+    },
+    {
+     "p": "Quale tra questi è uno dei quattro pilastri del Manifesto?",
+     "a": "La ricerca scientifica",
+     "w": [
+      "L'abolizione della tradizione",
+      "L'uso esclusivo di additivi",
+      "La cottura sempre a più di 200°C"
+     ],
+     "ref": "Ricerca scientifica: i nuovi piatti sono il risultato dello studio delle proprietà fisiche e chimiche degli ingredienti."
+    }
+   ]
+  }
+ }
+}
