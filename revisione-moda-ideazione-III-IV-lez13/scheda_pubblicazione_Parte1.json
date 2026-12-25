@@ -1,0 +1,253 @@
+{
+ "materia": "Ideazione, progettazione e industrializzazione dei prodotti di moda",
+ "titolo": "Il ’400 europeo · Parte 1",
+ "durata_s": 3020.66,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Fiandre, Borgogna e Francia",
+   "inizio_s": 61.533,
+   "quiz_s": 1132.667
+  },
+  {
+   "n": 2,
+   "titolo": "La Boemia",
+   "inizio_s": 1136.9,
+   "quiz_s": 1579.467
+  },
+  {
+   "n": 3,
+   "titolo": "La Germania",
+   "inizio_s": 1583.7,
+   "quiz_s": 1929.7
+  },
+  {
+   "n": 4,
+   "titolo": "La Spagna",
+   "inizio_s": 1933.933,
+   "quiz_s": 2777.7
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Fiandre, Borgogna e Francia",
+   "items": [
+    {
+     "p": "Che cosa sono le maniche chiamate «a maheutres»?",
+     "a": "Maniche ampie, strette al polso per far sbucare la camicia sottostante.",
+     "w": [
+      "Maniche lunghe fino a terra, foderate di pelliccia.",
+      "Maniche staccabili, legate alla spalla con lacci.",
+      "Maniche corte e aderenti, prive di polsino."
+     ],
+     "e": "Le maniche a maheutres sono ampie e strette al polso, in modo che la camicia sottostante sbuchi."
+    },
+    {
+     "p": "Che cos'è lo chaperon?",
+     "a": "Un cappuccio imbottito, simile a un mazzocchio.",
+     "w": [
+      "Un cappello cilindrico di feltro nero.",
+      "Una scarpa con la punta molto lunga.",
+      "Un velo bianco trasparente per le donne."
+     ],
+     "e": "Lo chaperon è il copricapo maschile più diffuso: un cappuccio imbottito simile a un mazzocchio."
+    },
+    {
+     "p": "A che cosa serve la catenella fissata alla punta della poulaine?",
+     "a": "A fissare la punta al collo del piede, per non bloccare la camminata.",
+     "w": [
+      "A segnalare il rango sociale di chi la indossa.",
+      "A sostenere il velo del copricapo.",
+      "A chiudere la scarpa sul retro della caviglia."
+     ],
+     "e": "Le punte vengono fissate al collo del piede con una catenella per agevolare la deambulazione."
+    },
+    {
+     "p": "Quale pratica estetica richiedono i copricapi con i veli trasparenti?",
+     "a": "La rasatura della fronte, per evidenziare l'attaccatura dei capelli.",
+     "w": [
+      "La tintura dei capelli di colore nero.",
+      "Una cuffia imbottita sotto il velo.",
+      "Il taglio dei capelli a metà collo."
+     ],
+     "e": "I veli trasparenti richiedono la rasatura della fronte, per evidenziare l'attaccatura dei capelli."
+    },
+    {
+     "p": "Che cosa introduce in Francia Anna di Bretagna?",
+     "a": "L'abito alla francese con scollatura quadrata, e il nero come colore del lutto.",
+     "w": [
+      "Il verdugo, cerchiatura rigida per la gonna.",
+      "Il tranzado, acconciatura con una lunga coda.",
+      "La huca, sopravveste con maniche come ali."
+     ],
+     "e": "Anna di Bretagna si oppone alla moda borgognona: introduce l'abito alla francese e impone il nero come colore del lutto, al posto del bianco."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · La Boemia",
+   "items": [
+    {
+     "p": "In che anno Jan Hus è condannato al Concilio di Costanza?",
+     "a": "Nel 1415.",
+     "w": [
+      "Nel 1453.",
+      "Nel 1477.",
+      "Nel 1434."
+     ],
+     "e": "Il Concilio di Costanza condanna Jan Hus nel 1415."
+    },
+    {
+     "p": "Quali colori si preferiscono nel costume boemo?",
+     "a": "Toni scuri: marrone, verde scuro, prugna e blu notte.",
+     "w": [
+      "Colori sgargianti e contrastanti.",
+      "Bianco e oro, con molti campanelli.",
+      "Solo il nero, come colore del lutto."
+     ],
+     "e": "Gli abiti boemi sono di toni estremamente scuri: marrone, verde scuro, prugna e blu notte."
+    },
+    {
+     "p": "Che cos'è la paltoniera?",
+     "a": "Una borsa agganciata alla cintura.",
+     "w": [
+      "Un cappuccio imbottito.",
+      "Una pellegrina corta allacciata sul petto.",
+      "Una calzatura con la punta corta."
+     ],
+     "e": "Alla cintura si aggancia una borsa chiamata paltoniera."
+    },
+    {
+     "p": "Che cos'è il koller?",
+     "a": "Una corta pellegrina allacciata sul petto, talvolta foderata di pelliccia.",
+     "w": [
+      "Un grembiule doppio arricciato in vita.",
+      "Una camicia pieghettata a collo alto.",
+      "Una sopravveste maschile a metà polpaccio."
+     ],
+     "e": "Il koller è una corta pellegrina allacciata sul petto e talvolta foderata di pelliccia, per proteggere dal freddo."
+    },
+    {
+     "p": "Com'è l'abbigliamento femminile boemo?",
+     "a": "Austero e quasi monacale, con camicia pieghettata a collo alto e increspato.",
+     "w": [
+      "Sfarzoso, con strascichi e campanelli ovunque.",
+      "Con il seno scoperto e compresso da scollature profonde.",
+      "Rigido, con una gonna a campana sostenuta da cerchi."
+     ],
+     "e": "L'abbigliamento femminile boemo ha un aspetto austero e quasi monacale."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · La Germania",
+   "items": [
+    {
+     "p": "Com'è il farsetto del gentiluomo nell'autoritratto del 1498?",
+     "a": "Aperto, bianco e profilato in nero.",
+     "w": [
+      "Chiuso, rosso, con maniche a finestrelle.",
+      "Corto e imbottito sulle spalle, di velluto verde.",
+      "Lungo fino al ginocchio, foderato di pelliccia di martora."
+     ],
+     "e": "Il farsetto è aperto, bianco e profilato in nero, sopra una camicia molto scollata con bordo dorato."
+    },
+    {
+     "p": "Come porta il mantello il gentiluomo?",
+     "a": "Drappeggiato su una sola spalla, con un cordone di seta.",
+     "w": [
+      "Chiuso sul petto da una catenella d'argento.",
+      "Lungo fino a terra, con un lungo strascico.",
+      "Corto, allacciato come una pellegrina."
+     ],
+     "e": "Il mantello è drappeggiato su una sola spalla tramite un cordone di seta."
+    },
+    {
+     "p": "Come sono le giubbe degli alfieri e dei suonatori?",
+     "a": "Corte, con maniche intagliate.",
+     "w": [
+      "Lunghe fino alla caviglia, senza maniche.",
+      "Aderenti, con lunghi strascichi posteriori.",
+      "Foderate di pelliccia, con maniche ad ali."
+     ],
+     "e": "Alfieri, suonatori e classi popolari portano giubbe corte con maniche intagliate."
+    },
+    {
+     "p": "Che cosa sostituiscono le scarpe a pianta larga e punta quadrata?",
+     "a": "Le forme affusolate delle poulaine.",
+     "w": [
+      "Gli stivaletti con risvolto.",
+      "Le pianelle basse senza punta né tallone.",
+      "Gli zoccoli di sughero."
+     ],
+     "e": "Le scarpe a pianta larga e punta quadrata sostituiscono progressivamente le forme affusolate delle poulaine."
+    },
+    {
+     "p": "Com'è l'abito da festa delle donne tedesche del 1500?",
+     "a": "Corpetto aderente con profonda scollatura e due falde foderate di pelliccia.",
+     "w": [
+      "Gonna a campana con cerchi rigidi di giunco.",
+      "Houppelande verde con maniche a frastagli.",
+      "Surcot bianco con ampie aperture laterali."
+     ],
+     "e": "L'abito da festa ha un corpetto aderente con profonda scollatura e due caratteristiche falde foderate di pelliccia."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · La Spagna",
+   "items": [
+    {
+     "p": "Che cos'è l'alcandora?",
+     "a": "Una camicia leggera di derivazione araba.",
+     "w": [
+      "Un mantello chiuso con cappuccio.",
+      "Una sottoveste femminile.",
+      "Una pianella bassa di sughero rosso."
+     ],
+     "e": "L'alcandora è una camicia leggera di derivazione araba, abbinata a brache e calze."
+    },
+    {
+     "p": "Che cos'è la loba?",
+     "a": "Un'ampia sopravveste chiusa e priva di maniche, con due fessure laterali dette maneras.",
+     "w": [
+      "Un mantello chiuso dotato di cappuccio.",
+      "Una sopravveste con maniche come ali.",
+      "Un abito lungo e aperto sul davanti."
+     ],
+     "e": "La loba è un'ampia sopravveste chiusa e priva di maniche, con due fessure laterali denominate maneras."
+    },
+    {
+     "p": "Che cosa sono gli alcorques?",
+     "a": "Pianelle basse senza punta né tallone, spesso di sughero rosso.",
+     "w": [
+      "Stivaletti con risvolto, di feltro.",
+      "Scarpe a punta quadrata e pianta larga.",
+      "Zoccoli di legno per elevare la statura."
+     ],
+     "e": "Gli alcorques sono pianelle basse senza punta né tallone, spesso realizzate in sughero rosso."
+    },
+    {
+     "p": "Come sono i verdugos cuciti sulla gonna?",
+     "a": "Cerchi rigidi di arbusto, simili a vimini, foderati con stoffa di colore contrastante.",
+     "w": [
+      "Nastri di seta con perle e una lenza sulla fronte.",
+      "Stecche di balena che appiattiscono il busto.",
+      "Gabbie metalliche che sostengono il velo."
+     ],
+     "e": "I verdugos sono cerchi rigidi di arbusto simili a vimini, cuciti sulla parte esterna della gonna e foderati con stoffa di colore contrastante."
+    },
+    {
+     "p": "Come sono i capelli nel tranzado?",
+     "a": "Divisi nel mezzo, in due bande che coprono le orecchie, e raccolti in una lunga coda.",
+     "w": [
+      "Raccolti in alto in un cono di cartone inamidato.",
+      "Rasati sulla fronte e coperti da un velo bianco.",
+      "Raccolti in due corna sostenute da una gabbia metallica."
+     ],
+     "e": "Nel tranzado i capelli sono divisi nel mezzo, disposti in due bande a coprire le orecchie e raccolti in una lunga coda."
+    }
+   ]
+  }
+ }
+}
