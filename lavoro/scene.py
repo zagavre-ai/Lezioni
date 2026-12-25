@@ -31,7 +31,13 @@ def img_url(k,w=0,h=0):
     n=IMGMAP.get(k)
     for e in ('png','jpg','jpeg','webp'):
         f=f'{IMGD}/{n}.{e}'
-        if n and os.path.exists(f): return f
+        if n and os.path.exists(f):
+            c=f'{SC}/crop_{n}.png'
+            if not os.path.exists(c):
+                im=Image.open(f).convert('RGB'); a=np.array(im).min(2); ys,xs=np.where(a<240)
+                x0,x1,y0,y1=xs.min(),xs.max(),ys.min(),ys.max(); mx=int((x1-x0)*0.06)+8; my=int((y1-y0)*0.06)+8
+                im.crop((max(0,x0-mx),max(0,y0-my),min(im.width,x1+mx),min(im.height,y1+my))).save(c)
+            return c
     return None
 def img_tag(k,style,cls='img'):
     f=img_url(k)
@@ -130,7 +136,7 @@ def scheda_ins(r,k,P):
     voc=k; fr_=VJ[voc]; d=dur_voce(voc)+0.8
     t0=tempi_frasi(voc)
     if k=='A4': titolo='Lo sapevi?'; corpo=[fr_[0].replace('Lo sapevi? ','',1)]+fr_[1:]; off=0
-    elif len(fr_[0])<80: titolo=fr_[0]; corpo=fr_[1:]; off=1
+    elif len(fr_[0])<80: titolo=fr_[0].rstrip('.'); corpo=fr_[1:]; off=1
     else: titolo='Approfondimento'; corpo=fr_; off=0
     cards,idx=merge_cards(corpo,3)
     stati=stati_cards_ins(r,k,titolo,cards,P[k])
