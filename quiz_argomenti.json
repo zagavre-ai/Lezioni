@@ -1,0 +1,282 @@
+{
+ "Q1": {
+  "title": "Quiz · Il piano taglie e i tre sistemi",
+  "soglia_percento": 80,
+  "domande": [
+   {
+    "testo": "Che cosa si intende per piano taglie?",
+    "opzioni": [
+     "Il disegno di un capo su misura per ogni singolo cliente",
+     "Una tabella dei costi di produzione",
+     "Il tracciato della taglia base su cartoncino",
+     "Un numero limitato di taglie con le relative misure anatomiche"
+    ],
+    "corretta": 3
+   },
+   {
+    "testo": "Su che cosa si basa il sistema scalare?",
+    "opzioni": [
+     "Sulla proporzionalità tra la taglia e la statura",
+     "Solo sulla conformazione delle persone",
+     "Su tabelle diverse per ogni azienda",
+     "Sul valore drop"
+    ],
+    "corretta": 0
+   },
+   {
+    "testo": "Perché il sistema scalare è inadeguato per le persone che avanzano con l’età?",
+    "opzioni": [
+     "La statura aumenta molto",
+     "La statura spesso non cambia, ma le circonferenze aumentano sensibilmente",
+     "Il capo costa troppo",
+     "Le circonferenze diminuiscono"
+    ],
+    "corretta": 1
+   },
+   {
+    "testo": "Dove trova la sua massima applicazione il sistema conformato?",
+    "opzioni": [
+     "Nell’abbigliamento classico maschile",
+     "Negli accessori",
+     "Nell’abbigliamento femminile mass-market",
+     "Nell’abbigliamento sportivo"
+    ],
+    "corretta": 0
+   },
+   {
+    "testo": "Che cos’è il sistema calibrato?",
+    "opzioni": [
+     "Un sistema solo manuale",
+     "Una via intermedia tra i costi elevati del conformato e i problemi di vestibilità dello scalare",
+     "Un sistema che usa solo la statura",
+     "Un sistema senza taglia base"
+    ],
+    "corretta": 1
+   }
+  ]
+ },
+ "Q2": {
+  "title": "Quiz · Lo sviluppo scalare e i metodi di spostamento",
+  "soglia_percento": 80,
+  "domande": [
+   {
+    "testo": "Di quanto varia la semicirconferenza torace da una taglia alla successiva nel sistema scalare?",
+    "opzioni": [
+     "0,6 centimetri",
+     "5 centimetri",
+     "2 centimetri, cioè 20 millimetri",
+     "10 millimetri"
+    ],
+    "corretta": 2
+   },
+   {
+    "testo": "Come si ripartiscono di norma i 20 millimetri?",
+    "opzioni": [
+     "10 mm al davanti e 10 mm al dietro",
+     "20 mm al dietro",
+     "20 mm al davanti",
+     "15 mm al davanti e 5 mm al dietro"
+    ],
+    "corretta": 0
+   },
+   {
+    "testo": "Come si chiamano le linee verticali di riferimento dello sviluppo?",
+    "opzioni": [
+     "Aliquote",
+     "Raccordi",
+     "Start",
+     "Livelli"
+    ],
+    "corretta": 2
+   },
+   {
+    "testo": "Che cosa prevede il metodo P1?",
+    "opzioni": [
+     "Spostamento rispetto alla linea del petto o delle spalle",
+     "Movimento sul fianco con il centro fermo",
+     "Spostamento proporzionale rispetto alla linea dello scollo",
+     "Movimento sul centro con il fianco fermo"
+    ],
+    "corretta": 2
+   },
+   {
+    "testo": "Che cosa prevede il metodo F?",
+    "opzioni": [
+     "Spostamento rispetto alla linea del petto",
+     "Il tracciato si muove sul centro, con il fianco fisso",
+     "Spostamento rispetto alla linea dello scollo",
+     "Il movimento avviene sulla linea del fianco, con la linea del centro ferma"
+    ],
+    "corretta": 3
+   }
+  ]
+ },
+ "Q3": {
+  "title": "Quiz · Conformato e calibrato",
+  "soglia_percento": 80,
+  "domande": [
+   {
+    "testo": "Quale categoria di altezza corrisponde a 168 cm?",
+    "opzioni": [
+     "Lunga",
+     "Corta",
+     "Extracorta",
+     "Regolare"
+    ],
+    "corretta": 3
+   },
+   {
+    "testo": "Che cos’è il valore drop?",
+    "opzioni": [
+     "La differenza tra torace e vita",
+     "La differenza tra bacino e vita",
+     "La distanza tra scollo e ascella",
+     "La differenza tra altezza e statura"
+    ],
+    "corretta": 0
+   },
+   {
+    "testo": "Nel cambio di drop, come si distribuisce l’aliquota di 2 centimetri?",
+    "opzioni": [
+     "Solo sul torace",
+     "In parte sulla vita del dietro e in parte sulla vita del davanti",
+     "Solo sulla statura",
+     "Solo sulla vita del davanti"
+    ],
+    "corretta": 1
+   },
+   {
+    "testo": "Nel cambio di statura, 5 cm divisi per le 8 unità antropometriche danno circa:",
+    "opzioni": [
+     "1,5 centimetri",
+     "5 centimetri",
+     "2 centimetri",
+     "0,6 centimetri per ogni livello"
+    ],
+    "corretta": 3
+   },
+   {
+    "testo": "Nell’esempio calibrato con taglia base 46, le aliquote di larghezza delle taglie superiori:",
+    "opzioni": [
+     "Sono tutte uguali a zero",
+     "Seguono il sistema conformato maschile",
+     "Adottano i valori specifici del sistema calibrato",
+     "Restano sempre scalari"
+    ],
+    "corretta": 2
+   }
+  ]
+ },
+ "Q4": {
+  "title": "Quiz · Lo sviluppo manuale e lo scorporo delle sagome",
+  "soglia_percento": 80,
+  "domande": [
+   {
+    "testo": "Quale linea si usa solitamente come start nello sviluppo manuale?",
+    "opzioni": [
+     "Il diritto filo",
+     "La linea obliqua",
+     "Il contorno",
+     "La linea dello scollo"
+    ],
+    "corretta": 0
+   },
+   {
+    "testo": "Che cosa garantisce la precisione dello sviluppo manuale?",
+    "opzioni": [
+     "Una linea obliqua di controllo che unisce i punti ottenuti",
+     "La linea del fianco",
+     "Il colore delle linee",
+     "Il numero di forbici usate"
+    ],
+    "corretta": 0
+   },
+   {
+    "testo": "Che cosa significa scorporo delle sagome?",
+    "opzioni": [
+     "Disegnare la taglia base",
+     "Stampare la scheda valori",
+     "Ricavare le singole sagome su cartoncino",
+     "Calcolare le aliquote"
+    ],
+    "corretta": 2
+   },
+   {
+    "testo": "In che cosa consiste il metodo del contorno?",
+    "opzioni": [
+     "Si usa solo il computer",
+     "Si fora il grafico nelle zone difficili",
+     "Si segnano solo i punti estremi con il punteruolo",
+     "Si taglia il perimetro della taglia più grande, si copia su cartoncino e si ripete per le altre"
+    ],
+    "corretta": 3
+   },
+   {
+    "testo": "Che cosa unisce il metodo misto?",
+    "opzioni": [
+     "Il metodo P1 e il metodo P2",
+     "Il sistema scalare e il sistema conformato",
+     "Il metodo C e il metodo F",
+     "Il metodo del punteruolo e il metodo del contorno"
+    ],
+    "corretta": 3
+   }
+  ]
+ },
+ "Q5": {
+  "title": "Quiz · Lo sviluppo informatizzato",
+  "soglia_percento": 80,
+  "domande": [
+   {
+    "testo": "Con la sagoma in verticale, quale asse gestisce le variazioni di larghezza?",
+    "opzioni": [
+     "L’asse verticale (y)",
+     "La linea di start",
+     "L’asse orizzontale (x)",
+     "Il punto 29"
+    ],
+    "corretta": 2
+   },
+   {
+    "testo": "Che cosa contiene la scheda valori?",
+    "opzioni": [
+     "Il costo del capo",
+     "Le aliquote di spostamento per ogni punto del modello",
+     "Solo il nome della taglia",
+     "Le sagome su cartoncino"
+    ],
+    "corretta": 1
+   },
+   {
+    "testo": "Che cosa indicano ddx e ddy?",
+    "opzioni": [
+     "La differenza rispetto alla taglia immediatamente precedente",
+     "La differenza di lunghezza su uno spigolo",
+     "La differenza rispetto alla taglia base",
+     "La variazione di lunghezza per ogni taglia"
+    ],
+    "corretta": 0
+   },
+   {
+    "testo": "Che cosa segnala il colore rosso nella scheda valori?",
+    "opzioni": [
+     "Una taglia di rottura, cioè uno sviluppo non costante",
+     "La taglia base",
+     "Una progressione lineare",
+     "Un errore del software"
+    ],
+    "corretta": 0
+   },
+   {
+    "testo": "Per il punto 29, con la sagoma verticale, quale spostamento è previsto?",
+    "opzioni": [
+     "0 mm in larghezza e 7 mm in altezza",
+     "7 mm in larghezza (dx) e 0 mm in altezza (dy)",
+     "7 mm sia in larghezza sia in altezza",
+     "0 mm in entrambe"
+    ],
+    "corretta": 1
+   }
+  ]
+ }
+}

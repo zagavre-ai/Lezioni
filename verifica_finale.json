@@ -1,0 +1,126 @@
+{
+ "titolo": "Verifica di sbarramento · Taglie",
+ "soglia_percento": 80,
+ "domande": [
+  {
+   "testo": "Su quale principio si fonda principalmente il sistema di sviluppo scalare?",
+   "opzioni": [
+    "Sulla rotazione dei punti di intersezione lungo gli assi cartesiani",
+    "Sulla variazione esclusiva delle circonferenze mantenendo la statura bloccata per tutte le taglie",
+    "Sulla proporzionalità tra la taglia e la statura degli individui, prevedendo che all'aumentare della taglia cresca anche l'altezza",
+    "Sulla riduzione dei costi attraverso l'eliminazione dei modelli intermedi",
+    "Sulla creazione di capi su misura per ogni singolo cliente finale",
+    "Sull'utilizzo del valore drop per differenziare la conformazione fisica maschile"
+   ],
+   "corretta": 2
+  },
+  {
+   "testo": "In quale settore merceologico trova la sua massima applicazione il sistema conformato?",
+   "opzioni": [
+    "Nell'abbigliamento femminile mass-market per garantire costi di produzione sostenibili",
+    "Nelle grandi aziende di abbigliamento classico femminile che usano aliquote differenziate",
+    "Nell'abbigliamento sportivo tecnico per bambini e adolescenti",
+    "Nell'abbigliamento classico maschile, dove la moda evolve lentamente e servono studi precisi",
+    "Nella produzione di prototipi per le sfilate di alta moda",
+    "Esclusivamente nel settore degli accessori e della valigeria di lusso"
+   ],
+   "corretta": 3
+  },
+  {
+   "testo": "Che cos'è il valore DROP nel sistema di classificazione antropometrica?",
+   "opzioni": [
+    "Il valore di accrescimento costante applicato al centro dietro del corpino",
+    "La differenza di altezza totale tra la categoria extracorta e extralunga",
+    "La differenza tra la misura del torace e quella della vita",
+    "La pendenza della linea obliqua utilizzata per il controllo manuale",
+    "Il rapporto matematico tra la larghezza delle spalle e la lunghezza della manica",
+    "La distanza verticale tra la linea dello scollo e il livello dell'ascella"
+   ],
+   "corretta": 2
+  },
+  {
+   "testo": "Nel sistema scalare, a quanto ammonta solitamente la differenza di statura tra una taglia e l'altra?",
+   "opzioni": [
+    "8 cm",
+    "2 cm",
+    "1,5 cm",
+    "10 cm",
+    "5 cm",
+    "0,6 mm"
+   ],
+   "corretta": 4
+  },
+  {
+   "testo": "Qual è la caratteristica principale del Metodo P1 nello sviluppo taglie?",
+   "opzioni": [
+    "Inverte le funzioni degli assi X e Y per lo sviluppo di sagome orizzontali",
+    "È la tecnica più diffusa e prevede lo spostamento proporzionale del tracciato rispetto alla linea dello scollo",
+    "Mantiene ferma la linea del fianco mentre il tracciato si muove sul centro del modello",
+    "Si applica solo alle taglie forti superiori alla 46 nel sistema calibrato",
+    "Prevede lo spostamento rispetto alla linea del petto o delle spalle che resta fissa",
+    "Utilizza esclusivamente il punteruolo per segnare i punti chiave su cartoncino"
+   ],
+   "corretta": 1
+  },
+  {
+   "testo": "Se un pezzo è posizionato verticalmente in un software CAD, quale asse gestisce le variazioni di larghezza?",
+   "opzioni": [
+    "L'asse di profondità (z)",
+    "Il punto di intersezione 29",
+    "L'asse verticale (y)",
+    "La linea di start diagonale",
+    "L'asse delle ordinate relative alla taglia base",
+    "L'asse orizzontale (x)"
+   ],
+   "corretta": 5
+  },
+  {
+   "testo": "Cosa indica il colore ROSSO in una scheda valori di un sistema informatizzato?",
+   "opzioni": [
+    "Un errore tecnico che impedisce la visualizzazione del modello a monitor",
+    "Che la differenza tra i valori inseriti è lineare e costante",
+    "L'applicazione del sistema conformato maschile su un modello femminile",
+    "Che il pezzo è orientato in orizzontale anziché in verticale",
+    "La presenza di una taglia di rottura, dove lo sviluppo non segue una progressione costante",
+    "La taglia base da cui parte l'intero processo di gradazione"
+   ],
+   "corretta": 4
+  },
+  {
+   "testo": "Nel cambio di statura, come viene calcolata l'aliquota da applicare a ogni livello del corpo?",
+   "opzioni": [
+    "Utilizzando una linea obliqua di controllo che unisce i punti orizzontali",
+    "Assegnando 10 millimetri fissi al davanti e 10 millimetri al dietro",
+    "Sottraendo il valore del drop dalla statura regolare del cliente",
+    "Moltiplicando la semicirconferenza torace per un coefficiente di 3,6 millimetri",
+    "Applicando aliquote differenziate solo per le taglie superiori alla 50",
+    "Dividendo i 5 cm di differenza totale per le 8 unità antropometriche, ottenendo 0,6 cm"
+   ],
+   "corretta": 5
+  },
+  {
+   "testo": "Qual è l'obiettivo del sistema calibrato?",
+   "opzioni": [
+    "Sostituire completamente l'uso dei software CAD con tecniche manuali di precisione",
+    "Applicare lo stesso aumento di 7 millimetri a tutti i punti del modello",
+    "Sviluppare solo abbigliamento maschile con drop positivo (+2)",
+    "Eliminare lo scorporo delle sagome su cartoncino per risparmiare materiale",
+    "Rappresentare una via intermedia tra i costi del conformato e i problemi di vestibilità dello scalare",
+    "Garantire che ogni taglia abbia esattamente la stessa statura della taglia base"
+   ],
+   "corretta": 4
+  },
+  {
+   "testo": "In cosa consiste lo scorporo delle sagome tramite il metodo del punteruolo?",
+   "opzioni": [
+    "Nel produrre taschini di dimensioni uguali per gruppi di taglie industriali",
+    "Nel tracciare una linea parallela al diritto filo passante per il punto da sviluppare",
+    "Nell'inserire le aliquote dx e dy all'interno della scheda valori del computer",
+    "Nel forare il grafico solo nelle zone dove il taglio con le forbici è difficoltoso",
+    "Nel tagliare il perimetro della taglia più grande e copiarlo progressivamente",
+    "Nel rilevare le sagome dal grafico segnando i punti estremi e i raccordi di ogni singola taglia"
+   ],
+   "corretta": 5
+  }
+ ]
+}
