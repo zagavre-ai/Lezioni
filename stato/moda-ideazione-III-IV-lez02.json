@@ -10,6 +10,10 @@
   {
    "quando": "25/12 20:59",
    "testo": "Voci ricevute, grazie. Difetto su INTRO: la voce legge ad alta voce le istruzioni di stile ('dizione italiana cristallina, timbro luminoso...') e poi dice 'Il Costume E.' al posto di 'Il costume egiziano'. Serve INTRO rigenerata (INTRO_R2). Le altre 27 voci sono giuste (testo e numeri confrontati; COMPITI ok). Intanto monto tutto con quelle; INTRO la inserisco appena arriva."
+  },
+  {
+   "quando": "25/12 22:00",
+   "testo": "Montate le Parti con 27 voci. Servono ancora 2 voci: (1) INTRO rigenerata, la prima legge le istruzioni di stile a voce e dice 'Il Costume E.'; (2) SP5 nuova, testo in testi_voci.json: la lezione dura 76 min, per avere Parte 1 di 54 min sposto il quinto argomento nella Parte 1, quindi lo spiegone della Parte 2 ha 5 argomenti. Appena arrivano consegno."
   }
  ],
  "domande_sara": [],
@@ -31,5 +35,5 @@
    "testo": "Ricevuti acquerelli e 4 voci (R3, SP1, SP3, SP4). Aspetto le altre 24 voci del 25/12 per montare e consegnare."
   }
  ],
- "aggiornato": "2026-12-25 20:59:39"
+ "aggiornato": "2026-12-25 22:00:44"
 }
