@@ -26,6 +26,10 @@
   {
    "quando": "25/12 22:54",
    "testo": "25/12 23:00 stato: Parte 1 assemblata (39 min). Trovati e corretti difetti miei prima di consegnare: (1) card dei pezzi del prof sovrapposte in 56 schermate su 107 (altezze misurate prima del caricamento dei font) e 2 tabelle più alte dello schermo; (2) un pezzo finiva su 'Adesso' tagliato; (3) picchi audio sopra 0 dBFS. Sto rifacendo il render dei 12 pezzi, poi riassemblo. Decisione di struttura: 2 Parti invece di 3 (Parte 1 = argomenti 1-2, 39 min; Parte 2 = spiegone SP2 + argomenti 3-5 + glossario, ripasso, mappa finale, verifica, compiti, circa 63 min, sotto i 65). Il testo SP3_SPIEGONE non serve più. Le voci ricevute bastano."
+  },
+  {
+   "quando": "26/12 01:19",
+   "testo": "26/12 01:20: Parti 1 e 2 in ultima codifica (39 e 59 min). controllo_rapido: ESITO OK su entrambe (pause mute, picco, LUFS). Sto correggendo lo scatto del quiz (scarto fino a 0,09 s) e i fotogrammi della Parte 2 con una nuova giunzione a durate esatte; poi controllo finale, agente separato e consegna sul ramo revisione. Residui già noti: 11 schermate del prof oltre 90 s fermi (limite Caputi) e schemi 1,2,5,16,17 solo ingranditi."
   }
  ],
  "domande_sara": [],
@@ -35,5 +39,5 @@
    "testo": "avvio 23/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-25 22:54:00"
+ "aggiornato": "2026-12-26 01:19:00"
 }
