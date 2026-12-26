@@ -1,0 +1,192 @@
+{
+ "materia": "Ideazione, progettazione e industrializzazione dei prodotti di moda",
+ "titolo": "Il costume extraeuropeo",
+ "durata_s": 2968.37,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Il costume arabo-islamico",
+   "inizio_s": 49.2,
+   "quiz_s": 891.667
+  },
+  {
+   "n": 2,
+   "titolo": "Il costume cinese",
+   "inizio_s": 895.267,
+   "quiz_s": 1953.2
+  },
+  {
+   "n": 3,
+   "titolo": "Il costume giapponese",
+   "inizio_s": 1956.8,
+   "quiz_s": 2689.7
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Il costume arabo-islamico",
+   "items": [
+    {
+     "p": "Da dove a dove si estende l'abbigliamento dei popoli islamici?",
+     "a": "Dal Marocco all'India",
+     "w": [
+      "Dalla Spagna alla Cina",
+      "Dall'Egitto al Giappone",
+      "Dalla Turchia alla Scandinavia"
+     ],
+     "ref": "L'abbigliamento dei popoli islamici accomuna diverse etnie in una vastissima area geografica che si estende dal Marocco fino all'India."
+    },
+    {
+     "p": "Che cos'è il kaftan?",
+     "a": "Un soprabito aperto sul davanti, stretto in vita, strutturato con tre rettangoli di tessuto",
+     "w": [
+      "Un copricapo formato da un tessuto avvolto intorno alla testa",
+      "Una gonna-pantalone rigida usata dai militari",
+      "Una camicia trapezoidale con scollatura a V"
+     ],
+     "ref": "Il caftano turco o Kaftan è un soprabito aperto sul davanti, stretto in vita e strutturato con tre rettangoli di tessuto."
+    },
+    {
+     "p": "Per quali indumenti si usava la seta?",
+     "a": "Per gli indumenti interni",
+     "w": [
+      "Per le calzature",
+      "Per le cinture",
+      "Per gli indumenti esterni, mentre cotone e lino erano per l'interno"
+     ],
+     "ref": "La seta era riservata agli indumenti interni, mentre cotone e lino erano usati per l'esterno."
+    },
+    {
+     "p": "Come si chiama il copricapo di feltro bianco dei giannizzeri?",
+     "a": "La zarcola",
+     "w": [
+      "Il turban",
+      "La kurta",
+      "La babbuccia"
+     ],
+     "ref": "I giannizzeri, soldati scelti, erano noti per il copricapo di feltro bianco chiamato zarcola, decorato con un portapenne d'argento e pietre preziose."
+    },
+    {
+     "p": "Com'era l'armatura islamica rispetto a quella occidentale?",
+     "a": "Flessibile, in maglia di ferro o ottone rinforzata da piastre; quella occidentale era un involucro rigido",
+     "w": [
+      "Un involucro metallico completamente rigido; quella occidentale era in maglia",
+      "Di cuoio, senza parti metalliche",
+      "Uguale a quella occidentale"
+     ],
+     "ref": "L'armatura islamica era una struttura flessibile in maglia di ferro o ottone rinforzata da piastre metalliche; quella occidentale era un involucro metallico completamente rigido."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Il costume cinese",
+   "items": [
+    {
+     "p": "Quanti tipi di lavorazione di ricamo contava la Cina?",
+     "a": "Trentasei",
+     "w": [
+      "Nove",
+      "Dodici",
+      "Ventiquattro"
+     ],
+     "ref": "L'arte del ricamo eccelleva, contando ben 36 tipi diversi di lavorazione."
+    },
+    {
+     "p": "Quanti raggi ondulati ha la corona alta del Chao-Fu?",
+     "a": "Ventiquattro",
+     "w": [
+      "Dodici",
+      "Nove",
+      "Trentasei"
+     ],
+     "ref": "Il completo cerimoniale era ultimato da scarpe di stoffa a barca e da una corona alta con 24 raggi ondulati."
+    },
+    {
+     "p": "Perché le alette del Fu Tou furono allungate sotto i Song?",
+     "a": "Per impedire ai dignitari di sussurrare tra loro durante le riunioni",
+     "w": [
+      "Per proteggere dal sole",
+      "Per indicare il grado del funzionario",
+      "Per sorreggere la corona d'oro"
+     ],
+     "ref": "Sotto la dinastia Song le alette del Fu Tou furono allungate per impedire ai dignitari di sussurrare tra loro durante le riunioni."
+    },
+    {
+     "p": "Come si chiama l'abito ordinario dell'imperatore della dinastia Ming?",
+     "a": "Abito del Drago",
+     "w": [
+      "Hui Yi",
+      "Fu-Te",
+      "Bei Zi"
+     ],
+     "ref": "L'abito ordinario dell'imperatore divenne l'Abito del Drago, una veste di raso giallo ricamata con nuvole, 12 draghi e 8 fagiani."
+    },
+    {
+     "p": "Che cosa indicava il quadrato ricamato sul petto dei mandarini?",
+     "a": "Il grado",
+     "w": [
+      "La città di provenienza",
+      "L'età",
+      "Il numero di anni di servizio"
+     ],
+     "ref": "I mandarini indossavano una lunga veste con un quadrato ricamato sul petto indicante il grado."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Il costume giapponese",
+   "items": [
+    {
+     "p": "Che cos'è l'obi?",
+     "a": "La lunga cintura del kimono",
+     "w": [
+      "Un sandalo di legno",
+      "Un contenitore appeso alla cintura",
+      "Un soprabito protettivo dal collo squadrato"
+     ],
+     "ref": "Il kimono viene chiuso da una lunga cintura chiamata obi, che può misurare 5 o 6 metri di lunghezza."
+    },
+    {
+     "p": "Chi indossava la hakama?",
+     "a": "I samurai",
+     "w": [
+      "Le cortigiane",
+      "Le spose",
+      "I contadini"
+     ],
+     "ref": "I samurai indossavano la hakama, una gonna-pantalone."
+    },
+    {
+     "p": "Che cos'è lo yuzen-zome?",
+     "a": "Una tecnica complessa che univa la tintura a riserva con la pittura a mano e il ricamo",
+     "w": [
+      "Una decorazione tessuta direttamente sul telaio",
+      "Una decorazione eseguita con stampi in legno",
+      "Una tintura con l'indaco per i contadini"
+     ],
+     "ref": "Lo yuzen-zome è una tecnica complessa che univa la tintura a riserva con la pittura a mano e il ricamo."
+    },
+    {
+     "p": "Quanto sono lunghe le maniche del chu-furisode?",
+     "a": "Novanta centimetri",
+     "w": [
+      "Centocinque centimetri",
+      "Settantacinque centimetri",
+      "Venti centimetri"
+     ],
+     "ref": "Il chu-furisode è caratterizzato da maniche lunghe 90 cm."
+    },
+    {
+     "p": "Come si indossava l'uchikake?",
+     "a": "Slacciato, senza cintura",
+     "w": [
+      "Chiuso con l'obi",
+      "Come una gonna-pantalone",
+      "Sotto il kimono, come sottoveste"
+     ],
+     "ref": "L'uchikake è un ricco cappotto con lunghe maniche indossato slacciato senza cintura dalle spose e dalle donne della classe guerriera."
+    }
+   ]
+  }
+ }
+}
