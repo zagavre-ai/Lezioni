@@ -1,6 +1,10 @@
 {
  "tag": "moda-ideazione-III-IV-lez12",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -9,6 +13,11 @@
   }
  ],
  "domande_sara": [],
- "note": [],
- "aggiornato": "2026-12-26 00:28:53"
+ "note": [
+  {
+   "quando": "26/12 00:29",
+   "testo": "Consegna Parte 1 sul ramo revisione, vedi RAPPORTO_REVISIONE.md"
+  }
+ ],
+ "aggiornato": "2026-12-26 00:29:02"
 }
