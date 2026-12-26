@@ -357,6 +357,170 @@
      5.0
     ]
    ]
+  },
+  "2": {
+   "stato": "REVISIONATA",
+   "voci": "kore",
+   "video": "Ideazione_Lez2_Parte2_1080p.mp4",
+   "durata_s": 1372.1,
+   "durata": "22:52.1",
+   "fotogrammi": 41162,
+   "fotogrammi_attesi": 41164,
+   "peso_MB": 152.0,
+   "vtt": "Ideazione_Lez2_Parte2.vtt",
+   "scheda": {
+    "materia": "Ideazione, progettazione e industrializzazione dei prodotti di moda",
+    "titolo": "Il costume egiziano · Parte 2",
+    "durata_s": 1372.12,
+    "argomenti": [
+     {
+      "n": 6,
+      "titolo": "L'evoluzione delle vesti",
+      "inizio_s": 134.835,
+      "quiz_s": 506.306
+     },
+     {
+      "n": 7,
+      "titolo": "Copricapi, parrucche, insegne e moda di oggi",
+      "inizio_s": 509.306,
+      "quiz_s": 1167.353
+     }
+    ],
+    "quiz": {
+     "Q6": {
+      "title": "Quiz 6 · L'evoluzione delle vesti",
+      "items": [
+       {
+        "p": "Che cosa indossa il sovrano nel periodo predinastico, intorno al 3150 a.C. (avanti Cristo)?",
+        "a": "Una corta tunica asimmetrica annodata sulla spalla sinistra, con la coda sul retro",
+        "w": [
+         "Uno skentis a campana",
+         "Una doppia veste plissettata",
+         "Un mantello trasparente"
+        ],
+        "e": "Il sovrano indossa una corta tunica asimmetrica annodata sulla spalla sinistra, completata dalla tradizionale coda."
+       },
+       {
+        "p": "Com'è lo skentis del Medio Regno?",
+        "a": "A campana, lungo fino al ginocchio e irrigidito dall'inamidatura",
+        "w": [
+         "Corto e di cuoio",
+         "Lungo fino al polpaccio e leggero",
+         "Un semplice perizoma"
+        ],
+        "e": "Nel Medio Regno lo skentis a campana, reso rigido dall'inamidatura, forma un grembiule triangolare sul davanti."
+       },
+       {
+        "p": "Dove si vedono i capi più raffinati della diciottesima dinastia?",
+        "a": "Nelle raffigurazioni della tomba di Kherouef",
+        "w": [
+         "Nella tomba di Hunefer",
+         "Nel trono di Nefertiti",
+         "Nel tempio di Ramesse"
+        ],
+        "e": "Nella diciottesima dinastia la massima raffinatezza si nota nelle raffigurazioni della tomba di Kherouef."
+       },
+       {
+        "p": "A quando risale il papiro di Hunefer?",
+        "a": "Al 1285 a.C. (avanti Cristo)",
+        "w": [
+         "Al 3150 a.C. (avanti Cristo)",
+         "Al 30 a.C. (avanti Cristo)",
+         "Al 1553 a.C. (avanti Cristo)"
+        ],
+        "e": "Il papiro di Hunefer risale al 1285 a.C."
+       },
+       {
+        "p": "Che cosa fanno le danzatrici ai banchetti, intorno al 1555 a.C. (avanti Cristo)?",
+        "a": "Portano lunghe tuniche aderenti e trasparenti con una cintura di perle e nastri di loto",
+        "w": [
+         "Portano pesanti mantelli di lana",
+         "Portano solo un perizoma",
+         "Portano uno skentis a campana"
+        ],
+        "e": "Le danzatrici portano lunghe tuniche aderenti e trasparenti, con una cintura di perle e nastri con fiori di loto."
+       }
+      ]
+     },
+     "Q7": {
+      "title": "Quiz 7 · Copricapi, parrucche, insegne e moda di oggi",
+      "items": [
+       {
+        "p": "Che cos'è il nemes?",
+        "a": "Il klaft in tessuto pregiato a righe gialle e blu",
+        "w": [
+         "Una corona rossa",
+         "Un collare di perle",
+         "Un tipo di sandalo"
+        ],
+        "e": "Quando il klaft è in tessuto pregiato a righe gialle e blu prende il nome di nemes."
+       },
+       {
+        "p": "Che cosa simboleggia la corona doppia pschent?",
+        "a": "La sovranità sull'intero Egitto unificato",
+        "w": [
+         "Solo l'Alto Egitto",
+         "Solo il Basso Egitto",
+         "La guerra"
+        ],
+        "e": "Il pschent nasce dall'unione della corona bianca e di quella rossa."
+       },
+       {
+        "p": "Che cos'è la corona kheperesh?",
+        "a": "La corona azzurra, detta corona di guerra, a forma di elmetto",
+        "w": [
+         "La corona della regina madre",
+         "La corona sacra a Osiride",
+         "La corona bianca"
+        ],
+        "e": "La corona azzurra, o kheperesh, è conosciuta come corona di guerra."
+       },
+       {
+        "p": "Che cosa simboleggia lo scarabeo come amuleto?",
+        "a": "Il dio solare e la rinascita dal mondo sotterraneo",
+        "w": [
+         "La salute",
+         "La floridezza della vita",
+         "La barca lunare"
+        ],
+        "e": "Lo scarabeo è il simbolo del dio solare che evoca la rinascita dal mondo sotterraneo."
+       },
+       {
+        "p": "Come si ispira la moda di oggi al costume egiziano?",
+        "a": "Con schizzi, cartella colori e disegni in piano con motivi geometrici su tessuti moderni come la maglia jersey",
+        "w": [
+         "Copiando solo le pitture parietali",
+         "Usando soltanto la lana",
+         "Senza cartella colori"
+        ],
+        "e": "Si parte da rilievi e pitture, si fanno schizzi, una cartella colori e disegni in piano su tessuti come la maglia jersey."
+       }
+      ]
+     }
+    }
+   },
+   "timeline": [
+    [
+     "T6",
+     134.835,
+     5.0
+    ],
+    [
+     "T7",
+     509.306,
+     5.0
+    ],
+    [
+     "GL",
+     1170.353,
+     50.03
+    ],
+    [
+     "RF",
+     1220.383,
+     38.217
+    ]
+   ]
   }
  },
  "manca": "",
@@ -399,7 +563,11 @@
   {
    "quando": "26/12 10:01",
    "testo": "Consegnata sul ramo revisione-moda-ideazione-III-IV-lez02. Controllo rapido ESITO OK, controllo separato senza difetti bloccanti. Da ascoltare: pronuncia dei nomi egizi nelle voci Kore. Vedi RAPPORTO_REVISIONE.md."
+  },
+  {
+   "quando": "26/12 10:01",
+   "testo": "Consegnata sul ramo revisione-moda-ideazione-III-IV-lez02. Controllo rapido ESITO OK, controllo separato senza difetti bloccanti. Da ascoltare: pronuncia dei nomi egizi nelle voci Kore. Vedi RAPPORTO_REVISIONE.md."
   }
  ],
- "aggiornato": "2026-12-26 10:01:20"
+ "aggiornato": "2026-12-26 10:01:22"
 }
