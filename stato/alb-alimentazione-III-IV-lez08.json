@@ -1,6 +1,10 @@
 {
  "tag": "alb-alimentazione-III-IV-lez08",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -45,7 +49,11 @@
   {
    "quando": "25/12 21:32",
    "testo": "Montaggio completo (57,3 min) con tutte le voci tranne P2_2. Corretti picco audio e pause mute di mappe e quiz. Aspetto P2_2: poi montaggio finale, controllo rapido, rapporto e consegna."
+  },
+  {
+   "quando": "26/12 08:41",
+   "testo": "Consegnata sul ramo revisione-alb-alimentazione-III-IV-lez08: video 57,2 min, controllo rapido ESITO OK, rapporto con cosa non verificato. Quiz (30) da approvare."
   }
  ],
- "aggiornato": "2026-12-25 21:32:20"
+ "aggiornato": "2026-12-26 08:41:14"
 }
