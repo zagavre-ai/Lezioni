@@ -1,0 +1,314 @@
+{
+ "materia": "Ideazione, progettazione e industrializzazione dei prodotti di moda",
+ "titolo": "Il ‘500 europeo",
+ "durata_s": 3245.97,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Il contesto storico",
+   "inizio_s": 37.818,
+   "quiz_s": 234.997
+  },
+  {
+   "n": 2,
+   "titolo": "La moda francese",
+   "inizio_s": 239.597,
+   "quiz_s": 858.327
+  },
+  {
+   "n": 3,
+   "titolo": "La moda tedesca",
+   "inizio_s": 862.927,
+   "quiz_s": 1539.644
+  },
+  {
+   "n": 4,
+   "titolo": "La moda spagnola",
+   "inizio_s": 1544.244,
+   "quiz_s": 2074.673
+  },
+  {
+   "n": 5,
+   "titolo": "La moda inglese",
+   "inizio_s": 2079.273,
+   "quiz_s": 2953.04
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Il contesto storico",
+   "items": [
+    {
+     "p": "In che anno Martin Lutero avvia la Riforma protestante?",
+     "a": "1517",
+     "w": [
+      "1519",
+      "1527",
+      "1545"
+     ],
+     "ref": "Nel 1517 Martin Lutero avvia la Riforma protestante."
+    },
+    {
+     "p": "Quale evento si verifica nel 1527?",
+     "a": "Il Sacco di Roma",
+     "w": [
+      "La salita al trono di Carlo V",
+      "Il Concilio di Trento",
+      "La salita al trono di Elisabetta I"
+     ],
+     "ref": "Il clima politico si fa teso con il Sacco di Roma nel 1527."
+    },
+    {
+     "p": "Tra quali anni si svolge il Concilio di Trento?",
+     "a": "Tra il 1545 e il 1563",
+     "w": [
+      "Tra il 1517 e il 1527",
+      "Tra il 1519 e il 1556",
+      "Tra il 1558 e il 1603"
+     ],
+     "ref": "La riorganizzazione della Chiesa si attua attraverso il Concilio di Trento tra il 1545 e il 1563."
+    },
+    {
+     "p": "In quale anno Elisabetta I sale al trono d'Inghilterra?",
+     "a": "1558",
+     "w": [
+      "1533",
+      "1545",
+      "1563"
+     ],
+     "ref": "L'anno 1558 vede l'ascesa al trono d'Inghilterra di Elisabetta I."
+    },
+    {
+     "p": "Verso quale direzione spingono la moda tutti questi avvenimenti?",
+     "a": "Una progressiva rigidità geometrica",
+     "w": [
+      "Una libertà di forme sempre maggiore",
+      "Un ritorno al costume medievale",
+      "L'abbandono di busti e imbottiture"
+     ],
+     "ref": "Tali avvenimenti spingono la moda verso una progressiva rigidità geometrica."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · La moda francese",
+   "items": [
+    {
+     "p": "Da quali influenze è segnata, in ordine, la moda della corte francese del Cinquecento?",
+     "a": "Prima quella italiana e poi quella spagnola",
+     "w": [
+      "Prima quella spagnola e poi quella italiana",
+      "Solo quella tedesca",
+      "Prima quella inglese e poi quella italiana"
+     ],
+     "ref": "La moda della corte francese vive due fasi di sviluppo risentendo prima dell'influenza italiana e in seguito di quella spagnola."
+    },
+    {
+     "p": "Come si chiama il farsetto aderente, imbottito e stretto in vita della prima metà del secolo?",
+     "a": "Pourpoint",
+     "w": [
+      "Cotte",
+      "Fraise",
+      "Robe"
+     ],
+     "ref": "Il farsetto, chiamato pourpoint, presenta una linea aderente, imbottita e stretta in vita."
+    },
+    {
+     "p": "Che forma ha l'imbottitura del farsetto pourpoint à panseron?",
+     "a": "Scende in avanti e termina con una punta a forma di pancia",
+     "w": [
+      "Forma un colletto pieghettato attorno al collo",
+      "Gonfia i calzoni a palloncino",
+      "Si apre in tagli verticali sulle maniche"
+     ],
+     "ref": "Farsetto pourpoint à panseron, caratterizzato da un'imbottitura sul petto che scende in avanti terminando con una punta pronunciata a forma di pancia."
+    },
+    {
+     "p": "Quale verdugale è diffuso nella seconda metà del secolo, con un'imbottitura cilindrica a rullo sui fianchi?",
+     "a": "Il verdugale a tamburo",
+     "w": [
+      "Il verdugale a imbuto",
+      "Il verdugale a ruota",
+      "La fraise"
+     ],
+     "ref": "Verdugale a tamburo, o à tambour, diffuso nella seconda metà del secolo."
+    },
+    {
+     "p": "Che cos'è la fraise?",
+     "a": "Un alto colletto pieghettato in lino e pizzo",
+     "w": [
+      "Una veste di sotto",
+      "Una cuffia-gioiello",
+      "Una sopraveste aperta sul davanti"
+     ],
+     "ref": "Intorno al collo si diffonde la fraise, un alto colletto pieghettato in lino e pizzo."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · La moda tedesca",
+   "items": [
+    {
+     "p": "Che cosa sono i tagli, o intagli?",
+     "a": "Fessure sul tessuto esterno da cui emerge la fodera o la camicia",
+     "w": [
+      "Ricami di perle sul corpetto",
+      "Pieghe stirate sul colletto",
+      "Strisce di pelliccia sull'orlo"
+     ],
+     "ref": "Questa tecnica consiste nel praticare fessure verticali o orizzontali sul tessuto esterno per far emergere la fodera o la camicia sottostante."
+    },
+    {
+     "p": "Tra chi nasce originariamente la decorazione a tagli?",
+     "a": "Tra i contadini svizzeri e della Germania meridionale",
+     "w": [
+      "Tra i nobili della corte spagnola",
+      "Tra i sarti fiorentini",
+      "Tra i funzionari inglesi"
+     ],
+     "ref": "Nasce originariamente tra i contadini svizzeri e della Germania meridionale per dare vivacità alle vesti semplici."
+    },
+    {
+     "p": "Chi esaspera i tagli fino a ridurre maniche e calzoni a strisce accostate?",
+     "a": "I Lanzichenecchi",
+     "w": [
+      "I cavalieri",
+      "Le dame di corte",
+      "I funzionari"
+     ],
+     "ref": "Specialmente tra i soldati mercenari chiamati Lanzichenecchi, che esasperano i tagli fino a ridurre le maniche e i calzoni a strisce accostate."
+    },
+    {
+     "p": "Come si chiama la sopraveste foderata di pelliccia, simile alla zimarra?",
+     "a": "Schaube",
+     "w": [
+      "Mandilion",
+      "Ferreruelo",
+      "Baviera"
+     ],
+     "ref": "Nei mesi freddi si indossa la schaube, una sopraveste foderata di pelliccia simile alla zimarra."
+    },
+    {
+     "p": "A che cosa serve la baviera?",
+     "a": "Copre la bocca e si allaccia dietro la nuca per proteggere il viso dal freddo",
+     "w": [
+      "Sostiene la gorgiera",
+      "Chiude la camicia alla base del collo",
+      "Decora le scarpe a zampa d'orso"
+     ],
+     "ref": "Una fodera di pelliccia chiamata baviera che copre la bocca e si allaccia dietro la nuca per proteggere il viso delle dame."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · La moda spagnola",
+   "items": [
+    {
+     "p": "Quale etichetta impone la corte spagnola, con un abbigliamento austero?",
+     "a": "L'etichetta borgognona",
+     "w": [
+      "L'etichetta fiorentina",
+      "L'etichetta francese",
+      "L'etichetta inglese"
+     ],
+     "ref": "La corte impone un rigoroso rispetto dell'etichetta burgognona che si traduce in un abbigliamento austero."
+    },
+    {
+     "p": "Che cos'è la gorgiera nella moda spagnola?",
+     "a": "Un colletto rigido e inamidato che stringe il collo",
+     "w": [
+      "Un mantello corto e rigido",
+      "Una sottostruttura sotto la gonna",
+      "Una decorazione dei polsi"
+     ],
+     "ref": "Il farsetto si abbina a un colletto rigido inamidato chiamato gorgiera: una striscia di tessuto ripiegato che stringe il collo."
+    },
+    {
+     "p": "Come si chiamano le braghe corte e gonfie?",
+     "a": "Alla sivigliana",
+     "w": [
+      "Picadillos",
+      "Ferreruelo",
+      "Canons"
+     ],
+     "ref": "Braghe corte e gonfie chiamate alla sivigliana."
+    },
+    {
+     "p": "Che cosa sono i picadillos?",
+     "a": "Decorazioni che rifiniscono i polsi",
+     "w": [
+      "Mantelli di lana con colletto montante",
+      "Scarpe a pianta quadrata",
+      "Gonne sorrette da cerchi"
+     ],
+     "ref": "Le maniche sono rifinite ai polsi da decorazioni chiamate picadillos."
+    },
+    {
+     "p": "Com'è la sottostruttura che allarga la gonna delle donne spagnole?",
+     "a": "Conica, un'intelaiatura di cerchi concentrici",
+     "w": [
+      "A rullo, cilindrica, sui fianchi",
+      "Fatta di piume",
+      "A ventaglio, in garza e pizzo"
+     ],
+     "ref": "La gonna viene allargata da una sottostruttura conica chiamata verdugale o verdugo: un'intelaiatura di cerchi concentrici."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · La moda inglese",
+   "items": [
+    {
+     "p": "Quale regina regna dal 1558 al 1603?",
+     "a": "Elisabetta I",
+     "w": [
+      "Isabella del Portogallo",
+      "Caterina de' Medici",
+      "Isabel Clara Eugenia"
+     ],
+     "ref": "Sotto il regno di Elisabetta prima dal 1558 al 1603, il Rinascimento inglese raggiunge il massimo splendore."
+    },
+    {
+     "p": "Quanti centimetri di diametro misurano i colletti maschili criticati da Stubbes?",
+     "a": "Tra i 30 e i 40 centimetri",
+     "w": [
+      "Tra i 10 e i 20 centimetri",
+      "Tra i 50 e i 60 centimetri",
+      "Più di 80 centimetri"
+     ],
+     "ref": "La stravaganza dei colletti maschili che arrivano a misurare tra i 30 e i 40 centimetri di diametro."
+    },
+    {
+     "p": "Come si chiama la sopraveste morbida aperta sui lati e sul davanti, portata sulle spalle?",
+     "a": "Mandilion",
+     "w": [
+      "Schaube",
+      "Ferreruelo",
+      "Cappa"
+     ],
+     "ref": "Mandilion, una sopraveste morbida aperta sui lati e sul davanti, portata poggiata sulle spalle."
+    },
+    {
+     "p": "A quale figura geometrica si riduce la silhouette femminile elisabettiana?",
+     "a": "Due triangoli contrapposti",
+     "w": [
+      "Un cilindro",
+      "Un unico cerchio",
+      "Una linea morbida"
+     ],
+     "ref": "Una linea rigidamente geometrica che cancella le forme naturali del corpo per ridurlo alla simmetria di due triangoli contrapposti."
+    },
+    {
+     "p": "Come si chiama la versione dei calzoni aderente al ginocchio?",
+     "a": "Canons",
+     "w": [
+      "Picadillos",
+      "Haut-de-chausses",
+      "Mandilion"
+     ],
+     "ref": "Calzoni proposti sia nella versione ampia a sbuffo o a pallone sia nella versione aderente al ginocchio chiamata canons."
+    }
+   ]
+  }
+ }
+}
