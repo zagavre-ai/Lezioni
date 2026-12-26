@@ -1,0 +1,277 @@
+{
+ "Q1": {
+  "title": "Quiz 1 · Bioenergetica, metabolismo e ATP",
+  "items": [
+   {
+    "p": "Che cosa studia la bioenergetica?",
+    "a": "I processi cellulari con cui l'organismo immagazzina, converte e rilascia energia.",
+    "w": [
+     "Solo la digestione degli alimenti nello stomaco.",
+     "Soltanto la respirazione dei polmoni.",
+     "La composizione chimica dell'acqua."
+    ],
+    "ref": "La bioenergetica è la disciplina che studia i processi cellulari attraverso i quali l'organismo immagazzina, converte e rilascia energia."
+   },
+   {
+    "p": "Che cos'è il catabolismo?",
+    "a": "La degradazione di molecole complesse in molecole più semplici per produrre energia sotto forma di ATP.",
+    "w": [
+     "La sintesi di molecole complesse che consuma energia.",
+     "La produzione di ossigeno nelle cellule.",
+     "L'eliminazione dell'urea attraverso le urine."
+    ],
+    "ref": "Catabolismo: processi di degradazione di molecole complesse (glucidi, lipidi, protidi) in molecole più semplici per produrre energia sotto forma di ATP."
+   },
+   {
+    "p": "Da quali componenti è formata la molecola di ATP?",
+    "a": "Una base azotata (adenina), uno zucchero (ribosio) e tre gruppi fosfato.",
+    "w": [
+     "Una base azotata (guanina), uno zucchero (glucosio) e due gruppi fosfato.",
+     "Solo tre gruppi fosfato.",
+     "Uno zucchero (ribosio) e un acido grasso."
+    ],
+    "ref": "La molecola di ATP è composta da una base azotata (adenina), uno zucchero (ribosio) e tre gruppi fosfato."
+   },
+   {
+    "p": "Che cosa succede quando la cellula ha bisogno di energia?",
+    "a": "L'ATP viene idrolizzato in ADP e Pi.",
+    "w": [
+     "L'ADP si trasforma in glucosio.",
+     "Il Pi si lega al ribosio.",
+     "L'ATP si trasforma in acetil-CoA."
+    ],
+    "ref": "Quando la cellula necessita di energia avviene una reazione di idrolisi che rompe il legame dell'ultimo gruppo fosfato: l'ATP diventa ADP e libera un gruppo fosfato libero, indicato come Pi."
+   },
+   {
+    "p": "Verso quale molecola comune converge il catabolismo dei macronutrienti?",
+    "a": "L'acetil-CoA (acetil coenzima A).",
+    "w": [
+     "L'urea.",
+     "L'acido lattico.",
+     "Il colesterolo."
+    ],
+    "ref": "Il catabolismo dei macronutrienti converge verso una molecola comune: l'acetil-CoA (acetil coenzima A)."
+   }
+  ]
+ },
+ "Q2": {
+  "title": "Quiz 2 · Respirazione cellulare, fermentazione e produzione di energia",
+  "items": [
+   {
+    "p": "Dove avviene la glicolisi?",
+    "a": "Nel citoplasma.",
+    "w": [
+     "Nel nucleo.",
+     "Nella matrice mitocondriale.",
+     "Nel fegato soltanto."
+    ],
+    "ref": "La glicolisi avviene nel citoplasma; una molecola di glucosio viene scissa in due di acido piruvico."
+   },
+   {
+    "p": "Quante molecole di acido piruvico si ottengono da una molecola di glucosio con la glicolisi?",
+    "a": "Due.",
+    "w": [
+     "Una.",
+     "Quattro.",
+     "Sei."
+    ],
+    "ref": "Una molecola di glucosio viene scissa in due di acido piruvico, producendo un guadagno netto di 2 ATP e 2 NADH."
+   },
+   {
+    "p": "Con quali tre nomi è conosciuta la via metabolica del ciclo di Krebs?",
+    "a": "Ciclo di Krebs, ciclo dell'acido citrico e ciclo degli acidi tricarbossilici (TCA).",
+    "w": [
+     "Ciclo di Berthelot, ciclo dell'urea e ciclo del glucosio.",
+     "Ciclo di Lorenz, ciclo del NAD e ciclo del piruvato.",
+     "Ciclo di Atwater, ciclo del Pi e ciclo del FAD."
+    ],
+    "ref": "La via metabolica ciclo di Krebs è conosciuta con tre nomi differenti: ciclo di Krebs, ciclo dell'acido citrico, ciclo degli acidi tricarbossilici (TCA)."
+   },
+   {
+    "p": "Qual è l'accettore finale degli elettroni nella catena respiratoria?",
+    "a": "L'ossigeno, che si riduce in acqua.",
+    "w": [
+     "L'anidride carbonica.",
+     "Il glucosio.",
+     "L'acido lattico."
+    ],
+    "ref": "L'accettore finale è l'ossigeno, questo otterrà elettroni e idrogenioni ceduti riducendosi successivamente in acqua."
+   },
+   {
+    "p": "In assenza di ossigeno, in che cosa viene ridotto il piruvato (fermentazione lattica)?",
+    "a": "In acido lattico, producendo solo 2 ATP.",
+    "w": [
+     "In acido citrico, producendo 38 ATP.",
+     "In urea, producendo 2 GTP.",
+     "In acetil-CoA, producendo 34 ATP."
+    ],
+    "ref": "In assenza di ossigeno il piruvato viene ridotto ad acido lattico (fermentazione lattica) per rigenerare il NAD+ necessario alla glicolisi, producendo solo 2 ATP."
+   }
+  ]
+ },
+ "Q3": {
+  "title": "Quiz 3 · Valore energetico, dispendio e metabolismo basale",
+  "items": [
+   {
+    "p": "Quanti kJ corrispondono a 1 kcal?",
+    "a": "4,184 kJ.",
+    "w": [
+     "1 kJ.",
+     "0,239 kJ.",
+     "9 kJ."
+    ],
+    "ref": "L'equivalenza è 1 kcal = 4,184 kJ."
+   },
+   {
+    "p": "Qual è il valore energetico fisiologico di 1 g di alcol etilico?",
+    "a": "7 kcal.",
+    "w": [
+     "4 kcal.",
+     "9 kcal.",
+     "0 kcal."
+    ],
+    "ref": "Alcol etilico: 7 kcal/g (non è un nutriente ma fornisce energia)."
+   },
+   {
+    "p": "Che cos'è la calorimetria indiretta?",
+    "a": "Un metodo basato sugli scambi respiratori (O2 consumato e CO2 prodotta).",
+    "w": [
+     "La misura del calore del corpo in una camera adiabatica.",
+     "La combustione totale degli alimenti nella bomba calorimetrica.",
+     "La misura delle pliche cutanee."
+    ],
+    "ref": "Calorimetria indiretta: si basa sulla rilevazione degli scambi respiratori (O2 consumato e CO2 prodotta)."
+   },
+   {
+    "p": "Come si calcola il fabbisogno energetico giornaliero?",
+    "a": "FE = MB × LAF.",
+    "w": [
+     "FE = MB + LAF.",
+     "FE = peso / statura al quadrato.",
+     "FE = MB / LAF."
+    ],
+    "ref": "Il fabbisogno energetico giornaliero si ottiene moltiplicando il metabolismo basale per il livello di attività fisica: FE = MB × LAF."
+   },
+   {
+    "p": "Quando il bilancio energetico è positivo?",
+    "a": "Quando le entrate superano le uscite: c'è accumulo di grasso.",
+    "w": [
+     "Quando le entrate e le uscite coincidono.",
+     "Quando le uscite superano le entrate: c'è perdita di peso.",
+     "Quando si beve molta acqua."
+    ],
+    "ref": "Un bilancio energetico è in equilibrio quando le entrate e le uscite coincidono; è positivo (accumulo di grasso) se le entrate superano le uscite, e negativo (perdita di peso) nel caso opposto."
+   }
+  ]
+ },
+ "Q4": {
+  "title": "Quiz 4 · LARN, alimentazione equilibrata e valutazione nutrizionale",
+  "items": [
+   {
+    "p": "Che cosa significa la sigla LARN?",
+    "a": "Livelli di Assunzione di Riferimento di Nutrienti ed energia.",
+    "w": [
+     "Livelli di Alimentazione Raccomandata Naturale.",
+     "Libro Alimentare di Riferimento Nazionale.",
+     "Livelli di Attività Respiratoria Normale."
+    ],
+    "ref": "I LARN (Livelli di Assunzione di Riferimento di Nutrienti ed energia) stabiliscono quote basate su età e sesso."
+   },
+   {
+    "p": "Quale quota delle calorie giornaliere devono coprire i glucidi?",
+    "a": "Dal 45 al 60%.",
+    "w": [
+     "Dal 20 al 35%.",
+     "Dal 12 al 15%.",
+     "Dal 70 all'80%."
+    ],
+    "ref": "Fabbisogno glucidico: rappresenta la quota maggiore (45-60%)."
+   },
+   {
+    "p": "Quale quota delle calorie giornaliere devono coprire i lipidi?",
+    "a": "Dal 20 al 35%.",
+    "w": [
+     "Dal 45 al 60%.",
+     "Dal 12 al 15%.",
+     "Dal 5 al 10%."
+    ],
+    "ref": "Fabbisogno lipidico: deve coprire il 20-35% delle calorie giornaliere."
+   },
+   {
+    "p": "Come si calcola l'Indice di Massa Corporea (IMC)?",
+    "a": "Peso (kg) diviso statura (m) al quadrato.",
+    "w": [
+     "Peso (kg) per statura (m).",
+     "Statura (m) divisa per il peso (kg).",
+     "Statura (cm) meno 100."
+    ],
+    "ref": "IMC = peso (kg) / statura (m) al quadrato."
+   },
+   {
+    "p": "Quali benefici hanno gli alimenti di colore bianco?",
+    "a": "Aiutano a regolare il colesterolo e riducono le malattie cardiovascolari e i tumori.",
+    "w": [
+     "Fanno bene alla salute degli occhi, delle ossa e dei denti.",
+     "Sostengono il sistema immunitario.",
+     "Fanno bene al tratto urinario e alla memoria."
+    ],
+    "ref": "Bianco: aglio, cavolfiore, cipolle, finocchi, funghi, mele e pere. Aiutano a regolare i livelli di colesterolo e riducono l'incidenza di malattie cardiovascolari e tumori."
+   }
+  ]
+ },
+ "Q5": {
+  "title": "Quiz 5 · Attività fisica, diete e modelli alimentari",
+  "items": [
+   {
+    "p": "Quale modello è il punto di riferimento per una sana alimentazione?",
+    "a": "La dieta mediterranea.",
+    "w": [
+     "La dieta chetogenica.",
+     "La dieta fruttariana.",
+     "La dieta iperproteica."
+    ],
+    "ref": "La dieta mediterranea è il modello di riferimento, evolutosi nella piramide alimentare sostenibile."
+   },
+   {
+    "p": "Quante sezioni principali ha il piatto del mangiar sano (MyPlate)?",
+    "a": "Quattro.",
+    "w": [
+     "Due.",
+     "Tre.",
+     "Sei."
+    ],
+    "ref": "Il piatto del mangiar sano si basa su 4 sezioni principali."
+   },
+   {
+    "p": "Che cosa correla la doppia piramide?",
+    "a": "La salute umana alla sostenibilità del pianeta.",
+    "w": [
+     "Il peso corporeo all'altezza.",
+     "Il metabolismo basale all'età.",
+     "L'attività fisica alle calorie dei pasti."
+    ],
+    "ref": "La doppia piramide correla la salute umana alla sostenibilità del pianeta."
+   },
+   {
+    "p": "Che cosa si forma nelle diete iperproteiche e chetogeniche?",
+    "a": "Corpi chetonici, come acetone e acetoacetato.",
+    "w": [
+     "Acido ossalacetico.",
+     "Glicogeno in eccesso.",
+     "Vitamina B12."
+    ],
+    "ref": "Queste diete portano alla formazione di corpi chetonici (come acetone e acetoacetato)."
+   },
+   {
+    "p": "Con quale frequenza sono consigliati gli esercizi aerobici (nuoto, corsa)?",
+    "a": "3 - 5 volte a settimana.",
+    "w": [
+     "Una volta al mese.",
+     "2 - 3 volte a settimana.",
+     "Soltanto nel fine settimana."
+    ],
+    "ref": "3 - 5 volte a settimana: esercizi aerobici (nuoto, corsa, ecc.)."
+   }
+  ]
+ }
+}
