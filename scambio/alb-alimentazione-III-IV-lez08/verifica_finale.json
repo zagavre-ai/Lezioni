@@ -1,0 +1,102 @@
+{
+ "title": "Verifica finale · Dolci e condimenti",
+ "soglia": 0.8,
+ "domande": [
+  {
+   "domanda": "Quali sono le due molecole che compongono il disaccaride saccarosio?",
+   "opzioni": [
+    "Glucosio e maltosio",
+    "Due molecole di glucosio",
+    "Glucosio e fruttosio",
+    "Fruttosio e lattosio",
+    "Saccarosio e maltosio",
+    "Glucosio e galattosio"
+   ],
+   "giusta": 2
+  },
+  {
+   "domanda": "Da cosa deriva specificamente il miele di melata?",
+   "opzioni": [
+    "Dalle secrezioni di insetti succhiatori di piante",
+    "Dall'estrazione meccanica del fusto della canna da zucchero",
+    "Dalla cristallizzazione del miele di nettare",
+    "Dalla fermentazione del polline dei fiori alpini",
+    "Dallo zucchero della barbabietola non raffinato",
+    "Esclusivamente dal nettare dei fiori di tiglio"
+   ],
+   "giusta": 0
+  },
+  {
+   "domanda": "Quale tra questi dolcificanti è controindicato per i soggetti affetti da fenilchetonuria?",
+   "opzioni": [
+    "Aspartame",
+    "Acesulfame",
+    "Sucralosio",
+    "Saccarina",
+    "Mannitolo",
+    "Stevia"
+   ],
+   "giusta": 0
+  },
+  {
+   "domanda": "Qual è l'apporto calorico approssimativo di 100g di gelato al latte?",
+   "opzioni": [
+    "100-150 kcal",
+    "500-600 kcal",
+    "50-80 kcal",
+    "200-250 kcal",
+    "20-30 kcal",
+    "400-450 kcal"
+   ],
+   "giusta": 3
+  },
+  {
+   "domanda": "In cosa consiste la fase di concaggio nella produzione del cioccolato?",
+   "opzioni": [
+    "Nel raffreddamento dell'impasto negli stampi",
+    "Nel confezionamento del prodotto finale in carta stagnola",
+    "Nell'estrazione del burro di cacao dai semi",
+    "Nell'aggiunta di emulsionante lecitina per la prima volta",
+    "Nell'uso di rulli pesanti per muovere l'impasto, far evaporare l'acqua e ridurre l'amaro",
+    "Nella raccolta dei semi di cacao dalle civiltà Maya"
+   ],
+   "giusta": 4
+  },
+  {
+   "domanda": "Come viene definita in francese la piccola pasticceria, composta da dolci di piccole dimensioni come meringhe o babà?",
+   "opzioni": [
+    "Gâteau de voyage",
+    "Pâtisserie industrielle",
+    "Petit four",
+    "Dessert de cuillère",
+    "Biscuit",
+    "Meringage traditionnel"
+   ],
+   "giusta": 2
+  },
+  {
+   "domanda": "Qual è il limite massimo di sale raccomandato al giorno per prevenire l'ipertensione arteriosa?",
+   "opzioni": [
+    "4 grammi",
+    "2 grammi",
+    "9 grammi",
+    "5 grammi",
+    "7 grammi",
+    "8 grammi"
+   ],
+   "giusta": 3
+  },
+  {
+   "domanda": "Secondo la normativa vigente, quali sono i limiti di acidità totale e di alcol etilico per l'aceto comune?",
+   "opzioni": [
+    "Acidità tra 6 e 8 g/100 ml e alcol al 5%",
+    "Acidità tra 5 e 12 g/100 ml e alcol non superiore allo 0,5%",
+    "Acidità tra 2 e 4 g/100 ml e alcol al 10%",
+    "Acidità minima 15% e alcol al 2%",
+    "Acidità fissa al 4% e alcol assente",
+    "Acidità 1-3% e alcol superiore al 5%"
+   ],
+   "giusta": 1
+  }
+ ]
+}

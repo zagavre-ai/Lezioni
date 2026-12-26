@@ -1,0 +1,381 @@
+{
+ "materia": "Scienza e cultura dell’alimentazione",
+ "titolo": "Dolci e condimenti · Parte 1",
+ "durata_s": 3433.67,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Lo zucchero (saccarosio)",
+   "inizio_s": 64.2,
+   "quiz_s": 645.833
+  },
+  {
+   "n": 2,
+   "titolo": "Il miele",
+   "inizio_s": 650.233,
+   "quiz_s": 1050.267
+  },
+  {
+   "n": 3,
+   "titolo": "Dolcificanti naturali e artificiali",
+   "inizio_s": 1054.667,
+   "quiz_s": 1507.3
+  },
+  {
+   "n": 4,
+   "titolo": "Il gelato e il cioccolato",
+   "inizio_s": 1511.7,
+   "quiz_s": 2097.3
+  },
+  {
+   "n": 5,
+   "titolo": "Dolciumi e pasticceria",
+   "inizio_s": 2101.7,
+   "quiz_s": 2485.333
+  },
+  {
+   "n": 6,
+   "titolo": "I condimenti: sale e aceto",
+   "inizio_s": 2489.733,
+   "quiz_s": 3035.067
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz · Lo zucchero (saccarosio)",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "domanda": "Da quali molecole è composto il saccarosio?",
+     "opzioni": [
+      "Glucosio e fruttosio",
+      "Fruttosio e lattosio",
+      "Due molecole di glucosio",
+      "Glucosio e galattosio"
+     ],
+     "giusta": 0
+    },
+    {
+     "domanda": "A quale temperatura si porta l’acqua calda per l’estrazione dalla barbabietola?",
+     "opzioni": [
+      "Circa 10-20 °C",
+      "Circa 100-120 °C",
+      "Circa 70-80 °C",
+      "Circa 30-40 °C"
+     ],
+     "giusta": 2
+    },
+    {
+     "domanda": "Quale purezza ha lo zucchero semolato?",
+     "opzioni": [
+      "70-93%",
+      "50%",
+      "85%",
+      "99,9%"
+     ],
+     "giusta": 3
+    },
+    {
+     "domanda": "Che cos’è la melassa?",
+     "opzioni": [
+      "Lo zucchero semolato",
+      "Un residuo che contiene ancora circa il 50% di saccarosio",
+      "Lo sciroppo appena lavato",
+      "Il prodotto finale purificato"
+     ],
+     "giusta": 1
+    },
+    {
+     "domanda": "Perché lo zucchero invertito è importante in pasticceria?",
+     "opzioni": [
+      "Mantiene umidi i prodotti e previene la cristallizzazione",
+      "Non si scioglie in acqua",
+      "Fornisce più energia del saccarosio",
+      "Serve per distillare il rum"
+     ],
+     "giusta": 0
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz · Il miele",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "domanda": "Da che cosa deriva il miele di melata?",
+     "opzioni": [
+      "Dallo zucchero della barbabietola",
+      "Dalle secrezioni di insetti succhiatori di piante",
+      "Dal nettare dei fiori",
+      "Dal polline fermentato"
+     ],
+     "giusta": 1
+    },
+    {
+     "domanda": "Quante kcal (chilocalorie) fornisce circa il miele ogni 100 g?",
+     "opzioni": [
+      "500-600",
+      "100-150",
+      "300-320",
+      "18-20"
+     ],
+     "giusta": 2
+    },
+    {
+     "domanda": "In quale fase il miele viene estratto dai favi?",
+     "opzioni": [
+      "Condizionamento",
+      "Confezionamento",
+      "Smielatura",
+      "Disopercolatura"
+     ],
+     "giusta": 2
+    },
+    {
+     "domanda": "Per quanti giorni il miele viene lasciato decantare nel condizionamento?",
+     "opzioni": [
+      "10-15 giorni",
+      "30-40 giorni",
+      "1-2 giorni",
+      "60 giorni"
+     ],
+     "giusta": 0
+    },
+    {
+     "domanda": "Che cosa indica «unifloreale» sull’etichetta?",
+     "opzioni": [
+      "Il miele è stato pastorizzato",
+      "Il miele proviene da specie botaniche diverse",
+      "Il miele deriva da secrezioni di insetti",
+      "Il miele proviene prevalentemente da una specie botanica"
+     ],
+     "giusta": 3
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz · Dolcificanti naturali e artificiali",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "domanda": "Quale valore ha il potere dolcificante del saccarosio, preso come riferimento?",
+     "opzioni": [
+      "200",
+      "1,73",
+      "600",
+      "1"
+     ],
+     "giusta": 3
+    },
+    {
+     "domanda": "Quale potere dolcificante ha il fruttosio?",
+     "opzioni": [
+      "200",
+      "400",
+      "1,73",
+      "600"
+     ],
+     "giusta": 2
+    },
+    {
+     "domanda": "Per chi è controindicato l’aspartame?",
+     "opzioni": [
+      "Per chi ha la carie",
+      "Per chi ha la gastrite",
+      "Per chi soffre di fenilchetonuria",
+      "Per chi ha l’ipertensione"
+     ],
+     "giusta": 2
+    },
+    {
+     "domanda": "Quale potere dolcificante ha il sucralosio?",
+     "opzioni": [
+      "Circa 200",
+      "Circa 600",
+      "Circa 400",
+      "Da 160 a 250"
+     ],
+     "giusta": 1
+    },
+    {
+     "domanda": "Quale effetto possono avere i polialcoli come sorbitolo e mannitolo?",
+     "opzioni": [
+      "Sono dolci 600 volte il saccarosio",
+      "Una leggera azione lassativa",
+      "Causano l’ipertensione",
+      "Favoriscono la carie"
+     ],
+     "giusta": 1
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz · Il gelato e il cioccolato",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "domanda": "Quante kcal (chilocalorie) fornisce circa il gelato al latte ogni 100 g?",
+     "opzioni": [
+      "500-600",
+      "50-80",
+      "100-150",
+      "200-250"
+     ],
+     "giusta": 3
+    },
+    {
+     "domanda": "Quanta frutta ha il gelato alla frutta (non agrumi)?",
+     "opzioni": [
+      "Il 15%",
+      "Il 35%",
+      "Il 32%",
+      "Il 10%"
+     ],
+     "giusta": 0
+    },
+    {
+     "domanda": "Chi nel 1870 inventò la macchina per il concaggio?",
+     "opzioni": [
+      "Rudolf Lindt",
+      "Linneo",
+      "Casparus Van Houten",
+      "Cristoforo Colombo"
+     ],
+     "giusta": 0
+    },
+    {
+     "domanda": "Che azione ha la teobromina?",
+     "opzioni": [
+      "Conserva il cioccolato",
+      "Sostituisce lo zucchero",
+      "Stimola il sistema nervoso, è diuretica e vasodilatatrice",
+      "Rende l’impasto più amaro"
+     ],
+     "giusta": 2
+    },
+    {
+     "domanda": "Che cosa contiene il cioccolato bianco, per il 20%?",
+     "opzioni": [
+      "Caffeina",
+      "Cacao in polvere",
+      "Zucchero",
+      "Burro di cacao"
+     ],
+     "giusta": 3
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz · Dolciumi e pasticceria",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "domanda": "Che cosa significa «petit four» in italiano?",
+     "opzioni": [
+      "Piccolo forno",
+      "Piccolo dolce",
+      "Forno rapido",
+      "Dolce al cucchiaio"
+     ],
+     "giusta": 0
+    },
+    {
+     "domanda": "Di che cosa è fatto l’involucro dei confetti?",
+     "opzioni": [
+      "Resine gommose",
+      "Zucchero cristallizzato",
+      "Albume d’uovo",
+      "Cioccolato"
+     ],
+     "giusta": 1
+    },
+    {
+     "domanda": "Quali ingredienti ha il torrone?",
+     "opzioni": [
+      "Mandorle o nocciole tostate, miele, zucchero e albume montato a neve",
+      "Farina, burro e uova",
+      "Acqua e lievito",
+      "Latte e panna"
+     ],
+     "giusta": 0
+    },
+    {
+     "domanda": "Come si chiamano i dolci serviti al termine del pranzo o della cena?",
+     "opzioni": [
+      "Antipasti",
+      "Primi piatti",
+      "Amari",
+      "Dessert"
+     ],
+     "giusta": 3
+    },
+    {
+     "domanda": "In base a che cosa si distinguono i dolci al cucchiaio?",
+     "opzioni": [
+      "Al tipo di farina",
+      "Al peso",
+      "Alla temperatura di servizio: freddi o caldi",
+      "Alla forma"
+     ],
+     "giusta": 2
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz · I condimenti: sale e aceto",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "domanda": "Qual è la dose massima giornaliera di sale raccomandata?",
+     "opzioni": [
+      "9 grammi",
+      "5 grammi",
+      "7 grammi",
+      "2 grammi"
+     ],
+     "giusta": 1
+    },
+    {
+     "domanda": "Come viene estratto il salgemma?",
+     "opzioni": [
+      "Per fermentazione",
+      "Per evaporazione naturale",
+      "Con trivellazione e asportazione",
+      "Per distillazione"
+     ],
+     "giusta": 2
+    },
+    {
+     "domanda": "Quali batteri producono l’aceto con la fermentazione acetica?",
+     "opzioni": [
+      "Quelli del genere Acetobacter",
+      "Le muffe",
+      "I batteri lattici",
+      "I lieviti"
+     ],
+     "giusta": 0
+    },
+    {
+     "domanda": "Quale acidità ha l’aceto di vino bianco o rosso?",
+     "opzioni": [
+      "Tra 12 e 15 gradi",
+      "Tra 1 e 3 gradi",
+      "Tra 6 e 8 gradi",
+      "20 gradi"
+     ],
+     "giusta": 2
+    },
+    {
+     "domanda": "Quale sale previene il gozzo?",
+     "opzioni": [
+      "Il sale marino",
+      "Il sale dietetico",
+      "Il sale aromatizzato",
+      "Il sale iodato"
+     ],
+     "giusta": 3
+    }
+   ]
+  }
+ }
+}
