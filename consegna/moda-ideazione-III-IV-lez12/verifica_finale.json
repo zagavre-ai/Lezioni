@@ -1,0 +1,137 @@
+{
+ "titolo": "Verifica di sbarramento",
+ "soglia": 0.8,
+ "minimo_corrette": 11,
+ "domande": [
+  {
+   "testo": "Chi coniò il termine Rinascimento nel 1500 per definire il rinnovamento della pittura a partire da Giotto?",
+   "opzioni": [
+    "Filippo Brunelleschi",
+    "Giorgio Vasari",
+    "Lorenzo de' Medici",
+    "Baldassarre Castiglione"
+   ],
+   "corretta": 1
+  },
+  {
+   "testo": "Presso quale corte rinascimentale si distinsero importanti novità nell'abbigliamento maschile e femminile anche grazie all'ingegno scenografico e progettuale di Leonardo da Vinci?",
+   "opzioni": [
+    "La corte di Ludovico il Moro a Milano",
+    "La corte di Lorenzo de' Medici a Firenze",
+    "La corte di Federico da Montefeltro a Urbino",
+    "La corte degli Este a Ferrara"
+   ],
+   "corretta": 0
+  },
+  {
+   "testo": "In quali aree geografiche italiane del Quattrocento si concentrava in modo particolare la lavorazione del lino, da cui si ricavava la tela leggera nota come guarnello?",
+   "opzioni": [
+    "A Bologna e Perugia",
+    "A Milano e Cremona",
+    "In Umbria e in Toscana",
+    "A Firenze e Venezia"
+   ],
+   "corretta": 2
+  },
+  {
+   "testo": "Quale tipo di cotone grezzo, lavorato principalmente nei centri di Milano e Cremona, veniva usato specificamente per realizzare le imbottiture degli abiti nel Quattrocento?",
+   "opzioni": [
+    "Bambagino",
+    "Guarnello",
+    "Zendalo",
+    "Fustagno"
+   ],
+   "corretta": 0
+  },
+  {
+   "testo": "Quale motivo decorativo delle stoffe, simbolo di fertilità e immortalità, rappresentava il disegno dominante del Quattrocento ed era riservato alle cerimonie più solenni?",
+   "opzioni": [
+    "La griccia",
+    "La melagrana",
+    "La pigna",
+    "Il cardo"
+   ],
+   "corretta": 1
+  },
+  {
+   "testo": "Quali tonalità e sfumature di colore per l'abbigliamento prevalevano in modo caratteristico presso la corte di Urbino?",
+   "opzioni": [
+    "Morello, sbiadato e bianco lattato",
+    "Celestrino, bigio e smeraldino",
+    "Oro, rosso e pignolato",
+    "Rosa, porpora e limoneto"
+   ],
+   "corretta": 1
+  },
+  {
+   "testo": "Quale indumento maschile del Quattrocento, aderente e corto, si indossava sopra la camicia ed era provvisto di apertura frontale con bottoni, colletto rigido e un'imbottitura interna in bambagia?",
+   "opzioni": [
+    "Lucco",
+    "Farsetto (o giubbetto o zuparello)",
+    "Giornea",
+    "Calze-brache"
+   ],
+   "corretta": 1
+  },
+  {
+   "testo": "Quale tipologia di calze-brache maschili era caratterizzata, secondo la complessa classificazione estetica del tempo, da disegni geometrici interrotti da campiture di colore differente?",
+   "opzioni": [
+    "Calze-brache scaccate",
+    "Calze-brache addogate",
+    "Calze-brache frappate",
+    "Calze-brache divisate o a diviso (anche sbarlate o dimezzate)"
+   ],
+   "corretta": 3
+  },
+  {
+   "testo": "Come si chiama il celebre copricapo maschile drappeggiato, massima espressione dell'eleganza fiorentina del Quattrocento, che deriva direttamente dall'evoluzione del cappuccio medievale?",
+   "opzioni": [
+    "Mazzocchio",
+    "Tabarro",
+    "Balzo",
+    "Berretta alla capitanesca"
+   ],
+   "corretta": 0
+  },
+  {
+   "testo": "Quale indumento femminile d'uso quotidiano all'interno della casa costituiva l'evoluzione della trecentesca gonnella-sottana ed era caratterizzato da un corpino aderente, vita alta e maniche strette spesso intercambiabili?",
+   "opzioni": [
+    "Gamurra (o zippa)",
+    "Cotta",
+    "Cioppa",
+    "Guarnello"
+   ],
+   "corretta": 0
+  },
+  {
+   "testo": "Quale complessa acconciatura femminile, tipicamente italiana e di forma rotondeggiante a cono rovesciato, si basava su un supporto rigido in acciaio o cartone rivestito di stoffa preziosa lasciando la fronte scoperta?",
+   "opzioni": [
+    "Lenza (o ferronière)",
+    "Balzo",
+    "Acconciatura a corna",
+    "Sella"
+   ],
+   "corretta": 1
+  },
+  {
+   "testo": "Con quale nome venivano specificamente chiamate a Venezia le pianelle femminili dotate di altissime zeppe in legno o sughero, che potevano raggiungere persino i 50 cm di altezza?",
+   "opzioni": [
+    "Borzacchini",
+    "Zibecchi",
+    "Calcagnini",
+    "Agucchie"
+   ],
+   "corretta": 2
+  },
+  {
+   "testo": "Quale stilista o designer contemporaneo ha proposto nel 2004 una collezione di collant che reinterpreta in chiave moderna le tradizionali calze-brache maschili del Rinascimento?",
+   "opzioni": [
+    "Vittore Carpaccio",
+    "Giorgio Vasari",
+    "Emilio Cavallini",
+    "Carlo Crivelli"
+   ],
+   "corretta": 2
+  }
+ ]
+}
