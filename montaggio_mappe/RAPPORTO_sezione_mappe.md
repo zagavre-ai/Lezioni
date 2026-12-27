@@ -29,4 +29,27 @@ Ogni mappa sta dopo l'approfondimento e prima della pillola. Gli argomenti 1, 3,
 **Trovato nella consegna precedente, NON corretto:** nelle dispense A4 il contenuto occupa solo i due terzi della pagina, in alto a sinistra, e nella copertina della Parte 1 il fondo bianco dell'acquerello copre il bordo di tre card (§9: a tutta larghezza). L'acquerello di copertina ha scritte in inglese.
 
 ### Misure
-<!-- DA COMPILARE dopo la fase 2: durata, fotogrammi, peso, LUFS, picco, ESITO, innesto, voci (somiglianza, coda), jingle -->
+| | Parte 1 (`_1080p_v2.mp4`) | Parte 2 (`_1080p_v3.mp4`) |
+|---|---|---|
+| Durata | 42,33 min (prima 40,68) | 46,30 min (prima 42,82) |
+| Fotogrammi (durata × 30) | 76198 = attesi | 83332 = attesi |
+| Peso | 179 MB | 200 MB |
+| Volume / picco vero | −16,3 LUFS / −1,6 dBTP | −16,3 LUFS / −1,7 dBTP |
+| `controllo_rapido.py` | **ESITO OK** | **ESITO OK** |
+| Pause mute oltre 2,5 s | nessuna | nessuna |
+| Jingle dei quiz | +0,002 / +0,003 s (Q1–Q5) | +0,003 s (Q6–Q9) |
+| Timbro (>4 kHz meno >100 Hz) | −10,5 dB (prima −10,4) | −11,2 dB (prima −11,1) |
+
+Il timbro è misurato con `volumedetect` (livello medio) e serve solo per il confronto prima/dopo: non è lo stesso metodo della tabella del 12/12.
+
+- **Prof invariata:** fotogrammi e audio confrontati prima e dopo l'inserimento in due punti di ogni pezzo: audio allineato al campione, nessuna differenza oltre la ricodifica (ESITO OK in entrambe le Parti).
+- **Voci (7):** nessuna troncata, ultimi 50 ms a 0,000. Trascritte per intero e poi riquadro per riquadro: tutte le parole presenti, tempi dei riquadri presi dalla trascrizione e agganciati alle pause (nessuno stimato). Le differenze rimaste sono di riconoscimento vocale (es. «Riflione e livigatura», «Marizzatura», «Kinz», «sir saccher»).
+- **Fogli dei fotogrammi** guardati, più 31 fotogrammi delle scene nuove e delle giunzioni.
+
+### Compiti
+Compiti: controllati = master (i 5 testi coincidono con `compiti_cucina_tecnologie.json`). In `compiti.json` il titolo ora è «Nobilitazione parte II» (prima aveva il numero della lezione). Sulla scheda nel video c'è solo «Compiti», senza numero. Nessuna voce nuova.
+
+### NON verificato
+- La **pronuncia** dei nomi stranieri non è stata ascoltata da una persona: solo trascritta. Da ascoltare: chintz, seersucker, crêpe, crépon, froissé, «riflessione e levigatura» (Parte 1, da 35:50 circa).
+- Il **controllo dell'agente separato (§11)** non è compreso in queste misure, che sono di chi ha montato.
+- Le **dispense A4** sono quelle di prima: non contengono le mappe, che hanno il loro PDF (`Mappe_Tecnologie_Lez7_A4.pdf`).
