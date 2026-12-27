@@ -1,6 +1,10 @@
 {
  "tag": "moda-tecnologie-III-lez05",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_REVISIONE"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -30,6 +34,10 @@
   {
    "quando": "16/12 08:27",
    "testo": "Riconsegna v3 sul ramo revisione: compiti montati in coda (intro, voce COMPITI, riga finale), compiti.json, controllo rapido ESITO OK."
+  },
+  {
+   "quando": "27/12 20:09",
+   "testo": "Mappe: aggiunte 5 voci in testi_voci.json sul ramo voci: MAPPA_1, MAPPA_2, MAPPA_3, MAPPA_4, MAPPA_FIN (3.170 caratteri, circa 4 minuti in tutto). Servono per inserire le 4 mappe della prof e la mappa finale. Una pausa breve tra le frasi, per favore: ogni frase accende un riquadro. Da curare la pronuncia: Raschel, bobinet, malines, tulle, doubleface, pilling, Martindale, LART."
   }
  ],
  "domande_sara": [],
@@ -53,7 +61,11 @@
   {
    "quando": "12/12 09:06",
    "testo": "12/12 · montaggio completo provvisorio fatto (52 min, -16,1 LUFS, picco -1,7, timbro/sync misurati). Aspetto solo le 8 voci di domani: QUIZ_INTRO A1-A6_APPROF RIP5; poi rifaccio approfondimenti/RF/Q1 e consegno."
+  },
+  {
+   "quando": "27/12 20:09",
+   "testo": "mappe 27/12: voci MAPPA richieste (MAPPA_1-4, MAPPA_FIN), mappe vettoriali pronte"
   }
  ],
- "aggiornato": "2026-12-16 08:27:07"
+ "aggiornato": "2026-12-27 20:09:49"
 }
