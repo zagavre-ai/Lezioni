@@ -2,7 +2,7 @@
  "tag": "moda-tecnologie-III-lez07",
  "parti": {
   "1": {
-   "stato": "IN_REVISIONE",
+   "stato": "REVISIONATA",
    "voci": "kore",
    "video": "Tecnologie_Lez7_Parte1_1080p_v2.mp4",
    "durata_s": 2539.9,
@@ -369,7 +369,7 @@
    ]
   },
   "2": {
-   "stato": "IN_REVISIONE",
+   "stato": "REVISIONATA",
    "voci": "kore",
    "video": "Tecnologie_Lez7_Parte2_1080p_v3.mp4",
    "durata_s": 2777.7,
@@ -729,7 +729,11 @@
   {
    "quando": "27/12 23:07",
    "testo": "mappe 27/12 inserite e file caricati su revisione-moda-tecnologie-III-lez07 (248c52c), controllo rapido OK sulle due Parti; manca solo il controllo dell'agente separato (par. 11), poi REVISIONATA"
+  },
+  {
+   "quando": "27/12 23:09",
+   "testo": "mappe 27/12 inserite, compiti controllati, controllo §11 fatto: nessun bloccante; vedi RAPPORTO"
   }
  ],
- "aggiornato": "2026-12-27 23:07:59"
+ "aggiornato": "2026-12-27 23:09:50"
 }
