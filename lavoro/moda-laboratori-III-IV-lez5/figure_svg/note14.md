@@ -1,0 +1,2 @@
+# fig14 (r_p19_150)
+Path a mano per gonna con orlo ondulato, 4 linee sottili grigie verticali, tratteggio di ombreggiatura agli angoli dell'orlo (linee corte + due cunei semitrasparenti, approssimati), cartamodello con pinces, linee tratteggiate (alto e basso). 7 <text> (3 blu: 'La gonna si alza sul davanti.' e 'difetto di appiombo.'). Overlay 3-5x ok entro ~2 px. Residui: ombreggiatura dell'orlo solo approssimata; linee verticali sfumate nell'originale rese con tratto uniforme grigio. Nessuna parte non disegnabile.

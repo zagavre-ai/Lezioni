@@ -2,7 +2,8 @@ import sys,os,json,re
 sys.path.insert(0,os.path.dirname(__file__))
 from cfg import *
 import assemble as AS
-FIX={'esagome':'e sagome','Esagome':'E sagome'}
+import bpiece as BP
+FIX={'esagome':'e sagome','Esagome':'E sagome','dritto':'diritto','Dritto':'Diritto'}
 def fmt(t):
     h=int(t//3600);m=int(t%3600//60);s=t%60
     return '%02d:%02d:%06.3f'%(h,m,s)
@@ -19,7 +20,8 @@ def blocks_words(words):
         nonlocal cur
         if cur: B.append((cur[0][0],cur[-1][1]+0.25,' '.join(w for _,_,w in cur)));cur=[]
     for t,te,w in words:
-        w=FIX.get(w,w)
+        m=re.match(r'^(\W*)(.*?)(\W*)$',w);w=m.group(1)+FIX.get(m.group(2),m.group(2))+m.group(3)
+        if cur and cur[-1][2].lower().strip('.,;:') =='dritto' and False: pass
         txt=' '.join(x for _,_,x in cur)
         if cur and (len(wrap(txt+' '+w))>2 or t-cur[-1][1]>0.9 or t-cur[0][0]>5.5): flush()
         cur.append((t,te,w))
@@ -27,7 +29,7 @@ def blocks_words(words):
     flush();return B
 def make(part,od,out):
     P=AS.plan(part);info=json.load(open(od+'/info.json'))['info'];t0=0;cues=[]
-    import bpiece as BP
+
     for n in P:
         L=info[n]['L']
         if n[0]=='D' and n[1:].isdigit():
@@ -42,6 +44,11 @@ def make(part,od,out):
                 for it in j['items']:
                     txt=(it['lab']+': ' if it['lab'] else '')+it['txt']
                     cues.append((t0+it['t'],t0+it['t']+it['d'],txt))
+        hv={'COV':(f'INTRO_P{part}',1.2),'FIN':('FIN_P1' if part==1 else 'FIN1',1.2),'VER':('VER',2.6)}
+        for key,(vn,ld) in hv.items():
+            if n.startswith(key) and not n.startswith('FINE'):
+                fv=BP.VOX+vn+'.wav'
+                if os.path.exists(fv): cues.append((t0+ld,t0+ld+BP.dur(fv),BP.TXT[vn]))
         t0+=L
     cues.sort()
     with open(out,'w') as f:

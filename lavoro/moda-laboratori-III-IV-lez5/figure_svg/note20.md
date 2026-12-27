@@ -1,0 +1,4 @@
+# fig20 (tabella taglie con gonna e quote, 849x396)
+Elementi: rect/line per bande e griglia (misurate con PIL), text per tutte le scritte (Articolo: 01.05 DA.DA, Stagione: 20, TAGLIA, 40–48, A Semivita, B Semibacino, C Semifondo, D Altezza cintura, E Lunghezza sul fianco, Note: …). Gonna: path scritti a mano (cintura, passanti, fianchi, orlo, davanti, patta, tasche, impunture tratteggiate) guardando l'originale ingrandito 4×; quote rosa A,B,C,D,E con line + path (punte di freccia) e lettere in text (D ruotata).
+Residui: le curve della gonna (fianchi, orlo) entro circa 2–3 px; i dettagli di cintura/tasche/patta sono semplificati (l'originale è un disegno a tratto irregolare con punti dell'impuntura). Testo serif sostituito da Figtree.
+Nessun refuso: «Note: la lunghezza sul fianco (E) comprende anche l’altezza della cintura (D).» riportata identica.

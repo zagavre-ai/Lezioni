@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1021 718" width="1021" height="718">
+<rect width="1021" height="718" fill="#fff"/>
+<g stroke="#B0D2CF" stroke-width="1.6"><path d="M337.3 0 V718 M686.3 0 V718"/></g>
+<g stroke="#14161f" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<!-- gonna 1 -->
+<path d="M65 93.3 L162.3 105 L265 93.3 C277 108 283 118 285 130 C292 160 296 180 297 200 C300 250 300 300 300 330 C301 400 302 450 303.3 493.3 L161.7 496.7 L24 491.7 C23 450 22 410 24 393.3 C25 330 28 270 30 226.7 C33 190 38 165 43.3 143.3 C50 118 58 103 65 93.3 Z" fill="#E2A579" stroke-width="2.6"/>
+<path d="M162.3 105 L161.7 496.7" stroke-width="2.6"/>
+<g stroke-dasharray="7 5" stroke-width="1.6">
+<path d="M157.3 110 L157.3 490"/>
+<path d="M80 100 C110 102 130 104 153 105 M173 106.7 C200 104 230 101 263 98"/>
+<path d="M28.3 487 C70 488 110 491 153 491.7 M166.7 490 C210 489 260 487 300 486"/>
+</g>
+<!-- tasca sx -->
+<path d="M65 150 L127 150 L128.3 190 L130.7 221.7 L64.3 219.3 Z" stroke-width="2.2"/>
+<path d="M68.3 154 L126.7 154.3 M68.3 164 L128.3 165" stroke-width="1.5"/>
+<path d="M74 170 L75 210 L80 213.3 L123.3 215 L122.7 170" stroke-dasharray="6 5" stroke-width="1.4"/>
+<!-- tasca dx -->
+<path d="M188.3 151.7 L247.3 147.3 L256.7 213.3 L190.7 220.7 Z" stroke-width="2.2"/>
+<path d="M193.3 155 L246.7 150.7 M193.3 165 L248.3 160" stroke-width="1.5"/>
+<path d="M196.7 171.7 L198.3 205 L205 210 L246.7 205 L244.3 173" stroke-dasharray="6 5" stroke-width="1.4"/>
+<!-- esempio 1a -->
+<path d="M376.7 61 L392.7 11.7 C430 20 470 24 503.3 26 L502.3 78.3 L500 79 C450 77 410 71 376.7 61 Z" fill="#E39E67" stroke-width="1.6"/>
+<path d="M376.7 61 C368 85 363 130 362.7 166.7 C362 230 362 280 362.3 317 C410 319 450 321 496 321.7 C497 270 498 220 499.3 166.7 C500 130 501 100 502.3 78.3" stroke-width="1.6"/>
+<path d="M376.7 61 C400 69 420 71.7 441 75 C465 78 485 79 500 79" stroke-width="1.8"/>
+<path d="M417.3 61 C417 66 418 72 419.5 74 C421 70 421.5 65 420.5 61.5 M465.7 68 C465 74 466 80 468 81 C470 77 470 72 469 67" fill="#fff" stroke-width="1.2"/>
+<!-- esempio 1b -->
+<path d="M539.3 180 C560 183 600 190 656.7 189.3 L660.7 242.3 L596 241 C575 241 540 233 526.7 227.7 Z" fill="#E39E67" stroke-width="1.6"/>
+<path d="M573 233 C573 238 574 242 576 243 C578 240 578 236 577 232 M616.3 240 C616 245 617 249 619.5 249 C621 246 621 241 620 238" fill="#fff" stroke-width="1.2"/>
+<path d="M543.3 267.3 C570 270 600 276 651.7 277 L653.3 275 L655 426.7 L653.3 573.3 L521.7 573.3 C520 520 516 470 516.7 410 C518 370 522 345 526.7 326.7 C532 305 538 285 543.3 267.3 Z" stroke-width="1.6"/>
+<path d="M559 325 H573 M566 316 V334 M613 330.7 H627 M620 321.7 V340" stroke-width="1.6"/>
+<!-- esempio 2a -->
+<path d="M739.3 12.7 C780 20 820 24 848.3 22.7 L850 76.7 L815 76.7 L816 126.7 L762.7 126.7 L761.7 71 L723.3 63.3 C728 45 733 28 739.3 12.7 Z" fill="#E39E67" stroke-width="1.6"/>
+<path d="M723.3 63.3 C717 85 714 130 713.3 170 C713 230 714 280 715 320 L849.3 318.3 C849.5 250 850 150 850 76.7" stroke-width="1.6"/>
+<!-- esempio 2b -->
+<path d="M893.3 143.3 C930 150 970 156 1006 156 L1006.7 209.3 L970 210 L968.3 257.3 L916.7 256 L917.3 201.7 L876.7 189.3 Z" fill="#E39E67" stroke-width="1.6"/>
+<path d="M896.7 264 C930 270 970 273 1006.7 275 C1007 330 1007 400 1006.7 450 L1003.3 570.7 L871 570.7 C870 500 868 440 870 396.7 C872 360 876 335 876.7 313.3 C882 295 890 278 896.7 264 Z" stroke-width="1.6"/>
+<path d="M910.7 320.7 H918.3 L916 376.7 L968.3 380 L970 330 H973.3 M966 330 H970" stroke-width="1.5"/>
+</g>
+<g fill="#fff" font-family="'Liberation Serif', serif" font-size="14" text-anchor="middle">
+<text transform="translate(1000.5,184) rotate(-90)" textLength="32" lengthAdjust="spacingAndGlyphs">DAV</text>
+<text transform="translate(651.5,216) rotate(-90)" textLength="32" lengthAdjust="spacingAndGlyphs">DAV</text>
+</g>
+<g fill="#6a6a6a" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="16">
+<text x="0" y="614" textLength="259.0" lengthAdjust="spacingAndGlyphs">Capo per cui produrre la dima, da</text>
+<text x="0" y="634.3" textLength="323.0" lengthAdjust="spacingAndGlyphs">impiegare come indicatore della posizione</text>
+<text x="0" y="654.3" textLength="43.0" lengthAdjust="spacingAndGlyphs">tasca.</text>
+<text x="346" y="614" textLength="264.7" lengthAdjust="spacingAndGlyphs">Primo esempio di dima. È facile da</text>
+<text x="346" y="634" textLength="271.3" lengthAdjust="spacingAndGlyphs">applicare ma, producendo una sola</text>
+<text x="346" y="653.3" textLength="304.7" lengthAdjust="spacingAndGlyphs">posizione orizzontale, delimitata da due</text>
+<text x="346" y="673.3" textLength="318.0" lengthAdjust="spacingAndGlyphs">punti, e nessuna verticale, la tasca cucita</text>
+<text x="346" y="693.3" textLength="305.7" lengthAdjust="spacingAndGlyphs">potrebbe risultare inclinata. Il tempo da</text>
+<text x="346" y="712.7" textLength="281.3" lengthAdjust="spacingAndGlyphs">utilizzare nella segnatura è modesto.</text>
+<text x="694" y="614" textLength="270.3" lengthAdjust="spacingAndGlyphs">Secondo esempio di dima. Produce</text>
+<text x="694" y="634" textLength="278.3" lengthAdjust="spacingAndGlyphs">tre lunghi segmenti di posizione che</text>
+<text x="694" y="653.3" textLength="306.0" lengthAdjust="spacingAndGlyphs">permettono di mantenere una posizione</text>
+<text x="694" y="673.3" textLength="269.3" lengthAdjust="spacingAndGlyphs">corretta. I tempi di segnatura sono,</text>
+<text x="694" y="693.3" textLength="305.3" lengthAdjust="spacingAndGlyphs">però, superiori e la parte sporgente può</text>
+<text x="694" y="712.7" textLength="175.0" lengthAdjust="spacingAndGlyphs">deteriorarsi facilmente.</text>
+</g>
+</svg>

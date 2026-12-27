@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 817 460" width="817" height="460">
+<rect width="817" height="460" fill="#fff"/>
+<g fill="none" stroke="#181818" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<!-- 1 bottoniera -->
+<path d="M27 34 L142 36 L138 313 L22 312 Z"/>
+<path d="M83 35 L83 43" stroke-width="1.8"/>
+<!-- 3 cintura -->
+<path d="M104 436 L104 375 L700 374 L700 435 Z"/>
+<path d="M246 435 L246 426 M381 435 L381 428 M527 435 L527 426 M680 435 L680 426" stroke-width="1.8"/>
+<!-- 2 alamaro -->
+<path d="M747 60 L795 61 L797 271 L748 271 Z"/>
+<path d="M756 61 L756 70" stroke-width="1.8"/>
+<!-- gonna -->
+<path d="M543 30 C530 90 521 150 520 190 C519 250 520 300 521 337"/>
+<path d="M695 32 C709 90 717 150 717 190 C717 250 715 300 712 340"/>
+<path d="M543 30 C580 38 610 44 633 43 C655 43 675 38 695 32"/>
+<path d="M521 337 L640 338 L712 340"/>
+<!-- tasca -->
+<path d="M553 71 L564 72 L615 77 L613 141 L561 141 C555 140 552 136 553 128 Z" stroke-width="1.5"/>
+<path d="M557 74 L557 86" stroke-width="2"/>
+<path d="M577 66 L594 67 L594 100 L593 122 L576 120 Z" stroke-width="1.5"/>
+<path d="M585 103 C581 106 582 113 585 115 C588 113 589 106 585 103 Z" stroke-width="1.4"/>
+</g>
+<g fill="none" stroke="#181818" stroke-width="1.1" stroke-dasharray="4 3">
+<path d="M560 85 L610 89 L610 137 L561 137 L560 100"/>
+</g>
+<g fill="#5f5f5f" font-family="'Liberation Serif', 'Times New Roman', serif" font-size="20.5">
+<text x="216" y="38.3" textLength="253.3" lengthAdjust="spacingAndGlyphs">Nelle bottoniere rettangolari</text>
+<text x="195" y="61.7" textLength="290.0" lengthAdjust="spacingAndGlyphs">(a sinistra), la tacca al centro del</text>
+<text x="195" y="85" textLength="270.0" lengthAdjust="spacingAndGlyphs">rettangolo, oltre ad indicare la</text>
+<text x="195" y="107.7" textLength="284.3" lengthAdjust="spacingAndGlyphs">piegatura, indica anche la parte</text>
+<text x="195" y="130" textLength="187.7" lengthAdjust="spacingAndGlyphs">alta e quindi il verso.</text>
+<text x="216" y="154" textLength="273.0" lengthAdjust="spacingAndGlyphs">In un piccolo alamaro di forma</text>
+<text x="195" y="176.7" textLength="296.7" lengthAdjust="spacingAndGlyphs">rettangolare (a destra), una tacca</text>
+<text x="195" y="200" textLength="301.0" lengthAdjust="spacingAndGlyphs">di lato può indicare egregiamente</text>
+<text x="195" y="223" textLength="294.0" lengthAdjust="spacingAndGlyphs">l'alto (e quindi il verso) e il fianco</text>
+<text x="195" y="246" textLength="165.0" lengthAdjust="spacingAndGlyphs">(e quindi il diritto).</text>
+<text x="216" y="269" textLength="275.0" lengthAdjust="spacingAndGlyphs">In una cintura (sotto), le tacche</text>
+<text x="195" y="292.7" textLength="301.7" lengthAdjust="spacingAndGlyphs">indicano la parte che va attaccata</text>
+<text x="195" y="316" textLength="242.3" lengthAdjust="spacingAndGlyphs">alla vita di una gonna o dei</text>
+<text x="195" y="338" textLength="245.7" lengthAdjust="spacingAndGlyphs">pantaloni e, quindi, la base.</text>
+</g>
+<circle cx="204" cy="32" r="8" fill="#009EE3"/><text x="204" y="36.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" font-family="Figtree, Arial, sans-serif">1</text><circle cx="204" cy="148" r="8" fill="#009EE3"/><text x="204" y="152.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" font-family="Figtree, Arial, sans-serif">2</text><circle cx="204" cy="263" r="8" fill="#009EE3"/><text x="204" y="267.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" font-family="Figtree, Arial, sans-serif">3</text>
+<circle cx="32" cy="332" r="8" fill="#0ABAEE"/><text x="32" y="336.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" font-family="Figtree, Arial, sans-serif">1</text><circle cx="731" cy="262" r="8" fill="#0ABAEE"/><text x="731" y="266.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" font-family="Figtree, Arial, sans-serif">2</text><circle cx="721.5" cy="427.5" r="8" fill="#0ABAEE"/><text x="721.5" y="432.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" font-family="Figtree, Arial, sans-serif">3</text>
+</svg>

@@ -52,7 +52,7 @@ def seq_for(a,b):
                 t1=nres[j-1]['t1'] if j>0 else 0.0
                 out.append(('fig',pend,t1,nres[j]['t0']));pend=[]
             out.append(('f',nres[j]))
-        else:
+        elif not it.get('omit'):
             pend.append(it)
     if pend: out.append(('fig',pend,nres[-1]['t1'],nres[-1]['t1']+8))
     sel=[]
