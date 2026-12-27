@@ -40,7 +40,11 @@ def word_style(bgr,wd):
     g=cv2.cvtColor(sub,cv2.COLOR_BGR2GRAY).astype(np.float32); dev=np.abs(g-bgv)
     TEAL=np.array([170,176,126],np.float32); notteal=np.linalg.norm(sub.astype(np.float32)-TEAL,axis=2)>40
     ink=ink&notteal if (ink&notteal).sum()>=4 else ink
-    sel=ink&(dev>=np.percentile(dev[ink],50)); col=tuple(int(v) for v in np.median(sub[sel],axis=0)[::-1])
+    sel=ink&(dev>=np.percentile(dev[ink],72)); col=tuple(int(v) for v in np.median(sub[sel],axis=0)[::-1])
+    if bgv>200:
+        k0=ink&(dev>=np.percentile(dev[ink],70)); c0=np.median(sub[k0],axis=0)[::-1]; hs=cv2.cvtColor(np.uint8([[c0[::-1]]]),cv2.COLOR_BGR2HSV)[0,0]
+        if hs[2]<170:
+            col=tuple(int(v) for v in c0) if (c0.max()-c0.min())>=30 else (int(c0.mean()),)*3
     if bgv>200 and sum(col)/3>110 and (max(col)-min(col))<40:
         k=ink&(dev>=np.percentile(dev[ink],85)); col=tuple(int(v) for v in np.median(sub[k],axis=0)[::-1])
         if sum(col)/3>110: col=(25,25,40)
@@ -86,7 +90,7 @@ def build_text(bgr,words):
         st=[word_style(bgr,w) for w in ws]
         longest=int(np.argmax([len(w['t']) for w in ws])); col=st[longest][0]
         cols=[c for c,_ in st]
-        bold=float(np.median([t for _,t in st]))>0.14
+        bold=float(np.median([t for _,t in st]))>0.165
         wt='b' if bold else 'r'; f=font(wt,100)
         sizes=[100*w['w']/max(f.getbbox(w['t'],anchor='ls')[2]-f.getbbox(w['t'],anchor='ls')[0],1) for w in ws]
         big=[z for z,w in zip(sizes,ws) if len(w['t'])>=3] or sizes
@@ -98,9 +102,12 @@ def build_text(bgr,words):
         sh=line_shear(bgr,ws) if (len(ws)>=2 or len(ws[0]['t'])>=5) else 0.0
         kk=S/100; base=[w['y']+w['h']-f.getbbox(w['t'],anchor='ls')[3]*kk for w in ws if len(w['t'])>=3]
         yb=float(np.median(base)) if base else None
-        for w in ws:
-            l,t,r,b=f.getbbox(w['t'],anchor='ls'); k=S/100
-            out.append({'t':w['t'],'x':w['x']-l*k,'y':(yb if (yb is not None and len(w['t'])>=3) else w['y']+w['h']-b*k),'size':S,'len':w['w'],'bold':bold,'col':(cols[ws.index(w)] if len(w['t'])>=3 else col),'sh':sh})
+        for wi,w in enumerate(ws):
+            l,t,r,b=f.getbbox(w['t'],anchor='ls'); k=S/100; xx=w['x']-l*k
+            if len(w['t'])<=2 and w['t'].isalpha() and 0<wi<len(ws)-1:
+                g0=ws[wi-1]['x']+ws[wi-1]['w']; g1=ws[wi+1]['x']; gw=(r-l)*k
+                if g1-g0>gw: xx=(g0+g1)/2-gw/2-l*k
+            out.append({'t':w['t'],'x':xx,'y':(yb if (yb is not None and len(w['t'])>=3) else w['y']+w['h']-b*k),'size':S,'len':w['w'],'bold':bold,'col':(cols[ws.index(w)] if len(w['t'])>=3 else col),'sh':sh})
     return out
 def erase_text(bgr,words,pad=2):
     m=np.zeros(bgr.shape[:2],np.uint8)
@@ -175,7 +182,7 @@ TINT=set()
 def palette(res,bg,k=6,**kw):
     hsv=cv2.cvtColor(res,cv2.COLOR_BGR2HSV).reshape(-1,3); px=res.reshape(-1,3).astype(np.float32)
     P=[]
-    dark=px[(px.max(axis=1)<115)]
+    dark=px[(px.max(axis=1)<115)&(hsv[:,1]<70)]
     if len(dark)>20:
         lum=dark.sum(axis=1); P.append(np.median(dark[lum<=np.percentile(lum,60)],axis=0)); FILL[tuple(P[-1])]=np.median(dark[lum<=np.percentile(lum,8)],axis=0)
     col=(hsv[:,1]>95)&(hsv[:,2]>75)
@@ -190,7 +197,7 @@ def palette(res,bg,k=6,**kw):
             if any(np.linalg.norm(c-p)<42 for p in P): continue
             P.append(c)
     # tinte piatte chiare/medie (fasce, sfondi di cella): saturazione bassa-media
-    flat=(hsv[:,2]>=115)&(hsv[:,2]<=240)&(hsv[:,1]>25)&(hsv[:,1]<=110)
+    flat=(hsv[:,2]>=115)&(hsv[:,2]<=252)&(hsv[:,1]>9)&(hsv[:,1]<=110)
     sel=px[flat]
     if len(sel)>400:
         sel=sel[::max(1,len(sel)//20000)]; K=min(3,max(1,len(sel)//200))
@@ -199,7 +206,7 @@ def palette(res,bg,k=6,**kw):
         for i in np.argsort(-cnt):
             if cnt[i]<0.10*len(sel): continue
             c=np.median(sel[lab.ravel()==i],axis=0)
-            if any(np.linalg.norm(c-p)<35 for p in P): continue
+            if any(np.linalg.norm(c-p)<22 for p in P): continue
             P.append(c); FILL[tuple(c)]=c; TINT.add(tuple(c))
     return P
 def potrace_pgm(img_u8):
@@ -208,9 +215,9 @@ def potrace_pgm(img_u8):
     r=subprocess.run(['potrace','-b','svg','-r','72','--turdsize','3','--alphamax','1.0','--opttolerance','0.25','-o','-',f],capture_output=True,text=True)
     os.remove(f); s=r.stdout; a=s.index('<g'); b=s.rindex('</g>')+4
     return s[a:b]
-def trace(res,up=4,**kw):
+def trace(res,up=4,bg=None,**kw):
     TINT.clear(); H,W=res.shape[:2]
-    bg=np.array([255,255,255],np.float32)
+    bg=np.array([255,255,255],np.float32) if bg is None else np.array(bg,np.float32)
     P=palette(res,bg)
     px=res.astype(np.float32); sat=cv2.cvtColor(res,cv2.COLOR_BGR2HSV)[...,1]
     # distanza dal segmento bianco->colore e alfa (quanto è lontano il pixel dal bianco verso il colore)
@@ -218,8 +225,10 @@ def trace(res,up=4,**kw):
     for i,c in enumerate(P):
         v=c-bg; vv=float(v@v); a=np.clip(((px-bg)@v)/vv,0,1.15); proj=bg+a[...,None]*v
         dist=np.linalg.norm(px-proj,axis=2); alp[i]=np.clip(a,0,1)
-        if c.max()<115: dist=np.where(sat>=95,1e9,dist)
-        if tuple(c) in TINT: dist=np.where(np.linalg.norm(px-c,axis=2)<26,0.0,1e9); alp[i]=1
+        if c.max()<115:
+            L=px.mean(axis=2); dk=float(c.mean()); aa=np.clip(1.7*(255-L)/max(255-dk,1),0,1.1)
+            spr=px.max(axis=2)-px.min(axis=2); ok=(sat<70)&(L<185)&(spr<30); dist=np.where(ok,0.0,1e9); alp[i]=np.clip(aa,0,1)
+        if tuple(c) in TINT: dist=np.where(np.linalg.norm(px-c,axis=2)<16,0.0,1e9); alp[i]=1
 
         better=dist<best; best=np.where(better,dist,best); lab=np.where(better,i,lab)
     # luminosità per ordine di sovrapposizione: chiari sotto, scuri sopra
@@ -231,7 +240,8 @@ def trace(res,up=4,**kw):
         if tuple(P[i]) not in TINT: m=np.maximum(m,np.where((lab!=i)&(alp[i]>0.8)&(best<35),alp[i],0))
         m=cv2.GaussianBlur(m,(0,0),0.6); big=cv2.resize(m,None,fx=up,fy=up,interpolation=cv2.INTER_CUBIC)
         if (big>0.5).sum()<up*up*3: continue
-        g=(255*(1-np.clip(big,0,1))).astype(np.uint8)
+        thr=0.38 if P[i].max()<115 else 0.42
+        g=(255*(1-np.clip(big*(0.5/thr),0,1))).astype(np.uint8)
         body=potrace_pgm(g)
         c=tuple(int(v) for v in FILL.get(tuple(P[i]),P[i])[::-1])
         out.append(body.replace('fill="#000000"',f'fill="{rgb(c)}"'))
@@ -251,15 +261,18 @@ def vectorize(name,photos=(),words=None,psm=11,minconf=30,use_rules=True,up=4,tr
     if words is None: ws=[w for w in ws if not (len(w['t'])<=3 and ring_dirty(bgr,w,rm=rm)) and not (w['c']<80 and ring_dirty(bgr,w,frac=0.02,rm=rm))]
     ws=ws+list(extra_words)
     txt=build_text(bgr,ws)
+    L=bgr.mean(axis=2); lt=bgr[L>225]
+    bgc=np.median(lt,axis=0) if len(lt)>0.15*L.size else np.array([255,255,255.])
+    if np.linalg.norm(bgc-255)<5: bgc=np.array([255,255,255.])
     res=erase_text(bgr,ws)
-    for x,y,w,h in photos: res[y:y+h,x:x+w]=255
+    for x,y,w,h in photos: res[y:y+h,x:x+w]=bgc.astype(np.uint8)
     R=rules(res) if use_rules else []
     mk=np.zeros(res.shape[:2],np.uint8)
     for x0,y0,x1,y1,wid,col,(x,y,w,h) in R:
         mk[max(y-1,0):y+h+1,max(x-1,0):x+w+1]=255
     if R: res=cv2.inpaint(res,mk,2,cv2.INPAINT_TELEA)
-    body=trace(res,up=up)
-    svg=[f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',f'<rect width="{W}" height="{H}" fill="#fff"/>',f'<g transform="scale({1/up:.6f})">{body}</g>']
+    body=trace(res,up=up,bg=bgc)
+    svg=[f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',f'<rect width="{W}" height="{H}" fill="{rgb(tuple(int(v) for v in bgc[::-1]))}"/>',f'<g transform="scale({1/up:.6f})">{body}</g>']
     g=cv2.cvtColor(bgr,cv2.COLOR_BGR2GRAY)
     for x0,y0,x1,y1,wid,col,_ in R:
         svg.append(f'<line x1="{x0:.2f}" y1="{y0:.2f}" x2="{x1:.2f}" y2="{y1:.2f}" stroke="{rgb(col)}" stroke-width="{wid:.2f}"/>')
@@ -267,8 +280,9 @@ def vectorize(name,photos=(),words=None,psm=11,minconf=30,use_rules=True,up=4,tr
         svg.append(f'<image x="{x}" y="{y}" width="{w}" height="{h}" xlink:href="{b64png(bgr[y:y+h,x:x+w])}" preserveAspectRatio="none"/>')
     for t in txt:
         sty=f'font-family:Figtree;font-size:{t["size"]:.2f}px;font-weight:{700 if t["bold"] else 400};'
-        if abs(t['sh'])>0.1: sty+='font-style:italic;'
-        svg.append(f'<text x="{t["x"]:.2f}" y="{t["y"]:.2f}" textLength="{t["len"]:.2f}" lengthAdjust="spacingAndGlyphs" fill="{rgb(t["col"])}" style="{sty}">{esc(t["t"])}</text>')
+        if t['sh']>0.17: sty+='font-style:italic;'
+        tl=f' textLength="{t["len"]:.2f}" lengthAdjust="spacingAndGlyphs"' if len(t['t'])>=3 else ''
+        svg.append(f'<text x="{t["x"]:.2f}" y="{t["y"]:.2f}"{tl} fill="{rgb(t["col"])}" style="{sty}">{esc(t["t"])}</text>')
     svg.append('</svg>')
     return '\n'.join(svg),txt
 def render(svg_path,out_png,scale=4):

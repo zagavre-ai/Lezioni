@@ -13,7 +13,7 @@ CFG={
  'image21.png':dict(photos=[(102,172,346,282)]),'image22.png':dict(photos=[(145,276,302,171)]),
  'image23.png':dict(photos=[(147,166,302,196)]),'image25.png':dict(photos=[(149,197,302,196)]),
  'image26.png':dict(photos=[(115,235,336,172)]),'image27.png':dict(photos=[(148,252,302,332)]),
- 'image30.jpeg':{}, 'image32.png':dict(photos=[(8,4,668,171)]),'image33.png':{}, 'image34.jpeg':{},
+ 'image30.jpeg':{}, 'image32.png':dict(photos=[(8,4,668,171)]),'image33.png':{}, 'image34.jpeg':dict(photos=[(115,1170,265,240)]),
  'image37.png':{}, 'image38.png':{}, 'image39.jpeg':{}, 'image40.jpeg':{}, 'image41.jpeg':{}, 'image42.jpeg':{},
  'image44.png':{}, 'image45.png':{}, 'image46.png':{}, 'image48.jpeg':{},
 }
