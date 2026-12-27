@@ -1,7 +1,326 @@
 {
  "tag": "moda-ideazione-III-IV-lez04",
- "parti": {},
- "manca": "",
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA",
+   "voci": "17 voci Kore + 10 acquerelli",
+   "quiz_ok": "5 domande x4, da approvare",
+   "sub_ok": "docente + Kore",
+   "video": "Ideazione_Lez4_Parte1_1080p.mp4",
+   "durata_s": 2663.1,
+   "durata": "44:23.1",
+   "fotogrammi": 79892,
+   "fotogrammi_attesi": 79892,
+   "peso_MB": 171.4,
+   "vtt": "Ideazione_Lez4_Parte1.vtt",
+   "scheda": {
+    "materia": "Ideazione, progettazione e industrializzazione dei prodotti di moda",
+    "titolo": "Il costume egeo",
+    "durata_s": 2663.07,
+    "argomenti": [
+     {
+      "n": 1,
+      "titolo": "La civiltà cretese e la sua società",
+      "inizio_s": 38.667,
+      "quiz_s": 485.867
+     },
+     {
+      "n": 2,
+      "titolo": "L'abbigliamento della civiltà minoica",
+      "inizio_s": 490.667,
+      "quiz_s": 1680.7
+     },
+     {
+      "n": 3,
+      "titolo": "La civiltà micenea e il suo costume civile",
+      "inizio_s": 1685.5,
+      "quiz_s": 2064.7
+     },
+     {
+      "n": 4,
+      "titolo": "L'equipaggiamento militare miceneo",
+      "inizio_s": 2069.5,
+      "quiz_s": 2388.2
+     }
+    ],
+    "quiz": {
+     "Q1": {
+      "title": "Quiz 1 · La civiltà cretese e la sua società",
+      "items": [
+       {
+        "p": "Come si chiama anche la civiltà cretese e da quale nome deriva?",
+        "a": "Civiltà minoica, dal nome del mitico re Minosse.",
+        "w": [
+         "Civiltà micenea, dal nome della città di Micene.",
+         "Civiltà achea, dal nome del popolo degli Achei.",
+         "Civiltà dorica, dal nome del popolo dei Dori."
+        ],
+        "e": "La civiltà cretese è detta anche minoica, dal nome del mitico re Minosse."
+       },
+       {
+        "p": "Quale posizione geografica rese l'isola di Creta un ponte naturale per i commerci marittimi?",
+        "a": "Il centro del mar Mediterraneo, tra Europa, Egitto e Asia Minore.",
+        "w": [
+         "Il nord del mar Adriatico, tra l'Italia e i Balcani.",
+         "Le coste del mar Nero, tra Anatolia e Caucaso.",
+         "L'interno del Peloponneso, lontano dal mare."
+        ],
+        "e": "La posizione favorevole nel centro del Mediterraneo permise la nascita del primo grande impero marittimo del mondo."
+       },
+       {
+        "p": "Chi si trovava al vertice della società minoica?",
+        "a": "Il re-sacerdote, che esercitava un potere assoluto dal palazzo.",
+        "w": [
+         "Il principe, autorità dell'aristocrazia guerriera.",
+         "Un consiglio di mercanti e marinai.",
+         "Un consiglio di sacerdotesse."
+        ],
+        "e": "Al vertice della società minoica c'era il re-sacerdote, con potere assoluto dal palazzo."
+       },
+       {
+        "p": "Che cos'è la zoolatria?",
+        "a": "L'attribuzione di caratteri divini ad animali, come il toro e il serpente.",
+        "w": [
+         "Il culto dei sovrani defunti nelle tombe a cupola.",
+         "L'uso della scrittura lineare A nei riti.",
+         "La venerazione di un unico dio supremo delle tempeste."
+        ],
+        "e": "La religione minoica era caratterizzata dalla zoolatria, cioè dall'attribuzione di caratteri divini ad animali."
+       },
+       {
+        "p": "Quale fibra era la più comune per confezionare i capi cretesi?",
+        "a": "La lana.",
+        "w": [
+         "Il lino.",
+         "Il cuoio.",
+         "La pelle."
+        ],
+        "e": "La lana è la fibra più comune; il lino serve per i tessuti trasparenti, pelle e cuoio per corazze e cinture."
+       }
+      ]
+     },
+     "Q2": {
+      "title": "Quiz 2 · L'abbigliamento della civiltà minoica",
+      "items": [
+       {
+        "p": "Com'è l'abbigliamento maschile cretese?",
+        "a": "Lascia il busto nudo: astuccio penico e perizoma o gonnellino avvolti intorno alla vita.",
+        "w": [
+         "Una lunga tunica a maniche corte con cintura larga.",
+         "Una corazza di cuoio con schinieri e mantello.",
+         "Pantaloni aderenti e giacca di lana."
+        ],
+        "e": "L'abbigliamento maschile lascia il busto nudo e copre la parte inferiore del corpo."
+       },
+       {
+        "p": "Come cambia la gonna cretese a partire dal settimo secolo a.C., per l'influenza del gusto greco-arcaico?",
+        "a": "Perde i volants e diventa diritta e lunga fino alle caviglie.",
+        "w": [
+         "Si accorcia e si decora con losanghe.",
+         "Diventa a campana, rigida per i telai di giunco.",
+         "Si allarga con balze sul fondo e orlo a punta centrale."
+        ],
+        "e": "Dal settimo secolo a.C. la gonna perde i volants, diventa diritta e lunga fino alle caviglie, con cintura a fibbia metallica."
+       },
+       {
+        "p": "Da quali capi è composto il costume femminile cretese?",
+        "a": "Dalla gonna e dal corpetto aderente.",
+        "w": [
+         "Dalla tunica talare e dal mantello di lana.",
+         "Dal perizoma e dal gonnellino con le bretelle.",
+         "Dalla gonna diritta e dalla corazza di cuoio."
+        ],
+        "e": "Il costume femminile è composto da due capi coordinati: la gonna e il corpetto."
+       },
+       {
+        "p": "Com'è la statuetta della Dea dei serpenti?",
+        "a": "Terracotta policroma alta 29 cm, con gonna rigida a campana e corpetto aderente aperto.",
+        "w": [
+         "Affresco alto 2,20 metri, con corona di gigli e piume di pavone.",
+         "Vaso in argilla alto 42,7 cm, con soldati e scudi.",
+         "Altorilievo con due leoni alti 3 metri."
+        ],
+        "e": "La statuetta in terracotta policroma è alta 29 cm e risale al 1600 a.C. circa; stringe due serpenti nelle mani."
+       },
+       {
+        "p": "Che cosa indossa il principe con le corone di piume (Principe dei gigli)?",
+        "a": "Una corta fascia bianca e avorio con bordo giallo e rosso, un perizoma di cuoio e una corona con gigli e piume di pavone.",
+        "w": [
+         "Una lunga tunica a maniche corte con cintura stretta.",
+         "Una gonna a campana con volants e corpetto aperto.",
+         "Una corazza di cuoio con elmo e zanne di cinghiale."
+        ],
+        "e": "L'affresco, alto 2,20 metri, mostra una corta fascia, un perizoma di cuoio e una corona decorata con gigli e tre piume di pavone."
+       }
+      ]
+     },
+     "Q3": {
+      "title": "Quiz 3 · La civiltà micenea e il suo costume civile",
+      "items": [
+       {
+        "p": "In quale periodo raggiunge la massima fioritura la civiltà micenea?",
+        "a": "Tra il 1400 a.C. e il 1200 a.C.",
+        "w": [
+         "Tra il 2500 a.C. e il 2000 a.C.",
+         "Tra il 2000 a.C. e il 1600 a.C.",
+         "Dopo il settimo secolo a.C."
+        ],
+        "e": "La civiltà micenea si sviluppa nel Peloponneso e fiorisce tra il 1400 a.C. e il 1200 a.C."
+       },
+       {
+        "p": "Chi si trovava al vertice della società micenea?",
+        "a": "Il principe, autorità politica, amministrativa e religiosa.",
+        "w": [
+         "Il re-sacerdote, con potere assoluto.",
+         "L'aristocrazia guerriera, che possiede armi e terre.",
+         "Gli artigiani metalmeccanici."
+        ],
+        "e": "Al vertice c'è il principe; sotto di lui l'aristocrazia guerriera, poi artigiani, contadini e schiavi."
+       },
+       {
+        "p": "Come sono i palazzi micenei rispetto a quelli cretesi?",
+        "a": "Fortificati: sorgono su rocche protette da possenti mura, mentre quelli cretesi erano indifesi.",
+        "w": [
+         "Privi di mura, costruiti sulle colline.",
+         "Sotterranei e a forma di cupola.",
+         "Con milletrecento ambienti e il labirinto."
+        ],
+        "e": "I palazzi micenei sorgono su rocche protette da mura in grandi blocchi di calcare."
+       },
+       {
+        "p": "Che cosa sono le tombe a tholos?",
+        "a": "Costruzioni sotterranee a cupola per i sovrani; la più maestosa è la Tomba di Atreo.",
+        "w": [
+         "Mura in blocchi di calcare attribuite ai Ciclopi.",
+         "Ingressi monumentali sormontati da due leoni.",
+         "Palazzi reali sulla parte più alta della città."
+        ],
+        "e": "Le tombe a tholos sono grandiose costruzioni sotterranee a cupola."
+       },
+       {
+        "p": "Che cosa distingue le principesse micenee nelle acconciature?",
+        "a": "Un copricapo con un alto pennacchio.",
+        "w": [
+         "Una tiara a tronco di cono con un serpente.",
+         "Una corona con gigli e tre piume di pavone.",
+         "Un berretto decorato con piastrine metalliche."
+        ],
+        "e": "Le principesse si distinguono per un copricapo con un alto pennacchio."
+       }
+      ]
+     },
+     "Q4": {
+      "title": "Quiz 4 · L'equipaggiamento militare miceneo",
+      "items": [
+       {
+        "p": "Di che cosa sono fatti gli elmi dei soldati micenei?",
+        "a": "Cuoio ricoperto da zanne di cinghiale tagliate, oppure metallo con cimiero.",
+        "w": [
+         "Lana pressata e rinforzata con giunchi.",
+         "Lino indurito con la resina.",
+         "Pelle bovina e legno, senza cimiero."
+        ],
+        "e": "Gli elmi sono di cuoio ricoperti da zanne di cinghiale tagliate o in metallo con cimiero."
+       },
+       {
+        "p": "Com'erano gli scudi grandi dei soldati micenei?",
+        "a": "A forma di otto o a torre, in legno e strati di pelle bovina.",
+        "w": [
+         "Triangolari, in bronzo massiccio.",
+         "Rettangolari, in lino e giunco.",
+         "Esagonali, in feltro e cuoio."
+        ],
+        "e": "Gli scudi grandi, a forma di otto o a torre, sono in legno e strati di pelle bovina."
+       },
+       {
+        "p": "Perché erano utili gli scudi rotondi?",
+        "a": "Erano più piccoli e maneggevoli per i combattimenti in gruppo.",
+        "w": [
+         "Erano più grandi e proteggevano tutto il corpo.",
+         "Erano in bronzo e resistevano alle lance.",
+         "Erano riservati ai sacerdoti nelle cerimonie."
+        ],
+        "e": "Gli scudi rotondi sono più piccoli e maneggevoli per i combattimenti in gruppo."
+       },
+       {
+        "p": "Di che materiali possono essere gli schinieri?",
+        "a": "Feltro, cuoio o bronzo.",
+        "w": [
+         "Lana, lino o seta.",
+         "Giunco, legno o argento.",
+         "Soltanto bronzo dorato."
+        ],
+        "e": "Gli schinieri proteggono le gambe e sono in feltro, cuoio o bronzo."
+       },
+       {
+        "p": "Che cosa mostra il Vaso dei guerrieri, alto 42,7 cm?",
+        "a": "Corazza a cotta di maglia, elmo con cimiero, scudo convesso, schinieri, calzari e lancia.",
+        "w": [
+         "Una processione di sacerdotesse con serpenti.",
+         "Un principe con la corona di gigli.",
+         "Un palazzo con milletrecento ambienti."
+        ],
+        "e": "Il vaso, della prima metà del 12° secolo a.C., documenta le componenti dell'equipaggiamento militare."
+       }
+      ]
+     }
+    }
+   },
+   "timeline": [
+    [
+     "T1",
+     38.667,
+     3.6
+    ],
+    [
+     "Q1",
+     485.867,
+     4.0
+    ],
+    [
+     "T2",
+     490.667,
+     3.6
+    ],
+    [
+     "T3",
+     1685.5,
+     3.6
+    ],
+    [
+     "T4",
+     2069.5,
+     3.6
+    ],
+    [
+     "GL",
+     2393.0,
+     65.2
+    ],
+    [
+     "RF1",
+     2459.0,
+     32.833
+    ],
+    [
+     "RF2",
+     2492.633,
+     27.167
+    ],
+    [
+     "RF3",
+     2520.6,
+     32.1
+    ],
+    [
+     "RF4",
+     2553.5,
+     30.2
+    ]
+   ]
+  }
+ },
+ "manca": "Master: ascoltare nomi stranieri; approvare quiz; decidere sul tondo (4,2x); controllo mappe vettoriali da altra sessione",
  "serve_master": [
   {
    "quando": "23/12 20:11",
@@ -25,7 +344,11 @@
   {
    "quando": "23/12 20:02",
    "testo": "avvio 23/12 sera, modello Gonna"
+  },
+  {
+   "quando": "27/12 14:20",
+   "testo": "Consegna su revisione-moda-ideazione-III-IV-lez04. Controllo rapido ESITO OK, -16,6 LUFS, -1,1 dBTP, 44,4 min, 163 MB. Vedi RAPPORTO_REVISIONE.md e CONTROLLO_SEPARATO.md."
   }
  ],
- "aggiornato": "2026-12-27 14:19:57"
+ "aggiornato": "2026-12-27 14:20:05"
 }
