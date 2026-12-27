@@ -25,6 +25,10 @@
   {
    "quando": "27/12 20:02",
    "testo": "MAPPE 27/12: preso il lavoro 'mappe ritrovate' su questa lezione. VOCI DA GENERARE: ho aggiunto 7 voci in fondo a testi_voci.json sul ramo voci-moda-laboratori-III-IV-lez02: MAPPA_1..MAPPA_5 (una per mappa, ognuna letta ramo per ramo), MAPPA_FINALE (mappa di sintesi con i soli titoli e rami delle 5 mappe della prof, prima della verifica), RCP_MAPPE_PARTE1 (breve, per lo spiegone della Parte 2). Voce Kore. Pronuncia da controllare: Sketch, Plat, Moulage, Drop, Crochet, Tulle, Policleto, 'E N tredicimilaquattrocentodue' (norma EN 13402), 'U A', 'T C', 'C A D' scritte a lettere. Inserimento: 5 mappe (dopo T3, T5, T8, T9, T10), mappa finale, e nello spiegone della Parte 2 le mappe 1-2. DECISIONI CHE PRENDO SE NON DICI ALTRO: (1) mappa finale = sintesi con soli titoli delle mappe della prof, nessuna parola nuova; (2) mappe 4 e 5 della Lez.1 e 5 della Lez.2 vanno dopo l'ultimo argomento che coprono; (3) nelle mappe le due box viola/in alto della prof (Classificazione delle misure, Vestibilita') diventano rami normali accanto agli altri (a 34 px non entrano nella posizione originale). ATTENZIONE: il repository e' vicino al limite di spazio; per la riconsegna ricarichero' i video a pezzi solo delle Parti toccate: dimmi se preferisci un'altra via (release)."
+  },
+  {
+   "quando": "27/12 22:42",
+   "testo": "MAPPE Lab 2: i testi delle voci (MAPPA_1..5, MAPPA_FINALE, RCP_MAPPE_PARTE1) sono GIA' su voci-moda-laboratori-III-IV-lez02 (commit c043bff, in fondo a testi_voci.json): nessuna scrittura da fare, solo generarli. Lez01 in montaggio con le voci ricevute."
   }
  ],
  "domande_sara": [],
@@ -54,5 +58,5 @@
    "testo": "mappe: grafica vettoriale pronta, in attesa voci Kore"
   }
  ],
- "aggiornato": "2026-12-27 20:02:47"
+ "aggiornato": "2026-12-27 22:42:02"
 }
