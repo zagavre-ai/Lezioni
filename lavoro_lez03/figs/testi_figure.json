@@ -1,0 +1,246 @@
+[
+ {
+  "nome": "FIG_1_MAPPA_VV2",
+  "testo": "Si parte dal tracciato del dietro, con vestibilità zero. Il fianco e il centro, tratteggiati in rosso, sono le linee di partenza. I loro punti sono A, B, C e D. Con la vestibilità meno due gradi, il dietro perde un centimetro in tutto. Questo centimetro si divide a metà: zero virgola cinque centimetri al centro e zero virgola cinque centimetri al fianco. Il centro rientra di zero virgola cinque centimetri. Anche il fianco rientra di zero virgola cinque centimetri, e si trovano i punti B uno e D uno. Si unisce il nuovo punto B uno con il nuovo A uno lungo la vita, tenendo la ripresa com'è, e si ottiene il nuovo contorno."
+ },
+ {
+  "nome": "FIG_1_SAGOMA_VV2",
+  "testo": "In grigio, il contorno del dietro con vestibilità zero. All'interno, il contorno nuovo, con vestibilità meno due gradi. La sagoma del dietro si colora di azzurro. Resta un bordo grigio attorno: è il contorno di partenza. Si scrivono Gonna uno, v v meno due gradi, e Dietro. Sul lato del centro, la scritta tecnica: centro dietro, D F."
+ },
+ {
+  "nome": "FIG_1_STRISCE",
+  "testo": "Il davanti e il dietro del tracciato sono disegnati vicini, uniti sul fianco. Si vedono la vita con la ripresa, il fianco e il fondo. Una linea orizzontale segna il livello bacino, uno e l'altro pezzo. Ogni pezzo è diviso in dieci strisce verticali della stessa larghezza. Le strisce sono numerate da uno a dieci, partendo dal centro e andando verso il fianco."
+ },
+ {
+  "nome": "FIG_1_DIETRO_V2",
+  "testo": "Si traccia un angolo retto con il vertice nel punto A. Scendendo da A si trova il livello bacino, il punto B: UA meno tre centimetri, cioè diciotto centimetri. UA è l'unità antropometrica, ventuno centimetri. Il punto C fissa la lunghezza gonna: cinquantotto centimetri. Da B si traccia B D, perpendicolare alla verticale: metà della semicirconferenza bacino meno zero virgola cinque centimetri, cioè ventitré centimetri. Il dietro è un poco più stretto del davanti. Si completa il rettangolo: C E e A F misurano come B D. Si uniscono F, D ed E. Su A F si fissa F uno: metà della semicirconferenza vita, meno zero virgola cinque, più tre centimetri di ripresa, cioè diciannove virgola cinque centimetri da A. Da A si scende di uno virgola cinque centimetri: è A uno. Si unisce A uno con F uno. G è il punto medio del segmento A uno, F uno. H è il punto medio di B D. Si unisce G con H. G uno e G due stanno a uno virgola cinque centimetri da G: la ripresa è larga tre centimetri. La lunghezza, il punto I, è sul segmento G H, a UA meno nove centimetri da G: dodici centimetri. UA è l'unità antropometrica, ventuno centimetri. Per la linea a tubo, da E si rientra di un centimetro: è E uno. Si unisce E uno con D. Il fianco è curvo da F uno a D, poi scende dritto fino a E uno."
+ },
+ {
+  "nome": "FIG_1_DAVANTI_V2",
+  "testo": "Si traccia un angolo retto con il vertice nel punto A. Scendendo da A si trova il livello bacino, il punto B: UA meno tre centimetri, cioè diciotto centimetri. UA è l'unità antropometrica, ventuno centimetri. Il punto C fissa la lunghezza gonna: cinquantotto centimetri. Da B si traccia B D, perpendicolare alla verticale: metà della semicirconferenza bacino più zero virgola cinque centimetri, cioè ventiquattro centimetri. Il davanti è un poco più largo del dietro. Si completa il rettangolo: C E e A F misurano come B D. Si uniscono F, D ed E. Su A F si fissa F uno: metà della semicirconferenza vita, più zero virgola cinque, più due centimetri di ripresa, cioè diciannove virgola cinque centimetri da A. Da A si scende di un centimetro: è A uno. Si unisce A uno con F uno. G è il punto medio del segmento A uno, F uno. H è il punto medio di B D. Si unisce G con H. G uno e G due stanno a un centimetro da G: la ripresa è larga due centimetri. La lunghezza, il punto I, è sul segmento G H, a UA meno undici centimetri da G: dieci centimetri. UA è l'unità antropometrica, ventuno centimetri. Sul fondo, da E si può rientrare di un centimetro: è E uno. Passaggio facoltativo, ma utile per la linea a tubo: evita l'effetto sbandierante del tessuto. Si unisce E uno con D. Il fianco è curvo da F uno a D, poi dritto fino a E uno."
+ },
+ {
+  "nome": "FIG_1_SAGOMA_DIETRO",
+  "testo": "Si ripassa il contorno del tracciato: la vita con la ripresa aperta, il fianco, il fondo e la linea del centro. Poi la sagoma si colora di azzurro: è il cartamodello da ritagliare. Si scrive il nome del modello, Gonna uno. Si scrive il valore della vestibilità, v v zero gradi: la vestibilità è nulla. E si scrive se il pezzo è il dietro. Sul lato del centro si riporta la scritta tecnica: centro dietro, D F."
+ },
+ {
+  "nome": "FIG_1_SAGOMA_DAVANTI",
+  "testo": "Si ripassa il contorno del tracciato: la vita con la ripresa aperta, il fianco, il fondo e la linea del centro. Poi la sagoma si colora di azzurro: è il cartamodello da ritagliare. Si scrive il nome del modello, Gonna uno. Si scrive il valore della vestibilità, v v zero gradi: la vestibilità è nulla. E si scrive se il pezzo è il davanti. Sul lato del centro si riporta la scritta tecnica: centro davanti, D F."
+ },
+ {
+  "nome": "FIG_1_CINTURA",
+  "testo": "Per la cintura si prepara un rettangolo di carta alto sei centimetri. Piegato a metà, darà una cintura finita alta tre centimetri. La lunghezza totale è il doppio della semicirconferenza vita. A questa si sommano eventuali valori per i sormonti di chiusura e per la vestibilità. Il rettangolo, in azzurro, è il cartamodello della cintura. Ha i punti C, A, D e B."
+ },
+ {
+  "nome": "FIG_2_FASE1",
+  "testo": "Si parte dal tracciato del dietro della gonna base. Si allarga il fondo, così da avere la stessa ampiezza del livello bacino: il fianco scende dritto da D fino al fondo. Le riprese si portano a due virgola cinque centimetri. Dalla fine della ripresa si traccia una linea parallela al centro dietro, fino al fondo. Il modello si divide in due parti. La parte verso il centro è la numero uno. La parte verso il fianco è la numero due. Sul lato del centro si scrive: centro dietro, D F."
+ },
+ {
+  "nome": "FIG_2_FASE2",
+  "testo": "Si ricopia la parte numero uno, quella verso il centro. Si fa perno sulla fine della ripresa. La parte numero due, tratteggiata, è nella posizione di partenza. Si chiude la ripresa per metà della sua entità. La parte numero due ruota attorno al perno, verso il centro. Il fianco, la vita e il fondo si spostano. Sul lato del centro: centro dietro, D F."
+ },
+ {
+  "nome": "FIG_2_FASE3",
+  "testo": "Si uniscono le due parti. La vita e il fondo si raccordano con linee morbide, armoniche. La sagoma definitiva, in azzurro, è pronta per l'estrazione. Si scrive il nome del modello, Gonna uno a, e la dicitura Dietro, D T. Sul lato del centro, la scritta tecnica: centro dietro, D F."
+ },
+ {
+  "nome": "FIG_3_FASE1",
+  "testo": "Si parte dal tracciato del dietro della gonna base. Si allarga il fondo, così da avere la stessa ampiezza del livello bacino: il fianco scende dritto da D fino al fondo. Le riprese si portano a due virgola cinque centimetri. Dalla fine della ripresa si traccia una linea parallela al centro dietro, fino al fondo. Il modello si divide in due parti. La parte verso il centro è la numero uno. La parte verso il fianco è la numero due. Sul lato del centro si scrive: centro dietro, D F."
+ },
+ {
+  "nome": "FIG_3_FASE2",
+  "testo": "Si ricopia la parte numero uno, quella verso il centro. Si fa perno sulla fine della ripresa. La parte numero due, tratteggiata, è nella posizione di partenza. Si chiude tutta la ripresa. La parte numero due ruota attorno al perno, verso il centro. Il fianco, la vita e il fondo si spostano. Sul lato del centro: centro dietro, D F."
+ },
+ {
+  "nome": "FIG_3_FASE3",
+  "testo": "Si uniscono le due parti. La vita e il fondo si raccordano con linee morbide, armoniche. La sagoma definitiva, in azzurro, è pronta per l'estrazione. Si scrive il nome del modello, Gonna uno b, e la dicitura Dietro, D T. Sul lato del centro, la scritta tecnica: centro dietro, D F."
+ },
+ {
+  "nome": "FIG_4_MAPPA",
+  "testo": "Si parte dal tracciato del davanti della gonna base, con la ripresa, il fianco e il centro davanti. Il fianco si modifica: sul fondo si riporta la stessa ampiezza del livello bacino, così la linea cade diritta. Il fondo si accorcia di cinque centimetri. La lunghezza finita è cinquantatré centimetri. È la lunghezza classica, UA per tre meno cinque, meno altri cinque centimetri. UA è l'unità antropometrica, ventuno centimetri. Si trova l'ampiezza del portafoglio. Si parte dal punto A, il centro davanti, e si arriva al centro della ripresa. Questa è la misura del segmento A C: il punto C è sulla linea della vita, a sinistra di A. Allo stesso modo si parte dal punto B, all'estremità del segmento del bacino, e si riporta la stessa misura sul fondo: così si trova il punto D. Poi si uniscono i punti C e D. Dal punto D ci si alza di zero virgola cinque centimetri e si fissa il punto D uno. Serve perché i due sormonti non risultino visibili quando si indossa la gonna. Il fondo va da B a D uno. Si piega il modello sul centro davanti e si rimodella a specchio la linea della vita, da C ad A. Sul centro davanti si scrive la dicitura: centro davanti."
+ },
+ {
+  "nome": "FIG_4_SAGOMA",
+  "testo": "Si ripassa il contorno della sagoma: la vita con la ripresa, il fianco dritto, il fondo e il sormonto del portafoglio. La sagoma si colora di azzurro: è il cartamodello del davanti. Si scrive il nome del modello: Gonna uno c. Sul lato del sormonto si scrive: sormonto del portafoglio, D F."
+ },
+ {
+  "nome": "FIG_5_MAPPA",
+  "testo": "Si parte dal tracciato della gonna base, senza le riprese. La larghezza del bacino è ventitré centimetri. Il fondo si accorcia di cinque centimetri. La lunghezza finita è cinquantatré centimetri. Sulla linea della vita si fissano i punti A uno e A due, che la dividono in tre parti uguali. Lo stesso si fa sul bacino, con B uno e B due, e sul fondo, con C uno e C due. Si tracciano due rette che collegano questi punti: A uno, B uno, C uno e A due, B due, C due. Da A uno e da A due si scende di UA, cioè unità antropometrica, meno nove centimetri. UA, cioè unità antropometrica, è uguale a ventuno centimetri. Si individuano i punti L ed L uno: è la lunghezza della ripresa del modello base. Da A uno ci si sposta di zero virgola sei centimetri a destra e a sinistra: si fissano i punti A tre e A quattro. Lo stesso da A due: i punti A cinque e A sei."
+ },
+ {
+  "nome": "FIG_5_TRASF",
+  "testo": "La trasformazione della mappa comincia ricopiando la prima sezione, quella delimitata dai punti A, C, C uno, B uno, L e A tre. Si inserisce l’interno piega desiderato e si ricopia la sezione centrale, delimitata dai punti A quattro, L, B uno, C uno, C due, B due, L uno e A cinque. Si inserisce il secondo interno piega. Infine si ricopia l’ultima parte, delimitata dai punti A sei, L uno, B due, C due e dalla linea del fianco."
+ },
+ {
+  "nome": "FIG_5_SAGOMA",
+  "testo": "Ecco la sagoma finale della gonna a pieghe. Le parti chiare sono il tessuto che si vede. Le parti di colore più scuro rappresentano la profondità delle pieghe: sono i due interni piega. Sulla sagoma si scrivono le indicazioni tecniche: il nome del modello, gonna uno d, e il centro dietro, che si abbrevia con D F."
+ },
+ {
+  "nome": "FIG_6_DIETRO",
+  "testo": "Si copia il tracciato del dietro della gonna base. La ripresa ha i punti E ed F in alto e il punto G in basso. Per la lunghezza della gonna si sale di sedici centimetri dal punto B sul segmento A B e si fissa il punto B uno. Poi si traccia una retta parallela al livello del bacino fino al fianco, nel punto D uno. La lunghezza finita è quarantadue centimetri. Per la paramontura, si scende di cinque centimetri dal punto A e si fissa il punto A uno. Da A uno si traccia una retta parallela al livello della vita. Arriva al fianco, nel punto C uno, e incontra la ripresa nei punti E uno ed F uno. Sulla mappa si riporta anche il segno del drittofilo, cioè la direzione del filo del tessuto."
+ },
+ {
+  "nome": "FIG_6_SAGOME_DIETRO",
+  "testo": "Dalla mappa si estrae la paramontura interna, con la ripresa originale ancora aperta. Si immagina di chiudere la ripresa: il punto F si accosta al punto E, e il punto F uno al punto E uno. I punti si raccordano con linee armoniche. Si ottiene la sagoma della paramontura rimodellata. Sul dietro si scrive il nome del modello, gonna uno e, e il centro dietro, che si abbrevia con D F. La ripresa del dietro rimane aperta. Sul fianco c’è la tacca del livello bacino."
+ },
+ {
+  "nome": "FIG_6_DAVANTI",
+  "testo": "Si parte dal tracciato intero del davanti della gonna base, con la parte destra e la parte sinistra unite al centro. Il punto A è la vita sul fianco sinistro, il punto C la vita sul fianco destro. Per la lunghezza si sale di sedici centimetri dal punto B e si fissa il punto B uno. Si traccia una linea parallela fino al punto D uno sul fianco. La lunghezza finita è quarantadue centimetri, cioè UA, unità antropometrica, per due. Per la baschina si scende di sedici centimetri dal punto A sulla linea A B e si fissa A uno. Si scende di otto centimetri dal punto C sulla linea C D e si fissa C uno. Poi si uniscono i punti C uno, M e A uno con una linea adeguata. Dal punto G si prolunga il segmento G H fino a incontrare la linea della baschina nel punto H uno. Nella mappa di trasformazione le riprese si chiudono. I punti E ed F si congiungono con H uno. I punti I ed L si congiungono con M. L’apertura del portafoglio si ottiene partendo dal punto M e scendendo con una retta parallela al centro davanti, fino a incontrare il fondo nel punto N."
+ },
+ {
+  "nome": "FIG_6_BASCHINA",
+  "testo": "Dalla mappa si estraggono le due parti di baschina, avvicinate, con le due riprese ancora aperte. Si chiudono le riprese: E ed F si congiungono con H uno, I ed L con M. La sagoma si ammorbidisce, smussando dove serve. Il drittofilo della baschina si ottiene ponendo le due estremità della vita sullo stesso piano. Ecco la sagoma della baschina asimmetrica, rimodellata, con il nuovo drittofilo, D F."
+ },
+ {
+  "nome": "FIG_6_SAGOME_DAVANTI",
+  "testo": "Dalla mappa si estraggono i due teli del davanti. Questo è il telo destro, con il nome del modello, gonna uno e, davanti, e il drittofilo. Questo è il telo sinistro, più stretto. Sulle sagome estratte, cioè i due teli del davanti, destro e sinistro, e la baschina rimodellata, vanno inserite tutte le indicazioni tecniche necessarie. Il telo sinistro porta le scritte gonna uno e, davanti, telo sinistro, e il drittofilo, D F."
+ },
+ {
+  "nome": "FIG_7_DIETRO",
+  "testo": "La costruzione del dietro inizia copiando il tracciato della gonna base, completo di ripresa. La linea tratteggiata B D è la lunghezza della gonna base. Per la lunghezza della gonna, si fissano i punti E ed F a cento centimetri, sul prolungamento della semiretta verticale e della linea del fianco. La baschina si ottiene scendendo di quindici centimetri dal punto A, al centro vita, per fissare il punto G. Poi si scende di dieci centimetri dal punto C, al fianco vita, per fissare il punto H. Si uniscono G e H con una linea. È la linea della baschina. Si prolunga la ripresa esistente fino a incontrare la linea della baschina. Sulla mappa c’è anche il segno del drittofilo, la direzione del filo del tessuto."
+ },
+ {
+  "nome": "FIG_7_BASCHINA_DIETRO",
+  "testo": "Si taglia lungo la linea della baschina. La baschina del dietro, con la ripresa ancora da chiudere, si estrae dalla mappa. Si chiude la ripresa e si ricopiano i due pezzi uniti, compensando eventuali punte che potrebbero crearsi. Ecco la sagoma della baschina con la ripresa chiusa. Porta le scritte gonna uno f, baschina, e centro dietro, D F."
+ },
+ {
+  "nome": "FIG_7_INFERIORE_DIETRO",
+  "testo": "Dalla mappa si estrae anche la parte inferiore del dietro, quella sotto la linea della baschina. Sulla sagoma si scrivono il nome del modello, gonna uno f, e si segna il drittofilo, D F. Infine si scrive il centro dietro, D F, lungo il bordo del centro."
+ },
+ {
+  "nome": "FIG_7_DAVANTI",
+  "testo": "La costruzione del tracciato del davanti richiede la copia della gonna base con la ripresa e l’indicazione della tacca del livello bacino, il punto E. La lunghezza viene portata a cento centimetri, fissando i punti F e G sui prolungamenti delle linee verticali. Per la contropiega, dal punto A, il centro davanti, si traccia il segmento A H, lungo dieci centimetri. Dal punto F, il centro fondo, si traccia il segmento F I, lungo quattordici centimetri. Poi si uniscono i punti H e I. Lo spacco vis-à-vis si individua spostandosi di trenta centimetri dal punto I, sul segmento H I, per fissare il punto L. La tasca francese si definisce spostandosi di tre centimetri dal punto A verso il fianco, punto M, e scendendo di sei centimetri dalla tacca del bacino, punto N. Poi si uniscono M e N. Il sacco della tasca si ottiene scendendo di otto centimetri dal punto A, punto O, e di sei centimetri dal punto N sul fianco, punto P. Una curva unisce O e P. Per la tasca a toppa, si scende di dieci centimetri dal fianco vita, punto C, per fissare Q. Da lì si traccia una parallela alla vita fino a incontrare la linea della tasca francese, nel punto R. Da R si scende con una parallela al centro davanti fino al sacco della tasca, nel punto S."
+ },
+ {
+  "nome": "FIG_7_TASCHE",
+  "testo": "Dalla mappa si estraggono le sagome della tasca francese. Questa è la controtasca: va dal centro al fianco, sopra la linea del sacco. Su ciascuna sagoma si riportano il drittofilo e le diciture tecniche. La controtasca porta il nome del modello, gonna uno f, la dicitura controtasca e il drittofilo, D F. Infine il sacco della tasca, con il nome del modello, gonna uno f, la dicitura sacco tasca e il drittofilo, D F."
+ },
+ {
+  "nome": "FIG_7_TASCHINO",
+  "testo": "Questo è il taschino a toppa, con i punti Q, R ed S. Una parte è inserita direttamente nel fianco. Porta il nome del modello, gonna uno f, e la dicitura taschino a toppa. Infine il drittofilo, D F. Le sagome estratte dalla mappa comprendono anche il dietro inferiore, la baschina del dietro, il davanti intero, il sacco della tasca e la controtasca."
+ },
+ {
+  "nome": "FIG_7_SAGOMA_DAVANTI",
+  "testo": "Ecco la sagoma del davanti, intero. Parte dalla vita, tra i punti H ed M, segue l’apertura della tasca francese, tra M ed N, e scende fino al fondo. Il fondo è a cento centimetri. Sulla sagoma si riporta il centro davanti, D F. Infine il nome del modello, gonna uno f, e il drittofilo, D F."
+ },
+ {
+  "nome": "FIG_8_MAPPA",
+  "testo": "Si parte dai tracciati base del davanti e del dietro. Le riprese originali non vengono chiuse: servono per creare l’effetto di piccoli sbuffi. Per la lunghezza della gonna si scende di cinque centimetri dai punti B e D, e si fissano il punto E sul fondo del centro e il punto F sul fondo del fianco. La lunghezza finita è sessantatré centimetri, UA, cioè unità antropometrica, per tre. La baschina si definisce scendendo di quindici centimetri dal punto A, sulla linea del centro, per trovare il punto G. Si scende poi di diciotto centimetri dal punto C, sul fianco, per fissare il punto H. Si uniscono i due punti con una linea leggermente arcuata. Il telo centrale a sovrapposizione si costruisce partendo dal punto G e scendendo sulle linee del centro di ventitré centimetri, per fissare il punto I. Da questo punto si traccia una linea parallela al fondo fino a intersecare la linea del fianco, nel punto L. Il segmento I L viene prolungato verso l’esterno di due centimetri, per individuare il punto M, che si collega infine al punto H. Sulle mappe si riportano i segni del drittofilo, la direzione del filo del tessuto."
+ },
+ {
+  "nome": "FIG_8_BASCHINA",
+  "testo": "Dalla mappa si estraggono le sagome. Questa è la baschina del davanti. Porta il nome del modello, gonna uno g, e il centro davanti, D F. Questa è la baschina del dietro, con il nome del modello, gonna uno g, e il centro dietro, D F. Su ogni sagoma si riportano chiaramente le indicazioni tecniche: il nome del modello, gonna uno g, il centro davanti, D F, e il centro dietro, D F."
+ },
+ {
+  "nome": "FIG_8_TELO",
+  "testo": "Dalla mappa di trasformazione si estraggono le diverse sagome. Poi il telo centrale a sovrapposizione del davanti: è il pannello che parte dal punto G e scende di ventitré centimetri. Su ogni sagoma si riportano il centro davanti, D F, e la direzione del drittofilo. E il telo centrale del dietro, con il centro dietro, D F, e la direzione del drittofilo. Su ogni sagoma si riportano chiaramente le indicazioni tecniche: il nome del modello, gonna uno g, il centro davanti, D F, e il centro dietro, D F."
+ },
+ {
+  "nome": "FIG_8_SOTTOGONNA",
+  "testo": "Infine la sottogonna del davanti, che arriva fino al fondo. Per la cintura si prepara un rettangolo di carta, alto tre centimetri, misura finita, e lungo quanto il doppio della semicirconferenza vita, con gli eventuali valori per la vestibilità. E la sottogonna del dietro, con il centro dietro, D F e la direzione del drittofilo. Su ogni sagoma si riportano chiaramente le indicazioni tecniche: il nome del modello, gonna uno g, il centro davanti, D F, e il centro dietro, D F."
+ },
+ {
+  "nome": "FIG_9_DIETRO",
+  "testo": "Si parte dalla gonna base del dietro e si allunga il fondo fino a centocinque centimetri: punti B e D. Dai punti B e D si scende di trenta centimetri. Si fissano E ed F e si uniscono: è lo strascico. Il punto G è in vita, al centro della ripresa. Da G una parallela al centro dietro AE, fino al fondo, dà il punto H. Per l’ampiezza dello strascico si prolunga EF di venti centimetri e si fissa I. Da A si scende di cinquanta centimetri: punto L, unito a I con una linea sinuosa. Da G si scende di cinquanta centimetri: punto M. Da F si sale di cinque centimetri: punto N. N si unisce a M con una linea sinuosa e a I con una curva. Sul fianco si scende da D di cinque centimetri: punto O. Una parallela al fondo, lunga venti centimetri, dà P. Da C, in vita, si scende di cinquanta centimetri: punto Q, unito a P. Infine si prende il punto R sulla linea GH. La misura NR si riporta sul prolungamento e dà S. S si raccorda a M con una linea sinuosa e a P con una curva."
+ },
+ {
+  "nome": "FIG_9_DAVANTI",
+  "testo": "Il davanti parte dalla gonna base. Il fondo si allunga fino a centocinque centimetri. Dai punti B e D si scende di cinque centimetri e si fissano E ed F. In questo modo la gonna è abbastanza lunga per le scarpe con il tacco. Per la svasatura del fondo si prolunga il segmento EF di venti centimetri verso l’esterno, da entrambe le parti. Si trovano i punti G e H. Per la linea a sirena si scende di cinquanta centimetri dal punto A, che è il centro davanti, e si fissa I. Si scende di cinquanta centimetri anche dal punto C, sul fianco, e si fissa L. Si unisce G con I e H con L con linee sinuose. La linea del fondo si completa con una curva. Al centro è più lunga di due centimetri e mezzo."
+ },
+ {
+  "nome": "FIG_9_SAGOMEDIETRO",
+  "testo": "Dalla mappa di trasformazione si estraggono le sagome del dietro. La prima è il telo laterale, dal fianco alla linea della ripresa. La seconda sagoma è il telo centrale del dietro. Su ogni sagoma si riporta il drittofilo, che si scrive D F. È la direzione del filo del tessuto."
+ },
+ {
+  "nome": "FIG_9_SAGOMADAVANTI",
+  "testo": "Il davanti è composto da due teli uniti lungo il centro, quindi la sagoma è un pezzo solo. Sulla sagoma si segna il drittofilo, cioè la direzione del filo del tessuto. Si scrive anche il nome del pezzo: davanti. Si scrive il nome del pezzo: Gonna uno h, davanti."
+ },
+ {
+  "nome": "FIG_10_DIETRO",
+  "testo": "Si parte dalla gonna con piccola svasatura. La lunghezza gonna si ottiene salendo di otto centimetri dai punti M ed N del fondo base: M uno ed N uno. Dal punto A si scende di dodici centimetri, cioè l’unità antropometrica meno nove: punto B. Dal fianco si scende di otto centimetri, cioè l’unità antropometrica meno tredici: punto D. Si unisce B con D. E è il punto medio di B D. Da B e da D si scende di due centimetri: B uno e D uno, uniti da un segmento. Sul segmento B uno D uno si trova il punto medio F. La perpendicolare lunga undici centimetri dà G: è la lunghezza della tasca. F uno ed F due sono a cinque centimetri da F. Due perpendicolari a B uno D uno, lunghe nove centimetri e mezzo, danno H e I. Si completa unendo I con G e G con H. Si conclude chiudendo la ripresa della baschina e raccordando le linee di vita e di bacino."
+ },
+ {
+  "nome": "FIG_10_BASCHINA",
+  "testo": "Dalla mappa si estrae la baschina. È divisa in due pezzi dalla ripresa. Il pezzo di sinistra ruota attorno alla punta della ripresa, finché la ripresa si chiude. Ora la ripresa è chiusa. I due pezzi sono uniti e la linea di vita diventa dritta. Si rimodellano la linea di vita e il fondo, e si ottiene la sagoma della baschina. Si scrive centro dietro, D F, cioè drittofilo, e il nome del pezzo: Gonna due."
+ },
+ {
+  "nome": "FIG_10_SAGOMEDIETRO",
+  "testo": "La sagoma della tasca ha il drittofilo, la linea che segue il filo del tessuto. Sulla sagoma della tasca si scrivono il drittofilo, D F, e il nome del pezzo: Gonna due. Poi la sagoma della parte inferiore del dietro. Ha il fianco curvo, il fondo leggermente curvo e il centro dietro dritto. Si scrive Gonna due e centro dietro D F, cioè drittofilo."
+ },
+ {
+  "nome": "FIG_10_DAVANTI",
+  "testo": "Il davanti ha la stessa lunghezza del dietro. Si elimina metà della ripresa sul fianco. L’altra metà è lentezza, da assorbire nella cintura. Per l’apertura della tasca, sulla linea del fianco, partendo da A, si scende di sette centimetri, cioè l’unità antropometrica meno quattordici. Si fissa il punto B. Per la profondità del sacco della tasca, da B si scende di quattordici centimetri, cioè l’unità antropometrica meno sette. Si fissa il punto C. Per la larghezza dell’apertura, sulla linea della vita, da A si riportano dieci centimetri, cioè l’unità antropometrica meno undici. Si fissa D. Poi si unisce B con D con una linea curva. Per la larghezza del sacco, da D si avanza fino al punto E. Da E si scende in perpendicolare fino al punto F, che incontra la parallela alla vita tracciata da C. L’angolo si arrotonda a piacere."
+ },
+ {
+  "nome": "FIG_10_SAGOMEDAVANTI",
+  "testo": "La sagoma della parte principale del davanti ha il centro davanti dritto e il fondo leggermente curvo. Si scrive Gonna due e centro davanti D F, cioè drittofilo. Poi la sagoma del controtasca, con il drittofilo D F. Infine la sagoma dell’interno tasca. Ha un lato curvo, che è l’apertura, e il drittofilo D F."
+ },
+ {
+  "nome": "FIG_11_DAVANTI",
+  "testo": "Il tracciato si ottiene dalla gonna con piccola svasatura, quella della scheda uno a. Ci sono la vita, le riprese, il fianco e il fondo. Primo cambiamento: l’accorciamento. Si riduce la lunghezza sul fondo e la si porta a cinquanta centimetri. Secondo cambiamento: si allargano i fianchi. Si aggiungono due centimetri per lato, in tutto quattro centimetri di vestibilità sui fianchi. Terzo cambiamento: la mappa di trasformazione. La maggiore entità che risulta in vita viene raccolta in piccole pieghe a sbuffo, nella zona delle riprese."
+ },
+ {
+  "nome": "FIG_11_SAGOMA",
+  "testo": "La sagoma del davanti è il contorno nuovo del tracciato: fondo a cinquanta centimetri e fianchi allargati. Le linee tratteggiate non si usano. Il lato dritto è il centro davanti. Il fianco è allargato di due centimetri. La cerniera è sul fianco e prosegue fino al termine della cintura."
+ },
+ {
+  "nome": "FIG_11_CERCHIO",
+  "testo": "Il volant richiede tessuto doppio. Si punta il compasso nel punto centrale A, che è il punto medio del diametro. Il compasso si apre di trentatré centimetri e mezzo. Questa è la misura del raggio. Si traccia la circonferenza. I punti B e C sono le estremità del diametro. Il diametro è lungo sessantasette centimetri. Si ottiene sommando alla lunghezza della gonna, cinquanta centimetri, un terzo della stessa, circa diciassette centimetri, per permettere la ricaduta del volant."
+ },
+ {
+  "nome": "FIG_11_PIEGA",
+  "testo": "Si piega il cartamodello sulla linea del diametro, B C. Resta un semicerchio. Si divide il diametro in tre segmenti uguali: B D, D E ed E C. A è il centro, tra D ed E. Dal punto D si traccia un segmento perpendicolare al diametro, fino a incontrare la circonferenza nel punto F. La sezione ottenuta, in alto, rappresenta lo sviluppo di un cono. Si esegue una cucitura lungo il tratto D F."
+ },
+ {
+  "nome": "FIG_11_CONI",
+  "testo": "Si aprono i coni ottenuti. In alto c’è il cono con la punta D. La parte alta si fissa alla gonna, mediante cucitura a mano o a macchina, lungo il tratto D E, partendo dalla cintura nella zona della ripresa. Sotto si vedono i due lembi, aperti. Sono uniti nel punto F, sotto B. La cucitura si fa con i due lembi in aperto."
+ },
+ {
+  "nome": "FIG_12_TELO",
+  "testo": "Si traccia un angolo retto con origine in A. Il livello del bacino, B, è a diciotto centimetri, cioè l’unità antropometrica meno tre. La lunghezza della gonna, C, è cinquantotto centimetri. Il segmento B B uno è un quarto della circonferenza del bacino. Per B uno una parallela ad A C dà A uno, in alto, e C uno, sul fondo. I punti medi A due e C due, uniti da una linea, danno il drittofilo del telo. Da A due, a destra e a sinistra, si fissano A tre e A quattro, a un ottavo della circonferenza vita ciascuno. A tre si unisce a B uno e A quattro a B. Da C uno si esce di tre centimetri: C tre. Da C si esce di tre centimetri: C quattro. La misura varia con l’ampiezza desiderata. Poi C tre si unisce a B uno e C quattro a B. Per compensare l’allungamento del tessuto in sbieco, la misura del drittofilo si riporta sulle linee oblique, diminuita di qualche millimetro: C cinque e C sei. Il fondo è una curva che unisce C cinque, C due e C sei."
+ },
+ {
+  "nome": "FIG_12_SAGOMA",
+  "testo": "Si estrae la sagoma del singolo telo. Ha la vita stretta, i fianchi svasati e il fondo curvo. Sulla sagoma si riporta la linea del drittofilo. Si scrive il nome del pezzo: Gonna quattro."
+ },
+ {
+  "nome": "FIG_13_TRACCIATO",
+  "testo": "Si parte dal punto A. Da A si tracciano due semirette perpendicolari: una scende in verticale e una va verso destra. Il raggio della vita è dieci virgola otto centimetri. Dal punto A si scende sulla verticale di due volte il raggio, cioè ventuno virgola sei centimetri, e si fissa il punto B. Si punta il compasso in A con apertura AB e si traccia un arco di cerchio, fino a incontrare l’orizzontale nel punto C. Questo arco è la vita. Dal punto B si scende di cinquantotto centimetri sulla verticale, e si fissa il punto D. Questa è la lunghezza della gonna. Si punta di nuovo il compasso in A, questa volta con apertura AD, e si traccia un secondo arco fino all’orizzontale. Dove la incontra c’è il punto E. Questo arco è il fondo della gonna. Si uniscono B e C con una retta, e si trova il punto medio F. Si traccia una linea che parte da A, passa per F e arriva fino al fondo. Questa linea è il centro davanti e dietro, con il suo drittofilo, indicato con DF."
+ },
+ {
+  "nome": "FIG_13_SAGOMA",
+  "testo": "La sagoma si ricava dal tracciato. È la parte compresa tra l’arco della vita e l’arco del fondo, ed è colorata di azzurro. Sulla sagoma si scrive il nome del modello: Gonna cinque. Sulla sagoma si riporta la linea del centro davanti e dietro, con la scritta DF. Questo drittofilo serve a posizionare la sagoma sul tessuto. Attenzione: il drittofilo DF è quello di posizionamento sul tessuto. Non serve per costruire il tracciato."
+ },
+ {
+  "nome": "FIG_13_RUOTA",
+  "testo": "Immaginiamo una ruota virtuale, con due cerchi e tante linee che partono dal centro. Una linea orizzontale passa per il centro della ruota. Sotto la linea mettiamo il dietro, a sinistra. È un quarto di ruota, con l’arco della vita rivolto verso il centro. A destra mettiamo il davanti, che è l’altro quarto di ruota. Insieme, davanti e dietro, coprono esattamente la metà della ruota: per questo si chiama mezza ruota. Questo è lo schizzo del davanti e del dietro della gonna a due quarti di ruota, posizionati su una ruota virtuale."
+ },
+ {
+  "nome": "FIG_14_TRACCIATO",
+  "testo": "Si traccia una retta orizzontale. Il punto A si fissa nel punto di mezzo di questa retta. Il raggio si calcola dividendo la circonferenza vita per sei virgola ventotto. Per la taglia quarantadue il raggio è dieci virgola otto centimetri. Si punta il compasso in A con apertura uguale al raggio e si traccia una semicirconferenza, che incontra la retta nei punti B e C. Questo arco è la vita. Partendo dal punto B, si fissa il punto D a una distanza di cinquantotto centimetri, sulla retta. Si punta il compasso in A con apertura AD e si traccia un arco di cerchio che incontra la retta orizzontale nel punto E. Questo arco è il fondo della gonna. Dal punto A si traccia una retta perpendicolare al segmento DE. Questa linea è il centro davanti e dietro, con il suo drittofilo, indicato con DF."
+ },
+ {
+  "nome": "FIG_14_SAGOMA",
+  "testo": "La sagoma si ricava dal tracciato. È la parte compresa tra l’arco della vita e l’arco del fondo, colorata di azzurro. Sulla sagoma si scrive il nome del modello: Gonna cinque punto uno. Sulla sagoma si riporta la linea del centro davanti e dietro, con la scritta DF. Serve a posizionare la sagoma sul tessuto."
+ },
+ {
+  "nome": "FIG_14_RUOTA",
+  "testo": "Immaginiamo una ruota virtuale, con due cerchi e tante linee che partono dal centro. Una linea orizzontale passa per il centro della ruota. Sopra la linea mettiamo la prima sagoma. È una metà della ruota, con l’arco della vita rivolto verso il centro. Sotto la linea mettiamo la seconda sagoma, che è l’altra metà della ruota. Insieme, davanti e dietro formano un cerchio perfetto: per questo si chiama ruota intera. Questo è lo schizzo del davanti e del dietro della gonna a quattro quarti di ruota, posizionati su una ruota virtuale."
+ },
+ {
+  "nome": "FIG_15_DIETRO",
+  "testo": "Si parte dal tracciato della gonna con piccola svasatura e ripresa, la scheda operativa uno a. Su questa base si fanno le trasformazioni per il dietro della gonna pantalone. Lunghezza, AE. Dalla linea del fondo della base si sale di cinque centimetri, e si fissa il punto E. Livello inforcatura, AB. Dal punto A si scende di una misura uguale a U A per uno virgola due. U A significa unità antropometrica, ed è ventuno centimetri. Si arriva a venticinque virgola due centimetri e si fissa il punto B. Linea del cavallo, BC. Dal punto B si sale di un terzo della lunghezza del segmento AB, cioè otto virgola quattro centimetri, e si individua il punto C. Dal punto B si traccia una retta perpendicolare ad AB, lunga un quinto della semicirconferenza bacino, più un centimetro di vestibilità. La semicirconferenza bacino è quarantasette centimetri: un quinto più un centimetro fa dieci virgola quattro centimetri. Si fissa il punto D. Si unisce il punto C con il punto D con una linea curva adeguata. Dal punto E si traccia il segmento E F, parallelo e uguale a B D. Infine si unisce D con F. La mappa è completa."
+ },
+ {
+  "nome": "FIG_15_SAGOMA_DIETRO",
+  "testo": "La sagoma del dietro si ricava dalla mappa. Si prende solo il contorno pieno, e la ripresa resta aperta. Sulla sagoma si scrive il nome del modello: Gonna sei. Si riporta la linea del centro, dal punto C fino al fondo. È il drittofilo, indicato con DF, che serve per posizionare la sagoma sul tessuto."
+ },
+ {
+  "nome": "FIG_15_DAVANTI",
+  "testo": "Si parte dal tracciato della gonna con piccola svasatura e ripresa, la scheda operativa uno a. Su questa base si fanno le trasformazioni per il davanti della gonna pantalone. Lunghezza, AE. Dalla linea del fondo della base si sale di cinque centimetri, e si fissa il punto E. Livello inforcatura, AB. Dal punto A si scende di una misura uguale a U A per uno virgola due. U A significa unità antropometrica, ed è ventuno centimetri. Si arriva a venticinque virgola due centimetri e si fissa il punto B. Linea del cavallo, BC. Dal punto B si sale di un terzo della lunghezza del segmento AB, cioè otto virgola quattro centimetri, e si individua il punto C. Dal punto B si traccia una retta perpendicolare ad AB, lunga un decimo della semicirconferenza bacino, più zero virgola cinque centimetri di vestibilità. La semicirconferenza bacino è quarantasette centimetri: un decimo più zero virgola cinque fa cinque virgola due centimetri. Si fissa il punto D. Si unisce il punto C con il punto D con una linea curva adeguata. Dal punto E si traccia il segmento E F, parallelo e uguale a B D. Infine si unisce D con F. La mappa è completa."
+ },
+ {
+  "nome": "FIG_15_SAGOMA_DAVANTI",
+  "testo": "La sagoma del davanti si ricava dalla mappa. Si prende solo il contorno pieno, e la ripresa resta aperta. Sulla sagoma si scrive il nome del modello: Gonna sei. Si riporta la linea del centro, dal punto C fino al fondo. È il drittofilo, indicato con DF, che serve per posizionare la sagoma sul tessuto."
+ }
+]

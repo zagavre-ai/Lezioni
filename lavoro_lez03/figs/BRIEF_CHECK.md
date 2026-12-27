@@ -1,0 +1,12 @@
+# Brief: controllo separato dei cartamodelli vettoriali (§8, «controllo al millesimo»)
+Tu NON hai disegnato queste figure. Leggi prima /home/user/work/figs/BRIEF.md (regole e materiale) e /home/user/work/figs/figlib.py.
+Per ogni argomento N assegnato: fig_tN.py (+ eventuali moduli di aiuto nella stessa cartella), rapporto_tN.md del disegnatore, originali in /home/user/work/img/ (capovolti in verticale), testo in /home/user/work/pdf.txt.
+Controlla per OGNI figura (slug in FIGS):
+ 1. MISURE: calcola le coordinate in cm dei punti dal codice (importa il modulo ed esamina le primitive: step['prims'] / ricostruisci i valori) e confrontale con il testo del PDF: tolleranza 0,001 cm sui valori costruiti dalla formula (perpendicolari, punti medi, archi con raggio vero); segnala ogni misura sbagliata, mancante o inventata. Dove il disegnatore ha usato valori misurati dal disegno perché il testo non li dà, segnalalo come «valore dedotto».
+ 2. FORMA: genera l'anteprima (cd /home/user/work/figs && python3 preview.py fig_tN slug, una alla volta) e confrontala con l'originale della prof ingrandito a 4x (ritaglia/ingrandisci le zone con PIL, guardale con Read): rette entro 1,5 px, curve entro 2 px (nella scala di sovrapposizione che ti costruisci: porta le due figure alla stessa altezza), proporzioni, curve, tratteggi, colori, riempimenti.
+ 3. SCRITTE: tutte le lettere dei punti e le diciture presenti e IDENTICHE a quelle della prof (maiuscole, apici, «DF», «v.v.», ecc.), nessuna in più o in meno, nessuna sovrapposta, nessuna tagliata, ≥30 px dove possibile.
+ 4. Nessun elemento raster/immagine nell'SVG, niente fuori dall'area 880x820, niente testo tagliato.
+ 5. TESTO DELLA VOCE (say): solo contenuti del PDF, numeri in lettere, nessun nome della docente, nomi di punti corretti, nessuna invenzione; parola per parola coerente con i chip a schermo.
+I difetti CHIARI (numero sbagliato, lettera sbagliata o mancante, scritta tagliata/sovrapposta, curva fuori tolleranza, errore nel testo della voce) CORREGGILI direttamente nei file fig_tN.py (e rifai l'anteprima per verificare). Non toccare figlib.py, preview.py, scene.html né altri file. Ciò che è dubbio o richiede una decisione (misure dedotte, anomalie del materiale della prof) NON si corregge: va nel rapporto.
+Scrivi /home/user/work/figs/controllo_tN.md: per figura difetti trovati / corretti / residui, e ciò che NON hai potuto verificare. Alla fine rispondi con un riassunto di max 12 righe.
+Una sola anteprima alla volta (memoria condivisa). Niente altri processi pesanti.
