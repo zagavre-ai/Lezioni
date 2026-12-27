@@ -2,10 +2,10 @@
  "tag": "moda-tecnologie-III-lez06",
  "parti": {
   "1": {
-   "stato": "REVISIONATA"
+   "stato": "IN_REVISIONE"
   },
   "2": {
-   "stato": "REVISIONATA"
+   "stato": "IN_REVISIONE"
   }
  },
  "manca": "",
@@ -29,6 +29,10 @@
   {
    "quando": "15/12 14:12",
    "testo": "Compiti: pezzo pronto (intro «Compiti» 3,5 s con jingle + scheda blu con i 5 compiti che si accendono con la voce, riga finale in giallo). Aspetto SOLO la voce L6_COMPITI.wav in vox/ (testo già in testi_voci.json sul ramo voci). Quando c'è, Sara mi risveglia: trascrivo, calcolo i tempi, ricodifico la Parte 2, controllo rapido, riconsegno _v2 con compiti.json, timeline e scheda."
+  },
+  {
+   "quando": "27/12 20:07",
+   "testo": "MAPPE 27/12: su voci-moda-tecnologie-III-lez06 ho aggiunto in testi_voci.json 6 voci da generare: MAPPA_1, MAPPA_2, MAPPA_3, MAPPA_4 (le mappe della prof lette riquadro per riquadro), MAPPA_SPIEG (mappe 1 e 2 nello spiegone della Parte 2) e MAPPA_FIN (mappa finale prima della verifica). In tutto circa 2650 caratteri, 3-4 minuti. Lettura calma, con una pausa di circa 0,4 s dopo ogni frase. Pronuncia: devoré e chiné in francese, inkjet, jet e jigger in inglese. NOTA: la mappa della prof scrive «Jigger», slide e quiz gia' consegnati scrivono «jitter»: per ora ho lasciato ciascuno com'e'. Dimmi se va corretto."
   }
  ],
  "domande_sara": [],
@@ -64,7 +68,11 @@
   {
    "quando": "16/12 08:38",
    "testo": "Parte 2 _v2 con i compiti della prof in coda (intro 3,5 s + voce COMPITI + riga finale). controllo_rapido OK (49,1 min, -16,5 LUFS, -1,3 dBTP, nessuna pausa muta). compiti.json, timeline e scheda rigenerate. Ramo revisione-moda-tecnologie-III-lez06."
+  },
+  {
+   "quando": "27/12 20:07",
+   "testo": "mappe 27/12: 4 mappe vettoriali pronte, voci MAPPA richieste"
   }
  ],
- "aggiornato": "2026-12-16 08:38:53"
+ "aggiornato": "2026-12-27 20:07:31"
 }
