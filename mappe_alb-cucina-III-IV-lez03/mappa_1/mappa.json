@@ -1,0 +1,308 @@
+{
+ "titolo_mappa": "Che cosa comprendono la pasticceria, i dolci e gli impasti base?",
+ "carattere": 34,
+ "corpo_titolo": 44,
+ "larg_titolo": 1000,
+ "box": [
+  {
+   "id": "c",
+   "x": 40,
+   "y": 135,
+   "w": 600,
+   "col": "pesca",
+   "titolo": "Pasticceria, dolci e impasti base",
+   "righe": [],
+   "padre": null,
+   "ordine": 0,
+   "voce": "La domanda: che cosa comprendono la pasticceria, i dolci e gli impasti base? Pasticceria, dolci e impasti base."
+  },
+  {
+   "id": "cl",
+   "x": 40,
+   "y": 262,
+   "w": 300,
+   "col": "paglierino",
+   "titolo": "Classificazione della pasticceria",
+   "righe": [],
+   "padre": "c",
+   "da": "sx",
+   "a": "sx",
+   "ordine": 1,
+   "voce": "Classificazione della pasticceria."
+  },
+  {
+   "id": "cld",
+   "x": 360,
+   "y": 262,
+   "w": 650,
+   "col": "menta",
+   "titolo": "",
+   "colonne": 2,
+   "righe": [
+    {
+     "t": "Pasticceria dolce",
+     "l": -1
+    },
+    {
+     "t": "classificata per:",
+     "l": 0
+    },
+    {
+     "t": "conservazione",
+     "l": 1
+    },
+    {
+     "t": "cottura",
+     "l": 1
+    },
+    {
+     "t": "provenienza",
+     "l": 1
+    },
+    {
+     "t": "Pasticceria salata",
+     "l": -1
+    },
+    {
+     "t": "rustici",
+     "l": 0
+    },
+    {
+     "t": "pizzette",
+     "l": 0
+    },
+    {
+     "t": "torte salate",
+     "l": 0
+    },
+    {
+     "t": "fritti salati",
+     "l": 0
+    }
+   ],
+   "padre": "cl",
+   "da": "dx",
+   "a": "sx",
+   "ordine": 2,
+   "spazio_col": 24,
+   "voce": "Pasticceria dolce, classificata per: conservazione, cottura, provenienza. Pasticceria salata: rustici, pizzette, torte salate, fritti salati."
+  },
+  {
+   "id": "co",
+   "x": 40,
+   "y": 585,
+   "w": 300,
+   "col": "paglierino",
+   "titolo": "Conservazione",
+   "righe": [],
+   "padre": "c",
+   "da": "sx",
+   "a": "sx",
+   "ordine": 3,
+   "voce": "Conservazione."
+  },
+  {
+   "id": "cod",
+   "x": 360,
+   "y": 585,
+   "w": 650,
+   "col": "menta",
+   "titolo": "",
+   "righe": [
+    {
+     "t": "Prodotti conservati → industriali, lunga scadenza",
+     "l": 0
+    },
+    {
+     "t": "Pasticceria fresca:",
+     "l": 0
+    },
+    {
+     "t": "secchi (biscotti)",
+     "l": 0
+    },
+    {
+     "t": "freschi (creme)",
+     "l": 0
+    },
+    {
+     "t": "semifreddi",
+     "l": 0
+    },
+    {
+     "t": "gelati",
+     "l": 0
+    }
+   ],
+   "padre": "co",
+   "da": "dx",
+   "a": "sx",
+   "ordine": 4,
+   "voce": "Prodotti conservati: industriali, lunga scadenza. Pasticceria fresca: secchi, biscotti; freschi, creme; semifreddi; gelati."
+  },
+  {
+   "id": "do",
+   "x": 40,
+   "y": 935,
+   "w": 300,
+   "col": "paglierino",
+   "titolo": "Dolci",
+   "righe": [],
+   "padre": "c",
+   "da": "sx",
+   "a": "sx",
+   "ordine": 5,
+   "voce": "Dolci."
+  },
+  {
+   "id": "dod",
+   "x": 360,
+   "y": 935,
+   "w": 650,
+   "col": "paglierino",
+   "titolo": "",
+   "righe": [
+    {
+     "t": "Semplici → un solo impasto o crema",
+     "l": 0
+    },
+    {
+     "t": "Composti → più elementi",
+     "l": 0
+    }
+   ],
+   "padre": "do",
+   "da": "dx",
+   "a": "sx",
+   "ordine": 6,
+   "voce": "Semplici: un solo impasto o crema. Composti: più elementi."
+  },
+  {
+   "id": "ib",
+   "x": 1040,
+   "y": 135,
+   "w": 340,
+   "col": "paglierino",
+   "titolo": "Impasti base",
+   "righe": [],
+   "padre": "c",
+   "da": "dx",
+   "a": "sx",
+   "ordine": 7,
+   "voce": "Impasti base."
+  },
+  {
+   "id": "ibd",
+   "x": 1040,
+   "y": 260,
+   "w": 850,
+   "col": "menta",
+   "titolo": "",
+   "colonne": 2,
+   "righe": [
+    {
+     "t": "Friabili",
+     "l": -1
+    },
+    {
+     "t": "pasta frolla",
+     "l": 0
+    },
+    {
+     "t": "pasta sablé",
+     "l": 0
+    },
+    {
+     "t": "pasta brisée",
+     "l": 0
+    },
+    {
+     "t": "Montati",
+     "l": -1
+    },
+    {
+     "t": "Pan di Spagna",
+     "l": 0
+    },
+    {
+     "t": "dacquoise",
+     "l": 0
+    },
+    {
+     "t": "plumcake",
+     "l": 0
+    },
+    {
+     "t": "muffin",
+     "l": 0
+    },
+    {
+     "t": "Sfogliati",
+     "l": -1
+    },
+    {
+     "t": "pastello + panetto",
+     "l": 0
+    },
+    {
+     "t": "millefoglie",
+     "l": 0
+    },
+    {
+     "t": "diplomatica",
+     "l": 0
+    },
+    {
+     "t": "Tarte Tatin",
+     "l": 0
+    },
+    {
+     "t": "Lievitati",
+     "l": -1
+    },
+    {
+     "t": "metodo diretto",
+     "l": 0
+    },
+    {
+     "t": "metodo indiretto (biga, lievitino, pasta madre)",
+     "l": 0
+    },
+    {
+     "t": "babà, brioche, panettone, pandoro, colomba",
+     "l": 0
+    },
+    {
+     "t": "Pasta choux",
+     "l": -1
+    },
+    {
+     "t": "doppia cottura",
+     "l": 0
+    },
+    {
+     "t": "bignè",
+     "l": 0
+    },
+    {
+     "t": "éclair",
+     "l": 0
+    },
+    {
+     "t": "profiterole",
+     "l": 0
+    },
+    {
+     "t": "Saint Honoré",
+     "l": 0
+    }
+   ],
+   "padre": "ib",
+   "da": "giu",
+   "a": "su",
+   "ordine": 8,
+   "voce": "Friabili: pasta frolla, pasta sablé, pasta brisée. Montati: Pan di Spagna, dacquoise, plumcake, muffin. Sfogliati: pastello più panetto, millefoglie, diplomatica, Tarte Tatin. Lievitati: metodo diretto; metodo indiretto, con biga, lievitino e pasta madre; babà, brioche, panettone, pandoro, colomba. Pasta choux: doppia cottura, bignè, éclair, profiterole, Saint Honoré."
+  }
+ ],
+ "voce_nome": "MAPPA_1_PASTICCERIA_IMPASTI_BASE"
+}

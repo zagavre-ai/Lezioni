@@ -1,0 +1,160 @@
+{
+ "titolo_mappa": "Che cos'è il commercio equo e quali materie prime riguarda?",
+ "carattere": 34,
+ "corpo_titolo": 44,
+ "larg_titolo": 1450,
+ "box": [
+  {
+   "id": "c",
+   "x": 510,
+   "y": 150,
+   "w": 900,
+   "col": "pesca",
+   "titolo": "Commercio equo e materie prime",
+   "righe": [],
+   "padre": null,
+   "ordine": 0,
+   "voce": "La domanda: che cos'è il commercio equo e quali materie prime riguarda? Commercio equo e materie prime."
+  },
+  {
+   "id": "h1",
+   "x": 40,
+   "y": 360,
+   "w": 560,
+   "col": "paglierino",
+   "titolo": "Commercio equo (fair trade)",
+   "righe": [],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 1,
+   "voce": "Commercio equo, fair trade."
+  },
+  {
+   "id": "d1",
+   "x": 40,
+   "y": 500,
+   "w": 560,
+   "col": "lilla",
+   "titolo": "",
+   "righe": [
+    {
+     "t": "Obiettivo",
+     "l": -1
+    },
+    {
+     "t": "limitare gli intermediari",
+     "l": 0
+    },
+    {
+     "t": "sostenere i piccoli produttori dei Paesi in via di sviluppo",
+     "l": 0
+    }
+   ],
+   "padre": "h1",
+   "da": "giu",
+   "a": "su",
+   "ordine": 2,
+   "voce": "Obiettivo: limitare gli intermediari; sostenere i piccoli produttori dei Paesi in via di sviluppo."
+  },
+  {
+   "id": "h2",
+   "x": 660,
+   "y": 360,
+   "w": 560,
+   "col": "paglierino",
+   "titolo": "Principi del fair trade",
+   "righe": [],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 3,
+   "voce": "Principi del fair trade."
+  },
+  {
+   "id": "d2",
+   "x": 660,
+   "y": 500,
+   "w": 560,
+   "col": "paglierino",
+   "titolo": "",
+   "righe": [
+    {
+     "t": "giustizia sociale",
+     "l": 0
+    },
+    {
+     "t": "rispetto ambientale",
+     "l": 0
+    },
+    {
+     "t": "prezzo minimo garantito",
+     "l": 0
+    },
+    {
+     "t": "filiera corta",
+     "l": 0
+    }
+   ],
+   "padre": "h2",
+   "da": "giu",
+   "a": "su",
+   "ordine": 4,
+   "voce": "Giustizia sociale; rispetto ambientale; prezzo minimo garantito; filiera corta."
+  },
+  {
+   "id": "h3",
+   "x": 1280,
+   "y": 360,
+   "w": 590,
+   "col": "paglierino",
+   "titolo": "Materie prime interessate",
+   "righe": [],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 5,
+   "voce": "Materie prime interessate."
+  },
+  {
+   "id": "d3",
+   "x": 1280,
+   "y": 500,
+   "w": 590,
+   "col": "menta",
+   "titolo": "",
+   "righe": [
+    {
+     "t": "caffè",
+     "l": 0
+    },
+    {
+     "t": "tè",
+     "l": 0
+    },
+    {
+     "t": "cacao",
+     "l": 0
+    },
+    {
+     "t": "zucchero",
+     "l": 0
+    },
+    {
+     "t": "miele",
+     "l": 0
+    },
+    {
+     "t": "frutta esotica",
+     "l": 0
+    }
+   ],
+   "padre": "h3",
+   "da": "giu",
+   "a": "su",
+   "ordine": 6,
+   "voce": "Caffè, tè, cacao, zucchero, miele, frutta esotica."
+  }
+ ],
+ "voce_nome": "MAPPA_4_COMMERCIO_EQUO"
+}

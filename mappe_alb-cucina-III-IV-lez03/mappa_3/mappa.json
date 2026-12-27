@@ -1,0 +1,391 @@
+{
+ "titolo_mappa": "Che cosa sono lo zucchero, il cioccolato, il gelato e le farine?",
+ "carattere": 34,
+ "carattere_min": 34,
+ "corpo_titolo": 44,
+ "larg_titolo": 1450,
+ "box": [
+  {
+   "id": "c",
+   "x": 40,
+   "y": 84,
+   "w": 1450,
+   "col": "pesca",
+   "titolo": "Zucchero, cioccolato, gelato e farine",
+   "righe": [],
+   "padre": null,
+   "ordine": 0,
+   "voce": "La domanda: che cosa sono lo zucchero, il cioccolato, il gelato e le farine? Zucchero, cioccolato, gelato e farine."
+  },
+  {
+   "id": "hF",
+   "x": 40,
+   "y": 187,
+   "w": 400,
+   "col": "paglierino",
+   "titolo": "Farine e lievitazione",
+   "righe": [],
+   "padre": "c",
+   "ordine": 1,
+   "da": "giu",
+   "a": "su",
+   "voce": "Farine e lievitazione."
+  },
+  {
+   "id": "dF",
+   "x": 40,
+   "y": 269.09375,
+   "w": 400,
+   "col": "celeste",
+   "titolo": "",
+   "righe": [
+    {
+     "t": "Tipi",
+     "l": -1
+    },
+    {
+     "t": "00",
+     "l": 0
+    },
+    {
+     "t": "0",
+     "l": 0
+    },
+    {
+     "t": "1",
+     "l": 0
+    },
+    {
+     "t": "2",
+     "l": 0
+    },
+    {
+     "t": "integrale",
+     "l": 0
+    },
+    {
+     "t": "Forza W",
+     "l": -1
+    },
+    {
+     "t": "deboli (<170) → frolle",
+     "l": 0
+    },
+    {
+     "t": "forti (>240) → brioche, babà, grandi lievitati",
+     "l": 0
+    },
+    {
+     "t": "Lievitazione",
+     "l": -1
+    },
+    {
+     "t": "fisica",
+     "l": 0
+    },
+    {
+     "t": "chimica",
+     "l": 0
+    },
+    {
+     "t": "biologica",
+     "l": 0
+    }
+   ],
+   "padre": "hF",
+   "da": "giu",
+   "a": "su",
+   "ordine": 2,
+   "voce": "Tipi: zero zero, zero, uno, due, integrale. Forza doppia vu: deboli, minore di centosettanta, frolle; forti, maggiore di duecentoquaranta, brioche, babà, grandi lievitati. Lievitazione: fisica, chimica, biologica."
+  },
+  {
+   "id": "hC",
+   "x": 464,
+   "y": 187,
+   "w": 400,
+   "col": "paglierino",
+   "titolo": "Cioccolato",
+   "righe": [],
+   "padre": "c",
+   "ordine": 3,
+   "da": "giu",
+   "a": "su",
+   "voce": "Cioccolato."
+  },
+  {
+   "id": "dC",
+   "x": 464,
+   "y": 269.09375,
+   "w": 400,
+   "col": "menta",
+   "titolo": "",
+   "righe": [
+    {
+     "t": "Tipi",
+     "l": -1
+    },
+    {
+     "t": "extrafondente",
+     "l": 0
+    },
+    {
+     "t": "fondente",
+     "l": 0
+    },
+    {
+     "t": "al latte",
+     "l": 0
+    },
+    {
+     "t": "gianduia",
+     "l": 0
+    },
+    {
+     "t": "bianco",
+     "l": 0
+    },
+    {
+     "t": "Temperaggio",
+     "l": -1
+    },
+    {
+     "t": "stabilizza il burro di cacao",
+     "l": 0
+    },
+    {
+     "t": "dona brillantezza e croccantezza",
+     "l": 0
+    }
+   ],
+   "padre": "hC",
+   "da": "giu",
+   "a": "su",
+   "ordine": 4,
+   "voce": "Tipi: extrafondente, fondente, al latte, gianduia, bianco. Temperaggio: stabilizza il burro di cacao; dona brillantezza e croccantezza."
+  },
+  {
+   "id": "hM",
+   "x": 464,
+   "y": 781.296875,
+   "w": 400,
+   "col": "paglierino",
+   "titolo": "Marzapane",
+   "righe": [],
+   "padre": "c",
+   "ordine": 5,
+   "da": "giu",
+   "a": "su",
+   "spina_x": 452,
+   "voce": "Marzapane."
+  },
+  {
+   "id": "dM",
+   "x": 464,
+   "y": 863.390625,
+   "w": 400,
+   "col": "menta",
+   "titolo": "",
+   "righe": [
+    {
+     "t": "mandorle + zucchero (TpT)",
+     "l": 0
+    },
+    {
+     "t": "cassata",
+     "l": 0
+    },
+    {
+     "t": "frutta di Martorana",
+     "l": 0
+    }
+   ],
+   "padre": "hM",
+   "da": "giu",
+   "a": "su",
+   "ordine": 6,
+   "voce": "Mandorle più zucchero, T p T, cioè tant pour tant; cassata; frutta di Martorana."
+  },
+  {
+   "id": "hG",
+   "x": 888,
+   "y": 187,
+   "w": 560,
+   "col": "paglierino",
+   "titolo": "Gelato",
+   "righe": [],
+   "padre": "c",
+   "ordine": 7,
+   "da": "giu",
+   "a": "su",
+   "voce": "Gelato."
+  },
+  {
+   "id": "dG",
+   "x": 888,
+   "y": 269.09375,
+   "w": 560,
+   "col": "menta",
+   "titolo": "",
+   "righe": [
+    {
+     "t": "Artigianale",
+     "l": -1
+    },
+    {
+     "t": "fresco",
+     "l": 0
+    },
+    {
+     "t": "max 35% aria",
+     "l": 0
+    },
+    {
+     "t": "Industriale",
+     "l": -1
+    },
+    {
+     "t": "lunga conservazione",
+     "l": 0
+    },
+    {
+     "t": "min 70% aria",
+     "l": 0
+    },
+    {
+     "t": "Categorie",
+     "l": -1
+    },
+    {
+     "t": "ghiacciati",
+     "l": 0
+    },
+    {
+     "t": "semifreddi",
+     "l": 0
+    },
+    {
+     "t": "mantecati",
+     "l": 0
+    }
+   ],
+   "padre": "hG",
+   "da": "giu",
+   "a": "su",
+   "ordine": 8,
+   "voce": "Artigianale: fresco; massimo trentacinque per cento di aria. Industriale: lunga conservazione; minimo settanta per cento di aria. Categorie: ghiacciati, semifreddi, mantecati."
+  },
+  {
+   "id": "hK",
+   "x": 888,
+   "y": 744.1875,
+   "w": 560,
+   "col": "paglierino",
+   "titolo": "Conserve di frutta",
+   "righe": [],
+   "padre": "c",
+   "ordine": 9,
+   "da": "giu",
+   "a": "su",
+   "spina_x": 876,
+   "voce": "Conserve di frutta."
+  },
+  {
+   "id": "dK",
+   "x": 888,
+   "y": 826.28125,
+   "w": 560,
+   "col": "menta",
+   "titolo": "",
+   "righe": [
+    {
+     "t": "Marmellata → solo agrumi",
+     "l": 0
+    },
+    {
+     "t": "Confettura → minimo 35% frutta",
+     "l": 0
+    },
+    {
+     "t": "Gelatina → succhi di frutta gelificati",
+     "l": 0
+    }
+   ],
+   "padre": "hK",
+   "da": "giu",
+   "a": "su",
+   "ordine": 10,
+   "voce": "Marmellata: solo agrumi. Confettura: minimo trentacinque per cento di frutta. Gelatina: succhi di frutta gelificati."
+  },
+  {
+   "id": "hS",
+   "x": 1472,
+   "y": 255,
+   "w": 400,
+   "col": "paglierino",
+   "titolo": "Sciroppi e decorazioni",
+   "righe": [],
+   "padre": "c",
+   "ordine": 11,
+   "da": "giu",
+   "a": "su",
+   "spina_x": 1460,
+   "voce": "Sciroppi e decorazioni."
+  },
+  {
+   "id": "dS",
+   "x": 1472,
+   "y": 376.1875,
+   "w": 400,
+   "col": "celeste",
+   "titolo": "",
+   "righe": [
+    {
+     "t": "Sciroppo di zucchero",
+     "l": -1
+    },
+    {
+     "t": "zucchero + acqua",
+     "l": 0
+    },
+    {
+     "t": "controllo con:",
+     "l": 0
+    },
+    {
+     "t": "termometro",
+     "l": 1
+    },
+    {
+     "t": "rifrattometro (gradi Brix)",
+     "l": 1
+    },
+    {
+     "t": "Decorazioni",
+     "l": -1
+    },
+    {
+     "t": "zucchero artistico",
+     "l": 0
+    },
+    {
+     "t": "isomalto",
+     "l": 0
+    },
+    {
+     "t": "pastigliaggio",
+     "l": 0
+    },
+    {
+     "t": "zucchero filato",
+     "l": 0
+    }
+   ],
+   "padre": "hS",
+   "da": "giu",
+   "a": "su",
+   "ordine": 12,
+   "voce": "Sciroppo di zucchero: zucchero più acqua; controllo con: termometro, rifrattometro, gradi Brix. Decorazioni: zucchero artistico, isomalto, pastigliaggio, zucchero filato."
+  }
+ ],
+ "voce_nome": "MAPPA_3_ZUCCHERO_CIOCCOLATO_GELATO_FARINE"
+}

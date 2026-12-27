@@ -1,0 +1,22 @@
+{
+ "tag": "alb-cucina-III-IV-lez03",
+ "nota": "Tempi nel video attuale. Il taglio cade sul confine tra la fine del docente (D<n>b) e l'inizio della pillola (P<n>), dopo l'approfondimento (A<n>) e la ripresa dal docente. Non cade mai dentro la voce del docente.",
+ "mappe": [
+  {"n":1,"file":"mappa_1","voce":"MAPPA_1_PASTICCERIA_IMPASTI_BASE","parte":1,"argomenti_coperti":"1 (classificazione, conservazione, dolci), 2 (friabili, montati), 3 (sfogliati, choux), 4 (lievitati)","argomento_di_inserimento":4,
+   "dopo_pezzo":"D4b","prima_di":"P4","taglio_s":2096.597,"motivazione":"La mappa copre gli argomenti 1-4: va dopo l'ultimo (4, Impasti lievitati e creme), dopo l'approfondimento A4 e dopo il rientro D4b, prima della pillola P4 (inizio 2096.597 s = fine D4b 1978.897+117.7)."},
+  {"n":2,"file":"mappa_2","voce":"MAPPA_2_CREME_MERINGHE_DESSERT","parte":1,"argomenti_coperti":"1 (pasticceria mignon, entremets), 4 (creme derivate), 5 (meringhe)","argomento_di_inserimento":5,
+   "dopo_pezzo":"D5b","prima_di":"P5","taglio_s":3048.416,"motivazione":"Copre gli argomenti 1, 4 e 5: va dopo l'ultimo (5, Meringhe, zuccheri e decorazioni), dopo A5 e D5b, prima della pillola P5 (inizio 3048.416 s = fine D5b 2641.216+407.2). Segue una dopo l'altra alla mappa 1 solo nel senso della Parte: sono in due punti diversi (argomento 4 e argomento 5)."},
+  {"n":3,"file":"mappa_3","voce":"MAPPA_3_ZUCCHERO_CIOCCOLATO_GELATO_FARINE","parte":2,"argomenti_coperti":"5 (zuccheri, sciroppi e decorazioni), 6 (conserve di frutta, marzapane), 7 (cioccolato), 8 (gelato), 9 (farine e lievitazione)","argomento_di_inserimento":9,
+   "dopo_pezzo":"A9x3","prima_di":"P9","taglio_s":2131.475,"motivazione":"Copre gli argomenti 5-9: va dopo l'ultimo (9, Il pane e le farine), dopo l'ultimo approfondimento A9x3 (finisce 2131.475 s) e prima della pillola P9."},
+  {"n":4,"file":"mappa_4","voce":"MAPPA_4_COMMERCIO_EQUO","parte":2,"argomenti_coperti":"10 (commercio equo e solidale)","argomento_di_inserimento":10,
+   "dopo_pezzo":"D10b","prima_di":"P10","taglio_s":2383.361,"motivazione":"Argomento 10: dopo A10x1 e D10b (fine 2299.161+84.2 = 2383.361 s), prima della pillola P10."}
+ ],
+ "spiegone_parte2": {
+  "serve": true,
+  "proposta": "Lo spiegone di Parte 2 (pezzo SPIEGONE, 15.1-77.7 s, voce L3_SPIEGONE_P2) ripassa la Parte 1. Proposta senza nuove voci e senza allungare: durante il tratto di voce che parla dell'argomento 4 mostrare la mappa 1 (full.png) e durante quello dell'argomento 5 la mappa 2, al posto dell'immagine di quell'argomento, mappa ferma (nessuna costruzione ramo per ramo, già vista). Servono i tempi delle frasi per argomento della voce L3_SPIEGONE_P2 (trascrizione), da calcolare in fase di montaggio."
+ },
+ "mappa_finale": {
+  "serve": "proposta, decide la master",
+  "nota": "La prof non ha fatto una mappa unica della lezione e CLAUDE.md §6 vieta di inventarla. Proposta: una scheda «Le mappe della lezione» in Parte 2, dopo RIPFIN e prima di VERIFICA (a 2540.045 s), con le 4 mappe intere una dopo l'altra, 4 s ciascuna, mentre la voce MAPPE_FINALE_RIEPILOGO (aggiunta in testi_voci.json, circa 14 s) ne legge i titoli, così nessun silenzio supera 2,5 s. Se la master preferisce non farla, basta ignorare quella voce."
+ }
+}
