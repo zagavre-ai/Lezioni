@@ -1,0 +1,23 @@
+{
+ "LETT09_INTRO_ARG": {
+  "r": 1.0,
+  "durata": 11.13,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "LETT17_INTRO_ARG": {
+  "r": 1.0,
+  "durata": 3.99,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "STV06_INTRO_ARG": {
+  "r": 1.0,
+  "durata": 2.82,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ }
+}
