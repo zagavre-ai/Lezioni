@@ -1,0 +1,499 @@
+{
+ "parte1": {
+  "da": 0,
+  "a": 2716.61,
+  "argomenti": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "parte2": {
+  "da": 2716.61,
+  "a": 4561.67,
+  "argomenti": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "La pasticceria: classificazione",
+   "inizio_s": 0
+  },
+  {
+   "n": 2,
+   "titolo": "Impasti friabili e masse montate",
+   "inizio_s": 743.24
+  },
+  {
+   "n": 3,
+   "titolo": "Paste sfogliate e pasta choux",
+   "inizio_s": 1172.49
+  },
+  {
+   "n": 4,
+   "titolo": "Impasti lievitati e creme",
+   "inizio_s": 1435.72
+  },
+  {
+   "n": 5,
+   "titolo": "Meringhe, zuccheri e decorazioni",
+   "inizio_s": 1825.19
+  },
+  {
+   "n": 6,
+   "titolo": "Le conserve di frutta",
+   "inizio_s": 2716.61
+  },
+  {
+   "n": 7,
+   "titolo": "Il cioccolato",
+   "inizio_s": 3066.95
+  },
+  {
+   "n": 8,
+   "titolo": "Il gelato",
+   "inizio_s": 3541.0
+  },
+  {
+   "n": 9,
+   "titolo": "Il pane e le farine",
+   "inizio_s": 3840.97
+  },
+  {
+   "n": 10,
+   "titolo": "Il commercio equo e solidale",
+   "inizio_s": 4392.84
+  }
+ ],
+ "nota": "PROPOSTA, decide Sara. Tagli al confine tra argomenti sulla pausa piu vicina. Pause oltre 1,2 s da portare a 0,6 s solo tra due frasi: elenco sotto.",
+ "pause_oltre_1_2s": [
+  [
+   104.0,
+   1.25,
+   "di fritti salati e così via."
+  ],
+  [
+   179.78,
+   1.35,
+   "soprattutto possiede una lunga scadenza."
+  ],
+  [
+   359.2,
+   1.77,
+   "elle tradizioni invece dei paesi esteri."
+  ],
+  [
+   370.02,
+   1.25,
+   "contrarli come semplici oppure composti."
+  ],
+  [
+   398.75,
+   1.29,
+   "Hanno l'impasto"
+  ],
+  [
+   537.44,
+   1.61,
+   "a parlare diciamo solitamente di ehm"
+  ],
+  [
+   583.94,
+   1.51,
+   "ti dolci, in realtà possiamo anche fare."
+  ],
+  [
+   610.79,
+   1.63,
+   "lle torte sviluppate più sulla fantasia."
+  ],
+  [
+   621.73,
+   1.38,
+   "to invece nell'ambito della cake design."
+  ],
+  [
+   676.74,
+   2.24,
+   "he prende il nome di pasticceria mignon."
+  ],
+  [
+   855.71,
+   2.66,
+   "diciamo um"
+  ],
+  [
+   884.9,
+   1.41,
+   "teristica ad esempio della pasta frolla."
+  ],
+  [
+   918.15,
+   1.34,
+   "Per la produzione delle masse"
+  ],
+  [
+   1034.47,
+   1.7,
+   " che viene utilizzato per la produzione."
+  ],
+  [
+   1133.89,
+   1.96,
+   "aradiso, la torta margherita e così via."
+  ],
+  [
+   1170.15,
+   2.34,
+   "iscotti come possono essere i savoiardi."
+  ],
+  [
+   1177.86,
+   1.57,
+   "ati, parliamo di impasti che riguardano."
+  ],
+  [
+   1194.91,
+   1.64,
+   "ti che vengono realizzati a lungo tempo."
+  ],
+  [
+   1223.2,
+   1.32,
+   "i andiamo a laminare la pasta più volte."
+  ],
+  [
+   1281.15,
+   2.28,
+   "ti grandi buchi tra un foglio e l'altro."
+  ],
+  [
+   1293.03,
+   1.34,
+   "ato tecnicamente con il termine alveoli."
+  ],
+  [
+   1297.35,
+   1.22,
+   "sa possiamo fare con la pasta a sfoglia?"
+  ],
+  [
+   1327.43,
+   1.89,
+   "ica come diciamo torta molto importante."
+  ],
+  [
+   1342.08,
+   1.35,
+   "vers, le Galles The Roi e il frangipane."
+  ],
+  [
+   1369.73,
+   2.21,
+   "iamo la prima cottura a calore libretto."
+  ],
+  [
+   1449.41,
+   1.83,
+   "asti per esempio friabili o sfogliabili."
+  ],
+  [
+   1465.86,
+   1.47,
+   "vengano impastati in un'unica soluzione."
+  ],
+  [
+   1502.63,
+   2.46,
+   " molto breve prima della cottura finale."
+  ],
+  [
+   1600.23,
+   2.14,
+   "munemente chiamati in Romagna Bomboloni."
+  ],
+  [
+   1677.41,
+   1.22,
+   "o delle aggiunte di..."
+  ],
+  [
+   1770.85,
+   2.15,
+   "ll'italiana, al parfè o al nougar glazé."
+  ],
+  [
+   1801.09,
+   2.12,
+   "ione e il servizio in determinate coppe."
+  ],
+  [
+   1823.81,
+   1.38,
+   "può essere montata e appunto utilizzata."
+  ],
+  [
+   1916.93,
+   2.02,
+   "sono montati."
+  ],
+  [
+   1973.95,
+   1.99,
+   "termine diciamo della loro composizione."
+  ],
+  [
+   2003.23,
+   1.74,
+   "ono formati da questi due dischi piatti."
+  ],
+  [
+   2045.09,
+   1.41,
+   " ed è un dolce tipico appunto natalizio."
+  ],
+  [
+   2047.65,
+   1.6,
+   "Arriviamo quindi."
+  ],
+  [
+   2053.89,
+   2.21,
+   " produzione dolciaria, ovviamente anche."
+  ],
+  [
+   2092.51,
+   2.25,
+   "ome gli i densimetri o la pesa sciroppi."
+  ],
+  [
+   2195.04,
+   1.22,
+   "a a formare una piccola pallina morbida."
+  ],
+  [
+   2205.7,
+   1.86,
+   " viene anche, diciamo, utilizzata per..."
+  ],
+  [
+   2258.08,
+   1.41,
+   "Il caramello invece richieda ovviamente"
+  ],
+  [
+   2333.19,
+   1.31,
+   "o questo stesso non venga mai mescolato."
+  ],
+  [
+   2348.51,
+   1.26,
+   " danneggiare il nostro risultato finale."
+  ],
+  [
+   2388.51,
+   1.35,
+   "TNT, ovvero tanto per tanto."
+  ],
+  [
+   2393.92,
+   1.32,
+   "Nel momento in cui parliamo di marzapane"
+  ],
+  [
+   2423.07,
+   1.29,
+   "d altri ingredienti, come per esempio..."
+  ],
+  [
+   2451.52,
+   1.89,
+   "Agnelli Pasquali."
+  ],
+  [
+   2456.71,
+   2.4,
+   "amo alla produzione di frutta martorana."
+  ],
+  [
+   2464.23,
+   2.05,
+   "di una preparazione a base di marzapane."
+  ],
+  [
+   2480.71,
+   2.02,
+   "ti alimentari, e infine, diciamo, viene."
+  ],
+  [
+   2523.87,
+   1.58,
+   "spirazione dai maestri vetrai di Murano."
+  ],
+  [
+   2560.07,
+   2.08,
+   "queste decorazioni abbiamo bisogno di..."
+  ],
+  [
+   2578.69,
+   2.05,
+   "lto parliamo ad esempio di uno zucchero."
+  ],
+  [
+   2609.06,
+   3.46,
+   "o vada a prendere i 180<unk> centigradi."
+  ],
+  [
+   2714.05,
+   2.56,
+   "mello stesso un aspetto di carbone nero."
+  ],
+  [
+   2788.1,
+   1.25,
+   "llate gelatine sono marmellate, diciamo."
+  ],
+  [
+   2936.87,
+   2.24,
+   "orire ovviamente l'azione della pectina."
+  ],
+  [
+   2990.18,
+   1.63,
+   "tto di vetro, in ogni caso, diciamo che."
+  ],
+  [
+   3038.43,
+   1.26,
+   "E infine cuociamo ehm"
+  ],
+  [
+   3126.11,
+   2.41,
+   "il cacao in polvere o il burro di cacao."
+  ],
+  [
+   3156.35,
+   2.22,
+   "tare i grumi all'interno del cioccolato."
+  ],
+  [
+   3189.73,
+   1.51,
+   "o delle percentuali di cioccolato missa."
+  ],
+  [
+   3288.13,
+   1.28,
+   "ggiunta di frutta secca al loro interno."
+  ],
+  [
+   3400.48,
+   1.38,
+   "a vengono versati su un tavolo di marmo."
+  ],
+  [
+   3424.0,
+   1.83,
+   "ne 28-29<unk>C per il cioccolato bianco."
+  ],
+  [
+   3538.5,
+   2.5,
+   " che è la decorazione appunto dolciaria."
+  ],
+  [
+   3600.87,
+   1.38,
+   "si sono equivalenti al sedici per cento."
+  ],
+  [
+   3619.55,
+   1.48,
+   "mpresi tra l'otto e il dodici per cento."
+  ],
+  [
+   3736.74,
+   1.22,
+   " diciamo una situazione di dieta vegana."
+  ],
+  [
+   3760.8,
+   1.48,
+   "richiesto dal gelato stesso."
+  ],
+  [
+   3881.99,
+   1.44,
+   "nto principale della dieta mediterranea."
+  ],
+  [
+   3903.87,
+   1.29,
+   " gnocchi di pane o di pappa al pomodoro."
+  ],
+  [
+   4076.0,
+   1.41,
+   "io la produzione di pandoro e panettone."
+  ],
+  [
+   4078.37,
+   1.76,
+   "Um"
+  ],
+  [
+   4123.52,
+   1.99,
+   "La simola viene diciamo"
+  ],
+  [
+   4154.11,
+   1.26,
+   "in grado di assorbire al meglio l'acqua."
+  ],
+  [
+   4177.15,
+   1.99,
+   "olveri di legumi come ceci, soia e fave."
+  ],
+  [
+   4238.37,
+   2.12,
+   "ovviamente andrà ad innalzare il nostro."
+  ],
+  [
+   4309.67,
+   1.73,
+   "iamo poi ad aggiungere la seconda massa."
+  ],
+  [
+   4330.15,
+   1.66,
+   "to madre o pasta madre, che in realtà..."
+  ],
+  [
+   4360.35,
+   1.74,
+   "pporto 1 a 1, sempre tra farina e acqua."
+  ],
+  [
+   4425.44,
+   1.25,
+   "'alternativa al commercio convenzionale."
+  ]
+ ]
+}
