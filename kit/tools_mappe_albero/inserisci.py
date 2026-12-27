@@ -29,12 +29,12 @@ def main():
     cur = 0
     for k, (fr, it) in enumerate(ins):
         if fr > cur:
-            fc.append("[0:v]trim=start_frame=%d:end_frame=%d,setpts=PTS-STARTPTS,fps=30[v%da];[0:a]atrim=start_sample=%d:end_sample=%d,asetpts=PTS-STARTPTS,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[a%da]" % (cur, fr, k, round(cur / FPS * SR), round(fr / FPS * SR), k))
+            fc.append("[0:v]trim=start_frame=%d:end_frame=%d,setpts=PTS-STARTPTS[v%da];[0:a]atrim=start_sample=%d:end_sample=%d,asetpts=PTS-STARTPTS,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[a%da]" % (cur, fr, k, round(cur / FPS * SR), round(fr / FPS * SR), k))
             labs.append('[v%da][a%da]' % (k, k))
-        fc.append("[%d:v]setpts=PTS-STARTPTS,fps=30,format=yuv420p[v%db];[%d:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,asetpts=PTS-STARTPTS[a%db]" % (k + 1, k, k + 1, k))
+        fc.append("[%d:v]setpts=PTS-STARTPTS,format=yuv420p[v%db];[%d:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,asetpts=PTS-STARTPTS[a%db]" % (k + 1, k, k + 1, k))
         labs.append('[v%db][a%db]' % (k, k)); cur = fr
     if cur < total_f:
-        fc.append("[0:v]trim=start_frame=%d:end_frame=%d,setpts=PTS-STARTPTS,fps=30[vz];[0:a]atrim=start_sample=%d,asetpts=PTS-STARTPTS,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[az]" % (cur, total_f, round(cur / FPS * SR)))
+        fc.append("[0:v]trim=start_frame=%d:end_frame=%d,setpts=PTS-STARTPTS[vz];[0:a]atrim=start_sample=%d,asetpts=PTS-STARTPTS,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[az]" % (cur, total_f, round(cur / FPS * SR)))
         labs.append('[vz][az]')
     fc.append(''.join(labs) + 'concat=n=%d:v=1:a=1[v][a]' % len(labs))
     out = os.path.join(outd, P['nome_uscita'] + '.mp4')
