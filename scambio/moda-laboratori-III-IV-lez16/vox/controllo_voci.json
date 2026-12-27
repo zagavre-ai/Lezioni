@@ -94,10 +94,11 @@
   "trascrizione": "Il polsino raccoglie l'ampiezza finale della manica lunga. Il polsino semplice si ricava da un rettangolo di tessuto. Il polsino doppio, tipico per l'uso dei gemelli, richiede un rettangolo della stessa lunghezza, ma di altezza doppia. La parte terminale può essere quadrata, arrotondata o smossata. Le cuciture sono di 0,7 cm sulle parti arrotondate o smussate e di un centimetro sulle zone lineari. Il rinforzo termoadesivo si ricava al netto delle cuciture, oppure aggiungendo circa 3 mm sul perimetro esterno."
  },
  "A4_APPR": {
-  "somiglianza": 0.968,
-  "durata_s": 36.57,
-  "bordo_fine": 0.0,
-  "trascrizione": "Lo spacco è un'apertura limitata che dà al capo più comfort e facilita il passo. Si trova spesso sul centro dietro di gonne, pantaloni, abiti o giacche. Le tipologie standardizzate sono tre. Lo spacco vis-a V parallelo, piegatura e orlo al fondo sono di 4 centimetri. Lo Spacco vis-à-vis scostato. La scostatura è di solito tra un centimetro e mezzo e due centimetri e anche qui paramontura e orlo sono di 4 cm. Lo spacco sormontato. Il sormonto consigliato è di 4 cm con uno scostamento di 2 cm."
+  "r": 1.0,
+  "durata": 37.07,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  },
  "A4_PILLOLA": {
   "somiglianza": 0.96,
@@ -106,10 +107,11 @@
   "trascrizione": "Ripassiamo. 1. Lo spacco è un'apertura limitata che facilita il passo, 2. Le tipologie sono lo spacco vis-V parallelo, il vis-à-vis scostato e lo spacco sormontato. 3, nei vis-V, piegatura e orlo al fondo sono di 4 centimetri. 4. Le tasche esterne sono a toppa, quelle interne a filetto. 5. Le cuciture delle tasche sono di un centimetro sui tratti lineari e di 0,7 sulle parti arrotondate."
  },
  "A4_INS": {
-  "somiglianza": 0.957,
-  "durata_s": 38.36,
-  "bordo_fine": 0.0,
-  "trascrizione": "Le tasche sono un elemento funzionale ed estetico, l'atteggiamento funzionale ed estetico. Le tasche esterne sono a toppa, quelle interne, a scomparsa, sono a filetto. Il fondo è sempre leggermente arrotondato. Le cuciture sono di un centimetro sui tratti lineari e di 0,6. 7 centimetri sulle parti arrotondate. Se il tessuto è a quadri o a righe, per evitare i tempi lunghi necessari a far combaciare i disegni, la tasca si piazza e si taglia spesso in zbieco. Per le tasche rotonde servono le dime, perché la rotondità destra e sinistra risulti perfettamente uguale."
+  "r": 0.995,
+  "durata": 32.6,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  },
  "A4_MAPPA": {
   "somiglianza": 0.935,
