@@ -1,0 +1,170 @@
+{
+ "INS_A3_VINIFICAZIONE": {
+  "r": 1.0,
+  "durata": 42.45,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "AP_A3": {
+  "r": 1.0,
+  "durata": 34.0,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "INS_A4_SPUMANTE": {
+  "r": 0.991,
+  "durata": 52.52,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "INS_A4_CALORIE": {
+  "r": 1.0,
+  "durata": 44.91,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "AP_A4": {
+  "r": 1.0,
+  "durata": 44.83,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "INS_A5_BIRRA": {
+  "r": 1.0,
+  "durata": 43.92,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "AP_A5": {
+  "r": 1.0,
+  "durata": 39.61,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "INS_A6_DISTILLAZIONE": {
+  "r": 1.0,
+  "durata": 36.14,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "AP_A6": {
+  "r": 0.989,
+  "durata": 39.04,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "M1": {
+  "r": 1.0,
+  "durata": 75.88,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "M2": {
+  "r": 0.968,
+  "durata": 68.52,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "M4": {
+  "r": 0.921,
+  "durata": 88.43,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "M3": {
+  "r": 1.0,
+  "durata": 51.06,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "M5": {
+  "r": 1.0,
+  "durata": 51.16,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P1": {
+  "r": 1.0,
+  "durata": 44.88,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P2": {
+  "r": 1.0,
+  "durata": 44.98,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P3": {
+  "r": 1.0,
+  "durata": 36.34,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P4": {
+  "r": 0.87,
+  "durata": 39.02,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "DA ASCOLTARE"
+ },
+ "P5": {
+  "r": 1.0,
+  "durata": 32.16,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P6": {
+  "r": 1.0,
+  "durata": 31.99,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "G0_GLOSSARIO": {
+  "r": 1.0,
+  "durata": 69.44,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "Z1_RIPASSO": {
+  "r": 0.972,
+  "durata": 79.38,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "S2_SPIEGONE": {
+  "r": 1.0,
+  "durata": 72.64,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "K0_COMPITI": {
+  "r": 1.0,
+  "durata": 86.03,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ }
+}
