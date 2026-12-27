@@ -1,0 +1,375 @@
+{
+ "materia": "Laboratori tecnologici ed esercitazioni",
+ "titolo": "Gonna · Parte 1",
+ "durata_s": 2409.28,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "La gonna base a tubo",
+   "inizio_s": 30.547,
+   "quiz_s": 1041.82
+  },
+  {
+   "n": 2,
+   "titolo": "La gonna fantasia con piccola svasatura",
+   "inizio_s": 1046.44,
+   "quiz_s": 1356.497
+  },
+  {
+   "n": 3,
+   "titolo": "La gonna fantasia con grande svasatura",
+   "inizio_s": 1361.117,
+   "quiz_s": 1564.051
+  },
+  {
+   "n": 4,
+   "titolo": "La gonna a portafoglio sopra il ginocchio",
+   "inizio_s": 1568.671,
+   "quiz_s": 1768.537
+  },
+  {
+   "n": 5,
+   "titolo": "La gonna con pieghe diritte",
+   "inizio_s": 1773.157,
+   "quiz_s": 2020.474
+  },
+  {
+   "n": 6,
+   "titolo": "La minigonna a portafoglio con baschina asimmetrica",
+   "inizio_s": 2025.094,
+   "quiz_s": 2307.464
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · La gonna base a tubo",
+   "domande": [
+    {
+     "domanda": "A quanti centimetri corrisponde 1 UA, l'unità antropometrica?",
+     "giusta": "21 cm",
+     "sbagliate": [
+      "15 cm",
+      "18 cm",
+      "24 cm"
+     ],
+     "spiegazione": "Si calcola su una statura di riferimento di 168 cm."
+    },
+    {
+     "domanda": "Quanto è lunga la gonna base a tubo, taglia 42?",
+     "giusta": "58 cm",
+     "sbagliate": [
+      "53 cm",
+      "42 cm",
+      "63 cm"
+     ],
+     "spiegazione": "UA × 3 – 5 cm = 58 cm."
+    },
+    {
+     "domanda": "Quante riprese ha la gonna base a tubo?",
+     "giusta": "Due sul davanti e due sul dietro",
+     "sbagliate": [
+      "Nessuna",
+      "Una sola sul davanti",
+      "Quattro sul dietro"
+     ],
+     "spiegazione": "Davanti e dietro hanno due riprese ciascuno."
+    },
+    {
+     "domanda": "Quanto è alto il fascioncino finito?",
+     "giusta": "3 cm",
+     "sbagliate": [
+      "6 cm",
+      "1 cm",
+      "5 cm"
+     ],
+     "spiegazione": "Si parte da un rettangolo di carta alto 6 cm, che una volta ripiegato misura 3 cm."
+    },
+    {
+     "domanda": "Come si chiude la gonna base a tubo?",
+     "giusta": "Con una cerniera sul fianco; il fascioncino ha asola e bottone",
+     "sbagliate": [
+      "Con lacci sul centro dietro",
+      "Con bottoni su tutto il davanti",
+      "Senza chiusura"
+     ],
+     "spiegazione": "L'apertura sul fianco è completata da una cerniera."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · La gonna fantasia con piccola svasatura",
+   "domande": [
+    {
+     "domanda": "A quanti centimetri si portano le riprese?",
+     "giusta": "2,5 cm",
+     "sbagliate": [
+      "1,5 cm",
+      "3 cm",
+      "1 cm"
+     ],
+     "spiegazione": "Sia sul davanti sia sul dietro."
+    },
+    {
+     "domanda": "Come si allarga il fondo?",
+     "giusta": "Fino ad avere la stessa ampiezza del livello bacino",
+     "sbagliate": [
+      "Di 10 cm per lato",
+      "Fino al doppio del bacino",
+      "Non si allarga"
+     ],
+     "spiegazione": "È la prima trasformazione del tracciato base."
+    },
+    {
+     "domanda": "Che cosa si fa con la sezione numero 1?",
+     "giusta": "Si ricopia e si chiude la ripresa per metà, ruotando il modello sul fianco",
+     "sbagliate": [
+      "Si elimina",
+      "Si cuce sul fondo",
+      "Si raddoppia"
+     ],
+     "spiegazione": "Si fa perno sulla fine della ripresa."
+    },
+    {
+     "domanda": "Questo modello ha il fascioncino in vita?",
+     "giusta": "No, è senza fascioncino",
+     "sbagliate": [
+      "Sì, alto 3 cm",
+      "Sì, alto 6 cm",
+      "Solo sul dietro"
+     ],
+     "spiegazione": "Ha la cerniera sul fianco e l'orlo a sottopunto."
+    },
+    {
+     "domanda": "Quanto è lunga, finita?",
+     "giusta": "58 cm",
+     "sbagliate": [
+      "53 cm",
+      "63 cm",
+      "50 cm"
+     ],
+     "spiegazione": "È la lunghezza classica, al centro ginocchio."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · La gonna fantasia con grande svasatura",
+   "domande": [
+    {
+     "domanda": "Che cosa succede alle riprese?",
+     "giusta": "Non ci sono: la loro entità è assorbita dalla rotazione",
+     "sbagliate": [
+      "Sono quattro",
+      "Restano solo sul dietro",
+      "Sono profonde 5 cm"
+     ],
+     "spiegazione": "Il modello non ha riprese né sul davanti né sul dietro."
+    },
+    {
+     "domanda": "Dove si trova la cerniera?",
+     "giusta": "Sul fianco, lungo tutta la cintura",
+     "sbagliate": [
+      "Sul centro dietro",
+      "Sul davanti",
+      "Non c'è"
+     ],
+     "spiegazione": "Prosegue lungo tutto lo spessore della cintura."
+    },
+    {
+     "domanda": "Che cosa si fa nella fase 2?",
+     "giusta": "Si chiude del tutto la ripresa e la parte laterale ruota",
+     "sbagliate": [
+      "Si chiude la ripresa a metà",
+      "Si allunga il fondo",
+      "Si cuce la cintura"
+     ],
+     "spiegazione": "Si ricopia la sezione centrale facendo perno sulla fine della ripresa."
+    },
+    {
+     "domanda": "Che cosa si fa nella fase 3?",
+     "giusta": "Si raccordano vita e fondo con linee armoniche",
+     "sbagliate": [
+      "Si stira il tessuto",
+      "Si taglia il fondo di 5 cm",
+      "Si aggiunge una tasca"
+     ],
+     "spiegazione": "Si ottiene così la sagoma definitiva."
+    },
+    {
+     "domanda": "Quanto è alto il rettangolo di carta per la cintura?",
+     "giusta": "6 cm",
+     "sbagliate": [
+      "3 cm",
+      "9 cm",
+      "12 cm"
+     ],
+     "spiegazione": "La cintura finita è alta 3 cm."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · La gonna a portafoglio sopra il ginocchio",
+   "domande": [
+    {
+     "domanda": "Quanto è lunga, finita?",
+     "giusta": "53 cm",
+     "sbagliate": [
+      "58 cm",
+      "63 cm",
+      "42 cm"
+     ],
+     "spiegazione": "Si tolgono 5 cm alla lunghezza classica."
+    },
+    {
+     "domanda": "Con quale formula si calcola la lunghezza?",
+     "giusta": "UA × 3 – 5 – 5 cm",
+     "sbagliate": [
+      "UA × 3",
+      "UA × 2",
+      "UA × 3 – 13 cm"
+     ],
+     "spiegazione": "Si parte da UA × 3 – 5 cm e si sottraggono altri 5 cm."
+    },
+    {
+     "domanda": "Di quanto si accorcia il fondo?",
+     "giusta": "Di 5 cm",
+     "sbagliate": [
+      "Di 3 cm",
+      "Di 10 cm",
+      "Di 8 cm"
+     ],
+     "spiegazione": "Si riporta anche sul fondo la stessa ampiezza del livello bacino."
+    },
+    {
+     "domanda": "Come si chiude il fascioncino in vita?",
+     "giusta": "Con asola e bottoni",
+     "sbagliate": [
+      "Con lacci",
+      "Con ganci sul dietro",
+      "Con una cerniera centrale"
+     ],
+     "spiegazione": "Il fascioncino è alto 3 cm, rifinito con impuntura."
+    },
+    {
+     "domanda": "A che cosa serve il punto D1, 0,5 cm più in alto?",
+     "giusta": "A evitare che i due sormonti siano visibili",
+     "sbagliate": [
+      "A segnare la tasca",
+      "A fissare la cintura",
+      "A allungare il fondo"
+     ],
+     "spiegazione": "Garantisce una resa estetica ottimale durante l'indosso."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · La gonna con pieghe diritte",
+   "domande": [
+    {
+     "domanda": "Quante pieghe ha in tutto?",
+     "giusta": "Otto: quattro davanti e quattro dietro",
+     "sbagliate": [
+      "Quattro in tutto",
+      "Sei",
+      "Dieci"
+     ],
+     "spiegazione": "Quattro per il davanti e quattro per il dietro."
+    },
+    {
+     "domanda": "Dove si cuciono le pieghe?",
+     "giusta": "All'interno, per la lunghezza della ripresa",
+     "sbagliate": [
+      "All'esterno",
+      "Solo sul fondo",
+      "A mano sul bordo"
+     ],
+     "spiegazione": "Poi si stirano."
+    },
+    {
+     "domanda": "Quanto è lunga, finita?",
+     "giusta": "53 cm",
+     "sbagliate": [
+      "58 cm",
+      "63 cm",
+      "42 cm"
+     ],
+     "spiegazione": "UA × 3 – 5 – 5 cm."
+    },
+    {
+     "domanda": "Qual è l'entità per la caduta delle pieghe?",
+     "giusta": "3 cm sul dietro e 2 cm sul davanti",
+     "sbagliate": [
+      "2 cm sul dietro e 3 cm sul davanti",
+      "5 cm solo sul dietro",
+      "1 cm e 1 cm"
+     ],
+     "spiegazione": "In tutto sono 5 cm, da dividere per le otto pieghe."
+    },
+    {
+     "domanda": "Quanto misura ogni piega, secondo il testo della prof?",
+     "giusta": "1,2 cm, cioè 0,6 cm per lato",
+     "sbagliate": [
+      "0,5 cm",
+      "2,5 cm",
+      "3 cm"
+     ],
+     "spiegazione": "Il valore è riportato come lo dice la prof."
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · La minigonna a portafoglio con baschina asimmetrica",
+   "domande": [
+    {
+     "domanda": "Quanto è lunga la minigonna, finita?",
+     "giusta": "42 cm",
+     "sbagliate": [
+      "53 cm",
+      "58 cm",
+      "63 cm"
+     ],
+     "spiegazione": "Si calcola come UA × 2."
+    },
+    {
+     "domanda": "Con quale formula si calcola la lunghezza?",
+     "giusta": "UA × 2",
+     "sbagliate": [
+      "UA × 3",
+      "UA × 3 – 5 cm",
+      "UA × 1,5"
+     ],
+     "spiegazione": "UA = 21 cm, quindi 42 cm."
+    },
+    {
+     "domanda": "Dove sono i due bottoni sul davanti?",
+     "giusta": "Sul fianco sinistro",
+     "sbagliate": [
+      "Sul fianco destro",
+      "Al centro davanti",
+      "Sul dietro"
+     ],
+     "spiegazione": "Decorano la baschina asimmetrica."
+    },
+    {
+     "domanda": "Quanto è alta la paramontura interna sul dietro?",
+     "giusta": "5 cm",
+     "sbagliate": [
+      "3 cm",
+      "6 cm",
+      "8 cm"
+     ],
+     "spiegazione": "Si scende di 5 cm dal punto A."
+    },
+    {
+     "domanda": "Di quanto si sale dal punto B per ottenere la lunghezza?",
+     "giusta": "16 cm",
+     "sbagliate": [
+      "5 cm",
+      "8 cm",
+      "10 cm"
+     ],
+     "spiegazione": "Poi si traccia una parallela al livello bacino."
+    }
+   ]
+  }
+ }
+}
