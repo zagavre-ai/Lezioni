@@ -1,77 +1,20 @@
 {
  "tag": "moda-tecnologie-III-lez02",
- "parti": {
-  "1": {
-   "stato": "REVISIONATA"
-  },
-  "2": {
-   "stato": "REVISIONATA"
-  },
-  "3": {
-   "stato": "REVISIONATA"
-  }
- },
- "manca": "niente",
+ "parti": {},
+ "manca": "",
  "serve_master": [
   {
-   "quando": "11/12 21:58",
-   "testo": "TEC lez02 (121 min, PDF 68 pag): dopo 1 ora NON chiudo nelle 2h30 da sola. Fatto: prenotata, materiale scaricato e controllato, nessuna mappa della prof (solo pillole), niente compiti, struttura in 3 Parti (P1 vegetali, P2 artificiali+sintetiche, P3 analisi+sicurezza+composizione, glossario, verifica). Problema: la prof NON legge il PDF, lo spiega a parole sue (allineamento solo 46%): le card vengono dalla sua trascrizione, che ha errori di riconoscimento (es. 'l'aiuta'=juta) e va rivista a mano: circa 33000 parole. Note nel ramo voci-moda-tecnologie-III-lez02 (RIPRESA_11-12.md). Proposta: una chat per Parte (P1 0:00-48:00, P2 48:00-85:30, P3 85:30-fine); io tengo la P1. Dimmi se va bene o se faccio tutte e tre in sequenza (circa 7-8 ore)."
-  },
-  {
-   "quando": "15/12 14:13",
-   "testo": "voci e immagini da generare: testi_voci.json (Parte 1: 11 voci + COMPITI) e immagini.json (6 acquerelli, Parte 1) sul ramo voci-moda-tecnologie-III-lez02. Le voci/immagini di P2 e P3 le mando dopo la P1. Intanto monto la P1 con segnaposto."
-  },
-  {
-   "quando": "16/12 08:56",
-   "testo": "P1 consegnata. Per la P2: voci e immagini da generare, in testi_voci.json (P2_SPIEGONE + 10 voci P2_B*) e immagini.json (5 acquerelli IMG_P2_*) sul ramo voci-moda-tecnologie-III-lez02. Intanto preparo le card della P2; le voci della P3 le mando dopo."
-  },
-  {
-   "quando": "16/12 08:58",
-   "testo": "Correzione: i testi della P2 sono ORA davvero sul ramo voci (testi_voci.json: P2_SPIEGONE + 10 voci P2_B1..B5_APPROF/RIPASSO; immagini.json: 5 acquerelli IMG_P2_*). Il messaggio di prima era partito troppo presto. Intanto preparo i tagli e le card della P2."
-  },
-  {
-   "quando": "17/12 09:51",
-   "testo": "P2 consegnata sul ramo revisione. ATTENZIONE P1: ho trovato un mio difetto, nei 5 approfondimenti l'acquerello non si vedeva. P1 rifatta e riconsegnata (nuovi pezzi, sha256 3ee55a09...). Se la P1 è già su Vimeo, va sostituita. P2 dura 44:51 perché il materiale della prof è 37 min: non allungata. Quiz P1 e P2 da approvare. Anomalie e frasi ricostruite nel rapporto. Parto con la P3: i testi delle voci arrivano sul ramo voci."
-  },
-  {
-   "quando": "27/12 11:37",
-   "testo": "P3: testi e immagini sul ramo voci (pushato). In testi_voci.json: P3_SPIEGONE, P3_C1..C5_APPROF e _RIPASSO, P3_GLOSSARIO, P3_RIPASSO_FINALE, P3_VERIFICA, P3_COMPITI_FINE (la riga finale dei compiti: non era nella voce COMPITI). La voce COMPITI c'e' gia'. In immagini.json: 5 acquerelli IMG_P3_*. Controlla in particolare il glossario (13 termini) e il ripasso finale. Intanto monto il resto con segnaposto."
-  },
-  {
-   "quando": "27/12 12:17",
-   "testo": "P3: tutto montato con segnaposto (voci mute, acquerelli vuoti). Aspetto le voci P3 e i 5 acquerelli IMG_P3_* (testi e descrizioni gia' sul ramo voci). Quando ci sono, Sara mi risveglia: rimonto, controllo rapido e consegno. Note: (1) il file Excel ha 24 domande, non 32; nella domanda sul sisal 'Il kapok' era ripetuto tra le risposte sbagliate: ne tengo una sola. (2) compiti.json aveva il titolo 'Lezione 2: Preparazione parte II': metto 'Preparazione, parte II' (niente numero di lezione). (3) la riga finale dei compiti e' la voce P3_COMPITI_FINE, da generare."
-  },
-  {
-   "quando": "27/12 12:56",
-   "testo": "P3 consegnata su revisione-moda-tecnologie-III-lez02 (3 pezzi + sha256, vtt, timeline, scheda con quiz e verifica, compiti.json, dispensa, foglio, controllo rapido OK, rapporto). Da controllare: (1) verifica Excel: 24 domande, domanda 7 cotone 30-38 mm vs 'superiore a 39', domanda 23 acido acetico 116 C (come dice la prof); (2) le 25 domande dei quiz sono mie: approvale; (3) voci Kore e nomi stranieri non riascoltati; (4) approfondimenti 29-35 s, sotto i 40 s. Nessuna mappa (la prof non le ha fatte). Mi fermo."
+   "quando": "27/12 20:44",
+   "testo": "VOCI MAPPE 27/12: sul ramo voci-moda-tecnologie-III-lez02, scambio/.../testi_voci.json, 5 voci nuove MAPPA_1..5 (solo parole delle mappe, 65-67 s le piu lunghe). Servono Kore; verificare pronuncia Gossypium, Linum usitatissimum, Crabyon, Schweitzer. Sigle sciolte a voce da me, da confermare: DPI, CE (lez02); Ne, Nm, ISPESL, CE (lez03); R.G.T., CAD (lez04). Anomalia lez02: elastan 'fino al 700%' nella mappa vs 400-700% a voce. Scadenza 28/12 ore 14: grazie se arrivano oggi."
   }
  ],
  "domande_sara": [],
  "note": [
   {
-   "quando": "11/12 21:55",
-   "testo": "ripresa 11/12, modello Gonna"
-  },
-  {
-   "quando": "15/12 14:44",
-   "testo": "P1: pezzi della prof (5 argomenti, card riviste, tondo, audio) montati; quiz scritti; mancano voci Kore e acquerelli per copertina, approfondimenti, pillole; poi assemblaggio e controllo rapido"
-  },
-  {
-   "quando": "16/12 08:55",
-   "testo": "P1 consegnata su revisione-moda-tecnologie-III-lez02: 54:05, controllo rapido ESITO OK, -16,5 LUFS, -1,1 dBTP. Approfondimenti 22-34 s (voci corte). Anomalie prof nel rapporto. Parto con la P2."
-  },
-  {
-   "quando": "17/12 09:51",
-   "testo": "P2 consegnata (44:51, ESITO OK). P1 RICONSEGNATA: nella prima versione mancavano gli acquerelli negli approfondimenti; ora corretti (sostituire pezzi e sha256 della P1). Rapporto unico in RAPPORTO_REVISIONE.md."
-  },
-  {
-   "quando": "27/12 12:17",
-   "testo": "P3 montata con segnaposto (50:45): prof, 5 argomenti, quiz, verifica 24 domande dal file Excel, glossario, ripasso finale, sigla finale, compiti, dispensa, vtt."
-  },
-  {
-   "quando": "27/12 12:56",
-   "testo": "P3 consegnata sul ramo revisione: 50:00, controllo rapido ESITO OK, controllo separato fatto."
+   "quando": "27/12 20:44",
+   "testo": "27/12 mappe ridisegnate, in attesa voci"
   }
  ],
- "aggiornato": "2026-12-27 12:56:32"
+ "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
+ "aggiornato": "2026-12-27 20:44:25"
 }
