@@ -188,5 +188,40 @@
   "durata_s": 74.87,
   "bordo_fine": 0.0,
   "trascrizione": "Rispondi alle seguenti domande. Quali sono le differenze strutturali fondamentali tra i tessuti a navetta, trama e catena e quelli a maglia? E perché i moderni progressi tecnologici stanno favorendo la diffusione della maglieria rispetto ai tessuti ortogonali. Quali sono gli elementi chiave che caratterizzano I tessuti a navetta. Verso, cimose, altezza e riconoscimento del dritto del rovescio, e perché è importante prestare particolare attenzione alla tensione delle cimose e all'orientamento del verso. In che cosa consiste la tecnica della scampionatura e come viene rappresentato graficamente l'intreccio base. Attraverso la messa in carta e il rapporto d'armatura. Quali caratteristiche strutturali e geometriche definiscono le tre armature fondamentali, tela, saia e raso, e quali derivate o varianti principali si sviluppano a partire da esse? Come si differenziano le macchine per maglieria tra la produzione in trama, rituale. Linee circolari, monofrontura o bifrontura, e quella in catena, telai Rochelle e crochet, e cosa si intende per finezza macchina? Svolgi i compiti qui sotto e premi Consegna. Arrivano al docente nel tuo quaderno dei compiti."
+ },
+ "MAPPA_1_TESSUTI_NAVETTA": {
+  "r": 1.0,
+  "durata": 49.99,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_2_ARMATURE": {
+  "r": 0.951,
+  "durata": 57.84,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_PROCESSO_TESSITURA": {
+  "r": 0.98,
+  "durata": 60.11,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_MAGLIERIA_MACCHINE": {
+  "r": 0.978,
+  "durata": 48.97,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5_PUNTI_MAGLIA": {
+  "r": 0.988,
+  "durata": 47.82,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
