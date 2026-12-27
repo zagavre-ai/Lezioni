@@ -1,14 +1,51 @@
 {
  "tag": "alb-cucina-III-IV-lez05",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
+  {
+   "quando": "15/12 07:28",
+   "testo": "voci e immagini da generare: sul ramo voci- ci sono testi_voci.json (4 voci nuove: QZ_INTRO, VER_INTRO, TORNA1, INTRO_ARG; le altre 22 già fatte le riuso) e immagini.json (8 acquerelli). Lezione senza mappe e senza compiti della prof."
+  },
+  {
+   "quando": "15/12 07:29",
+   "testo": "nome materia: nel PDF e nel video della prof c'è «Laboratorio dei servizi enogastronomici - Settore Cucina» (singolare), nell'avvio c'è «Laboratori…». Uso quello della prof, scritto «Laboratorio dei servizi enogastronomici · Settore Cucina», salvo tua risposta. Il PDF non ha mappe e il release non ha compiti: niente mappe (pillole di ripasso) e niente intro Compiti."
+  },
+  {
+   "quando": "15/12 08:48",
+   "testo": "ricevo voci e immagini, poi chiudo il montaggio. Quiz da approvare: scambio/alb-cucina-III-IV-lez05/prod/quiz_argomenti.json"
+  },
+  {
+   "quando": "16/12 09:13",
+   "testo": "acquerelli ricevuti, grazie. Due da rifare (aggiunte in immagini.json): IMG_A4_centro ha scritte in inglese dentro l'immagine (Black Truffles, Crispy Olive Ascolane, Pasta Carbonara...) e IMG_A3_nordest è una riga piccola. Chiedo IMG_A4_centro_v2 e IMG_A3_nordest_v2. Intanto monto con le v1."
+  },
+  {
+   "quando": "16/12 13:22",
+   "testo": "Consegna Parte 1 sul ramo revisione-alb-cucina-III-IV-lez05 (40:22, controllo_rapido OK). Da decidere: 1) acquerelli v2 Centro Italia (scritte inglesi nel disegno) e Nord-Est (piccolo) non arrivati: nel video c'è la v1, mandate le v2 e rifaccio solo l'approfondimento 4 e 3; 2) nel materiale della prof non ci sono compiti né mappe: confermate; 3) nome materia: ho usato quello della prof 'Laboratorio dei servizi enogastronomici - Settore Cucina'; 4) timbro introduzione -22,7 dB (limite -25): ascoltatela."
+  },
   {
    "quando": "27/12 20:04",
    "testo": "Mappe 27/12: servono le voci MAPPA_1_MADE_IN_ITALY, MAPPA_2_NORD_OVEST, MAPPA_3_NORD_EST, MAPPA_4_CENTRO_ITALIA, MAPPA_5_SUD_E_ISOLE (5 voci) in testi_voci.json su voci-alb-cucina-III-IV-lez05. Lavoro mappe su ramo mappe-alb-cucina-III-IV-lez05."
   }
  ],
  "domande_sara": [],
- "note": [],
- "aggiornato": "2026-12-27 20:04:31"
+ "note": [
+  {
+   "quando": "15/12 07:26",
+   "testo": "avvio 15/12, modello Gonna"
+  },
+  {
+   "quando": "15/12 08:48",
+   "testo": "montati con segnaposto: parti prof (6+intro), schede, approfondimenti, ripassi, glossario, riepilogo; quiz (30) e verifica (10 dal test Excel) scritti in prod/ sul ramo voci. Aspetto 4 voci (QZ_INTRO, VER_INTRO, TORNA1, INTRO_ARG) e 8 acquerelli, poi montaggio finale, controlli e consegna."
+  },
+  {
+   "quando": "16/12 13:22",
+   "testo": "Consegnata su revisione-alb-cucina-III-IV-lez05. Residui: acquerelli v2 (Centro, Nord-Est), timbro intro -22,7 dB"
+  }
+ ],
+ "aggiornato": "2026-12-16 13:22:24"
 }
