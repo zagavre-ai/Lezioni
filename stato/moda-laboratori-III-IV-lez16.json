@@ -30,6 +30,10 @@
   {
    "quando": "27/12 14:55",
    "testo": "27/12 · RIPRENDO (Sara). 1) Verifica: il 24/12 avevo aggiunto verifica_sbarramento.json con nome e formato sbagliati; ora c'è consegna/.../verifica_finale.json nel formato di lez12 (12 domande, soglia 80, minime_giuste 10), il vecchio file è tolto. 2) PARTE 2: mi servono solo 2 voci rifatte, stessi testi già in testi_voci.json sul ramo voci-moda-laboratori-III-IV-lez16: A4_APPR (la voce deve dire «…con uno scostamento di due centimetri e mezzo.», la prof dice 2,5 cm) e A4_INS (la voce ripeteva «funzionale ed estetico, l'atteggiamento funzionale ed estetico»). Appena ci sono le monto e consegno la Parte 2. 3) Tavole: le ridisegno in SVG con lettura del testo e correzione dei refusi (le tavole della prof hanno già molti refusi nel testo stesso, che elencherò nel rapporto); non servono nuove voci."
+  },
+  {
+   "quando": "27/12 15:02",
+   "testo": "27/12 · TAVOLE IN VETTORIALE: mi fermo e ti chiedo come procedere. Ho provato due metodi automatici su 2 tavole (COc1 e ciclo spacco SC1): (A) tracciato vettoriale di tutto, testo compreso: le linee vengono, ma le scritte escono più brutte dell'immagine (la sorgente è 828 px, scritte già sfocate), colori che scivolano, linee punteggiate rosse perse; (B) linee tracciate + testo letto con OCR in Figtree: parole sbagliate, righe sovrapposte, parole mancanti (es. «Unire i punti F1, D, G1 e C» letto «GleC»). Nessuno dei due arriva al controllo al millesimo e ciascuno sarebbe PEGGIO dell'immagine attuale. Le tavole sono 30 pagine dense (fino a 20 schizzi e 60 righe per pagina), con scritte già rovinate nella sorgente (es. «cooltura», «alho»): per farle giuste va trascritto a mano ogni testo e ridisegnato a mano ogni schizzo. Non lo faccio al buio. Scegli: 1) ridisegno a mano solo le tavole con pochi schizzi che compaiono a lungo (circa 8 pagine: 12,13,14,15,22,35,36,38,41), le altre restano immagini con zoom guidato e lo scrivo nel rapporto; 2) tutte le 30, a mano, ma servono più giorni e più chat; 3) lasciamo le immagini (la sorgente è la tavola del libro della prof). Intanto la Parte 2 resta ferma sulle 2 voci A4_APPR e A4_INS (vedi messaggio precedente). Aspetto la tua risposta e le voci."
   }
  ],
  "domande_sara": [],
@@ -39,5 +43,5 @@
    "testo": "avvio 22/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-27 14:55:19"
+ "aggiornato": "2026-12-27 15:02:22"
 }
