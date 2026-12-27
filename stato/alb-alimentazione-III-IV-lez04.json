@@ -3,6 +3,9 @@
  "parti": {
   "1": {
    "stato": "IN_REVISIONE"
+  },
+  "2": {
+   "stato": "REVISIONATA"
   }
  },
  "manca": "",
@@ -41,7 +44,11 @@
   {
    "quando": "27/12 15:12",
    "testo": "27/12 16:00: Parte 1 (49,3 min) e Parte 2 (30,6 min) montate, controllo rapido OK. Ricostruisco i pezzi del docente con le card riallineate (accensione piu vicina alla frase). Poi riassemblo, dispense, rapporto, consegna sul ramo revisione. Mappe senza voce: servono MAPPA_1..5 (testi_voci_2.json)."
+  },
+  {
+   "quando": "27/12 16:44",
+   "testo": "Consegnate Parte 1 (49,3 min) e Parte 2 (30,6 min) su revisione-alb-alimentazione-III-IV-lez04. Controllo rapido OK. Aperti: voci mappe, ritmo Caputi, accensione card (2/10 entro 1 s). Vedi RAPPORTO_REVISIONE.md."
   }
  ],
- "aggiornato": "2026-12-27 15:12:51"
+ "aggiornato": "2026-12-27 16:44:45"
 }
