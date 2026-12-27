@@ -35,7 +35,7 @@ def quiz(n, page, sub=None):
 
 def verifica(page, nd):
     d = dict(type='dark', mode='quiz', k='', kick='VERIFICA DI SBARRAMENTO', title=f'Verifica · {nd} domande', sub='Per proseguire serve almeno l’80% di risposte giuste.', page=page)
-    return finish('VE', d, 9.5, [(SUONI + 'quiz.wav', 0.5, 0.9)])
+    return finish('VE', d, 6.2, [(SUONI + 'quiz.wav', 0.5, 0.9), (SUONI + 'trans.wav', 3.95, 0.45)])
 
 def compiti_intro(page):
     d = dict(type='dark', mode='titolo', k='', kick='ALLA FINE DELLA LEZIONE', title='Compiti', page=page)
@@ -43,9 +43,9 @@ def compiti_intro(page):
 
 def cover(page, lead=1.0, tail=1.2):
     v = 'BENVENUTO'; D = voce_dur(v)
-    items = [dict(html=f'<b>{i + 1}</b> · ' + t, t0=1.0 + D + 0.2 + 0.35 * i, d=0.3) for i, t in enumerate(TIT.values())]
+    items = [dict(html=f'<b>{i + 1}</b> · ' + t, t0=round(lead + 0.4 + i * (D - 1.2) / 6.0, 2), d=0.3) for i, t in enumerate(TIT.values())]
     d = dict(type='cover', title='Il ’500 italiano', items=items, hl=False, fig=imgpath('IMG_COPERTINA'), page=page)
-    dur = lead + D + 4.0 + tail
+    dur = lead + D + 1.0 + tail
     return finish('C0', d, dur, [(voce_wav(v), lead, 1.0)])
 
 def argomenti(page, lead=1.0, tail=1.2):
@@ -156,7 +156,7 @@ MAPS['M4'] = dict(v='M4_MAPPA', k='MAPPA · DETTAGLI SARTORIALI', title=('Quali 
   dict(h=('Dettagli maschili dipinti', 'Secondo ramo'), c=3, hx=680, bx=680, lines=[L('Completi ricamati', 'Completi'), L('Braghesse alla sivigliana', 'Braghesse alla'), L('Farsetto corto abbottonato', 'Farsetto corto'), L('Braghe a prosciutto', 'Braghe a')]),
   dict(h=('Dettagli femminili dipinti', 'Terzo ramo'), c=3, hx=1300, bx=1300, lines=[L('Abiti in seta con melagrane', 'Abiti in seta'), L('Scollature quadrate', 'Scollature'), L('Reti d’oro e perle', 'Reti'), L('Maniche staccabili', 'Maniche staccabili'), L('Soprane in raso rosso', 'Soprane'), L('Zibellino con catena', 'Zibellino'), L('Orecchini porta-profumi', 'Orecchini')])])
 
-def map3(mid, page, lead=1.2, tail=2.0, hold=4.0):
+def map3(mid, page, lead=1.2, tail=2.0, hold=3.2):
     M = MAPS[mid]; v = M['v']; D = voce_dur(v)
     nodes = []; edges = []
     tt = M['tt']; t_title = lead + t_marker(v, M['title'][1])
@@ -179,10 +179,10 @@ def map3(mid, page, lead=1.2, tail=2.0, hold=4.0):
     fine = lead + D
     dur = fine + hold + tail
     d = dict(type='map', k=M['k'], nodes=nodes, edges=edges, page=page)
-    return finish(M['v'][:2], d, dur, [(voce_wav(v), lead, 1.0)])
+    return finish(M['v'][:2], d, dur, [(voce_wav(v), lead, 1.0)], extra_audio=[(SUONI + 'trans.wav', fine + 1.5, 0.45)])
 
 # mappa M3 (struttura diversa: titolo in basso a sinistra, un ramo in alto a destra)
-def map_m3(page, lead=1.2, tail=2.0, hold=4.0):
+def map_m3(page, lead=1.2, tail=2.0, hold=3.2):
     v = 'M3_MAPPA'; D = voce_dur(v); tm = lambda m: round(lead + t_marker(v, m), 2)
     nodes = []; edges = []
     nodes.append(dict(x=60, y=330, w=900, h=130, c=0, cls='t', html='Com’è fatto l’abbigliamento femminile del ’500?', t0=tm('Com'), d=3))
@@ -204,13 +204,13 @@ def map_m3(page, lead=1.2, tail=2.0, hold=4.0):
     nodes.append(dict(x=1080, y=260, w=520, c=4, lines=ls, t0=ls[0]['t0'], d=round(ls[-1]['t0'] - ls[0]['t0'] + 2, 2)))
     edges.append(dict(d='M1340,200 L1340,258', t0=ls[0]['t0']))
     d = dict(type='map', k='MAPPA · ABBIGLIAMENTO FEMMINILE', nodes=nodes, edges=edges, page=page)
-    return finish('M3', d, lead + D + hold + tail, [(voce_wav(v), lead, 1.0)])
+    return finish('M3', d, lead + D + hold + tail, [(voce_wav(v), lead, 1.0)], extra_audio=[(SUONI + 'trans.wav', lead + D + 1.5, 0.45)])
 
 def mappa(n, page, **k):
     return map_m3(page, **k) if n == 3 else map3(f'M{n}', page, **k)
 
 # mappa finale della lezione: i titoli delle sue quattro mappe
-def mappa_finale(page, lead=1.2, tail=2.0, hold=4.0):
+def mappa_finale(page, lead=1.2, tail=2.0, hold=3.2):
     v = 'MAPPA_FINALE'; D = voce_dur(v); tm = lambda m: round(lead + t_marker(v, m), 2)
     nodes = [dict(x=710, y=440, w=500, h=140, c=0, cls='t', html='Il ’500 italiano', t0=tm('Ecco la mappa'), d=3)]
     spec = [(60, 170, 1, 'Il ’500 italiano: contesto e moda', 'Il Cinquecento italiano: contesto e moda', 'M780,440 L780,235 L622,235'),
@@ -221,7 +221,7 @@ def mappa_finale(page, lead=1.2, tail=2.0, hold=4.0):
     for x, y, c, txt, m, e in spec:
         nodes.append(dict(x=x, y=y, w=560, h=130, c=c, cls='h', html=txt, t0=tm(m), d=3)); edges.append(dict(d=e, t0=tm(m)))
     d = dict(type='map', k='MAPPA DELLA LEZIONE', nodes=nodes, edges=edges, page=page)
-    return finish('MF', d, lead + D + hold + tail, [(voce_wav(v), lead, 1.0)])
+    return finish('MF', d, lead + D + hold + tail, [(voce_wav(v), lead, 1.0)], extra_audio=[(SUONI + 'trans.wav', lead + D + 1.5, 0.45)])
 
 # ---------- glossario, ripasso finale, compiti ----------
 def glossario(page, lead=1.2, tail=1.2):
@@ -250,7 +250,7 @@ def ripasso_finale(page, lead=1.2, tail=1.2):
     return finish('RF', d, lead + D + tail, [(voce_wav(v), lead, 1.0)])
 
 COMPITI = json.load(open('/tmp/w/prod/compiti_testi.json')) if os.path.exists('/tmp/w/prod/compiti_testi.json') else []
-def compiti(page, lead=1.2, tail=1.5):
+def compiti(page, lead=0.3, tail=1.5):
     v = 'COMPITI'; D = voce_dur(v)
     marks = ['Prima domanda.', 'Seconda domanda.', 'Terza domanda.', 'Quarta domanda.', 'Quinta domanda.']
     items = [dict(lab=f'COMPITO {i + 1}', html=COMPITI[i], t0=round(lead + t_marker(v, m), 2)) for i, m in enumerate(marks)]

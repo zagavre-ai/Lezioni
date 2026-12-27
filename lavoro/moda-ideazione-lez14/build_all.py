@@ -46,7 +46,7 @@ def make(i, force=False):
     if i == 'RF': return K.ripasso_finale(pg, lead=lead, tail=tail)
     if i == 'VE': return K.verifica(pg, int(open(P + 'n_verifica.txt').read()))
     if i == 'CI': return K.compiti_intro(pg)
-    if i == 'CO': return K.compiti(pg, lead=lead, tail=1.5)
+    if i == 'CO': return K.compiti(pg, lead=0.3, tail=1.5)
     raise ValueError(i)
 def OWN_NEXT_SKIP(i, prev):  # niente jingle di passaggio se la scheda ha gia' il suo
     return False
