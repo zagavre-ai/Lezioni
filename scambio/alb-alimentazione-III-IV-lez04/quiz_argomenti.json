@@ -1,0 +1,332 @@
+{
+ "Q1": {
+  "title": "Quiz 1 · Gli ortaggi",
+  "items": [
+   {
+    "p": "Come si classificano gli ortaggi in base alla parte della pianta consumata?",
+    "a": "Da radice, tubero, bulbo, fusto, foglia, fiore e frutto",
+    "w": [
+     "Solo in base al colore",
+     "Solo in base alla stagione",
+     "In base alla gamma di lavorazione"
+    ],
+    "ref": "Si distinguono ortaggi da radice, tubero, bulbo, fusto, foglia, fiore e frutto."
+   },
+   {
+    "p": "Quale di questi è un ortaggio da tubero?",
+    "a": "La patata",
+    "w": [
+     "La carota",
+     "L’aglio",
+     "L’asparago"
+    ],
+    "ref": "La patata è un tubero; la carota è una radice, l’aglio un bulbo, l’asparago un fusto."
+   },
+   {
+    "p": "Che cosa comprende la categoria merceologica «extra»?",
+    "a": "Prodotti di qualità superiore, privi di difetti visibili",
+    "w": [
+     "Prodotti con le caratteristiche minime per essere venduti",
+     "Prodotti di buona qualità con lievi difetti",
+     "Prodotti con difetti estetici evidenti"
+    ],
+    "ref": "La categoria extra comprende prodotti di qualità superiore, privi di difetti visibili."
+   },
+   {
+    "p": "Che cosa indica il calibro?",
+    "a": "La dimensione fisica del prodotto, cioè diametro o peso",
+    "w": [
+     "Il grado di lavorazione",
+     "La stagione di raccolta",
+     "La parte della pianta consumata"
+    ],
+    "ref": "Il calibro indica la dimensione fisica del prodotto: diametro o peso."
+   },
+   {
+    "p": "Perché la stagionalità è un criterio fondamentale per scegliere frutta e verdura?",
+    "a": "Garantisce freschezza e il massimo valore nutritivo",
+    "w": [
+     "Fa durare più a lungo i prodotti in frigorifero",
+     "Aumenta la quantità di acqua negli alimenti",
+     "Elimina i difetti visibili dei prodotti"
+    ],
+    "ref": "La stagionalità garantisce freschezza e il massimo valore nutritivo degli alimenti."
+   }
+  ]
+ },
+ "Q2": {
+  "title": "Quiz 2 · Gamme e cotture",
+  "items": [
+   {
+    "p": "Quale gamma comprende le verdure fresche già pulite, tagliate e confezionate in busta?",
+    "a": "IV gamma",
+    "w": [
+     "I gamma",
+     "II gamma",
+     "III gamma"
+    ],
+    "ref": "La IV gamma: prodotti freschi, già puliti, tagliati e confezionati, pronti per essere consumati."
+   },
+   {
+    "p": "A quale gamma appartengono le verdure surgelate?",
+    "a": "III gamma",
+    "w": [
+     "I gamma",
+     "II gamma",
+     "V gamma"
+    ],
+    "ref": "La III gamma è conservata con il freddo: congelazione o surgelazione."
+   },
+   {
+    "p": "Quale cottura riduce al minimo le perdite di vitamine e sali minerali?",
+    "a": "La cottura a vapore",
+    "w": [
+     "La bollitura in molta acqua",
+     "La frittura",
+     "La bollitura con bicarbonato"
+    ],
+    "ref": "La cottura a vapore riduce al minimo le perdite di micronutrienti."
+   },
+   {
+    "p": "Quando si consiglia di salare l’acqua nella bollitura?",
+    "a": "Solo a fine cottura",
+    "w": [
+     "All’inizio, con acqua fredda",
+     "Mai, in nessun caso",
+     "Prima dell’ammollo"
+    ],
+    "ref": "Si usa pochissima acqua, già bollente, e si sala solo a fine cottura."
+   },
+   {
+    "p": "Perché si sconsiglia il bicarbonato nell’acqua di cottura?",
+    "a": "Rende le vitamine più instabili al calore",
+    "w": [
+     "Fa perdere il colore verde",
+     "Aumenta le calorie",
+     "Rende i legumi duri"
+    ],
+    "ref": "Il bicarbonato rende le vitamine più instabili al calore."
+   }
+  ]
+ },
+ "Q3": {
+  "title": "Quiz 3 · La frutta",
+  "items": [
+   {
+    "p": "Come si forma un vero frutto?",
+    "a": "Solo dall’ingrossamento dell’ovario",
+    "w": [
+     "Coinvolgendo il ricettacolo del fiore",
+     "Dalla parete esterna dura e legnosa",
+     "Dalla radice della pianta"
+    ],
+    "ref": "I veri frutti derivano esclusivamente dall’ingrossamento dell’ovario."
+   },
+   {
+    "p": "Quale di questi è un falso frutto?",
+    "a": "La mela",
+    "w": [
+     "La pesca",
+     "La ciliegia",
+     "L’albicocca"
+    ],
+    "ref": "Mela, pera, fragola e fico sono falsi frutti: coinvolgono il ricettacolo."
+   },
+   {
+    "p": "Quale frutta è definita oleosa?",
+    "a": "Noci, nocciole e mandorle",
+    "w": [
+     "Arance, limoni e mandarini",
+     "Fichi, banane e datteri",
+     "La castagna"
+    ],
+    "ref": "La frutta oleosa ha un elevato valore calorico e ricchezza di grassi vegetali."
+   },
+   {
+    "p": "Quale frutto è rappresentante della frutta amidacea?",
+    "a": "La castagna",
+    "w": [
+     "Il fico",
+     "La mela",
+     "L’arancia"
+    ],
+    "ref": "La castagna è ricca di amido (circa il 35%) e sali minerali."
+   },
+   {
+    "p": "Quale prodotto si prepara esclusivamente con agrumi, con almeno il 20% di frutta?",
+    "a": "La marmellata",
+    "w": [
+     "La confettura",
+     "La gelatina",
+     "La frutta sciroppata"
+    ],
+    "ref": "Le marmellate sono preparate esclusivamente con agrumi, almeno il 20% di frutta."
+   }
+  ]
+ },
+ "Q4": {
+  "title": "Quiz 4 · I legumi",
+  "items": [
+   {
+    "p": "Quale batterio vive in simbiosi con le radici dei legumi e fissa l’azoto atmosferico?",
+    "a": "Rhizobium",
+    "w": [
+     "Lactobacillus",
+     "Penicillium",
+     "Clostridium"
+    ],
+    "ref": "La simbiosi con il batterio Rhizobium permette di accumulare composti azotati, cioè proteine, nei semi."
+   },
+   {
+    "p": "Perché si consiglia di consumare i legumi insieme ai cereali?",
+    "a": "Per ottenere un profilo proteico completo",
+    "w": [
+     "Per ridurre il contenuto di amido dei cereali",
+     "Per eliminare gli ossalati",
+     "Per aumentare il contenuto di grassi saturi"
+    ],
+    "ref": "I legumi sono carenti di metionina e ricchi di lisina; i cereali il contrario."
+   },
+   {
+    "p": "Di quali amminoacidi essenziali sono carenti i legumi?",
+    "a": "Metionina e cisteina",
+    "w": [
+     "Lisina",
+     "Lisina e metionina",
+     "Di nessuno"
+    ],
+    "ref": "I legumi sono carenti di metionina e cisteina, ma ricchi di lisina."
+   },
+   {
+    "p": "Quando si aggiunge il sale nella cottura dei legumi?",
+    "a": "A fine cottura",
+    "w": [
+     "All’inizio della cottura",
+     "Nell’acqua di ammollo",
+     "Mai"
+    ],
+    "ref": "Il sale va aggiunto solo a fine cottura per mantenere le bucce morbide."
+   },
+   {
+    "p": "Che cos’è il sovescio?",
+    "a": "Interrare le piante per arricchire il suolo di sostanze azotate",
+    "w": [
+     "Seccare i legumi al sole",
+     "Mettere i legumi in ammollo",
+     "Fermentare i semi di soia"
+    ],
+    "ref": "Il sovescio consiste nell’interrare le piante per arricchire il suolo di sostanze azotate."
+   }
+  ]
+ },
+ "Q5": {
+  "title": "Quiz 5 · I funghi",
+  "items": [
+   {
+    "p": "I funghi sono organismi…",
+    "a": "eterotrofi e privi di clorofilla",
+    "w": [
+     "autotrofi e ricchi di clorofilla",
+     "autotrofi e privi di clorofilla",
+     "eterotrofi e ricchi di clorofilla"
+    ],
+    "ref": "I funghi non svolgono la fotosintesi: si nutrono di materiale organico."
+   },
+   {
+    "p": "Come si chiama la parte sotterranea del fungo?",
+    "a": "Micelio",
+    "w": [
+     "Corpo fruttifero",
+     "Cappello",
+     "Spora"
+    ],
+    "ref": "Il micelio è la parte sotterranea, formata da filamenti microscopici chiamati ife."
+   },
+   {
+    "p": "Quali sono i funghi ipogei?",
+    "a": "Quelli che crescono sottoterra, come i tartufi",
+    "w": [
+     "Quelli che crescono sopra il terreno",
+     "Quelli che crescono sugli alberi",
+     "Quelli coltivati in serra"
+    ],
+    "ref": "Gli ipogei crescono sottoterra, come i tartufi; gli epigei sopra il terreno."
+   },
+   {
+    "p": "Quale di questi funghi è estremamente pericoloso?",
+    "a": "Amanita phalloides",
+    "w": [
+     "Boletus edulis (porcino)",
+     "Amanita caesarea (ovolo buono)",
+     "Agaricus bisporus (champignon)"
+    ],
+    "ref": "L’Amanita phalloides può causare intossicazioni gravi o mortali."
+   },
+   {
+    "p": "Dal punto di vista nutrizionale i funghi sono…",
+    "a": "poveri di calorie e composti soprattutto d’acqua",
+    "w": [
+     "molto ricchi di grassi",
+     "ricchi di amido",
+     "ricchi di proteine come la carne"
+    ],
+    "ref": "Sono molto poveri di calorie, circa 20-25 kcal per 100 g, e composti prevalentemente da acqua."
+   }
+  ]
+ },
+ "Q6": {
+  "title": "Quiz 6 · Erbe e spezie",
+  "items": [
+   {
+    "p": "Quale erba nell’acqua di cottura dei legumi aiuta contro il gonfiore intestinale?",
+    "a": "L’alloro",
+    "w": [
+     "Il basilico",
+     "La salvia",
+     "Il cerfoglio"
+    ],
+    "ref": "L’alloro o il finocchietto nell’acqua di cottura aiutano contro i gonfiori intestinali."
+   },
+   {
+    "p": "Quale erba aromatica è considerata un antiossidante naturale?",
+    "a": "L’erba cipollina",
+    "w": [
+     "L’alloro",
+     "Il prezzemolo",
+     "Il cerfoglio"
+    ],
+    "ref": "L’erba cipollina aiuta a neutralizzare i radicali liberi e a proteggere le cellule."
+   },
+   {
+    "p": "Come venivano chiamate storicamente le spezie?",
+    "a": "Droghe",
+    "w": [
+     "Aromi",
+     "Essenze",
+     "Unguenti"
+    ],
+    "ref": "Storicamente le spezie venivano chiamate droghe."
+   },
+   {
+    "p": "Qual è l’origine prevalente delle spezie?",
+    "a": "Tropicale",
+    "w": [
+     "Artica",
+     "Alpina",
+     "Desertica"
+    ],
+    "ref": "Le spezie sono di origine tropicale quasi per la maggior parte."
+   },
+   {
+    "p": "Per quali funzioni si usano le erbe aromatiche?",
+    "a": "Insaporire, favorire la digestione e azione antiossidante",
+    "w": [
+     "Solo per colorare i piatti",
+     "Solo per conservare gli alimenti",
+     "Solo per aumentare le calorie"
+    ],
+    "ref": "Non servono solo a insaporire: svolgono funzioni legate a digeribilità e salute."
+   }
+  ]
+ }
+}
