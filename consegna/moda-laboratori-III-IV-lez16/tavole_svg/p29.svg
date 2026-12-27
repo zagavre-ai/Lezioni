@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1041" width="1600" height="1041" font-family="Figtree, sans-serif">
+<rect width="1600" height="1041" fill="#fff"/>
+<g transform="scale(0.6723)" stroke-linejoin="round">
+<!-- ===== MA4 ===== -->
+<rect x="20" y="28" width="1149" height="1499" fill="#fff" stroke="#777" stroke-width="3"/>
+<rect x="20" y="28" width="1149" height="44" fill="#C15A2A"/>
+<text x="595" y="58" text-anchor="middle" font-size="25" font-weight="600" fill="#fff">MA4 – MANICA LUNGA A CHIMONO CON TASSELLO</text>
+<rect x="20" y="72" width="1149" height="42" fill="#FCE1CC" stroke="#777" stroke-width="2"/>
+<g font-size="24" font-weight="700" fill="#222" text-anchor="middle"><text x="286" y="102">Aspetto grafico</text><text x="860" y="102">Metodo di trasformazione</text></g>
+<path d="M550,72V779M20,779H1169" stroke="#777" stroke-width="2.5"/>
+<rect x="20" y="779" width="1149" height="43" fill="#FCE1CC" stroke="#777" stroke-width="2"/>
+<text x="595" y="808" text-anchor="middle" font-size="24" font-weight="700" fill="#222">Mappa e sagome</text>
+<g font-size="20.5" fill="#333">
+<text x="562" y="142">1)</text><text x="586" y="142">Utilizzare i tracciati al netto delle cuciture.</text>
+<text x="562" y="169">2)</text><text x="586" y="169">Dividere la manica del corpino a sacco in due</text><text x="586" y="196">parti, sezionandola sulla tacca di appiombo della spalla e</text><text x="586" y="223">del diritto filo.</text>
+<text x="562" y="250">3)</text><text x="586" y="250">Assegnare i punti: CH (punto chiave) al punto di appiom-</text><text x="586" y="277">bo nel giromanica, S alla spalla, G al bordo ascellare del</text><text x="586" y="304">dietro, G1 alla punta della manica.</text>
+<text x="562" y="331">4)</text><text x="586" y="331">Mettere in chiave la manica al giromanica, facendo com-</text><text x="586" y="358">baciare le tacche.</text>
+<text x="562" y="385">5)</text><text x="586" y="385">Entità segmento S-S1 = 1.5 cm.</text>
+<text x="562" y="412">6)</text><text x="586" y="412">Unire i punti G e G1.</text>
+<text x="562" y="439">7)</text><text x="586" y="439">G1 = punto mediano del segmento G-G1.</text>
+<text x="562" y="466">8)</text><text x="586" y="466">Unire i punti G3 e G4.</text>
+<text x="562" y="492">9)</text><text x="586" y="492">Estrarre il dietro e la manica dalla mappa e, all’occorrenza,</text><text x="586" y="519">addolcire le linee sulle spalle.</text>
+<text x="562" y="572" fill="#C15A2A" font-weight="800" font-size="22">Per il tassello</text>
+<text x="562" y="600">1)</text><text x="586" y="600">Posizionare due segmenti perpendicolari tra loro e asse-</text><text x="586" y="627">gnare al tassello il punto A.</text>
+<text x="562" y="653">2)</text><text x="586" y="653">Entità segmenti A-A1 e A-A3 = stessa entità segmento G-G4.</text>
+<text x="562" y="680">3)</text><text x="586" y="680">Entità segmenti A1-A3, A1-A4, A3-A2 e A2-A4 = stessa enti-</text><text x="586" y="707">tà segmento G4-G3.</text></g>
+<!-- aspetto MA4 -->
+<path d="M372,175 L440,202 L438,262 Q420,300 440,330 Q430,380 442,420 Q430,470 445,520 Q430,560 440,585 L465,596 L440,598 Q380,578 320,598 L318,590 L300,380 L178,745 L75,693 L216,330 Q232,280 262,240 Z" fill="#F7EFE0" stroke="#3a3a3a" stroke-width="5"/>
+<path d="M222,307 L300,380 Q312,470 322,590 M300,390 L240,525 M284,450 Q310,520 318,590" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="9 5"/>
+<path d="M216,300 L222,320M238,520 L252,536" stroke="#333" stroke-width="3"/>
+<!-- mappa MA4 -->
+<path d="M345,988 L433,960 L480,975 V1387 H331 V1178 L115,1352 L52,1274 Z" fill="none" stroke="#444" stroke-width="2"/>
+<path d="M345,990 Q362,1040 355,1085 Q362,1140 330,1180 M345,990 Q352,1090 368,1145 L330,1180 M330,1135 L368,1145" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4"/>
+<g font-size="20" fill="#1c9dd0"><text x="308" y="997">A1</text><text x="340" y="980">S</text><text x="320" y="1116">G</text><text x="334" y="1191">G4</text></g>
+<g font-size="20" fill="#222"><text x="360" y="1090">CH</text><text x="310" y="1146">G</text><text x="374" y="1147">G1</text></g>
+<path d="M604,1040 L690,1185 L604,1328 L520,1185 Z M520,1185H710M604,1015V1352" fill="none" stroke="#444" stroke-width="2"/>
+<path d="M520,1185H710M604,1015V1352" stroke="#c0392b" stroke-width="2" stroke-dasharray="7 5"/>
+<g font-size="20" fill="#1c9dd0"><text x="612" y="1040">A3</text><text x="497" y="1177">A1</text><text x="691" y="1177">A2</text><text x="612" y="1337">A4</text></g>
+<text x="611" y="1176" font-size="20" fill="#222">A2</text>
+<g font-size="21" fill="#444" text-anchor="middle"><text x="275" y="1449">Mappa di trasformazione del dietro</text><text x="604" y="1405">Costruzione</text><text x="604" y="1430">del tassello</text><text x="940" y="1449">Sagome del dietro e del tassello</text></g>
+<path d="M729,1271 L995,1007 Q1010,990 1025,987 C1050,978 1075,970 1097,962 C1105,972 1115,976 1139,976 V1387 H995 V1180 L790,1347 Z" fill="#00A5DC" stroke="#2a4a5a" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M1012,1139 Q1008,1160 995,1180" fill="none" stroke="#2a4a5a" stroke-width="1.6"/>
+<path d="M946,1245 L970,1285 L946,1329 L921,1285 Z" fill="#00A5DC" stroke="#2a4a5a" stroke-width="1.6" stroke-linejoin="round"/>
+<!-- ===== MA5 ===== -->
+<rect x="1218" y="22" width="1150" height="1496" fill="#fff" stroke="#777" stroke-width="3"/>
+<rect x="1218" y="22" width="1150" height="45" fill="#C15A2A"/>
+<text x="1793" y="53" text-anchor="middle" font-size="25" font-weight="600" fill="#fff">MA5 – MANICA RAGLAN IN DUE PEZZI</text>
+<rect x="1218" y="67" width="1150" height="41" fill="#FCE1CC" stroke="#777" stroke-width="2"/>
+<g font-size="24" font-weight="700" fill="#222" text-anchor="middle"><text x="1483" y="96">Aspetto grafico</text><text x="2058" y="96">Metodo di trasformazione</text></g>
+<path d="M1749,67V772M1218,772H2368" stroke="#777" stroke-width="2.5"/>
+<rect x="1218" y="772" width="1150" height="43" fill="#FCE1CC" stroke="#777" stroke-width="2"/>
+<text x="1793" y="801" text-anchor="middle" font-size="24" font-weight="700" fill="#222">Mappa e sagome</text>
+<g font-size="20.5" fill="#333">
+<text x="1762" y="136">1)</text><text x="1796" y="136">Utilizzare i tracciati al netto delle cuciture.</text>
+<text x="1762" y="163">2)</text><text x="1796" y="163">Dividere la manica del corpino a sacco in due parti, se-</text><text x="1796" y="190">zionandola sulla tacca di appiombo della spalla.</text>
+<text x="1762" y="217">3)</text><text x="1796" y="217">Assegnare i punti A e F allo scollo, CH punto chiave al</text><text x="1796" y="244">punto di appiombo nel giromanica, S alla spalla.</text>
+<text x="1762" y="270">4)</text><text x="1796" y="270">Mettere in chiave la manica al giromanica, facendo com-</text><text x="1796" y="297">baciare le tacche.</text>
+<text x="1762" y="324">5)</text><text x="1796" y="324">Entità segmento S-S1 = 1.5-5 cm.</text>
+<text x="1796" y="351">In caso di manica che non aderisce bene al corpo (manie-</text><text x="1796" y="378">ra spuntata) la distanza S-S1 va aumentata.</text>
+<text x="1762" y="405">6)</text><text x="1796" y="405">A1 = punto mediano tra A e F</text>
+<text x="1762" y="432">7)</text><text x="1796" y="432">Unire il punto CH e A1.</text>
+<text x="1762" y="458">8)</text><text x="1796" y="458">A2 = punto mediano del segmento CH-A1.</text>
+<text x="1762" y="485">9)</text><text x="1796" y="485">Dal punto A2, tracciare una perpendicolare al segmento</text><text x="1796" y="512">CH-A1.</text>
+<text x="1762" y="539">10)</text><text x="1796" y="539">Entità segmento A2-A3 = 0.6 cm.</text>
+<text x="1762" y="566">11)</text><text x="1796" y="566">Unire con linea curva i punti CH, A3 e A1.</text>
+<text x="1762" y="593">12)</text><text x="1796" y="593">Estrarre la manica e il corpo della mappa e, all’occorren-</text><text x="1796" y="620">za, addolcire le linee.</text></g>
+<!-- aspetto MA5 -->
+<path d="M1530,163 L1590,205 L1607,178 Q1600,240 1612,290 Q1600,350 1610,400 Q1598,450 1612,490 Q1600,540 1612,570 L1655,597 Q1610,600 1480,596 L1476,395 Q1470,450 1462,520 L1436,728 L1356,736 L1345,520 Q1360,400 1395,300 Q1420,230 1450,200Z" fill="#F7EFE0" stroke="#3a3a3a" stroke-width="4"/>
+<path d="M1550,194 Q1500,260 1480,360 Q1470,480 1482,596 M1612,610 Q1602,640 1612,675" fill="none" stroke="#222" stroke-width="5"/>
+<path d="M1466,372 L1482,372 M1418,512 L1432,508" stroke="#333" stroke-width="3"/>
+<!-- mappa MA5 -->
+<g fill="none" stroke="#444" stroke-width="2">
+<path d="M1770,932 L1660,945 Q1660,950 1658,950 L1348,1240 L1415,1322 L1680,1115 L1640,1105 V1363 H1799 V933 Z"/>
+<path d="M1658,945 Q1650,1000 1672,1045 Q1660,1080 1672,1105"/></g>
+<g fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="7 5"><path d="M1375,1272 L1770,932 M1660,945 Q1650,1000 1672,1045 M1670,1045 L1770,932 M1670,1045 L1712,990"/></g>
+<g font-size="20" fill="#1c9dd0"><text x="1623" y="954">S1</text><text x="1654" y="941">S</text><text x="1746" y="910">F</text><text x="1762" y="927">S1</text><text x="1793" y="927">F</text><text x="1680" y="988">A2</text><text x="1636" y="1050">CH</text></g>
+<text x="1717" y="1007" font-size="20" fill="#222">A2</text>
+<g font-size="21" fill="#222" text-anchor="middle"><text x="1577" y="1405">Mappa</text><text x="1958" y="1450">Sagoma</text><text x="1958" y="1475">della manica</text><text x="2154" y="1362">Sagoma</text><text x="2154" y="1387">del dietro</text></g>
+<path d="M1953,866 L1975,862 C1970,910 1968,960 1985,1005 C2000,1035 2020,1050 2044,1055 L2011,1422 L1906,1419 V975 C1912,950 1935,910 1953,866Z" fill="#00A5DC" stroke="#2a4a5a" stroke-width="1.6" stroke-linejoin="round"/>
+<g font-size="21" fill="#fff" text-anchor="middle"><text x="1958" y="1367">Sagoma</text><text x="1958" y="1391">della manica</text></g>
+<path d="M2210,883 H2239 V1322 H2077 V1056 L2090,1045 C2100,1035 2106,1020 2107,1005 C2115,975 2135,945 2170,907 C2185,895 2198,888 2210,883Z" fill="#00A5DC" stroke="#2a4a5a" stroke-width="1.6" stroke-linejoin="round"/>
+</g></svg>

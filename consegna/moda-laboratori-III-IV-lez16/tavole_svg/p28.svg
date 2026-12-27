@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 802" width="1600" height="802" font-family="Figtree, sans-serif">
+<rect width="1600" height="802" fill="#fff"/>
+<g transform="scale(0.6211)" stroke-linejoin="round">
+<!-- MA2 -->
+<rect x="5" y="397" width="1113" height="43" fill="#E87D2E"/>
+<text x="560" y="427" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">MA2 – MANICA CORTA</text>
+<rect x="5" y="440" width="1113" height="43" fill="#FCE1CC"/>
+<g font-size="22" fill="#333" text-anchor="middle"><text x="110" y="469">Aspetto grafico</text><text x="446" y="469">Metodo di trasformazione</text><text x="895" y="469">Mappa e sagome</text></g>
+<path d="M5,483H1118M222,440V968M671,440V968M0,968H1118" stroke="#777" stroke-width="2.5"/>
+<g font-size="23" fill="#222">
+<text x="235" y="512">1) Utilizzare la manica del corpino a sacco</text><text x="257" y="540">riportando la linea del diritto filo.</text>
+<text x="235" y="566">2) Assegnare il punto A alla sommità della</text><text x="257" y="594">cupola.</text>
+<text x="235" y="620">3) Entità del segmento A-B = 18 cm.</text>
+<text x="235" y="647">4) Dal punto B inviare due semirette per-</text><text x="257" y="674">pendicolari alla linea del diritto filo sino</text><text x="257" y="701">a incontrare la linea perimetrale della</text><text x="257" y="728">sottomanica.</text></g>
+<g fill="none" stroke="#8a1c1c" stroke-width="2.5">
+<path d="M17,607 L152,563 L186,560 L190,600 L180,640 Q190,690 176,730 Q196,770 184,800 L184,900"/>
+<path d="M17,607 L35,673 H92 M98,578 Q105,640 92,675 Q100,780 90,870 H182 M90,858H180"/>
+<path d="M160,560 Q174,572 188,572M162,568Q176,580 188,584"/></g>
+<g fill="none" stroke="#777" stroke-width="2"><path d="M702,572 C730,560 745,548 760,538 C775,525 790,512 806,509 C840,512 870,535 880,545 C895,558 905,565 912,570 L908,612 L705,616Z"/></g>
+<path d="M706,616 L730,858 L890,857 L910,612 M810,509V858" stroke="#e03040" stroke-width="2.2" stroke-dasharray="5 4" fill="none"/>
+<text x="872" y="532" font-size="22" fill="#777">Mappe</text><text x="793" y="941" font-size="21" fill="#777">Sagoma</text>
+<g font-size="22" fill="#12a4d0"><text x="792" y="529">A</text><text x="813" y="609">B</text></g>
+<circle cx="808" cy="613" r="3"/><circle cx="807" cy="509" r="3"/>
+<path d="M876,900 C895,893 905,886 920,877 C940,862 960,848 985,837 C1010,842 1030,860 1047,877 C1060,888 1075,895 1090,900 L1085,940 L880,943Z" fill="#00A8E4" stroke="#33505f" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M985,837v8M916,873l8,4M1045,873l-7,5" stroke="#fff" stroke-width="2.5"/><path d="M985,872V913" stroke="#3a4a55" stroke-width="1.8"/>
+<!-- MA3 -->
+<rect x="1180" y="98" width="1400" height="54" fill="#E87D2E"/>
+<text x="1896" y="135" text-anchor="middle" font-size="28" font-weight="800" fill="#fff">MA3 – MANICA A TRE QUARTI</text>
+<rect x="1180" y="152" width="1400" height="54" fill="#FCE1CC"/>
+<g font-size="29" fill="#333" text-anchor="middle"><text x="1323" y="190">Aspetto grafico</text><text x="1753" y="190">Metodo di trasformazione</text><text x="2313" y="190">Mappa e sagome</text></g>
+<path d="M1180,206H2576M1467,152V1259M2027,152V1259M1180,1259H2576M1180,98V1259" stroke="#777" stroke-width="2.5" fill="none"/>
+<g font-size="28.3" fill="#222">
+<text x="1483" y="243">1) Utilizzare la manica della giacca base</text><text x="1510" y="278">riportando la linea del diritto filo.</text>
+<text x="1483" y="312">2) Assegnare il punto A alla sommità della</text><text x="1510" y="347">cupola, i punti B e C sul fondo della so-</text><text x="1510" y="381">pramanica e i punti D e E sul fondo della</text><text x="1510" y="416">sottomanica.</text>
+<text x="1483" y="450">3) Entità del segmento A-A1 = 45 cm.</text>
+<text x="1483" y="485">4) Dal punto A1 inviare due perpendicolari</text><text x="1510" y="520">alla linea del diritto filo sino a incontrare</text><text x="1510" y="555">la linea perimetrale della sopramanica.</text><text x="1510" y="589">Alle intersezioni assegnare i punti A2</text><text x="1510" y="623">e A3.</text>
+<text x="1483" y="658">5) Misurare la distanza tra i punti B e A2 e</text><text x="1510" y="693">riportarla sulla sottomanica a partire dal</text><text x="1510" y="727">punto D per ottenere il punto D1.</text>
+<text x="1483" y="762">6) Misurare la distanza fra i punti A3 e C e</text><text x="1510" y="796">riportarla sulla sottomanica, a partire dal</text><text x="1510" y="830">punto E per ottenere il punto E1.</text>
+<text x="1483" y="866">7) Unire D1 con E1.</text></g>
+<!-- giacca -->
+<g fill="none" stroke="#444" stroke-width="4">
+<path d="M1242,520 Q1244,482 1270,478 L1298,510 L1354,528 L1415,742 Q1418,810 1408,878 L1352,868 L1360,974 L1272,972 Q1268,860 1265,780 Q1290,640 1346,618"/>
+<path d="M1242,520 L1296,510M1248,522V740Q1236,780 1232,850 Q1244,900 1242,990"/>
+<path d="M1354,530 Q1370,640 1352,720 Q1340,800 1350,864 M1346,618 Q1330,700 1332,770 Q1334,830 1358,868"/>
+<path d="M1352,780 L1370,770"/></g>
+<!-- mappe -->
+<g fill="none" stroke="#666" stroke-width="2.2">
+<path d="M2255,244 Q2220,250 2200,300 Q2192,340 2184,365 Q2166,380 2168,400 Q2178,500 2182,560 Q2190,620 2188,637 L2318,650 Q2316,550 2318,500 Q2326,380 2322,300 Q2330,300 2332,288 Q2290,250 2255,244Z"/>
+<path d="M2433,296 Q2432,350 2395,380 Q2350,376 2336,376 L2350,640 L2458,650 Q2464,550 2460,440 Q2450,350 2433,296Z"/>
+<path d="M2188,637 L2318,650 M2350,640 L2458,650"/></g>
+<g fill="none" stroke="#e03040" stroke-width="2.2" stroke-dasharray="5 4"><path d="M2255,246V780M2187,640L2182,764L2314,780L2320,650M2397,380V775M2350,640V774L2448,782L2456,650"/></g>
+<g font-size="26" fill="#12a4d0"><text x="2236" y="268">A</text><text x="2154" y="633">A2</text><text x="2223" y="637">A1</text><text x="2285" y="640">A3</text><text x="2356" y="637">D1</text><text x="2428" y="640">E1</text></g>
+<g font-size="26" fill="#333"><text x="2166" y="777">B</text><text x="2312" y="787">C</text><text x="2350" y="768">D</text><text x="2432" y="775">E</text></g>
+<text x="2343" y="270" font-size="27" fill="#777">Mappe</text><text x="2334" y="854" font-size="27" fill="#777">Sagome</text>
+<g fill="#222"><circle cx="2187" cy="638" r="3.5"/><circle cx="2255" cy="643" r="3.5"/><circle cx="2318" cy="649" r="3.5"/><circle cx="2350" cy="640" r="3.5"/><circle cx="2458" cy="649" r="3.5"/><circle cx="2255" cy="246" r="3.5"/></g>
+<path d="M2246,815 C2290,820 2310,845 2320,864 C2327,900 2328,950 2327,1000 C2326,1070 2322,1150 2316,1221 L2176,1207 C2168,1180 2164,1130 2160,1090 C2155,1040 2150,990 2152,950 C2165,935 2175,925 2180,915 L2183,902 C2185,880 2195,845 2210,830 C2222,820 2236,815 2246,815Z" fill="#00A8E4" stroke="#33505f" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M2245,815v8M2178,900l8,3M2180,907l7,3" stroke="#fff" stroke-width="2.5"/>
+<path d="M2433,864 C2432,900 2420,940 2385,953 C2365,960 2345,953 2336,950 C2342,1030 2348,1130 2348,1211 L2457,1215 C2462,1130 2464,1050 2460,1000 C2452,950 2440,900 2433,864Z" fill="#00A8E4" stroke="#33505f" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M2241,961V1116M2400,1037V1130" stroke="#3a4a55" stroke-width="2"/>
+</g></svg>

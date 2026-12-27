@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 729" width="1600" height="729" font-family="Figtree, sans-serif">
+<rect width="1600" height="729" fill="#fff"/>
+<g transform="scale(0.6211)" stroke-linejoin="round" stroke-linecap="round">
+<!-- PO1 -->
+<rect x="36" y="35" width="1221" height="1101" fill="#fff" stroke="#777" stroke-width="2.5"/>
+<rect x="36" y="35" width="1221" height="51" fill="#C98A2A"/>
+<text x="646" y="72" text-anchor="middle" font-size="30" font-weight="800" fill="#fff">PO1 – POLSINI SEMPLICI</text>
+<rect x="36" y="86" width="1221" height="51" fill="#FCE1CC"/>
+<g font-size="28" fill="#222" text-anchor="middle"><text x="228" y="122">Aspetto grafico</text><text x="617" y="122">Costruzione del tracciato</text><text x="1035" y="122">Tracciato e sagome</text></g>
+<path d="M36,137H1257M420,86V1136M815,86V1136" stroke="#777" stroke-width="2.5" fill="none"/>
+<g font-size="25" fill="#222">
+<text x="432" y="173">Per costruire il polsino, occorre</text><text x="432" y="206">predisporre un rettangolo.</text><text x="432" y="240">L’altezza è variabile, si propone</text><text x="432" y="273">5 cm.</text><text x="432" y="306">La larghezza prevede la</text><text x="432" y="339">dimensione del polso e il</text><text x="432" y="372">sormonto (18+1,5+1,5 = 21 cm).</text>
+<text x="432" y="438">Il polsino PO1a ha la parte</text><text x="432" y="471">terminale quadrata.</text>
+<text x="432" y="537">Il polsino PO1b presenta la parte</text><text x="432" y="570">terminale arrotondata.</text>
+<text x="432" y="636">Il polsino PO1c ha la parte</text><text x="432" y="669">terminale smussata.</text></g>
+<g font-size="27" fill="#222"><text x="326" y="422">PO1a</text><text x="323" y="736">PO1b</text><text x="323" y="1058">PO1c</text></g>
+<g fill="none" stroke="#111" stroke-width="4">
+<!-- PO1a -->
+<path d="M122,208 Q150,172 182,182 Q210,196 232,184 Q260,172 290,186 Q310,196 337,200 M122,208 Q128,300 138,368 M322,200 Q315,300 300,375 M248,190 Q250,300 244,390 M164,368 L148,396V446H248V395 M248,395H306V446H248 M156,395H300 M138,368 Q150,380 170,392 M290,376 L310,392"/>
+<path d="M183,332 L180,370 L170,375 M299,335 L290,372 L282,378" stroke-width="3"/>
+<path d="M216,418H233" stroke-width="3"/><circle cx="269" cy="421" r="7" stroke-width="3"/>
+<!-- PO1b -->
+<path d="M108,540 Q135,500 165,508 Q200,520 230,500 Q270,490 300,505 Q315,515 322,518 M108,540 Q112,640 124,712 M304,512 Q300,640 288,712 M232,502 Q238,640 238,720 M130,712 V766 H238 V706 M238,706H290V766H238 M126,712H290"/>
+<path d="M168,652 L164,706 M284,676 L274,706" stroke-width="3"/>
+<path d="M200,737H218" stroke-width="3"/><circle cx="253" cy="742" r="7" stroke-width="3"/>
+<path d="M226,706 H240 V766" stroke-width="3"/>
+<!-- PO1c -->
+<path d="M118,850 Q148,812 180,820 Q215,832 245,812 Q280,806 310,822 Q322,830 332,830 M118,850 Q124,950 134,1030 M318,830 Q312,950 296,1030 M243,815 Q250,930 246,1040 M142,1030 V1081 H246 V1025 M246,1025H302V1076H246 M138,1030H300"/>
+<path d="M178,968 L172,1020 M300,990 L284,1024" stroke-width="3"/>
+<path d="M212,1055H230" stroke-width="3"/><circle cx="263" cy="1056" r="7" stroke-width="3"/>
+</g>
+<!-- tracciati -->
+<g fill="#fff" stroke="#888" stroke-width="2">
+<rect x="904" y="181" width="333" height="112"/>
+<path d="M904,338H1237V450H1216Q1230,440 1237,420 M904,338V450H927Q912,440 904,420" />
+<path d="M904,495H1237V606H1213L1237,574 M904,495V606H928L904,574"/></g>
+<g font-size="27" fill="#222" text-anchor="middle"><text x="1070" y="247">Tracciato PO1a</text><text x="1070" y="404">Tracciato PO1b</text><text x="1070" y="561">Tracciato PO1c</text></g>
+<rect x="904" y="654" width="333" height="113" fill="#00B0E8" stroke="#2a6a8a" stroke-width="2"/>
+<path d="M904,813H1237V906Q1237,926 1217,926H924Q904,926 904,906Z" fill="#00B0E8" stroke="#2a6a8a" stroke-width="2"/>
+<path d="M904,973H1237V1058L1210,1087H931L904,1058Z" fill="#00B0E8" stroke="#2a6a8a" stroke-width="2"/>
+<g font-size="28" fill="#fff" text-anchor="middle"><text x="1070" y="720">Sagoma PO1a</text><text x="1070" y="880">Sagoma PO1b</text><text x="1070" y="1040">Sagoma PO1c</text></g>
+<!-- PO2 -->
+<rect x="1341" y="35" width="1221" height="829" fill="#fff" stroke="#777" stroke-width="2.5"/>
+<rect x="1341" y="35" width="1221" height="51" fill="#C98A2A"/>
+<text x="1962" y="72" text-anchor="middle" font-size="30" font-weight="800" fill="#fff">PO2 – POLSINO DOPPIO</text>
+<rect x="1341" y="86" width="1221" height="51" fill="#FCE1CC"/>
+<g font-size="28" fill="#222" text-anchor="middle"><text x="1538" y="122">Aspetto grafico</text><text x="1921" y="122">Costruzione del tracciato</text><text x="2342" y="122">Tracciato e sagoma</text></g>
+<path d="M1341,137H2562M1734,86V864M2108,86V864" stroke="#777" stroke-width="2.5" fill="none"/>
+<g font-size="24" fill="#222">
+<text x="1747" y="173">Per costruire il polsino</text><text x="1747" y="208">doppio, occorre un rettangolo</text><text x="1747" y="243">avente la stessa altezza e</text><text x="1747" y="278">il doppio del polsino.</text><text x="1747" y="313">Se l’altezza è elevata, occorre</text><text x="1747" y="348">considerare una larghezza</text><text x="1747" y="383">superiore perché va a coprire</text><text x="1747" y="418">una parte di braccio di</text><text x="1747" y="453">dimensioni superiori.</text></g>
+<g fill="none" stroke="#111" stroke-width="4">
+<path d="M1439,318 Q1460,342 1490,330 Q1520,314 1550,320 Q1580,330 1590,320 Q1600,304 1630,306 Q1650,314 1672,344 M1439,318 Q1456,400 1460,500 Q1462,540 1462,580 M1640,340 Q1646,450 1636,560 M1582,306 Q1570,400 1568,440 L1560,580 M1462,580 H1630 M1462,520 H1638 M1530,520V580 M1578,520V576"/>
+<path d="M1552,372 L1570,368 L1572,400 L1550,520" stroke-width="3"/>
+<path d="M1572,388 L1550,520 M1560,420 L1540,520" stroke-width="2" stroke-dasharray="4 4"/></g>
+<g fill="none" stroke="#222" stroke-width="2" stroke-dasharray="5 4"><path d="M1466,527H1520M1580,527H1630M1500,553H1520M1590,550H1625M1544,372V520"/></g>
+<g fill="none" stroke="#111" stroke-width="3"><path d="M1480,496 L1492,516 M1612,494 L1624,516 M1488,544 H1505"/></g>
+<rect x="2188" y="152" width="294" height="297" fill="#fff" stroke="#888" stroke-width="2"/>
+<path d="M2345,152 L2336,449 M2345,152 L2353,449" fill="none" stroke="#888" stroke-width="2"/>
+<g font-size="28" fill="#222" text-anchor="middle"><text x="2335" y="520">Tracciato</text><text x="2335" y="587">Tracciato</text><text x="2335" y="841">Sagoma</text></g>
+<rect x="2184" y="618" width="303" height="183" fill="#00B0E8" stroke="#2a6a8a" stroke-width="2"/>
+</g></svg>

@@ -1,10 +1,11 @@
 # RAPPORTO DI REVISIONE · Laboratori tecnologici ed esercitazioni · «Lavorazione»
 Tag `moda-laboratori-III-IV-lez16` · docente: Prof.ssa Caputi · 23/12
 
-## 1. Stato della consegna
-- **Parte 1 CONSEGNATA** (sigla, copertina, introduzione, argomenti 1–3: allacciature, colletti, maniche e polsini).
-- **Parte 2 NON consegnata.** È montata e codificata, ma due voci Kore sono sbagliate e la master le deve rifare: `A4_APPR` (la prof dice «scostamento di 2,5 cm», la voce dice solo «due centimetri»: manca «e mezzo») e `A4_INS` (la voce ripete due volte «funzionale ed estetico, l'atteggiamento funzionale ed estetico»). Richiesta già inviata con `--serve_master`. Quando arrivano sostituisco solo quelle due schede, ricodifico e consegno la Parte 2 (con compiti, glossario, verifica, mappe finali).
-- Durata Parte 1: 51,6 minuti. Parte 2: circa 37,7 minuti (sotto i 50: il materiale della prof è questo, non si allunga e non si inventa).
+## 1. Stato della consegna (aggiornato 27/12)
+- **Parte 1 e Parte 2 CONSEGNATE.** Parte 1: sigla, copertina, introduzione, argomenti 1–3 (51,6 min). Parte 2: spiegone della Parte 1, argomenti 4–5 (spacchi e tasche; cicli di confezione), glossario, ripasso finale, mappa finale, verifica di sbarramento (12 domande, soglia 80%, `verifica_finale.json`), sigla finale, intro Compiti e compiti (37,7 min: sotto i 50, il materiale della prof è questo, non si allunga).
+- Voci `A4_APPR` e `A4_INS` rifatte dalla master il 27/12 e montate. Trascritte con la mia trascrizione: `A4_INS` giusta; `A4_APPR` ora dice «scostamento di 2,5 cm» come la prof. **Non verificato:** la trascrizione legge «sormonto consigliato è di 4,5 cm» dove il testo approvato dice «quattro centimetri»; la durata della parola (circa 0,9 s) è quella di «quattro centimetri» e il «,5» sembra un errore di ascolto, ma va riascoltata dalla master.
+- **Tavole del libro della prof ridisegnate a mano in SVG** (30 tavole, 3 agenti disegnatori; tutte le scene con figure rifatte in Parte 1 e Parte 2). Dettagli nella sezione 9.
+- Misure audio: Parte 1 −16,0 LUFS, picco vero −1,6 dBTP; Parte 2 −16,1 LUFS, −1,8 dBTP. Formato 1920×1080 30 fps. Pesi 236 MB e 223 MB. `controllo_rapido`: ESITO OK per entrambe, nessuna pausa muta, nessuna schermata ferma oltre 3 minuti, nome del docente mai nel piè di pagina (Parte 2: il titolo «0/1 parole» è normale: la Parte 2 non ha copertina).
 
 ## 2. Misure Parte 1 (video finale `Laboratori_Lez16_Parte1_1080p.mp4`)
 | Controllo | Esito |
@@ -46,6 +47,16 @@ Le ultime parole sono quelle della trascrizione automatica (può avere errori di
 | A3b | 1 | 48:13.0 | «…a perdere ovviamente qualità e quindi valore economico.» | sì (frase intera sul testo) |
 | A3c | 1 | 49:53.8 | «…rivoltato dritto per concedere una parte estetica maggiore.» | sì (frase intera sul testo) |
 
+### Parte 2 (fine di ogni pezzo del docente)
+| Pezzo | Parte | Fine nel video (min:s) | Ultime parole del prof (dalla trascrizione) | Frase finita |
+|---|---|---|---|---|
+| A4a | 2 | 8:00.7 | «…ad ottenere un effetto pulito nella resa finale.» | sì (frase intera sul testo) |
+| A4b | 2 | 13:54.5 | «…attraverso l'utilizzo di una cugitura lineare di precisione.» | sì (frase intera sul testo) |
+| A5a | 2 | 18:27.7 | «…sezioni che vanno a completare il capo stesso.» | sì (frase intera sul testo) |
+| A5b | 2 | 23:02.2 | «…consegnare il capo precedentemente richiesto o comunque ordinato.» | sì (frase intera sul testo) |
+| A5c | 2 | 28:34.1 | «…quale abbiamo bisogno comunque ci vengono appunto richiesti.» | sì (frase intera sul testo) |
+
+
 ## 4. Tagli proposti per Sara (non eseguiti)
 Non ho tolto nulla oltre alle pause. Nella parlata della prof restano incespicamenti che si possono tagliare solo se Sara lo decide: «quando abbiamo a che fare con gli abiti. Scusatemi,…» (segmenti 104–105 della trascrizione), un «Um» a 119 s, «Quisto» a 2335 s (tempi dell'originale).
 
@@ -71,3 +82,10 @@ Mappe: stesse strutture e parole della prof, ridisegnate in vettoriale, colori B
 ## 8. Dispensa e mappe
 - `Dispensa_Lavorazione_Parte1.pdf`: A4 orizzontale, 69 pagine identiche al video, strato di testo invisibile; copertina con solo materia e titolo.
 - `Mappe_Lavorazione.pdf`: A4 orizzontale, copertina con «MAPPE», materia e titolo.
+
+## 9. Tavole ridisegnate in vettoriale (decisione di Sara, 27/12)
+- 30 tavole in `tavole_svg/pNN.svg`: linee vere (`path`, `line`, `rect`), testo vero in Figtree, nessuna immagine incorporata (controllato: 0 `<image>`). Colori originali. Disegnate a mano (nessun tracciamento automatico) da 3 agenti; le scene sono state rese di nuovo con le tavole SVG (sia Parte 1 sia Parte 2); durante le tavole larghe le «Parole chiave» si nascondono per non sovrapporsi.
+- **Controllo da un agente separato** (non ha disegnato): 1° controllo a 4× su 30 tavole: 14 OK, 16 da correggere; correzioni; 2° controllo a 4×: 28 OK, 2 da correggere (p06, p22) più 3 difetti nuovi (p36, p37, p42); correzioni; 3° controllo su queste 5 pagine: tutte OK. Rapporti: `controllo_4x.md`, `controllo_4x_bis.md`, `controllo_4x_ter.md`; log dei disegnatori `log_A.md`, `log_B.md`, `log_C.md` (refusi corretti per pagina e scritte dubbie).
+- **Non verificato:** il «controllo al millesimo» è fatto **a vista**, non con misura strumentale: rette strutturali entro circa 1,5–3 px; curve di schizzi e sagome spesso oltre i 2 px (stimate fino a circa 10 px nei casi peggiori, giudicate minori). Il carattere Figtree sostituisce il serif della sorgente (larghezze diverse, righe adattate). Bordi ondulati e ricci più regolari dell'originale; ferro da stiro e forbici più semplici; p51 maniche e polsini più angolari; p08/p09 fase 4 e p18 (pizzo) al limite.
+- **Scritte ricostruite perché illeggibili nella sorgente (da confermare alla master o sul PDF della prof):** p06 righe grigie sotto AL2d/e/f; p17 «G3»/«C4 e C3»; p18 tutto COs3; p29 MA4 e MA5 («1.5-5 cm»); p31 PO2; p35 didascalie; p42 «Fused interfacing» (sorgente «Pused»), fase 1 e «TAGLIARE CENTRETO»; p48 «Stirare le punte» (sorgente «Slicare»); p50 operazioni 24, 25, 28, 29, 33; p49 «del davanti destro» (sorgente «dei davanti destro»: correzione grammaticale). p03: ultima riga «Tf1» (ingrandendo la sorgente). p25: tolta una riga duplicata della sorgente. Numeri e misure sono come nella sorgente.
+- p08 e p09 contengono la stessa tavola (una a scala diversa).

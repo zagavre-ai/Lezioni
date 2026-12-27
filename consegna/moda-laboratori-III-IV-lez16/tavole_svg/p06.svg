@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 985" width="1600" height="985" font-family="Figtree, sans-serif">
+<defs>
+<g id="btn"><path d="M0,-14 L7,0 L0,14 L-7,0Z" fill="#1d3557" stroke="#222" stroke-width="2"/><path d="M0,-8 L3,0 L0,8 L-3,0Z" fill="#6aa0d8"/></g>
+<path id="clip" d="M0,0 H170 a14,14 0 0 1 0,28 H12 a8,8 0 0 1 0,-16 H172" fill="none" stroke="#333" stroke-width="3"/>
+<path id="pat" d="M0,12 L82,0 L92,34 Q96,50 100,70 Q112,90 126,100 L126,205 L0,205Z" fill="none"/>
+</defs>
+<rect width="1600" height="985" fill="#fff"/>
+<g transform="scale(0.648)" stroke-linejoin="round">
+<!-- DUBBIO: righe grigie AL2d/e/f illeggibili nella sorgente, testo minimo ricostruito -->
+<!-- LEFT PANEL -->
+<rect x="2" y="8" width="1219" height="1497" fill="#fff" stroke="#777" stroke-width="3"/>
+<rect x="2" y="8" width="1219" height="43" fill="#E5793A"/>
+<text x="611" y="37" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">AL2 – ALLACCIATURA RIGIRATA SU SE STESSA</text>
+<rect x="2" y="51" width="1219" height="41" fill="#FCE1CC" stroke="#777" stroke-width="2"/>
+<g font-size="22" font-weight="600" fill="#333" text-anchor="middle"><text x="124" y="78">Aspetto grafico</text><text x="490" y="78">Costruzione della mappa</text><text x="977" y="78">Mappa</text></g>
+<path d="M246,51V503M733,51V503M2,92H1221" stroke="#777" stroke-width="2.5"/>
+<rect x="2" y="503" width="1219" height="42" fill="#E5793A"/>
+<text x="611" y="531" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">Ciclo di confezione</text>
+<rect x="2" y="545" width="1219" height="42" fill="#FCE1CC" stroke="#777" stroke-width="2"/>
+<g font-size="23" font-weight="600" fill="#333" text-anchor="middle"><text x="246" y="573">Numero e descrizione delle fasi</text><text x="733" y="573">Schizzo delle fasi</text><text x="1099" y="573">Attrezzatura</text></g>
+<path d="M489,545V1505M977,545V1505M2,817H1221M2,1047H1221M2,1277H1221" stroke="#777" stroke-width="2.5"/>
+<g font-size="22" fill="#333">
+<text x="258" y="120">AB</text><text x="352" y="120">Centro davanti.</text>
+<text x="258" y="148">AC BD</text><text x="352" y="148">Sormonto.</text>
+<text x="258" y="175">CE DF</text><text x="352" y="175">Doppio dal sormonto.</text>
+<text x="258" y="203">EG FH</text><text x="352" y="203">Doppio dal sormonto.</text>
+<text x="15" y="614">Per tutte le varianti</text><text x="15" y="642">1) Piegare sulle tacche esterne</text><text x="40" y="670">(segmento EF)</text>
+<text x="15" y="844">Per tutte le varianti</text><text x="15" y="872">2) Piegare sulla seconda serie di tacche</text><text x="40" y="900">(segmento CD)</text>
+<text x="15" y="1074">Per le varianti b, c, e, f</text><text x="15" y="1102">3) Impunturare il sormonto esterno</text>
+<text x="15" y="1304">Per le varianti c, f</text><text x="15" y="1332">4) Impunturare il sormonto interno</text>
+<text x="989" y="614" font-weight="600">Ferro da stiro</text><text x="989" y="844" font-weight="600">Ferro da stiro</text>
+<text x="989" y="1074" font-weight="600">Lineare punto 301</text><text x="989" y="1304" font-weight="600">Lineare punto 301</text>
+</g>
+<!-- aspetto grafico vest -->
+<path d="M32,149 L84,133 C90,148 99,160 127,165 C143,164 151,148 152,130 L205,148 Q196,190 208,215 Q196,260 204,300 Q196,350 206,400 Q200,430 206,445 L128,452 L40,452 Q44,420 36,400 Q42,350 36,300 Q44,260 38,225 Q44,190 32,148Z" fill="#a9d6f2" stroke="#2b4a6b" stroke-width="3"/>
+<path d="M126,170 Q130,300 127,452" fill="none" stroke="#111" stroke-width="3"/>
+<g><ellipse cx="116" cy="176" rx="7" ry="11" fill="#cfe6f6" stroke="#444" stroke-width="2.2"/><ellipse cx="116" cy="176" rx="3.5" ry="7" fill="#fff" stroke="#444" stroke-width="1.6"/><ellipse cx="116" cy="239" rx="7" ry="11" fill="#cfe6f6" stroke="#444" stroke-width="2.2"/><ellipse cx="116" cy="239" rx="3.5" ry="7" fill="#fff" stroke="#444" stroke-width="1.6"/><ellipse cx="112" cy="305" rx="7" ry="11" fill="#cfe6f6" stroke="#444" stroke-width="2.2"/><ellipse cx="112" cy="305" rx="3.5" ry="7" fill="#fff" stroke="#444" stroke-width="1.6"/><ellipse cx="111" cy="367" rx="7" ry="11" fill="#cfe6f6" stroke="#444" stroke-width="2.2"/><ellipse cx="111" cy="367" rx="3.5" ry="7" fill="#fff" stroke="#444" stroke-width="1.6"/></g>
+<!-- mappa -->
+<path d="M975,131 L1070,153 Q1056,230 1060,270 Q1070,290 1090,296 L1090,441 L876,441 L876,181 Q950,181 975,131Z" fill="none" stroke="#7a5560" stroke-width="2"/>
+<g stroke="#7a5560" stroke-width="2"><path d="M876,181V441M896,181V441M916,181V441M930,181V441"/></g>
+<g font-size="20" fill="#3a8fc4"><text x="868" y="176">G</text><text x="890" y="176">E</text><text x="912" y="176">C</text><text x="928" y="176">A</text><text x="868" y="462">H</text><text x="890" y="462">F</text><text x="910" y="462">D</text><text x="926" y="462">B</text></g>
+<g fill="#7a5560"><circle cx="876" cy="181" r="3"/><circle cx="896" cy="181" r="3"/><circle cx="916" cy="181" r="3"/><circle cx="930" cy="181" r="3"/><circle cx="876" cy="441" r="3"/><circle cx="896" cy="441" r="3"/><circle cx="916" cy="441" r="3"/><circle cx="930" cy="441" r="3"/></g>
+<!-- schizzi fasi -->
+<g fill="none" stroke="#7a5560" stroke-width="2.2">
+<path d="M722,602 L783,616 Q772,690 778,700 Q790,708 796,712 L796,802 L672,802 L672,640 Q683,640 686,632 Q712,626 722,602Z"/><path d="M672,795 Q680,795 681,801"/>
+<path d="M737,831 L776,841 Q764,900 770,918 Q788,930 790,938 L790,1031 L678,1031 L678,864 Q716,862 737,831Z"/>
+<path d="M737,1062 L777,1072 Q765,1130 771,1150 Q788,1158 791,1168 L791,1260 L678,1260 L678,1094 Q716,1092 737,1062Z"/><path d="M699,1094V1260"/>
+<path d="M737,1292 L777,1302 Q765,1360 771,1380 Q788,1388 791,1398 L791,1491 L678,1491 L678,1324 Q716,1322 737,1292Z"/><path d="M699,1324V1491"/>
+</g>
+<path d="M680,1324V1491" stroke="#c96" stroke-width="1.5" stroke-dasharray="3 3"/>
+<!-- RIGHT PANEL -->
+<rect x="1271" y="24" width="1187" height="1466" fill="#fff" stroke="#777" stroke-width="3"/>
+<rect x="1271" y="24" width="1187" height="42" fill="#E5793A"/>
+<text x="1866" y="52" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">VARIANTI DI AL2</text>
+<rect x="1271" y="66" width="1187" height="118" fill="#FCE1CC"/>
+<rect x="1271" y="747" width="1187" height="173" fill="#FCE1CC"/>
+<path d="M1668,66V1490M2064,66V1490M1271,184H2458M1271,747H2458M1271,920H2458" stroke="#777" stroke-width="2.5"/>
+<g font-size="23" fill="#222" text-anchor="middle">
+<text x="1470" y="93" font-weight="700">AL2a</text><text x="1470" y="121">Allacciatura rigirata sul rovescio</text>
+<text x="1866" y="93" font-weight="700">AL2b</text><text x="1866" y="121">Allacciatura rigirata sul rovescio</text><text x="1866" y="147">con una impuntura che blocca</text><text x="1866" y="173">il sormonto interno</text>
+<text x="2261" y="93" font-weight="700">AL2c</text><text x="2261" y="121">Allacciatura rigirata sul rovescio</text><text x="2261" y="147">e impunturata da ambedue i lati</text>
+<text x="1470" y="775" font-weight="700">AL2d</text><text x="1470" y="817">Allacciatura rigirata sul diritto</text>
+<text x="1866" y="775" font-weight="700">AL2e</text><text x="1866" y="801">Allacciatura rigirata sul diritto</text><text x="1866" y="828">con una impuntura che blocca</text><text x="1866" y="855">il sormonto interno</text>
+<text x="2261" y="775" font-weight="700">AL2f</text><text x="2261" y="801">Allacciatura rigirata sul diritto</text><text x="2261" y="828">e impunturata da ambedue i lati</text>
+</g>
+<g font-size="20" fill="#666" text-anchor="middle">
+<text x="1470" y="850">Eseguibile con tessuto uguale diritto e</text><text x="1470" y="872">senza rovescio o con tessuto double face</text>
+<text x="1866" y="884">Eseguibile con tessuto uguale diritto e</text><text x="1866" y="906">senza rovescio o con tessuto double face</text>
+<text x="2261" y="858">Eseguibile con tessuto uguale diritto e</text><text x="2261" y="880">senza rovescio o con tessuto double face</text>
+</g>
+<!-- giacche varianti -->
+<g fill="#a9d6f2" stroke="#2f3a4a" stroke-width="4">
+<path d="M1383,252 L1480,222 L1493,258 Q1520,272 1550,282 L1560,627 L1398,630 Q1406,580 1394,540 Q1404,500 1388,470 Q1400,430 1390,390 Q1400,350 1382,310 Q1390,280 1383,252Z"/>
+<path d="M1785,248 L1882,218 L1895,256 Q1925,270 1952,278 L1957,625 L1798,626 Q1806,580 1792,540 Q1804,500 1788,470 Q1800,430 1790,390 Q1800,350 1780,310 Q1790,280 1785,248Z"/>
+<path d="M2163,252 L2262,218 L2275,256 Q2305,270 2335,278 L2352,625 L2194,628 Q2204,580 2190,540 Q2200,500 2186,470 Q2198,430 2186,390 Q2198,350 2168,310 Q2178,280 2163,252Z"/>
+<path d="M1370,992 L1478,958 L1492,996 Q1530,1004 1558,1012 L1562,1385 L1393,1388 Q1402,1340 1386,1300 Q1398,1260 1380,1220 Q1394,1170 1382,1130 Q1392,1090 1370,992Z"/>
+<path d="M1782,984 L1892,950 L1908,998 L1968,1022 L1960,1385 L1800,1385 Q1808,1340 1790,1300 Q1802,1260 1780,1220 Q1794,1170 1782,1130 Q1792,1090 1782,984Z"/>
+<path d="M2160,986 L2268,950 L2282,996 L2338,1012 L2358,1380 L2188,1384 Q2198,1340 2182,1300 Q2194,1260 2176,1220 Q2188,1170 2166,1130 Q2178,1090 2160,986Z"/>
+</g>
+<g fill="none" stroke="#2f3a4a" stroke-width="3"><path d="M1500,996V1385"/><path d="M1515,1000V1385"/></g>
+<g fill="none" stroke="#222" stroke-width="3" stroke-dasharray="14 8"><path d="M1905,278V625"/><path d="M2294,272V625"/><path d="M2336,282V625"/></g>
+<g fill="none" stroke="#222" stroke-width="3" stroke-dasharray="10 8"><path d="M2300,1030V1380M2338,1020V1380"/></g>
+<g fill="none" stroke="#d1202f" stroke-width="5" stroke-dasharray="3 2"><path d="M1910,1004V1385"/><path d="M2288,1000L2335,1014M2288,1000V1380"/></g>
+<g fill="none" stroke="#2f3a4a" stroke-width="3" stroke-dasharray="14 8"><path d="M1925,1040V1370"/></g>
+<use href="#btn" x="1535" y="320"/><use href="#btn" x="1534" y="441"/><use href="#btn" x="1536" y="580"/>
+<use href="#btn" x="1933" y="316"/><use href="#btn" x="1933" y="441"/><use href="#btn" x="1934" y="576"/>
+<use href="#btn" x="2315" y="320"/><use href="#btn" x="2321" y="446"/><use href="#btn" x="2328" y="581"/>
+<use href="#btn" x="1529" y="1065"/><use href="#btn" x="1533" y="1199"/><use href="#btn" x="1540" y="1339"/>
+<use href="#btn" x="1938" y="1054"/><use href="#btn" x="1939" y="1188"/><use href="#btn" x="1937" y="1324"/>
+<use href="#btn" x="2316" y="1050"/><use href="#btn" x="2321" y="1184"/><use href="#btn" x="2329" y="1326"/>
+<!-- sezioni (graffette) -->
+<g fill="none" stroke="#333" stroke-width="3">
+<path d="M1388,677H1530Q1560,677 1561,690Q1560,703 1530,703H1512Q1508,696 1514,694H1550"/>
+<path d="M1790,677H1925Q1960,677 1961,690Q1960,703 1925,703H1912Q1908,696 1914,694H1945M1914,665V712"/>
+<path d="M2190,677H2325Q2362,677 2363,690Q2362,703 2325,703H2312Q2308,696 2314,694H2345M2318,665V712M2334,665V712"/>
+<path d="M1392,1451H1535Q1565,1451 1566,1438Q1565,1425 1535,1425H1512Q1508,1432 1514,1434H1550"/>
+<path d="M1790,1451H1925Q1962,1451 1963,1438Q1962,1425 1925,1425H1912Q1908,1432 1914,1434H1945M1914,1415V1462"/>
+<path d="M2190,1451H2325Q2362,1451 2363,1438Q2362,1425 2325,1425H2312Q2308,1432 2314,1434H2345M2318,1415V1462M2334,1415V1462"/>
+</g>
+</g></svg>
