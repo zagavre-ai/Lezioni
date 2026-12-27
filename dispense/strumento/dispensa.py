@@ -164,6 +164,7 @@ def main():
     ap.add_argument("--materia", required=True); ap.add_argument("--titolo", required=True)
     ap.add_argument("--out", required=True); ap.add_argument("--lavoro", default="lavoro_dispensa")
     ap.add_argument("--scheda", help="scheda_pubblicazione_ParteN.json: titoli esatti degli argomenti")
+    ap.add_argument("--mappe-out", help="PDF delle mappe (copertina MAPPE, indice, una mappa per pagina)")
     ap.add_argument("--solo-elenco", action="store_true", help="scrive solo l'elenco delle schermate")
     a = ap.parse_args()
 
@@ -198,57 +199,81 @@ def main():
         tit = [x["titolo"] for x in json.load(open(a.scheda))["argomenti"]]
         if len(tit) == len(arg):
             arg = [(i, tit[j]) for j, (i, _) in enumerate(arg)]
-    c = canvas.Canvas(a.out, pagesize=(A4W, A4H))
-    c.setTitle("%s · %s" % (a.materia, a.titolo))
-    c.setAuthor("Centro Studi Telesio")
-    c.setSubject(a.materia)
-    # pagine: 1 copertina, 2 indice, poi le schermate (la copertina del video è la prima schermata)
-    n_ind = 2
-    dest = {}
-    def pagina_schermata(i, num):
-        im, righe, ty, k = pagine[i]
+    titolo_di = dict(arg)
+
+    # le mappe vanno in un PDF a parte; la dispensa ha tutto il resto
+    corrente, voci_mappe, mappe = "", [], []
+    dispensa = []
+    for i, p in enumerate(pagine):
+        ty, k = p[2], p[3]
+        if ty == "T":
+            corrente = titolo_di.get(i, "")
+        if ty == "M" or k == "MAPFIN":
+            mappe.append(p)
+            voci_mappe.append(("Mappa della lezione" if k == "MAPFIN" else corrente, len(mappe) - 1))
+        else:
+            dispensa.append(p)
+    pos_disp = {id(p): n - 1 for n, p in enumerate(dispensa)}   # posizione nel corpo (la copertina è la 0)
+    voci_disp = [(titolo_di[i], pos_disp[id(pagine[i])]) for i, _ in arg]
+
+    cop = pagine[0]
+    scrivi(a.out, a, cop, dispensa[1:], "Argomenti", voci_disp, None)
+    if a.mappe_out:
+        scrivi(a.mappe_out, a, cop, mappe, "Mappe", [(t, n) for t, n in voci_mappe], "MAPPE")
+
+
+def scrivi(out, a, cop, corpo, nome_indice, voci, etichetta):
+    c = canvas.Canvas(out, pagesize=(A4W, A4H))
+    c.setTitle("%s · %s%s" % (a.materia, a.titolo, " · MAPPE" if etichetta else ""))
+    c.setAuthor("Centro Studi Telesio"); c.setSubject(a.materia)
+
+    def schermata(p, num):
+        im, righe = p[0], p[1]
         x0, y0 = MARG, (A4H - SH) / 2 + 4 * mm
         buf = io.BytesIO(); im.save(buf, "JPEG", quality=82, optimize=True, subsampling=0); buf.seek(0)
         c.drawImage(ImageReader(buf), x0, y0, SW, SH)
+        c.saveState()
         testo_invisibile(c, righe, x0, y0, SW, SH, im.width, im.height)
+        c.restoreState()
         piede(c, a.materia, num)
+        return x0, y0
 
-    # copertina
-    pagina_schermata(0, 1)
+    x0, y0 = schermata(cop, 1)
+    if etichetta:   # scritta «MAPPE» sulla copertina, sotto la materia
+        c.setFillColorRGB(1, 0.9, 0); c.setFont("Helvetica-Bold", 34)
+        c.drawString(x0 + 14 * mm, y0 + SH * 0.50, etichetta)
     c.bookmarkPage("p1"); c.addOutlineEntry("Copertina", "p1", 0)
     c.showPage()
-    # indice
     c.setFillColorRGB(*BLU); c.setFont("Helvetica-Bold", 30)
-    c.drawString(MARG, A4H - MARG - 12 * mm, "Argomenti")
+    c.drawString(MARG, A4H - MARG - 12 * mm, nome_indice)
     c.setStrokeColorRGB(1, 0.9, 0); c.setLineWidth(2.5)
     c.line(MARG, A4H - MARG - 17 * mm, MARG + 40 * mm, A4H - MARG - 17 * mm)
-    voci = [(j, i, txt) for j, (i, txt) in enumerate(arg)]
     y = A4H - MARG - 36 * mm
-    for j, i, txt in voci:
-        num = i + 2   # pagina 1 copertina, 2 indice, poi pagine[1:]
+    for j, (txt, pos) in enumerate(voci):
+        num = pos + 2      # copertina = 1, indice = 2, poi le pagine del corpo
         c.setFillColorRGB(*BLU); c.setFont("Helvetica-Bold", 16)
         c.drawString(MARG, y, "%d" % (j + 1))
         c.setFillColorRGB(*BLU_NOTTE); c.setFont("Helvetica", 16)
         c.drawString(MARG + 10 * mm, y, txt)
         c.setFont("Helvetica-Bold", 16)
         c.drawRightString(A4W - MARG, y, "pagina %d" % num)
-        c.linkRect("", "arg%d" % j, (MARG, y - 3 * mm, A4W - MARG, y + 7 * mm), relative=0)
+        c.linkRect("", "voce%d" % j, (MARG, y - 3 * mm, A4W - MARG, y + 7 * mm), relative=0)
         c.setStrokeColorRGB(0.85, 0.88, 0.93); c.setLineWidth(0.5)
         c.line(MARG, y - 4 * mm, A4W - MARG, y - 4 * mm)
         y -= 14 * mm
     piede(c, a.materia, 2)
-    c.bookmarkPage("p2"); c.addOutlineEntry("Argomenti", "p2", 0)
+    c.bookmarkPage("p2"); c.addOutlineEntry(nome_indice, "p2", 0)
     c.showPage()
-    nxt = {i: j for j, i, _ in voci}
-    for i in range(1, len(pagine)):
-        num = i + 2
-        if i in nxt:
-            c.bookmarkPage("arg%d" % nxt[i])
-            c.addOutlineEntry(voci[nxt[i]][2], "arg%d" % nxt[i], 0)
-        pagina_schermata(i, num)
+    ancore = {pos: j for j, (_, pos) in enumerate(voci)}
+    for q, p in enumerate(corpo):
+        pos = q   # posizione 0-based nel corpo
+        if pos in ancore:
+            j = ancore[pos]
+            c.bookmarkPage("voce%d" % j); c.addOutlineEntry(voci[j][0], "voce%d" % j, 0)
+        schermata(p, q + 3)
         c.showPage()
     c.save()
-    print("scritto", a.out, os.path.getsize(a.out) // 1024, "KB,", len(pagine) + 1, "pagine")
+    print("scritto", out, os.path.getsize(out) // 1024, "KB,", len(corpo) + 2, "pagine")
 
 
 if __name__ == "__main__":
