@@ -1,8 +1,35 @@
 # RAPPORTO DI REVISIONE · Tecnologie, «Tessitura · Parte II» (Prof.ssa Caputi)
 
-Lezione `moda-tecnologie-III-lez05`, una sola Parte. **Riconsegna v3 (16/12): voci RIP5, QUIZ_INTRO e COMPITI montate, compiti in coda. Stato: REVISIONATA.**
+Lezione `moda-tecnologie-III-lez05`, una sola Parte. **Riconsegna v4 (mappe della docente inserite). Stato: REVISIONATA.**
+
+## Mappe inserite 27/12
+Le 4 mappe della docente ritrovate da Sara sono nel video, ridisegnate in vettoriale con le sue parole. Il montaggio non è stato rifatto: il video consegnato è copiato senza ricodifica, tagliato sui fotogrammi chiave tra due pezzi; sono state codificate solo le scene nuove. L'audio è ricodificato una volta (AAC 192k).
+
+| Mappa | Titolo | Posizione | Minuto | Durata | Somiglianza voce/testo | Riquadri agganciati alle pause | Ultimi 50 ms |
+|---|---|---|---|---|---|---|---|
+| 1 | Quali sono le tecnologie di produzione alternative? | copre gli argomenti 1, 2 e 3: sta dopo il 3 | 19:12 | 59.9 s | 0.992 | 13/13 | 0.0 |
+| 2 | Come si effettua il controllo qualità dei tessuti? | argomento 4 | 33:24 | 65.6 s | 0.991 | 13/13 | 0.0004 |
+| 3 | Come si garantisce la sicurezza nei reparti di tessitura? | argomento 5 | 42:24 | 64.0 s | 0.903 | 14/14 | 0.0002 |
+| 4 | Quali sono le strutture tessili e come si fa l'analisi tecnica? | argomento 6 | 52:39 | 77.6 s | 0.98 | 12/12 | 0.0001 |
+| FIN | Le mappe della lezione (mappa finale) | dopo il ripasso finale, prima della verifica | 56:34 | 33.4 s | 0.99 | 4/4 | 0.0002 |
+
+- Video: 58.76 min, 217 MB, -16.2 LUFS, picco -1.8 dBTP, controllo rapido **ESITO OK**, nessuna pausa muta oltre 2,5 s. Fotogrammi = durata × 30.
+- Ogni riquadro compare con la sua freccia e resta giallo mentre la voce lo legge; nei riquadri lunghi il giallo segue il gruppo letto. Mappa intera ferma 4 s. Testo minimo 34 px (la legenda è a 26 px).
+- **Titoli scritti da noi:** nessuna mappa aveva una domanda. Le 4 domande usano le parole del riquadro centrale della docente.
+- **Parole:** nessun refuso di ortografia trovato. Le maiuscole dei titoli sono diventate maiuscolo e minuscolo. «Impatto industriale Tolleranze principali:» era su una riga sola: ora sono due righe.
+- **Struttura:** stessi riquadri e stessi collegamenti. Le linee hanno la punta di freccia. Nei rami in alto il titolo è vicino al centro e il contenuto sopra; il riquadro del LART è a sinistra del suo titolo invece che a destra (lì c'è la legenda).
+- **Aggiunta nostra (regola delle sigle):** una riga in basso spiega TNT, dB(A), D.Lgs. e LART. «vs» resta sullo schermo; la voce dice «navetta e maglia».
+- **Mappa finale:** la docente non ne ha fatta una per tutta la lezione. Non è stata inventata: la scena MF ripropone le sue 4 mappe intere, una dopo l'altra, con la loro domanda letta dalla voce.
+- **PDF:** `Tecnologie_Lez5_Mappe.pdf`, A4 orizzontale, vettoriale, testo selezionabile, copertina delle slide con «MAPPE».
+- **Da far vedere alla docente:** nella mappa 1 «Tipologie» (doubleface, imbottiti, laminati, scoppiati) parte dal centro, ma sono tipologie dei tessuti accoppiati: lasciato come nell'originale. Nella mappa 3 le soglie del rumore non riportano i valori di picco e i lux vanno da 100 a 4000 senza il valore 400 che c'è nella lezione: la mappa è più breve, non in contrasto.
+- **Compiti:** controllati = master. Titolo e 5 testi di `compiti.json` coincidono con `mappe/compiti_cucina_tecnologie.json`; la voce COMPITI già montata resta.
+- **Dispensa:** non cambiata; le mappe stanno nel PDF a parte (regola §9).
+- **Voci:** trascritte e confrontate, numeri giusti (81/2008, 65%, 20 °C, 100 e 4000 lux, 80/85/87 dB(A), −4% / +6%). Ogni riquadro si accende sulla pausa giusta. Voci delle mappe a −16,5 LUFS.
+- **Sincronia:** l'audio del video consegnato, dopo ogni inserimento, ha scarto 0,0 ms rispetto alla v3 (5 punti misurati).
+- **NON verificato:** l'ascolto a orecchio delle voci, in particolare Raschel, bobinet, malines, tulle, doubleface, pilling, Martindale, LART.
 
 ## Misure sul video finale
+(versione v3 del 16/12, prima delle mappe; i minuti sotto non contano le scene aggiunte)
 - `Tecnologie_Lez5_Parte1_1080p.mp4`: 1920×1080, 30 fps, 53,75 min, fotogrammi = durata × 30, 202 MB, x264 veryfast CRF 19, AAC 192k 48 kHz. Consegnato a pezzi da 90 MB con sha256.
 - Volume −16,2 LUFS, picco −1,3 dBTP.
 - `controllo_rapido.py`: **ESITO OK** (nessuna pausa muta oltre 2,5 s, nessuna schermata uguale oltre 3 min, piè di pagina senza nome del docente, nessuna fascia sulle schede, titolo in copertina 2/2 parole). Foglio dei fotogrammi guardato: schede blu scuro a tutto schermo, fondo bianco, card intere e gialle.
@@ -47,8 +74,8 @@ Transizioni: `trans.wav` + dissolvenza a ogni cambio di pezzo.
 - Similarità trascrizione/testo 0,96 (scheda master). Non ascoltata a orecchio.
 
 ## Cosa manca per volontà delle regole
-- **Niente mappe** (il PDF del docente non ne ha): ogni argomento chiude con la pillola di ripasso; nessun PDF delle mappe.
-- **Niente spiegone**: una sola Parte (52 min).
+- Mappe: inserite il 27/12 (vedi sopra). Gli argomenti 1 e 2 chiudono con la pillola: la loro mappa è unica con il 3.
+- **Niente spiegone**: una sola Parte.
 
 ## Aggiornamento v3
 - Montati i compiti (vedi sopra); controllo rapido **ESITO OK** (nessuna pausa muta, −16,2 LUFS), scatto jingle quiz +0,004 s su Q1–Q6. Dispensa non cambiata.
@@ -81,4 +108,4 @@ Il docente ha intercalari («Um», «Eh») e qualche esitazione a metà frase (p
 - Per la dispensa non esiste confronto con un lettore di schermo.
 
 ## File consegnati
-Video a pezzi (`.part00–02`) + `.sha256`, `Tecnologie_Lez5_Parte1.vtt`, `timeline_Parte1.json`, `scheda_pubblicazione_Parte1.json`, `quiz_argomenti.json`, `verifica_finale.json`, `test_verifica_prof.xlsx` (originale del docente, non modificato), `Tecnologie_Lez5_Dispensa_Parte1.pdf` (A4 orizzontale, testo invisibile), `controllo_rapido_*.json`, `foglio_fotogrammi_*.jpg`, `misure_prof.json`.
+Video a pezzi (`.part00–02`) + `.sha256`, `Tecnologie_Lez5_Parte1.vtt`, `timeline_Parte1.json`, `scheda_pubblicazione_Parte1.json`, `quiz_argomenti.json`, `verifica_finale.json`, `test_verifica_prof.xlsx` (originale del docente, non modificato), `Tecnologie_Lez5_Mappe.pdf` (mappe, A4 orizzontale), `Tecnologie_Lez5_Dispensa_Parte1.pdf` (A4 orizzontale, testo invisibile), `controllo_rapido_*.json`, `foglio_fotogrammi_*.jpg`, `misure_prof.json`.
