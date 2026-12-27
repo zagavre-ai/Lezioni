@@ -1,0 +1,121 @@
+{
+ "BENV": {
+  "r": 1.0,
+  "durata": 19.28,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A1": {
+  "r": 1.0,
+  "durata": 41.14,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A2a": {
+  "r": 1.0,
+  "durata": 34.88,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A2b": {
+  "r": 0.975,
+  "durata": 32.1,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A3": {
+  "r": 1.0,
+  "durata": 42.83,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A4": {
+  "r": 1.0,
+  "durata": 40.38,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "PONTE": {
+  "r": 1.0,
+  "durata": 2.03,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "R1": {
+  "r": 0.971,
+  "durata": 30.52,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "R2": {
+  "r": 0.982,
+  "durata": 24.87,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "R3": {
+  "r": 0.956,
+  "durata": 29.81,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "R4": {
+  "r": 1.0,
+  "durata": 27.91,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "M1": {
+  "r": 0.976,
+  "durata": 50.15,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "M2": {
+  "r": 0.992,
+  "durata": 68.06,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "M3": {
+  "r": 0.99,
+  "durata": 55.37,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "M4": {
+  "r": 1.0,
+  "durata": 38.49,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "GL": {
+  "r": 0.991,
+  "durata": 62.59,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "COMPITI": {
+  "r": 1.0,
+  "durata": 60.86,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ }
+}
