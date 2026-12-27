@@ -1,0 +1,191 @@
+{
+ "P1_BENVENUTO": {
+  "r": 1.0,
+  "durata": 15.56,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P1_A1_APPROF1": {
+  "r": 0.989,
+  "durata": 36.74,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P1_A1_APPROF2": {
+  "r": 1.0,
+  "durata": 30.65,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P1_A1_RIPASSO": {
+  "r": 1.0,
+  "durata": 23.19,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P1_A2_APPROF": {
+  "r": 0.977,
+  "durata": 30.79,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P1_A2_RIPASSO": {
+  "r": 1.0,
+  "durata": 22.54,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P1_A3_APPROF": {
+  "r": 1.0,
+  "durata": 32.19,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P1_A3_RIPASSO": {
+  "r": 1.0,
+  "durata": 21.2,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P1_A4_APPROF": {
+  "r": 0.988,
+  "durata": 33.76,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P1_A4_RIPASSO": {
+  "r": 1.0,
+  "durata": 19.92,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P1_GLOSSARIO": {
+  "r": 0.983,
+  "durata": 49.96,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P1_RIPASSO_FINALE": {
+  "r": 0.984,
+  "durata": 27.08,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P1_VERIFICA": {
+  "r": 1.0,
+  "durata": 7.74,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P1_RITORNO": {
+  "r": 1.0,
+  "durata": 2.18,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P2_SPIEGONE": {
+  "r": 1.0,
+  "durata": 42.6,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P2_BENVENUTO": {
+  "r": 1.0,
+  "durata": 15.29,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P2_B1_APPROF": {
+  "r": 1.0,
+  "durata": 34.16,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P2_B1_RIPASSO": {
+  "r": 1.0,
+  "durata": 20.1,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P2_B2_APPROF": {
+  "r": 0.984,
+  "durata": 35.96,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P2_B2_RIPASSO": {
+  "r": 1.0,
+  "durata": 20.84,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P2_B3_APPROF": {
+  "r": 1.0,
+  "durata": 35.78,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P2_B3_RIPASSO": {
+  "r": 1.0,
+  "durata": 21.86,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P2_B4_APPROF": {
+  "r": 1.0,
+  "durata": 34.69,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P2_B4_RIPASSO": {
+  "r": 1.0,
+  "durata": 19.44,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P2_GLOSSARIO": {
+  "r": 0.978,
+  "durata": 40.26,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P2_RIPASSO_FINALE": {
+  "r": 1.0,
+  "durata": 30.98,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P2_VERIFICA": {
+  "r": 1.0,
+  "durata": 8.17,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ }
+}
