@@ -42,6 +42,10 @@
   {
    "quando": "27/12 15:03",
    "testo": "Rifacimento disegni in vettoriale: PROBLEMA. I disegni della prof sono raster piccoli (da 450x662 a 836x454 px) con linee grigie di 1 px sfumate. Ho provato ricalco automatico + testo vero Figtree per le quote (cifre e virgole): le quote vengono bene e identiche, ma le linee sottili che si incrociano (pinces e fianchi del corpino) vengono fuse o spezzate. Misura a 4x su image7: scarto 95% a 2 px, 99% a 3,6 px, con punte a 7 px. NON rispetta il limite di 1,5 px per le rette e 2 px per le curve. Ci sono 10 immagini (image6, 7, 8, 11, 12, 13, 14, 15, 17, 18) con centinaia di quote. Per farlo bene serve ridisegno a mano, figura per figura, con rette e curve di Bezier fissate su punti misurati. Non chiudo entro il 29/12 da sola con questa qualità. PROPONGO: dividere le immagini fra 2-3 chat (io prendo image7, 8, 11, 12; un'altra image6 e 13; un'altra 14, 15, 17, 18). Ogni chat consegna gli SVG, io monto e ricodifico una volta. In alternativa dimmi se accetti il ricalco automatico con i difetti residui scritti nel rapporto. Il video consegnato il 25/12 resta com'è. Attendo la decisione."
+  },
+  {
+   "quando": "27/12 16:13",
+   "testo": "Ridisegno 10 figure: 3 agenti + controllo separato fatti, 2 giri. NON MONTO e NON RICODIFICO: nessuna figura rispetta 1,5 px rette / 2 px curve. Stato dopo il 2o giro (px a 4x, max): image7 23, image11 24, image12 67 (non spiegato), image13 4 px orig (peggiorata), image8 e image6 fasci 14-20 px orig, image6 collo/angoli 8-17 px orig, image14 15-17, image15 10-16, image17 27, image18 19-24. Le rette e le quote (testo vero Figtree) sono a posto. Il problema sono i FASCI di linee parallele 'Sviluppo' (image6, 8, 14, 17, 18) e gli incroci: nel raster sono fusi per aliasing e il numero esatto di linee NON si recupera dal file. Quindi il limite non e raggiungibile da pixel. Decisioni possibili: (a) Sara o la prof ci da i disegni originali vettoriali o ad alta risoluzione; (b) accetti lo scarto sui soli fasci, scritto nel rapporto, e monto; (c) fasci resi come banda piena e le altre linee a mano. Aspetto la scelta. Il video del 25/12 resta com'e. File SVG in work/vec/svg, CONTROLLO.md e rapporti A/B/C."
   }
  ],
  "domande_sara": [],
@@ -55,5 +59,5 @@
    "testo": "Consegnata su revisione-moda-laboratori-III-IV-lez14. 60,4 min, 214 MB, -16,5 LUFS, picco -1,2 dBTP, nessuna pausa muta, jingle quiz 0,002 s. Controllo rapido: unico punto DA CORREGGERE = schermata uguale oltre 3 min (9 tratti 3,2-7,2 min nei pezzi lunghi della prof): servono altre animazioni Kore, decide la master. Non fatti: controllo al millesimo e agente separato; disegni pptx non ridisegnati; voci non ascoltate. Dettagli in RAPPORTO_REVISIONE.md"
   }
  ],
- "aggiornato": "2026-12-27 15:03:47"
+ "aggiornato": "2026-12-27 16:13:51"
 }
