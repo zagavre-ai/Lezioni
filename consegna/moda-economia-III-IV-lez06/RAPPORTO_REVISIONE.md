@@ -99,7 +99,7 @@ Video a pezzi da 90 MB con `.sha256`, `.vtt`, `timeline_ParteN.json`, `scheda_pu
 **Cosa è cambiato.** Solo la Parte 1 (la Parte 2 non contiene schemi raster della prof e resta com'era, byte per byte). Il file della prof ha 3 schemi raster (più una foto Sephora 540×297, non uno schema e non usata). Sono stati ridisegnati in SVG e montati nel video nel punto in cui la prof ne parla, con la sua voce e il suo tondo (l'audio non è stato toccato):
 | Schema (file) | Scena nel video (Parte 1) | Voce |
 |---|---|---|
-| Diagramma di redditività / break-even (`schema_break_even.svg`) | 18:19–19:36 circa (argomento 3, «Graficamente… area di perdita / area di utile»), si costruisce mentre la prof lo descrive | prof |
+| Diagramma di redditività / break-even (`schema_break_even.svg`) | 17:59–19:16 (argomento 3, «Graficamente… area di perdita / area di utile»), si costruisce mentre la prof lo descrive | prof |
 | Politica dei prezzi → costi, domanda, concorrenza (`schema_politica_prezzi.svg`) | due scene nell'argomento 3: «tre metodologie» (13,5 s) e «prezzo soglia, ricarico, punto di pareggio» (16 s) | prof |
 | Sconti / differenziazione / prezzi psicologici / promozionali (`schema_prezzi_strategie.svg`) | argomento 4, apertura «altre strategie di prezzo» (15 s) | prof |
 Sulle scene la parte sinistra della slide (card) è sostituita dallo schema; titolo, piè di pagina e colonna destra (tondo, fascia gialla, parole chiave) sono i fotogrammi originali. Evidenziazione gialla di ciò che la prof dice. Dissolvenza 0,3 s in entrata e in uscita. Nessuna voce Kore nuova.
