@@ -32,6 +32,10 @@
   {
    "quando": "27/12 15:31",
    "testo": "Rifatti in vettoriale (figlib) TUTTI i cartamodelli degli argomenti 1-15: 61 figure, con controllo separato (sessioni diverse). SERVONO 61 NUOVE VOCI: sono in testi_voci.json sul ramo voci (nomi FIG_<n>_..., +FIG_1_DIETRO_V2 e FIG_1_DAVANTI_V2 al posto delle vecchie; ~6200 parole). Servono anche i 2 acquerelli T14 e T15 (immagini.json). DURATA: con le figure la Parte 2 (modelli 7-15) arriva a circa 70 minuti: oltre 65 si divide. Divido cosi: Parte 1 = modelli 1-6 (rifaccio, ~55 min), Parte 2 = modelli 7-11 (con spiegone), Parte 3 = modelli 12-15 (con spiegone, glossario finale, ripasso, verifica di sbarramento). Se preferisci un'altra divisione dimmelo. Appena arrivano le voci monto e consegno le 3 Parti."
+  },
+  {
+   "quando": "27/12 22:29",
+   "testo": "CONSEGNATE le 3 Parti sul ramo revisione-moda-laboratori-III-IV-lez03 (Parte 1 rifatta con le figure vettoriali): P1 55,7 min 165 MB, P2 48,5 min 147 MB, P3 29,7 min 99 MB (verifica di sbarramento, glossario, ripasso finale, sigla finale). controllo_rapido ESITO OK su tutte e tre, jingle quiz scarto 0,03 s, -16 LUFS. Rapporti: RAPPORTO_REVISIONE.md (+ per Parte). DA PORTARE A SARA: 1) NESSUN COMPITO e nessuna intro Compiti, come da vostra risposta del 17/12 (il CLAUDE.md li dà obbligatori: confermate). 2) DE = UA-8 = 13 cm lasciato com'è; mezza ruota: schermo 'mezza ruota', voce Kore 'una metà della ruota'. 3) Controllo al millesimo delle 61 figure NON certificabile a 4x (originali 200-800 px, non in scala): misure ricalcolate da sessione separata, confronto a occhio. 4) T15: due punti da ascoltare dove la trascrizione e' sbagliata (taglio dopo 'della ehm' e 'tre centimetri'). 5) Voci Kore non ascoltate da me, sincronia labbra non misurata. Fermo qui, in attesa di APPROVATA/correzioni."
   }
  ],
  "domande_sara": [],
@@ -53,5 +57,5 @@
    "testo": "17/12: bozza completa della Parte 1 montata con segnaposto (37 pezzi, circa 41 min). Aspetto SOLO le voci Kore (110) e gli acquerelli: quando arrivano rendo le scene definitive, codifico, faccio controllo rapido e consegno. Sara, risvegliami quando la master ha caricato vox/ e img/ sul ramo voci-moda-laboratori-III-IV-lez03."
   }
  ],
- "aggiornato": "2026-12-27 22:29:15"
+ "aggiornato": "2026-12-27 22:29:18"
 }
