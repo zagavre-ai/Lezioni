@@ -14,6 +14,7 @@ FPS = 30
 
 def norm(t): return re.findall(r"[a-zàèéìòù0-9']+", t.lower())
 
+o_out_path = 'x'
 def tempi_da_voce(voce, segmenti, chiusura, wd):
     """trascrive la voce e trova l'inizio di ogni segmento; ritorna (inizi[], inizio_chiusura, fine_voce)"""
     sys.path.insert(0, os.path.join(KIT, 'tools')); import subprocess as sp
@@ -23,8 +24,15 @@ def tempi_da_voce(voce, segmenti, chiusura, wd):
     parole = []                                  # (t, parola normalizzata)
     segs = J['segmenti'] if 'segmenti' in J else J
     for sgm in segs:
+        cur = None
         for t, w in sgm.get('parole', []):
-            for x in norm(w): parole.append((t, x))
+            if cur is None or w.startswith(' '):
+                if cur: 
+                    for x in norm(cur[1]): parole.append((cur[0], x))
+                cur = [t, w]
+            else: cur[1] += w
+        if cur:
+            for x in norm(cur[1]): parole.append((cur[0], x))
     atteso = []; conf = []
     for i, tx in enumerate(segmenti + ([chiusura] if chiusura else [])):
         for w in norm(tx): atteso.append(w); conf.append(i)
@@ -36,6 +44,15 @@ def tempi_da_voce(voce, segmenti, chiusura, wd):
             seg = conf[a + k]
             if seg not in inizio: inizio[seg] = parole[b + k][0]
     mancanti = [i for i in range(len(segmenti) + (1 if chiusura else 0)) if i not in inizio]
+    tutti = segmenti + ([chiusura] if chiusura else [])
+    for i in list(mancanti):                         # cerco la prima parola del segmento tra i vicini gia' trovati
+        prv = max([k for k in inizio if k < i], default=None); nxt = min([k for k in inizio if k > i], default=None)
+        lo = inizio[prv] if prv is not None else 0; hi = inizio[nxt] if nxt is not None else 1e9
+        w0 = norm(tutti[i])[0]
+        c = [t for t, w in parole if lo + 0.2 < t < hi - 0.2 and w == w0]
+        if c: inizio[i] = c[0]; mancanti.remove(i)
+    ratio = sm.ratio(); print('ALLINEAMENTO %s: somiglianza testo/trascrizione %.3f' % (os.path.basename(voce), ratio), file=sys.stderr)
+    json.dump(dict(atteso=' '.join(atteso), trascritto=' '.join(A), somiglianza=ratio), open(os.path.splitext(o_out_path)[0] + '_trascrizione.json', 'w'), ensure_ascii=False)
     # riempio i mancanti per interpolazione sui caratteri
     tot = [len(' '.join(norm(tx))) for tx in segmenti + ([chiusura] if chiusura else [])]
     fine = parole[-1][0] + 0.4 if parole else 0
@@ -54,6 +71,7 @@ def main():
     a.add_argument('--riepilogo', action='store_true'); a.add_argument('--prova', action='store_true')
     a.add_argument('--tieni', action='store_true')
     o = a.parse_args()
+    global o_out_path; o_out_path = o.out
     M = json.load(open(o.mappa)); L = albero.layout(M); P = albero.passi(M)
     wd = tempfile.mkdtemp(prefix='scena_')
     html = os.path.join(wd, 'mappa.html'); open(html, 'w').write(albero.build(M, L))
@@ -95,11 +113,9 @@ def main():
         # spegne il giallo poco prima del passo successivo
     ev.append((t_fin, list(ids) if not o.riepilogo else list(tutto), None, None, None))
     ev.sort(key=lambda e: e[0])
-    t_end = t_fin + max(4.0, (t_fine_voce - t_ch) + 2.2) if chius else T0 + t_ch + 2.2
+    t_end = t_fin + max(4.0, (t_fine_voce - t_ch) + 2.2) if chius else T0 + t_ch + 1.8
     # ora il video: durata totale = fine voce + 2.2 s (silenzio massimo 2,4 s), almeno 4 s di mappa intera
-    if chius:
-        t_end = max(t_fin + 4.0, T0 + t_fine_voce + 2.2)
-        t_end = min(t_end, T0 + t_fine_voce + 2.4) if (T0 + t_fine_voce + 2.4) >= t_fin + 4.0 else t_fin + 4.0
+    if chius: t_end = T0 + t_fine_voce + 1.8
     # fotogrammi
     nf = int(round(t_end * FPS)); stati = []; idx_per_frame = []
     key = lambda e: (tuple(e[1]), e[2], e[3])
