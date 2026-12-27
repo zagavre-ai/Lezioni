@@ -1,0 +1,47 @@
+{
+ "id": "L02_P1",
+ "etichetta": "MAPPA · SARTORIA",
+ "centro": {
+  "testo": "Sartoria"
+ },
+ "rami": [
+  {
+   "testo": "Ciclo sartoriale e preparazione del tessuto",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Relazione sarto-cliente",
+        "Rilievo misure e documentazione",
+        "Stabilizzazione del tessuto"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Progettazione, piazzamento e taglio",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Sviluppo del modello",
+        "Piegatura del tessuto",
+        "Piazzamento e taglio"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

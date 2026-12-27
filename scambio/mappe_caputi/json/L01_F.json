@@ -1,0 +1,104 @@
+{
+ "id": "L01_F",
+ "etichetta": "MAPPA · MODELLISTICA",
+ "centro": {
+  "testo": "Modellistica"
+ },
+ "rami": [
+  {
+   "testo": "Il modellista",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Ruolo",
+        "Competenze",
+        "Ambiti lavorativi"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Figurino e progettazione",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Fonti di ispirazione",
+        "Tipologie di figurino"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Strumenti di lavoro e costruzione del modello",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Dotazione tecnica",
+        "Metodi di realizzazione"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Anatomia e standardizzazione delle taglie",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Classificazione delle misure",
+        "Sistema industriale italiano",
+        "Norma europea EN 13402",
+        "Canone di proporzione"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Tessuti e vestibilità",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Vestibilità",
+        "Classificazione delle fibre",
+        "Tipologie di tessuto",
+        "Caratteristiche per il taglio"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

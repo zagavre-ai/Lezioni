@@ -1,0 +1,88 @@
+{
+ "etichetta": "MAPPA · STRUMENTI E COSTRUZIONE DEL MODELLO",
+ "centro": {
+  "testo": "Strumenti di lavoro e costruzione del modello"
+ },
+ "rami": [
+  {
+   "testo": "Dotazione tecnica",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Misurazione",
+       "v": [
+        "Metro a nastro",
+        "Metro rigido",
+        "Bilancia",
+        "Manichino"
+       ]
+      },
+      {
+       "t": "Disegno",
+       "v": [
+        "Mine di precisione",
+        "Squadre",
+        "Curvilinee"
+       ]
+      }
+     ]
+    },
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Progettazione",
+       "v": [
+        "Carta modello",
+        "Cartoncini colorati"
+       ]
+      },
+      {
+       "t": "Precisione",
+       "v": [
+        "Segnatacche",
+        "Punteruolo",
+        "Trapanino"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Metodi di realizzazione",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "pag",
+     "gruppi": [
+      {
+       "t": "Tracciato geometrico",
+       "v": [
+        "Diretto → misure reali (sartoria)",
+        "Proporzionale → industria"
+       ]
+      },
+      {
+       "t": "Modello base",
+       "v": [
+        "Trasformazione di basi già collaudate"
+       ]
+      },
+      {
+       "t": "Moulage",
+       "v": [
+        "Modellazione tridimensionale",
+        "Tessuto lavorato direttamente sul manichino"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "L01_M3"
+}

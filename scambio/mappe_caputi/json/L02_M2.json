@@ -1,0 +1,80 @@
+{
+ "etichetta": "MAPPA · PROGETTAZIONE, PIAZZAMENTO E TAGLIO",
+ "centro": {
+  "testo": "Progettazione, piazzamento e taglio"
+ },
+ "rami": [
+  {
+   "testo": "Sviluppo del modello",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "cel",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Creazione del cartamodello",
+        "Uso di carta o cartoncino",
+        "Verifica tridimensionale sul manichino"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Piegatura del tessuto",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Singola",
+       "v": [
+        "1A → tessuto doppio, cimose sovrapposte",
+        "1B → parzialmente doppio"
+       ]
+      },
+      {
+       "t": "Doppia",
+       "v": [
+        "2A → due pieghe, cimose al centro",
+        "2B → cimose distanziate",
+        "2C → parzialmente triplo (taglie forti)"
+       ]
+      },
+      {
+       "t": "Senza piegatura",
+       "v": [
+        "Capi asimmetrici"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Piazzamento e taglio",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "cel",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Diritto filo parallelo alle cimose",
+        "Segnatura con gessetto",
+        "Taglio manuale con forbici",
+        "Per tessuti scivolosi: carta resistente sotto il tessuto"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "L02_M2"
+}

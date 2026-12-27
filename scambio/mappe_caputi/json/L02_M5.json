@@ -1,0 +1,117 @@
+{
+ "etichetta": "MAPPA · COMPONENTI, RIFINITURE E STIRO",
+ "centro": {
+  "testo": "Componenti, rifiniture e stiro"
+ },
+ "rami": [
+  {
+   "testo": "Elementi strutturali",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Fodera → migliora comfort e vestibilità",
+        "Interfodera → sostiene il capo",
+        [
+         "termoadesiva",
+         "cucita"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Dettagli tecnici",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Cintura",
+       "v": [
+        "Parallela a ordito o trama",
+        "Rinforzata con nastro fustellato"
+       ]
+      },
+      {
+       "t": "Tasche",
+       "v": [
+        "Interne",
+        "Esterne (a toppa)",
+        "Con pattina"
+       ]
+      }
+     ]
+    },
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Chiusure",
+       "v": [
+        "Cerniere",
+        "Bottoni",
+        "Asole piane",
+        "Asole volanti"
+       ]
+      },
+      {
+       "t": "Altri elementi",
+       "v": [
+        "Passanti",
+        "Risvolto",
+        "Paramontura",
+        "Baschina",
+        "Spacco",
+        "Ricamo"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Stiro",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Tipologie",
+       "v": [
+        "Preparatorio",
+        "Intermedio",
+        "Finale"
+       ]
+      },
+      {
+       "t": "Termostato",
+       "v": [
+        "§• = fibre sintetiche",
+        "§•• = lana",
+        "§••• = lino e cotone"
+       ]
+      },
+      {
+       "t": "Accessori",
+       "v": [
+        "Ferro da stiro",
+        "Asse stiramaniche",
+        "Soletta protettiva"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "L02_M5"
+}

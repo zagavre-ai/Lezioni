@@ -1,0 +1,124 @@
+{
+ "etichetta": "MAPPA · TESSUTI E VESTIBILITÀ",
+ "centro": {
+  "testo": "Tessuti e vestibilità"
+ },
+ "rami": [
+  {
+   "testo": "Vestibilità",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "lil",
+     "gruppi": [
+      {
+       "t": "Concetto",
+       "v": [
+        "Spazio aggiunto o sottratto alle misure anatomiche"
+       ]
+      },
+      {
+       "t": "Unità di misura",
+       "v": [
+        "Grado (v.v., cioè gradi di vestibilità)",
+        "1 v.v. = 1 cm"
+       ]
+      },
+      {
+       "t": "Correzioni",
+       "v": [
+        "Elastan → fino a −2 v.v.",
+        "Lana e tessuti pesanti → fino a +2 v.v.",
+        "Trattamenti di nobilitazione possono ridurre l'elasticità"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Classificazione delle fibre",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Naturali",
+       "v": [
+        "Animali → lana, seta",
+        "Vegetali → cotone, lino"
+       ]
+      },
+      {
+       "t": "Chimiche",
+       "v": [
+        "Artificiali → viscosa",
+        "Sintetiche → poliestere, elastan"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Tipologie di tessuto",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "A navetta",
+       "v": [
+        "Ordito + trama",
+        [
+         "Armature:"
+        ],
+        [
+         "tela",
+         "saia",
+         "raso"
+        ]
+       ]
+      },
+      {
+       "t": "A maglia",
+       "v": [
+        "Elevata elasticità",
+        "Maggiore comfort"
+       ]
+      },
+      {
+       "t": "A rete",
+       "v": [
+        "Tulle",
+        "Celle vuote"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Caratteristiche per il taglio",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "cel",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Diritto filo → parallelo all'ordito",
+        "Sbieco → inclinazione di 45°",
+        "Verso → indifferente, obbligato o semi-obbligato"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "L01_M5"
+}

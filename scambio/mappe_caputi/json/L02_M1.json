@@ -1,0 +1,93 @@
+{
+ "etichetta": "MAPPA · CICLO SARTORIALE E PREPARAZIONE DEL TESSUTO",
+ "centro": {
+  "testo": "Ciclo sartoriale e preparazione del tessuto"
+ },
+ "rami": [
+  {
+   "testo": "Relazione sarto-cliente",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "cel",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Dialogo costante",
+        [
+         "Scelta della vestibilità:"
+        ],
+        [
+         "aderente",
+         "morbida",
+         "ampia"
+        ],
+        "Valutazione della fattibilità del figurino"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Rilievo misure e documentazione",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "cel",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Presa delle misure",
+        "Compilazione scheda anagrafica",
+        [
+         "Indicazione di:"
+        ],
+        [
+         "materiali",
+         "costi",
+         "tempi di realizzazione"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Stabilizzazione del tessuto",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Avvolgitura",
+       "v": [
+        "Panni bagnati per circa 20 ore",
+        "Adatta ai tessuti delicati"
+       ]
+      },
+      {
+       "t": "Immersione",
+       "v": [
+        "Acqua fredda e poi tiepida",
+        "Cotone e misti cotone"
+       ]
+      },
+      {
+       "t": "Vaporizzatura",
+       "v": [
+        "Ferro a vapore sul rovescio",
+        "Lana e fibre artificiali vegetali"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "L02_M1"
+}

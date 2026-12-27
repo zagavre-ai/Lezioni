@@ -1,0 +1,103 @@
+{
+ "id": "L02_F",
+ "etichetta": "MAPPA · SARTORIA",
+ "centro": {
+  "testo": "Sartoria"
+ },
+ "rami": [
+  {
+   "testo": "Ciclo sartoriale e preparazione del tessuto",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Relazione sarto-cliente",
+        "Rilievo misure e documentazione",
+        "Stabilizzazione del tessuto"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Progettazione, piazzamento e taglio",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Sviluppo del modello",
+        "Piegatura del tessuto",
+        "Piazzamento e taglio"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Cuciture e lavorazioni a mano",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Attrezzatura",
+        "Cuciture temporanee",
+        "Cuciture permanenti"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Macchine da cucire",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Macchina per cucire lineare",
+        "Macchina tagliacuci (TC)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Componenti, rifiniture e stiro",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Elementi strutturali",
+        "Dettagli tecnici",
+        "Stiro"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

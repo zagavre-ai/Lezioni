@@ -1,0 +1,64 @@
+{
+ "id": "L01_P1",
+ "etichetta": "MAPPA · MODELLISTICA",
+ "centro": {
+  "testo": "Modellistica"
+ },
+ "rami": [
+  {
+   "testo": "Il modellista",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Ruolo",
+        "Competenze",
+        "Ambiti lavorativi"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Figurino e progettazione",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Fonti di ispirazione",
+        "Tipologie di figurino"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Strumenti di lavoro e costruzione del modello",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Dotazione tecnica",
+        "Metodi di realizzazione"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

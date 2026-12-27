@@ -1,0 +1,100 @@
+{
+ "etichetta": "MAPPA · CUCITURE E LAVORAZIONI A MANO",
+ "centro": {
+  "testo": "Cuciture e lavorazioni a mano"
+ },
+ "rami": [
+  {
+   "testo": "Attrezzatura",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Aghi (n. 1-12)",
+        "Filo cucirino",
+        "Ditale",
+        "Spilli",
+        "Forbici"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Cuciture temporanee",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "cel",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Fili lenti → segnano il perimetro"
+       ]
+      },
+      {
+       "t": "Imbastitura",
+       "v": [
+        "Rettilinea",
+        "Diagonale"
+       ]
+      },
+      {
+       "t": null,
+       "v": [
+        "Utilizzate nella prova d'indosso"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Cuciture permanenti",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Unione e decorazione",
+       "v": [
+        "Punto filza",
+        "Punto sella",
+        "Punto indietro",
+        "Punto impuntura"
+       ]
+      },
+      {
+       "t": "Rifinitura",
+       "v": [
+        "Punto sopraffilo",
+        "Punto mosca (o strega)",
+        "Punto occhiello"
+       ]
+      }
+     ]
+    },
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Orli",
+       "v": [
+        "Sottopunto",
+        "Punto cieco"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "L02_M3"
+}

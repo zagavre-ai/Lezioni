@@ -1,0 +1,92 @@
+{
+ "etichetta": "MAPPA · IL MODELLISTA",
+ "centro": {
+  "testo": "Il modellista"
+ },
+ "rami": [
+  {
+   "testo": "Ruolo",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "cel",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Interpreta schizzi e disegni dello stilista",
+        "Trasforma l'idea creativa nel modello concreto",
+        "Realizza l'insieme dei pezzi necessari per il capo"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Competenze",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Tecniche",
+       "v": [
+        "Misure anatomiche",
+        "Merceologia tessile",
+        "Tecniche di assemblaggio",
+        "Matematica e geometria applicata ai tracciati"
+       ]
+      }
+     ]
+    },
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Trasversali",
+       "v": [
+        "Sensibilità estetica",
+        "Capacità di interpretare forme e colori"
+       ]
+      },
+      {
+       "t": "Digitali",
+       "v": [
+        "Utilizzo dei sistemi CAD (progettazione assistita dal computer)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Ambiti lavorativi",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Modellista industriale",
+       "v": [
+        "Soggetti standard",
+        "Sviluppo taglie",
+        "Piazzamenti"
+       ]
+      },
+      {
+       "t": "Modellista sartoriale",
+       "v": [
+        "Capi su misura",
+        "Clienti con conformazioni specifiche"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "L01_M1"
+}

@@ -1,0 +1,97 @@
+{
+ "etichetta": "MAPPA · ANATOMIA E STANDARDIZZAZIONE DELLE TAGLIE",
+ "centro": {
+  "testo": "Anatomia e standardizzazione delle taglie"
+ },
+ "rami": [
+  {
+   "testo": "Classificazione delle misure",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "lil",
+     "gruppi": [
+      {
+       "t": "Larghezze",
+       "v": [
+        "Torace",
+        "Seno",
+        "Vita",
+        "Bacino"
+       ]
+      },
+      {
+       "t": "Lunghezze (livelli)",
+       "v": [
+        "Ascella",
+        "Vita",
+        "Inforcatura",
+        "Altri punti antropometrici"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Sistema industriale italiano",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "cel",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Taglia = semicirconferenza del torace",
+        "Esempio: 84 cm → taglia 42",
+        "Normotipo femminile: 168 cm",
+        "Drop 8 = differenza di 8 cm tra torace e vita"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Norma europea EN 13402",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Utilizzo dei centimetri",
+        "Intervalli di taglia standardizzati",
+        "Pittogrammi",
+        "Riduzione dei resi negli acquisti online"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Canone di proporzione",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Sezione aurea",
+        "Canone di Policleto",
+        "Corpo suddiviso in 8 unità antropometriche (U.A.)"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "L01_M4"
+}

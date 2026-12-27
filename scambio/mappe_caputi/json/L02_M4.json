@@ -1,0 +1,77 @@
+{
+ "etichetta": "MAPPA · MACCHINE DA CUCIRE",
+ "centro": {
+  "testo": "Macchine da cucire"
+ },
+ "rami": [
+  {
+   "testo": "Macchina per cucire lineare",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Organi principali",
+       "v": [
+        "Ago",
+        "Piedino premistoffa",
+        "Griffa",
+        "Crochet",
+        "Capsula e spolina",
+        "Blocco tensione"
+       ]
+      }
+     ]
+    },
+    {
+     "colore": "cel",
+     "gruppi": [
+      {
+       "t": "Principio",
+       "v": [
+        "Formazione del nodo al centro del tessuto"
+       ]
+      },
+      {
+       "t": "Classi di punti",
+       "v": [
+        "301 → punto annodato",
+        "304 → zig-zag",
+        "Classe 200 → effetto mano"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Macchina tagliacuci (TC)",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Funzioni",
+       "v": [
+        "Cucitura",
+        "Taglio eccedenze",
+        "Sorfilatura"
+       ]
+      },
+      {
+       "t": "Impiego",
+       "v": [
+        "Tessuti a maglia",
+        "Materiali elastici",
+        "Fili multibava volumizzati"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "L02_M4"
+}

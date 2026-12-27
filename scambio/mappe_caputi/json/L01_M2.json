@@ -1,0 +1,71 @@
+{
+ "etichetta": "MAPPA · FIGURINO E PROGETTAZIONE",
+ "centro": {
+  "testo": "Figurino e progettazione"
+ },
+ "rami": [
+  {
+   "testo": "Fonti di ispirazione",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": null,
+       "v": [
+        "Ritagli di giornale",
+        "Web",
+        "Stili storici",
+        "Forme geometriche",
+        "Campana",
+        "Trapezio",
+        "Linea Y"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testo": "Tipologie di figurino",
+   "colore": "pag",
+   "box": [
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Di tendenza (Sketch)",
+       "v": [
+        "Evoca emozioni e atmosfere",
+        "Proporzioni spesso alterate",
+        "Finalità comunicativa"
+       ]
+      }
+     ]
+    },
+    {
+     "colore": "men",
+     "gruppi": [
+      {
+       "t": "Tecnico (Plat)",
+       "v": [
+        "Rappresentazione precisa in piano",
+        "Base produttiva del capo",
+        "Variante maglieria e confezione"
+       ]
+      },
+      {
+       "t": "Intermedio (Ibrido)",
+       "v": [
+        "Mediazione tra creatività e produzione",
+        "Utilizzato per etichette e imballaggi"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "L01_M2"
+}
