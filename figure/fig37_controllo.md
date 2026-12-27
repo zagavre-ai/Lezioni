@@ -1,0 +1,18 @@
+# fig37 — Mappa della mantella (308×546)
+**Metodo.** SVG vettoriale, viewBox 0 0 308 546, nessun `<image>`. L'originale ha canale alfa tutto opaco (255): nessun trasparente da gestire. Linee grigie = tracciati dello scheletro (polilinee) con spessore calibrato sull'inchiostro (0,80 px, colore #7d7d7d). Tratteggio rosso: l'originale è puntinato (periodo 3 px, punti di 1 px sfumati); ridisegnato come tracciati **rossi** #ed3c46 spessore 0,62 px con `stroke-dasharray="1.3 1.7"` (resta rosso, non grigio). Esclusa la fascia di 0,5 px intorno al rosso dalla maschera grigia (altrimenti i punti rossi sfumati diventavano trattini grigi). Un breve ponte grigio manuale chiude il punto in cui la curva grigia incrocia il tratteggio rosso in alto a sinistra (≈91,45→93,41). Didascalia in **2 righe** (verificato sull'originale ingrandito), `<text>` Figtree.
+**compare.py**: media 0,32 · p95 0,75 · p99 1,00 · max 98,6 · %>1,5 px 0,14 · %>2 px 0,11 · rapporto inchiostro 0,87 (più basso perché i punti rossi dell'originale sono sfumati e il rosso è più chiaro; il bordo, non l'inchiostro, coincide).
+**Scritte:**
+1. «Mappa della mantella con dietro» — Regular 400, 10,64 px, #787478 (grigio neutro; l'originale ha frange cromatiche)
+2. «e davanti uniti sulla linea delle spalle» — Regular 400, 10,94 px, #787478
+**Fuori campo.** Nell'originale ci sono macchie sul bordo sinistro (x 0–1: pixel residui a y≈7–11, 73, 183, 277; chiazze rosate/arancio sbiadite) e puntini sparsi vicino al bordo (es. y≈69): **non riprodotte** (maschera grigia azzerata per x<2 px; sotto soglia per il resto). Il «max 98,6» di compare.py è proprio causato da queste macchie dell'originale che il rifacimento omette di proposito.
+**Difetti trovati/corretti.** Trattini grigi spurii lungo il tratteggio (corretto con l'esclusione intorno al rosso); interruzione della curva grigia all'incrocio con il rosso (corretto con il ponte); tratteggio spezzato in segmenti dritti (corretto: tracciati continui con dasharray).
+**Residui.** Piccolo spigolo di ≈1 px nel ponte (91–93, 41–45); il tratteggio ha fase dei punti non identica a quella dell'originale (ma stesso periodo); rosso più saturo dell'originale sfumato. Font Figtree al posto del serif originale.
+
+---
+## Revisione dopo il controllo separato (nuova versione di fig37.svg)
+Misure aggiornate: media 0,31 · p95 0,71 · p99 0,90 · max 98,6 (macchie del bordo originale) · %>1,5 px 0,13 · %>2 px 0,10 · inchiostro 0,87.
+**Corretti:** (1) puntini rossi spuri sulla didascalia (x 3,8–155, y 521–536): rosso azzerato in x<200 per y>514; frange rosse in alto (x≈115–160, y<9) escluse; il tratteggio rosso reale del bordo inferiore (x>235) resta. (2) Ganci/sbavature grigie ai nodi: tracciati grigi con lunghezza minima 2,5 px (prima 1,5) e rosso con minimo 2 px; verificato a 4× che i punti x≈74–85/y≈233–242, x≈106–119/y≈360–369, x≈286–299/y≈221–230 e l'angolo alto non hanno più ganci. (3) Tratteggio più pallido e un po' più marcato: colore #f06971 (240,105,113), `stroke-dasharray="1.5 1.5"`.
+**Residui:** piccolo uncino di ~1 px in alto a destra dove le due linee grigie si incontrano (x≈150,y≈0–2) e un breve spigolo al ponte (91–93, 41–45); i puntini rossi sono ancora tratti regolari (fase diversa dall'originale).
+
+## Controllo separato dopo la correzione (agente diverso da chi ha disegnato)
+Esito: accettabile, nessun difetto bloccante. Puntini rossi spuri eliminati; didascalia identica parola per parola. Residui non bloccanti: salti di 1–2 px ai nodi (x74–85 y233–242; x106–119 y360–369), interruzione di ~3 px a x286–299 y221–230, lacuna di ~5 px nell'orlo a x≈250–255 y≈537, tratteggio rosso un po' più sottile (0,58 contro 0,75 px).
