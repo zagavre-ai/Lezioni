@@ -34,5 +34,152 @@
  },
  "AN112": {
   "vecchia": true
+ },
+ "L3_BENVENUTO": {
+  "r": 1.0,
+  "durata": 30.55,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_RITORNO": {
+  "r": 1.0,
+  "durata": 2.28,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_A1_APPROF": {
+  "r": 1.0,
+  "durata": 37.51,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_A2_APPROF": {
+  "r": 0.991,
+  "durata": 35.67,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_A3_APPROF": {
+  "r": 1.0,
+  "durata": 39.09,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_A4_APPROF": {
+  "r": 0.995,
+  "durata": 41.84,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_A5_APPROF": {
+  "r": 0.995,
+  "durata": 43.3,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_RIP1": {
+  "r": 1.0,
+  "durata": 22.62,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_RIP2": {
+  "r": 1.0,
+  "durata": 21.05,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_RIP3": {
+  "r": 0.974,
+  "durata": 16.96,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_RIP4": {
+  "r": 1.0,
+  "durata": 22.22,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_RIP5": {
+  "r": 1.0,
+  "durata": 23.8,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_RIP6": {
+  "r": 0.933,
+  "durata": 18.57,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_RIP7": {
+  "r": 1.0,
+  "durata": 18.42,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_RIP8": {
+  "r": 1.0,
+  "durata": 23.15,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_RIP9": {
+  "r": 1.0,
+  "durata": 20.79,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_RIP10": {
+  "r": 1.0,
+  "durata": 17.25,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_SPIEGONE_P2": {
+  "r": 0.993,
+  "durata": 59.89,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_GLOSSARIO": {
+  "r": 1.0,
+  "durata": 67.06,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_RIPASSO_FINALE": {
+  "r": 0.992,
+  "durata": 59.66,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "L3_VERIFICA": {
+  "r": 1.0,
+  "durata": 7.83,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
