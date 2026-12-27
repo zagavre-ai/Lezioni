@@ -1,0 +1,290 @@
+{
+ "titolo_mappa": "Quali sono i prodotti e i piatti del Sud Italia e delle isole?",
+ "corpo_titolo": 42,
+ "larg_titolo": 1400,
+ "carattere": 34,
+ "box": [
+  {
+   "id": "c",
+   "x": 690,
+   "y": 600,
+   "w": 520,
+   "col": "pesca",
+   "titolo": "Sud Italia e isole",
+   "righe": [],
+   "padre": null,
+   "ordine": 0,
+   "voce": "Sud Italia e isole."
+  },
+  {
+   "id": "sa",
+   "x": 40,
+   "y": 90,
+   "w": 520,
+   "col": "menta",
+   "titolo": "Sardegna",
+   "righe": [
+    {
+     "t": "Pane carasau",
+     "l": 0
+    },
+    {
+     "t": "Pecorino sardo",
+     "l": 0
+    },
+    {
+     "t": "Bottarga",
+     "l": 0
+    },
+    {
+     "t": "Porceddu",
+     "l": 0
+    },
+    {
+     "t": "Culurgiones IGP",
+     "l": 0
+    },
+    {
+     "t": "Sebadas",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "su",
+   "a": "giu",
+   "ordine": 1,
+   "bus": 570,
+   "voce": "Sardegna. Pane carasau; Pecorino sardo; Bottarga; Porceddu; Culurgiones IGP, cioè indicazione geografica protetta; Sebadas."
+  },
+  {
+   "id": "si",
+   "x": 620,
+   "y": 90,
+   "w": 640,
+   "col": "menta",
+   "titolo": "Sicilia",
+   "righe": [
+    {
+     "t": "Pistacchio di Bronte DOP",
+     "l": 0
+    },
+    {
+     "t": "Pomodoro di Pachino IGP",
+     "l": 0
+    },
+    {
+     "t": "Arancini",
+     "l": 0
+    },
+    {
+     "t": "Pasta alla Norma",
+     "l": 0
+    },
+    {
+     "t": "Cannoli",
+     "l": 0
+    },
+    {
+     "t": "Cassata",
+     "l": 0
+    },
+    {
+     "t": "Cioccolato di Modica IGP",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "su",
+   "a": "giu",
+   "ordine": 2,
+   "bus": 570,
+   "voce": "Sicilia. Pistacchio di Bronte DOP, cioè denominazione di origine protetta; Pomodoro di Pachino IGP, cioè indicazione geografica protetta; Arancini; Pasta alla Norma; Cannoli; Cassata; Cioccolato di Modica IGP, cioè indicazione geografica protetta."
+  },
+  {
+   "id": "ca",
+   "x": 1310,
+   "y": 245,
+   "w": 590,
+   "col": "menta",
+   "titolo": "Calabria",
+   "righe": [
+    {
+     "t": "'Nduja",
+     "l": 0
+    },
+    {
+     "t": "Cipolla di Tropea IGP",
+     "l": 0
+    },
+    {
+     "t": "Pecorino del Monte Poro DOP",
+     "l": 0
+    },
+    {
+     "t": "Pasta cu' muddica",
+     "l": 0
+    },
+    {
+     "t": "Torrone di Bagnara IGP",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "su",
+   "a": "giu",
+   "ordine": 3,
+   "bus": 570,
+   "voce": "Calabria. 'Nduja; Cipolla di Tropea IGP, cioè indicazione geografica protetta; Pecorino del Monte Poro DOP, cioè denominazione di origine protetta; Pasta cu' muddica; Torrone di Bagnara IGP, cioè indicazione geografica protetta."
+  },
+  {
+   "id": "cm",
+   "x": 30,
+   "y": 715,
+   "w": 630,
+   "col": "menta",
+   "titolo": "Campania",
+   "righe": [
+    {
+     "t": "Pizza napoletana",
+     "l": 0
+    },
+    {
+     "t": "Mozzarella di bufala",
+     "l": 0
+    },
+    {
+     "t": "Pasta di Gragnano IGP",
+     "l": 0
+    },
+    {
+     "t": "Pomodoro San Marzano DOP",
+     "l": 0
+    },
+    {
+     "t": "Pastiera napoletana",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 4,
+   "bus": 680,
+   "voce": "Campania. Pizza napoletana; Mozzarella di bufala; Pasta di Gragnano IGP, cioè indicazione geografica protetta; Pomodoro San Marzano DOP, cioè denominazione di origine protetta; Pastiera napoletana."
+  },
+  {
+   "id": "pu",
+   "x": 690,
+   "y": 715,
+   "w": 520,
+   "col": "menta",
+   "titolo": "Puglia",
+   "righe": [
+    {
+     "t": "Orecchiette",
+     "l": 0
+    },
+    {
+     "t": "Cime di rapa",
+     "l": 0
+    },
+    {
+     "t": "Pane di Altamura DOP",
+     "l": 0
+    },
+    {
+     "t": "Taralli",
+     "l": 0
+    },
+    {
+     "t": "Friselle",
+     "l": 0
+    },
+    {
+     "t": "Pasticciotto leccese",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 5,
+   "bus": 680,
+   "voce": "Puglia. Orecchiette; Cime di rapa; Pane di Altamura DOP, cioè denominazione di origine protetta; Taralli; Friselle; Pasticciotto leccese."
+  },
+  {
+   "id": "ba",
+   "x": 1240,
+   "y": 715,
+   "w": 640,
+   "col": "menta",
+   "titolo": "Basilicata",
+   "righe": [
+    {
+     "t": "Peperoni cruschi di Senise IGP",
+     "l": 0
+    },
+    {
+     "t": "Lucanica di Picerno",
+     "l": 0
+    },
+    {
+     "t": "Fagioli di Sarconi IGP",
+     "l": 0
+    },
+    {
+     "t": "Ferretti",
+     "l": 0
+    },
+    {
+     "t": "Lagane con ceci",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 6,
+   "bus": 680,
+   "voce": "Basilicata. Peperoni cruschi di Senise IGP, cioè indicazione geografica protetta; Lucanica di Picerno; Fagioli di Sarconi IGP, cioè indicazione geografica protetta; Ferretti; Lagane con ceci."
+  }
+ ],
+ "voce_frasi": [
+  {
+   "ordine": 0,
+   "box": "c",
+   "frase": "Sud Italia e isole."
+  },
+  {
+   "ordine": 1,
+   "box": "sa",
+   "frase": "Sardegna. Pane carasau; Pecorino sardo; Bottarga; Porceddu; Culurgiones IGP, cioè indicazione geografica protetta; Sebadas."
+  },
+  {
+   "ordine": 2,
+   "box": "si",
+   "frase": "Sicilia. Pistacchio di Bronte DOP, cioè denominazione di origine protetta; Pomodoro di Pachino IGP, cioè indicazione geografica protetta; Arancini; Pasta alla Norma; Cannoli; Cassata; Cioccolato di Modica IGP, cioè indicazione geografica protetta."
+  },
+  {
+   "ordine": 3,
+   "box": "ca",
+   "frase": "Calabria. 'Nduja; Cipolla di Tropea IGP, cioè indicazione geografica protetta; Pecorino del Monte Poro DOP, cioè denominazione di origine protetta; Pasta cu' muddica; Torrone di Bagnara IGP, cioè indicazione geografica protetta."
+  },
+  {
+   "ordine": 4,
+   "box": "cm",
+   "frase": "Campania. Pizza napoletana; Mozzarella di bufala; Pasta di Gragnano IGP, cioè indicazione geografica protetta; Pomodoro San Marzano DOP, cioè denominazione di origine protetta; Pastiera napoletana."
+  },
+  {
+   "ordine": 5,
+   "box": "pu",
+   "frase": "Puglia. Orecchiette; Cime di rapa; Pane di Altamura DOP, cioè denominazione di origine protetta; Taralli; Friselle; Pasticciotto leccese."
+  },
+  {
+   "ordine": 6,
+   "box": "ba",
+   "frase": "Basilicata. Peperoni cruschi di Senise IGP, cioè indicazione geografica protetta; Lucanica di Picerno; Fagioli di Sarconi IGP, cioè indicazione geografica protetta; Ferretti; Lagane con ceci."
+  }
+ ],
+ "voce_intro": "La domanda: Quali sono i prodotti e i piatti del Sud Italia e delle isole?"
+}

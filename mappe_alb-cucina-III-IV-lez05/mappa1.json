@@ -1,0 +1,185 @@
+{
+ "titolo_mappa": "Che cosa sono il Made in Italy, la valorizzazione e le certificazioni?",
+ "corpo_titolo": 42,
+ "larg_titolo": 1400,
+ "carattere": 34,
+ "box": [
+  {
+   "id": "c",
+   "x": 560,
+   "y": 470,
+   "w": 800,
+   "col": "pesca",
+   "titolo": "Made in Italy, valorizzazione e certificazioni",
+   "righe": [],
+   "padre": null,
+   "ordine": 0,
+   "voce": "Made in Italy, valorizzazione e certificazioni."
+  },
+  {
+   "id": "is",
+   "x": 40,
+   "y": 100,
+   "w": 820,
+   "col": "paglierino",
+   "titolo": "Italian sounding",
+   "righe": [
+    {
+     "t": "Fenomeno che imita i prodotti italiani usando nomi e immagini che richiamano l'Italia. I prodotti più colpiti sono parmigiano, mozzarella e prosciutto.",
+     "l": -2
+    }
+   ],
+   "padre": "c",
+   "da": "su",
+   "a": "giu",
+   "ordine": 1,
+   "bus": 450,
+   "voce": "Italian sounding. Fenomeno che imita i prodotti italiani usando nomi e immagini che richiamano l'Italia. I prodotti più colpiti sono parmigiano, mozzarella e prosciutto.."
+  },
+  {
+   "id": "ue",
+   "x": 1000,
+   "y": 100,
+   "w": 500,
+   "col": "paglierino",
+   "titolo": "Certificazioni UE",
+   "righe": [
+    {
+     "t": "DOP",
+     "l": 0
+    },
+    {
+     "t": "IGP",
+     "l": 0
+    },
+    {
+     "t": "STG",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "su",
+   "a": "giu",
+   "ordine": 2,
+   "bus": 450,
+   "voce": "Certificazioni UE, cioè dell'Unione Europea: DOP, cioè denominazione di origine protetta; IGP, cioè indicazione geografica protetta; STG, cioè specialità tradizionale garantita."
+  },
+  {
+   "id": "mi",
+   "x": 30,
+   "y": 640,
+   "w": 470,
+   "col": "paglierino",
+   "titolo": "Made in Italy",
+   "righe": [
+    {
+     "t": "Identità gastronomica non uniforme ma composta da numerose realtà regionali e locali",
+     "l": -2
+    }
+   ],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 3,
+   "bus": 610,
+   "voce": "Made in Italy. Identità gastronomica non uniforme ma composta da numerose realtà regionali e locali."
+  },
+  {
+   "id": "fv",
+   "x": 530,
+   "y": 640,
+   "w": 800,
+   "col": "menta",
+   "titolo": "Fattori della varietà",
+   "righe": [
+    {
+     "t": "Storici e politici → influenze etrusche, greche, romane, arabe, normanne, spagnole e asburgiche.",
+     "l": 0
+    },
+    {
+     "t": "Geografici → montagne, colline, pianure e coste.",
+     "l": 0
+    },
+    {
+     "t": "Climatici → Nord con cucina più sostanziosa, Sud con preparazioni più leggere.",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 4,
+   "bus": 610,
+   "voce": "Fattori della varietà. Storici e politici: influenze etrusche, greche, romane, arabe, normanne, spagnole e asburgiche. Geografici: montagne, colline, pianure e coste. Climatici: Nord con cucina più sostanziosa, Sud con preparazioni più leggere."
+  },
+  {
+   "id": "tu",
+   "x": 1360,
+   "y": 640,
+   "w": 530,
+   "col": "lilla",
+   "titolo": "Tutela e riconoscimenti",
+   "righe": [
+    {
+     "t": "Art. 9 della Costituzione.",
+     "l": -2
+    },
+    {
+     "t": "Patrimoni UNESCO:",
+     "l": -2
+    },
+    {
+     "t": "Dieta Mediterranea",
+     "l": 0
+    },
+    {
+     "t": "Arte dei pizzaiuoli napoletani",
+     "l": 0
+    },
+    {
+     "t": "Colline del Prosecco",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 5,
+   "bus": 610,
+   "voce": "Tutela e riconoscimenti. Articolo nove della Costituzione. Patrimoni UNESCO: Dieta Mediterranea; Arte dei pizzaiuoli napoletani; Colline del Prosecco."
+  }
+ ],
+ "voce_frasi": [
+  {
+   "ordine": 0,
+   "box": "c",
+   "frase": "Made in Italy, valorizzazione e certificazioni."
+  },
+  {
+   "ordine": 1,
+   "box": "is",
+   "frase": "Italian sounding. Fenomeno che imita i prodotti italiani usando nomi e immagini che richiamano l'Italia. I prodotti più colpiti sono parmigiano, mozzarella e prosciutto.."
+  },
+  {
+   "ordine": 2,
+   "box": "ue",
+   "frase": "Certificazioni UE, cioè dell'Unione Europea: DOP, cioè denominazione di origine protetta; IGP, cioè indicazione geografica protetta; STG, cioè specialità tradizionale garantita."
+  },
+  {
+   "ordine": 3,
+   "box": "mi",
+   "frase": "Made in Italy. Identità gastronomica non uniforme ma composta da numerose realtà regionali e locali."
+  },
+  {
+   "ordine": 4,
+   "box": "fv",
+   "frase": "Fattori della varietà. Storici e politici: influenze etrusche, greche, romane, arabe, normanne, spagnole e asburgiche. Geografici: montagne, colline, pianure e coste. Climatici: Nord con cucina più sostanziosa, Sud con preparazioni più leggere."
+  },
+  {
+   "ordine": 5,
+   "box": "tu",
+   "frase": "Tutela e riconoscimenti. Articolo nove della Costituzione. Patrimoni UNESCO: Dieta Mediterranea; Arte dei pizzaiuoli napoletani; Colline del Prosecco."
+  }
+ ],
+ "voce_intro": "La domanda: Che cosa sono il Made in Italy, la valorizzazione e le certificazioni?"
+}

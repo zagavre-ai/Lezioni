@@ -1,0 +1,237 @@
+{
+ "titolo_mappa": "Quali sono i prodotti e i piatti del Centro Italia?",
+ "corpo_titolo": 42,
+ "larg_titolo": 1400,
+ "carattere": 34,
+ "box": [
+  {
+   "id": "c",
+   "x": 560,
+   "y": 500,
+   "w": 600,
+   "col": "pesca",
+   "titolo": "Centro Italia",
+   "righe": [],
+   "padre": null,
+   "ordine": 0,
+   "voce": "Centro Italia."
+  },
+  {
+   "id": "ab",
+   "x": 60,
+   "y": 100,
+   "w": 620,
+   "col": "menta",
+   "titolo": "Abruzzo e Molise",
+   "righe": [
+    {
+     "t": "Arrosticini",
+     "l": 0
+    },
+    {
+     "t": "Maccheroni alla chitarra",
+     "l": 0
+    },
+    {
+     "t": "Pecora alla cottora",
+     "l": 0
+    },
+    {
+     "t": "Brodetto alla termolese",
+     "l": 0
+    },
+    {
+     "t": "Cavatelli",
+     "l": 0
+    },
+    {
+     "t": "Confetti di Sulmona",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "su",
+   "a": "giu",
+   "ordine": 1,
+   "bus": 480,
+   "voce": "Abruzzo e Molise. Arrosticini; Maccheroni alla chitarra; Pecora alla cottora; Brodetto alla termolese; Cavatelli; Confetti di Sulmona."
+  },
+  {
+   "id": "la",
+   "x": 900,
+   "y": 100,
+   "w": 620,
+   "col": "menta",
+   "titolo": "Lazio",
+   "righe": [
+    {
+     "t": "Carbonara",
+     "l": 0
+    },
+    {
+     "t": "Amatriciana",
+     "l": 0
+    },
+    {
+     "t": "Carciofo romanesco IGP",
+     "l": 0
+    },
+    {
+     "t": "Abbacchio romano IGP",
+     "l": 0
+    },
+    {
+     "t": "Coda alla vaccinara",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "su",
+   "a": "giu",
+   "ordine": 2,
+   "bus": 480,
+   "voce": "Lazio. Carbonara; Amatriciana; Carciofo romanesco IGP, cioè indicazione geografica protetta; Abbacchio romano IGP, cioè indicazione geografica protetta; Coda alla vaccinara."
+  },
+  {
+   "id": "to",
+   "x": 30,
+   "y": 650,
+   "w": 560,
+   "col": "menta",
+   "titolo": "Toscana",
+   "righe": [
+    {
+     "t": "Bistecca alla fiorentina",
+     "l": 0
+    },
+    {
+     "t": "Cacciucco",
+     "l": 0
+    },
+    {
+     "t": "Lardo di Colonnata IGP",
+     "l": 0
+    },
+    {
+     "t": "Cantucci",
+     "l": 0
+    },
+    {
+     "t": "Panforte",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 3,
+   "bus": 620,
+   "voce": "Toscana. Bistecca alla fiorentina; Cacciucco; Lardo di Colonnata IGP, cioè indicazione geografica protetta; Cantucci; Panforte."
+  },
+  {
+   "id": "um",
+   "x": 620,
+   "y": 650,
+   "w": 590,
+   "col": "menta",
+   "titolo": "Umbria",
+   "righe": [
+    {
+     "t": "Tartufo nero di Norcia",
+     "l": 0
+    },
+    {
+     "t": "Prosciutto di Norcia IGP",
+     "l": 0
+    },
+    {
+     "t": "Lenticchia di Castelluccio IGP",
+     "l": 0
+    },
+    {
+     "t": "Umbrichelli",
+     "l": 0
+    },
+    {
+     "t": "Porchetta",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 4,
+   "bus": 620,
+   "voce": "Umbria. Tartufo nero di Norcia; Prosciutto di Norcia IGP, cioè indicazione geografica protetta; Lenticchia di Castelluccio IGP, cioè indicazione geografica protetta; Umbrichelli; Porchetta."
+  },
+  {
+   "id": "ma",
+   "x": 1240,
+   "y": 650,
+   "w": 650,
+   "col": "menta",
+   "titolo": "Marche",
+   "righe": [
+    {
+     "t": "Olive ascolane",
+     "l": 0
+    },
+    {
+     "t": "Vincisgrassi",
+     "l": 0
+    },
+    {
+     "t": "Ciauscolo IGP",
+     "l": 0
+    },
+    {
+     "t": "Casciotta d'Urbino DOP",
+     "l": 0
+    },
+    {
+     "t": "Maccheroncini di Campofilone IGP",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 5,
+   "bus": 620,
+   "voce": "Marche. Olive ascolane; Vincisgrassi; Ciauscolo IGP, cioè indicazione geografica protetta; Casciotta d'Urbino DOP, cioè denominazione di origine protetta; Maccheroncini di Campofilone IGP, cioè indicazione geografica protetta."
+  }
+ ],
+ "voce_frasi": [
+  {
+   "ordine": 0,
+   "box": "c",
+   "frase": "Centro Italia."
+  },
+  {
+   "ordine": 1,
+   "box": "ab",
+   "frase": "Abruzzo e Molise. Arrosticini; Maccheroni alla chitarra; Pecora alla cottora; Brodetto alla termolese; Cavatelli; Confetti di Sulmona."
+  },
+  {
+   "ordine": 2,
+   "box": "la",
+   "frase": "Lazio. Carbonara; Amatriciana; Carciofo romanesco IGP, cioè indicazione geografica protetta; Abbacchio romano IGP, cioè indicazione geografica protetta; Coda alla vaccinara."
+  },
+  {
+   "ordine": 3,
+   "box": "to",
+   "frase": "Toscana. Bistecca alla fiorentina; Cacciucco; Lardo di Colonnata IGP, cioè indicazione geografica protetta; Cantucci; Panforte."
+  },
+  {
+   "ordine": 4,
+   "box": "um",
+   "frase": "Umbria. Tartufo nero di Norcia; Prosciutto di Norcia IGP, cioè indicazione geografica protetta; Lenticchia di Castelluccio IGP, cioè indicazione geografica protetta; Umbrichelli; Porchetta."
+  },
+  {
+   "ordine": 5,
+   "box": "ma",
+   "frase": "Marche. Olive ascolane; Vincisgrassi; Ciauscolo IGP, cioè indicazione geografica protetta; Casciotta d'Urbino DOP, cioè denominazione di origine protetta; Maccheroncini di Campofilone IGP, cioè indicazione geografica protetta."
+  }
+ ],
+ "voce_intro": "La domanda: Quali sono i prodotti e i piatti del Centro Italia?"
+}

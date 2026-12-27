@@ -1,0 +1,253 @@
+{
+ "titolo_mappa": "Quali sono i prodotti e i piatti del Nord Italia occidentale?",
+ "corpo_titolo": 42,
+ "larg_titolo": 1400,
+ "carattere": 34,
+ "box": [
+  {
+   "id": "c",
+   "x": 560,
+   "y": 500,
+   "w": 600,
+   "col": "pesca",
+   "titolo": "Nord Italia occidentale",
+   "righe": [],
+   "padre": null,
+   "ordine": 0,
+   "voce": "Nord Italia occidentale."
+  },
+  {
+   "id": "tr",
+   "x": 160,
+   "y": 100,
+   "w": 520,
+   "col": "menta",
+   "titolo": "Trentino-Alto Adige",
+   "righe": [
+    {
+     "t": "Speck",
+     "l": 0
+    },
+    {
+     "t": "Canederli",
+     "l": 0
+    },
+    {
+     "t": "Spätzle",
+     "l": 0
+    },
+    {
+     "t": "Goulash",
+     "l": 0
+    },
+    {
+     "t": "Strudel",
+     "l": 0
+    },
+    {
+     "t": "Krapfen",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "su",
+   "a": "giu",
+   "ordine": 1,
+   "bus": 480,
+   "voce": "Trentino-Alto Adige. Speck; Canederli; Spätzle; Goulash; Strudel; Krapfen."
+  },
+  {
+   "id": "li",
+   "x": 1000,
+   "y": 100,
+   "w": 500,
+   "col": "menta",
+   "titolo": "Liguria",
+   "righe": [
+    {
+     "t": "Basilico di Prà DOP",
+     "l": 0
+    },
+    {
+     "t": "Pesto",
+     "l": 0
+    },
+    {
+     "t": "Trofie e trenette",
+     "l": 0
+    },
+    {
+     "t": "Focaccia di Recco IGP",
+     "l": 0
+    },
+    {
+     "t": "Ciuppin e buridda",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "su",
+   "a": "giu",
+   "ordine": 2,
+   "bus": 480,
+   "voce": "Liguria. Basilico di Prà DOP, cioè denominazione di origine protetta; Pesto; Trofie e trenette; Focaccia di Recco IGP, cioè indicazione geografica protetta; Ciuppin e buridda."
+  },
+  {
+   "id": "va",
+   "x": 30,
+   "y": 650,
+   "w": 600,
+   "col": "menta",
+   "titolo": "Valle d'Aosta",
+   "righe": [
+    {
+     "t": "Fontina DOP",
+     "l": 0
+    },
+    {
+     "t": "Lardo d'Arnad DOP",
+     "l": 0
+    },
+    {
+     "t": "Jambon de Bosses DOP",
+     "l": 0
+    },
+    {
+     "t": "Fonduta e polenta",
+     "l": 0
+    },
+    {
+     "t": "Selvaggina e civet",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 3,
+   "bus": 620,
+   "voce": "Valle d'Aosta. Fontina DOP, cioè denominazione di origine protetta; Lardo d'Arnad DOP, cioè denominazione di origine protetta; Jambon de Bosses DOP, cioè denominazione di origine protetta; Fonduta e polenta; Selvaggina e civet."
+  },
+  {
+   "id": "pi",
+   "x": 690,
+   "y": 650,
+   "w": 520,
+   "col": "menta",
+   "titolo": "Piemonte",
+   "righe": [
+    {
+     "t": "Tartufo bianco",
+     "l": 0
+    },
+    {
+     "t": "Castelmagno",
+     "l": 0
+    },
+    {
+     "t": "Robiola di Roccaverano",
+     "l": 0
+    },
+    {
+     "t": "Agnolotti",
+     "l": 0
+    },
+    {
+     "t": "Vitello tonnato",
+     "l": 0
+    },
+    {
+     "t": "Brasato al Barolo",
+     "l": 0
+    },
+    {
+     "t": "Bagna caoda",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 4,
+   "bus": 620,
+   "voce": "Piemonte. Tartufo bianco; Castelmagno; Robiola di Roccaverano; Agnolotti; Vitello tonnato; Brasato al Barolo; Bagna caoda."
+  },
+  {
+   "id": "lo",
+   "x": 1270,
+   "y": 650,
+   "w": 560,
+   "col": "menta",
+   "titolo": "Lombardia",
+   "righe": [
+    {
+     "t": "Gorgonzola",
+     "l": 0
+    },
+    {
+     "t": "Taleggio",
+     "l": 0
+    },
+    {
+     "t": "Grana Padano",
+     "l": 0
+    },
+    {
+     "t": "Risotto alla milanese",
+     "l": 0
+    },
+    {
+     "t": "Pizzoccheri",
+     "l": 0
+    },
+    {
+     "t": "Panettone",
+     "l": 0
+    },
+    {
+     "t": "Torrone di Cremona",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 5,
+   "bus": 620,
+   "voce": "Lombardia. Gorgonzola; Taleggio; Grana Padano; Risotto alla milanese; Pizzoccheri; Panettone; Torrone di Cremona."
+  }
+ ],
+ "voce_frasi": [
+  {
+   "ordine": 0,
+   "box": "c",
+   "frase": "Nord Italia occidentale."
+  },
+  {
+   "ordine": 1,
+   "box": "tr",
+   "frase": "Trentino-Alto Adige. Speck; Canederli; Spätzle; Goulash; Strudel; Krapfen."
+  },
+  {
+   "ordine": 2,
+   "box": "li",
+   "frase": "Liguria. Basilico di Prà DOP, cioè denominazione di origine protetta; Pesto; Trofie e trenette; Focaccia di Recco IGP, cioè indicazione geografica protetta; Ciuppin e buridda."
+  },
+  {
+   "ordine": 3,
+   "box": "va",
+   "frase": "Valle d'Aosta. Fontina DOP, cioè denominazione di origine protetta; Lardo d'Arnad DOP, cioè denominazione di origine protetta; Jambon de Bosses DOP, cioè denominazione di origine protetta; Fonduta e polenta; Selvaggina e civet."
+  },
+  {
+   "ordine": 4,
+   "box": "pi",
+   "frase": "Piemonte. Tartufo bianco; Castelmagno; Robiola di Roccaverano; Agnolotti; Vitello tonnato; Brasato al Barolo; Bagna caoda."
+  },
+  {
+   "ordine": 5,
+   "box": "lo",
+   "frase": "Lombardia. Gorgonzola; Taleggio; Grana Padano; Risotto alla milanese; Pizzoccheri; Panettone; Torrone di Cremona."
+  }
+ ],
+ "voce_intro": "La domanda: Quali sono i prodotti e i piatti del Nord Italia occidentale?"
+}

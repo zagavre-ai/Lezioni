@@ -1,0 +1,175 @@
+{
+ "titolo_mappa": "Quali sono i prodotti e i piatti del Nord Italia orientale?",
+ "corpo_titolo": 42,
+ "larg_titolo": 1400,
+ "carattere": 34,
+ "box": [
+  {
+   "id": "c",
+   "x": 560,
+   "y": 200,
+   "w": 800,
+   "col": "pesca",
+   "titolo": "Nord Italia orientale",
+   "righe": [],
+   "padre": null,
+   "ordine": 0,
+   "voce": "Nord Italia orientale."
+  },
+  {
+   "id": "ve",
+   "x": 40,
+   "y": 460,
+   "w": 560,
+   "col": "menta",
+   "titolo": "Veneto",
+   "righe": [
+    {
+     "t": "Asiago",
+     "l": 0
+    },
+    {
+     "t": "Monte Veronese",
+     "l": 0
+    },
+    {
+     "t": "Radicchio rosso",
+     "l": 0
+    },
+    {
+     "t": "Baccalà alla vicentina",
+     "l": 0
+    },
+    {
+     "t": "Pandoro",
+     "l": 0
+    },
+    {
+     "t": "Tiramisù",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 1,
+   "bus": 370,
+   "voce": "Veneto. Asiago; Monte Veronese; Radicchio rosso; Baccalà alla vicentina; Pandoro; Tiramisù."
+  },
+  {
+   "id": "fr",
+   "x": 660,
+   "y": 460,
+   "w": 620,
+   "col": "menta",
+   "titolo": "Friuli-Venezia Giulia",
+   "righe": [
+    {
+     "t": "Montasio DOP",
+     "l": 0
+    },
+    {
+     "t": "Prosciutto di San Daniele DOP",
+     "l": 0
+    },
+    {
+     "t": "Pitina IGP",
+     "l": 0
+    },
+    {
+     "t": "Frico",
+     "l": 0
+    },
+    {
+     "t": "Cjarsons",
+     "l": 0
+    },
+    {
+     "t": "Gubana",
+     "l": 0
+    },
+    {
+     "t": "Presnitz",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 2,
+   "bus": 370,
+   "voce": "Friuli-Venezia Giulia. Montasio DOP, cioè denominazione di origine protetta; Prosciutto di San Daniele DOP, cioè denominazione di origine protetta; Pitina IGP, cioè indicazione geografica protetta; Frico; Cjarsons; Gubana; Presnitz."
+  },
+  {
+   "id": "em",
+   "x": 1320,
+   "y": 460,
+   "w": 560,
+   "col": "menta",
+   "titolo": "Emilia-Romagna",
+   "righe": [
+    {
+     "t": "Tortellini",
+     "l": 0
+    },
+    {
+     "t": "Lasagne",
+     "l": 0
+    },
+    {
+     "t": "Tagliatelle",
+     "l": 0
+    },
+    {
+     "t": "Parmigiano Reggiano",
+     "l": 0
+    },
+    {
+     "t": "Prosciutto di Parma",
+     "l": 0
+    },
+    {
+     "t": "Mortadella di Bologna",
+     "l": 0
+    },
+    {
+     "t": "Aceto Balsamico Tradizionale",
+     "l": 0
+    },
+    {
+     "t": "Piadina romagnola IGP",
+     "l": 0
+    }
+   ],
+   "padre": "c",
+   "da": "giu",
+   "a": "su",
+   "ordine": 3,
+   "bus": 370,
+   "voce": "Emilia-Romagna. Tortellini; Lasagne; Tagliatelle; Parmigiano Reggiano; Prosciutto di Parma; Mortadella di Bologna; Aceto Balsamico Tradizionale; Piadina romagnola IGP, cioè indicazione geografica protetta."
+  }
+ ],
+ "voce_frasi": [
+  {
+   "ordine": 0,
+   "box": "c",
+   "frase": "Nord Italia orientale."
+  },
+  {
+   "ordine": 1,
+   "box": "ve",
+   "frase": "Veneto. Asiago; Monte Veronese; Radicchio rosso; Baccalà alla vicentina; Pandoro; Tiramisù."
+  },
+  {
+   "ordine": 2,
+   "box": "fr",
+   "frase": "Friuli-Venezia Giulia. Montasio DOP, cioè denominazione di origine protetta; Prosciutto di San Daniele DOP, cioè denominazione di origine protetta; Pitina IGP, cioè indicazione geografica protetta; Frico; Cjarsons; Gubana; Presnitz."
+  },
+  {
+   "ordine": 3,
+   "box": "em",
+   "frase": "Emilia-Romagna. Tortellini; Lasagne; Tagliatelle; Parmigiano Reggiano; Prosciutto di Parma; Mortadella di Bologna; Aceto Balsamico Tradizionale; Piadina romagnola IGP, cioè indicazione geografica protetta."
+  }
+ ],
+ "voce_intro": "La domanda: Quali sono i prodotti e i piatti del Nord Italia orientale?"
+}

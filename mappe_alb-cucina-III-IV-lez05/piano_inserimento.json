@@ -1,0 +1,84 @@
+{
+ "tag": "alb-cucina-III-IV-lez05",
+ "nota_taglio": "Il taglio è l'inizio del pezzo P<n> nel video attuale (timeline_Parte1.json): lì AP<n> e P<n> si sovrappongono per 0,3 s di dissolvenza, fuori dalla voce del docente. La mappa entra tra AP<n> e P<n> con trans.wav e dissolvenza 0,3-1 s da una parte e dall'altra. Dopo l'inserimento tutti i pezzi seguenti slittano della durata della scena (voce + 4 s di mappa finale ferma).",
+ "mappe": [
+  {
+   "mappa": 1,
+   "parte": 1,
+   "argomenti_coperti": [
+    1
+   ],
+   "inserire_dopo": "AP1",
+   "prima_di": "P1",
+   "fine_AP_s": 519.2,
+   "taglio_s": 518.9,
+   "voce": "MAPPA_1_MADE_IN_ITALY",
+   "motivazione": "Made in Italy, Italian sounding, certificazioni UE, fattori della varietà, tutela: è l'argomento 1 «Identità e tutela del Made in Italy»."
+  },
+  {
+   "mappa": 2,
+   "parte": 1,
+   "argomenti_coperti": [
+    2
+   ],
+   "inserire_dopo": "AP2",
+   "prima_di": "P2",
+   "fine_AP_s": 915.6,
+   "taglio_s": 915.333,
+   "voce": "MAPPA_2_NORD_OVEST",
+   "motivazione": "Nord Italia occidentale (Valle d'Aosta, Piemonte, Lombardia, Liguria, più Trentino-Alto Adige come nella mappa della prof): argomento 2 «Nord-Ovest»."
+  },
+  {
+   "mappa": 3,
+   "parte": 1,
+   "argomenti_coperti": [
+    3
+   ],
+   "inserire_dopo": "AP3",
+   "prima_di": "P3",
+   "fine_AP_s": 1235.7,
+   "taglio_s": 1235.4,
+   "voce": "MAPPA_3_NORD_EST",
+   "motivazione": "Veneto, Friuli-Venezia Giulia, Emilia-Romagna: argomento 3 «Nord-Est»."
+  },
+  {
+   "mappa": 4,
+   "parte": 1,
+   "argomenti_coperti": [
+    4,
+    5
+   ],
+   "inserire_dopo": "AP5",
+   "prima_di": "P5",
+   "fine_AP_s": 1802.4,
+   "taglio_s": 1802.067,
+   "voce": "MAPPA_4_CENTRO_ITALIA",
+   "motivazione": "Contiene Toscana, Umbria, Marche, Lazio (argomento 4 «Centro Italia») e Abruzzo e Molise (argomento 5 «Abruzzo, Molise, Campania e Puglia», confermato da cards.py: Abruzzo e Molise sono argomento 5). Copre due argomenti: va dopo l'ultimo, cioè dopo AP5 (§6 LEGGIMI). Alternativa che la master può scegliere: dopo AP4 non è ammessa, perché la mappa mostra regioni dell'argomento 5 non ancora spiegate."
+  },
+  {
+   "mappa": 5,
+   "parte": 1,
+   "argomenti_coperti": [
+    5,
+    6
+   ],
+   "inserire_dopo": "AP6",
+   "prima_di": "P6",
+   "fine_AP_s": 2123.6,
+   "taglio_s": 2123.333,
+   "voce": "MAPPA_5_SUD_E_ISOLE",
+   "motivazione": "Sud Italia e isole: Campania e Puglia (argomento 5) e Basilicata, Calabria, Sicilia, Sardegna (argomento 6). Copre due argomenti: va dopo l'ultimo, dopo AP6."
+  }
+ ],
+ "nota_ordine": "Le mappe 4 e 5 non cadono nello stesso punto: ordine nel video D5, AP5, MAPPA 4, P5, Q5 … D6, AP6, MAPPA 5, P6, Q6.",
+ "mappa_finale": "Non esiste una mappa finale della lezione e il kit non la fornisce: la prof non ha fatto una mappa unica dell'intera lezione. Proposta (decide la master): prima della verifica (dopo RF, taglio a 2395.033 = inizio di FT, oppure subito dopo RF fine 2395,3) riproporre la mappa 1 «Made in Italy» intera, ferma 4 s con trans.wav, accompagnata da una voce Kore breve MAPPA_FINALE (testo: la sola domanda e il centro della mappa 1). Non l'ho scritta: nessuna voce in più senza ordine della master.",
+ "spiegone": "La lezione ha una sola Parte (2422,67 s): nessuno spiegone, quindi le mappe non vanno in altre Parti.",
+ "durata_attesa_scene_s": {
+  "m1": 56,
+  "m2": 47,
+  "m3": 35,
+  "m4": 50,
+  "m5": 69
+ },
+ "nota_durate": "Stima voce 2,5 parole/s + 4 s di mappa ferma + trans. La Parte passa da circa 40 min a circa 44 min: resta sotto i 65."
+}
