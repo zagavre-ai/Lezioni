@@ -5,7 +5,7 @@
    "stato": "REVISIONATA"
   }
  },
- "manca": "A8_APPROF e P8_PILLOLA da rigenerare (nomi stranieri); A3 ripulita tagliando 17,9 s; mappa 4 ordine rami diverso dalla prof. Vedi RAPPORTO_REVISIONE.md",
+ "manca": "Riconsegna 27/12: grafici del ciclo di vita in vettoriale nella scena D5, confronto 4x con agente separato (3 giri), una ricodifica, controllo rapido OK. Residui nel rapporto.",
  "serve_master": [
   {
    "quando": "15/12 22:42",
@@ -26,6 +26,10 @@
   {
    "quando": "17/12 14:36",
    "testo": "Consegnata su revisione-moda-economia-III-IV-lez05 (scambio/moda-economia-III-IV-lez05). Controllo rapido OK. Decidi: rigenerare A8/P8 e ordine rami mappa 4."
+  },
+  {
+   "quando": "27/12 15:47",
+   "testo": "Riconsegnata su revisione-moda-economia-III-IV-lez05: grafici del ciclo di vita ridisegnati e nella scena della prof. Controllo rapido OK. Vedi sezione Grafici nel RAPPORTO_REVISIONE.md."
   }
  ],
  "domande_sara": [],
@@ -47,5 +51,5 @@
    "testo": "bozza completa con voci segnaposto assemblata: 48 min circa (finale ~50-52 con le voci Kore), 8 argomenti, dispensa e PDF mappe provati. Per chiudere servono SOLO le voci Kore (31) e i 9 acquerelli sul ramo voci-moda-economia-III-IV-lez05; poi ri-montaggio (circa 45 min), controllo rapido, agente separato e consegna. Mi fermo in attesa: Sara mi risveglia quando le voci sono pronte."
   }
  ],
- "aggiornato": "2026-12-17 14:36:25"
+ "aggiornato": "2026-12-27 15:47:15"
 }
