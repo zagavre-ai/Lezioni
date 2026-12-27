@@ -8,10 +8,10 @@
    "stato": "REVISIONATA"
   },
   "3": {
-   "stato": "IN_REVISIONE"
+   "stato": "REVISIONATA"
   }
  },
- "manca": "voci Kore e 5 acquerelli della Parte 3, poi rimontaggio, controllo rapido e consegna",
+ "manca": "niente",
  "serve_master": [
   {
    "quando": "11/12 21:58",
@@ -40,6 +40,10 @@
   {
    "quando": "27/12 12:17",
    "testo": "P3: tutto montato con segnaposto (voci mute, acquerelli vuoti). Aspetto le voci P3 e i 5 acquerelli IMG_P3_* (testi e descrizioni gia' sul ramo voci). Quando ci sono, Sara mi risveglia: rimonto, controllo rapido e consegno. Note: (1) il file Excel ha 24 domande, non 32; nella domanda sul sisal 'Il kapok' era ripetuto tra le risposte sbagliate: ne tengo una sola. (2) compiti.json aveva il titolo 'Lezione 2: Preparazione parte II': metto 'Preparazione, parte II' (niente numero di lezione). (3) la riga finale dei compiti e' la voce P3_COMPITI_FINE, da generare."
+  },
+  {
+   "quando": "27/12 12:56",
+   "testo": "P3 consegnata su revisione-moda-tecnologie-III-lez02 (3 pezzi + sha256, vtt, timeline, scheda con quiz e verifica, compiti.json, dispensa, foglio, controllo rapido OK, rapporto). Da controllare: (1) verifica Excel: 24 domande, domanda 7 cotone 30-38 mm vs 'superiore a 39', domanda 23 acido acetico 116 C (come dice la prof); (2) le 25 domande dei quiz sono mie: approvale; (3) voci Kore e nomi stranieri non riascoltati; (4) approfondimenti 29-35 s, sotto i 40 s. Nessuna mappa (la prof non le ha fatte). Mi fermo."
   }
  ],
  "domande_sara": [],
@@ -63,7 +67,11 @@
   {
    "quando": "27/12 12:17",
    "testo": "P3 montata con segnaposto (50:45): prof, 5 argomenti, quiz, verifica 24 domande dal file Excel, glossario, ripasso finale, sigla finale, compiti, dispensa, vtt."
+  },
+  {
+   "quando": "27/12 12:56",
+   "testo": "P3 consegnata sul ramo revisione: 50:00, controllo rapido ESITO OK, controllo separato fatto."
   }
  ],
- "aggiornato": "2026-12-27 12:17:59"
+ "aggiornato": "2026-12-27 12:56:32"
 }
