@@ -6,6 +6,9 @@
   },
   "2": {
    "stato": "REVISIONATA"
+  },
+  "3": {
+   "stato": "IN_REVISIONE"
   }
  },
  "manca": "P3: macchine, analisi, sicurezza, etichetta, glossario, ripasso finale, verifica, compiti",
@@ -29,6 +32,10 @@
   {
    "quando": "17/12 09:51",
    "testo": "P2 consegnata sul ramo revisione. ATTENZIONE P1: ho trovato un mio difetto, nei 5 approfondimenti l'acquerello non si vedeva. P1 rifatta e riconsegnata (nuovi pezzi, sha256 3ee55a09...). Se la P1 è già su Vimeo, va sostituita. P2 dura 44:51 perché il materiale della prof è 37 min: non allungata. Quiz P1 e P2 da approvare. Anomalie e frasi ricostruite nel rapporto. Parto con la P3: i testi delle voci arrivano sul ramo voci."
+  },
+  {
+   "quando": "27/12 11:37",
+   "testo": "P3: testi e immagini sul ramo voci (pushato). In testi_voci.json: P3_SPIEGONE, P3_C1..C5_APPROF e _RIPASSO, P3_GLOSSARIO, P3_RIPASSO_FINALE, P3_VERIFICA, P3_COMPITI_FINE (la riga finale dei compiti: non era nella voce COMPITI). La voce COMPITI c'e' gia'. In immagini.json: 5 acquerelli IMG_P3_*. Controlla in particolare il glossario (13 termini) e il ripasso finale. Intanto monto il resto con segnaposto."
   }
  ],
  "domande_sara": [],
@@ -50,5 +57,5 @@
    "testo": "P2 consegnata (44:51, ESITO OK). P1 RICONSEGNATA: nella prima versione mancavano gli acquerelli negli approfondimenti; ora corretti (sostituire pezzi e sha256 della P1). Rapporto unico in RAPPORTO_REVISIONE.md."
   }
  ],
- "aggiornato": "2026-12-17 09:51:19"
+ "aggiornato": "2026-12-27 11:37:08"
 }
