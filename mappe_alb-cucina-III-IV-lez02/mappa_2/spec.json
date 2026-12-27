@@ -1,0 +1,263 @@
+{
+ "titolo_mappa": "Come si valutano qualità, acquacoltura e sostenibilità?",
+ "carattere": 34,
+ "compatto": true,
+ "corpo_titolo": 44,
+ "larg_titolo": 1400,
+ "pile": [
+  {
+   "y0": 120,
+   "ids": [
+    "c",
+    "fr_h",
+    "fr_c",
+    "ca_h",
+    "ca_c"
+   ],
+   "gaps": [
+    46,
+    26,
+    40,
+    26
+   ]
+  },
+  {
+   "y0": 250,
+   "ids": [
+    "aq_h",
+    "aq_c",
+    "so_h",
+    "so_c"
+   ],
+   "gaps": [
+    26,
+    44,
+    26
+   ]
+  }
+ ],
+ "box": [
+  {
+   "id": "c",
+   "x": 40,
+   "w": 860,
+   "col": "pesca",
+   "titolo": "Qualità, acquacoltura e sostenibilità",
+   "righe": [],
+   "padre": null,
+   "ordine": 0
+  },
+  {
+   "id": "fr_h",
+   "x": 150,
+   "w": 640,
+   "col": "paglierino",
+   "titolo": "Valutazione della freschezza",
+   "righe": [],
+   "padre": "c",
+   "ordine": 1
+  },
+  {
+   "id": "fr_c",
+   "x": 40,
+   "w": 860,
+   "colonne": 2,
+   "col": "celeste",
+   "righe": [
+    {
+     "t": "Aspetto",
+     "l": -1
+    },
+    {
+     "t": "lucente e metallico",
+     "l": 0
+    },
+    {
+     "t": "Occhi",
+     "l": -1
+    },
+    {
+     "t": "brillanti e sporgenti",
+     "l": 0
+    },
+    {
+     "t": "Branchie",
+     "l": -1
+    },
+    {
+     "t": "rosse o rosate",
+     "l": 0
+    },
+    {
+     "t": "muco trasparente",
+     "l": 0
+    },
+    {
+     "t": "Carne",
+     "l": -1
+    },
+    {
+     "t": "elastica e soda",
+     "l": 0
+    },
+    {
+     "t": "Odore",
+     "l": -1
+    },
+    {
+     "t": "delicato",
+     "l": 0
+    },
+    {
+     "t": "di mare",
+     "l": 0
+    },
+    {
+     "t": "non ammoniacale",
+     "l": 0
+    }
+   ],
+   "padre": "fr_h",
+   "ordine": 2
+  },
+  {
+   "id": "aq_h",
+   "x": 1140,
+   "w": 580,
+   "col": "paglierino",
+   "titolo": "Acquacoltura (itticoltura)",
+   "righe": [],
+   "padre": "c",
+   "da": "dx",
+   "a": "sx",
+   "via_x": 940,
+   "ordine": 3
+  },
+  {
+   "id": "aq_c",
+   "x": 980,
+   "w": 900,
+   "colonne": 2,
+   "col": "menta",
+   "righe": [
+    {
+     "t": "Tipologie",
+     "l": -1
+    },
+    {
+     "t": "intensiva",
+     "l": 0
+    },
+    {
+     "t": "estensiva",
+     "l": 0
+    },
+    {
+     "t": "semiestensiva",
+     "l": 0
+    },
+    {
+     "t": "Ambienti",
+     "l": -1
+    },
+    {
+     "t": "impianti a terra",
+     "l": 0
+    },
+    {
+     "t": "sotto costa",
+     "l": 0
+    },
+    {
+     "t": "mare aperto (gabbie galleggianti)",
+     "l": 0
+    }
+   ],
+   "padre": "aq_h",
+   "ordine": 4
+  },
+  {
+   "id": "so_h",
+   "x": 1140,
+   "w": 580,
+   "col": "paglierino",
+   "titolo": "Sostenibilità ed etica",
+   "righe": [],
+   "padre": "c",
+   "da": "dx",
+   "a": "sx",
+   "via_x": 940,
+   "ordine": 5
+  },
+  {
+   "id": "so_c",
+   "x": 980,
+   "w": 900,
+   "col": "paglierino",
+   "righe": [
+    {
+     "t": "tracciabilità tramite etichetta",
+     "l": 0
+    },
+    {
+     "t": "zona FAO di pesca (es. Area 37 Mediterraneo)",
+     "l": 0
+    },
+    {
+     "t": "scelta di pesce stagionale",
+     "l": 0
+    },
+    {
+     "t": "metodi di pesca sostenibili",
+     "l": 0
+    },
+    {
+     "t": "prodotti freschi sfusi",
+     "l": 0
+    }
+   ],
+   "padre": "so_h",
+   "ordine": 6
+  },
+  {
+   "id": "ca_h",
+   "x": 230,
+   "w": 480,
+   "col": "paglierino",
+   "titolo": "Canali di vendita",
+   "righe": [],
+   "padre": "c",
+   "da": "dx",
+   "a": "dx",
+   "via_x": 940,
+   "ordine": 7
+  },
+  {
+   "id": "ca_c",
+   "x": 40,
+   "w": 860,
+   "colonne": 2,
+   "col": "menta",
+   "righe": [
+    {
+     "t": "vendita diretta",
+     "l": 0
+    },
+    {
+     "t": "pescherie",
+     "l": 0
+    },
+    {
+     "t": "supermercati (GDO)",
+     "l": 0
+    },
+    {
+     "t": "mercati ittici",
+     "l": 0
+    }
+   ],
+   "padre": "ca_h",
+   "ordine": 8
+  }
+ ]
+}

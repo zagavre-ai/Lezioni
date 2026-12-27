@@ -1,0 +1,315 @@
+{
+ "titolo_mappa": "Come si garantiscono la sicurezza alimentare e la preparazione?",
+ "carattere": 34,
+ "compatto": true,
+ "corpo_titolo": 44,
+ "larg_titolo": 1450,
+ "pile": [
+  {
+   "y0": 92,
+   "ids": [
+    "c",
+    "anis_h",
+    "anis_c",
+    "cons_h",
+    "cons_c",
+    "lav_h",
+    "lav_c"
+   ],
+   "gaps": [
+    34,
+    24,
+    26,
+    24,
+    26,
+    24
+   ]
+  },
+  {
+   "y0": 250,
+   "ids": [
+    "sfil_h",
+    "sfil_c",
+    "pul_h",
+    "pul_c"
+   ],
+   "gaps": [
+    26,
+    34,
+    26
+   ]
+  }
+ ],
+ "box": [
+  {
+   "id": "c",
+   "x": 40,
+   "w": 860,
+   "col": "pesca",
+   "titolo": "Sicurezza alimentare e preparazione",
+   "righe": [],
+   "padre": null,
+   "ordine": 0
+  },
+  {
+   "id": "anis_h",
+   "x": 340,
+   "w": 260,
+   "col": "paglierino",
+   "titolo": "Anisakis",
+   "righe": [],
+   "padre": "c",
+   "ordine": 1
+  },
+  {
+   "id": "anis_c",
+   "x": 40,
+   "w": 860,
+   "col": "lilla",
+   "righe": [
+    {
+     "t": "Parassita pericoloso nei prodotti consumati crudi.",
+     "l": -1
+    },
+    {
+     "t": "Prevenzione",
+     "l": -1
+    },
+    {
+     "t": "cottura oltre 63 °C al cuore",
+     "l": 0
+    },
+    {
+     "t": "abbattimento a −20 °C per oltre 24 ore",
+     "l": 0
+    }
+   ],
+   "padre": "anis_h",
+   "ordine": 2
+  },
+  {
+   "id": "cons_h",
+   "x": 310,
+   "w": 320,
+   "col": "paglierino",
+   "titolo": "Conservazione",
+   "righe": [],
+   "padre": "c",
+   "da": "dx",
+   "a": "dx",
+   "via_x": 940,
+   "ordine": 3
+  },
+  {
+   "id": "cons_c",
+   "x": 40,
+   "w": 860,
+   "colonne": 2,
+   "col": "menta",
+   "righe": [
+    {
+     "t": "Refrigerazione → 0 °C con ghiaccio",
+     "l": 0
+    },
+    {
+     "t": "Surgelazione → −18 °C",
+     "l": 0
+    },
+    {
+     "t": "Sottovuoto / atmosfera modificata",
+     "l": 0
+    },
+    {
+     "t": "Salatura",
+     "l": 0
+    },
+    {
+     "t": "Essiccazione",
+     "l": 0
+    },
+    {
+     "t": "Sott’olio",
+     "l": 0
+    },
+    {
+     "t": "Affumicatura",
+     "l": 0
+    }
+   ],
+   "padre": "cons_h",
+   "ordine": 4
+  },
+  {
+   "id": "lav_h",
+   "x": 210,
+   "w": 520,
+   "col": "paglierino",
+   "titolo": "Lavorazioni preliminari",
+   "righe": [],
+   "padre": "c",
+   "da": "dx",
+   "a": "dx",
+   "via_x": 940,
+   "ordine": 5
+  },
+  {
+   "id": "lav_c",
+   "x": 40,
+   "w": 860,
+   "colonne": 2,
+   "col": "celeste",
+   "righe": [
+    {
+     "t": "eviscerazione",
+     "l": 0
+    },
+    {
+     "t": "sbarbatura delle pinne",
+     "l": 0
+    },
+    {
+     "t": "squamatura",
+     "l": 0
+    },
+    {
+     "t": "lavaggio",
+     "l": 0
+    }
+   ],
+   "padre": "lav_h",
+   "ordine": 6
+  },
+  {
+   "id": "sfil_h",
+   "x": 1170,
+   "w": 520,
+   "col": "paglierino",
+   "titolo": "Sfilettatura e tagli",
+   "righe": [],
+   "padre": "c",
+   "da": "dx",
+   "a": "sx",
+   "via_x": 940,
+   "ordine": 7
+  },
+  {
+   "id": "sfil_c",
+   "x": 980,
+   "w": 900,
+   "colonne": 2,
+   "col": "menta",
+   "righe": [
+    {
+     "t": "Pesci affusolati",
+     "l": -1
+    },
+    {
+     "t": "filettatura partendo dalla coda",
+     "l": 0
+    },
+    {
+     "t": "Pesci piatti",
+     "l": -1
+    },
+    {
+     "t": "ottenimento di 4 filetti",
+     "l": 0
+    },
+    {
+     "t": "Tagli commerciali",
+     "l": -1
+    },
+    {
+     "t": "Trancio",
+     "l": 0
+    },
+    {
+     "t": "Baffa",
+     "l": 0
+    },
+    {
+     "t": "Darna",
+     "l": 0
+    },
+    {
+     "t": "Scaloppa",
+     "l": 0
+    },
+    {
+     "t": "Tartare",
+     "l": 0
+    }
+   ],
+   "padre": "sfil_h",
+   "ordine": 8
+  },
+  {
+   "id": "pul_h",
+   "x": 1170,
+   "w": 520,
+   "col": "paglierino",
+   "titolo": "Pulizia",
+   "righe": [],
+   "padre": "c",
+   "da": "dx",
+   "a": "sx",
+   "via_x": 940,
+   "ordine": 9
+  },
+  {
+   "id": "pul_c",
+   "x": 980,
+   "w": 900,
+   "colonne": 2,
+   "col": "celeste",
+   "righe": [
+    {
+     "t": "Cefalopodi",
+     "l": -1
+    },
+    {
+     "t": "testa",
+     "l": 0
+    },
+    {
+     "t": "interiora",
+     "l": 0
+    },
+    {
+     "t": "pelle",
+     "l": 0
+    },
+    {
+     "t": "occhi",
+     "l": 0
+    },
+    {
+     "t": "becco",
+     "l": 0
+    },
+    {
+     "t": "Bivalvi",
+     "l": -1
+    },
+    {
+     "t": "spurgo",
+     "l": 0
+    },
+    {
+     "t": "rimozione bisso",
+     "l": 0
+    },
+    {
+     "t": "Crostacei",
+     "l": -1
+    },
+    {
+     "t": "eliminazione filo intestinale",
+     "l": 0
+    }
+   ],
+   "padre": "pul_h",
+   "ordine": 10
+  }
+ ]
+}

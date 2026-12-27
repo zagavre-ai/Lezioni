@@ -1,0 +1,207 @@
+{
+ "titolo_mappa": "Quali sono le tecniche di cottura dei prodotti ittici?",
+ "carattere": 34,
+ "compatto": true,
+ "corpo_titolo": 44,
+ "larg_titolo": 1400,
+ "pile": [
+  {
+   "y0": 160,
+   "ids": [
+    "c"
+   ],
+   "gaps": [
+    40
+   ]
+  },
+  {
+   "y0": 160,
+   "ids": [
+    "cb_h",
+    "cb_c"
+   ],
+   "gaps": [
+    30
+   ]
+  },
+  {
+   "y0": 600,
+   "ids": [
+    "se_h",
+    "se_c"
+   ],
+   "gaps": [
+    32
+   ]
+  },
+  {
+   "y0": 600,
+   "ids": [
+    "um_h",
+    "um_c"
+   ],
+   "gaps": [
+    32
+   ]
+  },
+  {
+   "y0": 600,
+   "ids": [
+    "fo_h",
+    "fo_c"
+   ],
+   "gaps": [
+    32
+   ]
+  }
+ ],
+ "box": [
+  {
+   "id": "c",
+   "x": 40,
+   "w": 860,
+   "col": "pesca",
+   "titolo": "Tecniche di cottura dei prodotti ittici",
+   "righe": [],
+   "padre": null,
+   "ordine": 0
+  },
+  {
+   "id": "se_h",
+   "x": 40,
+   "w": 580,
+   "col": "paglierino",
+   "titolo": "Cotture a calore secco e rapide",
+   "righe": [],
+   "padre": "c",
+   "ordine": 1,
+   "via_y": 500
+  },
+  {
+   "id": "se_c",
+   "x": 40,
+   "w": 580,
+   "col": "menta",
+   "righe": [
+    {
+     "t": "Al vapore",
+     "l": 0
+    },
+    {
+     "t": "Saltata",
+     "l": 0
+    },
+    {
+     "t": "Alla griglia",
+     "l": 0
+    },
+    {
+     "t": "Frittura",
+     "l": 0
+    }
+   ],
+   "padre": "se_h",
+   "ordine": 2
+  },
+  {
+   "id": "um_h",
+   "x": 670,
+   "w": 580,
+   "col": "paglierino",
+   "titolo": "Cotture in umido o liquido",
+   "righe": [],
+   "padre": "c",
+   "ordine": 3,
+   "via_y": 500
+  },
+  {
+   "id": "um_c",
+   "x": 670,
+   "w": 580,
+   "col": "menta",
+   "righe": [
+    {
+     "t": "Bollitura",
+     "l": 0
+    },
+    {
+     "t": "Affogatura (<85 °C)",
+     "l": 0
+    },
+    {
+     "t": "Stufatura",
+     "l": 0
+    },
+    {
+     "t": "Brasatura",
+     "l": 0
+    }
+   ],
+   "padre": "um_h",
+   "ordine": 4
+  },
+  {
+   "id": "fo_h",
+   "x": 1300,
+   "w": 580,
+   "col": "paglierino",
+   "titolo": "Cotture in forno",
+   "righe": [],
+   "padre": "c",
+   "ordine": 5,
+   "via_y": 500
+  },
+  {
+   "id": "fo_c",
+   "x": 1300,
+   "w": 580,
+   "col": "menta",
+   "righe": [
+    {
+     "t": "Al cartoccio",
+     "l": 0
+    },
+    {
+     "t": "In crosta di sale",
+     "l": 0
+    },
+    {
+     "t": "Gratinatura",
+     "l": 0
+    }
+   ],
+   "padre": "fo_h",
+   "ordine": 6
+  },
+  {
+   "id": "cb_h",
+   "x": 1000,
+   "w": 520,
+   "col": "paglierino",
+   "titolo": "CBT (cottura a bassa temperatura)",
+   "righe": [],
+   "padre": "c",
+   "da": "dx",
+   "a": "sx",
+   "ordine": 7
+  },
+  {
+   "id": "cb_c",
+   "x": 1000,
+   "w": 520,
+   "col": "lilla",
+   "righe": [
+    {
+     "t": "Controllo molto preciso della consistenza",
+     "l": 0
+    },
+    {
+     "t": "Maggiore uniformità di cottura",
+     "l": 0
+    }
+   ],
+   "padre": "cb_h",
+   "ordine": 8
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "tag": "alb-cucina-III-IV-lez02",
+ "nota_generale": "I secondi sono quelli dei file attuali (timeline_ParteN.json). Ogni taglio cade all'inizio di un pezzo PIL (Kore), sul confine con la dissolvenza di 0,5 s già presente. Dopo l'inserimento tutti i pezzi seguenti slittano della durata della mappa.",
+ "mappe": [
+  {
+   "mappa": 1,
+   "png_originale": "mappe/cucina/Lezione 02 - Mappa 1.png",
+   "titolo": "Come si classificano i prodotti ittici e quali sono le loro caratteristiche? (scritto da noi)",
+   "voce": "MAPPA_1_CLASSIFICAZIONE_PRODOTTI_ITTICI",
+   "parte": 1,
+   "dopo_pezzo": "AP1",
+   "prima_di": "PIL1",
+   "taglio_video_attuale_s": 462.218,
+   "fine_AP1_s": 462.718,
+   "nota_taglio": "Il taglio è l'inizio di PIL1 (la dissolvenza di 0,5 s con la fine di AP1 c'è già). Inserire la mappa tra AP1 e PIL1 con trans.wav e dissolvenza 0,5 s; PIL1 riparte dopo l'ultima mappa. Nessun taglio dentro la voce della docente.",
+   "argomento": "1 · I prodotti ittici: classificazione",
+   "motivazione": "La mappa ha le stesse parole di R1_RIPASSO e del quiz Q1: pesci/molluschi/crostacei, habitat, grassi, lamellibranchi/cefalopodi/gasteropodi, macruri/brachiuri/stomatopodi, zona FAO. Copre solo l'argomento 1.",
+   "durata_stimata_s": "circa 50 s di voce + 4 s fermo"
+  },
+  {
+   "mappa": 2,
+   "png_originale": "mappe/cucina/Lezione 02 - Mappa 2.png",
+   "titolo": "Come si valutano qualità, acquacoltura e sostenibilità? (scritto da noi)",
+   "voce": "MAPPA_2_QUALITA_ACQUACOLTURA_SOSTENIBILITA",
+   "parte": 2,
+   "dopo_pezzo": "AP5",
+   "prima_di": "PIL5",
+   "taglio_video_attuale_s": 602.751,
+   "fine_AP5_s": 603.251,
+   "argomento": "4 · Mercati e acquacoltura (Parte 1) e 5 · Freschezza e stagionalità (Parte 2): ultimo argomento = 5",
+   "motivazione": "Copre i canali di vendita e l'acquacoltura (argomento 4, Parte 1), la valutazione della freschezza e la sostenibilità/etica (argomento 5, Parte 2). Si mette dopo l'ultimo argomento coperto, cioè nella Parte 2 dopo AP5.",
+   "durata_stimata_s": "circa 38 s di voce + 4 s fermo"
+  },
+  {
+   "mappa": 3,
+   "png_originale": "mappe/cucina/Lezione 02 - Mappa 3.png",
+   "titolo": "Come si garantiscono la sicurezza alimentare e la preparazione? (scritto da noi)",
+   "voce": "MAPPA_3_SICUREZZA_PREPARAZIONE",
+   "parte": 2,
+   "dopo_pezzo": "AP8",
+   "prima_di": "PIL8",
+   "taglio_video_attuale_s": 2035.518,
+   "fine_AP8_s": 2036.018,
+   "argomento": "6 · conservazione (Anisakis, conservazione), 7 · lavorazioni preliminari (sfilettatura, tagli), 8 · molluschi e crostacei: pulizia e taglio: ultimo argomento = 8",
+   "motivazione": "Anisakis e conservazione sono l'argomento 6; lavorazioni preliminari, sfilettatura e tagli l'argomento 7; pulizia di cefalopodi, bivalvi e crostacei l'argomento 8. Va dopo l'ultimo, AP8.",
+   "durata_stimata_s": "circa 40 s di voce + 4 s fermo"
+  },
+  {
+   "mappa": 4,
+   "png_originale": "mappe/cucina/Lezione 02 - Mappa 4.png",
+   "titolo": "Quali sono le tecniche di cottura dei prodotti ittici? (scritto da noi)",
+   "voce": "MAPPA_4_COTTURE_PRODOTTI_ITTICI",
+   "parte": 2,
+   "dopo_pezzo": "AP9",
+   "prima_di": "PIL9",
+   "taglio_video_attuale_s": 2422.818,
+   "fine_AP9_s": 2423.318,
+   "argomento": "9 · Le cotture del pesce",
+   "motivazione": "Copre solo le cotture (argomento 9), compresa la CBT detta nel ripasso R9.",
+   "durata_stimata_s": "circa 26 s di voce + 4 s fermo"
+  }
+ ],
+ "mappa_finale": {
+  "serve": "opzionale, da decidere alla master",
+  "proposta": "Parte 2, dopo FINALE (fine 2517,751 s) e prima di VERIF (inizio 2517,251 s): le quattro mappe intere una dopo l'altra, 4 s ciascuna, con la voce opzionale MAPPA_5_FINALE_RIEPILOGO_OPZIONALE (solo i titoli centrali delle mappe, circa 15 s) per non avere schede mute oltre 2,5 s. Se la master non la vuole, si lascia com'è: la lezione ha già le mappe nei loro argomenti.",
+  "taglio_video_attuale_s": 2517.251
+ },
+ "spiegone_parte2": {
+  "pezzo": "SPIEGONE (14,518-62,118 s)",
+  "proposta": "Il ripasso della Parte 1 ha già la sua voce. Mostrare l'immagine intera della mappa 1 (ferma, senza ricostruzione) durante la frase che ripassa la classificazione (pesci, molluschi, crostacei; magri/semigrassi/grassi), per circa 8-10 s. La mappa 2 è già in Parte 2. Servono i tempi delle parole di P2_SPIEGONE dalla trascrizione."
+ }
+}

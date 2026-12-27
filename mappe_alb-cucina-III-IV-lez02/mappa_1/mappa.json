@@ -1,0 +1,271 @@
+{
+ "titolo_mappa": "Come si classificano i prodotti ittici e quali sono le loro caratteristiche?",
+ "carattere": 34,
+ "compatto": true,
+ "corpo_titolo": 44,
+ "larg_titolo": 1300,
+ "box": [
+  {
+   "id": "c",
+   "x": 40,
+   "w": 860,
+   "col": "pesca",
+   "titolo": "Prodotti ittici: classificazione e caratteristiche",
+   "righe": [],
+   "padre": null,
+   "ordine": 0,
+   "y": 150,
+   "voce": "Come si classificano i prodotti ittici e quali sono le loro caratteristiche? Prodotti ittici: classificazione e caratteristiche."
+  },
+  {
+   "id": "def_h",
+   "x": 1210,
+   "w": 320,
+   "col": "paglierino",
+   "titolo": "Definizione",
+   "righe": [],
+   "padre": "c",
+   "da": "dx",
+   "a": "sx",
+   "via_x": 940,
+   "ordine": 1,
+   "y": 150,
+   "voce": "Definizione."
+  },
+  {
+   "id": "def_c",
+   "x": 980,
+   "w": 780,
+   "col": "paglierino",
+   "righe": [
+    {
+     "t": "Insieme di organismi edibili ottenuti tramite:",
+     "l": -1
+    },
+    {
+     "t": "pesca",
+     "l": 0
+    },
+    {
+     "t": "allevamento",
+     "l": 0
+    }
+   ],
+   "padre": "def_h",
+   "ordine": 2,
+   "y": 265,
+   "voce": "Insieme di organismi edibili ottenuti tramite: pesca, allevamento."
+  },
+  {
+   "id": "macro_h",
+   "x": 230,
+   "w": 480,
+   "col": "paglierino",
+   "titolo": "Macro categorie",
+   "righe": [],
+   "padre": "c",
+   "ordine": 3,
+   "y": 265,
+   "voce": "Macro categorie."
+  },
+  {
+   "id": "macro_c",
+   "x": 40,
+   "w": 860,
+   "colonne": 2,
+   "col": "paglierino",
+   "righe": [
+    {
+     "t": "Pesci",
+     "l": -1
+    },
+    {
+     "t": "testa, coda, corpo muscolare/adiposo",
+     "l": 0
+    },
+    {
+     "t": "pelle e squame",
+     "l": 0
+    },
+    {
+     "t": "Molluschi",
+     "l": -1
+    },
+    {
+     "t": "generalmente dotati di conchiglia",
+     "l": 0
+    },
+    {
+     "t": "Crostacei",
+     "l": -1
+    },
+    {
+     "t": "protetti da carapace esterno",
+     "l": 0
+    }
+   ],
+   "padre": "macro_h",
+   "ordine": 4,
+   "y": 362,
+   "voce": "Pesci: testa, coda, corpo muscolare o adiposo; pelle e squame. Molluschi: generalmente dotati di conchiglia. Crostacei: protetti da carapace esterno."
+  },
+  {
+   "id": "cl_h",
+   "x": 1180,
+   "w": 500,
+   "col": "paglierino",
+   "titolo": "Classificazione dei pesci",
+   "righe": [],
+   "padre": "c",
+   "da": "dx",
+   "a": "sx",
+   "via_x": 940,
+   "ordine": 5,
+   "y": 460,
+   "voce": "Classificazione dei pesci."
+  },
+  {
+   "id": "cl_c",
+   "x": 980,
+   "w": 900,
+   "colonne": 2,
+   "col": "menta",
+   "righe": [
+    {
+     "t": "Per habitat",
+     "l": -1
+    },
+    {
+     "t": "acqua salata",
+     "l": 0
+    },
+    {
+     "t": "acqua dolce",
+     "l": 0
+    },
+    {
+     "t": "diadromi (anguilla, salmone, storione)",
+     "l": 0
+    },
+    {
+     "t": "Per morfologia",
+     "l": -1
+    },
+    {
+     "t": "piatti",
+     "l": 0
+    },
+    {
+     "t": "affusolati",
+     "l": 0
+    },
+    {
+     "t": "Per scheletro",
+     "l": -1
+    },
+    {
+     "t": "ossei",
+     "l": 0
+    },
+    {
+     "t": "cartilaginei",
+     "l": 0
+    },
+    {
+     "t": "Per contenuto lipidico",
+     "l": -1
+    },
+    {
+     "t": "magri (<3%)",
+     "l": 0
+    },
+    {
+     "t": "semigrassi (3-10%)",
+     "l": 0
+    },
+    {
+     "t": "grassi (>10%)",
+     "l": 0
+    },
+    {
+     "t": "Commerciale",
+     "l": -1
+    },
+    {
+     "t": "pesci bianchi",
+     "l": 0
+    },
+    {
+     "t": "pesci azzurri (ricchi di omega-3)",
+     "l": 0
+    }
+   ],
+   "padre": "cl_h",
+   "ordine": 6,
+   "y": 558,
+   "voce": "Per habitat: acqua salata, acqua dolce, diadromi, cioè anguilla, salmone, storione. Per morfologia: piatti, affusolati. Per scheletro: ossei, cartilaginei. Per contenuto lipidico: magri, meno del tre per cento; semigrassi, dal tre al dieci per cento; grassi, più del dieci per cento. Commerciale: pesci bianchi; pesci azzurri, ricchi di omega tre."
+  },
+  {
+   "id": "mc_h",
+   "x": 230,
+   "w": 480,
+   "col": "paglierino",
+   "titolo": "Molluschi e crostacei",
+   "righe": [],
+   "padre": "c",
+   "da": "dx",
+   "a": "dx",
+   "via_x": 940,
+   "ordine": 7,
+   "y": 669,
+   "voce": "Molluschi e crostacei."
+  },
+  {
+   "id": "mc_c",
+   "x": 40,
+   "w": 860,
+   "colonne": 2,
+   "col": "menta",
+   "righe": [
+    {
+     "t": "Molluschi",
+     "l": -1
+    },
+    {
+     "t": "Lamellibranchi (cozze, vongole)",
+     "l": 0
+    },
+    {
+     "t": "Cefalopodi (polpo, calamaro)",
+     "l": 0
+    },
+    {
+     "t": "Gasteropodi",
+     "l": 0
+    },
+    {
+     "t": "Crostacei",
+     "l": -1
+    },
+    {
+     "t": "Macruri (gamberi, aragoste)",
+     "l": 0
+    },
+    {
+     "t": "Brachiuri (granchi)",
+     "l": 0
+    },
+    {
+     "t": "Stomatopodi (canocchie)",
+     "l": 0
+    }
+   ],
+   "padre": "mc_h",
+   "ordine": 8,
+   "y": 766,
+   "voce": "Molluschi: lamellibranchi, cioè cozze, vongole; cefalopodi, cioè polpo, calamaro; gasteropodi. Crostacei: macruri, cioè gamberi, aragoste; brachiuri, cioè granchi; stomatopodi, cioè canocchie."
+  }
+ ],
+ "voce_nome": "MAPPA_1_CLASSIFICAZIONE_PRODOTTI_ITTICI",
+ "voce_testo": "Come si classificano i prodotti ittici e quali sono le loro caratteristiche? Prodotti ittici: classificazione e caratteristiche. Definizione. Insieme di organismi edibili ottenuti tramite: pesca, allevamento. Macro categorie. Pesci: testa, coda, corpo muscolare o adiposo; pelle e squame. Molluschi: generalmente dotati di conchiglia. Crostacei: protetti da carapace esterno. Classificazione dei pesci. Per habitat: acqua salata, acqua dolce, diadromi, cioè anguilla, salmone, storione. Per morfologia: piatti, affusolati. Per scheletro: ossei, cartilaginei. Per contenuto lipidico: magri, meno del tre per cento; semigrassi, dal tre al dieci per cento; grassi, più del dieci per cento. Commerciale: pesci bianchi; pesci azzurri, ricchi di omega tre. Molluschi e crostacei. Molluschi: lamellibranchi, cioè cozze, vongole; cefalopodi, cioè polpo, calamaro; gasteropodi. Crostacei: macruri, cioè gamberi, aragoste; brachiuri, cioè granchi; stomatopodi, cioè canocchie."
+}
