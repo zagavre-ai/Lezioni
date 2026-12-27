@@ -1,0 +1,368 @@
+{
+ "T1_mappa_vv2": {
+  "title": "Mappa di trasformazione, v.v. –2°",
+  "voice": "FIG_1_MAPPA_VV2",
+  "n": 4,
+  "parole": 115
+ },
+ "T1_sagoma_vv2": {
+  "title": "Sagoma del dietro, v.v. –2°",
+  "voice": "FIG_1_SAGOMA_VV2",
+  "n": 4,
+  "parole": 58
+ },
+ "T1_strisce": {
+  "title": "Davanti e dietro in dieci strisce",
+  "voice": "FIG_1_STRISCE",
+  "n": 3,
+  "parole": 63
+ },
+ "T1_dietro": {
+  "title": "Il tracciato del dietro",
+  "voice": "FIG_1_DIETRO_V2",
+  "n": 9,
+  "parole": 244
+ },
+ "T1_davanti": {
+  "title": "Il tracciato del davanti",
+  "voice": "FIG_1_DAVANTI_V2",
+  "n": 9,
+  "parole": 251
+ },
+ "T1_sagoma_dietro": {
+  "title": "La sagoma del dietro",
+  "voice": "FIG_1_SAGOMA_DIETRO",
+  "n": 4,
+  "parole": 77
+ },
+ "T1_sagoma_davanti": {
+  "title": "La sagoma del davanti",
+  "voice": "FIG_1_SAGOMA_DAVANTI",
+  "n": 4,
+  "parole": 77
+ },
+ "T1_cintura": {
+  "title": "La cintura",
+  "voice": "FIG_1_CINTURA",
+  "n": 3,
+  "parole": 63
+ },
+ "T2_fase1": {
+  "title": "Fase 1: mappa di trasformazione",
+  "voice": "FIG_2_FASE1",
+  "n": 4,
+  "parole": 90
+ },
+ "T2_fase2": {
+  "title": "Fase 2: chiusura parziale della ripresa e rotazione",
+  "voice": "FIG_2_FASE2",
+  "n": 4,
+  "parole": 64
+ },
+ "T2_fase3": {
+  "title": "Fase 3: sagoma ottenuta dalla trasformazione",
+  "voice": "FIG_2_FASE3",
+  "n": 4,
+  "parole": 51
+ },
+ "T3_fase1": {
+  "title": "Fase 1: mappa di trasformazione",
+  "voice": "FIG_3_FASE1",
+  "n": 4,
+  "parole": 90
+ },
+ "T3_fase2": {
+  "title": "Fase 2: chiusura totale della ripresa e rotazione",
+  "voice": "FIG_3_FASE2",
+  "n": 4,
+  "parole": 60
+ },
+ "T3_fase3": {
+  "title": "Fase 3: sagoma ottenuta dalla trasformazione",
+  "voice": "FIG_3_FASE3",
+  "n": 4,
+  "parole": 51
+ },
+ "T4_mappa": {
+  "title": "Mappa di trasformazione",
+  "voice": "FIG_4_MAPPA",
+  "n": 6,
+  "parole": 212
+ },
+ "T4_sagoma": {
+  "title": "Sagoma ottenuta dalla trasformazione",
+  "voice": "FIG_4_SAGOMA",
+  "n": 4,
+  "parole": 52
+ },
+ "T5_MAPPA": {
+  "title": "Mappa della gonna a pieghe",
+  "voice": "FIG_5_MAPPA",
+  "n": 6,
+  "parole": 171
+ },
+ "T5_TRASF": {
+  "title": "Trasformazione della mappa",
+  "voice": "FIG_5_TRASF",
+  "n": 3,
+  "parole": 80
+ },
+ "T5_SAGOMA": {
+  "title": "Sagoma della gonna a pieghe",
+  "voice": "FIG_5_SAGOMA",
+  "n": 3,
+  "parole": 57
+ },
+ "T6_DIETRO": {
+  "title": "Mappa del dietro con lettere di trasformazione",
+  "voice": "FIG_6_DIETRO",
+  "n": 5,
+  "parole": 136
+ },
+ "T6_SAGOME_DIETRO": {
+  "title": "Paramontura e sagoma del dietro",
+  "voice": "FIG_6_SAGOME_DIETRO",
+  "n": 3,
+  "parole": 85
+ },
+ "T6_DAVANTI": {
+  "title": "Mappa del davanti con lettere di trasformazione",
+  "voice": "FIG_6_DAVANTI",
+  "n": 6,
+  "parole": 205
+ },
+ "T6_BASCHINA": {
+  "title": "Baschina asimmetrica",
+  "voice": "FIG_6_BASCHINA",
+  "n": 3,
+  "parole": 68
+ },
+ "T6_SAGOME_DAVANTI": {
+  "title": "Sagome del davanti",
+  "voice": "FIG_6_SAGOME_DAVANTI",
+  "n": 3,
+  "parole": 73
+ },
+ "T7_DIETRO": {
+  "title": "Mappa del dietro con lettere di trasformazione",
+  "voice": "FIG_7_DIETRO",
+  "n": 6,
+  "parole": 125
+ },
+ "T7_BASCHINA_DIETRO": {
+  "title": "Sagome della baschina del dietro",
+  "voice": "FIG_7_BASCHINA_DIETRO",
+  "n": 3,
+  "parole": 59
+ },
+ "T7_INFERIORE_DIETRO": {
+  "title": "Sagoma della parte inferiore del dietro",
+  "voice": "FIG_7_INFERIORE_DIETRO",
+  "n": 3,
+  "parole": 47
+ },
+ "T7_DAVANTI": {
+  "title": "Mappa del davanti con lettere di trasformazione",
+  "voice": "FIG_7_DAVANTI",
+  "n": 7,
+  "parole": 226
+ },
+ "T7_TASCHE": {
+  "title": "Sagome della tasca francese: controtasca e sacco",
+  "voice": "FIG_7_TASCHE",
+  "n": 3,
+  "parole": 74
+ },
+ "T7_TASCHINO": {
+  "title": "Sagoma del taschino a toppa",
+  "voice": "FIG_7_TASCHINO",
+  "n": 3,
+  "parole": 63
+ },
+ "T7_SAGOMA_DAVANTI": {
+  "title": "Sagoma del davanti",
+  "voice": "FIG_7_SAGOMA_DAVANTI",
+  "n": 3,
+  "parole": 57
+ },
+ "T8_MAPPA": {
+  "title": "Mappa del davanti e del dietro con lettere di trasformazione",
+  "voice": "FIG_8_MAPPA",
+  "n": 6,
+  "parole": 196
+ },
+ "T8_BASCHINA": {
+  "title": "Sagome della baschina, davanti e dietro",
+  "voice": "FIG_8_BASCHINA",
+  "n": 3,
+  "parole": 73
+ },
+ "T8_TELO": {
+  "title": "Sagome del telo centrale, davanti e dietro",
+  "voice": "FIG_8_TELO",
+  "n": 3,
+  "parole": 89
+ },
+ "T8_SOTTOGONNA": {
+  "title": "Sagome della sottogonna, davanti e dietro",
+  "voice": "FIG_8_SOTTOGONNA",
+  "n": 3,
+  "parole": 82
+ },
+ "T9_dietro": {
+  "title": "Il tracciato del dietro",
+  "voice": "FIG_9_DIETRO",
+  "n": 8,
+  "parole": 197
+ },
+ "T9_davanti": {
+  "title": "Il tracciato del davanti",
+  "voice": "FIG_9_DAVANTI",
+  "n": 6,
+  "parole": 138
+ },
+ "T9_sagome_dietro": {
+  "title": "Le sagome del dietro",
+  "voice": "FIG_9_SAGOMEDIETRO",
+  "n": 3,
+  "parole": 50
+ },
+ "T9_sagoma_davanti": {
+  "title": "La sagoma del davanti",
+  "voice": "FIG_9_SAGOMADAVANTI",
+  "n": 3,
+  "parole": 49
+ },
+ "T10_dietro": {
+  "title": "Il tracciato del dietro, con la tasca",
+  "voice": "FIG_10_DIETRO",
+  "n": 6,
+  "parole": 167
+ },
+ "T10_baschina": {
+  "title": "La baschina",
+  "voice": "FIG_10_BASCHINA",
+  "n": 4,
+  "parole": 76
+ },
+ "T10_sagome_dietro": {
+  "title": "Le sagome del dietro",
+  "voice": "FIG_10_SAGOMEDIETRO",
+  "n": 3,
+  "parole": 64
+ },
+ "T10_davanti": {
+  "title": "Il tracciato del davanti",
+  "voice": "FIG_10_DAVANTI",
+  "n": 5,
+  "parole": 142
+ },
+ "T10_sagome_davanti": {
+  "title": "Le sagome del davanti",
+  "voice": "FIG_10_SAGOMEDAVANTI",
+  "n": 3,
+  "parole": 55
+ },
+ "T11_davanti": {
+  "title": "Il tracciato del davanti",
+  "voice": "FIG_11_DAVANTI",
+  "n": 4,
+  "parole": 85
+ },
+ "T11_sagoma_davanti": {
+  "title": "La sagoma del davanti",
+  "voice": "FIG_11_SAGOMA",
+  "n": 3,
+  "parole": 49
+ },
+ "T11_cerchio": {
+  "title": "Il volant: la circonferenza",
+  "voice": "FIG_11_CERCHIO",
+  "n": 4,
+  "parole": 77
+ },
+ "T11_piega": {
+  "title": "Il volant: piegatura e divisione",
+  "voice": "FIG_11_PIEGA",
+  "n": 5,
+  "parole": 74
+ },
+ "T11_coni": {
+  "title": "Il volant: si aprono i coni",
+  "voice": "FIG_11_CONI",
+  "n": 4,
+  "parole": 64
+ },
+ "T12_telo": {
+  "title": "Il tracciato del singolo telo",
+  "voice": "FIG_12_TELO",
+  "n": 6,
+  "parole": 189
+ },
+ "T12_sagoma": {
+  "title": "La sagoma del singolo telo",
+  "voice": "FIG_12_SAGOMA",
+  "n": 3,
+  "parole": 34
+ },
+ "T13_tracciato": {
+  "title": "Il tracciato della gonna a mezzaruota",
+  "voice": "FIG_13_TRACCIATO",
+  "n": 7,
+  "parole": 184
+ },
+ "T13_sagoma": {
+  "title": "La sagoma della gonna a mezzaruota",
+  "voice": "FIG_13_SAGOMA",
+  "n": 4,
+  "parole": 73
+ },
+ "T13_ruota": {
+  "title": "Davanti e dietro su una ruota virtuale (mezzaruota)",
+  "voice": "FIG_13_RUOTA",
+  "n": 5,
+  "parole": 92
+ },
+ "T14_tracciato": {
+  "title": "Il tracciato della gonna a ruota intera",
+  "voice": "FIG_14_TRACCIATO",
+  "n": 6,
+  "parole": 144
+ },
+ "T14_sagoma": {
+  "title": "La sagoma della gonna a ruota intera",
+  "voice": "FIG_14_SAGOMA",
+  "n": 3,
+  "parole": 55
+ },
+ "T14_ruota": {
+  "title": "Davanti e dietro su una ruota virtuale (ruota intera)",
+  "voice": "FIG_14_RUOTA",
+  "n": 5,
+  "parole": 91
+ },
+ "T15_dietro": {
+  "title": "La mappa del dietro della gonna pantalone",
+  "voice": "FIG_15_DIETRO",
+  "n": 7,
+  "parole": 198
+ },
+ "T15_sagoma_dietro": {
+  "title": "La sagoma del dietro della gonna pantalone",
+  "voice": "FIG_15_SAGOMA_DIETRO",
+  "n": 3,
+  "parole": 55
+ },
+ "T15_davanti": {
+  "title": "La mappa del davanti della gonna pantalone",
+  "voice": "FIG_15_DAVANTI",
+  "n": 7,
+  "parole": 201
+ },
+ "T15_sagoma_davanti": {
+  "title": "La sagoma del davanti della gonna pantalone",
+  "voice": "FIG_15_SAGOMA_DAVANTI",
+  "n": 3,
+  "parole": 55
+ }
+}

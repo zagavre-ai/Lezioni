@@ -1,0 +1,253 @@
+{
+ "materia": "Laboratori tecnologici ed esercitazioni",
+ "titolo": "Gonna · Parte 3",
+ "durata_s": 1780.58,
+ "argomenti": [
+  {
+   "n": 12,
+   "titolo": "La gonna a quattro teli",
+   "inizio_s": 69.47,
+   "quiz_s": 403.307
+  },
+  {
+   "n": 13,
+   "titolo": "La gonna a mezza ruota",
+   "inizio_s": 407.927,
+   "quiz_s": 817.23
+  },
+  {
+   "n": 14,
+   "titolo": "La gonna a ruota intera",
+   "inizio_s": 821.85,
+   "quiz_s": 1108.716
+  },
+  {
+   "n": 15,
+   "titolo": "La gonna pantalone sopra il ginocchio",
+   "inizio_s": 1113.336,
+   "quiz_s": 1710.857
+  }
+ ],
+ "quiz": {
+  "Q12": {
+   "title": "Quiz 12 · La gonna a quattro teli",
+   "domande": [
+    {
+     "domanda": "Da quante parti identiche è composta la gonna?",
+     "giusta": "Quattro",
+     "sbagliate": [
+      "Due",
+      "Sei",
+      "Otto"
+     ],
+     "spiegazione": "Due per il davanti e due per il dietro."
+    },
+    {
+     "domanda": "Quanto è lunga la gonna finita?",
+     "giusta": "58 cm",
+     "sbagliate": [
+      "50 cm",
+      "63 cm",
+      "100 cm"
+     ],
+     "spiegazione": "Si calcola con UA × 3 – 5 cm."
+    },
+    {
+     "domanda": "Dove si trova il livello bacino B?",
+     "giusta": "A UA – 3 cm",
+     "sbagliate": [
+      "A 58 cm",
+      "A 3 cm",
+      "A UA × 3"
+     ],
+     "spiegazione": "La lunghezza gonna C è fissata a 58 cm."
+    },
+    {
+     "domanda": "Di quanto si esce dal punto C1 per fissare C3?",
+     "giusta": "3 cm",
+     "sbagliate": [
+      "6 cm",
+      "58 cm",
+      "1,5 cm"
+     ],
+     "spiegazione": "La misura varia con l'ampiezza desiderata."
+    },
+    {
+     "domanda": "Come si chiude la gonna a quattro teli?",
+     "giusta": "Sul centro dietro con asola e bottone",
+     "sbagliate": [
+      "Con cerniera sul fianco",
+      "Con cerniera sul davanti",
+      "Con un gancio"
+     ],
+     "spiegazione": "Il dietro ha anche un piccolo spacco a forbice."
+    }
+   ]
+  },
+  "Q13": {
+   "title": "Quiz 13 · La gonna a mezza ruota",
+   "domande": [
+    {
+     "domanda": "Che frazione di ruota copre la gonna a mezza ruota?",
+     "giusta": "Due quarti",
+     "sbagliate": [
+      "Un quarto",
+      "Quattro quarti",
+      "Tre quarti"
+     ],
+     "spiegazione": "Davanti e dietro uniti coprono metà ruota virtuale."
+    },
+    {
+     "domanda": "Con quale formula si calcola il raggio della circonferenza vita?",
+     "giusta": "r = C / 6,28",
+     "sbagliate": [
+      "r = C × 6,28",
+      "r = C / 2",
+      "r = C / 58"
+     ],
+     "spiegazione": "C è la circonferenza vita."
+    },
+    {
+     "domanda": "Quanto vale il raggio fisso per la taglia 42?",
+     "giusta": "10,8 cm",
+     "sbagliate": [
+      "6,28 cm",
+      "34 cm",
+      "58 cm"
+     ],
+     "spiegazione": "La circonferenza vita è di 68 cm."
+    },
+    {
+     "domanda": "Quanto è lunga la gonna finita?",
+     "giusta": "58 cm",
+     "sbagliate": [
+      "50 cm",
+      "53 cm",
+      "63 cm"
+     ],
+     "spiegazione": "Si calcola con UA × 3 – 5 cm."
+    },
+    {
+     "domanda": "Dove si trova l'apertura?",
+     "giusta": "Sul fianco, con una cerniera",
+     "sbagliate": [
+      "Sul centro dietro",
+      "Sul centro davanti",
+      "Non c'è apertura"
+     ],
+     "spiegazione": "La cintura è chiusa con asola e bottone sul fianco."
+    }
+   ]
+  },
+  "Q14": {
+   "title": "Quiz 14 · La gonna a ruota intera",
+   "domande": [
+    {
+     "domanda": "Che figura compongono le sagome della ruota intera, una volta unite?",
+     "giusta": "Un cerchio perfetto di 360°",
+     "sbagliate": [
+      "Una mezza ruota",
+      "Un quadrato",
+      "Un rettangolo"
+     ],
+     "spiegazione": "È il massimo volume raggiungibile."
+    },
+    {
+     "domanda": "Quanti quarti di ruota servono?",
+     "giusta": "Quattro",
+     "sbagliate": [
+      "Due",
+      "Tre",
+      "Otto"
+     ],
+     "spiegazione": "Per questo si chiama ruota intera."
+    },
+    {
+     "domanda": "Come si calcola il raggio?",
+     "giusta": "Si divide la circonferenza vita per 6,28",
+     "sbagliate": [
+      "Si moltiplica per 6,28",
+      "Si divide per 58",
+      "Si divide per 3"
+     ],
+     "spiegazione": "Per la taglia 42 il raggio è 10,8 cm."
+    },
+    {
+     "domanda": "A che distanza da B si fissa il punto D?",
+     "giusta": "58 cm",
+     "sbagliate": [
+      "34 cm",
+      "10,8 cm",
+      "68 cm"
+     ],
+     "spiegazione": "È la lunghezza finita della gonna."
+    },
+    {
+     "domanda": "Da quale scheda operativa è descritta la ruota intera?",
+     "giusta": "Scheda Operativa 5.1",
+     "sbagliate": [
+      "Scheda Operativa 4",
+      "Scheda Operativa 6",
+      "Scheda Operativa 1a"
+     ],
+     "spiegazione": "La mezza ruota è la Scheda Operativa 5."
+    }
+   ]
+  },
+  "Q15": {
+   "title": "Quiz 15 · La gonna pantalone sopra il ginocchio",
+   "domande": [
+    {
+     "domanda": "Quanto è lunga la gonna pantalone?",
+     "giusta": "53 cm",
+     "sbagliate": [
+      "58 cm",
+      "50 cm",
+      "63 cm"
+     ],
+     "spiegazione": "Si calcola con UA × 3 – 10 cm."
+    },
+    {
+     "domanda": "Da quale modello base parte la costruzione?",
+     "giusta": "Dalla gonna con piccola svasatura e ripresa",
+     "sbagliate": [
+      "Dalla gonna a ruota intera",
+      "Dalla gonna a sirena",
+      "Dalla gonna a quattro teli"
+     ],
+     "spiegazione": "È la scheda operativa 1a."
+    },
+    {
+     "domanda": "Di quanto si sale dalla linea del fondo base per fissare il punto E?",
+     "giusta": "5 cm",
+     "sbagliate": [
+      "10 cm",
+      "3 cm",
+      "8 cm"
+     ],
+     "spiegazione": "Si fissa così la lunghezza AE."
+    },
+    {
+     "domanda": "Come si calcola il livello inforcatura?",
+     "giusta": "Si scende di UA × 1,2 dalla vita",
+     "sbagliate": [
+      "Si scende di 5 cm",
+      "Si sale di UA × 3",
+      "Si scende di 3 cm"
+     ],
+     "spiegazione": "Il dietro e il davanti seguono le stesse misure."
+    },
+    {
+     "domanda": "Come è rifinito il fondo?",
+     "giusta": "Con un orlo a sottopunto",
+     "sbagliate": [
+      "Con un volant",
+      "Con un orlo a vista a 2 cm",
+      "Con una balza"
+     ],
+     "spiegazione": "La chiusura è una cerniera sul fianco."
+    }
+   ]
+  }
+ }
+}

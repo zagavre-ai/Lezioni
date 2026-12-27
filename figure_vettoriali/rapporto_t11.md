@@ -1,0 +1,8 @@
+# Rapporto N=11 · gonna corta con maxi volant anteriore (PDF pp. 46-50)
+File: fig_t11.py (5 figure: T11_davanti 4 passi, T11_sagoma_davanti 3, T11_cerchio 4, T11_piega 5, T11_coni 4). Vettoriale. Il dietro è «un pezzo intero» e la prof non lo disegna; cintura solo a parole; foto rosse del volant (p.49-50) non rifatte (sono foto).
+## T11_davanti / T11_sagoma_davanti (p.49)
+Misurati sul suo disegno (8,4 px/cm: lunghezza 50 cm → 417 px). Linee piene = nuovo contorno, rosso tratteggiato = originale (fondo +8, fianco −2 cm). Incluso anche il piccolo «scalino» sul tratteggio del fianco (c'è nel suo disegno, probabilmente un difetto suo). Riprese come due trattini. La voce dice solo ciò che dice il testo (50 cm, 2 cm per lato, 4 cm totali, pieghe a sbuffo).
+Anomalia: il PDF dice «+4° in vita e +5° sul bacino» (gradi?) e poi «2 cm per lato (totale 4 cm)»: riportato come scritto solo nel testo, non nella voce.
+## Volant (p.49-50)
+Cerchio: raggio 33,5 cm, diametro BC = 67 cm (50 + circa 17). Costruzione esatta: D a 1/3 di BC da B (22,33 cm), A centro, E a 2/3; DF perpendicolare a BC: F a distanza 31,58 cm da D (calcolata, non scritta dalla prof). Anomalie: (1) 50+17=67 ma 50/3=16,67: «circa 17» ok. (2) nel PDF «punto F» scritto «funto» nel disegno (refuso suo, non riportato). (3) nel disegno D–A–E: A è il centro, a 1/6 del diametro da D e da E: coerente. 
+Coni aperti: schema qualitativo (nessuna misura nel disegno della prof): coordinate misurate sul suo disegno; testi «Parte alta fissata alla gonna» e «Cucitura con i due lembi in aperto» identici, frecce disegnate a mano in vettoriale. Residuo: curvatura dei lembi a occhio.
