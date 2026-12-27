@@ -1,0 +1,19 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 304' width='1001' height='435' font-family='Figtree' font-size='20' fill='#3A3A3A'>
+<defs><marker id='ah' viewBox='0 0 10 10' refX='5' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#3A3A3A'/></marker></defs>
+<text x='350' y='33' text-anchor='middle' font-size='21' font-weight='600' fill='#1D97AD'>Il ciclo di vita del prodotto (del servizio/del punto vendita)</text>
+<line x1='95' y1='262' x2='95' y2='60' stroke='#3A3A3A' stroke-width='1.8' marker-end='url(#ah)'/>
+<line x1='92' y1='259' x2='604' y2='259' stroke='#3A3A3A' stroke-width='1.8' marker-end='url(#ah)'/>
+<text x='82' y='72' text-anchor='end'>Vendite</text>
+<text x='696' y='57' text-anchor='end'>Rivitalizzazione</text>
+<path d='M96.0,259.0 C98.0,258.7 98.7,260.1 108.0,257.0 C117.3,253.9 137.3,248.8 152.0,240.5 C166.7,232.2 181.5,219.8 196.0,207.0 C210.5,194.2 225.0,176.9 239.0,163.5 C253.0,150.1 266.3,137.0 280.0,126.5 C293.7,116.0 307.5,106.7 321.0,100.5 C334.5,94.3 347.2,91.8 361.0,89.5 C374.8,87.2 390.2,87.0 404.0,87.0 C417.8,87.0 429.8,87.6 444.0,89.5 C458.2,91.4 473.3,93.2 489.0,98.5 C504.7,103.8 526.0,114.2 538.0,121.5 C550.0,128.8 557.2,138.6 561.0,142.0' fill='none' stroke='#2D91D6' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M507.0,101.0 C511.8,101.2 526.3,104.7 536.0,102.5 C545.7,100.3 556.7,93.9 565.0,87.8 C573.3,81.7 582.5,69.6 586.0,66.0' fill='none' stroke='#E11D2A' stroke-width='3' stroke-dasharray='8 6'/>
+<line x1='147' y1='243' x2='147' y2='259' stroke='#3A3A3A' stroke-width='1.4' stroke-dasharray='3 3'/>
+<line x1='284' y1='125' x2='284' y2='259' stroke='#3A3A3A' stroke-width='1.4' stroke-dasharray='3 3'/>
+<line x1='461' y1='92' x2='461' y2='259' stroke='#3A3A3A' stroke-width='1.4' stroke-dasharray='3 3'/>
+<text x='98' y='181' font-size='20'>Introduzione</text>
+<line x1='126' y1='194' x2='126' y2='238' stroke='#3A3A3A' stroke-width='1.8' marker-end='url(#ah)'/>
+<text x='192' y='226' font-size='20'>Sviluppo</text><text x='192' y='248' font-size='20'>(crescita)</text>
+<text x='344' y='200'>Maturità</text>
+<text x='510' y='200'>Declino</text>
+<text x='606' y='286' text-anchor='end'>Tempo</text>
+</svg>

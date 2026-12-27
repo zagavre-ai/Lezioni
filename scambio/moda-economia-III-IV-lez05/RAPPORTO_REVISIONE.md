@@ -20,7 +20,7 @@ Rapporto acuti/totale del filtro di pulizia misurato su 5 tratti: differenza 0,0
 - Refusi corretti nelle nostre slide: «sdifetti», righe Armani con iniziale minuscola, «Citroen» → «Citroën», «ICollaborazione» (mappa 4). Mancavano i due punti in alcune mappe.
 - «DSquared2» lasciato come nel PDF.
 - Il test Excel ha solo 5 domande: usate tutte (verifica da 5). Quiz degli argomenti: 8×5 domande ricavate dal PDF; **da approvare dalla master**.
-- I grafici del ciclo di vita del PDF non sono riprodotti (nessun disegno vettoriale fatto).
+- I grafici del ciclo di vita del PDF ora ci sono (vedi «Grafici del ciclo di vita»).
 - Esempi «Playboy» e «Nike» presi dalla trascrizione automatica: da ricontrollare.
 - Mappe 3 e 7: la prof non aveva la domanda come titolo; ne ho scritta una con le sue parole.
 - La verifica del timbro dell'originale è sotto −9 dB sul primo e secondo argomento (vedi sopra).
@@ -31,6 +31,13 @@ Rapporto acuti/totale del filtro di pulizia misurato su 5 tratti: differenza 0,0
 - Ordine dei rami della mappa 4: nella mappa della prof da sinistra a destra sono «Sinergia dei processi», «Sottoprocessi integrati», «Aree di rischio innovativo». Nostra mappa: «Aree di rischio», «Sinergia», «Sottoprocessi» (ordine della voce Kore). **Differenza dichiarata**: la master decide se riordinare (richiede nuova voce).
 - Sigla finale con avviso dei diritti e schede dei Compiti verificate a occhio su 4 fotogrammi (3155, 3159, 3175, 3205 s).
 - Scritte delle mappe: titoli 44 px, etichette 36 px, testo 34 px a 1080p (dal codice, e guardate su fotogramma pieno).
+
+## Grafici del ciclo di vita (riconsegna 27/12, decisione di Sara, §8)
+- Ridisegnati in vettoriale (SVG) i due grafici del PDF: la curva del ciclo di vita con Introduzione, Sviluppo (crescita), Maturità, Declino e Rivitalizzazione; e i tre cicli (normale, breve, lungo). Testo identico a quello del PDF, colori originali (teal, curva blu, tratteggio rosso).
+- Messi nella scena D5 (voce della prof intatta, durata invariata): grafico A sulla slide «Maturità, declino e rivitalizzazione», grafico B sulla slide «Il ciclo lungo e i grafici». Durante la figura sotto compare solo la card della frase in corso (le altre sono nascoste per fare spazio); la numerazione delle pagine non cambia.
+- Confronto a 4x con agente separato (3 giri). Residui dichiarati: tutti i testi e i colori OK; curva A entro 2,1 px (limite), assi e tratteggi entro 1 px; Ciclo breve: punta 2 px a sinistra dell'originale; «Sviluppo» a 2,3 px dalla curva (non la tocca).
+- Scarti voluti: grafico B ricomposto più largo (stesse tre righe nello stesso ordine) e scritte a 28 px o più per la leggibilità; scritte in Figtree al posto del carattere condensato del PDF.
+- Rifatta solo la scena D5, una sola ricodifica; controllo rapido ESITO OK (−16,7 LUFS, −2,2 dBTP, nessuna pausa mute). Sottotitoli, dispensa e mappe rigenerati sul video finale.
 
 ## Voci Kore: difetti rimasti (da rigenerare dalla master)
 - **A3_APPROF**: la voce leggeva a voce le istruzioni di stile all'inizio. Ho **tagliato i primi 17,9 s** (taglio nel silenzio, dissolvenza 30 ms); il testo vero è intatto. Da rigenerare se si vuole la versione pulita.
