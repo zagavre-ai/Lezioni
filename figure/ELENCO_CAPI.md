@@ -17,7 +17,6 @@ Fonte: `Lezione.4.-.Pantalone.NO.MAPPE.pdf` (49 pagine). Pagina = prima pagina d
 | 11 | 38 | Pantaloni bermuda sopra al ginocchio |
 | 12 | 41 | Bermuda con balze |
 | 13 | 44 | Pantaloncini corti |
-| 14 | 47 | Pantaloncini con pannello a… |
+| 14 | 47 | Pantaloncini con pannello a portafoglio |
 
 Supporto D: 1–5 · Supporto E: 6–10 · Supporto F: 11–14.
-Scritto dal Supporto F perché il ramo non esisteva ancora.
