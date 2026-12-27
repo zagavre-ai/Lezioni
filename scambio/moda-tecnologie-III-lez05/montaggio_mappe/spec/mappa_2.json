@@ -1,0 +1,246 @@
+{
+ "n": 2,
+ "titolo": "Come si effettua il controllo qualità dei tessuti?",
+ "nodi": [
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 560,
+   "y": 130,
+   "w": 800,
+   "titolo": "Controllo qualità dei tessuti"
+  },
+  {
+   "id": "a",
+   "tipo": "chiave",
+   "x": 22,
+   "y": 320,
+   "w": 446,
+   "titolo": "Controlli preliminari"
+  },
+  {
+   "id": "ac",
+   "tipo": "date",
+   "x": 22,
+   "y": 450,
+   "w": 446,
+   "gruppi": [
+    {
+     "r": [
+      "dal tessitore",
+      "dal confezionista prima del taglio"
+     ],
+     "t": "Effettuati:"
+    }
+   ]
+  },
+  {
+   "id": "v",
+   "tipo": "chiave",
+   "x": 530,
+   "y": 320,
+   "w": 360,
+   "titolo": "Controllo visivo"
+  },
+  {
+   "id": "vc",
+   "tipo": "esempi",
+   "x": 484,
+   "y": 450,
+   "w": 452,
+   "gruppi": [
+    {
+     "r": [
+      "Specula (o tribunale)"
+     ],
+     "t": "Strumento:"
+    },
+    {
+     "r": [
+      "individuazione difetti",
+      "marcatura",
+      "rammendo"
+     ],
+     "t": "Obiettivi:"
+    }
+   ]
+  },
+  {
+   "id": "l",
+   "tipo": "chiave",
+   "x": 1180,
+   "y": 320,
+   "w": 480,
+   "titolo": "Verifiche di laboratorio"
+  },
+  {
+   "id": "lc",
+   "tipo": "esempi",
+   "x": 950,
+   "y": 450,
+   "w": 940,
+   "col": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     4,
+     5,
+     6
+    ]
+   ],
+   "gruppi": [
+    {
+     "r": [
+      "Fili/cm²",
+      "Compattezza tessuto"
+     ],
+     "t": "Riduzione"
+    },
+    {
+     "r": [
+      "Perpendicolarità ordito-trama"
+     ],
+     "t": "Scarto angolare"
+    },
+    {
+     "r": [
+      "Deviazione degli orditi"
+     ],
+     "t": "Sinuosità"
+    },
+    {
+     "r": [
+      "Chiarelle",
+      "Barrature",
+      "Fili mancanti",
+      "Smagliature"
+     ],
+     "t": "Difetti"
+    },
+    {
+     "r": [
+      "g/m² o g/m lineare"
+     ],
+     "t": "Peso"
+    },
+    {
+     "r": [
+      "Restringimento",
+      "Deformazione"
+     ],
+     "t": "Stabilità dimensionale"
+    },
+    {
+     "r": [
+      "Scala da 1 a 5",
+      "Test Martindale"
+     ],
+     "t": "Pilling"
+    }
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "a",
+   "da_lato": "b",
+   "a_lato": "t",
+   "mid": 264
+  },
+  {
+   "da": "a",
+   "a": "ac",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "v",
+   "da_lato": "b",
+   "a_lato": "t",
+   "mid": 264
+  },
+  {
+   "da": "v",
+   "a": "vc",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "l",
+   "da_lato": "b",
+   "a_lato": "t",
+   "mid": 264
+  },
+  {
+   "da": "l",
+   "a": "lc",
+   "da_lato": "b",
+   "a_lato": "t"
+  }
+ ],
+ "voce": [
+  {
+   "id": "c",
+   "testo": "Come si effettua il controllo qualità dei tessuti?"
+  },
+  {
+   "id": "a",
+   "testo": "Controlli preliminari."
+  },
+  {
+   "id": "ac",
+   "testo": "Effettuati dal tessitore, e dal confezionista prima del taglio."
+  },
+  {
+   "id": "v",
+   "testo": "Controllo visivo."
+  },
+  {
+   "id": "vc:0",
+   "testo": "Lo strumento: specula, o tribunale."
+  },
+  {
+   "id": "vc:1",
+   "testo": "Gli obiettivi: individuazione difetti, marcatura e rammendo."
+  },
+  {
+   "id": "l",
+   "testo": "Verifiche di laboratorio."
+  },
+  {
+   "id": "lc:0",
+   "testo": "Riduzione: fili per centimetro quadrato e compattezza del tessuto."
+  },
+  {
+   "id": "lc:1",
+   "testo": "Scarto angolare: perpendicolarità tra ordito e trama."
+  },
+  {
+   "id": "lc:2",
+   "testo": "Sinuosità: deviazione degli orditi."
+  },
+  {
+   "id": "lc:3",
+   "testo": "Difetti: chiarelle, barrature, fili mancanti e smagliature."
+  },
+  {
+   "id": "lc:4",
+   "testo": "Peso: grammi al metro quadrato, o grammi al metro lineare."
+  },
+  {
+   "id": "lc:5",
+   "testo": "Stabilità dimensionale: restringimento e deformazione."
+  },
+  {
+   "id": "lc:6",
+   "testo": "Pilling: scala da uno a cinque e test Martindale."
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "n": 3,
+ "titolo": "Come si garantisce la sicurezza nei reparti di tessitura?",
+ "nota": "dB(A), cioè decibel pesati · D.Lgs., cioè decreto legislativo",
+ "nota_da": "n",
+ "nodi": [
+  {
+   "id": "dc",
+   "tipo": "conseguenze",
+   "x": 45,
+   "y": 152,
+   "w": 490,
+   "gruppi": [
+    {
+     "r": [
+      "Ipoacusia",
+      "Sordità",
+      "Affaticamento nervoso"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "tipo": "chiave",
+   "x": 110,
+   "y": 344,
+   "w": 360,
+   "titolo": "Possibili danni"
+  },
+  {
+   "id": "pc",
+   "tipo": "esempi",
+   "x": 570,
+   "y": 193,
+   "w": 420,
+   "gruppi": [
+    {
+     "r": [
+      "Tappi auricolari",
+      "Cuffie antirumore"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p",
+   "tipo": "chiave",
+   "x": 630,
+   "y": 344,
+   "w": 300,
+   "titolo": "Protezione"
+  },
+  {
+   "id": "rc",
+   "tipo": "date",
+   "x": 1110,
+   "y": 112,
+   "w": 470,
+   "gruppi": [
+    {
+     "r": [
+      "80 dB(A) attenzione",
+      "85 dB(A) azione",
+      "87 dB(A) limite"
+     ],
+     "t": "Soglie:"
+    }
+   ]
+  },
+  {
+   "id": "r",
+   "tipo": "chiave",
+   "x": 1165,
+   "y": 344,
+   "w": 360,
+   "titolo": "Rischio rumore"
+  },
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 355,
+   "y": 470,
+   "w": 850,
+   "titolo": "Sicurezza nei reparti di tessitura"
+  },
+  {
+   "id": "n",
+   "tipo": "chiave",
+   "x": 60,
+   "y": 622,
+   "w": 300,
+   "titolo": "Normativa"
+  },
+  {
+   "id": "nc",
+   "tipo": "date",
+   "x": 50,
+   "y": 736,
+   "w": 320,
+   "gruppi": [
+    {
+     "r": [],
+     "p": "D.Lgs. 81/2008"
+    }
+   ]
+  },
+  {
+   "id": "m",
+   "tipo": "chiave",
+   "x": 620,
+   "y": 622,
+   "w": 320,
+   "titolo": "Microclima"
+  },
+  {
+   "id": "mc",
+   "tipo": "esempi",
+   "x": 430,
+   "y": 736,
+   "w": 700,
+   "gruppi": [
+    {
+     "r": [
+      "Umidità > 65%",
+      "Temperatura > 20 °C"
+     ]
+    },
+    {
+     "r": [
+      "Ridurre rottura dei filati",
+      "Evitare sindrome edificio malato"
+     ],
+     "t": "Obiettivo"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "tipo": "chiave",
+   "x": 1360,
+   "y": 622,
+   "w": 320,
+   "titolo": "Illuminazione"
+  },
+  {
+   "id": "ic",
+   "tipo": "esempi",
+   "x": 1150,
+   "y": 736,
+   "w": 740,
+   "gruppi": [
+    {
+     "r": [
+      "luce naturale",
+      "integrazione artificiale"
+     ],
+     "t": "Preferenza per:"
+    },
+    {
+     "r": [
+      "100 lux → magazzini",
+      "fino a 4000 lux → lavorazioni finissime"
+     ],
+     "t": "Valori indicativi"
+    }
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "d",
+   "da_lato": "t",
+   "a_lato": "b",
+   "mid": 440
+  },
+  {
+   "da": "d",
+   "a": "dc",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "c",
+   "a": "p",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "p",
+   "a": "pc",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "c",
+   "a": "r",
+   "da_lato": "t",
+   "a_lato": "b",
+   "mid": 440
+  },
+  {
+   "da": "r",
+   "a": "rc",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "c",
+   "a": "n",
+   "da_lato": "b",
+   "a_lato": "t",
+   "mid": 586
+  },
+  {
+   "da": "n",
+   "a": "nc",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "m",
+   "da_lato": "b",
+   "a_lato": "t",
+   "mid": 586
+  },
+  {
+   "da": "m",
+   "a": "mc",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "i",
+   "da_lato": "b",
+   "a_lato": "t",
+   "mid": 586
+  },
+  {
+   "da": "i",
+   "a": "ic",
+   "da_lato": "b",
+   "a_lato": "t"
+  }
+ ],
+ "voce": [
+  {
+   "id": "c",
+   "testo": "Come si garantisce la sicurezza nei reparti di tessitura?"
+  },
+  {
+   "id": "n",
+   "testo": "Normativa."
+  },
+  {
+   "id": "nc",
+   "testo": "Decreto legislativo ottantuno del duemilaotto."
+  },
+  {
+   "id": "m",
+   "testo": "Microclima."
+  },
+  {
+   "id": "mc:0",
+   "testo": "Umidità sopra il sessantacinque per cento, e temperatura sopra i venti gradi."
+  },
+  {
+   "id": "mc:1",
+   "testo": "L'obiettivo: ridurre la rottura dei filati, ed evitare la sindrome dell'edificio malato."
+  },
+  {
+   "id": "i",
+   "testo": "Illuminazione."
+  },
+  {
+   "id": "ic:0",
+   "testo": "Preferenza per luce naturale e integrazione artificiale."
+  },
+  {
+   "id": "ic:1",
+   "testo": "I valori indicativi: cento lux per i magazzini, fino a quattromila lux per le lavorazioni finissime."
+  },
+  {
+   "id": "r",
+   "testo": "Rischio rumore."
+  },
+  {
+   "id": "rc",
+   "testo": "Le soglie, in decibel pesati: ottanta, attenzione; ottantacinque, azione; ottantasette, limite."
+  },
+  {
+   "id": "d",
+   "testo": "Possibili danni."
+  },
+  {
+   "id": "dc",
+   "testo": "Ipoacusia, sordità e affaticamento nervoso."
+  },
+  {
+   "id": "p",
+   "testo": "Protezione."
+  },
+  {
+   "id": "pc",
+   "testo": "Tappi auricolari e cuffie antirumore."
+  }
+ ]
+}

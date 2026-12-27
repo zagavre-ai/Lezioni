@@ -1,0 +1,298 @@
+{
+ "n": 1,
+ "titolo": "Quali sono le tecnologie di produzione alternative?",
+ "nota": "TNT, cioè tessuto non tessuto",
+ "nota_da": "n",
+ "nota_x": 650,
+ "nodi": [
+  {
+   "id": "nc",
+   "tipo": "esempi",
+   "x": 40,
+   "y": 150,
+   "w": 900,
+   "col": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "gruppi": [
+    {
+     "r": [],
+     "p": "Materiali ottenuti direttamente dalle fibre senza filatura o tessitura."
+    },
+    {
+     "r": [
+      "Feltri",
+      "TNT",
+      "Agocuciti"
+     ],
+     "t": "Tipologie"
+    }
+   ]
+  },
+  {
+   "id": "n",
+   "tipo": "chiave",
+   "x": 250,
+   "y": 378,
+   "w": 480,
+   "titolo": "Non tessuti (TNT)"
+  },
+  {
+   "id": "rc",
+   "tipo": "esempi",
+   "x": 990,
+   "y": 150,
+   "w": 880,
+   "col": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "gruppi": [
+    {
+     "r": [
+      "Struttura con spazi vuoti"
+     ]
+    },
+    {
+     "r": [
+      "Bobinet",
+      "Malines",
+      "Tulle"
+     ],
+     "t": "Tipologie"
+    }
+   ]
+  },
+  {
+   "id": "r",
+   "tipo": "chiave",
+   "x": 1240,
+   "y": 378,
+   "w": 380,
+   "titolo": "Tessuti a rete"
+  },
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 450,
+   "y": 500,
+   "w": 1020,
+   "titolo": "Tecnologie di produzione alternative"
+  },
+  {
+   "id": "a",
+   "tipo": "chiave",
+   "x": 90,
+   "y": 646,
+   "w": 480,
+   "titolo": "Tessuti accoppiati"
+  },
+  {
+   "id": "ac",
+   "tipo": "esempi",
+   "x": 30,
+   "y": 756,
+   "w": 600,
+   "gruppi": [
+    {
+     "r": [
+      "tessitura",
+      "cucitura",
+      "fusione",
+      "adesivi"
+     ],
+     "t": "Unione di due tessuti mediante:"
+    }
+   ]
+  },
+  {
+   "id": "p",
+   "tipo": "chiave",
+   "x": 755,
+   "y": 646,
+   "w": 380,
+   "titolo": "Tipologie"
+  },
+  {
+   "id": "pc",
+   "tipo": "esempi",
+   "x": 650,
+   "y": 756,
+   "w": 590,
+   "gruppi": [
+    {
+     "r": [
+      "Doubleface",
+      "Imbottiti",
+      "Laminati",
+      "Scoppiati (adesivo idrosolubile)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t",
+   "tipo": "chiave",
+   "x": 1360,
+   "y": 646,
+   "w": 420,
+   "titolo": "Tessuti a treccia"
+  },
+  {
+   "id": "tc",
+   "tipo": "esempi",
+   "x": 1260,
+   "y": 756,
+   "w": 620,
+   "gruppi": [
+    {
+     "r": [
+      "Intreccio diagonale a zig-zag",
+      "Elevata elasticità trasversale"
+     ]
+    },
+    {
+     "r": [
+      "Piatti",
+      "Tubolari"
+     ],
+     "t": "Tipi"
+    }
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "n",
+   "da_lato": "t",
+   "a_lato": "b",
+   "mid": 472
+  },
+  {
+   "da": "n",
+   "a": "nc",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "c",
+   "a": "r",
+   "da_lato": "t",
+   "a_lato": "b",
+   "mid": 472
+  },
+  {
+   "da": "r",
+   "a": "rc",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "c",
+   "a": "a",
+   "da_lato": "b",
+   "a_lato": "t",
+   "mid": 612
+  },
+  {
+   "da": "a",
+   "a": "ac",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "p",
+   "da_lato": "b",
+   "a_lato": "t",
+   "mid": 612
+  },
+  {
+   "da": "p",
+   "a": "pc",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "t",
+   "da_lato": "b",
+   "a_lato": "t",
+   "mid": 612
+  },
+  {
+   "da": "t",
+   "a": "tc",
+   "da_lato": "b",
+   "a_lato": "t"
+  }
+ ],
+ "voce": [
+  {
+   "id": "c",
+   "testo": "Quali sono le tecnologie di produzione alternative?"
+  },
+  {
+   "id": "t",
+   "testo": "Tessuti a treccia."
+  },
+  {
+   "id": "tc:0",
+   "testo": "Intreccio diagonale a zig-zag, ed elevata elasticità trasversale."
+  },
+  {
+   "id": "tc:1",
+   "testo": "I tipi: piatti e tubolari."
+  },
+  {
+   "id": "r",
+   "testo": "Tessuti a rete."
+  },
+  {
+   "id": "rc:0",
+   "testo": "Struttura con spazi vuoti."
+  },
+  {
+   "id": "rc:1",
+   "testo": "Le tipologie: bobinet, malines e tulle."
+  },
+  {
+   "id": "n",
+   "testo": "Non tessuti: TNT, cioè tessuto non tessuto."
+  },
+  {
+   "id": "nc:0",
+   "testo": "Materiali ottenuti direttamente dalle fibre, senza filatura o tessitura."
+  },
+  {
+   "id": "nc:1",
+   "testo": "Le tipologie: feltri, TNT, cioè tessuto non tessuto, e agocuciti."
+  },
+  {
+   "id": "a",
+   "testo": "Tessuti accoppiati."
+  },
+  {
+   "id": "ac",
+   "testo": "Unione di due tessuti mediante tessitura, cucitura, fusione o adesivi."
+  },
+  {
+   "id": "p",
+   "testo": "Tipologie."
+  },
+  {
+   "id": "pc",
+   "testo": "Doubleface, imbottiti, laminati e scoppiati, con adesivo idrosolubile."
+  }
+ ]
+}
