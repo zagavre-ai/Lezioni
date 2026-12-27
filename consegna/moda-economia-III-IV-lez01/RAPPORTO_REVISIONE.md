@@ -60,3 +60,11 @@ Nessuna immagine da archivi liberi. Acquerelli generati dalla master. Immagini e
 
 ## File di consegna
 Video a pezzi da 90 MB con sha256, `.vtt`, `timeline_Parte1/2.json`, `scheda_pubblicazione_Parte1/2.json`, `compiti.json`, `quiz_argomenti.json`, `verifica.json`, dispensa A4, PDF mappe, fogli dei fotogrammi, json del controllo rapido, `proposte_tagli.json`.
+
+## Aggiornamento 27/12 · cartogramma ridisegnato in vettoriale (decisione di Sara)
+- Il planisfero «Punti vendita GEOX per area geografica» (Parte 2, argomento 8) non è più raster: è un SVG con terre e zone scure tracciate in vettoriale e **testo vero**: titolo, «359 Italy», «342 Europe», «46 North America», «410 ROW», «1,157 Geox Shops» (identici all'originale). File: `cartogramma_geox.svg`.
+- Colori originali: terre chiare grigio 223, zone scure grigio 178, titolo azzurro; fondo bianco. Nessuna immagine incorporata.
+- Il titolo era doppio (nell'immagine e sopra): ora compare una sola volta.
+- **Controllo separato** (un agente che non ha disegnato la figura; confronto a 4× sull'originale): sagome terre IoU 0,987, zone scure IoU 0,985; distanza media dei contorni 0,34 px a 4× (circa 0,09 px dell'originale); contorno oltre 2 px a 4×: 1,0% (terre) e 0,6% (zone scure), prima 13,1% e 11,5%. Massimi isolati 25 e 77 px (macchie piccole, non localizzate). Colori entro 7 punti. Testo uguale carattere per carattere. Difetti trovati al primo giro: contorni oltre tolleranza, alone bianco sul testo, scritte spostate: corretti. Residui: ultima riga delle scritte più in basso di circa 10 px dell'originale (+4 px per «410 ROW»).
+- **Scelte dichiarate:** le scritte sono ingrandite (circa 1,4–1,5 volte, ultima riga 1,14) per leggerle a 1080p, e sono in Figtree invece del carattere dell'originale. Le zone sotto le scritte (Europa e Africa coperte dal testo nell'originale) sono ricostruite. Non misurato: la grandezza in pixel a 1080p nel video finale (a occhio le scritte stanno intorno ai 29–35 px).
+- Rifatta solo la scena D8: l'audio della docente è identico (stessa impronta md5 del blocco). Parte 2 ricodificata una volta: controllo rapido ESITO OK (42,73 min, 187 MB, −16,8 LUFS, picco −2,8 dBTP, nessuna pausa muta), scatto jingle quiz 0,000 s. Timeline e sottotitoli invariati. Dispensa A4 rigenerata (pagina 110).
