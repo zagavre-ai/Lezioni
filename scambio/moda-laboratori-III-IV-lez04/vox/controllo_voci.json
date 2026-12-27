@@ -201,5 +201,33 @@
   "modello": "gemini-3.8-flash-lite-tts",
   "bordo_50ms": 0.0,
   "esito": "OK"
+ },
+ "CAPO11": {
+  "r": 1.0,
+  "durata": 30.96,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "CAPO12": {
+  "r": 0.986,
+  "durata": 26.79,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "CAPO13": {
+  "r": 0.929,
+  "durata": 29.72,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "CAPO14": {
+  "r": 1.0,
+  "durata": 27.6,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
