@@ -122,11 +122,13 @@ def text_svg(it, found, used_chars, min_size=0):
             l_, tp_, r_, b_ = fb.getbbox(s_, anchor='ls')
             szs.append((cols.max() + 1 - cols.min()) / ((r_ - l_) / 100.0)); bl.append(yb - b_ / 100.0 * 1.0)
         csz = float(np.median(szs))
+        xmins = [m[ya:yb].any(axis=0).nonzero()[0].min() for (ya, yb) in segs]
+        blk_x0 = int(min(xmins))
         base = []
         for (ya, yb), s_ in zip(segs, lines):
             l_, tp_, r_, b_ = fb.getbbox(s_, anchor='ls'); base.append(yb - b_ / 100.0 * csz)
         ii = np.arange(len(base)); co = np.polyfit(ii, base, 1) if len(base) > 2 else None
-        blk = (csz, [float(np.polyval(co, i)) if co is not None else base[i] for i in ii])
+        blk = (csz, [float(np.polyval(co, i)) if co is not None else base[i] for i in ii], blk_x0)
     for (ya, yb), s in zip(segs, lines):
         sub = m[ya:yb]
         cols = sub.any(axis=0).nonzero()[0]
@@ -154,7 +156,9 @@ def text_svg(it, found, used_chars, min_size=0):
         by = yb - (b / 100.0) * size
         if blk:
             size = blk[0]; by = blk[1][lines.index(s) if lines.count(s) == 1 else segs.index((ya, yb))]
-            adv = f.getlength(s) / 100.0 * size; inkw = fw * size; bx = xa - (l / 100.0) * size
+            adv = f.getlength(s) / 100.0 * size; inkw = fw * size
+            if xa - blk[2] > 1.5: wmeas = -1; xa = blk[2]   # inizio riga mancato dal rilievo: margine sinistro del blocco
+            bx = xa - (l / 100.0) * size
         # centra se la scritta ingrandita (min_size) deborda: tiene il centro
         if (size > min(size_h, size_w * 1.04) * 1.02 or it.get('center')) and not blk:
             cx = (xa + xb) / 2; cy = (ya + yb) / 2
@@ -163,7 +167,7 @@ def text_svg(it, found, used_chars, min_size=0):
             by = cy - ((tp + b) / 200.0) * size
         # lunghezza: adatta lo spazio fra lettere se la scritta originale e' piu' larga/stretta (entro 12%)
         attrs = ''
-        ratio = wmeas / inkw
+        ratio = wmeas / inkw if wmeas > 0 else 1.0
         if abs(ratio - 1) > 0.02 and not it.get('free'):
             if 0.9 < ratio < 1.15 and len(s) > 3:
                 attrs = ' textLength="%.2f" lengthAdjust="spacing"' % (adv * ratio)
@@ -208,6 +212,7 @@ def classify(imgU, fills, lines, dwhite=None, white=WHITE):
             if 'sat' in ln:
                 sat = imgU.max(-1) - imgU.min(-1)
                 ok &= (sat >= ln['sat'][0]) & (sat <= ln['sat'][1])
+            if ln.get('notred'): ok &= ((imgU[..., 0] - imgU[..., 1]) < ln['notred'])
             if 'gb' in ln: ok &= (np.abs(imgU[..., 1] - imgU[..., 2]) <= ln['gb'])
             if ln.get('inside'):
                 ok &= (dwhite >= ln['inside'] * K)
@@ -358,6 +363,8 @@ def build(cfg):
         elif f.get('near'):
             nm = ndi.binary_dilation(bigcomps(fl == f['near']), iterations=f.get('near_d', 28))
             mk = (mk.astype(bool) & nm).astype(np.uint8)
+        if f.get('open_k'):
+            mk = cv2.morphologyEx(mk.astype(np.uint8), cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (f['open_k'], f['open_k'])))
         if f.get('cut_white'):
             dw_ = ndi.distance_transform_edt(fl != 0)
             mk = (mk.astype(bool) & (dw_ >= f['cut_white'])).astype(np.uint8)
@@ -411,6 +418,12 @@ def build(cfg):
                 continue   # residuo di una scritta cancellata
             comp = cc == k
             ncomp_cc += 1
+            if ln.get('fillholes', 40):
+                fh_ = ndi.binary_fill_holes(comp) & ~comp
+                if fh_.any():
+                    lh_, nh_ = ndi.label(fh_)
+                    for q_ in range(1, nh_ + 1):
+                        if (lh_ == q_).sum() <= ln.get('fillholes', 40): comp = comp | (lh_ == q_)
             sk = skeletonize(comp)
             if bw_ <= ln.get('dotmax', 7) * K and bh_ <= ln.get('dotmax', 7) * K and area / float(bw_ * bh_) > 0.55 and ln.get('dots', True):
                 cy, cx = cent[k][1], cent[k][0]
@@ -468,7 +481,7 @@ def build(cfg):
             wgroups[round(w, 2)] = [smooth_path(it[1]) for it in pl]
         for it in d_all:
             if it[0] == 'p': pass
-            else: dots.append('<circle cx="%.2f" cy="%.2f" r="%.2f" fill="%s"/>' % (it[1], it[2], max(it[3], w / 2), hexc(ln['rgb'])))
+            else: dots.append('<circle cx="%.2f" cy="%.2f" r="%.2f" fill="%s"/>' % (it[1], it[2], max(it[3], 0.35), hexc(ln['rgb'])))
         if ln.get('blobs'):
             strong = (mk & (lt > 0.62))
             dt = ndi.distance_transform_edt(strong)
