@@ -12,6 +12,6 @@ lines=['Si ricopia sia la parte destra che la sinistra della sagoma del dietro p
 text=[T((86,0,816,30),'SAGOME DEL CAPPOTTO A DOPPIO PETTO CON REVERS A LANCIA',OR,w=800,tol=90,wfit=1.05),
       T((14,1030,904,1442),lines,TX,w=400,tol=90,block=True,wfit=1.05)]
 CFGS=[dict(n=22,src=M%22,out=OUT%22,text=text,min_size=0,
- fills=[dict(name='celeste',rgb=LB,eps=1.4,minarea=250,grow_under=4,cut_white=5),dict(name='rosa',rgb=PK,eps=1.4,minarea=250,grow_under=4,cut_white=5),dict(name='blu',rgb=DB,eps=1.2,ring=15,wscale=0.8,near=1,near_d=64),dict(name='rosa_bordo',rgb=PKO,eps=1.2,ring=15,thick=False,wscale=0.8,near=2,near_d=40)],
- lines=[dict(name='grigio',rgb=(86,88,90),tol=50,tmin=0.2,hair=True,sat=(0,90),inside=4,minlen=3,mincomp=10,spur=6,eps=1.4,dots=False),
+ fills=[dict(name='celeste',rgb=LB,eps=1.4,minarea=250,grow_under=4,cut_white=5),dict(name='rosa',rgb=PK,eps=1.4,minarea=250,grow_under=4,cut_white=5),dict(name='blu',rgb=DB,eps=1.2,ring=15,wscale=0.6,near=1,near_d=64,ring_rgb=(17,142,187)),dict(name='rosa_bordo',rgb=PKO,eps=1.2,ring=15,thick=False,wscale=0.6,near=2,near_d=40,ring_rgb=(190,95,135))],
+ lines=[dict(name='grigio',rgb=(86,88,90),tol=50,tmin=0.2,hair=True,sat=(0,90),inside=6,minlen=3,mincomp=10,spur=6,eps=1.4,dots=False),
         dict(name='arancio',rgb=OR,hue=(0,2,100),tol=60,tmin=0.3,hair=True,only_white=True,minlen=1,mincomp=6,dots=True,spur=3)])]

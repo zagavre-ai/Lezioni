@@ -5,12 +5,12 @@ Metodo: SVG ricavato dai pixel dell'originale (`image23.png` del pptx): riempime
 ## Misure (rasterizzazione a 4×, scritte escluse, px dell'originale)
 | direzione | media | p95 | p99 | max | % >1,5 px | % >2 px |
 |---|---|---|---|---|---|---|
-| originale → disegno | 0.34 | 0.75 | 1.12 | 4.76 | 0.77 | 0.59 |
-| disegno → originale | 0.32 | 0.71 | 0.9 | 1.68 | 0.01 | 0.0 |
+| originale → disegno | 0.33 | 0.75 | 2.25 | 10.74 | 1.21 | 1.07 |
+| disegno → originale | 0.27 | 0.56 | 0.75 | 1.5 | 0.0 | 0.0 |
 
 Rapporto inchiostro disegno/originale: 1.01.
 
-## Scritte (testo esatto, Figtree; dimensioni font nel viewBox: 11.81, 11.87, 14.62, 14.86, 15.49, 15.71, 20.55, 21.13 px)
+## Scritte (testo esatto, Figtree; dimensioni font nel viewBox: 11.81, 11.87, 14.0 px)
 - SAGOME DEL COLLETTO DEL CAPPOTTO A DOPPIO PETTO
 - 1
 - 2

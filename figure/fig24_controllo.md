@@ -5,10 +5,10 @@ Metodo: SVG ricavato dai pixel dell'originale (`image24.png` del pptx): riempime
 ## Misure (rasterizzazione a 4×, scritte escluse, px dell'originale)
 | direzione | media | p95 | p99 | max | % >1,5 px | % >2 px |
 |---|---|---|---|---|---|---|
-| originale → disegno | 0.5 | 1.0 | 1.25 | 4.0 | 0.26 | 0.04 |
-| disegno → originale | 0.5 | 1.0 | 1.25 | 2.25 | 0.16 | 0.04 |
+| originale → disegno | 0.5 | 1.0 | 1.25 | 4.0 | 0.18 | 0.04 |
+| disegno → originale | 0.5 | 1.0 | 1.25 | 2.55 | 0.25 | 0.07 |
 
-Rapporto inchiostro disegno/originale: 1.01.
+Rapporto inchiostro disegno/originale: 1.00.
 
 ## Scritte (testo esatto, Figtree; dimensioni font nel viewBox: 11.64, 12.17 px)
 - SAGOME DELLE INTERFODERE
@@ -19,7 +19,7 @@ Rapporto inchiostro disegno/originale: 1.01.
 - cm di cucitura lungo tutto il perimetro e 5 cm al fondo per l’orlo.
 - Per il sottocolletto e il sopracolletto si utilizzano le sagome al netto alle quali si aggiungono 0,5 cm di cucitura. Si
 - mantiene il sottocolletto in sbieco e il sopracolletto in diritto filo sul centro dietro.
-- I fondi del dietro e delle maniche devono essere sostenuti per evitare l’effetto “ondeggiante”. Tali rinforzi devono
-- essere più alti dell’orlo per evitare sovrapposizioni (tessuto e rinforzo) che produrrebbero l’effetto “lucido” durante
+- I fondi del dietro e delle maniche devono essere sostenuti per evitare l'effetto “ondeggiante”. Tali rinforzi devono
+- essere più alti dell’orlo per evitare sovrapposizioni (tessuto e rinforzo) che produrrebbero l'effetto “lucido” durante
 - lo stiro, per cui per il dietro si applicano delle strisce termoadesive, pronte in commercio, alte 7 cm, mentre per le
 - maniche delle strisce termoadesive alte 5 cm.
