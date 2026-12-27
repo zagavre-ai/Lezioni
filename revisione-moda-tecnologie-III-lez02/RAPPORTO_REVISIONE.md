@@ -136,3 +136,52 @@ Un agente che non ha montato ha riguardato foglio, json, timeline, scheda, quiz,
 - Il `.vtt` non è una trascrizione fresca.
 - Nessun ascolto dei tagli né delle voci Kore con nomi stranieri.
 - Un solo passaggio x264 per i pezzi; la sigla è ricodificata.
+
+
+---
+
+# PARTE 3 · Preparazione, parte II (macchine, analisi, sicurezza, rischi chimici, fibre animali, fine lezione)
+
+Consegna: `Tecnologie_Lez2_Parte3_1080p.mp4` in 3 pezzi da 90 MB + sha256. Durata 50:00 (3000,03 s), 90001 fotogrammi (= durata × 30), 187 MB, 1920×1080 30 fps, x264 veryfast CRF 19, AAC 192k 48 kHz. Volume −16,4 LUFS, picco vero −1,5 dBTP. Controllo rapido: **ESITO OK** (nessuna pausa muta, nessun nome nel piè di pagina, nessuna scheda con fasce, nessuna schermata ferma oltre 3 minuti). Scatto del jingle quiz Q1–Q5: +0,002 s (ok, scarto entro un fotogramma).
+
+## Struttura
+Sigla · spiegone della Parte 2 (voce Kore, con le slide di ripasso della P2) · 5 argomenti (titolo con jingle, prof nel tondo con slide, approfondimento «Lo sapevi?» con acquerello, ripasso con jingle, quiz da 5 domande) · glossario animato (13 termini) · ripasso finale · verifica di sbarramento (24 domande dal file Excel della prof, soglia 80%) · sigla finale con avviso dei diritti · intro «Compiti» con jingle · 5 compiti uno alla volta, voce Kore COMPITI con le parole esatte · riga finale «Svolgi i compiti qui sotto e premi Consegna…».
+Argomenti: 1 Le macchine per la lavorazione delle fibre · 2 Le analisi di laboratorio sulle fibre · 3 La sicurezza sul lavoro · 4 I rischi chimici in laboratorio · 5 Fibre animali, composizione ed etichetta.
+Nessuna copertina e nessuna mappa (la prof non le ha fatte): niente mappa finale e niente PDF delle mappe.
+
+## Tagli del docente (tabella: fine di ogni pezzo)
+| Pezzo | Inizio (min) | Prime parole | Fine (min) | Ultime parole | Frase finita |
+|---|---|---|---|---|---|
+| D1 | 1:30 | Quindi diciamo queste sono tutte le fibre tessili | 5:40 | …il procedimento stesso utile all'ottenimento del nostro filato. | sì |
+| D2 | 7:01 | Questa è la parte, però, per noi importante | 15:00 | …bisogno di fare riferimento alla sicurezza sul lavoro. | sì |
+| D3 | 16:35 | La sicurezza sul lavoro è un passaggio molto | 23:38 | …sede delimitata richiesta appunto alle manovre di movimento. | sì |
+| D4 | 25:11 | Per quanto riguarda invece i rischi relazionati alle | 36:21 | …ovviamente rivolgerci al settore della sicurezza sul lavoro. | sì |
+| D5 | 37:55 | Per quanto riguarda, ovviamente, la nostra tutela da | 43:40 | …che prevede il cashmere insieme appunto alla lana. | sì |
+
+Pause della prof oltre 1,25 s accorciate a 0,6 s (solo tra due frasi): risparmio C1 0,7 s, C2 1,0 s, C3 0, C4 4,2 s, C5 4,0 s. L'argomento 5 finisce con l'ultima frase della registrazione («…il cashmere insieme appunto alla lana»), che nella lezione chiude il caso: il PDF aggiunge «non conformità rispetto a quanto dichiarato», che lei dice già prima nella stessa spiegazione. Il tondo e la voce sono tagliati con gli stessi intervalli (sincronia a 0 per costruzione).
+Timbro della voce (energia sopra 4 kHz / sopra 100 Hz): originale −10,2 dB, finale −11,0 dB (limiti −9/−20).
+
+## Card e trascrizione
+Come nella P2: card = frasi della prof dalla trascrizione automatica, con correzioni a mano degli errori evidenti (confronto col PDF): scopinatricia→scopinatrice, babe→bave, ginatrice→ginnatrice, «diffusti»→«di fusti», priballe/apribal→apriballe, igroscopicità, Swezer/Schwarzer→Schweitzer, florescenza→fluorescenza, «luce wood»→luce di Wood, nitro benzen→nitrobenzene, «acido certico»→acido acetico, «prodotsi»→prodotti tossici, Kashmir/Moir/cashmir→cashmere/mohair, «bello»→vello, Sia Island→Sea Island, antivileno→antiveleni, «20 gennaio duemila»→20 gennaio 2009 (come nel regolamento), 116<unk>C→116 °C, ecc. Sigle spiegate sullo schermo: TUSL, DPI, CE, pH.
+Frasi **ricostruite** con le sue parole e col PDF perché il riconoscimento le aveva rese illeggibili: «Quella è la parte…» (inizio arg. 2), «ci permettono di capire quali proprietà sono poste in una determinata fibra», la frase sul vetrino portaoggetti e la goccia di liquido di contrasto, «Quindi queste… sono un po' le caratteristiche fisiche e chimiche…», «a identificare meglio delle situazioni…», la frase sulla battitura e i fiocchi mischiati, «Ed è ovviamente assolutamente da evitare di invadere…». Tolti incespicamenti, frammenti ucraini del riconoscimento («По сім'я»), «Um», «Diciamo.» soli.
+**Anomalie nel parlato/materiale della prof, non toccate:** il regolamento CE 1272/2008 detto «entrato in vigore il 20 gennaio duemila» (corretto in 2009 solo sulla card, da controllare); «reattivo di Swezer» (nome corretto Schweitzer); la seta nel rosso di rutenio: «di rosso… di rosa»; la domanda Excel sul sisal ha «Il kapok» **due volte** tra le risposte sbagliate (ne tengo una sola); distrattore «Lumer» nella domanda sulle convoluzioni (probabile errore per «lumen»: lasciato); anni come «1884.0» nel file Excel scritti «1884».
+Il file Excel ha **24 domande** (non 32).
+
+## Voci e immagini
+15 voci Kore (spiegone, 5 approfondimenti, 5 ripassi, glossario, ripasso finale, verifica, riga finale compiti) + COMPITI già consegnata: −16 LUFS, dissolvenza 30 ms, bordi sotto 0,03, somiglianza 0,923-1,0 (più basse: P3_C5_APPROF 0,923, P3_VERIFICA 0,93, P3_SPIEGONE 0,973): **non riascoltate da me**, nemmeno i nomi stranieri (Sea Island, Giza, Schweitzer, Wood, cashmere, mohair). 5 acquerelli (1376×768), interi.
+Approfondimenti: 29-35 s l'uno, **più brevi dei 40-60 s del §3: difetto non bloccante**, dichiarato come in P1 e P2.
+Nessun nome della prof detto o scritto nelle animazioni; compare solo nella fascia gialla.
+Nei compiti ho messo il titolo «Preparazione, parte II» (il file della master diceva «Lezione 2…»: niente numero di lezione).
+
+## Controllo separato
+Un agente che non ha montato ha riguardato foglio, json, scheda, quiz, compiti, .vtt, rapporto e copertina della dispensa: nessun difetto bloccante. Minori: la domanda 15 della verifica (sisal) ha 5 opzioni invece di 6 (tolto il doppio «Il kapok» del file della prof); approfondimenti 29-35 s. **Da far guardare alla master (numeri della prof, non toccati):** domanda 7 della verifica, cotone «lunghe» 30-38 mm contro «superiore a 39»; domanda 23, acido acetico glaciale 116 °C (come dice lei in video). Non verificato da lui: video, audio, voci, tagli, sha256, dispensa oltre le prime 2 pagine; il foglio non mostra quiz, glossario, verifica, sigla finale e intro Compiti.
+
+## File allegati
+`Tecnologie_Lez2_Parte3_1080p.mp4.parte_00..02` + `.sha256` · `Tecnologie_Lez2_Parte3.vtt` (dalle card e dai testi delle voci con i tempi del montaggio) · `timeline_Parte3.json` · `scheda_pubblicazione_Parte3.json` (quiz e verifica) · `quiz_Parte3.txt` (25 domande di argomento + 24 della verifica; le 25 sono mie, da approvare dalla master) · `compiti.json` · `Dispensa_Tecnologie_Lez2_Parte3_A4.pdf` (105 pagine, stesse immagini del video, testo invisibile, copertina senza nome della prof né numero di lezione) · `foglio_fotogrammi_…jpg` · `controllo_rapido_…json` · `tabella_tagli_Parte3.json`.
+
+## Non fatto / non verificato
+- Nessuna mappa → nessun PDF delle mappe. «Parole chiave» nella colonna destra: non inserite.
+- Dispensa: i numeri di pagina scritti sulle slide non coincidono con la pagina del PDF.
+- Il `.vtt` non è una trascrizione fresca. Nessun ascolto dei tagli né delle voci Kore.
+- Le schede quiz non sono interattive nel video: le domande girano dalla pagina con la scheda json.
+- Spiegone della Parte 2: usa le slide di ripasso della P2, non gli acquerelli.

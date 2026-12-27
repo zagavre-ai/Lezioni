@@ -1,0 +1,610 @@
+{
+ "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
+ "titolo": "Preparazione, parte II · Parte 3",
+ "durata_s": 3000.0,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Le macchine per la lavorazione delle fibre",
+   "inizio_s": 85.067,
+   "quiz_s": 411.433
+  },
+  {
+   "n": 2,
+   "titolo": "Le analisi di laboratorio sulle fibre",
+   "inizio_s": 416.433,
+   "quiz_s": 985.2
+  },
+  {
+   "n": 3,
+   "titolo": "La sicurezza sul lavoro",
+   "inizio_s": 990.2,
+   "quiz_s": 1501.667
+  },
+  {
+   "n": 4,
+   "titolo": "I rischi chimici in laboratorio",
+   "inizio_s": 1506.667,
+   "quiz_s": 2265.4
+  },
+  {
+   "n": 5,
+   "titolo": "Fibre animali, composizione ed etichetta",
+   "inizio_s": 2270.4,
+   "quiz_s": 2695.4
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Le macchine per la lavorazione delle fibre",
+   "items": [
+    {
+     "p": "Quale macchina separa la fibra di cotone dai semi?",
+     "a": "La sgranatrice o ginnatrice",
+     "w": [
+      "La gramolatrice",
+      "La scopinatrice",
+      "L'apriballe"
+     ],
+     "ref": "La sgranatrice o ginnatrice separa la fibra di cotone dai semi."
+    },
+    {
+     "p": "A che cosa serve la gramolatrice meccanica?",
+     "a": "A separare la parte fibrosa da quella legnosa di lino e canapa",
+     "w": [
+      "A separare la fibra di cotone dai semi",
+      "A strofinare i bozzoli con una spazzola",
+      "A raschiare la balla con punte d'acciaio"
+     ],
+     "ref": "Ha due rulli che ruotano e separano la parte fibrosa da quella legnosa."
+    },
+    {
+     "p": "Chi effettuò nel 1794 la prima invenzione della sgranatrice?",
+     "a": "Eli Whitney",
+     "w": [
+      "Hilaire de Chardonnet",
+      "Karl Ziegler",
+      "Giulio Natta"
+     ],
+     "ref": "La sgranatrice moderna risale alla prima invenzione di Whitney, del 1794."
+    },
+    {
+     "p": "Quale macchina ha un nastro con punte d'acciaio che raschiano la balla?",
+     "a": "L'apriballe",
+     "w": [
+      "La pulitrice",
+      "La battitrice",
+      "La scopinatrice"
+     ],
+     "ref": "L'apriballe raschia la balla di materiale, che viene nel frattempo pressato."
+    },
+    {
+     "p": "Che cosa si ottiene al termine di apriballe, pulitrice e battitrice?",
+     "a": "Fiocchi mischiati, voluminosi e soffici",
+     "w": [
+      "Un tessuto finito",
+      "Un filamento continuo",
+      "Una balla compressa"
+     ],
+     "ref": "Si ottengono fiocchi mischiati, provenienti da diverse balle."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Le analisi di laboratorio sulle fibre",
+   "items": [
+    {
+     "p": "Quale reattivo si usa per primo nella dissoluzione e scioglie a caldo l'acetato?",
+     "a": "L'acetone",
+     "w": [
+      "Il nitrobenzene",
+      "La potassa caustica",
+      "L'acido acetico glaciale"
+     ],
+     "ref": "Se la fibra si scioglie a caldo nell'acetone, si tratta di acetato."
+    },
+    {
+     "p": "Una fibra non si scioglie nell'acetone ma si scioglie in pochi minuti nell'acido acetico glaciale. Quale fibra è?",
+     "a": "Una fibra poliammide",
+     "w": [
+      "Una fibra poliestere",
+      "Una fibra di acetato",
+      "Una fibra di lana o di seta"
+     ],
+     "ref": "La dissoluzione in acido acetico glaciale indica una fibra poliammide."
+    },
+    {
+     "p": "Quale fibra si scioglie a caldo nel nitrobenzene dopo circa 5 minuti?",
+     "a": "La fibra poliestere",
+     "w": [
+      "La fibra poliammide",
+      "La fibra di acetato",
+      "La seta"
+     ],
+     "ref": "Dissoluzione a caldo nel nitrobenzene dopo circa 5 minuti: fibra poliestere."
+    },
+    {
+     "p": "Quale reattivo scioglie la lana e lascia intatte la seta e le fibre vegetali?",
+     "a": "Il reattivo di Schweitzer",
+     "w": [
+      "L'acetone",
+      "Il nitrobenzene",
+      "La luce di Wood"
+     ],
+     "ref": "Solfato di rame al 10% con ammoniaca concentrata."
+    },
+    {
+     "p": "Come si dispone la fibra per l'esame alla luce di Wood?",
+     "a": "Su un cartoncino nero",
+     "w": [
+      "Su un vetrino con una goccia di contrasto",
+      "In una provetta ben chiusa",
+      "In una soluzione di rosso di rutenio"
+     ],
+     "ref": "Il cartoncino nero permette di captare meglio la luce emessa."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · La sicurezza sul lavoro",
+   "items": [
+    {
+     "p": "Quale articolo della Costituzione sancisce la salute come diritto fondamentale?",
+     "a": "L'articolo 32",
+     "w": [
+      "L'articolo 41",
+      "L'articolo 81",
+      "L'articolo 2087"
+     ],
+     "ref": "La Costituzione sancisce la salute come diritto fondamentale."
+    },
+    {
+     "p": "Che cosa impone all'imprenditore l'articolo 2087 del Codice Civile?",
+     "a": "Adottare le misure necessarie a tutelare l'integrità fisica e morale dei lavoratori",
+     "w": [
+      "Garantire che l'iniziativa economica non sia in contrasto con l'utilità sociale",
+      "Pagare le visite mediche ai dipendenti",
+      "Ridurre l'orario di lavoro"
+     ],
+     "ref": "L'imprenditore è obbligato ad adottare tutte le misure necessarie."
+    },
+    {
+     "p": "Come si chiama il testo unico sulla sicurezza sul lavoro?",
+     "a": "Decreto Legislativo 81 del 2008",
+     "w": [
+      "Regolamento CE 1272/2008",
+      "Articolo 2087 del Codice Civile",
+      "Articolo 41 della Costituzione"
+     ],
+     "ref": "Il testo unico è stato emanato con il decreto legislativo 81 del 2008."
+    },
+    {
+     "p": "Che cosa devono fare i lavoratori secondo il decreto?",
+     "a": "Rispettare le istruzioni, usare i dispositivi di protezione e segnalare i guasti",
+     "w": [
+      "Programmare la prevenzione",
+      "Controllare gli impianti",
+      "Predisporre le misure di emergenza"
+     ],
+     "ref": "Programmare, controllare e predisporre sono obblighi del datore di lavoro."
+    },
+    {
+     "p": "Qual è il pericolo maggiore nell'uso dei carrelli elevatori?",
+     "a": "Il ribaltamento del mezzo",
+     "w": [
+      "L'incendio del mezzo",
+      "Lo scoppio degli pneumatici",
+      "L'urto con i passeggeri"
+     ],
+     "ref": "Per operare in sicurezza si aziona il carrello solo dal posto di guida."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · I rischi chimici in laboratorio",
+   "items": [
+    {
+     "p": "Che cos'è una miscela?",
+     "a": "Una soluzione composta da due o più sostanze",
+     "w": [
+      "Un singolo elemento chimico",
+      "Una sostanza sempre tossica",
+      "Un simbolo di pericolo"
+     ],
+     "ref": "La miscela è una soluzione di due o più sostanze."
+    },
+    {
+     "p": "Che cos'è un prodotto?",
+     "a": "Una miscela che ha un proprio nome commerciale",
+     "w": [
+      "Un singolo elemento chimico",
+      "Una soluzione di sole sostanze tossiche",
+      "Un consiglio di prudenza"
+     ],
+     "ref": "Il prodotto è la miscela con un proprio nome commerciale."
+    },
+    {
+     "p": "Che cosa indicano le frasi P dell'etichetta?",
+     "a": "I consigli di prudenza",
+     "w": [
+      "La natura del rischio",
+      "Il nome commerciale",
+      "Il punto di ebollizione"
+     ],
+     "ref": "Le frasi H indicano la natura del rischio; le frasi P i consigli di prudenza."
+    },
+    {
+     "p": "Quale regolamento europeo regola l'etichettatura dei prodotti pericolosi?",
+     "a": "Il regolamento CE 1272/2008",
+     "w": [
+      "Il decreto legislativo 81 del 2008",
+      "L'articolo 2087 del Codice Civile",
+      "L'articolo 32 della Costituzione"
+     ],
+     "ref": "È lo standard europeo applicato all'etichettatura dei prodotti venduti."
+    },
+    {
+     "p": "Qual è il punto di ebollizione del nitrobenzene?",
+     "a": "210 °C",
+     "w": [
+      "56 °C",
+      "116 °C",
+      "100 °C"
+     ],
+     "ref": "Acetone 56 °C, acido acetico glaciale 116 °C, nitrobenzene 210 °C."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Fibre animali, composizione ed etichetta",
+   "items": [
+    {
+     "p": "Quale fibra viene recuperata dal sottopelo del bovide dell'Himalaya?",
+     "a": "Lo yak",
+     "w": [
+      "L'alpaca",
+      "L'angora",
+      "Il mohair"
+     ],
+     "ref": "Lo yak viene recuperato dal sottopelo del bovide dell'Himalaya."
+    },
+    {
+     "p": "Come si descrive la seta?",
+     "a": "Una fibra semicontinua, leggera, traspirante e isolante",
+     "w": [
+      "Una fibra discontinua e ingualcibile",
+      "Una fibra vegetale",
+      "Una fibra sintetica"
+     ],
+     "ref": "La lana è discontinua; la seta è semicontinua."
+    },
+    {
+     "p": "Quale fase del ciclo della lana segue l'allevamento delle pecore?",
+     "a": "La tosatura",
+     "w": [
+      "La cernita",
+      "Il lavaggio",
+      "La sgommatura"
+     ],
+     "ref": "Tosatura, cernita, battitura, lavaggio e asciugatura."
+    },
+    {
+     "p": "Dove è coltivato il Sea Island, il miglior cotone in assoluto?",
+     "a": "Nei Caraibi",
+     "w": [
+      "In Egitto",
+      "In India",
+      "In Cina"
+     ],
+     "ref": "Il Sea Island è il cotone più costoso."
+    },
+    {
+     "p": "Un tessuto dichiarato 100% cashmere risulta per l'89% cashmere e l'11% lana. Che cosa si conclude?",
+     "a": "Non è puro cashmere: c'è una non conformità rispetto all'etichetta",
+     "w": [
+      "È puro cashmere",
+      "È puro mohair",
+      "È conforme: la tolleranza è del 20%"
+     ],
+     "ref": "La tolleranza legale è di circa più o meno 3%."
+    }
+   ]
+  }
+ },
+ "verifica": {
+  "title": "Verifica finale · soglia 80%",
+  "items": [
+   {
+    "p": "Da quale parte della pianta di partenza si ottiene la fibra naturale del cotone?",
+    "a": "Dal seme",
+    "w": [
+     "Dal fusto",
+     "Dalla foglia",
+     "Dal frutto",
+     "Dalla radice",
+     "Dal midollo"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale polimero caratterizza la parete cellulare di tutte le fibre vegetali naturali?",
+    "a": "La cellulosa",
+    "w": [
+     "La cheratina",
+     "La fibroina",
+     "Il poliuretano",
+     "La caseina",
+     "La sericina"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale delle seguenti fibre vegetali naturali è classificata morfologicamente come fibra da foglia?",
+    "a": "Il sisal",
+    "w": [
+     "Il lino",
+     "Il ramiè",
+     "Il cocco",
+     "Il kapok",
+     "Il cotone"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Qual è la fibra naturale più leggera al mondo, dotata di altissima galleggiabilità e ricavata dai frutti della Ceiba pentandra?",
+    "a": "Il kapok",
+    "w": [
+     "Il sisal",
+     "Il lino",
+     "Il ramiè",
+     "Il cocco",
+     "Il cotone"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Sotto l'azione di aria e luce, la parete tubolare della fibra di cotone si appiattisce generandone le torsioni naturali permanenti chiamate:",
+    "a": "Convoluzioni",
+    "w": [
+     "Lumer",
+     "Linter",
+     "Fibrillazioni",
+     "Bave",
+     "Fiammature"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale termine industriale identifica le fibre di cotone più corte aderenti al seme, utilizzate come cellulosa chimica per produrre fibre artificiali?",
+    "a": "Linter",
+    "w": [
+     "Lint",
+     "Fiocco",
+     "Spun",
+     "Lungo tiglio",
+     "Stoppa"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale intervallo di lunghezza definisce commercialmente le fibre di cotone classificate come lunghe?",
+    "a": "Lunghezza compresa tra 30 e 38 millimetri",
+    "w": [
+     "Lunghezza inferiore a 26 millimetri",
+     "Lunghezza compresa tra 26 e 29 millimetri",
+     "Lunghezza superiore a 39 millimetri",
+     "Lunghezza compresa tra 40 e 50 millimetri",
+     "Lunghezza superiore a 50 millimetri"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale trattamento chimico-meccanico del cotone con soda caustica conferisce alle fibre una lucentezza serica permanente aumentandone la resistenza del 20%?",
+    "a": "Mercerizzazione",
+    "w": [
+     "Sanforizzazione",
+     "Carbonissaggio",
+     "Decorticazione",
+     "Fibrillazione",
+     "Sgommatura"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale trattamento, eseguito con acqua e vapore sotto pressione, stabilizza permanentemente le dimensioni dei tessuti di cotone riducendo il restringimento successivo al lavaggio a circa l'1%?",
+    "a": "Sanforizzazione",
+    "w": [
+     "Mercerizzazione",
+     "Testurizzazione",
+     "Carbonissaggio",
+     "Fibrillazione",
+     "Candeggio"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale sostanza naturale agisce come collante cementando in modo irregolare le fibre elementari del lino, determinando la tipica non omogeneità del filato?",
+    "a": "La pectina",
+    "w": [
+     "La sericina",
+     "La cellulosa",
+     "Il tannino",
+     "Il chitosano",
+     "La lignina"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale stato di maturazione del lino fornisce fibre lunghe, resistenti e morbide, rappresentando il prodotto di maggior valore commerciale?",
+    "a": "Lino giallo",
+    "w": [
+     "Lino verde",
+     "Lino bruno",
+     "Lino verde scuro",
+     "Lino bastardo",
+     "Lino fiammato"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale parte della pianta Cannabis sativa viene impiegata per estrarre la fibra tessile di canapa?",
+    "a": "Il libro",
+    "w": [
+     "Il seme",
+     "Le foglie",
+     "I frutti",
+     "I fiori",
+     "Le radici"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale fibra naturale presenta una eccezionale capacità di traspirazione e viene usata in idraulica perché sotto l'effetto dell'umidità si gonfia ostruendo le fessure?",
+    "a": "La canapa",
+    "w": [
+     "Il ramiè",
+     "Il cotone",
+     "Il sisal",
+     "Il lino",
+     "La juta"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale caratteristica chimica della juta impedisce di produrla in tinte chiare tramite candeggio senza causare una drastica perdita di resistenza?",
+    "a": "La presenza di cellulosa fortemente lignificata e sostanze tanniche",
+    "w": [
+     "L'alto contenuto di pectina solubile",
+     "La presenza di sericina acida",
+     "La scarsa stabilità termica della fibra",
+     "L'elevata componente proteica strutturale",
+     "L'eccessiva idrorepellenza superficiale"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale fibra naturale si ricava dall'Agave sisalana ed è talmente resistente da essere impiegata da alcuni stati per la fabbricazione della cartamoneta?",
+    "a": "Il sisal",
+    "w": [
+     "Il ramiè",
+     "La juta",
+     "Il kapok",
+     "Il bambù"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "In quale anno l'inventore francese Hilaire de Chardonnet ha depositato il primo brevetto di fabbricazione delle fibre man-made?",
+    "a": "1884",
+    "w": [
+     "1900",
+     "1908",
+     "1924",
+     "1935",
+     "1948"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale procedimento di filatura primaria delle fibre chimiche prevede la solidificazione dei composti sciolti in solvente facendo evaporare il solvente tramite l'uso di aria?",
+    "a": "Filatura a secco",
+    "w": [
+     "Filatura per fusione",
+     "Filatura a umido",
+     "Fibrillazione meccanica",
+     "Testurizzazione a caldo",
+     "Trattura continua"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale denominazione commerciale fu adottata nel 1924 in sostituzione del termine sete artificiali in seguito alle opposizioni dei setaioli?",
+    "a": "Rayon",
+    "w": [
+     "Cupro",
+     "Nylon",
+     "Lyocell",
+     "Lanital",
+     "Viscosa"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale fibra artificiale si ricava dai linter del cotone disciolti in una soluzione di rame e ammoniaca, risultando morbida, setosa, biodegradabile e antistatica?",
+    "a": "Il cupro",
+    "w": [
+     "L'acetato",
+     "La viscosa",
+     "Il modal",
+     "Il lyocell",
+     "Il triacetato"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale fibra innovativa ecologica ottenuta da pino o pioppo può legarsi a livello cellulare con le alghe marine offrendo proprietà antinfiammatorie, antivirale e antibatterica?",
+    "a": "Il lyocell",
+    "w": [
+     "La viscosa",
+     "Il cupro",
+     "Il modal",
+     "L'acetato",
+     "Il triacetato"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Nel comportamento alla combustione delle fibre in laboratorio, quale pH e reazione dei vapori identificano la poliammide?",
+    "a": "pH 10-11 (alcalina)",
+    "w": [
+     "pH 2-3 (acida)",
+     "pH 3-4 (acida inferiore)",
+     "pH 5-6 (leggermente acida)",
+     "pH 9-10 (leggermente alcalina)",
+     "pH 7 (neutra)"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Nelle prove di dissoluzione chimica di laboratorio, quale sostanza è in grado di sciogliere la poliammide con un trattamento a freddo o a caldo di pochi minuti?",
+    "a": "L'acido acetico glaciale",
+    "w": [
+     "L'acetone",
+     "Il nitrobenzene",
+     "La potassa caustica concentrata al 10%",
+     "Il reattivo di Schweitzer",
+     "La soda caustica diluita"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Qual è la temperatura di ebollizione dell'acido acetico glaciale al 100%, sostanza velenosa e altamente corrosiva utilizzata nei test di laboratorio?",
+    "a": "116°C",
+    "w": [
+     "56°C",
+     "100°C",
+     "210°C",
+     "80°C",
+     "150°C"
+    ],
+    "ref": ""
+   },
+   {
+    "p": "Quale scostamento massimo (tolleranza legale standard) sul totale è ammesso per ciascuna delle fibre indicate in etichetta rispetto alla reale composizione del manufatto?",
+    "a": "Scostamento massimo di ±3%",
+    "w": [
+     "Scostamento massimo di ±1%",
+     "Scostamento massimo di ±5%",
+     "Scostamento massimo di ±10%",
+     "Scostamento massimo di ±0,5%",
+     "Scostamento massimo di ±2%"
+    ],
+    "ref": ""
+   }
+  ]
+ },
+ "verifica_s": 2885.9,
+ "compiti_s": 2901.833,
+ "glossario_s": 2700.4,
+ "ripasso_finale_s": 2793.733
+}
