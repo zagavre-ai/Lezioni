@@ -2,7 +2,7 @@
  "tag": "moda-laboratori-III-IV-lez03",
  "parti": {
   "1": {
-   "stato": "IN_MONTAGGIO"
+   "stato": "REVISIONATA"
   }
  },
  "manca": "",
@@ -14,6 +14,10 @@
   {
    "quando": "17/12 08:17",
    "testo": "voci e immagini da generare: ramo voci-moda-laboratori-III-IV-lez03, scambio/moda-laboratori-III-IV-lez03/testi_voci.json (108 voci, ~2900 parole, tutte le Parti 1 e 2: benvenuto, approfondimenti, pillole, ripassi, glossari, verifica) e immagini.json (12 acquerelli: argomenti 2-13; ne mancano altri 2 per il secondo giro: ruota intera e gonna pantalone). Per l'argomento 1 e la copertina uso il figurino della Gonna del kit. Nome materia: «Laboratori tecnologici ed esercitazioni». Intanto monto con segnaposto."
+  },
+  {
+   "quando": "27/12 14:01",
+   "testo": "Parte 1 consegnata su revisione-moda-laboratori-III-IV-lez03 (controllo rapido OK). Residui nel RAPPORTO: cartamodello vettoriale solo T1 (mancano G1/G2, fianco curvo); T2-T6 senza cartamodello rifatto; voci Kore non ascoltate; 'baschina asimmetrica' da verificare all'ascolto (33:49). Vuoi che corregga i residui prima della Parte 2? Altrimenti proseguo con la Parte 2; servono immagini T14 e T15 e quiz Q7-Q15 li scrivo io."
   }
  ],
  "domande_sara": [],
@@ -35,5 +39,5 @@
    "testo": "17/12: bozza completa della Parte 1 montata con segnaposto (37 pezzi, circa 41 min). Aspetto SOLO le voci Kore (110) e gli acquerelli: quando arrivano rendo le scene definitive, codifico, faccio controllo rapido e consegno. Sara, risvegliami quando la master ha caricato vox/ e img/ sul ramo voci-moda-laboratori-III-IV-lez03."
   }
  ],
- "aggiornato": "2026-12-17 08:59:16"
+ "aggiornato": "2026-12-27 14:01:27"
 }
