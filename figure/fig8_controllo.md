@@ -10,7 +10,7 @@ Metodo: SVG ricavato dai pixel dell'originale (`image8.png` del pptx): riempimen
 
 Rapporto inchiostro disegno/originale: 1.00.
 
-## Scritte (testo esatto, Figtree; dimensioni font nel viewBox: 9.0, 10.88, 11.0, 11.18, 11.6, 14.13, 14.29 px)
+## Scritte (testo esatto, Figtree; dimensioni font nel viewBox: 10.0, 10.88, 11.0, 11.18, 11.6, 14.13, 14.29 px)
 - CP1
 - v.v. +6°
 - Dietro
@@ -28,3 +28,4 @@ Rapporto inchiostro disegno/originale: 1.00.
 - Scritte vere `<text>` Figtree, bianche sull'azzurro, verificate a vista una per una: CP1, v.v. +6°, Dietro, DF (verticale), CP1, v.v. +6°, Paramontura, DF (verticale); didascalie «Mappa del dietro» e «Sagome del dietro e della paramontura».
 - Difetti residui: (1) le scritte originali sono piccole (≈11 px di corpo su 645 di altezza): a figura alta 1080 px sono ≈18 px, sotto i 22 richiesti; non le ho ingrandite per restare fedele alla posizione. (2) Il tratteggio rosso è reso con tratti più marcati dell'originale (conteggio pixel rossi 222 contro 59 dell'originale sfumato; inchiostro totale uguale). (3) Il grigio ha picco più scuro dell'originale (stessa quantità di inchiostro, spessore 0,73 px contro tratto sfocato). (4) Le tacche piccole sono ricalcate ma con contorno leggermente poligonale (entro 0,5 px). (5) Il controllo con agente separato non è stato fatto.
 - Controlli aggiuntivi (solo grigio / solo rosso, zona mappa): grigio orig→svg p99 0,75 px (max 1,75), svg→orig p99 1,90 px (max 3,95: etichette/didascalie con carattere diverso); rosso: 0 % dei pixel rossi dell'originale a più di 2,5 px dall'SVG e viceversa.
+- Dopo il controllo separato: le due scritte «DF» ruotate erano più piccole dell'originale (9 px contro ≈12 di lunghezza). Misurate sull'originale (ingombro dell'inchiostro bianco): altezza maiuscole 7 px, lunghezza 12 px → corpo 10 px, centrate sull'inchiostro originale. Momenti d'inchiostro orig/svg del primo DF: centro (344,12; 271,64) / (344,31; 271,63). Il serif dell'originale resta un po' più pesante (massa d'inchiostro 0,87 volte). Scarti 4× invariati (p99 0,56 / 0,50).
