@@ -2,7 +2,7 @@
  "tag": "moda-tecnologie-III-lez08",
  "parti": {
   "1": {
-   "stato": "REVISIONATA"
+   "stato": "IN_REVISIONE"
   }
  },
  "manca": "",
@@ -22,6 +22,10 @@
   {
    "quando": "15/12 14:12",
    "testo": "voce da generare: su voci-moda-tecnologie-III-lez08, testi_voci.json, nome L8_COMPITI (i 5 compiti della prof in fila + riga finale «Svolgi i compiti qui sotto e premi Consegna…»). Nota: nel compiti.json il peso dei tessuti leggeri è «2 100𝑔/𝑚» (il 2 è l'apice di m²): nella voce e sullo schermo uso «100 g/m²» (cento grammi al metro quadrato), come nel PDF della prof. Intanto preparo il montaggio; appena c'è la voce aggiungo il pezzo in fondo."
+  },
+  {
+   "quando": "27/12 20:07",
+   "testo": "voci da generare per le mappe ritrovate: su voci-moda-tecnologie-III-lez08, testi_voci.json, 6 nomi nuovi: MAPPA_1, MAPPA_2, MAPPA_3, MAPPA_4, MAPPA_5, MAPPA_FIN (circa 310 parole, 3 minuti in tutto; una breve pausa a ogni punto, serve per accendere i riquadri). Nomi francesi e inglesi da pronunciare nella loro lingua. MAPPA_FIN = domande delle 5 mappe in fila, per la mappa finale prima della verifica. Non usare le vecchie L8_M1-M7 e L8_MF: non seguono le mappe della prof."
   }
  ],
  "domande_sara": [],
@@ -41,7 +45,11 @@
   {
    "quando": "16/12 08:25",
    "testo": "v2 con COMPITI consegnata su revisione-moda-tecnologie-III-lez08 (file _v2). Intro Compiti + voce L8_COMPITI + 5 compiti + riga finale in fondo. Controllo rapido ESITO OK, jingle quiz <=0,02 s, compiti.json, timeline, scheda e vtt rigenerati. Non fatto: pagina compiti nella dispensa. Nel compiti.json della master 'Lezione 8' e '2 100𝑔/𝑚': scritto 100 g/m², titolo Compiti."
+  },
+  {
+   "quando": "27/12 20:07",
+   "testo": "mappe 27/12: 5 mappe della prof ridisegnate in vettoriale, voci MAPPA richieste, montaggio pronto a partire quando arrivano"
   }
  ],
- "aggiornato": "2026-12-16 08:25:08"
+ "aggiornato": "2026-12-27 20:07:07"
 }
