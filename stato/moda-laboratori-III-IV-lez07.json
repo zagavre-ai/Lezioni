@@ -21,6 +21,10 @@
   {
    "quando": "21/12 22:52",
    "testo": "sono ferma in attesa di testi_voci.json e immagini.json (ramo voci-moda-laboratori-III-IV-lez07). Appena ci sono, Sara mi risveglia e chiudo il montaggio."
+  },
+  {
+   "quando": "27/12 15:11",
+   "testo": "Lez07 rifacimento figure in vettoriale: PUNTO DI SITUAZIONE. Fatto: motore di vettorializzazione (testo vero Figtree da OCR, righe di tabella come linee, disegni tracciati in curve con potrace, foto reali incorporate come raster) e SVG di prova di tutte le 32 figure, con confronto a 4x (scarto medio 2-5% dei pixel). Problemi onesti: (1) e' tracciamento automatico, non disegno a mano: restano difetti locali (parole OCR sbagliate/sbavate nel testo piccolo, es. 'cm', apostrofi; tratti sottili dei disegni un po' irregolari; le foto restano raster perche' non ridisegnabili). (2) Manca ancora il nuovo layout con figure grandi e il rifacimento dei pezzi A2a-c, A4a-d, A5a (render ~14 min l'uno), poi 2 riassemblaggi, dispense, controllo rapido: non chiudo con qualita' piena entro il 29/12 da sola. Chiedo: (a) conferma che il tracciamento vettoriale con testo vero va bene per le figure, foto escluse; (b) posso cedere a un'altra chat la revisione al millesimo delle 32 figure (correzione testi OCR e confronto a 4x) mentre io rifaccio layout e pezzi. Proseguo intanto col layout."
   }
  ],
  "domande_sara": [],
@@ -46,5 +50,5 @@
    "testo": "consegnata su revisione-moda-laboratori-III-IV-lez07; controllo rapido OK; vedi RAPPORTO_REVISIONE.md"
   }
  ],
- "aggiornato": "2026-12-22 12:19:00"
+ "aggiornato": "2026-12-27 15:11:20"
 }
