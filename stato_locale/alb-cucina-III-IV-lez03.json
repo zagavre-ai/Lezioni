@@ -1,6 +1,13 @@
 {
  "tag": "alb-cucina-III-IV-lez03",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
+  },
+  "2": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -14,6 +21,10 @@
   {
    "quando": "27/12 12:31",
    "testo": "una sola voce da rifare: L3_VERIFICA diceva quindici domande ma il test della prof ha dodici domande. Sul ramo voci- c'è L3_VERIFICA_R2 (dodici). Il resto delle voci va bene, sto montando la Parte 1."
+  },
+  {
+   "quando": "27/12 14:47",
+   "testo": "Consegna fatta (Parte 1 e 2) sul ramo revisione-alb-cucina-III-IV-lez03. Mi serve: voce L3_VERIFICA_R2 con 'dodici domande' (il test ne ha 12) e, se vuoi, L3_RIP8_R2 con 'centonovantacinque virgola ottantadue'. Quando arrivano rifaccio solo quei pezzi. Piè di pagina: materia 'Laboratori dei servizi enogastronomici · settore cucina' come da avvio, conferma."
   }
  ],
  "domande_sara": [],
@@ -29,7 +40,15 @@
   {
    "quando": "27/12 11:36",
    "testo": "27/12: voci e immagini caricate sul ramo voci. Fatto: trascrizione, 10 argomenti con minuti (Parte 1 = 0-45,3 min; Parte 2 = 45,3-76 min), 84 pause oltre 1,2 s da accorciare. Manca: montaggio Gonna (card sincronizzate, tondo ripulito, schede, quiz, verifica 15 domande), render, controllo rapido. RISCHIO: la scadenza del 29/12 e a rischio, il render di due Parti da circa 62 min a 30 fps richiede ore; consegno prima la Parte 1."
+  },
+  {
+   "quando": "27/12 14:47",
+   "testo": "Parte 1 consegnata su revisione-alb-cucina-III-IV-lez03 (controllo rapido ESITO OK). Aperta: serve L3_VERIFICA_R2 (la voce dice 15 domande, sono 12); L3_RIP8 dice meno 195 invece di 195,82. Dettagli nel RAPPORTO."
+  },
+  {
+   "quando": "27/12 14:47",
+   "testo": "Parte 2 consegnata su revisione-alb-cucina-III-IV-lez03 (controllo rapido ESITO OK). Aperta: serve L3_VERIFICA_R2 (la voce dice 15 domande, sono 12); L3_RIP8 dice meno 195 invece di 195,82. Dettagli nel RAPPORTO."
   }
  ],
- "aggiornato": "2026-12-27 12:31:31"
+ "aggiornato": "2026-12-27 14:47:42"
 }
