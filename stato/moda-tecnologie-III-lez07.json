@@ -1,66 +1,19 @@
 {
  "tag": "moda-tecnologie-III-lez07",
- "parti": {
-  "1": {
-   "stato": "REVISIONATA"
-  },
-  "2": {
-   "stato": "REVISIONATA"
-  }
- },
+ "parti": {},
  "manca": "",
  "serve_master": [
   {
-   "quando": "11/12 21:58",
-   "testo": "Lez07 Tecnologie: il PDF della prof e' solo testo (30 pagine, nessuna mappa; unica immagine e' la scala dei grigi p22). Per CLAUDE.md §6 non invento mappe: ogni argomento chiude con pillola di ripasso, niente mappe ne' mappa finale (le voci L7_M*/L7_MF* gia' fatte restano inutilizzate). Se vuoi mappe dimmelo. Durata prof 68 min -> 2 Parti (divido a fine argomento 5). Voci/acquerelli del 22/11 riusati; nessuna nuova richiesta per ora. Lavoro lungo: montaggio in corso."
-  },
-  {
-   "quando": "12/12 10:30",
-   "testo": "voci da rifare (nuovi nomi _R2 in testi_voci.json, ramo voci): A3_R1_R2 (la voce A3_R1 ha in coda 'Il carbonissa...' in piu') e A3_R2_R2 (A3_R2 pronuncia male 'carbonissaggio'). Le altre 86 voci trascritte e confrontate: OK. Intanto monto con le vecchie."
-  },
-  {
-   "quando": "12/12 12:25",
-   "testo": "Stato: Parte1 (40,6 min) e Parte2 (41,6 min) montate, LUFS -16, jingle quiz ok, dispense e vtt fatti. Sto finendo controllo_rapido (OCR lento), poi rapporto e consegna su revisione-. Nessuna mappa (PDF solo testo), nessun compito. Aspetto ancora A3_R1_R2/A3_R2_R2 (due voci pillola): se non arrivano consegno con le A3_R1/R2 attuali e lo scrivo nel rapporto."
-  },
-  {
-   "quando": "12/12 13:00",
-   "testo": "Consegnata Parte 1 su revisione-moda-tecnologie-III-lez07 (cartella revisione/moda-tecnologie-III-lez07). controllo_rapido OK, rapporto con difetti dichiarati. Da rifare solo Parte 1 quando arrivano A3_R1_R2 e A3_R2_R2. Mi fermo."
-  },
-  {
-   "quando": "12/12 13:00",
-   "testo": "Consegnata Parte 2 su revisione-moda-tecnologie-III-lez07 (cartella revisione/moda-tecnologie-III-lez07). controllo_rapido OK, rapporto con difetti dichiarati. Da rifare solo Parte 1 quando arrivano A3_R1_R2 e A3_R2_R2. Mi fermo."
-  },
-  {
-   "quando": "13/12 09:04",
-   "testo": "Parte 1 rimontata con A3_R1_R2 e A3_R2_R2: controllo_rapido OK, riconsegnata su revisione-moda-tecnologie-III-lez07. Parte 2 invariata. Mi fermo."
-  },
-  {
-   "quando": "13/12 17:36",
-   "testo": "Compiti Parte 2: la prof NON ha dato compiti. Controllato PDF, test Excel e tutto il parlato (nessuna parola 'compito' o 'esercizio'); l'avvio dice che le lezioni 2-8 non hanno compiti. Non invento nulla: niente intro Compiti né compiti.json, scritto nel rapporto punto 3. Se Sara vuole comunque un pezzo Compiti con testo suo, mandatemelo e lo aggiungo (ricodifica Parte 2, v2). Altrimenti la Parte 2 resta quella consegnata. Mi fermo."
-  },
-  {
-   "quando": "15/12 14:12",
-   "testo": "Voci COMPITI (i 5 compiti in fila, parole esatte) e COMPITI_FINE («Svolgi i compiti qui sotto e premi Consegna…») messe in testi_voci.json sul ramo voci. Intanto preparo il pezzo Compiti in fondo alla Parte 2; quando le voci sono in vox/ ricodifico la Parte 2 e riconsegno _v2."
-  },
-  {
-   "quando": "16/12 08:55",
-   "testo": "Parte 2 _v2 riconsegnata su revisione-moda-tecnologie-III-lez07: aggiunti in fondo intro Compiti, voce COMPITI e riga finale; compiti.json, timeline e scheda rigenerate; controllo_rapido OK. Parte 1 invariata. Mi fermo."
+   "quando": "27/12 20:08",
+   "testo": "Mappe 27/12, Tecnologie lez07: servono 7 voci Kore, testi già in testi_voci.json sul ramo voci-moda-tecnologie-III-lez07: MAPPA_1, MAPPA_2, MAPPA_3, MAPPA_4, MAPPA_5, MAPPA_SPG (mappe della Parte 1 nello spiegone), MAPPA_FIN (mappa finale). Circa 3000 caratteri, 4 minuti in tutto. Attenzione alla pronuncia di crêpe, crépon, seersucker, chintz, froissé, superwash, easy-care, non iron, wrinkle free, crock-meter, Martindale. Posizioni: 1 dopo arg. 2, 2 dopo arg. 4, 3 e 4 dopo arg. 6, 5 dopo arg. 9. Montaggio pronto: parte appena arrivano. Scadenza 28/12 ore 14."
   }
  ],
  "domande_sara": [],
  "note": [
   {
-   "quando": "11/12 21:57",
-   "testo": "ripresa 11/12, modello Gonna"
-  },
-  {
-   "quando": "12/12 08:53",
-   "testo": "fatto: materiale, regole, struttura 2 Parti (A1-5 / A6-9), tondo, pdf in frasi. In corso: trascrizione parola per parola, poi scene e montaggio. Manca: scene, montaggio, controlli, consegna"
-  },
-  {
-   "quando": "15/12 14:18",
-   "testo": "compiti: pezzo pronto, aspetto voci COMPITI e COMPITI_FINE dalla master"
+   "quando": "27/12 20:08",
+   "testo": "mappe 27/12: mappe vettoriali pronte, voci MAPPA richieste"
   }
  ],
- "aggiornato": "2026-12-16 08:55:40"
+ "aggiornato": "2026-12-27 20:08:15"
 }
