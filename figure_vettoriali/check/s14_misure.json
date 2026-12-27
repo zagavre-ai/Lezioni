@@ -1,0 +1,26 @@
+{
+ "fig": "s14",
+ "px_orig": [
+  1172,
+  1660
+ ],
+ "scala_1080p": 0.5,
+ "originale_verso_svg": {
+  "p50": 0.45,
+  "p95": 1.1,
+  "p99": 1.75,
+  "oltre_1_5": 1.38,
+  "oltre_2": 0.52
+ },
+ "svg_verso_originale": {
+  "p50": 0.55,
+  "p95": 4.9,
+  "p99": 6.64,
+  "oltre_1_5": 24.54,
+  "oltre_2": 20.46
+ },
+ "n_testi": 21,
+ "n_foto": 0,
+ "chiusura": 0,
+ "soglia_inchiostro": 236
+}
