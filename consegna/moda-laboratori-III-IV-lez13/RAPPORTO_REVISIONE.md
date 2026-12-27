@@ -1,14 +1,52 @@
 # RAPPORTO DI REVISIONE · Laboratori tecnologici ed esercitazioni · «Tessuto tecnico» · Parte 1 (unica)
-Tag `moda-laboratori-III-IV-lez13` · chat di produzione · 22/12/2026
+Tag `moda-laboratori-III-IV-lez13` · chat di produzione · consegna 22/12/2026, riconsegna figure 27/12/2026
 
-## ⚠ Difetto bloccante dichiarato: cartamodelli NON rifatti in vettoriale
-- I cartamodelli del pptx sono immagini raster piccole (circa 480×620 px). Nel video si vedono **quelle immagini della prof, non ridisegnate** (ingrandimento massimo circa 1,4×).
-- **Controllo al millesimo da un agente separato: NON fatto** (CLAUDE.md §8). Non ci sono difetti «trovati, corretti, residui» da riportare perché il vettoriale non esiste.
-- Ho provato la vettorializzazione automatica a colori: le scritte piccole (CT2, v.v., DF, nomi dei pezzi) si rovinano, quindi l'ho scartata per non consegnare figure peggiori dell'originale.
-- Serve un lavoro manuale per capo (denim, chiodo, caban, piumino; circa 20 immagini). Può passare a un'altra chat: basta sostituire le immagini nei pezzi D3a, D3b, D4a, D4b, senza rifare il resto.
+## Riconsegna del 27/12: cartamodelli e figurini ridisegnati in vettoriale
+Su richiesta della master (decisione di Sara) ho rifatto **solo le scene con le figure** (pezzi D3a, D3b, D4a, D4b). Voce della prof, tagli, tempi, voci Kore, quiz, compiti e sottotitoli non sono stati toccati: la timeline è **identica** a quella già consegnata (`timeline_Parte1.json`, 2014,5 s), quindi `.vtt` e scheda restano validi. Una sola ricodifica.
+
+**Cosa è stato fatto**
+- 21 immagini ridisegnate in SVG (cartella `vettoriali/`, file `figura_N.svg`): linee e curve vere, riempimenti, punti, tratteggi rossi, **testo vero in Figtree** (CT2, v.v., DF, nomi dei pezzi, «Plat», didascalie, paragrafi «Valore della vestibilità…»), colori della prof.
+- Metodo: per le 17 figure a linee (mappe e sagome) ho **tracciato** le linee dall'originale ingrandito 4× (scheletro → rette e curve di Bézier), i riempimenti a contorno, le scritte rilette a occhio e riscritte come testo. Per i 4 «Plat + Rappresentazione dei volumi» (giubbino, chiodo, caban, piumino) il disegno a mano libera (plat, figurino, griglia, sovrapposizione rossa) è **tracciato a contorno** (potrace), mentre titoli, DAVANTI/DIETRO e paragrafo sono testo vero.
+- Nel video le figure sono mostrate a schermo (≈1,4×) e poi con **inquadrature ingrandite** (fino a 3,2×) sui gruppi di pezzi, nel resto del tempo; la dispensa ha la figura intera.
+- **Restano raster (non ridisegnate):** la tabella di foto (immagine 5), le foto 2–4 e i figurini acquerellati/illustrazioni 7, 12, 21, 26 (sono illustrazioni e foto, non cartamodelli con misure). Da dire a Sara.
+
+**Controllo al millesimo (agenti separati da chi ha disegnato), a 4×**
+Primo controllo su 21 figure, secondo su 12 dopo le correzioni. Misure su contorno/inchiostro (scritte escluse), sull'originale rispetto all'SVG: % dei punti oltre 1,5 px / oltre 2 px.
+| Figura | oltre 1,5 px | oltre 2 px | Esito dell'agente |
+|---|---|---|---|
+| 8 | 2,6% | 1,8% | non passa (riprese) |
+| 9 | 1,8% | 0,8% | passa |
+| 10 | 0,1% | 0,0% | passa |
+| 13 | 4,5% | 2,7% | non passa |
+| 14 | 1,0% | 0,5% | passa (1° controllo) |
+| 15 | 0,5% | 0,3% | non passa (linee rosse staccate da F1 di ≈4 px) |
+| 16 | 0,0% | 0,0% | non passa (scritta «trapuntata» piccola; linea centrale a tratti) |
+| 17 | 0,1% | 0,1% | non passa |
+| 18 | 0,6% | 0,2% | non passa |
+| 19 | 0,0% | 0,0% | passa |
+| 22 | 0,4% | 0,3% | non passa (linea rossa doppia ridotta a una) |
+| 23 | 0,0% | 0,0% | non passa (artefatto sulla striscia «Alamaro») |
+| 24 | 0,3% | 0,2% | non passa |
+| 25 | 0,6% | 0,0% | non passa (ultima riga) |
+| 27, 28 | ≤0,1% | ≤0,1% | passano con riserva |
+| 29 | 0,0% | 0,0% | non passa (manca la linea tratteggiata interna) |
+| 30 | 0,1% | 0,1% | non passa (la «M» si sovrappone a un'altra scritta) |
+| 6, 11, 20 | 1,2 / 0,1 / 0,3% | 0,3 / 0,0 / 0,1% | difetti lievi sul testo / ultima riga |
+Le percentuali sono basse ma **non bastano**: il controllo a occhio ha trovato difetti locali.
+
+**Difetti trovati e corretti:** scritte di 8, 10, 22, 25 messe nel posto sbagliato o mancanti (numerazione dei candidati cambiata): rifatte; «DAVANTI/DIETRO» doppi in 25: corretti; didascalie di 8: corrette; «F» mancante in 22: aggiunta; DF mancanti o con buchi nei pezzi azzurri (23, 24): aggiunti; crocette di cucitura (23, 24) rese come segni veri; linee troppo spesse/chiare: spessore e grigio ricalibrati; ultima riga di 20 («tessuto scelto)») completata.
+**Difetti residui (NON corretti, da portare a Sara):**
+- 8, 9: le riprese rosse tratteggiate che convergono verso D3/D4 (e R3/R7 in 9) sono rese come una sola linea o in parte mancanti.
+- 22, 24: i tratteggi rossi doppi verso M sono ridotti a uno; in 24 manca il piccolo segmento azzurro F–F2 e «F3» ha una spaziatura troppo larga.
+- 13: etichetta DF di «Paramontura del fondo» resa male; tratteggio rosso un po' staccato dal contorno.
+- 15, 16, 17, 18: linee rosse staccate da F1 (≈4 px), linea centrale a tratti in 16 e 18, scollo e cerchio della tasca di 17 non fedeli (fino a 24 px), «a)» «b)» e «trapuntata» in testo troppo piccolo.
+- 29: manca la linea tratteggiata interna; 30: «M» sovrapposta; 23: artefatto su «Alamaro».
+- 6, 11, 20, 25: tratto rosso un po' più spesso dell'originale; **l'ultima riga del paragrafo è tagliata già nell'immagine della prof** (20 e 25): ho riportato solo ciò che c'è.
+- Il carattere del testo è Figtree, non il serif della prof; i testi sono gli stessi.
+Quindi la regola «rette entro 1,5 px, curve entro 2 px, scritte tutte identiche» **non è rispettata per tutte le figure**: passano 9, 10, 14, 19 (e con riserva 27, 28). Per le altre serve un ritocco manuale mirato (elenco sopra). Non ho potuto mostrare «OK» dove il controllo ha trovato difetti.
 
 ## Esito dei controlli
-- **controllo_rapido.py: ESITO OK** (json e foglio dei fotogrammi allegati). Durata 33,58 min, 1920×1080 a 30 fps, 154 MB, −16,1 LUFS, picco −1,1 dBTP, nessuna pausa muta oltre 2,5 s, nessuna schermata ferma oltre 3 min, nessun nome della prof nel piè di pagina.
+- **controllo_rapido.py: ESITO OK** sul video riconsegnato (27/12; json e foglio allegati; ho guardato il foglio). Durata 33,58 min, 1920×1080 a 30 fps, 154 MB, −16,1 LUFS, picco −1,1 dBTP, nessuna pausa muta oltre 2,5 s, nessuna schermata ferma oltre 3 min, nessun nome della prof nel piè di pagina.
 - **controllo_jingle.py:** scatto dei quiz Q1–Q4 a +0,001/+0,002 s (OK). La scheda della verifica ha lo stesso scatto a +0,5 s ma non è nel controllo automatico.
 - Schermata ferma più lunga: 50,6 s (limite Caputi 90 s).
 - Il primo montaggio era DA CORREGGERE (picco +0,2 dBTP e 13 pause mute di 2,6–2,8 s). Corretto con limitatore e code delle schede accorciate; controllo ripetuto fino a OK.
@@ -61,18 +99,18 @@ Posizione misurata su fotogrammi a 100, 600 e 1200 s (centro 810,437; raggio 30 
 Usate tutte le 13 voci arrivate (benvenuto, 4 approfondimenti, 4 pillole, glossario, ripasso, «Ora torniamo dalla professoressa», compiti). Similarità della trascrizione 0,93–1,00 e bordi 0,0 (controllo della master). Dissolvenza di 30–40 ms su ogni voce. L'inizio dell'ultima frase dei compiti («Svolgi i compiti qui sotto…», 75,7 s) l'ho trovato trascrivendo la voce. «Ora torniamo dalla professoressa» è un solo file usato tre volte, dopo i tre approfondimenti che interrompono la prof. **Non ascoltati da me** i nomi stranieri (perfecto, montgomery, denim, caban, carré, coulisse): li controlli la master.
 
 ## Cosa non è stato fatto o non è stato verificato
-- Cartamodelli vettoriali e controllo al millesimo (vedi in cima).
+- Cartamodelli vettoriali: fatti ma **con difetti residui** (vedi «Riconsegna del 27/12»). Il ricontrollo dopo le ultime correzioni (11, 20, 25) non è stato rifatto da un agente.
 - Misura strumentale della sincronia labbra/voce; ascolto dei nomi stranieri.
 - **Quiz:** 20 domande scritte da me dal PDF (4 quiz da 5) in `quiz_argomenti.json`: **da approvare dalla master**. Nel video le schede del quiz e della verifica sono schede blu con il jingle (scatto a +0,5 s); le domande sono nei json per la pagina della lezione, non lette né mostrate nel video.
 - **Sottotitoli (.vtt):** per la prof sono la trascrizione automatica con correzione di una lista di termini (giubbino, caban, sagome, cartamodello, occhielli…); **non riletti riga per riga**. Per le voci Kore sono il testo della voce (numeri in lettere).
 - `trans.wav` è mixato a volume 0,5 all'inizio di ogni pezzo, con dissolvenza video di 0,4 s; sui pezzi della prof può sovrapporsi per circa 0,5 s al silenzio iniziale, non alla prima parola.
-- Dispensa A4 (75 pagine): una pagina per ogni scheda, con testo invisibile selezionabile; per le schede blu animate è il fotogramma a schermata piena, non una pagina per ogni stato. Il PDF delle mappe non esiste (nessuna mappa).
-- Le immagini della prof (fotografie e figurini) sono quelle del pptx alla loro risoluzione (472–680 px): **piccole**, non migliorate.
+- Dispensa A4 (79 pagine, rigenerata il 27/12; il controllo dell’agente sulla versione da 75 pagine non è stato ripetuto): una pagina per ogni scheda, con testo invisibile selezionabile; per le schede blu animate è il fotogramma a schermata piena, non una pagina per ogni stato. Il PDF delle mappe non esiste (nessuna mappa).
+- Le foto e i figurini illustrati della prof (immagini 2–5, 7, 12, 21, 26) sono quelle del pptx alla loro risoluzione (472–680 px): **piccole**, non migliorate.
 - Acquerelli: 6 della master, usati interi.
 - Fondo: il video usa il bianco della codifica standard (circa 252–253 su 255), non misurato come «bianco puro».
 
 ## File
-`Laboratori_Lez13_Parte1_1080p.mp4.parte_00/01` (sha256 del file intero e delle parti) · `.vtt` · `timeline_Parte1.json` · `scheda_pubblicazione_Parte1.json` · `compiti.json` · `quiz_argomenti.json` · `verifica.json` · `dispensa.pdf` · `foglio_fotogrammi_*.jpg` · `controllo_rapido_*.json`. Per ricomporre il video: `cat Laboratori_Lez13_Parte1_1080p.mp4.parte_* > Laboratori_Lez13_Parte1_1080p.mp4`.
+`Laboratori_Lez13_Parte1_1080p.mp4.parte_00/01` (sha256 del file intero e delle parti) · `.vtt` · `timeline_Parte1.json` · `scheda_pubblicazione_Parte1.json` · `compiti.json` · `quiz_argomenti.json` · `verifica.json` · `dispensa.pdf` (79 pagine, rigenerata con le figure vettoriali) · `vettoriali/` (21 SVG) · `foglio_fotogrammi_*.jpg` · `controllo_rapido_*.json`. Per ricomporre il video: `cat Laboratori_Lez13_Parte1_1080p.mp4.parte_* > Laboratori_Lez13_Parte1_1080p.mp4`.
 
 ## Controllo dell'agente separato (sui file della consegna, senza video)
 - Foglio dei fotogrammi: fondo bianco, schede blu a tutto schermo, piè di pagina solo materia e «Pagina N», nome della prof solo nella fascia gialla, nessun numero di lezione: **OK**. Glossario, verifica e sigla finale non sono tra i 24 fotogrammi campionati: non verificabili dal foglio.
