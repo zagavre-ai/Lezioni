@@ -2,7 +2,7 @@
  "tag": "moda-laboratori-III-IV-lez03",
  "parti": {
   "1": {
-   "stato": "REVISIONATA"
+   "stato": "IN_REVISIONE"
   }
  },
  "manca": "",
@@ -22,6 +22,10 @@
   {
    "quando": "27/12 14:30",
    "testo": "Parte 2 in lavorazione. Mi mancano solo 2 acquerelli: IMG_T14_ruota_intera e IMG_T15_pantalone (aggiunti a immagini.json sul ramo voci, push fatto). Le altre voci e immagini ci sono. Monto intanto con segnaposto e li sostituisco appena arrivano."
+  },
+  {
+   "quando": "27/12 15:31",
+   "testo": "Rifatti in vettoriale (figlib) TUTTI i cartamodelli degli argomenti 1-15: 61 figure, con controllo separato (sessioni diverse). SERVONO 61 NUOVE VOCI: sono in testi_voci.json sul ramo voci (nomi FIG_<n>_..., +FIG_1_DIETRO_V2 e FIG_1_DAVANTI_V2 al posto delle vecchie; ~6200 parole). Servono anche i 2 acquerelli T14 e T15 (immagini.json). DURATA: con le figure la Parte 2 (modelli 7-15) arriva a circa 70 minuti: oltre 65 si divide. Divido cosi: Parte 1 = modelli 1-6 (rifaccio, ~55 min), Parte 2 = modelli 7-11 (con spiegone), Parte 3 = modelli 12-15 (con spiegone, glossario finale, ripasso, verifica di sbarramento). Se preferisci un'altra divisione dimmelo. Appena arrivano le voci monto e consegno le 3 Parti."
   }
  ],
  "domande_sara": [],
@@ -43,5 +47,5 @@
    "testo": "17/12: bozza completa della Parte 1 montata con segnaposto (37 pezzi, circa 41 min). Aspetto SOLO le voci Kore (110) e gli acquerelli: quando arrivano rendo le scene definitive, codifico, faccio controllo rapido e consegno. Sara, risvegliami quando la master ha caricato vox/ e img/ sul ramo voci-moda-laboratori-III-IV-lez03."
   }
  ],
- "aggiornato": "2026-12-27 14:30:11"
+ "aggiornato": "2026-12-27 15:31:46"
 }
