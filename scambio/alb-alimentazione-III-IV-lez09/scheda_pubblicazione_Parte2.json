@@ -1,0 +1,192 @@
+{
+ "materia": "Scienza e cultura dell’alimentazione",
+ "titolo": "Bevande · Parte 2",
+ "durata_s": 3034.1,
+ "argomenti": [
+  {
+   "n": 4,
+   "titolo": "Il vino: qualità, alterazioni e salute",
+   "inizio_s": 89.133,
+   "quiz_s": 1369.867
+  },
+  {
+   "n": 5,
+   "titolo": "La birra",
+   "inizio_s": 1434.867,
+   "quiz_s": 2007.767
+  },
+  {
+   "n": 6,
+   "titolo": "I superalcolici",
+   "inizio_s": 2072.767,
+   "quiz_s": 2581.7
+  }
+ ],
+ "quiz": {
+  "Q4": {
+   "title": "Quiz 4 · Il vino: qualità, alterazioni e salute",
+   "items": [
+    {
+     "p": "Come si chiamano le alterazioni profonde del vino, spesso irreversibili, causate da microrganismi?",
+     "a": "Malattie",
+     "w": [
+      "Difetti",
+      "Casse",
+      "Bouquet"
+     ],
+     "ref": "Le malattie sono alterazioni profonde provocate da microrganismi come batteri e lieviti."
+    },
+    {
+     "p": "Quale malattia aerobica forma un sottile velo bianco sulla superficie del vino?",
+     "a": "La fioretta",
+     "w": [
+      "Il girato",
+      "L’amaro",
+      "Il filante"
+     ],
+     "ref": "La fioretta è causata da lieviti che formano un sottile velo bianco superficiale."
+    },
+    {
+     "p": "Per quanti anni un vino deve essere riconosciuto IGT (IGP) prima di richiedere il passaggio a DOC?",
+     "a": "Almeno 5 anni",
+     "w": [
+      "Almeno 2 anni",
+      "Almeno 10 anni",
+      "Almeno 15 anni"
+     ],
+     "ref": "Un vino deve essere IGT (IGP) da almeno 5 anni prima di poter richiedere il passaggio a DOC."
+    },
+    {
+     "p": "Quante chilocalorie (kcal) fornisce un grammo di alcol etilico?",
+     "a": "7 kcal",
+     "w": [
+      "4 kcal",
+      "9 kcal",
+      "Nessuna kcal"
+     ],
+     "ref": "L’alcol etilico vale 7 kcal per ogni grammo: sono calorie vuote."
+    },
+    {
+     "p": "Qual è il limite di alcolemia consentito per guidare?",
+     "a": "0,5 g/l, ma 0 per i neopatentati nei primi tre anni e per i minori di 21 anni",
+     "w": [
+      "0,8 g/l per tutti",
+      "1 g/l per tutti",
+      "Non esiste un limite"
+     ],
+     "ref": "Il limite è di 0,5 g/l; per neopatentati e minori di 21 anni è 0."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · La birra",
+   "items": [
+    {
+     "p": "Quali sono le materie prime essenziali per produrre la birra?",
+     "a": "Orzo, acqua, luppolo e lievito",
+     "w": [
+      "Uva, acqua, zucchero e lievito",
+      "Orzo, latte, luppolo e sale",
+      "Segale, acqua, ginepro e lievito"
+     ],
+     "ref": "Le materie prime essenziali sono l’orzo, l’acqua, il luppolo e il lievito."
+    },
+    {
+     "p": "Che cosa si ottiene con il maltaggio?",
+     "a": "Il malto, dai chicchi d’orzo macerati e fatti germinare",
+     "w": [
+      "Il mosto filtrato, da cui restano le trebbie",
+      "L’aroma amaro, con le infiorescenze del luppolo",
+      "La birra confezionata e pastorizzata"
+     ],
+     "ref": "Nel maltaggio i chicchi d’orzo vengono fatti macerare in acqua e germinare."
+    },
+    {
+     "p": "Quale fermentazione produce le birre di tipo Lager?",
+     "a": "La fermentazione bassa, a circa 5°C",
+     "w": [
+      "La fermentazione alta, a 15-20°C",
+      "La fermentazione spontanea",
+      "Nessuna fermentazione"
+     ],
+     "ref": "La fermentazione bassa, a circa 5°C, produce le birre di tipo Lager."
+    },
+    {
+     "p": "Che cosa misura il grado Plato?",
+     "a": "La densità di zuccheri nel mosto prima della fermentazione",
+     "w": [
+      "Il contenuto di alcol finale",
+      "Il tempo di fermentazione",
+      "La quantità di luppolo"
+     ],
+     "ref": "Il grado Plato misura la densità di zuccheri nel mosto prima della fermentazione."
+    },
+    {
+     "p": "Quale birra ha un grado Plato maggiore di 14,5?",
+     "a": "La birra doppio malto",
+     "w": [
+      "La birra speciale",
+      "La birra light",
+      "La birra analcolica"
+     ],
+     "ref": "Birra doppio malto: grado Plato maggiore a 14,5; alcol maggiore a 3,5%."
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · I superalcolici",
+   "items": [
+    {
+     "p": "Quale frazione del distillato contiene sostanze volatili sgradevoli o tossiche, come l’alcol metilico?",
+     "a": "La testa",
+     "w": [
+      "Il cuore",
+      "La coda",
+      "Il mosto"
+     ],
+     "ref": "La testa contiene sostanze volatili sgradevoli o tossiche come l’alcol metilico."
+    },
+    {
+     "p": "Da quali materie prime si ottiene la Grappa?",
+     "a": "Dalle vinacce",
+     "w": [
+      "Dalla canna da zucchero",
+      "Dall’agave blu",
+      "Dalle mele"
+     ],
+     "ref": "La Grappa è ottenuta esclusivamente da vinacce italiane."
+    },
+    {
+     "p": "Quali tecniche si usano per estrarre gli aromi nei liquori?",
+     "a": "Macerazione, infusione e distillazione",
+     "w": [
+      "Maltaggio, ammostamento e luppolamento",
+      "Pigiatura, sgrondatura e solfitazione",
+      "Vendemmia, fermentazione e invecchiamento"
+     ],
+     "ref": "Le tre tecniche sono macerazione, infusione e distillazione."
+    },
+    {
+     "p": "Quale gradazione hanno gli amari forti o amarissimi?",
+     "a": "Superiore a 40°",
+     "w": [
+      "Tra 30° e 36°",
+      "Tra 16° e 31°",
+      "Inferiore a 16°"
+     ],
+     "ref": "Amari forti o amarissimi: gradazione superiore a 40°."
+    },
+    {
+     "p": "Che cosa usa la distillazione continua?",
+     "a": "Colonne di distillazione, per una produzione industriale ininterrotta",
+     "w": [
+      "Un alambicco a caldaia, per produzioni artigianali",
+      "Solo botti di legno",
+      "Autoclavi a tenuta stagna"
+     ],
+     "ref": "La distillazione continua utilizza colonne di distillazione per una produzione industriale ininterrotta."
+    }
+   ]
+  }
+ }
+}

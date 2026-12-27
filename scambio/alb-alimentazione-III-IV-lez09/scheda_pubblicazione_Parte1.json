@@ -1,0 +1,192 @@
+{
+ "materia": "Scienza e cultura dell’alimentazione",
+ "titolo": "Bevande · Parte 1",
+ "durata_s": 3235.6,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Acque, bibite e succhi",
+   "inizio_s": 61.933,
+   "quiz_s": 1075.433
+  },
+  {
+   "n": 2,
+   "titolo": "Caffè, tè e cacao",
+   "inizio_s": 1140.433,
+   "quiz_s": 2438.933
+  },
+  {
+   "n": 3,
+   "titolo": "Dall’uva al vino",
+   "inizio_s": 2503.933,
+   "quiz_s": 3170.6
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Acque, bibite e succhi",
+   "items": [
+    {
+     "p": "Come si chiama un’acqua con residuo fisso inferiore a 50 mg/l?",
+     "a": "Minimamente mineralizzata",
+     "w": [
+      "Oligominerale",
+      "Minerale",
+      "Ricca di sali minerali"
+     ],
+     "ref": "Le acque minimamente mineralizzate hanno un residuo fisso inferiore a 50 mg/l."
+    },
+    {
+     "p": "Quale trattamento è consentito per le acque minerali naturali?",
+     "a": "L’aggiunta di anidride carbonica per renderle frizzanti",
+     "w": [
+      "La filtrazione e la potabilizzazione",
+      "Un trattamento chimico che altera la composizione",
+      "L’aggiunta di zuccheri e aromi"
+     ],
+     "ref": "È vietato qualsiasi trattamento di potabilizzazione o chimico, con l’unica eccezione dell’anidride carbonica."
+    },
+    {
+     "p": "Quali acque minerali sono sconsigliate agli ipertesi?",
+     "a": "Le acque sodiche, con sodio superiore a 200 mg/l",
+     "w": [
+      "Le acque bicarbonate",
+      "Le acque calciche",
+      "Le acque magnesiache"
+     ],
+     "ref": "Le acque sodiche (sodio superiore a 200 mg/l) sono sconsigliate agli ipertesi."
+    },
+    {
+     "p": "Quanto succo deve contenere almeno una bibita a base di frutta a succo, come aranciata o limonata?",
+     "a": "Almeno il 12%",
+     "w": [
+      "Almeno il 50%",
+      "Almeno il 25%",
+      "Il 100%"
+     ],
+     "ref": "Le bibite a base di frutta a succo hanno almeno il 12% di succo."
+    },
+    {
+     "p": "Che cos’è il nettare di frutta?",
+     "a": "Una miscela di succo o purè di frutta con acqua e zuccheri",
+     "w": [
+      "Frutta al 100%, senza zuccheri o acqua aggiunti",
+      "Un succo ottenuto eliminando parte dell’acqua",
+      "Una polvere ottenuta eliminando quasi tutta l’acqua"
+     ],
+     "ref": "Il nettare di frutta è una miscela di succo o purè di frutta con acqua e zuccheri."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Caffè, tè e cacao",
+   "items": [
+    {
+     "p": "Quale specie di caffè è la più pregiata e rappresenta circa i 3/4 della produzione mondiale?",
+     "a": "Coffea arabica",
+     "w": [
+      "Coffea robusta o canephora",
+      "Coffea liberica",
+      "Coffea excelsa"
+     ],
+     "ref": "La Coffea arabica è la specie più pregiata, circa i 3/4 della produzione mondiale."
+    },
+    {
+     "p": "A quale temperatura avviene la torrefazione del caffè?",
+     "a": "Tra 200°C e 220°C",
+     "w": [
+      "Tra 60°C e 100°C",
+      "Tra 120°C e 140°C",
+      "A 85°C"
+     ],
+     "ref": "La torrefazione avviene a 200°C - 220°C in cilindri rotanti."
+    },
+    {
+     "p": "Che cosa distingue il tè verde dal tè nero?",
+     "a": "Il tè verde non subisce ossidazione, il tè nero ha un’ossidazione completa",
+     "w": [
+      "Il tè verde è semifermentato, il tè nero no",
+      "Il tè verde ha sempre più caffeina",
+      "Il tè nero non subisce ossidazione"
+     ],
+     "ref": "Tè verde: foglie non ossidate. Tè nero: ossidazione completa."
+    },
+    {
+     "p": "Quale polifenolo è caratteristico del tè verde?",
+     "a": "L’epigallocatechina gallato (EGCG)",
+     "w": [
+      "La teobromina",
+      "L’azulene",
+      "La trigonellina"
+     ],
+     "ref": "Il tè verde è ricco del polifenolo epigallocatechina gallato (EGCG)."
+    },
+    {
+     "p": "Quale alcaloide stimolante contiene il cacao?",
+     "a": "La teobromina",
+     "w": [
+      "L’azulene",
+      "Il bisabololo",
+      "L’EGCG"
+     ],
+     "ref": "Il cacao è una bevanda nervina per la presenza dell’alcaloide teobromina."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Dall’uva al vino",
+   "items": [
+    {
+     "p": "Come si chiama l’infiorescenza della vite?",
+     "a": "Il grappolo d’uva",
+     "w": [
+      "L’acino",
+      "Il raspo",
+      "La pruina"
+     ],
+     "ref": "L’infiorescenza della vite è il grappolo d’uva, costituito da raspo e acini."
+    },
+    {
+     "p": "Che cosa indica l’indice di maturazione (IM)?",
+     "a": "Il rapporto tra la percentuale di zuccheri e quella di acidi",
+     "w": [
+      "La quantità di tannini della buccia",
+      "Il numero di acini del grappolo",
+      "La percentuale di acqua del mosto"
+     ],
+     "ref": "L’indice di maturazione è il rapporto tra la percentuale di zuccheri e quella di acidi."
+    },
+    {
+     "p": "Che cosa avviene nella fermentazione alcolica?",
+     "a": "Gli zuccheri diventano alcol etilico e anidride carbonica grazie ai lieviti",
+     "w": [
+      "L’acido malico diventa acido lattico",
+      "Le bucce vengono separate dal mosto",
+      "Si aggiunge anidride solforosa"
+     ],
+     "ref": "La fermentazione alcolica trasforma gli zuccheri in alcol etilico e anidride carbonica grazie ai lieviti."
+    },
+    {
+     "p": "Che cosa distingue la vinificazione in bianco da quella in rosso?",
+     "a": "Le bucce vengono rimosse subito dopo la pigiatura",
+     "w": [
+      "Il mosto fermenta a contatto con le bucce",
+      "La macerazione delle bucce è brevissima",
+      "I grappoli interi fermentano in atmosfera di CO2"
+     ],
+     "ref": "Nella vinificazione in bianco le bucce vengono rimosse subito dopo la pigiatura."
+    },
+    {
+     "p": "Per quale vino si usa la macerazione carbonica?",
+     "a": "Il vino Novello",
+     "w": [
+      "Il Barolo riserva",
+      "Il Marsala",
+      "Il Vermut"
+     ],
+     "ref": "La macerazione carbonica è usata per il vino Novello."
+    }
+   ]
+  }
+ }
+}
