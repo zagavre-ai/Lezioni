@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2008" width="1600" height="2008" font-family="Figtree, sans-serif">
+<rect width="1600" height="2008" fill="#fff"/>
+<g transform="translate(-0.5,-0.2) scale(1.176,1.186)">
+<g stroke-linejoin="round">
+<rect x="10" y="18" width="1333" height="1655" fill="#FCFAF5" stroke="#777" stroke-width="3"/>
+<rect x="10" y="18" width="1333" height="42" fill="#DD6B2A"/>
+<text x="676" y="46" text-anchor="middle" font-size="22" font-weight="700" fill="#fff" letter-spacing="1">AL5 – ALLACCIATURE CON CANNONCINO INCORPORATO</text>
+<rect x="10" y="60" width="1333" height="46" fill="#FBDCC4" stroke="#777" stroke-width="2"/>
+<g font-size="24" font-weight="600" fill="#333" text-anchor="middle"><text x="145" y="91">Aspetto grafico</text><text x="544" y="91">Costruzione della mappa</text><text x="1075" y="91">Mappa</text></g>
+<path d="M277,60V822M810,60V822" stroke="#777" stroke-width="2.5"/>
+<rect x="10" y="822" width="1333" height="45" fill="#DD6B2A"/>
+<text x="676" y="854" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">Ciclo di confezione</text>
+<rect x="10" y="867" width="1333" height="46" fill="#FBDCC4" stroke="#777" stroke-width="2"/>
+<g font-size="24" font-weight="600" fill="#333" text-anchor="middle"><text x="277" y="899">Numero e descrizione delle fasi</text><text x="810" y="899">Schizzo delle fasi</text><text x="1208" y="899">Attrezzatura</text></g>
+<path d="M10,822H1343M543,867V1673M1075,867V1673M10,913H1343M10,1103H1343M10,1291H1343M10,1481H1343" stroke="#777" stroke-width="2.5"/>
+<g font-size="25" fill="#333" font-weight="500">
+<text x="292" y="138" font-weight="700">AB</text><text x="394" y="138">Centro davanti.</text>
+<text x="292" y="168" font-weight="700">AC BD</text><text x="394" y="168">Ampiezza del sormonto esterno</text><text x="394" y="198">riportata all’interno.</text>
+<text x="292" y="228" font-weight="700">CE DP</text><text x="394" y="228">Aprire il davanti e inserire un’am-</text><text x="394" y="256">piezza per la piegolina di 1.2 cm.</text>
+<text x="292" y="286" font-weight="700">AG BH</text><text x="394" y="286">Sormonto esterno.</text>
+<text x="292" y="316" font-weight="700">GI HL</text><text x="394" y="316">Sormonto interno.</text>
+<text x="26" y="946" font-weight="600">1) Piegare e stirare sulla prima serie di</text><text x="52" y="976" font-weight="600">tacche (segmento GH) il diritto sul</text><text x="52" y="1004" font-weight="600">rovescio</text>
+<text x="26" y="1135" font-weight="600">2) Piegare e stirare sulla seconda serie di</text><text x="52" y="1165" font-weight="600">tacche (segmento CD), rivoltando il diritto</text><text x="52" y="1195" font-weight="600">sul rovescio</text>
+<text x="26" y="1323" font-weight="600">3) Impunturare a una distanza di 0,6 cm</text>
+<text x="26" y="1513" font-weight="600">4) Rigirare il tutto al diritto, stirare ed</text><text x="52" y="1542" font-weight="600">eseguire la seconda impuntura (fase per</text><text x="52" y="1572" font-weight="600">la sola versione b)</text>
+<g font-weight="600"><text x="1088" y="946">Ferro da stiro</text><text x="1088" y="1135">Ferro da stiro</text><text x="1088" y="1323">Macchina lineare</text><text x="1088" y="1353">punto 301</text><text x="1088" y="1513">Ferro da stiro</text><text x="1088" y="1542">Macchina lineare</text><text x="1088" y="1572">punto 301</text></g>
+<g font-weight="700" text-anchor="middle" font-size="24"><text x="143" y="430">AL5a</text><text x="143" y="793">AL5b</text></g>
+</g>
+</g>
+<g transform="scale(0.8494)" font-size="20" fill="#3a8fc4" font-weight="500"><text x="1050" y="287">I</text><text x="1096" y="287">G</text><text x="1120" y="287">A</text><text x="1146" y="280">C</text><text x="1182" y="300">E</text><text x="1050" y="906">L</text><text x="1096" y="906">H</text><text x="1116" y="906">B</text><text x="1136" y="906">D</text><text x="1158" y="906">F</text></g>
+<g fill="none">
+<!-- mappa -->
+<path d="M1048,155 L1226,198 Q1198,330 1202,365 Q1210,440 1265,468 L1265,748 L897,748 L897,250 L957,248 Q1030,244 1048,155Z" fill="none" stroke="#444" stroke-width="2"/>
+<g stroke="#444" stroke-width="2"><path d="M939,249V748M959,249V748M982,245V748M999,240V748"/></g>
+<g fill="#444"><circle cx="897" cy="250" r="3"/><circle cx="939" cy="249" r="3"/><circle cx="959" cy="248" r="3"/><circle cx="982" cy="245" r="3"/><circle cx="897" cy="748" r="3"/><circle cx="939" cy="748" r="3"/><circle cx="959" cy="748" r="3"/><circle cx="982" cy="748" r="3"/></g>
+<!-- AL5a -->
+<path d="M80,152 L146,137 L158,172 L188,178 L190,326 L132,326 Q134,290 112,278 Q108,240 96,220 Q104,190 80,152Z" fill="#a8d5f2" stroke="#2f4a6a" stroke-width="2"/>
+<path d="M166,178V325M172,178V325" stroke="#223" stroke-width="2" stroke-dasharray="6 5"/>
+<ellipse cx="181" cy="203" rx="3" ry="6" fill="#223"/><ellipse cx="182" cy="270" rx="3" ry="6" fill="#223"/>
+<path d="M56,383H150V366Q150,356 100,358V370H128 M100,358V370Q100,380 150,380 M150,358H225Q228,360 225,366H100" stroke="#333" stroke-width="3.5"/>
+<!-- AL5b -->
+<path d="M84,505 L148,489 L160,522 L190,526 L200,692 L106,696 Q112,660 100,645 Q108,610 90,585 Q104,550 84,505Z" fill="#a8d5f2" stroke="#2f4a6a" stroke-width="2"/>
+<path d="M178,526V692M190,528V692" stroke="#223" stroke-width="2" stroke-dasharray="6 5"/>
+<ellipse cx="183" cy="555" rx="3" ry="8" fill="#223"/><ellipse cx="184" cy="630" rx="3" ry="8" fill="#223"/>
+<path d="M64,752H152V736Q152,726 106,728V742H130 M106,728V742Q106,750 152,750 M152,728H228Q232,732 228,738H106 M144,708V756 M221,720V768" stroke="#333" stroke-width="3"/>
+<!-- fasi -->
+<g stroke="#333" stroke-width="3.5" fill="#F4F1EA">
+<path d="M762,958 L800,945 L822,941 L826,970 L858,978 L858,1070 L826,1072 L770,1070 Q766,1050 762,1040 Q772,1020 764,1000 Q770,975 762,958Z"/>
+<path d="M762,1145 L812,1130 L818,1150 L856,1155 L858,1252 L822,1262 L768,1258 Q770,1240 764,1225 Q772,1200 762,1185Z"/>
+<path d="M770,1325 L808,1318 L850,1340 L852,1445 L820,1452 L780,1445 Q776,1420 780,1400 Q770,1370 770,1325Z"/>
+<path d="M764,1520 L780,1518 Q810,1500 840,1518 L870,1518 L868,1635 L784,1640 L748,1645"/>
+</g>
+<g stroke="#333" stroke-width="2" stroke-dasharray="7 6"><path d="M842,1340V1440M782,1532V1620M852,1530V1620"/></g>
+</g>
+</g></svg>

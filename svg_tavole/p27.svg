@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 881" width="1600" height="881" font-family="Figtree, sans-serif">
+<rect width="1600" height="881" fill="#fff"/>
+<g transform="scale(0.9243)" stroke-linejoin="round">
+<rect x="9" y="9" width="1691" height="48" fill="#E5792A"/>
+<text x="855" y="40" text-anchor="middle" font-size="31" font-weight="800" fill="#fff">MA1 – MANICA CORTISSIMA CON FONDO ANATOMICO</text>
+<rect x="9" y="57" width="1691" height="64" fill="#FCE1CC"/>
+<g font-size="33" fill="#333" text-anchor="middle" font-weight="500"><text x="176" y="102">Aspetto grafico</text><text x="686" y="102">Metodo di trasformazione</text><text x="1367" y="102">Mappa e sagome</text></g>
+<path d="M9,121H1700M345,57V943M1027,57V943" stroke="#777" stroke-width="2"/>
+<g font-size="29" fill="#222">
+<text x="365" y="163">1)</text><text x="416" y="163">Utilizzare la manica del corpino anatomi-</text><text x="416" y="199">co riportando la linea del diritto filo e del</text><text x="416" y="235">sottobraccio.</text>
+<text x="363" y="274">2)</text><text x="416" y="274">Assegnare i seguenti punti: A alla som-</text><text x="416" y="310">mità della cupola, B e C sulla linea del</text><text x="416" y="346">sottobraccio.</text>
+<text x="363" y="382">3)</text><text x="416" y="382">Entità del segmento A-A1 = 18 cm.</text>
+<text x="363" y="420">4)</text><text x="416" y="420">Dal punto A1 inviare una linea parallela al</text><text x="416" y="456">sottobraccio assegnando i punti B1 e C1</text><text x="416" y="492">nell’intersezione con la linea perimetrale</text><text x="416" y="529">della sottomanica.</text>
+<text x="363" y="565">5)</text><text x="416" y="565">B2 = un terzo del segmento B1-A1.</text>
+<text x="363" y="601">6)</text><text x="416" y="601">Entità del segmento A1-A2 = 1 cm.</text>
+<text x="363" y="637">7)</text><text x="416" y="637">Entità del segmento A1-C2 = metà del seg-</text><text x="416" y="675">mento A1-C1 – 0.5 cm.</text>
+<text x="363" y="711">8)</text><text x="416" y="711">Entità del segmento C2-C3 = 1.5 cm.</text>
+<text x="363" y="747">9)</text><text x="416" y="747">Unire con linea armoniosa i punti B1, B2,</text><text x="416" y="783">A2, C3 e C1.</text>
+<text x="363" y="820">10)</text><text x="416" y="820"><tspan font-weight="800">Paramontura</tspan>. Entità dei segmenti B1-B3 e</text><text x="416" y="856">C1-C4 = 3 cm.</text>
+<text x="363" y="893">11)</text><text x="416" y="893">Unire B3 con C4 con linea parallela al</text><text x="416" y="931">fondo.</text>
+</g>
+<!-- figurino -->
+<g fill="none" stroke="#111" stroke-width="3">
+<path d="M123,333 L222,294 Q250,306 282,314"/>
+<path d="M222,294 Q222,330 287,352"/><path d="M226,302 Q232,334 284,358"/>
+<path d="M123,333 Q145,390 143,450 L136,500 L108,510 L38,436 L123,333Z"/>
+<path d="M44,438 Q75,452 108,508"/>
+<path d="M136,495 L146,496 L134,792 L282,796"/>
+<path d="M291,243 Q287,262 279,272 Q276,290 273,300"/>
+<path d="M270,393 L278,400 M276,420 Q284,432 282,455 Q276,470 284,490 Q290,520 284,545 Q278,560 288,575 Q290,610 282,640 Q290,665 286,690 Q276,705 285,740 Q280,760 282,796"/>
+<path d="M291,809 L304,824"/></g>
+<!-- mappa -->
+<text x="1222" y="203" font-size="26" fill="#777">Mappa</text>
+<text x="1205" y="873" font-size="27" fill="#777">Sagome</text>
+<path d="M1326,315 Q1360,290 1368,250 Q1385,170 1456,162 Q1520,170 1545,230 Q1560,290 1595,315 L1594,352 L1366,355 L1326,325Z" fill="none" stroke="#444" stroke-width="2"/>
+<path d="M1326,315 Q1460,308 1595,315 M1326,327 Q1460,318 1596,328 M1326,355 Q1460,348 1594,352" fill="none" stroke="#444" stroke-width="2"/>
+<path d="M1326,315H1595M1326,355L1360,741M1594,352L1549,741M1360,741H1549" fill="none" stroke="#e03040" stroke-width="2.5" stroke-dasharray="5 5"/>
+<path d="M1456,160V741" stroke="#e03040" stroke-width="2.5" stroke-dasharray="5 5" fill="none"/>
+<path d="M1423,300L1456,342M1511,300L1514,336" stroke="#2aa0d0" stroke-width="2"/>
+<g fill="#222"><circle cx="1326" cy="315" r="3.5"/><circle cx="1595" cy="315" r="3.5"/><circle cx="1327" cy="328" r="3.5"/><circle cx="1596" cy="328" r="3.5"/><circle cx="1328" cy="354" r="3.5"/><circle cx="1592" cy="352" r="3.5"/><circle cx="1368" cy="355" r="3.5"/><circle cx="1456" cy="341" r="3.5"/><circle cx="1514" cy="336" r="3.5"/></g>
+<g font-size="29" fill="#2aa0d0"><text x="1313" y="305">B</text><text x="1585" y="304">C</text><text x="1285" y="342">B3</text><text x="1600" y="342">C4</text><text x="1293" y="372">B1</text><text x="1597" y="376">C1</text><text x="1358" y="384">B2</text><text x="1406" y="298">A2</text><text x="1490" y="298">C3</text></g>
+<g font-size="29" fill="#444"><text x="1421" y="381">A1</text><text x="1495" y="381">C2</text></g>
+<path d="M1360,741H1549" stroke="#555" stroke-width="2.5" fill="none"/>
+<!-- sagome -->
+<path d="M1040,801 C1075,780 1090,755 1097,720 C1105,690 1130,640 1192,621 C1255,630 1285,690 1302,725 C1320,765 1340,785 1362,800 L1356,844 C1300,830 1270,822 1235,823 C1170,825 1100,845 1044,846 Z" fill="#00A8E4" stroke="#33505f" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M1192,621v9" stroke="#fff" stroke-width="3.5"/><path d="M1093,727l9,3M1091,733l9,3" stroke="#fff" stroke-width="3"/><path d="M1286,711l9,6" stroke="#fff" stroke-width="3"/>
+<path d="M1196,690V776" stroke="#3a4a55" stroke-width="2" fill="none"/>
+<path d="M1379,816 C1440,812 1490,806 1535,800 C1600,794 1670,800 1696,815 L1694,844 C1660,826 1630,823 1615,825 C1580,826 1560,827 1535,829 C1480,838 1440,848 1415,847 L1381,846 Z" fill="#00A8E4" stroke="#33505f" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M1535,800V829" stroke="#3a4a55" stroke-width="2"/>
+</g></svg>

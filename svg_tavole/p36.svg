@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1435" width="1600" height="1435" font-family="Figtree, sans-serif">
+<rect width="1600" height="1435" fill="#fff"/>
+<g transform="scale(0.94)" stroke-linejoin="round">
+<rect x="9" y="6" width="1686" height="1514" fill="#fff" stroke="#777" stroke-width="2.5"/>
+<rect x="9" y="6" width="1686" height="57" fill="#E5792E"/>
+<text x="851" y="45" text-anchor="middle" font-size="30" font-weight="800" fill="#fff">SC2 – SPACCO VIS A VIS SCOSTATO</text>
+<rect x="9" y="63" width="1686" height="57" fill="#FCE1CC"/>
+<g font-size="31" fill="#333" text-anchor="middle"><text x="225" y="103">Aspetto grafico</text><text x="656" y="103">Costruzione del tracciato</text><text x="1284" y="103">Mappa e sagome</text></g>
+<path d="M9,120H1695M440,63V1520M873,63V1520" stroke="#777" stroke-width="2.5" fill="none"/>
+<g font-size="31" fill="#222">
+<text x="457" y="160" font-weight="800">Dimensioni dello spacco</text>
+<text x="457" y="197">A-B = lunghezza spacco</text><text x="457" y="234">occorrente</text>
+<text x="457" y="271">A-C = scostatura dello</text><text x="457" y="308">spacco a placere (1.5-2 cm)</text>
+<text x="459" y="383">1) Unire B con C e prolun-</text><text x="494" y="420">gare il segmento verso il</text><text x="494" y="456">fondo</text>
+<text x="457" y="530" font-weight="800">Paramontura e orlo</text>
+<text x="457" y="568">B-B1 = 4 cm</text>
+<text x="457" y="605">2) Dal punto B1 inviare una</text><text x="494" y="642">perpendicolare al seg-</text><text x="494" y="679">mento A-B</text>
+<text x="457" y="716">B1-B2 = 4cm</text><text x="457" y="753">C-C1 = 4 cm</text>
+<text x="457" y="790">3) Congiungere C1 con B2</text><text x="494" y="827">e prolungare verso il</text><text x="494" y="864">fondo</text>
+<text x="457" y="901">C-C2 e C1-C3 = 4 cm</text>
+<text x="457" y="938">4) Unire C2 con C3 e</text><text x="494" y="975">prolungare seguendo il</text><text x="494" y="1012">fondo del capo</text></g>
+<!-- aspetto -->
+<g fill="none" stroke="#333" stroke-width="2.8">
+<path d="M33,738 Q55,742 75,738 Q100,735 130,739 Q160,742 190,738 Q215,735 225,739 Q260,742 290,738 Q320,735 350,739 Q380,742 400,738"/>
+<path d="M62,740 L66,936 H212 L224,795 V740 M224,795 L237,936 H376 L381,740"/></g>
+<!-- mappa -->
+<g fill="none" stroke="#333" stroke-width="3">
+<path d="M1077,190 Q1095,196 1112,190 Q1135,186 1160,192 Q1200,198 1260,202 Q1300,204 1340,204 Q1400,208 1470,210 M1112,164 Q1108,200 1112,235 Q1116,300 1110,350 Q1116,430 1111,500 Q1116,600 1111,680 Q1108,730 1112,775"/>
+<path d="M1437,208V738H1111" stroke-width="4"/>
+<path d="M1427,355 L1437,358M1427,366 L1437,364 M1427,355 Q1424,360 1427,366"/></g>
+<g stroke="#c8283c" stroke-width="3.5" fill="none">
+<path d="M1373,304 L1436,302"/><path d="M1373,304 L1341,738"/><path d="M1437,383 L1409,738"/>
+<path d="M1113,676H1437"/><path d="M1259,345V620M1392,418V590"/></g>
+<g font-size="26" fill="#222"><text x="1353" y="294">B2</text><text x="1443" y="313">B1</text><text x="1443" y="392">B</text><text x="1392" y="669">C</text><text x="1445" y="685">A</text><text x="1324" y="766">C3</text><text x="1392" y="766">C2</text><text x="1122" y="668" font-size="25">fondo del capo C1</text></g>
+<path d="M1107,817H1292M1277,800V1126M1125,817L1134,1112H1274V817Z" fill="#bdbdbd" stroke="#444" stroke-width="2.5"/>
+<path d="M1125,945L1131,950L1126,955" fill="none" stroke="#444" stroke-width="2"/>
+<path d="M1316,925H1343L1356,1088L1452,1090V1112L1331,1112Z M1451,1076V1127" fill="#bdbdbd" stroke="#444" stroke-width="2.5"/>
+<path d="M1075,1166L1300,1182 M1085,1170L1100,1478H1276L1295,1180Z M1297,1165V1488" fill="#bdbdbd" stroke="#444" stroke-width="2.5"/>
+<path d="M1086,1285L1092,1291L1087,1296" fill="none" stroke="#444" stroke-width="2"/>
+<path d="M1322,1264H1364L1380,1436H1503V1480H1338Z M1500,1432V1488" fill="#bdbdbd" stroke="#444" stroke-width="2.5"/>
+</g></svg>

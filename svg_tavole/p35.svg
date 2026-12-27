@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1038" width="1600" height="1038" font-family="Figtree, sans-serif">
+<defs>
+<g id="sp" fill="none" stroke="#333" stroke-width="2.2">
+<path d="M-98,0H98"/><path d="M-88,2V204H-30V60L-8,38V2M88,2V204H30V60L8,38V2"/>
+<path d="M-88,204H-30M88,204H30" stroke-width="4" stroke-dasharray="2 2"/>
+<path d="M-8,38V2M8,38V2" stroke-width="3"/></g>
+</defs>
+<rect width="1600" height="1038" fill="#fff"/>
+<g transform="scale(0.6723)" stroke-linejoin="round">
+<!-- tabella sinistra -->
+<rect x="16" y="21" width="1095" height="1512" fill="#fff" stroke="#777" stroke-width="2.5"/>
+<rect x="16" y="21" width="1095" height="44" fill="#E87D2E"/>
+<text x="564" y="51" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">CICLO DI CONFEZIONE DELLO SPACCO SC1 VIS A VIS PARALLELO</text>
+<rect x="16" y="65" width="1095" height="42" fill="#FCE1CC"/>
+<g font-size="22" fill="#333" text-anchor="middle"><text x="199" y="93">Numero e descrizione delle fasi</text><text x="606" y="93">Schizzo delle fasi</text><text x="970" y="93">Attrezzatura</text></g>
+<path d="M16,107H1111M381,65V1533M830,65V1533M16,392H1111M16,680H1111M16,965H1111M16,1248H1111" stroke="#777" stroke-width="2.2" fill="none"/>
+<g font-size="21.5" fill="#222">
+<text x="28" y="135">1) Sorfilare cucitura, spacco e orlo</text><text x="52" y="163">delle due parti</text>
+<text x="28" y="421">2) Cucire le due sagome fino all’ini-</text><text x="52" y="449">zio dello spacco</text>
+<text x="28" y="708">3) Aprire la cucitura e stirare sia</text><text x="52" y="735">la cucitura sia la piegatura dello</text><text x="52" y="762">spacco</text>
+<text x="28" y="993">4a) Per spacco SC1a.</text><text x="63" y="1020">Eseguire sottopunto all’orlo e</text><text x="63" y="1047">allo spacco, in modo tale che la</text><text x="63" y="1074">piegatura dello spacco prevalga</text><text x="63" y="1101">sull’orlo</text>
+<text x="28" y="1277">4b) Per spacco SC1b.</text><text x="63" y="1304">Eseguire sottopunto all’orlo e</text><text x="63" y="1331">allo spacco, in modo tale che</text><text x="63" y="1358">l’orlo prevalga sulla piegatura</text><text x="63" y="1385">dello spacco</text>
+<text x="841" y="135">Macchina tagliacuce</text><text x="841" y="421">Cucitura lineare</text><text x="841" y="708">Mani e ferro da stiro</text>
+<text x="841" y="993">Sottopunto a mano o con</text><text x="841" y="1020">macchina a punto invisibile</text><text x="841" y="1277">Sottopunto a mano o con</text><text x="841" y="1304">macchina a punto invisibile</text></g>
+<!-- schizzi sinistra -->
+<g fill="none" stroke="#333" stroke-width="2.4">
+<path d="M478,152H604M642,152H755"/>
+<path d="M483,152V345H612 M606,152V190Q598,200 606,212L612,240V345" />
+<path d="M750,152V345H642 M642,152V190Q650,200 645,215L640,245V345"/>
+<path d="M487,347H612M642,347H750" stroke-width="5" stroke-dasharray="2 2"/>
+<path d="M598,152V195Q592,205 602,218L609,240V340M646,152V195Q652,205 644,218L640,240V340" stroke-width="4" stroke-dasharray="3 2"/>
+<path d="M558,418H672M572,420V458L557,495V645H663V420"/><path d="M557,645H663" stroke-width="4"/><path d="M572,420V458L557,495" stroke-width="4"/>
+</g>
+<g><path d="M517,725H701" stroke="#999" stroke-width="1.4" fill="none" stroke-dasharray="1.5 2.2"/><path d="M517,725H701" stroke="#333" stroke-width="2.2" fill="none"/><path d="M528,718L533,940" stroke="#333" stroke-width="1.8" fill="none"/><path d="M693,717L699,931" stroke="#333" stroke-width="1.8" fill="none"/><path d="M605,727L603,767L588,798L589,923" stroke="#333" stroke-width="3.6" fill="none" stroke-linejoin="round"/><path d="M632,727L630,767L647,798L648,923" stroke="#333" stroke-width="3.6" fill="none" stroke-linejoin="round"/><path d="M605,727L603,767L588,798L589,923" stroke="#999" stroke-width="1.4" fill="none" stroke-dasharray="1.5 2.2" transform="translate(2,0)"/><path d="M632,727L630,767L647,798L648,923" stroke="#999" stroke-width="1.4" fill="none" stroke-dasharray="1.5 2.2" transform="translate(-2,0)"/><path d="M616,727L613,923" stroke="#333" stroke-width="1.8" fill="none"/><path d="M617,727L642,923" stroke="#333" stroke-width="1.8" fill="none"/><path d="M534,922L613,920" stroke="#333" stroke-width="3.6" fill="none" stroke-linejoin="round"/><path d="M642,921L700,918" stroke="#333" stroke-width="3.6" fill="none" stroke-linejoin="round"/></g>
+<g><path d="M517,1007H700" stroke="#999" stroke-width="1.4" fill="none" stroke-dasharray="1.5 2.2"/><path d="M517,1007H700" stroke="#333" stroke-width="2.2" fill="none"/><path d="M527,997L533,1216" stroke="#333" stroke-width="1.8" fill="none"/><path d="M693,997L699,1209" stroke="#333" stroke-width="1.8" fill="none"/><path d="M603,1008L602,1045L587,1075L588,1203" stroke="#333" stroke-width="3.6" fill="none" stroke-linejoin="round"/><path d="M631,1008L630,1045L646,1075L647,1203" stroke="#333" stroke-width="3.6" fill="none" stroke-linejoin="round"/><path d="M603,1008L602,1045L587,1075L588,1203" stroke="#999" stroke-width="1.4" fill="none" stroke-dasharray="1.5 2.2" transform="translate(2,0)"/><path d="M631,1008L630,1045L646,1075L647,1203" stroke="#999" stroke-width="1.4" fill="none" stroke-dasharray="1.5 2.2" transform="translate(-2,0)"/><path d="M617,1008L612,1203" stroke="#333" stroke-width="1.8" fill="none"/><path d="M618,1008L618,1203" stroke="#333" stroke-width="1.8" fill="none"/><path d="M534,1183L586,1181" stroke="#333" stroke-width="3.6" fill="none" stroke-linejoin="round"/><path d="M647,1181L696,1179" stroke="#333" stroke-width="3.6" fill="none" stroke-linejoin="round"/><path d="M533,1205L612,1203" stroke="#333" stroke-width="1.8" fill="none"/><path d="M618,1203L701,1205" stroke="#333" stroke-width="1.8" fill="none"/></g>
+<g><path d="M514,1291H706" stroke="#999" stroke-width="1.4" fill="none" stroke-dasharray="1.5 2.2"/><path d="M514,1291H706" stroke="#333" stroke-width="2.2" fill="none"/><path d="M522,1281L528,1502" stroke="#333" stroke-width="1.8" fill="none"/><path d="M697,1281L704,1506" stroke="#333" stroke-width="1.8" fill="none"/><path d="M603,1292L602,1330L586,1360L586,1478" stroke="#333" stroke-width="3.6" fill="none" stroke-linejoin="round"/><path d="M631,1292L630,1330L647,1360L647,1478" stroke="#333" stroke-width="3.6" fill="none" stroke-linejoin="round"/><path d="M603,1292L602,1330L586,1360L586,1478" stroke="#999" stroke-width="1.4" fill="none" stroke-dasharray="1.5 2.2" transform="translate(2,0)"/><path d="M631,1292L630,1330L647,1360L647,1478" stroke="#999" stroke-width="1.4" fill="none" stroke-dasharray="1.5 2.2" transform="translate(-2,0)"/><path d="M617,1292L612,1498" stroke="#333" stroke-width="1.8" fill="none"/><path d="M618,1292L618,1499" stroke="#333" stroke-width="1.8" fill="none"/><path d="M527,1480L586,1479" stroke="#333" stroke-width="3.6" fill="none" stroke-linejoin="round"/><path d="M647,1478L699,1478" stroke="#333" stroke-width="3.6" fill="none" stroke-linejoin="round"/><path d="M528,1502L612,1498" stroke="#333" stroke-width="1.8" fill="none"/><path d="M618,1499L704,1506" stroke="#333" stroke-width="1.8" fill="none"/></g>
+
+<!-- ===== SC1 ===== -->
+<rect x="1148" y="33" width="1232" height="581" fill="#fff" stroke="#777" stroke-width="2.5"/>
+<rect x="1148" y="33" width="1232" height="49" fill="#E87D2E"/>
+<text x="1784" y="66" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">SC1 – SPACCO VIS A VIS PARALLELO</text>
+<rect x="1148" y="82" width="1232" height="50" fill="#FCE1CC"/>
+<g font-size="26" fill="#222" text-anchor="middle"><text x="1311" y="116">Aspetto grafico</text><text x="1638" y="116">Costruzione del tracciato</text><text x="2110" y="116">Tracciato e sagome</text></g>
+<path d="M1148,132H2380M1474,82V614M1801,82V614M1148,614H2380" stroke="#777" stroke-width="2.5" fill="none"/>
+<g font-size="25" fill="#222">
+<text x="1488" y="165">Nelle sagome predisposte</text><text x="1488" y="197">a ricevere lo spacco vis a</text><text x="1488" y="229">vis, devono essere inserite</text><text x="1488" y="261">due tacche (una per lato)</text><text x="1488" y="293">che indicano la lunghezza</text><text x="1488" y="325">scelta.</text>
+<text x="1488" y="388">Per l’industrializzazione</text><text x="1488" y="420">delle sagome, occorre</text><text x="1488" y="452">predisporre la piegatura</text><text x="1488" y="484">per i due lati (generalmente</text><text x="1488" y="516">4 cm) e l’orlo al fondo,</text><text x="1488" y="548">anch’esso di 4 cm.</text></g>
+<g font-size="21" fill="#888"><text x="1814" y="403">Sopra, mappa e sagome spac-</text><text x="1814" y="432">co vis a vis parallelo.</text><text x="1814" y="545">A destra, sagome tagliate</text><text x="1814" y="574">spacco vis a vis parallelo.</text></g>
+<g fill="none" stroke="#333" stroke-width="2.4">
+<path d="M1190,278H1439" stroke-dasharray="3 1.5"/>
+<path d="M1190,280L1196,448L1313,459V282M1316,282V459L1427,452L1432,284"/>
+<path d="M1857,150L1950,180L1948,350H1855ZM1968,180L2072,166L2065,360H1976Z"/>
+<path d="M1857,152H1950M1966,181H2072"/><path d="M1858,152L1862,350M2057,160L2064,360"/>
+<path d="M2127,163H2240M2272,170H2378M2189,176V298M2308,176V298M2236,170V230L2245,238L2237,248V325H2137M2277,234V325H2378M2272,170V225L2266,240"/>
+<path d="M2135,390H2255M2268,393H2368M2134,390V578H2246V470L2236,440V392M2368,394V578H2262V470L2270,445V396"/></g>
+<!-- ===== ciclo 4c ===== -->
+<rect x="1148" y="693" width="1232" height="38" fill="#E87D2E"/>
+<text x="1764" y="720" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">CICLO DI CONFEZIONE DELLO SPACCO SC1 VIS A VIS PARALLELO</text>
+<rect x="1148" y="731" width="1232" height="49" fill="#FCE1CC"/>
+<g font-size="25" fill="#222" text-anchor="middle"><text x="1350" y="765">Numero e descrizione delle fasi</text><text x="1833" y="765">Schizzo delle fasi</text><text x="2243" y="765">Attrezzatura</text></g>
+<path d="M1148,780H2380M1566,731V1115M2085,731V1115M1148,1115H2380" stroke="#777" stroke-width="2.2" fill="none"/>
+<g font-size="25" fill="#222">
+<text x="1148" y="814">4c) Per spacco SC1c.</text><text x="1188" y="847">Eseguire prima la cucitura</text><text x="1188" y="879">dell’angolo che forma la</text><text x="1188" y="911">piegatura e l’orlo e successiva-</text><text x="1188" y="944">mente il sottopunto all’orlo e allo</text><text x="1188" y="976">spacco</text>
+<text x="2096" y="814">Macchina lineare</text><text x="2096" y="847">Sottopunto a mano o con</text><text x="2096" y="879">macchina a punto invisibile</text></g>
+<g><path d="M1716,814H1959" stroke="#999" stroke-width="1.4" fill="none" stroke-dasharray="1.5 2.2"/><path d="M1716,814H1959" stroke="#333" stroke-width="2.2" fill="none"/><path d="M1728,804L1735,1097" stroke="#333" stroke-width="1.8" fill="none"/><path d="M1952,799L1958,1094" stroke="#333" stroke-width="1.8" fill="none"/><path d="M1832,817L1831,863L1809,902L1809,1055L1841,1082" stroke="#333" stroke-width="3.6" fill="none" stroke-linejoin="round"/><path d="M1866,817L1867,870L1888,911L1888,1055L1856,1083" stroke="#333" stroke-width="3.6" fill="none" stroke-linejoin="round"/><path d="M1832,817L1831,863L1809,902L1809,1055L1841,1082" stroke="#999" stroke-width="1.4" fill="none" stroke-dasharray="1.5 2.2" transform="translate(2,0)"/><path d="M1866,817L1867,870L1888,911L1888,1055L1856,1083" stroke="#999" stroke-width="1.4" fill="none" stroke-dasharray="1.5 2.2" transform="translate(-2,0)"/><path d="M1845,815L1841,1082" stroke="#333" stroke-width="1.8" fill="none"/><path d="M1853,816L1853,1083" stroke="#333" stroke-width="1.8" fill="none"/><path d="M1735,1057L1809,1056" stroke="#333" stroke-width="3.6" fill="none" stroke-linejoin="round"/><path d="M1888,1055L1956,1054" stroke="#333" stroke-width="3.6" fill="none" stroke-linejoin="round"/><path d="M1735,1087L1840,1083" stroke="#333" stroke-width="1.8" fill="none"/><path d="M1853,1083L1958,1095" stroke="#333" stroke-width="1.8" fill="none"/></g>
+
+</g></svg>
