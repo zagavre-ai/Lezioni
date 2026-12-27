@@ -187,5 +187,19 @@
   "modello": "gemini-3.8-flash-tts",
   "bordo_50ms": 0.0,
   "esito": "OK"
+ },
+ "P2_B2_APPROF_R2": {
+  "r": 0.978,
+  "durata": 36.65,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P1_A1_APPROF1_R2": {
+  "r": 1.0,
+  "durata": 41.5,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
