@@ -136,5 +136,110 @@
   "durata_s": 24.31,
   "bordo_fine": 0.0,
   "trascrizione": "Le innovazioni recenti usano scarti alimentari e biomasse. Cashmir vegetale, dalle proteine della soia, fibra di arancia, dalla cellulose di bucce e polpe. Chitosano, dai gusci dei crostacei. Crabion, chitosano e viscosa insieme. Nelle fibre sintetiche si sviluppano le fibre bicomponenti."
+ },
+ "P3_SPIEGONE": {
+  "r": 0.973,
+  "durata": 68.07,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P3_C1_APPROF": {
+  "r": 1.0,
+  "durata": 34.36,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P3_C1_RIPASSO": {
+  "r": 1.0,
+  "durata": 30.25,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P3_C2_APPROF": {
+  "r": 1.0,
+  "durata": 34.25,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P3_C2_RIPASSO": {
+  "r": 0.969,
+  "durata": 43.94,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P3_C3_APPROF": {
+  "r": 1.0,
+  "durata": 34.38,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P3_C3_RIPASSO": {
+  "r": 1.0,
+  "durata": 41.88,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P3_C4_APPROF": {
+  "r": 1.0,
+  "durata": 34.73,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P3_C4_RIPASSO": {
+  "r": 1.0,
+  "durata": 42.25,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P3_C5_APPROF": {
+  "r": 0.923,
+  "durata": 29.44,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P3_C5_RIPASSO": {
+  "r": 0.982,
+  "durata": 39.1,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P3_GLOSSARIO": {
+  "r": 0.985,
+  "durata": 91.33,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P3_RIPASSO_FINALE": {
+  "r": 0.995,
+  "durata": 90.15,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P3_VERIFICA": {
+  "r": 0.93,
+  "durata": 8.73,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "P3_COMPITI_FINE": {
+  "r": 1.0,
+  "durata": 6.45,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
