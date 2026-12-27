@@ -176,7 +176,7 @@ def parte(p):
 def codifica(f, fot, x):
     w = f + '.wav'; salva_wav(w, x)
     e = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'yuv420p', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', w, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19',
-        '-threads', '3', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', str(SR), '-movflags', '+faststart', f], stdin=subprocess.PIPE)
+        '-threads', '2', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', str(SR), '-movflags', '+faststart', f], stdin=subprocess.PIPE)
     for b in fot: e.stdin.write(b)
     e.stdin.close(); assert e.wait() == 0; os.remove(w); print('fatto', f, flush=True)
 os.makedirs(o.out, exist_ok=True)

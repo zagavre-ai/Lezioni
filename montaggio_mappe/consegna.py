@@ -13,6 +13,7 @@ for p, n in N.items():
     v = f'{O}/{n}.mp4'; subprocess.run(['split', '-b', '90M', '-d', '-a', '2', v, f'{C}/video/{n}.mp4.parte_'], check=True); h = sha(v); righe.append(f'{h}  {n}.mp4')
     open(f'{C}/video/{n}.mp4.sha256', 'w').write(''.join(f'{sha(x)}  {os.path.basename(x)}\n' for x in sorted(glob.glob(f'{C}/video/{n}.mp4.parte_*'))))
     shutil.copy(f'{O}/{n}.vtt', C); shutil.copy(f'{O}/controllo_rapido_{n}.json', C); shutil.copy(f'{O}/foglio_fotogrammi_{n}.jpg', C)
+    shutil.copy(f'{O}/foglio_mappe_Parte{p}.jpg', C)
     for x in ('timeline', 'scheda_pubblicazione'): shutil.copy(f'{O}/{x}_Parte{p}.json', C)
 open(f'{C}/video/sha256_video_interi.txt', 'w').write('\n'.join(righe) + '\n')
 subprocess.run([sys.executable, f'{Q}/pdf_mappe.py', f'{C}/Tecnologie_Lez6_mappe.pdf'], check=True)

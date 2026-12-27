@@ -21,6 +21,8 @@ Le mappe sono le 4 della prof (`mappe/tecnologie/Lezione 06 - Mappa 1…4.png`),
 1. La mappa 3 scrive «Jigger»; slide, quiz 5 e ripasso già consegnati scrivono «jitter» (così nel materiale della lezione). Il nome della macchina è jigger. Lasciati entrambi com'erano.
 2. La mappa 2 dice dei coloranti naturali «Maggiore impatto ambientale in alcuni processi» e dei sintetici «Possibili criticità ambientali e sanitarie»: riportati come li scrive la prof.
 
+**Compiti: controllati = master.** I 5 testi di `compiti.json` coincidono con quelli della master (`mappe/compiti_cucina_tecnologie.json`). Titolo nel file corretto in «Nobilitazione parte I»; la scheda nel video riporta solo «Compiti», senza questo titolo, e non è stata rifatta.
+
 **Misure sul video finale**
 
 | File | Durata | Peso | Volume | Picco | Pause mute oltre 2,5 s | Controllo rapido |
@@ -33,6 +35,12 @@ Le mappe sono le 4 della prof (`mappe/tecnologie/Lezione 06 - Mappa 1…4.png`),
 |---|---|---|---|---|---|
 {voci}
 
+Le differenze sono errori della trascrizione automatica su pezzetti isolati, non della voce: ritrascritti con il contesto, tutti i passaggi con parole mancanti o diverse (candeggio «ottiene», jet e jigger, le quattro fasi numerate, devoré, transfert, chiné, floccata, «Mappa finale», «Tintura») risultano interi e giusti. Resta solo la parola «Pretrattamenti» detta da sola, che la trascrizione legge «pri/pre trattamenti»: da riascoltare. Nessuna pausa oltre 1,2 s dentro le voci.
+
+**Fogli:** i 24 fotogrammi regolari del controllo rapido cadono di rado sulle mappe; per vederle ci sono in più `foglio_mappe_Parte1.jpg` e `foglio_mappe_Parte2.jpg`.
+
 **Come sono state inserite:** taglio sul fotogramma dello stacco, dove l'audio è muto; il resto del video è identico, ma le due Parti sono state ricodificate per intero (x264 veryfast CRF 19), quindi il vecchio contenuto ha una seconda codifica. Sotto la mappa ferma (4 s) c'è un tappeto sonoro leggerissimo, per non avere una scheda muta. Sottotitoli: quelli consegnati, spostati della durata delle mappe, più il testo delle voci nuove. Tutto si rifà con gli script in `montaggio_mappe/`.
 
-**Non verificato:** pronuncia ad orecchio delle voci (devoré, chiné, inkjet, jigger); sincronia labbra-voce non rimisurata (audio e video spostati insieme, degli stessi fotogrammi). La dispensa non è cambiata: le mappe hanno il loro PDF (`Tecnologie_Lez6_mappe.pdf`).
+**Sincronia e jingle:** in 6 punti della prof (3 per Parte) audio e fotogrammi coincidono con quelli della versione precedente: scarto audio 0,0 ms, stesso fotogramma (in un punto l'immagine era ferma in entrambe le versioni e il fotogramma non si distingue). Jingle dei 7 quiz: scarto +0,006 s o meno.
+
+**Non verificato:** nessun ascolto a orecchio delle voci (pronuncia di devoré, chiné, inkjet, jigger, batik controllata solo con la trascrizione); il controllo dell'agente separato (§11): questi controlli li ha fatti la stessa chat che ha montato. La dispensa non è cambiata: le mappe hanno il loro PDF (`Tecnologie_Lez6_mappe.pdf`).

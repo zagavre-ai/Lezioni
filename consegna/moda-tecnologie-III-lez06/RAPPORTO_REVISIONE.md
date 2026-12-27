@@ -1,6 +1,7 @@
 # RAPPORTO DI REVISIONE · moda-tecnologie-III-lez06
 
 **Materia:** Tecnologie dei materiali e dei processi produttivi e organizzativi della moda · III anno · **Titolo:** Nobilitazione
+**Aggiornata il 27/12: mappe inserite, vedi l'ultima sezione (Parte 1 `_v2`, Parte 2 `_v3`).**
 **Consegna in 2 Parti** (materiale della prof: 57 min di video, 27 pagine PDF, Excel con 12 domande).
 **Tempi (§13):** consegnata OLTRE le 2 ore e mezza. Il ritardo viene da più riconsegne interne di audio e quiz (vedi sotto).
 
@@ -46,7 +47,7 @@ Introduzione della prof sopra la copertina: 45 s (massimo 3 minuti).
 - Per ogni argomento: titolo con jingle, prof nel tondo con le slide, approfondimento animato con acquerello (voce Kore), pillola di ripasso con jingle, quiz da 5 domande (80%).
 - Parte 2 in fondo: glossario, ripasso finale, **verifica di sbarramento con le 12 domande dell'Excel della prof**, sigla finale con avviso diritti.
 - **Compiti (v2, 16/12):** arrivati dalla prof il 15/12. Aggiunti in fondo alla Parte 2, dopo la sigla finale: intro «Compiti» di 3,5 s con jingle e voce «Ed ora i compiti», poi una sola voce Kore `L6_COMPITI` con i 5 compiti con le parole esatte della prof, uno alla volta col bordo giallo (tempi presi dalla trascrizione della voce), e la riga finale «Svolgi i compiti qui sotto e premi Consegna…» a voce e sullo schermo. `compiti.json` consegnato (titolo «Compiti · Nobilitazione»: ho tolto «Lezione 6» dal titolo della prof perché nel materiale per lo studente non va il numero di lezione). Il resto della Parte 2 e tutta la Parte 1 non sono stati toccati. File: `Tecnologie_Lez6_Parte2_1080p_v2.mp4`.
-- **Nessuna mappa**: il PDF della prof non ne ha. Come da §6 ogni argomento si chiude con la pillola di ripasso. Non c'è il PDF delle mappe.
+- **Mappe:** le 4 mappe della prof, ritrovate il 27/12, sono ora nel video: vedi «Mappe inserite 27/12» in fondo. Gli argomenti 2, 3 e 6 non hanno una mappa propria (sono coperti dalle mappe messe dopo gli argomenti 4 e 7).
 - Durate: **le due Parti sono sotto i 50 minuti** (42,9 e 47,8; totale 90,7 min). Era sopra i 65, quindi si divide; non si allunga con materiale inventato (§3.6).
 
 ## 4. Cosa NON è a posto o NON è verificato (onestà)
@@ -93,3 +94,56 @@ Le card 25 e 142 sono in anticipo sulla voce (circa 15 s): sono tra le card segn
 
 ## 8. File di questa consegna
 Video a pezzi da 90 MB con sha256 (`video/`), `.vtt`, `timeline_ParteN.json`, `scheda_pubblicazione_ParteN.json` (rifatti sul video finale), `quiz_argomenti.json`, `verifica_finale.json`, dispensa A4 (2 PDF), foglio dei fotogrammi e json del controllo rapido. Niente release: nessun video è stato pubblicato.
+
+## Mappe inserite 27/12
+
+Le mappe sono le 4 della prof (`mappe/tecnologie/Lezione 06 - Mappa 1…4.png`), ridisegnate in vettoriale. Per i minuti nel video valgono questa sezione e le timeline nuove: i minuti delle sezioni 1–7 sono quelli delle versioni precedenti (Parte 1 e Parte 2 `_v2`).
+
+| Mappa | Argomenti coperti | Dove | Titolo (scritto da noi) |
+|---|---|---|---|
+| 1 · Nobilitazione e pretrattamenti | 1 | Parte 1, 8:40.5 (39.7 s) | Che cosa sono la nobilitazione e i pretrattamenti? |
+| 2 · Tintura e coloranti | 2, 3 e 4: va dopo il 4 | Parte 1, 40:44.7 (52.5 s) | Come avviene la tintura e quali sono i coloranti? |
+| 3 · Impianti di tintura e finissaggio | 5 (e la formulazione del colore, spiegata nel 4) | Parte 2, 10:05.0 (37.3 s) | Quali sono gli impianti di tintura e finissaggio? |
+| 4 · Stampa tessile e tecnologie di stampa | 6 e 7: va dopo il 7 | Parte 2, 37:55.4 (64.4 s) | Quali sono le tecnologie di stampa tessile? |
+
+- **Spiegone della Parte 2** (Parte 2, 1:05.4 (28.1 s)): dopo il ripasso già presente, le mappe 1 e 2 intere, con i rami che si accendono.
+- **Mappa finale** (Parte 2, 43:08.6 (45.6 s)), fra ripasso finale e verifica: la prof non ha fatto una mappa unica della lezione, quindi si rivedono in fila le sue 4 mappe intere, con i rami accesi uno alla volta. Nessuna mappa nuova inventata.
+- **Titoli:** le mappe della prof non hanno una domanda: le 4 domande sono nostre, con le sue parole. Il suo titolo resta nel riquadro centrale.
+- **Refusi:** nessun refuso trovato nelle 4 mappe. Titoli dei riquadri passati da tutto maiuscolo a maiuscolo e minuscolo.
+- **Disposizione:** stessi riquadri, stessi collegamenti e stesse parole; i riquadri sono spostati per stare a 34 px o più. Le linee della prof sono diventate frecce dal centro verso l'esterno. Nelle mappe 2 e 4 la prof collega il centro al riquadro del dettaglio dei «Coloranti sintetici» e delle «Tecnologie di stampa» (il titolo sta sopra): qui la freccia va prima al titolo e poi al dettaglio, come negli altri rami.
+- **Colori BES per ruolo**, con legenda: i colori della prof non seguivano il disciplinare.
+- **Niente piè di pagina sulle scene delle mappe:** la numerazione delle pagine del video e della dispensa resta com'era.
+
+**Anomalie da decidere (master):**
+1. La mappa 3 scrive «Jigger»; slide, quiz 5 e ripasso già consegnati scrivono «jitter» (così nel materiale della lezione). Il nome della macchina è jigger. Lasciati entrambi com'erano.
+2. La mappa 2 dice dei coloranti naturali «Maggiore impatto ambientale in alcuni processi» e dei sintetici «Possibili criticità ambientali e sanitarie»: riportati come li scrive la prof.
+
+**Compiti: controllati = master.** I 5 testi di `compiti.json` coincidono con quelli della master (`mappe/compiti_cucina_tecnologie.json`). Titolo nel file corretto in «Nobilitazione parte I»; la scheda nel video riporta solo «Compiti», senza questo titolo, e non è stata rifatta.
+
+**Misure sul video finale**
+
+| File | Durata | Peso | Volume | Picco | Pause mute oltre 2,5 s | Controllo rapido |
+|---|---|---|---|---|---|---|
+| Tecnologie_Lez6_Parte1_1080p_v2.mp4 | 44.44 min | 199 MB | -16.4 LUFS | -1.6 dBTP | 0 | OK |
+| Tecnologie_Lez6_Parte2_1080p_v3.mp4 | 52.03 min | 258 MB | -16.5 LUFS | -1.4 dBTP | 0 | OK |
+
+**Voci** (trascritte e confrontate con il testo; uguaglianza 1 = identica)
+
+| Voce | Durata | Uguaglianza | Ultimi 50 ms | Tempi dei riquadri | Differenze della trascrizione |
+|---|---|---|---|---|---|
+| MAPPA_1 | 34.82 s | 0.956 | 0.0 | trascrizione | «pretrattamenti»→«pritrattamenti»; «ottiene»→«tiene» |
+| MAPPA_2 | 47.6 s | 0.958 | 0.0 | trascrizione | «al tino»→«altino»; «di mordenzanti»→«dimordenzanti» |
+| MAPPA_SPIEG | 23.17 s | 0.929 | 0.0 | trascrizione | «pretrattamenti»→«pre trattamenti»; «tintura»→«» |
+| MAPPA_3 | 32.42 s | 0.92 | 0.0 | trascrizione | «jet»→«»; «uno»→«1»; «due»→«2»; «tre»→«»; «quattro»→«» |
+| MAPPA_4 | 59.47 s | 0.897 | 0.0 | trascrizione | «a»→«»; «protegge»→«proteggi»; «artigianali»→«tigianali»; «batik»→«batic»; «a»→«»; «serigrafica»→«seri grafica»; «devore transfert chine floccata»→«divore kine cata» |
+| MAPPA_FIN | 40.68 s | 0.952 | 0.0 | trascrizione | «mappa»→«tappa»; «tintura»→«cintura»; «tessile»→«pessile» |
+
+Le differenze sono errori della trascrizione automatica su pezzetti isolati, non della voce: ritrascritti con il contesto, tutti i passaggi con parole mancanti o diverse (candeggio «ottiene», jet e jigger, le quattro fasi numerate, devoré, transfert, chiné, floccata, «Mappa finale», «Tintura») risultano interi e giusti. Resta solo la parola «Pretrattamenti» detta da sola, che la trascrizione legge «pri/pre trattamenti»: da riascoltare. Nessuna pausa oltre 1,2 s dentro le voci.
+
+**Fogli:** i 24 fotogrammi regolari del controllo rapido cadono di rado sulle mappe; per vederle ci sono in più `foglio_mappe_Parte1.jpg` e `foglio_mappe_Parte2.jpg`.
+
+**Come sono state inserite:** taglio sul fotogramma dello stacco, dove l'audio è muto; il resto del video è identico, ma le due Parti sono state ricodificate per intero (x264 veryfast CRF 19), quindi il vecchio contenuto ha una seconda codifica. Sotto la mappa ferma (4 s) c'è un tappeto sonoro leggerissimo, per non avere una scheda muta. Sottotitoli: quelli consegnati, spostati della durata delle mappe, più il testo delle voci nuove. Tutto si rifà con gli script in `montaggio_mappe/`.
+
+**Sincronia e jingle:** in 6 punti della prof (3 per Parte) audio e fotogrammi coincidono con quelli della versione precedente: scarto audio 0,0 ms, stesso fotogramma (in un punto l'immagine era ferma in entrambe le versioni e il fotogramma non si distingue). Jingle dei 7 quiz: scarto +0,006 s o meno.
+
+**Non verificato:** nessun ascolto a orecchio delle voci (pronuncia di devoré, chiné, inkjet, jigger, batik controllata solo con la trascrizione); il controllo dell'agente separato (§11): questi controlli li ha fatti la stessa chat che ha montato. La dispensa non è cambiata: le mappe hanno il loro PDF (`Tecnologie_Lez6_mappe.pdf`).
