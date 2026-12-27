@@ -1051,5 +1051,194 @@
   "durata_s": 8.87,
   "bordo_fine": 0.0,
   "trascrizione": "Rimesse sono le cuciture. 0,7 cm per girocollo, colletti e tasche rotonde."
+ },
+ "MAPPA_2_09": {
+  "r": 1.0,
+  "durata": 24.07,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_01": {
+  "r": 1.0,
+  "durata": 2.93,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_02": {
+  "r": 1.0,
+  "durata": 2.36,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_03": {
+  "r": 1.0,
+  "durata": 6.82,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_04": {
+  "r": 0.5,
+  "durata": 2.03,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "DA ASCOLTARE"
+ },
+ "MAPPA_3_05": {
+  "r": 1.0,
+  "durata": 10.97,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_06": {
+  "r": 1.0,
+  "durata": 2.73,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_07": {
+  "r": 0.986,
+  "durata": 22.73,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_08": {
+  "r": 1.0,
+  "durata": 1.45,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_09": {
+  "r": 1.0,
+  "durata": 7.46,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_10": {
+  "r": 1.0,
+  "durata": 1.88,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_11": {
+  "r": 0.909,
+  "durata": 18.62,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_01": {
+  "r": 1.0,
+  "durata": 3.38,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_02": {
+  "r": 1.0,
+  "durata": 2.45,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_03": {
+  "r": 1.0,
+  "durata": 8.38,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_04": {
+  "r": 1.0,
+  "durata": 2.09,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_05": {
+  "r": 1.0,
+  "durata": 12.87,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_06": {
+  "r": 1.0,
+  "durata": 2.65,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_07": {
+  "r": 1.0,
+  "durata": 6.19,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_08": {
+  "r": 1.0,
+  "durata": 2.48,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_09": {
+  "r": 1.0,
+  "durata": 8.92,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5_01": {
+  "r": 0.5,
+  "durata": 2.77,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "DA ASCOLTARE"
+ },
+ "MAPPA_5_02": {
+  "r": 1.0,
+  "durata": 2.62,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5_03": {
+  "r": 1.0,
+  "durata": 8.18,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5_04": {
+  "r": 1.0,
+  "durata": 1.11,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5_05": {
+  "r": 1.0,
+  "durata": 8.12,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5_06": {
+  "r": 1.0,
+  "durata": 1.73,
+  "modello": "gemini-2.5-pro-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
