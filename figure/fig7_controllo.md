@@ -6,7 +6,7 @@ Metodo: SVG ricavato dai pixel dell'originale (`image7.png` del pptx): riempimen
 | direzione | media | p95 | p99 | max | % >1,5 px | % >2 px |
 |---|---|---|---|---|---|---|
 | originale → disegno | 0.27 | 0.56 | 0.79 | 8.28 | 0.37 | 0.28 |
-| disegno → originale | 0.31 | 0.75 | 0.9 | 43.29 | 0.08 | 0.06 |
+| disegno → originale | 0.34 | 0.75 | 1.0 | 43.29 | 0.37 | 0.34 |
 
 Rapporto inchiostro disegno/originale: 1.01.
 
@@ -66,3 +66,14 @@ Rapporto inchiostro disegno/originale: 1.01.
 - Punta della pince nell'azzurro (sotto «centro davanti DF»): piccola irregolarità (≈ 1 px) nel punto in cui il filo grigio incontra il vuoto bianco.
 - «max» 8 px / 43 px nelle tabelle: pochi pixel ai bordi di scritte escluse (margine di 2 px) e il titolo in basso, p99 ≤ 0,9 px.
 - Il controllo con agente separato NON è stato fatto da me: solo misure automatiche e controllo a vista mio.
+
+## Rifinitura (seconda passata)
+- **Linee H1→H5 e H4→H5**: tolti i tratti spezzati e il tratto spesso (1,5 px); ora due rette da 1,1 px grigio, da H1 (106,9; 212) e H4 (110,4; 212) fino al punto H5 (97,4; 266,7), dove l'originale le fa convergere.
+- **Pince sulla sagoma azzurra** (x≈505–517, y 219–265): tolti la forcella grigia, il gambo grigio e l'alone azzurro scuro. Ora è un cuneo bianco che si stringe fino alla punta (505,4; 265,8), con la larghezza misurata riga per riga sull'originale (3,6 px a y 218 → 0,3 px alla punta) e un filo grigio chiaro come nell'originale.
+- **Contorno della sagoma azzurra**: tolto il filo azzurro scuro (#00a0e5) lungo tutto il bordo; resta solo il filo grigio sottile come nell'originale.
+- Misure dopo la rifinitura: sopra. Il «disegno → originale» sale un poco (% >1,5 px da 0,08 a 0,37) perché il bordo azzurro è ora più sottile dell'originale, che ha l'antialiasing largo.
+
+## Residui (onesti)
+- Il cuneo della pince si aggancia al taglio del contorno con un piccolo scalino (<0,4 px) a y≈219.
+- Il filo grigio del contorno della sagoma ha qualche interruzione breve (≈1–2 px) e un piccolo tratto più scuro vicino al giro manica (x≈465, y≈38); il pince è più netto dell'originale, che è sfumato.
+- Nessun controllo con agente separato da parte mia: solo misure e vista affiancata a 4×–12×.
