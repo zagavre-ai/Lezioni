@@ -1,0 +1,145 @@
+{
+ "titolo": "Quali sono i tessuti a quadri e traforati?",
+ "fs": 44,
+ "nodi": [
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 560,
+   "y": 220,
+   "w": 800,
+   "ft": 54,
+   "titolo": "Tessuti a quadri e traforati"
+  },
+  {
+   "id": "t1",
+   "tipo": "chiave",
+   "x": 70,
+   "y": 450,
+   "w": 520,
+   "ft": 46,
+   "titolo": "Tessuti a quadri"
+  },
+  {
+   "id": "l1",
+   "tipo": "esempi",
+   "x": 70,
+   "y": 630,
+   "w": 520,
+   "righe": [
+    "- Scozzesi (tartan)",
+    "- Principe di Galles",
+    "- Damier",
+    "- Finestrato",
+    "- Patchwork",
+    "- Losanghe"
+   ]
+  },
+  {
+   "id": "t2",
+   "tipo": "chiave",
+   "x": 690,
+   "y": 450,
+   "w": 540,
+   "ft": 46,
+   "titolo": "Quadri tradizionali"
+  },
+  {
+   "id": "l2",
+   "tipo": "esempi",
+   "x": 750,
+   "y": 630,
+   "w": 420,
+   "righe": [
+    "- Quadretti",
+    "- Vichy",
+    "- Tovagliato"
+   ]
+  },
+  {
+   "id": "t3",
+   "tipo": "chiave",
+   "x": 1330,
+   "y": 450,
+   "w": 520,
+   "ft": 46,
+   "titolo": "Tessuti traforati"
+  },
+  {
+   "id": "l3",
+   "tipo": "esempi",
+   "x": 1390,
+   "y": 630,
+   "w": 400,
+   "righe": [
+    "- Dévoré",
+    "- Filet",
+    "- Garza",
+    "- Pizzo",
+    "- Sangallo",
+    "- Tulle"
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "t1",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "t1",
+   "a": "l1",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "t2",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "t2",
+   "a": "l2",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "t3",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "t3",
+   "a": "l3",
+   "da_lato": "b",
+   "a_lato": "t"
+  }
+ ],
+ "passi": [
+  [
+   "c"
+  ],
+  [
+   "t1"
+  ],
+  [
+   "l1"
+  ],
+  [
+   "t2"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "t3"
+  ],
+  [
+   "l3"
+  ]
+ ]
+}

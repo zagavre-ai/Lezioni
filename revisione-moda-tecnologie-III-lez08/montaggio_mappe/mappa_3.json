@@ -1,0 +1,157 @@
+{
+ "titolo": "Quali caratteristiche hanno i tessuti a pelo e quali sono i principali?",
+ "fs": 40,
+ "nodi": [
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 700,
+   "y": 190,
+   "w": 560,
+   "ft": 54,
+   "titolo": "Tessuti a pelo"
+  },
+  {
+   "id": "t1",
+   "tipo": "chiave",
+   "x": 40,
+   "y": 400,
+   "w": 480,
+   "ft": 46,
+   "titolo": "Caratteristiche"
+  },
+  {
+   "id": "l1",
+   "tipo": "chiave",
+   "x": 40,
+   "y": 560,
+   "w": 480,
+   "righe": [
+    "Tessuti con superficie pelosa ottenuta mediante:",
+    "- garzatura",
+    "- fili supplementari",
+    "- taglio del pelo"
+   ]
+  },
+  {
+   "id": "t2",
+   "tipo": "chiave",
+   "x": 710,
+   "y": 400,
+   "w": 540,
+   "ft": 46,
+   "titolo": "Principali tessuti"
+  },
+  {
+   "id": "l2",
+   "tipo": "esempi",
+   "x": 555,
+   "y": 560,
+   "w": 850,
+   "righe": [
+    "- Fustagno",
+    "- Alcantara",
+    "- Agnellino",
+    "- Peluche",
+    "- Velluto",
+    "- Drap",
+    "- Cammello/Castoro",
+    "- Muflone",
+    "- Flanella",
+    "- Vigogna",
+    "- Mollettone",
+    "- Panno",
+    "- Casentino",
+    "- Loden",
+    "- Velour"
+   ],
+   "col": 2
+  },
+  {
+   "id": "t3",
+   "tipo": "chiave",
+   "x": 1400,
+   "y": 400,
+   "w": 480,
+   "ft": 46,
+   "titolo": "Velluti principali"
+  },
+  {
+   "id": "l3",
+   "tipo": "esempi",
+   "x": 1440,
+   "y": 560,
+   "w": 400,
+   "righe": [
+    "- Rasato",
+    "- Riccio",
+    "- Cesellato",
+    "- Operato",
+    "- Stampato",
+    "- A coste"
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "t1",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "t1",
+   "a": "l1",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "t2",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "t2",
+   "a": "l2",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "t3",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "t3",
+   "a": "l3",
+   "da_lato": "b",
+   "a_lato": "t"
+  }
+ ],
+ "passi": [
+  [
+   "c"
+  ],
+  [
+   "t1"
+  ],
+  [
+   "l1"
+  ],
+  [
+   "t2"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "t3"
+  ],
+  [
+   "l3"
+  ]
+ ],
+ "titolo_w": 1500
+}

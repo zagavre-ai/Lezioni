@@ -1,0 +1,184 @@
+{
+ "titolo": "Quali sono i tessuti a coste ed elasticizzati?",
+ "fs": 38,
+ "nodi": [
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 450,
+   "y": 430,
+   "w": 860,
+   "ft": 50,
+   "titolo": "Tessuti a coste ed elasticizzati"
+  },
+  {
+   "id": "t1",
+   "tipo": "chiave",
+   "x": 60,
+   "y": 630,
+   "w": 440,
+   "ft": 42,
+   "titolo": "Tessuti a coste"
+  },
+  {
+   "id": "l1",
+   "tipo": "esempi",
+   "x": 80,
+   "y": 750,
+   "w": 400,
+   "righe": [
+    "- Denim",
+    "- Gabardine",
+    "- Saia diagonale",
+    "- Tricotina",
+    "- Tela Massaua",
+    "- Tela Africa"
+   ]
+  },
+  {
+   "id": "t2",
+   "tipo": "chiave",
+   "x": 730,
+   "y": 630,
+   "w": 300,
+   "ft": 42,
+   "titolo": "Varianti"
+  },
+  {
+   "id": "l2",
+   "tipo": "esempi",
+   "x": 620,
+   "y": 750,
+   "w": 520,
+   "righe": [
+    "Spina di pesce (Chevron)"
+   ]
+  },
+  {
+   "id": "t3",
+   "tipo": "chiave",
+   "x": 1230,
+   "y": 630,
+   "w": 640,
+   "ft": 42,
+   "titolo": "Coste orizzontali e verticali"
+  },
+  {
+   "id": "l3",
+   "tipo": "esempi",
+   "x": 1350,
+   "y": 750,
+   "w": 400,
+   "righe": [
+    "- Bedford",
+    "- Ottoman",
+    "- Gros o Canneté",
+    "- Faille",
+    "- Popeline",
+    "- Chambray"
+   ]
+  },
+  {
+   "id": "t4",
+   "tipo": "chiave",
+   "x": 960,
+   "y": 240,
+   "w": 480,
+   "ft": 42,
+   "titolo": "Tessuti elasticizzati"
+  },
+  {
+   "id": "l4",
+   "tipo": "esempi",
+   "x": 1500,
+   "y": 250,
+   "w": 360,
+   "righe": [
+    "- Stretch",
+    "- Bielastici",
+    "Fibra principale",
+    "- Elastan"
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "t1",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "t1",
+   "a": "l1",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "t2",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "t2",
+   "a": "l2",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "t3",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "t3",
+   "a": "l3",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "t4",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "t4",
+   "a": "l4",
+   "da_lato": "r",
+   "a_lato": "l",
+   "dritto": 1
+  }
+ ],
+ "passi": [
+  [
+   "c"
+  ],
+  [
+   "t1"
+  ],
+  [
+   "l1"
+  ],
+  [
+   "t2"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "t3"
+  ],
+  [
+   "l3"
+  ],
+  [
+   "t4"
+  ],
+  [
+   "l4"
+  ]
+ ]
+}

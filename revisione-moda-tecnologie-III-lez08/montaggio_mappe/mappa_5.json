@@ -1,0 +1,225 @@
+{
+ "titolo": "Quali sono i tessuti operati, leggeri, increspati e rustici?",
+ "fs": 34,
+ "nodi": [
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 600,
+   "y": 430,
+   "w": 700,
+   "ft": 46,
+   "titolo": "Tessuti operati, leggeri, increspati e rustici"
+  },
+  {
+   "id": "t1",
+   "tipo": "chiave",
+   "x": 90,
+   "y": 620,
+   "w": 420,
+   "ft": 40,
+   "titolo": "Tessuti operati"
+  },
+  {
+   "id": "l1",
+   "tipo": "esempi",
+   "x": 120,
+   "y": 735,
+   "w": 360,
+   "righe": [
+    "- Jacquard",
+    "- Damasco",
+    "- Damascato",
+    "- Broccato",
+    "- Lanciato",
+    "- Matelassé"
+   ]
+  },
+  {
+   "id": "t2",
+   "tipo": "chiave",
+   "x": 720,
+   "y": 620,
+   "w": 460,
+   "ft": 40,
+   "titolo": "Tessuti increspati"
+  },
+  {
+   "id": "l2",
+   "tipo": "esempi",
+   "x": 770,
+   "y": 735,
+   "w": 360,
+   "righe": [
+    "- Crêpe",
+    "- Georgette",
+    "- Chine",
+    "- Marocain",
+    "- Satin",
+    "- Goffrato",
+    "- Picché"
+   ]
+  },
+  {
+   "id": "t3",
+   "tipo": "chiave",
+   "x": 1390,
+   "y": 620,
+   "w": 420,
+   "ft": 40,
+   "titolo": "Tessuti rustici"
+  },
+  {
+   "id": "l3",
+   "tipo": "esempi",
+   "x": 1420,
+   "y": 735,
+   "w": 360,
+   "righe": [
+    "- Bourette",
+    "- Tweed"
+   ]
+  },
+  {
+   "id": "t4",
+   "tipo": "chiave",
+   "x": 705,
+   "y": 240,
+   "w": 490,
+   "ft": 40,
+   "titolo": "Tessuti ornamentali"
+  },
+  {
+   "id": "l4",
+   "tipo": "esempi",
+   "x": 270,
+   "y": 220,
+   "w": 370,
+   "righe": [
+    "- Fil coupé",
+    "- Arazzo (Gobelin)"
+   ]
+  },
+  {
+   "id": "t5",
+   "tipo": "chiave",
+   "x": 1210,
+   "y": 240,
+   "w": 340,
+   "ft": 38,
+   "titolo": "Tessuti leggeri"
+  },
+  {
+   "id": "l5",
+   "tipo": "esempi",
+   "x": 1580,
+   "y": 245,
+   "w": 320,
+   "righe": [
+    "- Mussola",
+    "- Organza",
+    "- Chiffon (velo)",
+    "- Batista"
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "t1",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "t1",
+   "a": "l1",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "t2",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "t2",
+   "a": "l2",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "t3",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "t3",
+   "a": "l3",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "t4",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "t4",
+   "a": "l4",
+   "da_lato": "l",
+   "a_lato": "r",
+   "dritto": 1
+  },
+  {
+   "da": "c",
+   "a": "t5",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "t5",
+   "a": "l5",
+   "da_lato": "r",
+   "a_lato": "l",
+   "dritto": 1
+  }
+ ],
+ "passi": [
+  [
+   "c"
+  ],
+  [
+   "t1"
+  ],
+  [
+   "l1"
+  ],
+  [
+   "t2"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "t3"
+  ],
+  [
+   "l3"
+  ],
+  [
+   "t4"
+  ],
+  [
+   "l4"
+  ],
+  [
+   "t5"
+  ],
+  [
+   "l5"
+  ]
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "titolo": "Come avviene la classificazione dei tessuti e quali sono i tessuti minuti e rigati?",
+ "fs": 36,
+ "nodi": [
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 600,
+   "y": 440,
+   "w": 700,
+   "ft": 46,
+   "titolo": "Classificazione dei tessuti e tessuti minuti/rigati"
+  },
+  {
+   "id": "t1",
+   "tipo": "chiave",
+   "x": 30,
+   "y": 640,
+   "w": 590,
+   "ft": 40,
+   "titolo": "Classificazione dei tessuti"
+  },
+  {
+   "id": "l1",
+   "tipo": "chiave",
+   "x": 65,
+   "y": 752,
+   "w": 520,
+   "righe": [
+    "- Visiva e tattile",
+    "- Tecnologica",
+    "- Geometrica",
+    "- Commerciale",
+    "- Industriale (peso e codici)"
+   ]
+  },
+  {
+   "id": "t2",
+   "tipo": "chiave",
+   "x": 660,
+   "y": 640,
+   "w": 580,
+   "ft": 40,
+   "titolo": "Tessuti con effetti minuti"
+  },
+  {
+   "id": "l2",
+   "tipo": "esempi",
+   "x": 750,
+   "y": 752,
+   "w": 400,
+   "righe": [
+    "- Fil à fil",
+    "- Grisaglia",
+    "- Sale e pepe",
+    "- Pepe e sale",
+    "- Cappello di prete",
+    "- Brillantina"
+   ]
+  },
+  {
+   "id": "t3",
+   "tipo": "chiave",
+   "x": 1270,
+   "y": 640,
+   "w": 630,
+   "ft": 40,
+   "titolo": "Disegni classici da drapperia"
+  },
+  {
+   "id": "l3",
+   "tipo": "esempi",
+   "x": 1365,
+   "y": 752,
+   "w": 440,
+   "righe": [
+    "- Occhio di pernice",
+    "- Pied de poule",
+    "- Pied de coq",
+    "- Mini pied de poule",
+    "- Oxford"
+   ]
+  },
+  {
+   "id": "t4",
+   "tipo": "chiave",
+   "x": 810,
+   "y": 250,
+   "w": 280,
+   "ft": 40,
+   "titolo": "Varianti"
+  },
+  {
+   "id": "l4",
+   "tipo": "esempi",
+   "x": 440,
+   "y": 230,
+   "w": 300,
+   "righe": [
+    "- Pigiama",
+    "- Seersucker"
+   ]
+  },
+  {
+   "id": "t5",
+   "tipo": "chiave",
+   "x": 1160,
+   "y": 250,
+   "w": 340,
+   "ft": 40,
+   "titolo": "Tessuti rigati"
+  },
+  {
+   "id": "l5",
+   "tipo": "esempi",
+   "x": 1570,
+   "y": 250,
+   "w": 300,
+   "righe": [
+    "- Bastoncino",
+    "- Gessato",
+    "- Millerighe",
+    "- Materasso",
+    "- Baiadera",
+    "- Barré"
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "t1",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "t1",
+   "a": "l1",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "t2",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "t2",
+   "a": "l2",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "t3",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "t3",
+   "a": "l3",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "t4",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "t4",
+   "a": "l4",
+   "da_lato": "l",
+   "a_lato": "r",
+   "dritto": 1
+  },
+  {
+   "da": "c",
+   "a": "t5",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "t5",
+   "a": "l5",
+   "da_lato": "r",
+   "a_lato": "l",
+   "dritto": 1
+  }
+ ],
+ "passi": [
+  [
+   "c"
+  ],
+  [
+   "t1"
+  ],
+  [
+   "l1"
+  ],
+  [
+   "t2"
+  ],
+  [
+   "l2"
+  ],
+  [
+   "t3"
+  ],
+  [
+   "l3"
+  ],
+  [
+   "t4"
+  ],
+  [
+   "l4"
+  ],
+  [
+   "t5"
+  ],
+  [
+   "l5"
+  ]
+ ],
+ "titolo_w": 1400
+}
