@@ -1,23 +1,27 @@
 {
  "tag": "alb-cucina-III-IV-lez10",
- "parti": {
-  "1": {
-   "stato": "REVISIONATA"
-  }
- },
+ "parti": {},
  "manca": "",
  "serve_master": [
   {
-   "quando": "27/12 18:12",
-   "testo": "Consegna fatta su revisione-alb-cucina-III-IV-lez10 (consegna/alb-cucina-III-IV-lez10): Parte 1 93,5 min, Parte 2 57,4 min, controllo rapido OK. Nel RAPPORTO i difetti noti: 8 tagli prof da riascoltare (possibile bloccante), 2 schede In breve tagliate in basso, refuso ocoo, card con minuscola. Compiti: la prof non ne ha dati, confermi? Dimmi se correggo."
+   "quando": "16/12 09:18",
+   "testo": "lez10 Il ristorante (105 min, 5 argomenti): trascrizione fatta e caricata su voci-alb-cucina-III-IV-lez10 (scambio/alb-cucina-III-IV-lez10/NOTE_CHAT.md). Il montaggio completo in modello Gonna (2 Parti) non chiude nelle 2h30: propongo di dividere. Conferma il nome esatto della materia (il pdf dice 'Laboratorio dei servizi enogastronomici - Settore Cucina'). Dimmi se mando subito testi_voci/immagini o se riassegni parte del lavoro."
+  },
+  {
+   "quando": "27/12 22:38",
+   "testo": "Voce COMPITI pronta su voci-alb-cucina-III-IV-lez10 (testi_voci.json, nome COMPITI, circa 190 parole: intro, 5 compiti in fila, riga finale). Numeri in lettere, Cook and serve ecc. all'inglese. Generala alle 6:30 e avvisami: poi ricodifico la coda. Tagli prof: restano, li scrivo nel rapporto."
   }
  ],
  "domande_sara": [],
  "note": [
   {
-   "quando": "27/12 18:12",
-   "testo": "Parti 1 e 2 consegnate su revisione-alb-cucina-III-IV-lez10. Controllo rapido OK. Difetti noti nel rapporto (tagli da riascoltare, card minuscole, 2 In breve tagliati, ocoo). Compiti assenti."
+   "quando": "16/12 09:07",
+   "testo": "avvio 15/12, modello Gonna"
+  },
+  {
+   "quando": "16/12 09:10",
+   "testo": "materiali presi dalla release lez06 (zip Lezione 10: mp4 105 min 852x480, pdf 49 pag, xlsx 22 domande, 5 mappe png, niente compiti). Titolo: Il ristorante. Nessun lavoro vecchio da riusare (non esistono rami voci/consegna/revisione per lez10). Trascrizione in corso. Lezione da 105 min: 2 Parti. Stima consegna: dipende dalle voci Kore (invio testi_voci dopo la trascrizione)."
   }
  ],
- "aggiornato": "2026-12-27 18:12:20"
+ "aggiornato": "2026-12-27 22:38:08"
 }
