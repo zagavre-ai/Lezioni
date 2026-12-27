@@ -161,5 +161,40 @@
   "durata_s": 6.88,
   "bordo_fine": 0.0,
   "trascrizione": "Verifica finale. 18 domande. Per superarla serve almeno l'80% di risposte giuste."
+ },
+ "MAPPA_1_FILATURA": {
+  "r": 1.0,
+  "durata": 64.89,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_2_FILATOI": {
+  "r": 0.985,
+  "durata": 55.61,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_TORSIONE": {
+  "r": 1.0,
+  "durata": 71.65,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_FANTASIA": {
+  "r": 1.0,
+  "durata": 64.14,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5_QUALITA": {
+  "r": 1.0,
+  "durata": 76.99,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
