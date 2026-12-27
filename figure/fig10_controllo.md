@@ -35,7 +35,7 @@ Rapporto inchiostro disegno/originale: 1.01.
 - R3
 
 ## Misure e verifica a vista (aggiunte a mano)
-- Scarti 4× (cmp.py, scritte mascherate): orig→svg p99 0,79 px (max 3,09; 0,34 % dei pixel oltre 2 px); svg→orig p99 0,56 px (max 1,25). Rapporto inchiostro 17034/16865 = 1,010.
+- Scarti 4× (cmp.py, scritte mascherate): orig→svg p99 0,75 px (max 3,01; 0,12 % dei pixel oltre 2 px); svg→orig p99 0,56 px (max 1,25). Rapporto inchiostro 17034/16865 = 1,010.
 - Controllo separato sul solo grigio (greycheck.py, pixel a bassa saturazione): ogni pixel grigio dell'originale è entro p99 0,90 px dall'SVG (max 2,76). Verifica diretta di 4 colonne sulla curva F–E1: stesse ordinate entro 0,5 px.
 - Controllo sul solo rosso (redcheck.py): dopo il ripristino dei puntini rossi cancellati sotto le etichette (A1, E, A3, A2, R4…, 20 aggiunti), 0 % dei pixel rossi dell'originale a più di 2,5 px dal rosso dell'SVG; l'SVG ha lo 0,5 % di rosso in più a più di 2,5 px (due zone, a sinistra in basso e in alto a destra).
 - Colori: azzurro (10,186,238); grigio (111,111,110); tratteggio rosso (235,64,76); etichette azzurre (0,160,229) e grigie (111,111,110) come nell'originale.
