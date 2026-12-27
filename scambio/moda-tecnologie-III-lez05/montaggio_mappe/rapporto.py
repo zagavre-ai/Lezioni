@@ -23,7 +23,10 @@ Le 4 mappe della docente ritrovate da Sara sono nel video, ridisegnate in vettor
 - **Mappa finale:** la docente non ne ha fatta una per tutta la lezione. Non è stata inventata: la scena MF ripropone le sue 4 mappe intere, una dopo l'altra, con la loro domanda letta dalla voce.
 - **PDF:** `Tecnologie_Lez5_Mappe.pdf`, A4 orizzontale, vettoriale, testo selezionabile, copertina delle slide con «MAPPE».
 - **Da far vedere alla docente:** nella mappa 1 «Tipologie» (doubleface, imbottiti, laminati, scoppiati) parte dal centro, ma sono tipologie dei tessuti accoppiati: lasciato come nell'originale. Nella mappa 3 le soglie del rumore non riportano i valori di picco e i lux vanno da 100 a 4000 senza il valore 400 che c'è nella lezione: la mappa è più breve, non in contrasto.
+- **Compiti:** controllati = master. Titolo e 5 testi di `compiti.json` coincidono con `mappe/compiti_cucina_tecnologie.json`; la voce COMPITI già montata resta.
 - **Dispensa:** non cambiata; le mappe stanno nel PDF a parte (regola §9).
+- **Voci:** trascritte e confrontate, numeri giusti (81/2008, 65%, 20 °C, 100 e 4000 lux, 80/85/87 dB(A), −4% / +6%). Ogni riquadro si accende sulla pausa giusta. Voci delle mappe a −16,5 LUFS.
+- **Sincronia:** l'audio del video consegnato, dopo ogni inserimento, ha scarto 0,0 ms rispetto alla v3 (5 punti misurati).
 - **NON verificato:** l'ascolto a orecchio delle voci, in particolare Raschel, bobinet, malines, tulle, doubleface, pilling, Martindale, LART.
 
 """

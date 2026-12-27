@@ -31,7 +31,7 @@ def lufs(p):
     e = subprocess.run(['ffmpeg', '-v', 'info', '-nostats', '-i', p, '-vn', '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
     return float(re.findall(r'I:\s+(-?[\d.]+) LUFS', e)[-1]), float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS', e)[-1])
 def norma(t):
-    t = unicodedata.normalize('NFD', t.lower()); t = ''.join(c for c in t if not unicodedata.combining(c)); return re.findall(r'[a-z0-9]+', t)
+    t = unicodedata.normalize('NFD', t.lower()); t = ''.join(c for c in t if not unicodedata.combining(c)); return re.findall(r'[a-z0-9]+', t.replace('double face', 'doubleface'))
 def silenzi(x, sr=SR):
     """[(inizio, fine)] delle pause interne >= 0,08 s"""
     w = sr // 100; n = len(x) // w; e = 20 * np.log10(np.sqrt((x[:n * w].reshape(n, w) ** 2).mean(1)) + 1e-7)
@@ -71,20 +71,24 @@ def allinea(seg, x, trascr):
         for k, s in enumerate(seg):
             for w in norma(s['testo']): a.append(w); ia.append(k)
         b = []; tb = []
+        W = [[t, w] for t, w in W]
+        for i in range(len(W) - 1):          # «Double face» scritto in due parole dal trascrittore
+            if norma(W[i][1]) == ['double'] and norma(W[i + 1][1])[:1] == ['face']: W[i][1] = 'doubleface'; W[i + 1][1] = ''
         for t, w in W:
             for z in norma(w): b.append(z); tb.append(t)
         sm = difflib.SequenceMatcher(None, a, b, autojunk=False); som = round(difflib.SequenceMatcher(None, ' '.join(a), ' '.join(b), autojunk=False).ratio(), 3)
-        P = {}
+        P = {}; primi = []
         for i, j, n in sm.get_matching_blocks():
             for q in range(n): P[i + q] = tb[j + q]
         for k in range(1, len(seg)):
             i0 = ia.index(k); v = [i for i in range(i0, len(a)) if i in P and ia[i] == k][:1]
+            if not v or v[0] != i0: primi.append((seg[k]['id'], a[i0]))
             if v: stima[k] = P[v[0]] - 0.28 * (v[0] - i0)
-        met = 'trascrizione'
+        met = 'trascrizione'; print('   prime parole non riconosciute:', primi)
     S = silenzi(x); T = [0.0]; tagli = [0.0]; agg = []
     for k in range(1, len(seg)):       # si aggancia alla pausa più vicina, preferendo le pause lunghe (fine frase)
         c = [(abs(b - stima[k]) - 0.6 * min(b - a, 0.6), a, b) for a, b in S if a > T[-1] + 0.25 and abs(b - stima[k]) < (0.9 if trascr else 2.5)]
-        if c: _, a, b = min(c); T.append(b); tagli.append((a + b) / 2); agg.append(True)
+        if c: _, a, b = min(c); print('   pausa breve prima di', seg[k]['id'], round(b - a, 2)) if b - a < .45 else None; T.append(b); tagli.append((a + b) / 2); agg.append(True)
         else: T.append(max(stima[k], T[-1] + 0.4)); tagli.append(None); agg.append(False)
     return T, tagli, dict(metodo=met, somiglianza=som, testo=testo, agganci=f'{sum(agg)}/{len(agg)}')
 def voce(nome, seg, cart, finta, pausa):
@@ -110,7 +114,8 @@ def voce(nome, seg, cart, finta, pausa):
         prec = fine
     y = np.concatenate(out); n = int(.03 * SR); y[:n] *= np.linspace(0, 1, n); y[-n:] *= np.linspace(1, 0, n)
     tmp = f'{A.lav}/_v.wav'; scrivi(tmp, y); L, _ = lufs(tmp); y *= 10 ** ((-16.5 - L) / 20); scrivi(tmp, y)
-    sh('ffmpeg', '-v', 'error', '-y', '-i', tmp, '-af', 'alimiter=limit=0.8:level=disabled:latency=1', '-c:a', 'pcm_s24le', f'{A.lav}/{nome}_pulita.wav'); y = carica(f'{A.lav}/{nome}_pulita.wav')
+    sh('ffmpeg', '-v', 'error', '-y', '-i', tmp, '-af', 'aresample=192000,alimiter=limit=0.72:level=disabled:latency=1,aresample=48000', '-c:a', 'pcm_s24le', f'{A.lav}/{nome}_pulita.wav'); y = carica(f'{A.lav}/{nome}_pulita.wav', ch=2)[:, 0]   # un canale: il mix a mono di ffmpeg alza di 3 dB
+   
     info['ultimi_50ms'] = round(float(np.abs(y[-int(.05 * SR):]).max()), 4); info['durata_s'] = round(len(y) / SR, 2)
     if info['ultimi_50ms'] >= 0.03: raise SystemExit(f'{nome}: bordo finale troppo alto {info}')
     return y, ini, info
@@ -185,7 +190,8 @@ def monta():
         if i < 5: lista += f"file 'scena_{ordine[i]}.mp4'\n"; au.append(carica(f'{A.lav}/scena_{ordine[i]}.wav', ch=2))
     open(f'{A.lav}/lista.txt', 'w').write(lista); scrivi(f'{A.lav}/audio.wav', np.concatenate(au)); fin = sum(len(z) for z in au) // SPF
     V = f'{A.cons}/{PRE}{NOME}.mp4'
-    sh('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{A.lav}/lista.txt', '-i', f'{A.lav}/audio.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'alimiter=limit=0.82:level=disabled:latency=1',
+    sh('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{A.lav}/lista.txt', '-i', f'{A.lav}/audio.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'aresample=192000,alimiter=limit=0.8:level=disabled:latency=1,aresample=48000',   # picchi veri: limite a 192 kHz
+      
        '-c:a', 'aac', '-b:a', '192k', '-ar', SR, '-video_track_timescale', '15360', '-movflags', '+faststart', V)
     assert fotogrammi(V) == fin, (fotogrammi(V), fin); print('montato', V, fin, 'fotogrammi', round(fin / FPS, 3), 's')
     out = []; agg = 0
