@@ -10,7 +10,7 @@ Metodo: SVG ricavato dai pixel dell'originale (`image7.png` del pptx): riempimen
 
 Rapporto inchiostro disegno/originale: 1.01.
 
-## Scritte (testo esatto, Figtree; dimensioni font nel viewBox: 10.88, 10.96, 11.0, 11.31, 11.5, 14.13, 15.07 px)
+## Scritte (testo esatto, Figtree; dimensioni font nel viewBox: 11.5, 14.13, 15.07 px)
 - A1
 - A
 - E
@@ -55,7 +55,7 @@ Rapporto inchiostro disegno/originale: 1.01.
 
 ## Verifica a vista (aggiunta a mano)
 - Affiancato originale/disegno a 3–6× guardato a pezzi: angolo in alto a sinistra (A1, A, E, X, X1, F, I, L, L1, M1, M, G2), parte centrale (H, G1, G, H2, H3, H1, H4, N1, N, H5, O), basso (D1, D2, O1, D1 a destra), pattern di destra (A, M1, B, C, D, D1) e sagoma azzurra. Tutte le sigle sono presenti, identiche e col colore dell'originale (azzurro/grigio). Nell'azzurro: «centro davanti DF» (ruotata, dal basso verso l'alto), «CP1», «v.v. +6°», «Davanti», in bianco, leggibili. Titoli: «Tracciato del dietro e del davanti affiancati» e «Sagoma del davanti».
-- Dimensione scritte: le sigle sono a 11,5 px nel viewBox alto 562 px → ≈22,1 px a figura alta 1080. Nell'originale le sigle sono più piccole (maiuscole ≈ 7–8 px → ≈ 14–15 px a 1080): le ho ingrandite per arrivare a 22 px. Titoli e scritte nell'azzurro già sopra soglia.
+- Dimensione scritte: le sigle sono a 11,5 px nel viewBox alto 562 px → ≈22,1 px a figura alta 1080. Nell'originale le sigle sono più piccole (maiuscole ≈ 7–8 px → ≈ 14–15 px a 1080): le ho ingrandite per arrivare a 22 px. Anche le scritte nell'azzurro sono a 11,5 px (≈ 22 px a 1080); i titoli sono a ≈ 28 px.
 - Tratteggio rosso: nell'originale è rosso pieno (3 px tratto / 1 px vuoto, spessore ≈ 1 px). Ridisegnato come tratteggio vero (#eb404c, stessa cadenza, spessore 0,85) sulle rette misurate col baricentro del rosso dell'originale (le rette sono leggermente inclinate: seguite con spezzate): 6 orizzontali (A1 e A a y≈24,5 e 30; B 137,5; C 212,5; D 292,9; D1 491,5), le 6 verticali, le due diagonali E–F e X–X1, l'arco del pattern di destra (M1→B), i tratti brevi vicino a L1, F e D1. Il tratteggio rosso non è più perso.
 - Le linee guida celesti H2 e H3 sono segmenti veri (celeste #00a0e5, spessore ≈ 0,6).
 
