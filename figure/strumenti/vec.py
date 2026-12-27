@@ -102,10 +102,11 @@ def text_svg(it, found, used_chars, min_size=0):
         m = np.rot90(m, 1 if rot == -90 else -1)
     if not m.any(): raise SystemExit('testo senza inchiostro: %r box=%s' % (lines[0][:30], it['box']))
     segs = split_lines(m) if len(lines) > 1 else [(m.any(axis=1).nonzero()[0].min(), m.any(axis=1).nonzero()[0].max() + 1)]
-    if len(segs) == 1 and len(lines) > 1:   # righe a contatto: taglia sul minimo di inchiostro
-        a_, b_ = segs[0]; prof = m[a_:b_].sum(1).astype(float); nl = len(lines); cuts = []
+    if len(segs) != len(lines) and len(lines) > 1:   # righe a contatto: taglia sui minimi di inchiostro
+        a_, b_ = segs[0][0], segs[-1][1]; prof = m[a_:b_].sum(1).astype(float); nl = len(lines); cuts = []
+        pitch = len(prof) / nl
         for q in range(1, nl):
-            c0 = int(len(prof) * q / nl); lo, hi = max(1, c0 - 3), min(len(prof) - 1, c0 + 4)
+            c0 = int(round(pitch * q)); lo, hi = max(1, int(c0 - pitch * 0.38)), min(len(prof) - 1, int(c0 + pitch * 0.38) + 1)
             cuts.append(a_ + lo + int(np.argmin(prof[lo:hi])))
         edges = [a_] + cuts + [b_]
         segs = [(edges[i], edges[i + 1]) for i in range(nl)]
@@ -113,6 +114,19 @@ def text_svg(it, found, used_chars, min_size=0):
         raise SystemExit('testo %r: righe trovate %d attese %d' % (lines[0][:30], len(segs), len(lines)))
     out = []
     wt = it.get('weight', 400)
+    blk = None
+    if it.get('block'):
+        fb = font_for(wt, 10); szs = []; bl = []
+        for (ya, yb), s_ in zip(segs, lines):
+            cols = m[ya:yb].any(axis=0).nonzero()[0]
+            l_, tp_, r_, b_ = fb.getbbox(s_, anchor='ls')
+            szs.append((cols.max() + 1 - cols.min()) / ((r_ - l_) / 100.0)); bl.append(yb - b_ / 100.0 * 1.0)
+        csz = float(np.median(szs))
+        base = []
+        for (ya, yb), s_ in zip(segs, lines):
+            l_, tp_, r_, b_ = fb.getbbox(s_, anchor='ls'); base.append(yb - b_ / 100.0 * csz)
+        ii = np.arange(len(base)); co = np.polyfit(ii, base, 1) if len(base) > 2 else None
+        blk = (csz, [float(np.polyval(co, i)) if co is not None else base[i] for i in ii])
     for (ya, yb), s in zip(segs, lines):
         sub = m[ya:yb]
         cols = sub.any(axis=0).nonzero()[0]
@@ -138,8 +152,11 @@ def text_svg(it, found, used_chars, min_size=0):
         # posizione: ink sinistro = xa ; baseline: ink basso = yb  (ink basso a size = b/100*size sopra/sotto baseline)
         bx = xa - (l / 100.0) * size
         by = yb - (b / 100.0) * size
+        if blk:
+            size = blk[0]; by = blk[1][lines.index(s) if lines.count(s) == 1 else segs.index((ya, yb))]
+            adv = f.getlength(s) / 100.0 * size; inkw = fw * size; bx = xa - (l / 100.0) * size
         # centra se la scritta ingrandita (min_size) deborda: tiene il centro
-        if size > min(size_h, size_w * 1.04) * 1.02 or it.get('center'):
+        if (size > min(size_h, size_w * 1.04) * 1.02 or it.get('center')) and not blk:
             cx = (xa + xb) / 2; cy = (ya + yb) / 2
             bx = cx - (l / 100.0) * size - inkw / 2
             by = cy + (-(tp + b) / 200.0) * size * 0 + ((b + tp) / -200.0) * size * -1 * 0
@@ -150,7 +167,7 @@ def text_svg(it, found, used_chars, min_size=0):
         if abs(ratio - 1) > 0.02 and not it.get('free'):
             if 0.9 < ratio < 1.15 and len(s) > 3:
                 attrs = ' textLength="%.2f" lengthAdjust="spacing"' % (adv * ratio)
-            else:
+            elif not blk:
                 bx += (wmeas - inkw) / 2   # centra nel riquadro misurato
         if os.environ.get('VECDBG'): print('  testo %-12r x %.1f-%.1f y %.1f-%.1f  size %.1f (h %.1f w %.1f)' % (s[:12], x0 + xa, x0 + xb, y0 + ya, y0 + yb, size, size_h, size_w))
         # coordinate nell'immagine originale (x0,y0 della box)
@@ -170,7 +187,7 @@ def text_svg(it, found, used_chars, min_size=0):
     return out
 
 # ------------------------------------------------------------- geometria
-def classify(imgU, fills, lines, white=WHITE):
+def classify(imgU, fills, lines, dwhite=None, white=WHITE):
     """Etichetta ogni pixel: ('F',i) fondo, ('L',j,base) linea. Ritorna label, tmap, base."""
     H, W = imgU.shape[:2]
     bases = [white] + [np.array(f['rgb'], float) for f in fills]
@@ -192,6 +209,8 @@ def classify(imgU, fills, lines, white=WHITE):
                 sat = imgU.max(-1) - imgU.min(-1)
                 ok &= (sat >= ln['sat'][0]) & (sat <= ln['sat'][1])
             if 'gb' in ln: ok &= (np.abs(imgU[..., 1] - imgU[..., 2]) <= ln['gb'])
+            if ln.get('inside'):
+                ok &= (dwhite >= ln['inside'] * K)
             if 'hue' in ln:   # (canale a, canale b, minimo a-b)
                 a_, b_, m_ = ln['hue']; ok &= (imgU[..., a_] - imgU[..., b_] >= m_)
             # il pixel deve essere piu' vicino alla linea che al fondo puro
@@ -266,6 +285,36 @@ def smooth_path(pts):
     """polilinea -> path con rette (nessuna modifica): restituisce 'M..L..'"""
     return 'M' + ' L'.join('%.2f,%.2f' % (x, y) for x, y in pts)
 
+def bigcomps(mask, minarea=3000):
+    nl, cc, st, _ = cv2.connectedComponentsWithStats(mask.astype(np.uint8), connectivity=8)
+    keep = np.zeros(nl, bool); keep[1:] = st[1:, cv2.CC_STAT_AREA] >= minarea
+    return keep[cc]
+
+def ring_paths(mask, spur=6, eps=1.4, sm=3, minlen=6):
+    mk = mask.astype(np.uint8)
+    nl, cc, st, ce = cv2.connectedComponentsWithStats(mk, connectivity=8)
+    paths = []
+    for k in range(1, nl):
+        if st[k, cv2.CC_STAT_AREA] < 20: continue
+        sk = skeletonize(cc == k)
+        for pa in trace(sk, spur):
+            pts = simplify(pa, eps, sm)
+            if len(pts) < 2: continue
+            if float(np.sum(np.hypot(*np.diff(pts, axis=0).T))) < minlen: continue
+            paths.append(pts)
+    if not paths: return []
+    idm = np.zeros(mask.shape, np.int32)
+    for ii, p in enumerate(paths):
+        cv2.polylines(idm, [np.round(p).astype(np.int32).reshape(-1, 1, 2)], False, ii + 1, 1)
+    idx = ndi.distance_transform_edt(idm == 0, return_distances=False, return_indices=True)
+    ids = idm[idx[0][mask], idx[1][mask]]
+    area = np.bincount(ids, minlength=len(paths) + 1)
+    out = []
+    for ii, p in enumerate(paths):
+        L = float(np.sum(np.hypot(*np.diff(p, axis=0).T)))
+        out.append((p / K, area[ii + 1] / max(L, 1) / K))
+    return out
+
 def build(cfg):
     n = cfg['n']
     src = cfg['src']
@@ -277,7 +326,8 @@ def build(cfg):
     clean, found = erase_text(img0, items)
     imgU = up(clean)
     fills = cfg.get('fills', []); lines = cfg.get('lines', [])
-    lab, lline, lt, res = classify(imgU, fills, lines)
+    dwhite = ndi.distance_transform_edt(~(np.linalg.norm(imgU - WHITE, axis=-1) < 14)) if any(l.get('inside') for l in lines) else None
+    lab, lline, lt, res = classify(imgU, fills, lines, dwhite)
     H, W = lab.shape
     parts = []
     # fondi: assegna i pixel-linea al fondo piu' vicino non-linea
@@ -286,19 +336,57 @@ def build(cfg):
         idx = ndi.distance_transform_edt(isline, return_distances=False, return_indices=True)
         base_lab = lab[idx[0], idx[1]]
         # per i pixel-linea il fondo e' stato dedotto in classify (lab); preferisco quello
-        fl = lab
+        fl = lab.copy(); fl[isline] = base_lab[isline]
     else:
         fl = lab
+    ring_masks = {}
+    for i, f in enumerate(fills, 1):   # gli anelli (bordi colorati) restano sotto il disegno: il fondo vicino li ricopre
+        if f.get('ring') and f.get('near'):
+            ek = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (f['ring'], f['ring']))
+            mk_ = (fl == i).astype(np.uint8)
+            nm_ = ndi.binary_dilation(bigcomps(fl == f['near']), iterations=f.get('near_d', 28))
+            mk_ = (mk_.astype(bool) & nm_).astype(np.uint8)
+            thick_ = cv2.dilate(cv2.morphologyEx(mk_, cv2.MORPH_OPEN, ek), np.ones((3, 3), np.uint8)) & mk_ if f.get('thick', True) else np.zeros_like(mk_)
+            rg_ = mk_.astype(bool) & ~cv2.dilate(thick_, np.ones((5, 5), np.uint8)).astype(bool)
+            ring_masks[i] = (rg_, thick_)
     order = sorted(range(1, len(fills) + 1), key=lambda i: -int((fl == i).sum()))
     for i in cfg.get('fill_order') or order:
         f = fills[i - 1]
         mk = (fl == i).astype(np.uint8)
+        if f.get('ring') and i in ring_masks:
+            rg, thick = ring_masks[i]; mk = thick.copy()
+        elif f.get('near'):
+            nm = ndi.binary_dilation(bigcomps(fl == f['near']), iterations=f.get('near_d', 28))
+            mk = (mk.astype(bool) & nm).astype(np.uint8)
+        if f.get('cut_white'):
+            dw_ = ndi.distance_transform_edt(fl != 0)
+            mk = (mk.astype(bool) & (dw_ >= f['cut_white'])).astype(np.uint8)
+        if f.get('grow_under'):
+            under = np.zeros(mk.shape, bool)
+            for rg_, th_ in ring_masks.values(): under |= rg_
+            mk = (mk.astype(bool) | (ndi.binary_dilation(mk.astype(bool), iterations=f['grow_under']) & under)).astype(np.uint8)
+        if f.get('ring') and i in ring_masks:
+            rp = ring_paths(rg, f.get('spur', 6), f.get('eps_l', 1.6), f.get('sm_l', 4), f.get('minlen_l', 6))
+            gr = {}
+            for pts, wd in rp:
+                wq = round(min(max(wd * f.get('wscale', 1.0), 0.3), 5) / 0.15) * 0.15
+                gr.setdefault(round(wq, 2), []).append(smooth_path(pts))
+            for wq, ds in sorted(gr.items()):
+                parts.append('<path fill="none" stroke="%s" stroke-width="%.2f" stroke-linecap="round" stroke-linejoin="round" d="%s"/>' % (hexc(f['rgb']), wq, ' '.join(ds)))
+            mk = thick
         mk = cv2.morphologyEx(mk, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)) if f.get('open', True) else mk
         cs, hier = cv2.findContours(mk, cv2.RETR_CCOMP, cv2.CHAIN_APPROX_NONE)
         d = []
         for c in cs:
-            if cv2.contourArea(c) < f.get('minarea', 30): continue
-            ap = cv2.approxPolyDP(c, f.get('eps', 1.6), True).reshape(-1, 2).astype(float)
+            if cv2.contourArea(c) < f.get('minarea', 40): continue
+            x_, y_, w_, h_ = cv2.boundingRect(c)
+            if any(x_ >= (t_['box'][0] - 1) * K and y_ >= (t_['box'][1] - 1) * K and x_ + w_ <= (t_['box'][2] + 1) * K and y_ + h_ <= (t_['box'][3] + 1) * K for t_ in items): continue
+            pts_ = c.reshape(-1, 2).astype(float); sm_ = f.get('sm', 2)
+            if sm_ and len(pts_) > 4 * sm_ + 4:
+                ker = np.ones(2 * sm_ + 1) / (2 * sm_ + 1)
+                pp = np.concatenate([pts_[-sm_:], pts_, pts_[:sm_]])
+                pts_ = np.stack([np.convolve(pp[:, i], ker, 'valid') for i in range(2)], 1)
+            ap = cv2.approxPolyDP(pts_.astype(np.float32).reshape(-1, 1, 2), f.get('eps', 1.6), True).reshape(-1, 2).astype(float)
             d.append(smooth_path(ap / K + 0.0) + ' Z')   # centro pixel gestito sotto
         if d:
             col = hexc(f['rgb'])
@@ -336,7 +424,8 @@ def build(cfg):
                 L = float(np.sum(np.hypot(*np.diff(pts, axis=0).T)))
                 if L < ln.get('minlen', 5): continue
                 d_all.append(('p', pts / K + 0.0)); tot_len += L / K
-        if tot_len <= 0: continue
+        if tot_len <= 0 and not any(it[0] == 'dot' for it in d_all): continue
+        if tot_len <= 0: tot_len = 1e-6
         reg = ndi.binary_dilation(mk, iterations=7) & (lline < 0) | mk
         bl = lab[reg]; tt = np.zeros(bl.shape)
         pix = imgU[reg]
