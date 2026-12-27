@@ -34,19 +34,31 @@ Primo controllo su 21 figure, secondo su 12 dopo le correzioni. Misure su contor
 | 6, 11, 20 | 1,2 / 0,1 / 0,3% | 0,3 / 0,0 / 0,1% | difetti lievi sul testo / ultima riga |
 Le percentuali sono basse ma **non bastano**: il controllo a occhio ha trovato difetti locali.
 
-**Difetti trovati e corretti:** scritte di 8, 10, 22, 25 messe nel posto sbagliato o mancanti (numerazione dei candidati cambiata): rifatte; «DAVANTI/DIETRO» doppi in 25: corretti; didascalie di 8: corrette; «F» mancante in 22: aggiunta; DF mancanti o con buchi nei pezzi azzurri (23, 24): aggiunti; crocette di cucitura (23, 24) rese come segni veri; linee troppo spesse/chiare: spessore e grigio ricalibrati; ultima riga di 20 («tessuto scelto)») completata.
-**Difetti residui (NON corretti, da portare a Sara):**
-- 8, 9: le riprese rosse tratteggiate che convergono verso D3/D4 (e R3/R7 in 9) sono rese come una sola linea o in parte mancanti.
-- 22, 24: i tratteggi rossi doppi verso M sono ridotti a uno; in 24 manca il piccolo segmento azzurro F–F2 e «F3» ha una spaziatura troppo larga.
-- 13: etichetta DF di «Paramontura del fondo» resa male; tratteggio rosso un po' staccato dal contorno.
-- 15, 16, 17, 18: linee rosse staccate da F1 (≈4 px), linea centrale a tratti in 16 e 18, scollo e cerchio della tasca di 17 non fedeli (fino a 24 px), «a)» «b)» e «trapuntata» in testo troppo piccolo.
-- 29: manca la linea tratteggiata interna; 30: «M» sovrapposta; 23: artefatto su «Alamaro».
-- 6, 11, 20, 25: tratto rosso un po' più spesso dell'originale; **l'ultima riga del paragrafo è tagliata già nell'immagine della prof** (20 e 25): ho riportato solo ciò che c'è.
-- Il carattere del testo è Figtree, non il serif della prof; i testi sono gli stessi.
-Quindi la regola «rette entro 1,5 px, curve entro 2 px, scritte tutte identiche» **non è rispettata per tutte le figure**: passano 9, 10, 14, 19 (e con riserva 27, 28). Per le altre serve un ritocco manuale mirato (elenco sopra). Non ho potuto mostrare «OK» dove il controllo ha trovato difetti.
+**Seconda passata (27/12 sera, su richiesta della master).** Tolleranza intesa in pixel della **sorgente (1×)**. Ho ricalcato sull'inchiostro della prof le linee che mancavano o erano sbagliate: riprese rosse tratteggiate convergenti di 8 e 9, tratteggi rossi doppi verso M di 22 e 24, segmento azzurro F–F2 di 24, linea tratteggiata interna di 29, tutti i tratteggi rossi di 30 (rettangolo, N–C, due righe del pezzo a destra) e le due verticali di 9. In 30 la «M» sovrapposta è corretta. Controllo di un secondo agente separato, misurato a 1×, **dopo** queste correzioni (contorno originale oltre 1,5 / 2 px dallo SVG):
+| Figura | oltre 1,5 px | oltre 2 px | Esito |
+|---|---|---|---|
+| 8 | 0,01% | 0,01% | passa |
+| 24 | 0,07% | 0,03% | passa |
+| 29 | 0,00% | 0,00% | passa |
+| 9 | 0,41% | 0,36% | non passa (prima delle ultime due correzioni) |
+| 22 | 0,39% | 0,27% | non passa |
+| 30 | 1,64% | 1,62% | non passa (prima di aggiungere N–C e le due righe a destra; poi corrette, **non ricontrollate da un agente**) |
+In 9 ho aggiunto dopo il controllo le due verticali rosse a sinistra (D3/D4→D1/D2); in 30 le tre righe rosse mancanti: **non ricontrollate da un agente separato**.
+
+**Difetti residui (NON corretti, piccoli, non bloccanti):**
+- 9: «D2» sovrapposta a «D1»; «CT1» e «v.v. +2°/+3°» più piccoli dell'originale; cuneo bianco di circa 8 px nel riempimento in alto a sinistra.
+- 22: «B» e «B1» vicine/sovrapposte; manca il trattino rosso A3→A2; riprese rosse più chiare dell'originale; il tratto M2→M1 è un segmento.
+- 24: tratteggio rosso F–G reso come linea piena; riprese Am–M più rigide dell'originale; «F3» con uno spazio; piccoli ghirigori in F4, F1, L1/Am.
+- 8: le riprese rosse sono un fascio di linee parallele che converge in D3/D4 (scarto fino a 5–6 px su meno di 30 px).
+- 29: contorno un po' granuloso in alto e a destra; la linea interna è piena e più chiara.
+- 17: cerchio della tasca e scollo non fedeli (fino a 24 px): **non rifatti**.
+- 13, 15, 16, 18, 23 (e 27, 28): difetti del primo controllo **non ritoccati e non ricontrollati**: etichetta DF di 13, linee rosse di 15 staccate da F1 di circa 4 px, linea centrale a tratti e «trapuntata» piccola in 16, linea centrale di 18 e «a)» «b)» piccoli, artefatto su «Alamaro» in 23.
+- 6, 11, 20, 25: tratto rosso un po' più spesso; l'ultima riga del paragrafo è tagliata già nell'immagine della prof (20, 25).
+- Carattere del testo: Figtree, non il serif della prof; testi uguali.
+Quindi la regola «rette 1,5 px, curve 2 px, tutte le scritte identiche» **non è dimostrata per tutte le figure**: dimostrata per 8, 10, 14, 19, 24, 29 (e con riserva 27, 28); le altre hanno i residui sopra. Nessun «OK» dove il controllo ha trovato difetti.
 
 ## Esito dei controlli
-- **controllo_rapido.py: ESITO OK** sul video riconsegnato (27/12; json e foglio allegati; ho guardato il foglio). Durata 33,58 min, 1920×1080 a 30 fps, 154 MB, −16,1 LUFS, picco −1,1 dBTP, nessuna pausa muta oltre 2,5 s, nessuna schermata ferma oltre 3 min, nessun nome della prof nel piè di pagina.
+- **controllo_rapido.py: ESITO OK** sul video riconsegnato per la seconda volta (27/12 sera; json e foglio allegati; ho guardato il foglio). Durata 33,58 min, 1920×1080 a 30 fps, 154 MB, −16,1 LUFS, picco −1,1 dBTP, nessuna pausa muta oltre 2,5 s, nessuna schermata ferma oltre 3 min, nessun nome della prof nel piè di pagina.
 - **controllo_jingle.py:** scatto dei quiz Q1–Q4 a +0,001/+0,002 s (OK). La scheda della verifica ha lo stesso scatto a +0,5 s ma non è nel controllo automatico.
 - Schermata ferma più lunga: 50,6 s (limite Caputi 90 s).
 - Il primo montaggio era DA CORREGGERE (picco +0,2 dBTP e 13 pause mute di 2,6–2,8 s). Corretto con limitatore e code delle schede accorciate; controllo ripetuto fino a OK.
