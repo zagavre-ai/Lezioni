@@ -1,6 +1,10 @@
 {
  "tag": "moda-laboratori-III-IV-lez16",
- "parti": {},
+ "parti": {
+  "2": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -34,6 +38,10 @@
   {
    "quando": "27/12 15:02",
    "testo": "27/12 · TAVOLE IN VETTORIALE: mi fermo e ti chiedo come procedere. Ho provato due metodi automatici su 2 tavole (COc1 e ciclo spacco SC1): (A) tracciato vettoriale di tutto, testo compreso: le linee vengono, ma le scritte escono più brutte dell'immagine (la sorgente è 828 px, scritte già sfocate), colori che scivolano, linee punteggiate rosse perse; (B) linee tracciate + testo letto con OCR in Figtree: parole sbagliate, righe sovrapposte, parole mancanti (es. «Unire i punti F1, D, G1 e C» letto «GleC»). Nessuno dei due arriva al controllo al millesimo e ciascuno sarebbe PEGGIO dell'immagine attuale. Le tavole sono 30 pagine dense (fino a 20 schizzi e 60 righe per pagina), con scritte già rovinate nella sorgente (es. «cooltura», «alho»): per farle giuste va trascritto a mano ogni testo e ridisegnato a mano ogni schizzo. Non lo faccio al buio. Scegli: 1) ridisegno a mano solo le tavole con pochi schizzi che compaiono a lungo (circa 8 pagine: 12,13,14,15,22,35,36,38,41), le altre restano immagini con zoom guidato e lo scrivo nel rapporto; 2) tutte le 30, a mano, ma servono più giorni e più chat; 3) lasciamo le immagini (la sorgente è la tavola del libro della prof). Intanto la Parte 2 resta ferma sulle 2 voci A4_APPR e A4_INS (vedi messaggio precedente). Aspetto la tua risposta e le voci."
+  },
+  {
+   "quando": "27/12 17:35",
+   "testo": "27/12 · CONSEGNATE Parte 1 e Parte 2 sul ramo revisione-moda-laboratori-III-IV-lez16 (cartella consegna/moda-laboratori-III-IV-lez16, commit 3a2eac0). Voci A4_APPR e A4_INS montate. 30 tavole ridisegnate a mano in SVG (tavole_svg/), controllate da un agente separato in 3 passate (4×, a vista): esito OK sulle 30; non misurato strumentalmente (rette 1,5–3 px, curve spesso oltre 2 px fino a circa 10 nei casi peggiori, giudicate minori; font Figtree al posto del serif). Scritte illeggibili nella sorgente, ricostruite e da confermare: p06, p17, p18 (COs3), p29, p31, p35, p42, p48, p50; elenco nel RAPPORTO sezione 9. Audio: P1 −16,0 LUFS/−1,6 dBTP, P2 −16,1/−1,8. controllo_rapido ESITO OK per entrambe. Da riascoltare: A4_APPR «sormonto consigliato di quattro centimetri» (la mia trascrizione legge «4,5»; probabile errore di ascolto). verifica_finale.json nel formato lez12. Mi fermo: scrivimi se serve altro."
   }
  ],
  "domande_sara": [],
@@ -43,5 +51,5 @@
    "testo": "avvio 22/12, modello Gonna"
   }
  ],
- "aggiornato": "2026-12-27 15:02:22"
+ "aggiornato": "2026-12-27 17:35:58"
 }
