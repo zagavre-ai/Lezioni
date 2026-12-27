@@ -1,0 +1,232 @@
+{
+ "titolo": "Quali sono le tecnologie di stampa tessile?",
+ "nodi": [
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 470,
+   "y": 555,
+   "w": 960,
+   "titolo": "Stampa tessile e tecnologie di stampa",
+   "righe": [],
+   "ft": 46
+  },
+  {
+   "id": "s",
+   "tipo": "chiave",
+   "x": 110,
+   "y": 690,
+   "w": 340,
+   "titolo": "Stampa tessile",
+   "righe": [],
+   "ft": 38
+  },
+  {
+   "id": "sd",
+   "tipo": "chiave",
+   "x": 40,
+   "y": 785,
+   "w": 480,
+   "titolo": "",
+   "righe": [
+    "Colora solamente alcune zone del tessuto tramite pasta da stampa."
+   ]
+  },
+  {
+   "id": "p",
+   "tipo": "chiave",
+   "x": 580,
+   "y": 690,
+   "w": 380,
+   "titolo": "Pasta da stampa",
+   "righe": [],
+   "ft": 38
+  },
+  {
+   "id": "pd",
+   "tipo": "esempi",
+   "x": 550,
+   "y": 785,
+   "w": 440,
+   "titolo": "",
+   "righe": [
+    "Contiene:",
+    "- addensanti",
+    "- incollanti temporanei",
+    "- rigonfianti",
+    "- disaeranti"
+   ]
+  },
+  {
+   "id": "m",
+   "tipo": "chiave",
+   "x": 1245,
+   "y": 690,
+   "w": 420,
+   "titolo": "Metodi di stampa",
+   "righe": [],
+   "ft": 38
+  },
+  {
+   "id": "md",
+   "tipo": "esempi",
+   "x": 1030,
+   "y": 785,
+   "w": 850,
+   "titolo": "",
+   "righe": [
+    "Diretta",
+    "- Disegno sul tessuto bianco o chiaro",
+    "A corrosione",
+    "- Elimina il colore di fondo",
+    "A riserva",
+    "- Protegge alcune aree prima della tintura"
+   ]
+  },
+  {
+   "id": "t",
+   "tipo": "chiave",
+   "x": 40,
+   "y": 258,
+   "w": 330,
+   "titolo": "Tecnologie di stampa",
+   "righe": [],
+   "ft": 38
+  },
+  {
+   "id": "td",
+   "tipo": "esempi",
+   "x": 450,
+   "y": 112,
+   "w": 690,
+   "titolo": "",
+   "righe": [
+    "Artigianali",
+    "- Stampa a mano",
+    "- Batik",
+    "Industriali",
+    "- Stampa a quadro (serigrafica)",
+    "- Stampa a cilindro (rotativa)",
+    "Digitali",
+    "- Inkjet tessile",
+    "- Ideale per campionature e piccoli lotti"
+   ]
+  },
+  {
+   "id": "q",
+   "tipo": "chiave",
+   "x": 1190,
+   "y": 340,
+   "w": 280,
+   "titolo": "Stampe particolari",
+   "righe": [],
+   "ft": 38
+  },
+  {
+   "id": "qd",
+   "tipo": "esempi",
+   "x": 1530,
+   "y": 240,
+   "w": 360,
+   "titolo": "",
+   "righe": [
+    "- Devoré",
+    "- Transfert",
+    "- Chiné",
+    "- Floccata",
+    "- Lamine metalliche",
+    "- Quadricromia",
+    "- Pigmento"
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "s",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "p",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "m",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "s",
+   "a": "sd",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "p",
+   "a": "pd",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "m",
+   "a": "md",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "t",
+   "da_lato": "t",
+   "a_lato": "b",
+   "mid": 530
+  },
+  {
+   "da": "c",
+   "a": "q",
+   "da_lato": "t",
+   "a_lato": "b",
+   "mid": 530
+  },
+  {
+   "da": "t",
+   "a": "td",
+   "da_lato": "r",
+   "a_lato": "l"
+  },
+  {
+   "da": "q",
+   "a": "qd",
+   "da_lato": "r",
+   "a_lato": "l"
+  }
+ ],
+ "passi": [
+  [
+   "c"
+  ],
+  [
+   "s",
+   "sd"
+  ],
+  [
+   "p",
+   "pd"
+  ],
+  [
+   "m",
+   "md"
+  ],
+  [
+   "t",
+   "td"
+  ],
+  [
+   "q",
+   "qd"
+  ]
+ ]
+}

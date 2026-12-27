@@ -1,0 +1,253 @@
+{
+ "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
+ "titolo": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda · Lezione 6 · Nobilitazione · Parte 1",
+ "durata_s": 2574.37,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Pretrattamenti e ausiliari",
+   "inizio_s": 75.233,
+   "quiz_s": 557.733
+  },
+  {
+   "n": 2,
+   "titolo": "La tintura e i suoi stadi",
+   "inizio_s": 700.433,
+   "quiz_s": 1196.733
+  },
+  {
+   "n": 3,
+   "titolo": "Coloranti naturali e sintetici",
+   "inizio_s": 1347.833,
+   "quiz_s": 1822.433
+  },
+  {
+   "n": 4,
+   "titolo": "Proprietà e classi dei coloranti",
+   "inizio_s": 1948.733,
+   "quiz_s": 2440.0
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Pretrattamenti e ausiliari",
+   "items": [
+    {
+     "p": "Che cosa sono le nobilitazioni?",
+     "a": "Trattamenti funzionali o estetici che danno al tessuto greggio personalità, qualità d'uso e valore aggiunto",
+     "w": [
+      "Le operazioni di tessitura che producono il tessuto greggio",
+      "I controlli di qualità svolti a fine produzione",
+      "Le operazioni di confezionamento del capo"
+     ],
+     "ref": "Il tessuto greggio è poco attraente e non adatto alla vendita: le nobilitazioni, eseguite da aziende specializzate, gli danno carattere e valore."
+    },
+    {
+     "p": "A che cosa serve il candeggio?",
+     "a": "A eliminare le tonalità giallognole naturali e dare un bianco puro",
+     "w": [
+      "A dare stabilità dimensionale al tessuto",
+      "A eliminare la peluria superficiale",
+      "A fissare il colore sulla fibra"
+     ],
+     "ref": "Il candeggio porta il tessuto al bianco puro; la stabilità dimensionale è invece compito della mercerizzazione."
+    },
+    {
+     "p": "Qual è il pretrattamento più comune?",
+     "a": "La purga, un lavaggio profondo che elimina le impurità",
+     "w": [
+      "Il bruciapelo",
+      "La mercerizzazione",
+      "La stampa a quadro"
+     ],
+     "ref": "La purga è il lavaggio specifico che elimina ogni impurità dal tessuto di partenza."
+    },
+    {
+     "p": "Che funzione hanno i mordenzanti?",
+     "a": "Predispongono la fibra ad accogliere la tintura e la stampa",
+     "w": [
+      "Limitano la schiuma nei bagni",
+      "Riducono lo scorrimento dei fili nel tessuto",
+      "Impediscono la penetrazione dell'acqua"
+     ],
+     "ref": "I mordenzanti hanno un ruolo cruciale perché preparano la fibra a ricevere il colore."
+    },
+    {
+     "p": "Quale bagno di purga è indicato per la lana?",
+     "a": "Una soluzione con carbonato sodico, sapone e ammoniaca",
+     "w": [
+      "Un bagno con soda caustica ed enzimi, come per il cotone",
+      "Un bagno con soli detergenti sintetici ed emulsionanti",
+      "Un lavaggio senza alcun prodotto"
+     ],
+     "ref": "Per la lana si usa carbonato sodico, sapone e ammoniaca; i detergenti sintetici con emulsionanti sono per le fibre sintetiche."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · La tintura e i suoi stadi",
+   "items": [
+    {
+     "p": "Come avviene in generale la tintura?",
+     "a": "Per immersione del materiale in un bagno di acqua e colore a temperature variabili",
+     "w": [
+      "Per stampa di un disegno con cilindri",
+      "Per spruzzatura a secco su tessuto asciutto",
+      "Per incollaggio di fibre colorate"
+     ],
+     "ref": "La tintura avviene generalmente per immersione in un bagno di acqua e colore; se la temperatura è molto elevata si parla di cotta."
+    },
+    {
+     "p": "Perché non si devono unire lotti provenienti da bagni differenti?",
+     "a": "Perché le differenze potrebbero comparire solo più tardi, durante la manutenzione",
+     "w": [
+      "Perché il colore evapora dal tessuto",
+      "Perché i lotti si strapperebbero",
+      "Perché cambierebbe la composizione della fibra"
+     ],
+     "ref": "Eventuali difformità possono rendersi visibili solo in un secondo momento: per questo le partite vanno monitorate."
+    },
+    {
+     "p": "Che cos'è la tintura in pasta?",
+     "a": "Il colorante è miscelato alla massa fluida delle fibre chimiche prima dell'estrusione",
+     "w": [
+      "Una tintura eseguita sul capo già confezionato",
+      "Una tintura delle fibre di lana pettinata",
+      "Una tintura fatta solo sull'ordito dei tessuti denim"
+     ],
+     "ref": "La tintura in pasta è propria delle fibre chimiche: il colore entra nella massa prima di formare il filamento."
+    },
+    {
+     "p": "Quale stadio di tintura è il sistema economico e flessibile per eccellenza, perché riduce il rischio di invenduto?",
+     "a": "La tintura in pezza",
+     "w": [
+      "La tintura in fibra",
+      "La tintura in nastro",
+      "La tintura in pasta"
+     ],
+     "ref": "Tingendo il tessuto già tessuto si decide il colore più tardi, e si riduce il rischio di invenduto."
+    },
+    {
+     "p": "Che cosa sfrutta la tintura incrociata o differenziale?",
+     "a": "L'affinità differente delle fibre, per ottenere effetti bicolore o iridescenti",
+     "w": [
+      "Le alte temperature, per fondere le fibre",
+      "Gli spruzzi d'aria compressa sulle matasse",
+      "La cera applicata sul tessuto"
+     ],
+     "ref": "Fibre diverse prendono il colore in modo diverso: il tessuto può così risultare cangiante."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Coloranti naturali e sintetici",
+   "items": [
+    {
+     "p": "Da quale pianta si ricava il rosso turco?",
+     "a": "La robbia",
+     "w": [
+      "La curcuma",
+      "L'indigofera",
+      "Il noce"
+     ],
+     "ref": "La robbia dà il rosso turco, la curcuma il giallo, l'indigofera l'azzurro."
+    },
+    {
+     "p": "Che colore si ottiene dal mollusco murice?",
+     "a": "Il rosso porpora",
+     "w": [
+      "Il giallo zafferano",
+      "Il rosso carminio",
+      "Il blu indaco"
+     ],
+     "ref": "Il pregiato rosso porpora fu scoperto dai Fenici e ricavato dal murice."
+    },
+    {
+     "p": "Perché i coloranti naturali non sono sempre ecologici?",
+     "a": "Spesso richiedono mordenzanti a base di sali metallici nocivi, come ferro, stagno, rame e alluminio",
+     "w": [
+      "Perché si ottengono solo da animali",
+      "Perché si applicano solo ad altissima pressione",
+      "Perché non danno nessun colore stabile"
+     ],
+     "ref": "L'impatto ambientale può essere superiore a quello dei prodotti sintetici: la vera tintura biologica usa prodotti biodegradabili e sicuri."
+    },
+    {
+     "p": "Chi scoprì accidentalmente nel 1856 il primo colorante sintetico?",
+     "a": "Il chimico inglese Henry Perkin, con la maveina",
+     "w": [
+      "Un chimico francese, con il rosso turco",
+      "Un tintore fenicio, con il porpora",
+      "Un botanico spagnolo, con il carminio"
+     ],
+     "ref": "Perkin scoprì la maveina, un colorante violaceo derivato dall'anilina."
+    },
+    {
+     "p": "Qual è uno svantaggio dei coloranti sintetici?",
+     "a": "Il rischio di rilascio di amine aromatiche cancerogene e l'impatto degli scarichi idrici",
+     "w": [
+      "Il costo maggiore rispetto a quelli naturali",
+      "Una minore permanenza del colore",
+      "La dipendenza dalle stagioni"
+     ],
+     "ref": "Costano meno, durano di più e sono sempre disponibili; le criticità riguardano salute dei lavoratori e ambiente."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Proprietà e classi dei coloranti",
+   "items": [
+    {
+     "p": "Che cos'è l'affinità di un colorante?",
+     "a": "La spontaneità con cui il colorante si fissa sulla fibra",
+     "w": [
+      "La resistenza del colore ai lavaggi",
+      "La capacità di spostarsi da una fibra all'altra",
+      "La dose di colorante per coprire il tessuto"
+     ],
+     "ref": "Con alta affinità la tintura è facile; senza, serve la mordenzatura."
+    },
+    {
+     "p": "Che cosa misura la solidità?",
+     "a": "La resistenza del colore a manutenzione e agenti come acqua, detersivi, luce, calore e sudore",
+     "w": [
+      "La quantità di colorante necessaria",
+      "La velocità di salita del colorante",
+      "Il numero di colori di un disegno"
+     ],
+     "ref": "Una maggiore solidità richiede spesso prodotti più costosi."
+    },
+    {
+     "p": "Per quali fibre sono indicati i coloranti dispersi?",
+     "a": "Il poliestere e il poliestere modificato",
+     "w": [
+      "Il cotone e il lino",
+      "La lana e la seta",
+      "Le fibre acriliche"
+     ],
+     "ref": "I dispersi non si sciolgono: si disperdono negli spazi della fibra oltre il punto di transizione vetrosa."
+    },
+    {
+     "p": "Quali coloranti sono ideali per le fibre cellulosiche ma diventano solubili solo dopo un trattamento specifico?",
+     "a": "I coloranti al tino",
+     "w": [
+      "I coloranti basici",
+      "I coloranti a pigmento",
+      "I coloranti acidi"
+     ],
+     "ref": "Il tino dà solidità eccellente, ma costa e usa sostanze pericolose come soda caustica e idrosolfito."
+    },
+    {
+     "p": "Che cosa fa lo spettrofotometro?",
+     "a": "Analizza le lunghezze d'onda della luce riflessa dal tessuto, per calibrare le miscele e formulare le ricette",
+     "w": [
+      "Dosa i coloranti nei silos",
+      "Misura la temperatura del bagno",
+      "Taglia le fibre in eccesso"
+     ],
+     "ref": "Il colorimetro, invece, confronta l'intensità luminosa misurando i colori primari."
+    }
+   ]
+  }
+ }
+}

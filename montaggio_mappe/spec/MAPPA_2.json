@@ -1,0 +1,267 @@
+{
+ "titolo": "Come avviene la tintura e quali sono i coloranti?",
+ "nodi": [
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 640,
+   "y": 532,
+   "w": 640,
+   "titolo": "Tintura e coloranti",
+   "righe": []
+  },
+  {
+   "id": "q",
+   "tipo": "chiave",
+   "x": 60,
+   "y": 414,
+   "w": 400,
+   "titolo": "Qualità della tinta",
+   "righe": [],
+   "ft": 38
+  },
+  {
+   "id": "qd",
+   "tipo": "chiave",
+   "x": 60,
+   "y": 135,
+   "w": 400,
+   "titolo": "",
+   "righe": [
+    "Dipende da:",
+    "- affinità",
+    "- potere coprente",
+    "- potere migratorio",
+    "- solidità"
+   ]
+  },
+  {
+   "id": "s",
+   "tipo": "chiave",
+   "x": 540,
+   "y": 414,
+   "w": 420,
+   "titolo": "Coloranti sintetici",
+   "righe": [],
+   "ft": 38
+  },
+  {
+   "id": "sd",
+   "tipo": "conseguenze",
+   "x": 510,
+   "y": 176,
+   "w": 480,
+   "titolo": "",
+   "righe": [
+    "- Uniformità elevata",
+    "- Costi più contenuti",
+    "- Possibili criticità ambientali e sanitarie"
+   ]
+  },
+  {
+   "id": "a",
+   "tipo": "chiave",
+   "x": 1250,
+   "y": 414,
+   "w": 420,
+   "titolo": "Coloranti naturali",
+   "righe": [],
+   "ft": 38
+  },
+  {
+   "id": "ad",
+   "tipo": "conseguenze",
+   "x": 1030,
+   "y": 236,
+   "w": 860,
+   "titolo": "",
+   "righe": [
+    "- Origine naturale",
+    "- Necessitano spesso di mordenzanti",
+    "- Maggiore impatto ambientale in alcuni processi"
+   ]
+  },
+  {
+   "id": "t",
+   "tipo": "chiave",
+   "x": 100,
+   "y": 655,
+   "w": 400,
+   "titolo": "Tintura",
+   "righe": [],
+   "ft": 38
+  },
+  {
+   "id": "td",
+   "tipo": "chiave",
+   "x": 60,
+   "y": 760,
+   "w": 480,
+   "titolo": "",
+   "righe": [
+    "Applicazione del colore tramite bagno di tintura."
+   ]
+  },
+  {
+   "id": "f",
+   "tipo": "chiave",
+   "x": 760,
+   "y": 655,
+   "w": 400,
+   "titolo": "Fasi possibili",
+   "righe": [],
+   "ft": 38
+  },
+  {
+   "id": "fd",
+   "tipo": "date",
+   "x": 760,
+   "y": 760,
+   "w": 400,
+   "titolo": "",
+   "righe": [
+    "- In fibra",
+    "- In nastro",
+    "- In pasta",
+    "- In filato",
+    "- In pezza",
+    "- In capo"
+   ]
+  },
+  {
+   "id": "k",
+   "tipo": "chiave",
+   "x": 1390,
+   "y": 655,
+   "w": 400,
+   "titolo": "Classi coloranti",
+   "righe": [],
+   "ft": 38
+  },
+  {
+   "id": "kd",
+   "tipo": "esempi",
+   "x": 1390,
+   "y": 752,
+   "w": 400,
+   "titolo": "",
+   "righe": [
+    "- Basici",
+    "- Acidi",
+    "- Diretti",
+    "- Reattivi",
+    "- Al tino",
+    "- Dispersi",
+    "- A pigmento"
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "q",
+   "da_lato": "t",
+   "a_lato": "b",
+   "mid": 506
+  },
+  {
+   "da": "c",
+   "a": "s",
+   "da_lato": "t",
+   "a_lato": "b",
+   "mid": 506
+  },
+  {
+   "da": "c",
+   "a": "a",
+   "da_lato": "t",
+   "a_lato": "b",
+   "mid": 506
+  },
+  {
+   "da": "q",
+   "a": "qd",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "s",
+   "a": "sd",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "a",
+   "a": "ad",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "c",
+   "a": "t",
+   "da_lato": "b",
+   "a_lato": "t",
+   "mid": 628
+  },
+  {
+   "da": "c",
+   "a": "f",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "k",
+   "da_lato": "b",
+   "a_lato": "t",
+   "mid": 628
+  },
+  {
+   "da": "t",
+   "a": "td",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "f",
+   "a": "fd",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "k",
+   "a": "kd",
+   "da_lato": "b",
+   "a_lato": "t"
+  }
+ ],
+ "passi": [
+  [
+   "c"
+  ],
+  [
+   "t",
+   "td"
+  ],
+  [
+   "f",
+   "fd"
+  ],
+  [
+   "k",
+   "kd"
+  ],
+  [
+   "q",
+   "qd"
+  ],
+  [
+   "s",
+   "sd"
+  ],
+  [
+   "a",
+   "ad"
+  ]
+ ]
+}

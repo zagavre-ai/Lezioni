@@ -1,0 +1,137 @@
+{
+ "titolo": "Che cosa sono la nobilitazione e i pretrattamenti?",
+ "fs": 38,
+ "nodi": [
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 440,
+   "y": 270,
+   "w": 840,
+   "titolo": "Nobilitazione e pretrattamenti",
+   "righe": [],
+   "ft": 50
+  },
+  {
+   "id": "n",
+   "tipo": "chiave",
+   "x": 110,
+   "y": 470,
+   "w": 400,
+   "titolo": "Nobilitazione",
+   "righe": []
+  },
+  {
+   "id": "nd",
+   "tipo": "conseguenze",
+   "x": 40,
+   "y": 660,
+   "w": 540,
+   "titolo": "",
+   "righe": [
+    "Trasforma il tessuto greggio per migliorarne:",
+    "- estetica",
+    "- funzionalità",
+    "- valore commerciale"
+   ]
+  },
+  {
+   "id": "p",
+   "tipo": "chiave",
+   "x": 660,
+   "y": 470,
+   "w": 400,
+   "titolo": "Pretrattamenti",
+   "righe": []
+  },
+  {
+   "id": "pd",
+   "tipo": "chiave",
+   "x": 605,
+   "y": 660,
+   "w": 510,
+   "titolo": "",
+   "righe": [
+    "Preparano il materiale alle lavorazioni successive mediante ausiliari chimici."
+   ]
+  },
+  {
+   "id": "o",
+   "tipo": "chiave",
+   "x": 1270,
+   "y": 470,
+   "w": 500,
+   "titolo": "Operazioni principali",
+   "righe": []
+  },
+  {
+   "id": "od",
+   "tipo": "esempi",
+   "x": 1140,
+   "y": 660,
+   "w": 760,
+   "titolo": "",
+   "righe": [
+    "- Purga → elimina impurità",
+    "- Candeggio → ottiene il bianco puro",
+    "- Mercerizzazione → aumenta lucentezza e resistenza",
+    "- Bruciapelo → elimina la peluria superficiale"
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "n",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "p",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "o",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "n",
+   "a": "nd",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "p",
+   "a": "pd",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "o",
+   "a": "od",
+   "da_lato": "b",
+   "a_lato": "t"
+  }
+ ],
+ "passi": [
+  [
+   "c"
+  ],
+  [
+   "n",
+   "nd"
+  ],
+  [
+   "p",
+   "pd"
+  ],
+  [
+   "o",
+   "od"
+  ]
+ ]
+}

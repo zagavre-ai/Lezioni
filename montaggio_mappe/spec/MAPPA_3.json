@@ -1,0 +1,178 @@
+{
+ "titolo": "Quali sono gli impianti di tintura e finissaggio?",
+ "fs": 36,
+ "nodi": [
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 500,
+   "y": 455,
+   "w": 860,
+   "titolo": "Impianti di tintura e finissaggio",
+   "righe": [],
+   "ft": 48
+  },
+  {
+   "id": "f",
+   "tipo": "chiave",
+   "x": 50,
+   "y": 640,
+   "w": 540,
+   "titolo": "Formulazione del colore",
+   "righe": []
+  },
+  {
+   "id": "fd",
+   "tipo": "esempi",
+   "x": 100,
+   "y": 780,
+   "w": 440,
+   "titolo": "",
+   "righe": [
+    "Strumenti:",
+    "- Colorimetro",
+    "- Spettrofotometro"
+   ]
+  },
+  {
+   "id": "m",
+   "tipo": "chiave",
+   "x": 700,
+   "y": 640,
+   "w": 460,
+   "titolo": "Macchinari di tintura",
+   "righe": []
+  },
+  {
+   "id": "md",
+   "tipo": "esempi",
+   "x": 660,
+   "y": 780,
+   "w": 540,
+   "titolo": "",
+   "righe": [
+    "- Autoclavi per rocche",
+    "- Macchine rotative per capi",
+    "- Jet",
+    "- Jigger"
+   ]
+  },
+  {
+   "id": "p",
+   "tipo": "chiave",
+   "x": 1270,
+   "y": 640,
+   "w": 590,
+   "titolo": "Tipologie di tintura in pezza",
+   "righe": []
+  },
+  {
+   "id": "pd",
+   "tipo": "esempi",
+   "x": 1395,
+   "y": 780,
+   "w": 340,
+   "titolo": "",
+   "righe": [
+    "- In corda",
+    "- In largo"
+   ]
+  },
+  {
+   "id": "s",
+   "tipo": "chiave",
+   "x": 760,
+   "y": 240,
+   "w": 340,
+   "titolo": "Finissaggio",
+   "righe": []
+  },
+  {
+   "id": "sd",
+   "tipo": "date",
+   "x": 1420,
+   "y": 236,
+   "w": 460,
+   "titolo": "",
+   "righe": [
+    "Fasi:",
+    "1. Vaporissaggio",
+    "2. Lavaggio",
+    "3. Asciugatura e stiro",
+    "4. Arrotolatura"
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "f",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "m",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "p",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "f",
+   "a": "fd",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "m",
+   "a": "md",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "p",
+   "a": "pd",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "s",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "s",
+   "a": "sd",
+   "da_lato": "r",
+   "a_lato": "l",
+   "a_o": 0.145
+  }
+ ],
+ "passi": [
+  [
+   "c"
+  ],
+  [
+   "f",
+   "fd"
+  ],
+  [
+   "m",
+   "md"
+  ],
+  [
+   "p",
+   "pd"
+  ],
+  [
+   "s",
+   "sd"
+  ]
+ ]
+}
