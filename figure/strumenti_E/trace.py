@@ -9,6 +9,12 @@ def load(src):
 def rdp(pts, eps):
     pts=np.array(pts,float).reshape(-1,1,2).astype(np.float32)
     return cv2.approxPolyDP(pts, eps, False).reshape(-1,2)
+def smooth(p,w=3):
+    p=np.array(p,float)
+    if len(p)<2*w+2: return p
+    q=p.copy()
+    for i in range(w,len(p)-w): q[i]=p[i-w:i+w+1].mean(0)
+    return q
 def trace_skeleton(sk):
     """return list of polylines (list of (x,y)) from skeleton bool image"""
     sk = sk.copy().astype(np.uint8)
@@ -81,7 +87,18 @@ def run(src, prefix, icons=None):
         ct=best[1]
         pts=np.stack([ct[:,1]+x0,ct[:,0]+y0],1)
         ap=rdp(pts,0.22*K)
-        pieces.append(((ap+0.5)/K-0.0).tolist())
+        P=(ap+0.5)/K
+        if np.allclose(P[0],P[-1]): P=P[:-1]
+        n_=len(P); out_=P.copy()
+        for i in range(n_):
+            u=P[i-1]-P[i]; v=P[(i+1)%n_]-P[i]
+            lu,lv=np.linalg.norm(u),np.linalg.norm(v)
+            if lu<8 or lv<8: continue
+            ang=np.degrees(np.arccos(np.clip(u@v/(lu*lv),-1,1)))
+            if ang<25:
+                bis=(u/lu+v/lv); bis/=np.linalg.norm(bis)
+                out_[i]=P[i]-bis*2.8
+        pieces.append(out_.tolist())
     pm_d=cv2.dilate(pm,np.ones((4*K,4*K),np.uint8))
     # inside-piece non-blue (text, grain line)
     inner=(pm>0)&(~blue)
@@ -112,21 +129,21 @@ def run(src, prefix, icons=None):
     polys=[]
     for p in paths:
         if len(p)<3*K: continue
-        ap=rdp(p,0.45*K)
+        ap=rdp(smooth(p,4),0.3*K)
         polys.append((ap/K).tolist())
     # pink dashes
     pk=pink.astype(np.uint8)
     n,lab,st,_=cv2.connectedComponentsWithStats(pk,connectivity=8)
     dashes=[]
+    n,lab,st,_=cv2.connectedComponentsWithStats(pk,connectivity=8)
     for i in range(1,n):
         if st[i][4]<3*K: continue
-        m=(lab==i).astype(np.uint8)
-        ys,xs=np.nonzero(m)
-        pts=np.stack([xs,ys],1).astype(np.float32)
-        [vx,vy,x0,y0]=cv2.fitLine(pts,cv2.DIST_L2,0,0.01,0.01).flatten()
-        t=(pts-[x0,y0])@[vx,vy]
-        p1=np.array([x0,y0])+vx*0+t.min()*np.array([vx,vy]); p2=np.array([x0,y0])+t.max()*np.array([vx,vy])
-        dashes.append((p1/K).tolist()+(p2/K).tolist())
+        m=cv2.dilate((lab==i).astype(np.uint8),np.ones((3,3),np.uint8))
+        sk2=skeletonize(m>0)
+        for p in trace_skeleton(sk2):
+            if len(p)<2: continue
+            ap=rdp(smooth(p),0.5*K)
+            dashes.append((ap/K).tolist())
     # text clusters: gray small comps + cyan comps + inner-white
     cy=((B>200)&(B-R>38)&(R<205)&(mn<228)&(~pink)).astype(np.uint8)
     cy=cy&(pm_d==0)
@@ -161,12 +178,24 @@ def run(src, prefix, icons=None):
     n,lab,st,_=cv2.connectedComponentsWithStats(gm,connectivity=8)
     grains=[]
     for i in range(1,n):
-        if max(st[i][2],st[i][3])<14*K: continue
+        if max(st[i][2],st[i][3])<8*K: continue
         ys,xs=np.nonzero(lab==i)
         pts=np.stack([xs,ys],1).astype(np.float32)
         vx,vy,x0,y0=cv2.fitLine(pts,cv2.DIST_L2,0,0.01,0.01).flatten()
         t=(pts-[x0,y0])@[vx,vy]
         p1=np.array([x0,y0])+t.min()*np.array([vx,vy]); p2=np.array([x0,y0])+t.max()*np.array([vx,vy])
+        dv=np.array([vx,vy])
+        def ext(p,sgn):
+            q=p.copy()
+            for _ in range(120*K):
+                nq=q+sgn*dv*1.0
+                x,y=int(round(nq[0])),int(round(nq[1]))
+                if not(0<=x<a.shape[1] and 0<=y<a.shape[0]): break
+                px=a[y,x]
+                if px[0]<165 and px[1]<190 and px.min()<200: q=nq
+                else: break
+            return q
+        p1=ext(p1,-1); p2=ext(p2,1)
         grains.append((p1/K).tolist()+(p2/K).tolist()+[float(a[ys,xs].mean(0)[0]),float(a[ys,xs].mean(0)[1]),float(a[ys,xs].mean(0)[2]),int(len(xs))/K])
     lum=a.mean(2)
     lm=(linesmask>0)

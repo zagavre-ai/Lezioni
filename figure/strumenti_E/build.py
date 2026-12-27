@@ -8,7 +8,7 @@ def build(jpath, mpath, out, title):
     o.append('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %s %s" width="%s" height="%s" font-family="Figtree, sans-serif">'%(f(W),f(H),f(W),f(H)))
     o.append('<title>%s</title>'%title)
     o.append('<rect width="100%" height="100%" fill="#fff"/>')
-    lw=m.get('line_w',0.9)*s
+    lw=m.get('line_w',0.65)*s
     o.append('<g fill="none" stroke="%s" stroke-width="%.2f" stroke-linejoin="round" stroke-linecap="round">'%(m.get('line_col','#8f8f8f'),lw))
     for p in d['polys']:
         if m.get('drop_bottom') and min(q[1] for q in p)>H-3: continue
@@ -21,9 +21,9 @@ def build(jpath, mpath, out, title):
         o.append('<path d="M'+' L'.join(pt(q) for q in p)+' Z"/>')
     o.append('</g>')
     if d['dashes']:
-        o.append('<g fill="none" stroke="%s" stroke-width="%.2f">'%(m.get('pink','#e6a0a0'),lw))
+        o.append('<g fill="none" stroke="%s" stroke-width="%.2f">'%(m.get('pink','#eb4e58'),lw*1.6))
         for q in d['dashes']:
-            o.append('<path d="M%s L%s"/>'%(f(q[0])+' '+f(q[1]),f(q[2])+' '+f(q[3])))
+            o.append('<path d="M'+' L'.join(pt(r) for r in q)+'"/>')
         o.append('</g>')
     o.append('<g fill="none" stroke="%s" stroke-width="%.2f">'%(m.get('grain','#7d97a6'),lw*1.1))
     gs=sorted([[g[0],min(g[1],g[3]),g[2],max(g[1],g[3])] for g in d['grains']],key=lambda g:(round(g[0]/4),g[1]))
@@ -80,10 +80,10 @@ def build(jpath, mpath, out, title):
         bot_=0.22 if any(c in st for c in 'gjpqy') else 0
         dim=(x1-x0) if rot else (y1-y0)
         szn=dim/(top_+bot_)
-        if szn*s<22.5 and not (k in lsz):
+        if szn*s<22.5 and not (k in lsz) and len(st)<=3:
             f_=22.5/s/szn; cx,cy=(x0+x1)/2,(y0+y1)/2
             hw,hh=(x1-x0)/2*f_,(y1-y0)/2*f_
-            x0,x1,y0,y1=cx-hw,cx+hw,cy-hh,cy+hh
+            x0,x1,y0,y1=(x0,x1,cy-hh,cy+hh) if (len(st)>3 and not rot) else (cx-hw,cx+hw,cy-hh,cy+hh)
         top=0.72 if any(c in st for c in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789bdfhklt') else 0.52
         bot=0.22 if any(c in st for c in 'gjpqy') else 0
         if t['kind']=='in': col='#ffffff'
