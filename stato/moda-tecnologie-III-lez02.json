@@ -11,7 +11,7 @@
    "stato": "IN_REVISIONE"
   }
  },
- "manca": "P3: macchine, analisi, sicurezza, etichetta, glossario, ripasso finale, verifica, compiti",
+ "manca": "voci Kore e 5 acquerelli della Parte 3, poi rimontaggio, controllo rapido e consegna",
  "serve_master": [
   {
    "quando": "11/12 21:58",
@@ -36,6 +36,10 @@
   {
    "quando": "27/12 11:37",
    "testo": "P3: testi e immagini sul ramo voci (pushato). In testi_voci.json: P3_SPIEGONE, P3_C1..C5_APPROF e _RIPASSO, P3_GLOSSARIO, P3_RIPASSO_FINALE, P3_VERIFICA, P3_COMPITI_FINE (la riga finale dei compiti: non era nella voce COMPITI). La voce COMPITI c'e' gia'. In immagini.json: 5 acquerelli IMG_P3_*. Controlla in particolare il glossario (13 termini) e il ripasso finale. Intanto monto il resto con segnaposto."
+  },
+  {
+   "quando": "27/12 12:17",
+   "testo": "P3: tutto montato con segnaposto (voci mute, acquerelli vuoti). Aspetto le voci P3 e i 5 acquerelli IMG_P3_* (testi e descrizioni gia' sul ramo voci). Quando ci sono, Sara mi risveglia: rimonto, controllo rapido e consegno. Note: (1) il file Excel ha 24 domande, non 32; nella domanda sul sisal 'Il kapok' era ripetuto tra le risposte sbagliate: ne tengo una sola. (2) compiti.json aveva il titolo 'Lezione 2: Preparazione parte II': metto 'Preparazione, parte II' (niente numero di lezione). (3) la riga finale dei compiti e' la voce P3_COMPITI_FINE, da generare."
   }
  ],
  "domande_sara": [],
@@ -55,7 +59,11 @@
   {
    "quando": "17/12 09:51",
    "testo": "P2 consegnata (44:51, ESITO OK). P1 RICONSEGNATA: nella prima versione mancavano gli acquerelli negli approfondimenti; ora corretti (sostituire pezzi e sha256 della P1). Rapporto unico in RAPPORTO_REVISIONE.md."
+  },
+  {
+   "quando": "27/12 12:17",
+   "testo": "P3 montata con segnaposto (50:45): prof, 5 argomenti, quiz, verifica 24 domande dal file Excel, glossario, ripasso finale, sigla finale, compiti, dispensa, vtt."
   }
  ],
- "aggiornato": "2026-12-27 11:37:08"
+ "aggiornato": "2026-12-27 12:17:59"
 }
