@@ -1,0 +1,322 @@
+{
+ "titolo_mappa": "Quali sono le cucine della gastronomia asiatica?",
+ "carattere": 34,
+ "corpo_titolo": 40,
+ "larg_titolo": 1100,
+ "box": [
+  {
+   "id": "c",
+   "col": "pesca",
+   "titolo": "Gastronomia asiatica",
+   "righe": [],
+   "cx": 860,
+   "y": 84,
+   "voce": "La domanda: Quali sono le cucine della gastronomia asiatica? Gastronomia asiatica.",
+   "ordine": 0
+  },
+  {
+   "id": "h1",
+   "col": "paglierino",
+   "titolo": "Cucina cinese",
+   "righe": [],
+   "cx": 219,
+   "y": 182,
+   "padre": "c",
+   "voce": "Cucina cinese.",
+   "ordine": 1
+  },
+  {
+   "id": "d1",
+   "col": "menta",
+   "titolo": null,
+   "righe": [
+    {
+     "t": "Filosofia",
+     "l": -1
+    },
+    {
+     "t": "Yin e Yang",
+     "l": 0
+    },
+    {
+     "t": "Ingredienti",
+     "l": -1
+    },
+    {
+     "t": "Riso",
+     "l": 0
+    },
+    {
+     "t": "Tofu",
+     "l": 0
+    },
+    {
+     "t": "Salsa di soia",
+     "l": 0
+    },
+    {
+     "t": "Zenzero",
+     "l": 0
+    },
+    {
+     "t": "Funghi shiitake",
+     "l": 0
+    },
+    {
+     "t": "Piatti",
+     "l": -1
+    },
+    {
+     "t": "Involtini primavera",
+     "l": 0
+    },
+    {
+     "t": "Wonton",
+     "l": 0
+    },
+    {
+     "t": "Riso alla cantonese",
+     "l": 0
+    },
+    {
+     "t": "Jiaozi",
+     "l": 0
+    },
+    {
+     "t": "Anatra alla pechinese",
+     "l": 0
+    }
+   ],
+   "cx_di": "h1",
+   "sotto": {
+    "id": "h1",
+    "gap": 24
+   },
+   "padre": "h1",
+   "voce": "Filosofia: Yin e Yang. Ingredienti: Riso, Tofu, Salsa di soia, Zenzero, Funghi shiitake. Piatti: Involtini primavera, Wonton, Riso alla cantonese, Jiaozi, Anatra alla pechinese.",
+   "ordine": 2
+  },
+  {
+   "id": "h2",
+   "col": "paglierino",
+   "titolo": "Cucina giapponese",
+   "righe": [],
+   "cx": 846,
+   "y": 182,
+   "padre": "c",
+   "voce": "Cucina giapponese.",
+   "ordine": 3
+  },
+  {
+   "id": "d2",
+   "col": "menta",
+   "titolo": null,
+   "righe": [
+    {
+     "t": "Caratteristiche",
+     "l": -1
+    },
+    {
+     "t": "Estetica",
+     "l": 0
+    },
+    {
+     "t": "Naturalezza",
+     "l": 0
+    },
+    {
+     "t": "Minima manipolazione",
+     "l": 0
+    },
+    {
+     "t": "Tipologie",
+     "l": -1
+    },
+    {
+     "t": "Washoku",
+     "l": 0
+    },
+    {
+     "t": "Kaiseki",
+     "l": 0
+    },
+    {
+     "t": "Shojin",
+     "l": 0
+    },
+    {
+     "t": "Piatti",
+     "l": -1,
+     "nc": true
+    },
+    {
+     "t": "Sushi",
+     "l": 0
+    },
+    {
+     "t": "Sashimi",
+     "l": 0
+    },
+    {
+     "t": "Tempura",
+     "l": 0
+    },
+    {
+     "t": "Ramen",
+     "l": 0
+    },
+    {
+     "t": "Zuppa di miso",
+     "l": 0
+    },
+    {
+     "t": "Yakitori",
+     "l": 0
+    },
+    {
+     "t": "Dolci",
+     "l": -1
+    },
+    {
+     "t": "Mochi",
+     "l": 0
+    },
+    {
+     "t": "Kasutera",
+     "l": 0
+    },
+    {
+     "t": "Kompeito",
+     "l": 0
+    }
+   ],
+   "colonne": 2,
+   "cx_di": "h2",
+   "sotto": {
+    "id": "h2",
+    "gap": 24
+   },
+   "padre": "h2",
+   "voce": "Caratteristiche: Estetica, Naturalezza, Minima manipolazione. Tipologie: Washoku, Kaiseki, Shojin. Piatti: Sushi, Sashimi, Tempura, Ramen, Zuppa di miso, Yakitori. Dolci: Mochi, Kasutera, Kompeito.",
+   "ordine": 4
+  },
+  {
+   "id": "h3",
+   "col": "paglierino",
+   "titolo": "Cucina indiana",
+   "righe": [],
+   "cx": 1575,
+   "y": 182,
+   "padre": "c",
+   "voce": "Cucina indiana.",
+   "ordine": 5
+  },
+  {
+   "id": "d3",
+   "col": "menta",
+   "titolo": null,
+   "righe": [
+    {
+     "t": "Nord",
+     "l": -1
+    },
+    {
+     "t": "Più carne",
+     "l": 0
+    },
+    {
+     "t": "Meno speziata",
+     "l": 0
+    },
+    {
+     "t": "Sud",
+     "l": -1
+    },
+    {
+     "t": "Più vegetariana",
+     "l": 0
+    },
+    {
+     "t": "Molto speziata",
+     "l": 0
+    },
+    {
+     "t": "Ingredienti",
+     "l": -1
+    },
+    {
+     "t": "Riso indica",
+     "l": 0
+    },
+    {
+     "t": "Legumi",
+     "l": 0
+    },
+    {
+     "t": "Naan",
+     "l": 0
+    },
+    {
+     "t": "Chapati",
+     "l": 0
+    },
+    {
+     "t": "Spezie",
+     "l": -1,
+     "nc": true
+    },
+    {
+     "t": "Curry",
+     "l": 0
+    },
+    {
+     "t": "Garam masala",
+     "l": 0
+    },
+    {
+     "t": "Curcuma",
+     "l": 0
+    },
+    {
+     "t": "Cardamomo",
+     "l": 0
+    },
+    {
+     "t": "Piatti",
+     "l": -1
+    },
+    {
+     "t": "Samosa",
+     "l": 0
+    },
+    {
+     "t": "Pakora",
+     "l": 0
+    },
+    {
+     "t": "Pollo tandoori",
+     "l": 0
+    },
+    {
+     "t": "Tikka masala",
+     "l": 0
+    },
+    {
+     "t": "Dahl",
+     "l": 0
+    }
+   ],
+   "colonne": 2,
+   "cx_di": "h3",
+   "sotto": {
+    "id": "h3",
+    "gap": 24
+   },
+   "padre": "h3",
+   "voce": "Nord: Più carne, Meno speziata. Sud: Più vegetariana, Molto speziata. Ingredienti: Riso indica, Legumi, Naan, Chapati. Spezie: Curry, Garam masala, Curcuma, Cardamomo. Piatti: Samosa, Pakora, Pollo tandoori, Tikka masala, Dahl.",
+   "ordine": 6
+  }
+ ],
+ "voce_nome": "MAPPA_3_GASTRONOMIA_ASIATICA",
+ "voce_testo": "La domanda: Quali sono le cucine della gastronomia asiatica? Gastronomia asiatica. Cucina cinese. Filosofia: Yin e Yang. Ingredienti: Riso, Tofu, Salsa di soia, Zenzero, Funghi shiitake. Piatti: Involtini primavera, Wonton, Riso alla cantonese, Jiaozi, Anatra alla pechinese. Cucina giapponese. Caratteristiche: Estetica, Naturalezza, Minima manipolazione. Tipologie: Washoku, Kaiseki, Shojin. Piatti: Sushi, Sashimi, Tempura, Ramen, Zuppa di miso, Yakitori. Dolci: Mochi, Kasutera, Kompeito. Cucina indiana. Nord: Più carne, Meno speziata. Sud: Più vegetariana, Molto speziata. Ingredienti: Riso indica, Legumi, Naan, Chapati. Spezie: Curry, Garam masala, Curcuma, Cardamomo. Piatti: Samosa, Pakora, Pollo tandoori, Tikka masala, Dahl."
+}

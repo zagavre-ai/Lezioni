@@ -1,0 +1,187 @@
+{
+ "titolo_mappa": "Che rapporto c'è tra globalizzazione e cultura alimentare?",
+ "carattere": 34,
+ "corpo_titolo": 40,
+ "larg_titolo": 1100,
+ "box": [
+  {
+   "id": "c",
+   "col": "pesca",
+   "titolo": "Globalizzazione e cultura alimentare",
+   "righe": [],
+   "x": 100,
+   "y": 146,
+   "w": 480,
+   "voce": "La domanda: Che rapporto c'è tra globalizzazione e cultura alimentare? Globalizzazione e cultura alimentare.",
+   "ordine": 0
+  },
+  {
+   "id": "h0",
+   "col": "lilla",
+   "titolo": "Globalizzazione gastronomica",
+   "righe": [],
+   "x": 700,
+   "y": 166,
+   "padre": "c",
+   "da": "dx",
+   "a": "sx",
+   "voce": "Globalizzazione gastronomica.",
+   "ordine": 1
+  },
+  {
+   "id": "d0",
+   "col": "lilla",
+   "titolo": null,
+   "righe": [
+    {
+     "t": "Incontro tra culture differenti",
+     "l": 0
+    },
+    {
+     "t": "Scambio di ingredienti e tecniche",
+     "l": 0
+    },
+    {
+     "t": "Diffusione mondiale dei piatti tradizionali",
+     "l": 0
+    }
+   ],
+   "cx_di": "h0",
+   "sotto": {
+    "id": "h0",
+    "gap": 28
+   },
+   "padre": "h0",
+   "voce": "Incontro tra culture differenti. Scambio di ingredienti e tecniche. Diffusione mondiale dei piatti tradizionali.",
+   "ordine": 2
+  },
+  {
+   "id": "h1",
+   "col": "paglierino",
+   "titolo": "Cibo e religione",
+   "righe": [],
+   "cx": 290,
+   "y": 490,
+   "padre": "c",
+   "ym": 445,
+   "voce": "Cibo e religione.",
+   "ordine": 3
+  },
+  {
+   "id": "d1",
+   "col": "paglierino",
+   "titolo": null,
+   "righe": [
+    {
+     "t": "Il cibo è considerato un dono con valore simbolico e culturale.",
+     "l": -2
+    }
+   ],
+   "cx_di": "h1",
+   "sotto": {
+    "id": "h1",
+    "gap": 24
+   },
+   "w": 520,
+   "padre": "h1",
+   "voce": "Il cibo è considerato un dono con valore simbolico e culturale.",
+   "ordine": 4
+  },
+  {
+   "id": "h2",
+   "col": "paglierino",
+   "titolo": "Interculturalità",
+   "righe": [],
+   "cx": 900,
+   "y": 490,
+   "padre": "c",
+   "ym": 445,
+   "voce": "Interculturalità.",
+   "ordine": 5
+  },
+  {
+   "id": "d2",
+   "col": "menta",
+   "titolo": null,
+   "righe": [
+    {
+     "t": "Conoscere:",
+     "l": -1
+    },
+    {
+     "t": "tradizioni alimentari",
+     "l": 0
+    },
+    {
+     "t": "regole religiose",
+     "l": 0
+    },
+    {
+     "t": "divieti alimentari",
+     "l": 0
+    },
+    {
+     "t": "per accogliere correttamente gli ospiti.",
+     "l": -2
+    }
+   ],
+   "cx_di": "h2",
+   "sotto": {
+    "id": "h2",
+    "gap": 24
+   },
+   "padre": "h2",
+   "voce": "Conoscere: tradizioni alimentari, regole religiose, divieti alimentari, per accogliere correttamente gli ospiti.",
+   "ordine": 6
+  },
+  {
+   "id": "h3",
+   "col": "paglierino",
+   "titolo": "Comunità presenti in Italia",
+   "righe": [],
+   "cx": 1500,
+   "y": 490,
+   "padre": "c",
+   "ym": 445,
+   "voce": "Comunità presenti in Italia.",
+   "ordine": 7
+  },
+  {
+   "id": "d3",
+   "col": "menta",
+   "titolo": null,
+   "righe": [
+    {
+     "t": "Cristiane",
+     "l": 0
+    },
+    {
+     "t": "Musulmane",
+     "l": 0
+    },
+    {
+     "t": "Ebraiche",
+     "l": 0
+    },
+    {
+     "t": "Induiste",
+     "l": 0
+    },
+    {
+     "t": "Buddhiste",
+     "l": 0
+    }
+   ],
+   "cx_di": "h3",
+   "sotto": {
+    "id": "h3",
+    "gap": 24
+   },
+   "padre": "h3",
+   "voce": "Cristiane, musulmane, ebraiche, induiste, buddhiste.",
+   "ordine": 8
+  }
+ ],
+ "voce_nome": "MAPPA_5_GLOBALIZZAZIONE_E_CULTURA_ALIMENTARE",
+ "voce_testo": "La domanda: Che rapporto c'è tra globalizzazione e cultura alimentare? Globalizzazione e cultura alimentare. Globalizzazione gastronomica. Incontro tra culture differenti. Scambio di ingredienti e tecniche. Diffusione mondiale dei piatti tradizionali. Cibo e religione. Il cibo è considerato un dono con valore simbolico e culturale. Interculturalità. Conoscere: tradizioni alimentari, regole religiose, divieti alimentari, per accogliere correttamente gli ospiti. Comunità presenti in Italia. Cristiane, musulmane, ebraiche, induiste, buddhiste."
+}

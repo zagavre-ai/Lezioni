@@ -1,0 +1,270 @@
+{
+ "titolo_mappa": "Come si presenta la gastronomia delle Americhe?",
+ "carattere": 34,
+ "corpo_titolo": 40,
+ "larg_titolo": 1100,
+ "box": [
+  {
+   "id": "c",
+   "col": "pesca",
+   "titolo": "Gastronomia delle Americhe",
+   "righe": [],
+   "cx": 800,
+   "y": 92,
+   "voce": "La domanda: Come si presenta la gastronomia delle Americhe? Gastronomia delle Americhe.",
+   "ordine": 0
+  },
+  {
+   "id": "h1",
+   "col": "paglierino",
+   "titolo": "Nord America",
+   "righe": [],
+   "cx": 480,
+   "y": 200,
+   "padre": "c",
+   "voce": "Nord America.",
+   "ordine": 1
+  },
+  {
+   "id": "d1",
+   "col": "menta",
+   "titolo": null,
+   "righe": [
+    {
+     "t": "Origine",
+     "l": -1
+    },
+    {
+     "t": "Incontro tra culture native, europee e migranti",
+     "l": 0
+    },
+    {
+     "t": "Prodotti",
+     "l": -1
+    },
+    {
+     "t": "Mais",
+     "l": 0
+    },
+    {
+     "t": "Patata",
+     "l": 0
+    },
+    {
+     "t": "Zucca",
+     "l": 0
+    },
+    {
+     "t": "Cranberry",
+     "l": 0
+    },
+    {
+     "t": "Aragosta del Maine",
+     "l": 0
+    },
+    {
+     "t": "Piatti",
+     "l": -1,
+     "nc": true
+    },
+    {
+     "t": "Hamburger",
+     "l": 0
+    },
+    {
+     "t": "Hot dog",
+     "l": 0
+    },
+    {
+     "t": "BBQ ribs",
+     "l": 0
+    },
+    {
+     "t": "Buffalo wings",
+     "l": 0
+    },
+    {
+     "t": "Turkey del Ringraziamento",
+     "l": 0
+    },
+    {
+     "t": "Pizza deep dish",
+     "l": 0
+    },
+    {
+     "t": "Dolci",
+     "l": -1
+    },
+    {
+     "t": "Cheesecake",
+     "l": 0
+    },
+    {
+     "t": "Apple pie",
+     "l": 0
+    },
+    {
+     "t": "Brownies",
+     "l": 0
+    },
+    {
+     "t": "Pancake",
+     "l": 0
+    },
+    {
+     "t": "Donuts",
+     "l": 0
+    },
+    {
+     "t": "Cookies",
+     "l": 0
+    }
+   ],
+   "colonne": 2,
+   "w": 930,
+   "cx_di": "h1",
+   "sotto": {
+    "id": "h1",
+    "gap": 24
+   },
+   "padre": "h1",
+   "voce": "Origine: Incontro tra culture native, europee e migranti. Prodotti: Mais, Patata, Zucca, Cranberry, Aragosta del Maine. Piatti: Hamburger, Hot dog, BBQ cioè barbecue ribs, Buffalo wings, Turkey del Ringraziamento, Pizza deep dish. Dolci: Cheesecake, Apple pie, Brownies, Pancake, Donuts, Cookies.",
+   "ordine": 2
+  },
+  {
+   "id": "h2",
+   "col": "paglierino",
+   "titolo": "America Latina",
+   "righe": [],
+   "cx": 1440,
+   "y": 200,
+   "padre": "c",
+   "voce": "America Latina.",
+   "ordine": 3
+  },
+  {
+   "id": "d2",
+   "col": "menta",
+   "titolo": null,
+   "righe": [
+    {
+     "t": "Origine",
+     "l": -1
+    },
+    {
+     "t": "Civiltà Inca e Azteca",
+     "l": 0
+    },
+    {
+     "t": "Influenza spagnola e portoghese",
+     "l": 0
+    },
+    {
+     "t": "Prodotti",
+     "l": -1
+    },
+    {
+     "t": "Fagioli",
+     "l": 0
+    },
+    {
+     "t": "Manioca",
+     "l": 0
+    },
+    {
+     "t": "Patata dolce",
+     "l": 0
+    },
+    {
+     "t": "Peperoncini",
+     "l": 0
+    },
+    {
+     "t": "Carni",
+     "l": -1
+    },
+    {
+     "t": "Picanha",
+     "l": 0
+    },
+    {
+     "t": "Churrasco",
+     "l": 0
+    },
+    {
+     "t": "Asado",
+     "l": 0
+    },
+    {
+     "t": "Chimichurri",
+     "l": 0
+    },
+    {
+     "t": "Piatti",
+     "l": -1,
+     "nc": true
+    },
+    {
+     "t": "Empanadas",
+     "l": 0
+    },
+    {
+     "t": "Nachos",
+     "l": 0
+    },
+    {
+     "t": "Enchiladas",
+     "l": 0
+    },
+    {
+     "t": "Fajitas",
+     "l": 0
+    },
+    {
+     "t": "Tacos",
+     "l": 0
+    },
+    {
+     "t": "Ceviche",
+     "l": 0
+    },
+    {
+     "t": "Feijoada",
+     "l": 0
+    },
+    {
+     "t": "Dolci",
+     "l": -1
+    },
+    {
+     "t": "Dulce de leche",
+     "l": 0
+    },
+    {
+     "t": "Flan",
+     "l": 0
+    },
+    {
+     "t": "Churros",
+     "l": 0
+    },
+    {
+     "t": "Arroz doce",
+     "l": 0
+    }
+   ],
+   "colonne": 2,
+   "w": 930,
+   "cx_di": "h2",
+   "sotto": {
+    "id": "h2",
+    "gap": 24
+   },
+   "padre": "h2",
+   "voce": "Origine: Civiltà Inca e Azteca, Influenza spagnola e portoghese. Prodotti: Fagioli, Manioca, Patata dolce, Peperoncini. Carni: Picanha, Churrasco, Asado, Chimichurri. Piatti: Empanadas, Nachos, Enchiladas, Fajitas, Tacos, Ceviche, Feijoada. Dolci: Dulce de leche, Flan, Churros, Arroz doce.",
+   "ordine": 4
+  }
+ ],
+ "voce_nome": "MAPPA_4_GASTRONOMIA_DELLE_AMERICHE",
+ "voce_testo": "La domanda: Come si presenta la gastronomia delle Americhe? Gastronomia delle Americhe. Nord America. Origine: Incontro tra culture native, europee e migranti. Prodotti: Mais, Patata, Zucca, Cranberry, Aragosta del Maine. Piatti: Hamburger, Hot dog, BBQ cioè barbecue ribs, Buffalo wings, Turkey del Ringraziamento, Pizza deep dish. Dolci: Cheesecake, Apple pie, Brownies, Pancake, Donuts, Cookies. America Latina. Origine: Civiltà Inca e Azteca, Influenza spagnola e portoghese. Prodotti: Fagioli, Manioca, Patata dolce, Peperoncini. Carni: Picanha, Churrasco, Asado, Chimichurri. Piatti: Empanadas, Nachos, Enchiladas, Fajitas, Tacos, Ceviche, Feijoada. Dolci: Dulce de leche, Flan, Churros, Arroz doce."
+}

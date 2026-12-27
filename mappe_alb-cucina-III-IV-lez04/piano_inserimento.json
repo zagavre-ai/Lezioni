@@ -1,0 +1,20 @@
+{
+ "tag": "alb-cucina-III-IV-lez04",
+ "video_attuale": "Cucina_Lez4_Parte1_1080p.mp4 (3174.7 s, 30 fps, una sola Parte)",
+ "nota_tagli": "Tagli misurati sul video consegnato (luminanza fotogramma per fotogramma): ogni pezzo animato sfuma a blu scuro in 0,3 s e il pezzo dopo parte dal blu scuro. taglio_s = primo fotogramma della pillola (confine esatto tra AP e PIL), multiplo di 1/30. Nessun taglio cade dentro la voce della prof.",
+ "inserti": [
+  {"mappa": 1, "voce": "MAPPA_1_GASTRONOMIA_EUROPEA", "parte": 1, "dopo": "AP3 (approfondimento argomento 3)", "prima": "PIL3", "taglio_s": 1011.233, "fotogramma": 30337,
+   "motivo": "Europa: penisola iberica (arg. 1), isole britanniche e Francia (arg. 2), Mitteleuropa e Nord Europa (arg. 3). Copre 3 argomenti: va dopo l'ultimo."},
+  {"mappa": 5, "voce": "MAPPA_5_GLOBALIZZAZIONE_E_CULTURA_ALIMENTARE", "parte": 1, "dopo": "AP4", "prima": "PIL4", "taglio_s": 1431.467, "fotogramma": 42944,
+   "motivo": "Globalizzazione, religioni, interculturalità e comunità in Italia sono detti nell'argomento 4 «Cibo e religioni, cucina slava» (trascrizione 12:34-14:30 circa della sorgente). Il file è «Mappa 5» ma va PRIMA della mappa 2."},
+  {"mappa": 2, "voce": "MAPPA_2_AREA_SLAVA_E_MEDITERRANEA", "parte": 1, "dopo": "AP5", "prima": "PIL5", "taglio_s": 1809.6, "fotogramma": 54288,
+   "motivo": "Cucina slava (arg. 4) e mediterranea (arg. 5): copre 2 argomenti, dopo l'ultimo."},
+  {"mappa": 3, "voce": "MAPPA_3_GASTRONOMIA_ASIATICA", "parte": 1, "dopo": "AP6", "prima": "PIL6", "taglio_s": 2258.2, "fotogramma": 67746, "motivo": "Asia: Cina, Giappone, India (arg. 6)."},
+  {"mappa": 4, "voce": "MAPPA_4_GASTRONOMIA_DELLE_AMERICHE", "parte": 1, "dopo": "AP8", "prima": "PIL8", "taglio_s": 2876.367, "fotogramma": 86291,
+   "motivo": "Nord America (arg. 7) e America Latina (arg. 8): copre 2 argomenti, dopo l'ultimo."}
+ ],
+ "attenzione_tagli": "Tagli già spostati di +0,033/+0,1 s rispetto al calcolo dalle durate delle voci; per gli argomenti 5-8 le pillole del video durano ~10,7 s più del calcolo (voci R/S diverse): usare SEMPRE i taglio_s qui sopra, misurati. Dopo ogni inserimento i tempi successivi slittano della durata della scena (voce + 4 s): ricalcolare o inserire in ordine di taglio_s (lo strumento inserisci_mappa.py lo fa).",
+ "mappa_finale_proposta": {"taglio_s": 3158.033, "tra": "RF (ripasso finale, fine 3158.03) e VER (verifica)",
+   "come": "Scena unica di ripasso: le 5 mappe intere una dopo l'altra (full.png, circa 6 s ciascuna) con una voce Kore che dice solo i titoli delle mappe. Non inventa contenuti. Decide la master (se serve, scrivo io il testo MAPPA_6_FINALE)."},
+ "spiegone": "Nessuno: la lezione ha una sola Parte, quindi niente spiegone."
+}

@@ -1,0 +1,430 @@
+{
+ "titolo_mappa": "Quali sono le macroaree della gastronomia europea?",
+ "carattere": 34,
+ "corpo_titolo": 40,
+ "larg_titolo": 1100,
+ "box": [
+  {
+   "id": "c",
+   "col": "pesca",
+   "titolo": "Gastronomia europea",
+   "righe": [],
+   "cx": 860,
+   "y": 84,
+   "voce": "La domanda: Quali sono le macroaree della gastronomia europea? Gastronomia europea.",
+   "ordine": 0
+  },
+  {
+   "id": "h1",
+   "col": "paglierino",
+   "titolo": "Penisola iberica",
+   "righe": [],
+   "cx": 190,
+   "y": 182,
+   "padre": "c",
+   "voce": "Penisola iberica.",
+   "ordine": 1
+  },
+  {
+   "id": "d1",
+   "col": "menta",
+   "titolo": null,
+   "righe": [
+    {
+     "t": "Spagna",
+     "l": -1
+    },
+    {
+     "t": "Paella",
+     "l": 0
+    },
+    {
+     "t": "Tortilla",
+     "l": 0
+    },
+    {
+     "t": "Gazpacho",
+     "l": 0
+    },
+    {
+     "t": "Jamón ibérico",
+     "l": 0
+    },
+    {
+     "t": "Chorizo",
+     "l": 0
+    },
+    {
+     "t": "Portogallo",
+     "l": -1
+    },
+    {
+     "t": "Bacalhau",
+     "l": 0
+    },
+    {
+     "t": "Caldo verde",
+     "l": 0
+    },
+    {
+     "t": "Francesinha",
+     "l": 0
+    },
+    {
+     "t": "Dolci",
+     "l": -1
+    },
+    {
+     "t": "Churros",
+     "l": 0
+    },
+    {
+     "t": "Torta di Santiago",
+     "l": 0
+    },
+    {
+     "t": "Pastéis de Belém",
+     "l": 0
+    }
+   ],
+   "cx_di": "h1",
+   "sotto": {
+    "id": "h1",
+    "gap": 24
+   },
+   "padre": "h1",
+   "voce": "Spagna: Paella, Tortilla, Gazpacho, Jamón ibérico, Chorizo. Portogallo: Bacalhau, Caldo verde, Francesinha. Dolci: Churros, Torta di Santiago, Pastéis de Belém.",
+   "ordine": 2
+  },
+  {
+   "id": "h2",
+   "col": "paglierino",
+   "titolo": "Isole britanniche",
+   "righe": [],
+   "cx": 565,
+   "y": 182,
+   "padre": "c",
+   "voce": "Isole britanniche.",
+   "ordine": 3
+  },
+  {
+   "id": "d2",
+   "col": "menta",
+   "titolo": null,
+   "righe": [
+    {
+     "t": "Piatti",
+     "l": -1
+    },
+    {
+     "t": "Fish and chips",
+     "l": 0
+    },
+    {
+     "t": "Scotch egg",
+     "l": 0
+    },
+    {
+     "t": "Cottage pie",
+     "l": 0
+    },
+    {
+     "t": "Sunday roast",
+     "l": 0
+    },
+    {
+     "t": "Dolci",
+     "l": -1
+    },
+    {
+     "t": "Crumble",
+     "l": 0
+    },
+    {
+     "t": "Christmas pudding",
+     "l": 0
+    },
+    {
+     "t": "Muffin",
+     "l": 0
+    },
+    {
+     "t": "Eton mess",
+     "l": 0
+    }
+   ],
+   "cx_di": "h2",
+   "sotto": {
+    "id": "h2",
+    "gap": 24
+   },
+   "padre": "h2",
+   "voce": "Piatti: Fish and chips, Scotch egg, Cottage pie, Sunday roast. Dolci: Crumble, Christmas pudding, Muffin, Eton mess.",
+   "ordine": 4
+  },
+  {
+   "id": "h3",
+   "col": "paglierino",
+   "titolo": "Francia",
+   "righe": [],
+   "cx": 935,
+   "y": 182,
+   "padre": "c",
+   "voce": "Francia.",
+   "ordine": 5
+  },
+  {
+   "id": "d3",
+   "col": "menta",
+   "titolo": null,
+   "righe": [
+    {
+     "t": "Ingredienti tipici",
+     "l": -1
+    },
+    {
+     "t": "Burro",
+     "l": 0
+    },
+    {
+     "t": "Formaggi",
+     "l": 0
+    },
+    {
+     "t": "Carni",
+     "l": 0
+    },
+    {
+     "t": "Baguette",
+     "l": 0
+    },
+    {
+     "t": "Piatti",
+     "l": -1
+    },
+    {
+     "t": "Quiche Lorraine",
+     "l": 0
+    },
+    {
+     "t": "Foie gras",
+     "l": 0
+    },
+    {
+     "t": "Bouillabaisse",
+     "l": 0
+    },
+    {
+     "t": "Coq au vin",
+     "l": 0
+    },
+    {
+     "t": "Bœuf bourguignon",
+     "l": 0
+    },
+    {
+     "t": "Ratatouille",
+     "l": 0
+    },
+    {
+     "t": "Pasticceria",
+     "l": -1
+    },
+    {
+     "t": "Macaron",
+     "l": 0
+    },
+    {
+     "t": "Éclair",
+     "l": 0
+    },
+    {
+     "t": "Madeleines",
+     "l": 0
+    },
+    {
+     "t": "Millefoglie",
+     "l": 0
+    }
+   ],
+   "cx_di": "h3",
+   "sotto": {
+    "id": "h3",
+    "gap": 24
+   },
+   "padre": "h3",
+   "voce": "Ingredienti tipici: Burro, Formaggi, Carni, Baguette. Piatti: Quiche Lorraine, Foie gras, Bouillabaisse, Coq au vin, Bœuf bourguignon, Ratatouille. Pasticceria: Macaron, Éclair, Madeleines, Millefoglie.",
+   "ordine": 6
+  },
+  {
+   "id": "h4",
+   "col": "paglierino",
+   "titolo": "Area mitteleuropea",
+   "righe": [],
+   "cx": 1300,
+   "y": 182,
+   "padre": "c",
+   "voce": "Area mitteleuropea.",
+   "ordine": 7
+  },
+  {
+   "id": "d4",
+   "col": "menta",
+   "titolo": null,
+   "righe": [
+    {
+     "t": "Paesi",
+     "l": -1
+    },
+    {
+     "t": "Germania",
+     "l": 0
+    },
+    {
+     "t": "Austria",
+     "l": 0
+    },
+    {
+     "t": "Slovenia",
+     "l": 0
+    },
+    {
+     "t": "Ungheria",
+     "l": 0
+    },
+    {
+     "t": "Repubblica Ceca",
+     "l": 0
+    },
+    {
+     "t": "Polonia",
+     "l": 0
+    },
+    {
+     "t": "Prodotti",
+     "l": -1
+    },
+    {
+     "t": "Bretzel",
+     "l": 0
+    },
+    {
+     "t": "Pane di segale",
+     "l": 0
+    },
+    {
+     "t": "Crauti",
+     "l": 0
+    },
+    {
+     "t": "Patate",
+     "l": 0
+    },
+    {
+     "t": "Selvaggina",
+     "l": 0
+    },
+    {
+     "t": "Dolci",
+     "l": -1
+    },
+    {
+     "t": "Sacher Torte",
+     "l": 0
+    },
+    {
+     "t": "Strudel",
+     "l": 0
+    },
+    {
+     "t": "Krapfen",
+     "l": 0
+    },
+    {
+     "t": "Stollen",
+     "l": 0
+    }
+   ],
+   "cx_di": "h4",
+   "sotto": {
+    "id": "h4",
+    "gap": 24
+   },
+   "padre": "h4",
+   "voce": "Paesi: Germania, Austria, Slovenia, Ungheria, Repubblica Ceca, Polonia. Prodotti: Bretzel, Pane di segale, Crauti, Patate, Selvaggina. Dolci: Sacher Torte, Strudel, Krapfen, Stollen.",
+   "ordine": 8
+  },
+  {
+   "id": "h5",
+   "col": "paglierino",
+   "titolo": "Area nord europea",
+   "righe": [],
+   "cx": 1690,
+   "y": 182,
+   "padre": "c",
+   "voce": "Area nord europea.",
+   "ordine": 9
+  },
+  {
+   "id": "d5",
+   "col": "menta",
+   "titolo": null,
+   "righe": [
+    {
+     "t": "Prodotti",
+     "l": -1
+    },
+    {
+     "t": "Salmone",
+     "l": 0
+    },
+    {
+     "t": "Aringhe",
+     "l": 0
+    },
+    {
+     "t": "Merluzzo",
+     "l": 0
+    },
+    {
+     "t": "Renna",
+     "l": 0
+    },
+    {
+     "t": "Alce",
+     "l": 0
+    },
+    {
+     "t": "Piatti e dolci",
+     "l": -1
+    },
+    {
+     "t": "Smørrebrød",
+     "l": 0
+    },
+    {
+     "t": "Tentazione di Jansson",
+     "l": 0
+    },
+    {
+     "t": "Kanelbulle",
+     "l": 0
+    },
+    {
+     "t": "Lussekatter",
+     "l": 0
+    }
+   ],
+   "cx_di": "h5",
+   "sotto": {
+    "id": "h5",
+    "gap": 24
+   },
+   "padre": "h5",
+   "voce": "Prodotti: Salmone, Aringhe, Merluzzo, Renna, Alce. Piatti e dolci: Smørrebrød, Tentazione di Jansson, Kanelbulle, Lussekatter.",
+   "ordine": 10
+  }
+ ],
+ "voce_nome": "MAPPA_1_GASTRONOMIA_EUROPEA",
+ "voce_testo": "La domanda: Quali sono le macroaree della gastronomia europea? Gastronomia europea. Penisola iberica. Spagna: Paella, Tortilla, Gazpacho, Jamón ibérico, Chorizo. Portogallo: Bacalhau, Caldo verde, Francesinha. Dolci: Churros, Torta di Santiago, Pastéis de Belém. Isole britanniche. Piatti: Fish and chips, Scotch egg, Cottage pie, Sunday roast. Dolci: Crumble, Christmas pudding, Muffin, Eton mess. Francia. Ingredienti tipici: Burro, Formaggi, Carni, Baguette. Piatti: Quiche Lorraine, Foie gras, Bouillabaisse, Coq au vin, Bœuf bourguignon, Ratatouille. Pasticceria: Macaron, Éclair, Madeleines, Millefoglie. Area mitteleuropea. Paesi: Germania, Austria, Slovenia, Ungheria, Repubblica Ceca, Polonia. Prodotti: Bretzel, Pane di segale, Crauti, Patate, Selvaggina. Dolci: Sacher Torte, Strudel, Krapfen, Stollen. Area nord europea. Prodotti: Salmone, Aringhe, Merluzzo, Renna, Alce. Piatti e dolci: Smørrebrød, Tentazione di Jansson, Kanelbulle, Lussekatter."
+}
