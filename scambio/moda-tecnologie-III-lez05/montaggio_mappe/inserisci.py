@@ -5,6 +5,7 @@ Fasi: scene (tempi + video delle mappe) -> monta (taglio sui fotogrammi chiave, 
 Con --segnaposto (senza --voci: rumore; con --voci: file di prova) le voci sono finte e l'uscita si chiama PROVA_*: serve solo a provare lo script, non si consegna.
 I file finiti restano in LAV/consegna: si copiano sul ramo revisione dopo aver guardato foglio e rapporto."""
 import argparse, base64, difflib, glob, hashlib, io, json, os, re, shutil, subprocess, sys, unicodedata
+os.environ['OMP_THREAD_LIMIT'] = '1'      # tesseract: con più fili si blocca quando la macchina è carica
 import numpy as np
 from PIL import Image
 QUI = os.path.dirname(os.path.abspath(__file__)); RADICE = os.path.dirname(QUI); sys.path.insert(0, QUI)
