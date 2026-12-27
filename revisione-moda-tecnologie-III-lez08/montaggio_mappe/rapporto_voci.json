@@ -1,0 +1,232 @@
+{
+ "MAPPA_1": {
+  "durata_s": 48.44,
+  "bordo_finale": 0.0,
+  "bordo_ok": true,
+  "parole_attese": 75,
+  "differenze": [
+   [
+    "",
+    "e"
+   ],
+   [
+    "occhio",
+    "chio"
+   ],
+   [
+    "pied de poule pied de coq",
+    "piede pol piedecock"
+   ],
+   [
+    "pied de poule",
+    "piedepool"
+   ],
+   [
+    "pigiama",
+    "pyjama"
+   ],
+   [
+    "seersucker",
+    "seer sacker"
+   ],
+   [
+    "millerighe",
+    "mille righe"
+   ]
+  ],
+  "tempi": {
+   "c": 0.0,
+   "t1": 7.04,
+   "l1": 9.47,
+   "t2": 17.41,
+   "l2": 19.73,
+   "t3": 27.24,
+   "l3": 29.72,
+   "t4": 36.56,
+   "l4": 37.75,
+   "t5": 40.49,
+   "l5": 42.15
+  },
+  "tempi_su_pausa": 10,
+  "segmenti": 11
+ },
+ "MAPPA_2": {
+  "durata_s": 30.01,
+  "bordo_finale": 0.0,
+  "bordo_ok": true,
+  "parole_attese": 34,
+  "differenze": [
+   [
+    "",
+    "e"
+   ],
+   [
+    "finestrato patchwork losanghe",
+    "fine strato batchwork losange"
+   ],
+   [
+    "vichy tovagliato",
+    "vishy vagliato"
+   ],
+   [
+    "filet",
+    "phile"
+   ],
+   [
+    "pizzo sangallo",
+    "san gallo"
+   ]
+  ],
+  "tempi": {
+   "c": 0.0,
+   "t1": 3.04,
+   "l1": 5.21,
+   "t2": 15.76,
+   "l2": 17.88,
+   "t3": 21.78,
+   "l3": 23.82
+  },
+  "tempi_su_pausa": 6,
+  "segmenti": 7
+ },
+ "MAPPA_3": {
+  "durata_s": 35.58,
+  "bordo_finale": 0.0,
+  "bordo_ok": true,
+  "parole_attese": 53,
+  "differenze": [
+   [
+    "peluche",
+    "peluce"
+   ],
+   [
+    "velour",
+    "velur"
+   ]
+  ],
+  "tempi": {
+   "c": 0.0,
+   "t1": 4.73,
+   "l1": 6.03,
+   "t2": 12.64,
+   "l2": 14.21,
+   "t3": 28.88,
+   "l3": 30.46
+  },
+  "tempi_su_pausa": 6,
+  "segmenti": 7
+ },
+ "MAPPA_4": {
+  "durata_s": 31.17,
+  "bordo_finale": 0.0,
+  "bordo_ok": true,
+  "parole_attese": 46,
+  "differenze": [
+   [
+    "spina",
+    "pina"
+   ],
+   [
+    "faille popeline chambray",
+    "file popelin chambre"
+   ],
+   [
+    "stretch",
+    ""
+   ],
+   [
+    "bielastici",
+    "bi elastici"
+   ],
+   [
+    "elastan",
+    "e la stand"
+   ]
+  ],
+  "tempi": {
+   "c": 0.0,
+   "t1": 3.71,
+   "l1": 5.14,
+   "t2": 12.01,
+   "l2": 13.16,
+   "t3": 15.58,
+   "l3": 18.37,
+   "t4": 24.92,
+   "l4": 26.68
+  },
+  "tempi_su_pausa": 8,
+  "segmenti": 9
+ },
+ "MAPPA_5": {
+  "durata_s": 36.49,
+  "bordo_finale": 0.0,
+  "bordo_ok": true,
+  "parole_attese": 47,
+  "differenze": [
+   [
+    "broccato",
+    "bruccato"
+   ],
+   [
+    "matelasse",
+    "matela se"
+   ],
+   [
+    "crepe",
+    ""
+   ],
+   [
+    "chine marocain satin goffrato picche",
+    "maroken gofrato pice"
+   ],
+   [
+    "bourette",
+    "burette"
+   ],
+   [
+    "tweed",
+    "twid"
+   ],
+   [
+    "gobelin",
+    "goblen"
+   ],
+   [
+    "chiffon",
+    "chifon"
+   ]
+  ],
+  "tempi": {
+   "c": 0.0,
+   "t1": 4.49,
+   "l1": 6.21,
+   "t2": 12.94,
+   "l2": 14.59,
+   "t3": 21.57,
+   "l3": 22.97,
+   "t4": 25.07,
+   "l4": 26.8,
+   "t5": 30.16,
+   "l5": 31.62
+  },
+  "tempi_su_pausa": 10,
+  "segmenti": 11
+ },
+ "MAPPA_FIN": {
+  "durata_s": 21.77,
+  "bordo_finale": 0.0311,
+  "bordo_ok": false,
+  "parole_attese": 55,
+  "differenze": [],
+  "tempi": {
+   "intro": 0.0,
+   "m1": 2.38,
+   "m2": 7.76,
+   "m3": 10.32,
+   "m4": 14.94,
+   "m5": 18.12
+  },
+  "tempi_su_pausa": 5,
+  "segmenti": 6
+ }
+}

@@ -1,5 +1,7 @@
 # RAPPORTO DI REVISIONE · Tecnologie dei materiali e dei processi produttivi e organizzativi della moda · «Tessuti» (tag moda-tecnologie-III-lez08)
 
+**Consegna attuale: v3 con le mappe della prof (vedi in fondo «Mappe inserite 27/12»). Le misure qui sotto sono della v1.**
+
 Una sola Parte: `Tecnologie_Lez8_Parte1_1080p.mp4` (a pezzi da 90 MB + sha256). Modello Gonna con la grafica di oggi.
 
 ## Misure (sul file finale)
@@ -14,7 +16,7 @@ Sigla · copertina (voce di benvenuto, nessun riquadro della prof) · 7 argoment
 
 ## Cosa manca di proposito (da regole)
 - **Compiti (v2, 16/12):** aggiunti in fondo alla Parte 1, dopo la sigla finale: intro «Compiti» di 3,5 s con jingle, poi i 5 compiti della prof letti dalla voce Kore `L8_COMPITI` (una sola voce), uno alla volta con bordo giallo, e la riga finale «Svolgi i compiti qui sotto e premi Consegna…». Il resto del video non è stato toccato (solo questo pezzo e la ricodifica finale per concat). `compiti.json` consegnato con il testo della prof.
-- **Mappe: nessuna.** Nel PDF e nel video della prof non ci sono mappe concettuali (solo testo e campioni): non le ho inventate (CLAUDE.md §6). Ogni argomento si chiude con pillola e quiz. Il «ripasso finale» è un riepilogo a schede (tecnologia, fibra, aspetto, peso, esempio finale), non una mappa e non ripete argomento per argomento: lo fanno le 7 pillole. Non ho usato le voci M1–M7. PDF mappe: non prodotto.
+- **[SUPERATO il 27/12: le mappe ritrovate sono inserite, vedi in fondo «Mappe inserite 27/12»]** Mappe: nessuna. Nel PDF e nel video della prof non ci sono mappe concettuali (solo testo e campioni): non le ho inventate (CLAUDE.md §6). Ogni argomento si chiude con pillola e quiz. Il «ripasso finale» è un riepilogo a schede (tecnologia, fibra, aspetto, peso, esempio finale), non una mappa e non ripete argomento per argomento: lo fanno le 7 pillole. Non ho usato le voci M1–M7. PDF mappe: non prodotto.
 - Spiegone: non serve (una sola Parte).
 
 ## Tabella dei pezzi della prof (tagli solo nelle pause)
@@ -58,3 +60,35 @@ Sincronismo labbra (scarto 0,04 s): per costruzione audio e video del tondo veng
 - Anomalia nel `compiti.json` del master: nel compito 5 il testo era «2 100𝑔/𝑚» (100 g/m² con l'esponente staccato). Sullo schermo e in `compiti.json` ho scritto «100 g/m²»; la voce dice «cento grammi al metro quadrato». Le altre parole sono quelle della prof. Il titolo del json è «Compiti» (senza numero di lezione, come da regola).
 - Sottotitoli, timeline e scheda rigenerati sul video finale (842 blocchi; «100 g/m²» nei sottotitoli).
 - **Non fatto:** la dispensa A4 non ha la pagina dei compiti (non richiesta dal master per questo giro): resta com'era, 146 pagine. Aggancio dei tempi dei singoli compiti alla voce: guardato su due fotogrammi, non su tutti i passaggi. Il resto del video è identico alla v1: non ricontrollato oltre il controllo rapido.
+
+## Mappe inserite 27/12 (v3)
+Le 5 mappe della prof, ritrovate il 27/12, sono state ridisegnate in vettoriale e inserite. La riga «Mappe: nessuna» qui sopra è **superata**. Il resto del video è copiato dalla v2 senza ricodifica; l'audio è stato unito e codificato una volta.
+
+| Mappa | Contenuto | Posizione | Perché |
+|---|---|---|---|
+| 1 | Classificazione dei tessuti e tessuti minuti/rigati | fine argomento 3, prima della pillola | copre gli argomenti 1, 2 e i rigati del 3: va dopo l'ultimo |
+| 2 | Tessuti a quadri e traforati | fine argomento 4 | copre i quadri del 3 e il 4 |
+| 3 | Tessuti a pelo | fine argomento 5 | corrisponde all'argomento 5 |
+| 4 | Tessuti a coste ed elasticizzati | fine argomento 7 | copre le coste del 6 e gli elasticizzati del 7 |
+| 5 | Tessuti operati, leggeri, increspati e rustici | fine argomento 7, dopo la 4 | copre gli operati del 6 e il resto del 7 |
+| finale | le 5 mappe intere in sequenza, con le loro domande | prima della verifica | mappa finale (§3.4): la prof non ne ha fatta una unica, non l'abbiamo inventata |
+
+Gli argomenti 1, 2 e 6 non hanno una mappa a fine argomento: i loro contenuti sono nelle mappe 1, 4 e 5.
+
+- **Titoli scritti da noi** (le mappe non hanno una domanda), con le parole della prof: «Come avviene la classificazione dei tessuti e quali sono i tessuti minuti e rigati?», «Quali sono i tessuti a quadri e traforati?», «Quali caratteristiche hanno i tessuti a pelo e quali sono i principali?», «Quali sono i tessuti a coste ed elasticizzati?», «Quali sono i tessuti operati, leggeri, increspati e rustici?».
+- **Refusi corretti:** «Barrè» → «Barré» (mappa 1, come già nelle card). Nessun altro.
+- **Lasciati come li scrive la prof** (nelle nostre card c'è l'altra forma): «Baiadera» (card «bayadère»), «Picché» (card «piqué»).
+- **Da far vedere alla prof:** nella mappa 1 «Varianti» (Pigiama, Seersucker) è collegata al centro e non a «Tessuti rigati», benché siano tessuti rigati; nella mappa 5 «Chine», «Marocain» e «Satin» sono voci separate (nella lezione sono tipi di crêpe). Non toccati. «Tartan» e «spina di pesce» non risultano, con queste parole, nelle card e nei sottotitoli della lezione.
+- **Scelte grafiche:** stessi riquadri, stessi collegamenti, stesse parole. Titoli in maiuscolo e minuscolo (§6), punta di freccia sui collegamenti (la prof usa linee semplici). «Varianti», «Tessuti rigati», «Tessuti ornamentali», «Tessuti leggeri» ed «Elasticizzati» stanno sopra il centro come nell'originale, con l'elenco di lato. L'elenco dei 15 tessuti a pelo è su due colonne. Colori per ruolo: pesca centro, paglierino titoli dei rami e criteri, menta elenchi di tessuti; celeste e lilla solo in legenda.
+- **Voci Kore** MAPPA_1–5 e MAPPA_FIN: solo parole delle mappe. Le parentesi e le barre sono lette «cioè», «o», «e». Trascritte e confrontate: tutte le parole ci sono; restano differenze di scrittura della trascrizione, soprattutto sui nomi stranieri («piede pool», «twid», «seer sacker»). **Pronuncia non ascoltata da me:** la trascrizione non basta a giudicarla.
+- **Voci corrette nel montaggio** (`montaggio_mappe/prepara_voci.py`), da far sapere alla master:
+  - in `MAPPA_2` e `MAPPA_4` mancava «Quali sono i» all'inizio; in `MAPPA_5` mancava tutta la domanda. Le tre domande, con le stesse parole, sono intere in `MAPPA_FIN` (stessa voce Kore della master): le ho prese da lì;
+  - `MAPPA_FIN` aveva in coda, dopo l'ultima parola (21,80–21,96 s), uno scoppio di rumore digitale: tolto.
+  - Bordi negli ultimi 50 ms: sotto 0,03 in tutte tranne `MAPPA_FIN` tagliata (0,031, coda naturale della parola); nel montaggio c'è la dissolvenza di 30 ms.
+- **Nomi delle voci in timeline:** MAP3, MAP4, MAP5, MAP7.1, MAP7.2, MAPF.
+- **Misure v3:** 66,1 min (3968,8 s, 119060 fotogrammi; attesi 119063: 3 in meno, come nella v2), 279 MB, −16,3 LUFS, picco −1,9 dBTP, controllo rapido **ESITO OK**, nessun errore di decodifica. Scatto dei 7 quiz: −0,019 s al massimo. Labbra e voce rispetto alla v2: nessuno spostamento sui 12 pezzi della prof (video misurato a passi di un fotogramma). Mappe tra −16,1 e −16,4 LUFS. Timbro della prof sul pezzo P6.1: −11,1 dB nella v3 e nella v2 con la stessa misura (limite −9/−20; metodo diverso da quello del rapporto v1).
+- **Durata:** 66,1 minuti, poco oltre i «circa 65» del §3.6. Lasciata in **una sola Parte**: decide la master.
+- **Compiti: controllati = master.** I 5 testi di `compiti.json` coincidono parola per parola con `mappe/compiti_cucina_tecnologie.json`. Titolo del json corretto in «Tessuti» (era «Compiti»). Nel video l'intro e l'etichetta dicono «Compiti» e il titolo «Tessuti» non compare su quella scheda: non rifatto.
+- **PDF delle mappe:** `Tecnologie_Lez8_Mappe.pdf`, 6 pagine A4 orizzontale, vettoriale con testo selezionabile; copertina come quella del video con «MAPPE». Nelle pagine del PDF il piè di pagina ha solo materia e numero di pagina.
+- **Sottotitoli** della v2 spostati ai nuovi tempi, più quelli delle mappe (non rifatti con `sub_finale.py`, che copre solo la voce del docente).
+- **Non verificato:** la dispensa A4 non ha pagine delle mappe (hanno il loro PDF) ed è quella della v1; il parlato della prof non è stato riascoltato. Nessuno ha riascoltato le voci delle mappe. Il controllo dell'agente separato (§11) su questa v3 **non è ancora stato fatto** al momento di questa consegna: ho guardato io il foglio dei fotogrammi e 36 fotogrammi delle mappe. La tabella dei tagli della prof non cambia.

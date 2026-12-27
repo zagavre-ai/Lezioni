@@ -41,9 +41,9 @@ def voce(n):
     src = f'{o.vox}/{n}.wav'; seg = json.load(open(f'{QUI}/segmenti_{n}.json')); raw = pcm(src, 1)[:, 0]
     bordo = float(np.abs(raw[-int(.05 * SR):]).max()); r = RAP[n] = {'durata_s': round(len(raw) / SR, 2), 'bordo_finale': round(bordo, 4), 'bordo_ok': bordo < .03}
     v16 = f'{OUT}/v16_{n}.wav'
-    if not os.path.exists(v16):  # guadagno lineare + limitatore: il timbro della voce non cambia
+    if not os.path.exists(v16):  # -19 in mono = -16 LUFS sui due canali; guadagno lineare + limitatore: il timbro della voce non cambia
         e = sh(['ffmpeg', '-v', 'info', '-i', src, '-af', 'ebur128', '-f', 'null', '-']).stderr; I = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', e)[-1])
-        sh(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', f'volume={-16 - I:.2f}dB,alimiter=limit=0.8:level=0,aresample=48000', '-ac', '1', v16])
+        sh(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', f'volume={-19 - I:.2f}dB,aresample=192000,alimiter=limit=0.7:level=0,aresample=48000', '-ac', '1', v16])
     x = pcm(v16, 1)[:, 0].copy(); x = x[:int(np.nonzero(np.abs(x) > .01)[0][-1]) + int(.12 * SR)].copy()  # via solo il silenzio in coda
     k = int(.03 * SR); x[:k] *= np.linspace(0, 1, k); x[-k:] *= np.linspace(1, 0, k)
     # parole attese con l'indice del segmento
