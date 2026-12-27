@@ -1,0 +1,237 @@
+{
+ "titolo": "Quali sono le nobilitazioni estetiche?",
+ "fs": 34,
+ "nodi": [
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 630,
+   "y": 639,
+   "w": 660,
+   "titolo": "Nobilitazioni estetiche"
+  },
+  {
+   "id": "ott",
+   "tipo": "conseguenze",
+   "x": 130,
+   "y": 501,
+   "w": 400,
+   "titolo": "Effetti ottici"
+  },
+  {
+   "id": "ott_e",
+   "tipo": "esempi",
+   "x": 140,
+   "y": 383,
+   "w": 380,
+   "righe": [
+    "Marezzatura"
+   ]
+  },
+  {
+   "id": "imp",
+   "tipo": "conseguenze",
+   "x": 710,
+   "y": 501,
+   "w": 500,
+   "titolo": "Impermeabilizzazione"
+  },
+  {
+   "id": "imp_e",
+   "tipo": "esempi",
+   "x": 770,
+   "y": 301,
+   "w": 380,
+   "righe": [
+    "- Ceratura",
+    "- Oleatura",
+    "- Gommatura"
+   ]
+  },
+  {
+   "id": "tri",
+   "tipo": "conseguenze",
+   "x": 1300,
+   "y": 501,
+   "w": 520,
+   "titolo": "Effetti tridimensionali"
+  },
+  {
+   "id": "tri_e",
+   "tipo": "esempi",
+   "x": 1230,
+   "y": 178,
+   "w": 660,
+   "righe": [
+    "Increspatura",
+    "- Crêpe",
+    "- Crépon",
+    "- Seersucker",
+    "Goffratura (froissé)",
+    "- Motivi tridimensionali permanenti"
+   ]
+  },
+  {
+   "id": "pul",
+   "tipo": "conseguenze",
+   "x": 110,
+   "y": 786,
+   "w": 440,
+   "titolo": "Pulizia e purezza"
+  },
+  {
+   "id": "pul_e",
+   "tipo": "esempi",
+   "x": 70,
+   "y": 904,
+   "w": 520,
+   "righe": [
+    "- Candeggio",
+    "- Carbonissaggio della lana"
+   ]
+  },
+  {
+   "id": "luc",
+   "tipo": "conseguenze",
+   "x": 690,
+   "y": 786,
+   "w": 540,
+   "titolo": "Lucentezza e resistenza"
+  },
+  {
+   "id": "luc_e",
+   "tipo": "esempi",
+   "x": 680,
+   "y": 904,
+   "w": 560,
+   "righe": [
+    "- Mercerizzazione",
+    "- Calandratura",
+    "- Calandratura a pillone (lino)"
+   ]
+  },
+  {
+   "id": "rif",
+   "tipo": "conseguenze",
+   "x": 1290,
+   "y": 786,
+   "w": 540,
+   "titolo": "Riflessione e levigatura"
+  },
+  {
+   "id": "rif_e",
+   "tipo": "esempi",
+   "x": 1330,
+   "y": 904,
+   "w": 460,
+   "righe": [
+    "- Pressatura a costine",
+    "- Lucidatura",
+    "- Chintz"
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "ott",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "ott",
+   "a": "ott_e",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "c",
+   "a": "imp",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "imp",
+   "a": "imp_e",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "c",
+   "a": "tri",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "tri",
+   "a": "tri_e",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "c",
+   "a": "pul",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "pul",
+   "a": "pul_e",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "luc",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "luc",
+   "a": "luc_e",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "rif",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "rif",
+   "a": "rif_e",
+   "da_lato": "b",
+   "a_lato": "t"
+  }
+ ],
+ "passi": [
+  [
+   "c"
+  ],
+  [
+   "pul",
+   "pul_e"
+  ],
+  [
+   "luc",
+   "luc_e"
+  ],
+  [
+   "rif",
+   "rif_e"
+  ],
+  [
+   "ott",
+   "ott_e"
+  ],
+  [
+   "imp",
+   "imp_e"
+  ],
+  [
+   "tri",
+   "tri_e"
+  ]
+ ]
+}

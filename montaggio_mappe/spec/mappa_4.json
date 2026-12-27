@@ -1,0 +1,167 @@
+{
+ "titolo": "Quali sono i finissaggi funzionali?",
+ "fs": 34,
+ "nodi": [
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 630,
+   "y": 598,
+   "w": 660,
+   "titolo": "Finissaggi funzionali"
+  },
+  {
+   "id": "cla",
+   "tipo": "chiave",
+   "x": 1190,
+   "y": 460,
+   "w": 620,
+   "titolo": "Classi commerciali antipiega"
+  },
+  {
+   "id": "cla_e",
+   "tipo": "esempi",
+   "x": 1270,
+   "y": 178,
+   "w": 460,
+   "righe": [
+    "- Lava e indossa",
+    "- Sgocciola e asciuga",
+    "- Easy-care",
+    "- Non iron",
+    "- Wrinkle free"
+   ]
+  },
+  {
+   "id": "pie",
+   "tipo": "chiave",
+   "x": 110,
+   "y": 745,
+   "w": 500,
+   "titolo": "Gestione delle pieghe"
+  },
+  {
+   "id": "pie_e",
+   "tipo": "esempi",
+   "x": 120,
+   "y": 863,
+   "w": 480,
+   "righe": [
+    "- Antipiega",
+    "- Resine ureiche",
+    "- Pressatura permanente",
+    "- Plissettature"
+   ]
+  },
+  {
+   "id": "tec",
+   "tipo": "chiave",
+   "x": 730,
+   "y": 745,
+   "w": 460,
+   "titolo": "Trattamenti tecnici"
+  },
+  {
+   "id": "tec_e",
+   "tipo": "esempi",
+   "x": 800,
+   "y": 863,
+   "w": 320,
+   "righe": [
+    "- Antistatico",
+    "- Antipilling"
+   ]
+  },
+  {
+   "id": "pro",
+   "tipo": "chiave",
+   "x": 1260,
+   "y": 745,
+   "w": 480,
+   "titolo": "Trattamenti protettivi"
+  },
+  {
+   "id": "pro_e",
+   "tipo": "esempi",
+   "x": 1310,
+   "y": 863,
+   "w": 380,
+   "righe": [
+    "- Antimuffa",
+    "- Antitarme",
+    "- Antiscorrimento"
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "cla",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "cla",
+   "a": "cla_e",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "c",
+   "a": "pie",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "pie",
+   "a": "pie_e",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "tec",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "tec",
+   "a": "tec_e",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "pro",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "pro",
+   "a": "pro_e",
+   "da_lato": "b",
+   "a_lato": "t"
+  }
+ ],
+ "passi": [
+  [
+   "c"
+  ],
+  [
+   "pie",
+   "pie_e"
+  ],
+  [
+   "tec",
+   "tec_e"
+  ],
+  [
+   "pro",
+   "pro_e"
+  ],
+  [
+   "cla",
+   "cla_e"
+  ]
+ ]
+}

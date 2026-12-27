@@ -1,0 +1,207 @@
+{
+ "titolo": "Quali sono gli scopi, le tecnologie e la durata della nobilitazione?",
+ "fs": 34,
+ "nodi": [
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 480,
+   "y": 535,
+   "w": 960,
+   "titolo": "Nobilitazione: scopi, tecnologie e durata"
+  },
+  {
+   "id": "dur",
+   "tipo": "date",
+   "x": 220,
+   "y": 408,
+   "w": 520,
+   "titolo": "Durata dei trattamenti"
+  },
+  {
+   "id": "dur_e",
+   "tipo": "date",
+   "x": 270,
+   "y": 173,
+   "w": 420,
+   "righe": [
+    "- Permanenti",
+    "- Durevoli",
+    "- Semidurevoli",
+    "- Temporanei"
+   ]
+  },
+  {
+   "id": "sis",
+   "tipo": "esempi",
+   "x": 1060,
+   "y": 408,
+   "w": 460,
+   "titolo": "Sistemi produttivi"
+  },
+  {
+   "id": "sis_e",
+   "tipo": "esempi",
+   "x": 1080,
+   "y": 214,
+   "w": 420,
+   "righe": [
+    "- Continui",
+    "- Discontinui",
+    "- Semicontinui"
+   ]
+  },
+  {
+   "id": "sco",
+   "tipo": "chiave",
+   "x": 90,
+   "y": 671,
+   "w": 420,
+   "titolo": "Scopo"
+  },
+  {
+   "id": "sco_e",
+   "tipo": "chiave",
+   "x": 40,
+   "y": 783,
+   "w": 520,
+   "righe": [
+    "Migliorare il tessuto in base a:",
+    "- composizione fibrosa",
+    "- effetto finale desiderato",
+    "- utilizzo del prodotto"
+   ]
+  },
+  {
+   "id": "tar",
+   "tipo": "conseguenze",
+   "x": 750,
+   "y": 671,
+   "w": 420,
+   "titolo": "Target finale"
+  },
+  {
+   "id": "tar_e",
+   "tipo": "conseguenze",
+   "x": 720,
+   "y": 783,
+   "w": 480,
+   "righe": [
+    "Modificare:",
+    "- aspetto esteriore",
+    "- stabilità dimensionale",
+    "- pelo",
+    "- mano",
+    "- usabilità del tessuto"
+   ]
+  },
+  {
+   "id": "tec",
+   "tipo": "esempi",
+   "x": 1310,
+   "y": 671,
+   "w": 500,
+   "titolo": "Tecnologie impiegate"
+  },
+  {
+   "id": "tec_e",
+   "tipo": "esempi",
+   "x": 1230,
+   "y": 783,
+   "w": 660,
+   "righe": [
+    "- A umido",
+    "- A secco",
+    "- Fisiche (termiche e meccaniche)",
+    "- Chimiche (resine, enzimi, ausiliari)"
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "dur",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "dur",
+   "a": "dur_e",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "c",
+   "a": "sis",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "sis",
+   "a": "sis_e",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "c",
+   "a": "sco",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "sco",
+   "a": "sco_e",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "tar",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "tar",
+   "a": "tar_e",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "tec",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "tec",
+   "a": "tec_e",
+   "da_lato": "b",
+   "a_lato": "t"
+  }
+ ],
+ "passi": [
+  [
+   "c"
+  ],
+  [
+   "sco",
+   "sco_e"
+  ],
+  [
+   "tar",
+   "tar_e"
+  ],
+  [
+   "tec",
+   "tec_e"
+  ],
+  [
+   "dur",
+   "dur_e"
+  ],
+  [
+   "sis",
+   "sis_e"
+  ]
+ ]
+}

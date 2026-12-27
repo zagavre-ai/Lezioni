@@ -1,0 +1,256 @@
+{
+ "titolo": "Come si fanno il controllo qualità e la sicurezza?",
+ "fs": 34,
+ "nodi": [
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 610,
+   "y": 638,
+   "w": 700,
+   "titolo": "Controllo qualità e sicurezza"
+  },
+  {
+   "id": "nor",
+   "tipo": "chiave",
+   "x": 50,
+   "y": 523,
+   "w": 380,
+   "titolo": "Norme tecniche"
+  },
+  {
+   "id": "nor_e",
+   "tipo": "esempi",
+   "x": 30,
+   "y": 256,
+   "w": 420,
+   "righe": [
+    "- UNI (Italia)",
+    "- DIN (Germania)",
+    "- ISO (internazionale)",
+    "- EN ISO (europea e internazionale)"
+   ]
+  },
+  {
+   "id": "sos",
+   "tipo": "chiave",
+   "x": 470,
+   "y": 523,
+   "w": 440,
+   "titolo": "Sostanze pericolose"
+  },
+  {
+   "id": "sos_e",
+   "tipo": "esempi",
+   "x": 480,
+   "y": 297,
+   "w": 420,
+   "righe": [
+    "- Formaldeide",
+    "- Coloranti azoici",
+    "- Silice da sabbiatura dei jeans"
+   ]
+  },
+  {
+   "id": "sic",
+   "tipo": "chiave",
+   "x": 1170,
+   "y": 523,
+   "w": 480,
+   "titolo": "Sicurezza sul lavoro"
+  },
+  {
+   "id": "sic_e",
+   "tipo": "esempi",
+   "x": 935,
+   "y": 174,
+   "w": 950,
+   "colonne": [
+    [
+     "Rischi",
+     "- Calore e vapore",
+     "- Pavimenti bagnati",
+     "- Sostanze chimiche"
+    ],
+    [
+     "DPI, cioè dispositivi di protezione individuale",
+     "- Stivali PVC (polivinilcloruro)/ nitrile",
+     "- Occhiali",
+     "- Mascherine",
+     "- Aspirazione fumi"
+    ]
+   ]
+  },
+  {
+   "id": "sol",
+   "tipo": "chiave",
+   "x": 100,
+   "y": 762,
+   "w": 460,
+   "titolo": "Solidità del colore"
+  },
+  {
+   "id": "sol_e",
+   "tipo": "esempi",
+   "x": 40,
+   "y": 865,
+   "w": 580,
+   "righe": [
+    "Valuta:",
+    "- scolorimento",
+    "- migrazione del colore",
+    "- resistenza all'uso e ai lavaggi"
+   ]
+  },
+  {
+   "id": "val",
+   "tipo": "chiave",
+   "x": 690,
+   "y": 762,
+   "w": 540,
+   "titolo": "Strumenti di valutazione"
+  },
+  {
+   "id": "val_e",
+   "tipo": "esempi",
+   "x": 750,
+   "y": 865,
+   "w": 420,
+   "righe": [
+    "- Scala dei grigi",
+    "- Scala dei blu",
+    "- Striscia multifibra"
+   ]
+  },
+  {
+   "id": "lab",
+   "tipo": "chiave",
+   "x": 1260,
+   "y": 762,
+   "w": 540,
+   "titolo": "Strumenti di laboratorio"
+  },
+  {
+   "id": "lab_e",
+   "tipo": "esempi",
+   "x": 1230,
+   "y": 865,
+   "w": 600,
+   "colonne": [
+    [
+     "- Crock-meter",
+     "- Perspirometro",
+     "- Linitest"
+    ],
+    [
+     "- Solarbox",
+     "- Dinamometro",
+     "- Martindale"
+    ]
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "nor",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "nor",
+   "a": "nor_e",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "c",
+   "a": "sos",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "sos",
+   "a": "sos_e",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "c",
+   "a": "sic",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "sic",
+   "a": "sic_e",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "c",
+   "a": "sol",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "sol",
+   "a": "sol_e",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "val",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "val",
+   "a": "val_e",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "lab",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "lab",
+   "a": "lab_e",
+   "da_lato": "b",
+   "a_lato": "t"
+  }
+ ],
+ "passi": [
+  [
+   "c"
+  ],
+  [
+   "sol",
+   "sol_e"
+  ],
+  [
+   "val",
+   "val_e"
+  ],
+  [
+   "lab",
+   "lab_e"
+  ],
+  [
+   "nor",
+   "nor_e"
+  ],
+  [
+   "sos",
+   "sos_e"
+  ],
+  [
+   "sic",
+   "sic_e"
+  ]
+ ]
+}

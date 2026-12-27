@@ -1,0 +1,179 @@
+{
+ "titolo": "Quali sono i trattamenti per antirestringimento, pelo e mano?",
+ "fs": 34,
+ "nodi": [
+  {
+   "id": "c",
+   "tipo": "centrale",
+   "x": 500,
+   "y": 557,
+   "w": 800,
+   "titolo": "Antirestringimento, pelo e mano"
+  },
+  {
+   "id": "man",
+   "tipo": "chiave",
+   "x": 1280,
+   "y": 419,
+   "w": 440,
+   "titolo": "Mano del tessuto"
+  },
+  {
+   "id": "man_e",
+   "tipo": "esempi",
+   "x": 1130,
+   "y": 178,
+   "w": 740,
+   "righe": [
+    "- Apprettatura",
+    "- Nanotecnologie",
+    "- Effetto loto",
+    "- Proprietà autopulenti e antibatteriche"
+   ]
+  },
+  {
+   "id": "lan",
+   "tipo": "chiave",
+   "x": 60,
+   "y": 704,
+   "w": 500,
+   "titolo": "Trattamenti per la lana"
+  },
+  {
+   "id": "lan_e",
+   "tipo": "esempi",
+   "x": 90,
+   "y": 822,
+   "w": 440,
+   "righe": [
+    "- Cloraggio",
+    "- Decatissaggio",
+    "- Follatura",
+    "- Trattamento London",
+    "- Superwash"
+   ]
+  },
+  {
+   "id": "veg",
+   "tipo": "chiave",
+   "x": 600,
+   "y": 704,
+   "w": 600,
+   "titolo": "Trattamenti per fibre vegetali"
+  },
+  {
+   "id": "veg_e",
+   "tipo": "esempi",
+   "x": 700,
+   "y": 822,
+   "w": 400,
+   "righe": [
+    "- Sanforizzazione",
+    "- Ramatura",
+    "- Trubenissaggio",
+    "- Vaporissaggio"
+   ]
+  },
+  {
+   "id": "pel",
+   "tipo": "chiave",
+   "x": 1290,
+   "y": 704,
+   "w": 500,
+   "titolo": "Lavorazione del pelo"
+  },
+  {
+   "id": "pel_e",
+   "tipo": "esempi",
+   "x": 1190,
+   "y": 822,
+   "w": 700,
+   "colonne": [
+    [
+     "- Cardatura",
+     "- Garzatura",
+     "- Spazzolatura",
+     "- Cimatura",
+     "- Pressatura"
+    ],
+    [
+     "- Elettrizzatura",
+     "- Ratinatura",
+     "- Bruciapelo (gasatura)",
+     "- Smerigliatura"
+    ]
+   ]
+  }
+ ],
+ "archi": [
+  {
+   "da": "c",
+   "a": "man",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "man",
+   "a": "man_e",
+   "da_lato": "t",
+   "a_lato": "b"
+  },
+  {
+   "da": "c",
+   "a": "lan",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "lan",
+   "a": "lan_e",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "veg",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "veg",
+   "a": "veg_e",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "c",
+   "a": "pel",
+   "da_lato": "b",
+   "a_lato": "t"
+  },
+  {
+   "da": "pel",
+   "a": "pel_e",
+   "da_lato": "b",
+   "a_lato": "t"
+  }
+ ],
+ "passi": [
+  [
+   "c"
+  ],
+  [
+   "lan",
+   "lan_e"
+  ],
+  [
+   "veg",
+   "veg_e"
+  ],
+  [
+   "pel",
+   "pel_e"
+  ],
+  [
+   "man",
+   "man_e"
+  ]
+ ]
+}
