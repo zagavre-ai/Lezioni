@@ -127,5 +127,10 @@ Compiti: controllati = master (i 5 testi coincidono con `compiti_cucina_tecnolog
 
 ### NON verificato
 - La **pronuncia** dei nomi stranieri non è stata ascoltata da una persona: solo trascritta. Da ascoltare: chintz, seersucker, crêpe, crépon, froissé, «riflessione e levigatura» (Parte 1, da 35:50 circa).
-- Il **controllo dell'agente separato (§11)** non è compreso in queste misure, che sono di chi ha montato.
+- Il controllo dell'agente separato (§11) è fatto (27/12): vedi sotto.
 - Le **dispense A4** sono quelle di prima: non contengono le mappe, che hanno il loro PDF (`Mappe_Tecnologie_Lez7_A4.pdf`).
+
+## Controllo dell'agente separato (§11), 27/12
+Esito: **nessun difetto bloccante** sui file della consegna. Controllati OK: sha256 dei pezzi (ricalcolati), formato 1920×1080 30 fps, fotogrammi = durata × 30, peso < 400 MB, controllo rapido ESITO OK su entrambe le Parti, timeline con MAP tra approfondimento e pillola, piè di pagina solo materia e «Pagina N», schede blu, Figtree, card ≤ 3, mappe a 34 px (legenda 28 px), compiti.json = master, quiz e verifica, sottotitoli, PDF delle mappe (6 pagine A4 orizzontali, copertina con «MAPPE», nessun nome del docente né numero di lezione), confronto delle 5 mappe con gli originali (stessi riquadri, collegamenti e parole).
+Difetti non bloccanti: (1) Glossario Parte 2 a 43:24: la card «Degrado» tocca il fondo di «Mano del tessuto», leggibile, fuori dalle scene nuove; (2) dispense A4: contenuto su due terzi della pagina e bianco dell'acquerello sul bordo di alcune card (Parte 1); (3) sottotitoli: mancano su approfondimento 5, pillola 5, glossario e ripasso finale (Parte 1) e su verifica e compiti (Parte 2); (4) `titolo` nelle schede di pubblicazione «Nobilitazione · Parte 1/2», non il titolo esatto; la copertina del PDF mappe riporta anche «Tecnico Sistema Moda · III anno» come la dispensa.
+Non verificato: pronuncia dei nomi stranieri (nessun ascolto), sincronia labbra/voce non rimisurata, bordo giallo su 10 punti non fatto a campione, timbro con il metodo del 12/12 (Parte 2 a −20,4 dB, appena oltre il limite −20), schermate ferme oltre 90 s (il json non lo copre).
