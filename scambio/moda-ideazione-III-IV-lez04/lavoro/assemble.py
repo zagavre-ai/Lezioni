@@ -42,17 +42,17 @@ def main(final='final.mp4'):
         wav=f'{W}/tmp/{n}_a.wav'
         g=0
         if n.startswith('D'): g=prof_gain(n)
-        subprocess.run(['ffmpeg','-v','error','-y','-i',p,'-vn','-ac','2','-ar','48000','-af',f'volume={g:.2f}dB,alimiter=limit=0.89:level=disabled','-t',f'{d:.3f}',wav],check=True)
         vp=f'{W}/tmp/{n}_v.mp4'
         subprocess.run(['ffmpeg','-v','error','-y','-i',p,'-an','-vf','fps=30,scale=1920:1080,format=yuv420p','-frames:v',str(int(round(d*30))),'-c:v','libx264','-preset','veryfast','-crf','17',vp],check=True)
         dv=probe(vp); 
+        subprocess.run(['ffmpeg','-v','error','-y','-i',p,'-vn','-ac','2','-ar','48000','-af',f'volume={g:.2f}dB,alimiter=limit=0.89:level=disabled,apad=whole_dur={dv:.4f}','-t',f'{dv:.4f}',wav],check=True)
         tl.append([n,round(t,3),round(dv,3)]); t+=dv; vl.append(vp); al.append(wav)
         prev=n
     open(f'{W}/tmp/v.txt','w').write(''.join(f"file '{x}'\n" for x in vl))
     open(f'{W}/tmp/a.txt','w').write(''.join(f"file '{x}'\n" for x in al))
     subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{W}/tmp/a.txt','-c','copy',f'{W}/tmp/all.wav'],check=True)
     L=lufs(f'{W}/tmp/all.wav'); gg=-16-L; print('LUFS',L,'gain',gg)
-    subprocess.run(['ffmpeg','-v','error','-y','-i',f'{W}/tmp/all.wav','-af',f'volume={gg:.2f}dB,alimiter=limit=0.89:level=disabled','-ar','48000',f'{W}/tmp/all_n.wav'],check=True)
+    subprocess.run(['ffmpeg','-v','error','-y','-i',f'{W}/tmp/all.wav','-af',f'volume={gg:.2f}dB,alimiter=limit=0.89:level=disabled,aresample=192000,alimiter=limit=0.84:attack=1:release=30:level=disabled,aresample=48000','-ar','48000',f'{W}/tmp/all_n.wav'],check=True)
     subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{W}/tmp/v.txt','-i',f'{W}/tmp/all_n.wav','-map','0:v','-map','1:a','-c:v','libx264','-preset','veryfast','-crf','19','-r','30','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',final],check=True)
     json.dump(tl,open(f'{W}/timeline.json','w'))
     print('durata',probe(final),'finale',round(t,2))

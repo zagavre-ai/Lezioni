@@ -25,7 +25,15 @@ def sent_starts(n,sents):
     return out
 def img(name):
     p=f'{W}/img_ia/{name}.png'
-    if os.path.exists(p): return p
+    if os.path.exists(p):
+        c=f'{W}/img_ia/{name}_c.png'
+        if not os.path.exists(c):
+            from PIL import Image,ImageChops
+            im=Image.open(p).convert('RGB'); bg=Image.new('RGB',im.size,(255,255,255))
+            d=ImageChops.difference(im,bg).convert('L').point(lambda v:255 if v>30 else 0); bb=d.getbbox()
+            m=int(0.04*max(im.size)); bb=(max(bb[0]-m,0),max(bb[1]-m,0),min(bb[2]+m,im.size[0]),min(bb[3]+m,im.size[1]))
+            im.crop(bb).save(c)
+        return c
     ph=f'{W}/img_ia/{name}_ph.png'
     if not os.path.exists(ph):
         from PIL import Image,ImageDraw
@@ -58,7 +66,7 @@ def finish(name,html,dur,events,voices,jingles=(),pad=0.0):
 BG='''<div id="bg" style="position:absolute;inset:0;overflow:hidden"></div>'''
 DKJS='''function bgf(t){const b=document.getElementById('bg');if(!b.dataset.i){b.dataset.i=1;for(let i=0;i<7;i++){const d=document.createElement('div');d.style.cssText=`position:absolute;border-radius:50%;background:rgba(255,230,0,${0.05+0.03*(i%3)});width:${260+i*70}px;height:${260+i*70}px;left:${(i*330)%1900}px;top:${(i*170)%900}px`;b.appendChild(d)}}
 [...b.children].forEach((d,i)=>{d.style.transform=`translate(${Math.sin(t*0.5+i)*50}px,${Math.cos(t*0.4+i*1.7)*40}px)`})}'''
-def scene_T(n,titolo,page,dur=4.7):
+def scene_T(n,titolo,page,dur=3.6):
     body=f'''<div class="dk" style="position:absolute;inset:0"></div>{BG}<div id="a" style="position:absolute;left:140px;top:300px;font:700 30px FigB;letter-spacing:.16em;color:#FFE600;opacity:0">ARGOMENTO {n} DI 4</div>
 <div id="t" style="position:absolute;left:136px;top:370px;width:1500px;font:800 112px/1.05 Bri;color:#fff;opacity:0">{H.escape(titolo)}</div>
 <div style="position:absolute;left:60px;bottom:22px;font:700 20px FigB;color:#9DB4E6;letter-spacing:.04em">{MAT} · Pagina {page}</div>'''
@@ -76,7 +84,7 @@ def scene_PON(n,page):
     body=f'''<div class="dk" style="position:absolute;inset:0"></div>{BG}<div id="t" style="position:absolute;left:140px;top:430px;width:1600px;font:800 104px/1.05 Bri;color:#fff;opacity:0">Torniamo dalla professoressa</div>'''
     js=DKJS+'function render(t){if(t<0)t=2;bgf(t);show("t",0.2,t,0.6)}'
     p=eng.write_html(f'PON{n}',body,js); return finish(f'PON{n}',p,dur,[0],[('PONTE',0.3)])
-def scene_R(n,titolo,lines,page,tail=2.5):
+def scene_R(n,titolo,lines,page,tail=1.8):
     vn=f'R{n}'; d=vdur(vn); st=sent_starts(vn,['Ripassiamo:']+lines)[1:]
     off=0.9; dur=off+d+tail
     li=''.join(f'<div id="l{i}" style="margin:0 0 18px;padding:14px 34px;border-radius:16px;border:3px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);font:500 44px/1.3 FigM;color:#fff;opacity:0;width:1500px">{H.escape(x)}</div>' for i,x in enumerate(lines))
@@ -92,7 +100,7 @@ const on=!still&&t>=s&&t<E[i];e.style.borderColor=on?'#FFE600':'rgba(255,255,255
     return finish(f'R{n}',p,dur,ev,[(vn,off)],[('repaso.wav',0)])
 
 def scene_cover(page=1):
-    d=vdur('BENV'); off=1.0; dur=off+d+2.5
+    d=vdur('BENV'); off=1.0; dur=off+d+1.8
     args=[('La civiltà cretese e la sua società',''),("L'abbigliamento della civiltà minoica",''),('La civiltà micenea e il suo costume civile',''),("L'equipaggiamento militare miceneo",'')]
     sn=['Benvenuti','Oggi parliamo','Vedremo la civiltà cretese','l\'abbigliamento','la civiltà micenea','e l\'equipaggiamento']
     li=''.join(f'<div id="l{i}" style="margin:0 0 6px;opacity:0;font:400 40px/1.6 Fig"><span style="display:inline-block;width:54px;height:54px;border:3px solid #0B1530;border-radius:50%;text-align:center;line-height:48px;margin-right:14px;font-size:34px">{i+1}</span><b style="font-family:FigB">{H.escape(a[0])}</b></div>' for i,a in enumerate(args))
@@ -145,7 +153,7 @@ def scene_M(n,titolo,center,nodes,key,page,tail=4.0):
     ns=[1]+[x.get('ns',1) for x in order]   # frasi per unità (domanda,centro,...)
     ns[1]=1
     tot=sum(ns); assert tot==len(sents),(key,tot,len(sents),[s[:20] for s in sents])
-    st=sent_starts(key,sents); off=0.8; dur=off+d+4.5+0.5
+    st=sent_starts(key,sents); off=0.8; dur=off+d+4.3
     # tempo di inizio e fine di ogni nodo
     idx=1;NT=[]
     for k,x in enumerate(order):
@@ -168,7 +176,7 @@ def scene_M(n,titolo,center,nodes,key,page,tail=4.0):
  NT.forEach((s,i)=>{{const e=document.getElementById('N'+i);const p=still?1:ease((t-s[0]+0.25)/0.4);e.style.opacity=p;e.style.transform=`translateY(${{still?0:12*(1-p)}}px)`;e.classList.toggle('hl',!still&&t>=s[0]-0.05&&t<s[1]);
  const l=document.getElementById('L'+i);if(l)l.setAttribute('opacity',still?1:ease((t-s[0]+0.55)/0.4))}})}}'''
     p=eng.write_html(f'M{n}',body,js,css); ev=[0.2]+[x for s in NT for x in s]
-    return finish(f'M{n}',p,dur,ev,[(key,off)],[])
+    return finish(f'M{n}',p,dur,ev,[(key,off)],[('repaso.wav',off+d+0.2)])
 
 def conn(a,b):
     """tratto da riquadro a a riquadro b, tagliato sui bordi"""
@@ -248,7 +256,7 @@ def mapdefs():
 GLT=[("Civiltà minoica","la civiltà cretese, dal nome del mitico re Minosse"),("Zoolatria","attribuzione di caratteri divini ad animali, come il toro e il serpente"),("Lineare A","scrittura sillabica non ancora decifrata, incisa su tavolette d'argilla"),("Lineare B","scrittura più tarda, sillabica e ideografica, decifrata"),("Astuccio penico","elemento primordiale dell'abbigliamento maschile cretese"),("Perizoma","gonnellino avvolto intorno alla vita"),("Volants","le balze della gonna"),("Gonna a campana","la gonna più antica, resa rigida da telai interni in metallo o giunchi"),("Acropoli","la parte più alta della città, dove sorge il palazzo reale"),("Tholos","tomba sotterranea a cupola, per i sovrani"),("Schinieri","protezioni delle gambe, in feltro, cuoio o bronzo")]
 def scene_GL(page):
     d=vdur('GL'); sents=re.split(r'(?<=[.?!])\s+',VT['GL'].strip()); assert len(sents)==1+len(GLT),len(sents)
-    st=sent_starts('GL',sents)[1:]; off=0.8; dur=off+d+2.0
+    st=sent_starts('GL',sents)[1:]; off=0.8; dur=off+d+1.8
     S=[off+x for x in st]; E=S[1:]+[off+d+0.6]
     cs=''.join(f'<div class="card" id="g{i}" style="position:absolute;width:880px;padding:8px 22px;font-size:28px;line-height:1.2;opacity:0;left:{60+(i//6)*940}px;top:{185+(i%6)*140}px;height:130px"><b style="font:700 32px FigB;color:#2060AF">{H.escape(t)}</b><br>{H.escape(x[0].upper()+x[1:])}.</div>' for i,(t,x) in enumerate(GLT))
     body=f'<div class="k">GLOSSARIO</div><div class="rule"></div><div class="ttl">Le parole chiave della lezione</div>{cs}<div class="foot">{MAT} · Pagina {page}</div>'
@@ -256,8 +264,8 @@ def scene_GL(page):
     p=eng.write_html('GL',body,js); return finish('GL',p,dur,[0]+S+E,[('GL',off)],[('repaso.wav',0)])
 def scene_RF(n,titolo,page,mapfile):
     vn=f'R{n}'; d=vdur(vn); off=0.8; dur=off+d+1.5
-    body=f'''<div class="k">RIPASSO FINALE</div><div class="rule"></div><div class="ttl">{H.escape(titolo)}</div>
-<img id="m" src="file://{mapfile}" style="position:absolute;left:260px;top:170px;width:1400px;height:787px;object-fit:contain;border:3px solid #CBD5E1;border-radius:12px;box-shadow:0 6px 18px rgba(80,90,110,.2);opacity:0"><div class="foot">{MAT} · Pagina {page}</div>'''
+    body=f'''<div style="position:absolute;left:0;top:0;width:1920px;height:1020px;overflow:hidden;background:#fff"><img id="m" src="file://{mapfile}" style="position:absolute;left:0;top:0;width:1920px;height:1080px;opacity:0"></div>
+<div style="position:absolute;left:0;top:0;width:700px;height:56px;background:#fff"></div><div class="k">RIPASSO FINALE</div><div class="foot">{MAT} · Pagina {page}</div>'''
     js="function render(t){const s=t<0;document.getElementById('m').style.opacity=s?1:ease((t-0.3)/0.6)}"
     p=eng.write_html(f'RF{n}',body,js); return finish(f'RF{n}',p,dur,[0.3],[(vn,off)],[('repaso.wav',0)])
 def scene_card(name,label,titolo,sub,page,jingle,joff,dur):
@@ -273,7 +281,7 @@ def scene_COMPITI(page):
     d=vdur('COMPITI'); sents=re.split(r'(?<=[.?!])\s+',VT['COMPITI'].strip())
     # frasi: 0 intro, poi (etichetta, domanda) x5, poi finale
     assert len(sents)==1+10+1,len(sents)
-    st=sent_starts('COMPITI',sents); off=0.8; dur=off+d+2.5
+    st=sent_starts('COMPITI',sents); off=0.8; dur=off+d+1.8
     S=[off+st[2+2*i-1+0] for i in range(5)]  # inizio etichetta "Primo compito."
     S=[off+st[1+2*i] for i in range(5)]
     fin=off+st[11]; E=S[1:]+[fin]
