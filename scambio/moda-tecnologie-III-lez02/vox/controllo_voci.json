@@ -241,5 +241,19 @@
   "modello": "gemini-3.8-flash-tts",
   "bordo_50ms": 0.0,
   "esito": "OK"
+ },
+ "MAPPA_4_filatura": {
+  "r": 0.991,
+  "durata": 57.91,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5_sicurezza": {
+  "r": 0.983,
+  "durata": 106.54,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
