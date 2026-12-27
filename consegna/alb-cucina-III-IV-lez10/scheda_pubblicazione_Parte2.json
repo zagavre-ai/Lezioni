@@ -1,0 +1,133 @@
+{
+ "materia": "Laboratorio dei servizi enogastronomici · Settore Cucina",
+ "titolo": "Il ristorante · Parte 2",
+ "durata_s": 3444.86,
+ "argomenti": [
+  {
+   "n": 4,
+   "titolo": "Food cost e determinazione del prezzo",
+   "inizio_s": 112.163,
+   "quiz_s": 1249.53
+  },
+  {
+   "n": 5,
+   "titolo": "Innovazione, produzione ed economia circolare",
+   "inizio_s": 1384.745,
+   "quiz_s": 2681.79
+  }
+ ],
+ "quiz": {
+  "Q4": {
+   "title": "QUIZ · Food cost e determinazione del prezzo",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "n": 1,
+     "domanda": "Che cos'è il food cost?",
+     "opzioni": [
+      "Il costo del personale",
+      "Il costo degli ingredienti di ogni portata",
+      "Le spese generali"
+     ],
+     "corretta": 1
+    },
+    {
+     "n": 2,
+     "domanda": "Su quale peso si calcola il costo degli ingredienti?",
+     "opzioni": [
+      "Sul peso lordo",
+      "Sul peso dell'imballo",
+      "Sulla parte edibile, cioè netta"
+     ],
+     "corretta": 2
+    },
+    {
+     "n": 3,
+     "domanda": "Nel metodo a coefficiente fisso, le materie prime incidono sul costo totale per circa:",
+     "opzioni": [
+      "Il 35%",
+      "Il 50%",
+      "Il 15%"
+     ],
+     "corretta": 0
+    },
+    {
+     "n": 4,
+     "domanda": "Con un food cost di 2,40 euro, la proporzione 2,40 × 100 / 35 dà un costo totale di:",
+     "opzioni": [
+      "8,22 euro",
+      "6,85 euro",
+      "1,37 euro"
+     ],
+     "corretta": 1
+    },
+    {
+     "n": 5,
+     "domanda": "Quale di queste è una configurazione del food cost?",
+     "opzioni": [
+      "Food cost minimo",
+      "Food cost relativo",
+      "Food cost standard"
+     ],
+     "corretta": 2
+    }
+   ]
+  },
+  "Q5": {
+   "title": "QUIZ · Innovazione, produzione ed economia circolare",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "n": 1,
+     "domanda": "Quante sono le fasi di creazione di un nuovo piatto?",
+     "opzioni": [
+      "Tre",
+      "Cinque",
+      "Sette"
+     ],
+     "corretta": 1
+    },
+    {
+     "n": 2,
+     "domanda": "La cottura a bassa temperatura cuoce a temperature che non superano:",
+     "opzioni": [
+      "140 °C",
+      "65 °C",
+      "100 °C"
+     ],
+     "corretta": 2
+    },
+    {
+     "n": 3,
+     "domanda": "Nel cook & chill l'abbattimento avviene a:",
+     "opzioni": [
+      "+3 °C",
+      "−18 °C",
+      "+65 °C"
+     ],
+     "corretta": 0
+    },
+    {
+     "n": 4,
+     "domanda": "La reazione di Maillard avviene durante le cotture oltre:",
+     "opzioni": [
+      "65 °C",
+      "100 °C",
+      "140 °C"
+     ],
+     "corretta": 2
+    },
+    {
+     "n": 5,
+     "domanda": "Che cos'è l'economia circolare?",
+     "opzioni": [
+      "Trasformare il ciclo dello scarto in un circolo continuo",
+      "Produrre solo rifiuti da smaltire",
+      "Acquistare più merci possibili"
+     ],
+     "corretta": 0
+    }
+   ]
+  }
+ }
+}

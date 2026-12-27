@@ -1,0 +1,587 @@
+{
+ "quiz": [
+  {
+   "argomento": 1,
+   "n": 1,
+   "voce": "QZ1_1",
+   "domanda": "Che cosa si intende per qualità totale?",
+   "opzioni": [
+    "Solo la qualità dell'alimento prodotto",
+    "La qualità dell'alimento e dell'intero servizio, dalla prenotazione all'uscita del cliente",
+    "Il controllo dei prezzi dei fornitori"
+   ],
+   "corretta": 1
+  },
+  {
+   "argomento": 1,
+   "n": 2,
+   "voce": "QZ1_2",
+   "domanda": "Quale di queste è una delle cinque tipologie di qualità?",
+   "opzioni": [
+    "Qualità percepita",
+    "Qualità nascosta",
+    "Qualità ridotta"
+   ],
+   "corretta": 0
+  },
+  {
+   "argomento": 1,
+   "n": 3,
+   "voce": "QZ1_3",
+   "domanda": "Che cosa significa customer focus?",
+   "opzioni": [
+    "Controllo costante",
+    "Cooperazione tra gli operatori",
+    "Priorità al cliente"
+   ],
+   "corretta": 2
+  },
+  {
+   "argomento": 1,
+   "n": 4,
+   "voce": "QZ1_4",
+   "domanda": "Che cos'è il budget?",
+   "opzioni": [
+    "Il bilancio di previsione",
+    "Il contratto collettivo nazionale",
+    "L'analisi dei punti di forza e di debolezza"
+   ],
+   "corretta": 0
+  },
+  {
+   "argomento": 1,
+   "n": 5,
+   "voce": "QZ1_5",
+   "domanda": "Che cos'è un mansionario?",
+   "opzioni": [
+    "L'organizzazione dei turni",
+    "Il documento scritto che specifica funzioni e compiti di ogni figura",
+    "Il contratto collettivo nazionale del lavoro"
+   ],
+   "corretta": 1
+  },
+  {
+   "argomento": 2,
+   "n": 1,
+   "voce": "QZ2_1",
+   "domanda": "Chi è il primo responsabile della sicurezza?",
+   "opzioni": [
+    "Il datore di lavoro",
+    "Il cuoco",
+    "Il cliente"
+   ],
+   "corretta": 0
+  },
+  {
+   "argomento": 2,
+   "n": 2,
+   "voce": "QZ2_2",
+   "domanda": "Che cos'è il DVR?",
+   "opzioni": [
+    "Il documento di trasporto",
+    "Il documento di valutazione dei rischi",
+    "Il dispositivo di protezione individuale"
+   ],
+   "corretta": 1
+  },
+  {
+   "argomento": 2,
+   "n": 3,
+   "voce": "QZ2_3",
+   "domanda": "Quanto dura la formazione obbligatoria per il settore alimentare, a basso rischio?",
+   "opzioni": [
+    "Quattro ore",
+    "Sedici ore",
+    "Otto ore"
+   ],
+   "corretta": 2
+  },
+  {
+   "argomento": 2,
+   "n": 4,
+   "voce": "QZ2_4",
+   "domanda": "Per quanto tempo si sciacqua un'ustione con acqua fredda corrente?",
+   "opzioni": [
+    "Almeno dieci minuti",
+    "Trenta secondi",
+    "Mai con l'acqua"
+   ],
+   "corretta": 0
+  },
+  {
+   "argomento": 2,
+   "n": 5,
+   "voce": "QZ2_5",
+   "domanda": "Qual è il numero unico europeo di emergenza?",
+   "opzioni": [
+    "118",
+    "115",
+    "112"
+   ],
+   "corretta": 2
+  },
+  {
+   "argomento": 3,
+   "n": 1,
+   "voce": "QZ3_1",
+   "domanda": "Che cosa significa FIFO?",
+   "opzioni": [
+    "First in first out: il primo che entra è il primo che esce",
+    "Last in first out: l'ultimo che entra è il primo che esce",
+    "Il primo che arriva è l'ultimo a essere pagato"
+   ],
+   "corretta": 0
+  },
+  {
+   "argomento": 3,
+   "n": 2,
+   "voce": "QZ3_2",
+   "domanda": "Che cos'è lo stock-out?",
+   "opzioni": [
+    "L'eccedenza a magazzino",
+    "La mancata vendita per assenza di prodotto",
+    "Il documento di trasporto"
+   ],
+   "corretta": 1
+  },
+  {
+   "argomento": 3,
+   "n": 3,
+   "voce": "QZ3_3",
+   "domanda": "Latte: 30 litri al giorno, 5 giorni di approvvigionamento, 40 litri di scorta di sicurezza. Qual è il punto di riordino?",
+   "opzioni": [
+    "150 litri",
+    "70 litri",
+    "190 litri"
+   ],
+   "corretta": 2
+  },
+  {
+   "argomento": 3,
+   "n": 4,
+   "voce": "QZ3_4",
+   "domanda": "Quale metodo di valutazione dello stock è il più diffuso?",
+   "opzioni": [
+    "Il lifo",
+    "Il cmp, cioè il costo medio ponderato",
+    "Il fifo"
+   ],
+   "corretta": 1
+  },
+  {
+   "argomento": 3,
+   "n": 5,
+   "voce": "QZ3_5",
+   "domanda": "Che cosa certifica il DDT?",
+   "opzioni": [
+    "Le caratteristiche della merce",
+    "Il pagamento della merce",
+    "Lo stipendio del magazziniere"
+   ],
+   "corretta": 0
+  },
+  {
+   "argomento": 4,
+   "n": 1,
+   "voce": "QZ4_1",
+   "domanda": "Che cos'è il food cost?",
+   "opzioni": [
+    "Il costo del personale",
+    "Il costo degli ingredienti di ogni portata",
+    "Le spese generali"
+   ],
+   "corretta": 1
+  },
+  {
+   "argomento": 4,
+   "n": 2,
+   "voce": "QZ4_2",
+   "domanda": "Su quale peso si calcola il costo degli ingredienti?",
+   "opzioni": [
+    "Sul peso lordo",
+    "Sul peso dell'imballo",
+    "Sulla parte edibile, cioè netta"
+   ],
+   "corretta": 2
+  },
+  {
+   "argomento": 4,
+   "n": 3,
+   "voce": "QZ4_3",
+   "domanda": "Nel metodo a coefficiente fisso, le materie prime incidono sul costo totale per circa:",
+   "opzioni": [
+    "Il 35%",
+    "Il 50%",
+    "Il 15%"
+   ],
+   "corretta": 0
+  },
+  {
+   "argomento": 4,
+   "n": 4,
+   "voce": "QZ4_4",
+   "domanda": "Con un food cost di 2,40 euro, la proporzione 2,40 × 100 / 35 dà un costo totale di:",
+   "opzioni": [
+    "8,22 euro",
+    "6,85 euro",
+    "1,37 euro"
+   ],
+   "corretta": 1
+  },
+  {
+   "argomento": 4,
+   "n": 5,
+   "voce": "QZ4_5",
+   "domanda": "Quale di queste è una configurazione del food cost?",
+   "opzioni": [
+    "Food cost minimo",
+    "Food cost relativo",
+    "Food cost standard"
+   ],
+   "corretta": 2
+  },
+  {
+   "argomento": 5,
+   "n": 1,
+   "voce": "QZ5_1",
+   "domanda": "Quante sono le fasi di creazione di un nuovo piatto?",
+   "opzioni": [
+    "Tre",
+    "Cinque",
+    "Sette"
+   ],
+   "corretta": 1
+  },
+  {
+   "argomento": 5,
+   "n": 2,
+   "voce": "QZ5_2",
+   "domanda": "La cottura a bassa temperatura cuoce a temperature che non superano:",
+   "opzioni": [
+    "140 °C",
+    "65 °C",
+    "100 °C"
+   ],
+   "corretta": 2
+  },
+  {
+   "argomento": 5,
+   "n": 3,
+   "voce": "QZ5_3",
+   "domanda": "Nel cook & chill l'abbattimento avviene a:",
+   "opzioni": [
+    "+3 °C",
+    "−18 °C",
+    "+65 °C"
+   ],
+   "corretta": 0
+  },
+  {
+   "argomento": 5,
+   "n": 4,
+   "voce": "QZ5_4",
+   "domanda": "La reazione di Maillard avviene durante le cotture oltre:",
+   "opzioni": [
+    "65 °C",
+    "100 °C",
+    "140 °C"
+   ],
+   "corretta": 2
+  },
+  {
+   "argomento": 5,
+   "n": 5,
+   "voce": "QZ5_5",
+   "domanda": "Che cos'è l'economia circolare?",
+   "opzioni": [
+    "Trasformare il ciclo dello scarto in un circolo continuo",
+    "Produrre solo rifiuti da smaltire",
+    "Acquistare più merci possibili"
+   ],
+   "corretta": 0
+  }
+ ],
+ "verifica": [
+  {
+   "n": 1,
+   "voce": "VF_01",
+   "domanda": "Quali sono i sei pilastri fondamentali (modello delle 6c) su cui si basa il successo aziendale all'interno di un sistema volto alla qualità totale?",
+   "opzioni": [
+    "Competence (competenza), commitment (impegno), cleaning (pulizia), co-operation (cooperazione), culture (cultura aziendale) e control (controllo costante).",
+    "Commitment (impegno), cleaning (pulizia), culinary skills (competenze culinarie), coordination (coordinamento), contract (contratto) e community (comunità).",
+    "Communication (comunicazione), coordination (coordinamento), cost reduction (riduzione dei costi), continuous improvement (miglioramento continuo), commitment (impegno) e customer focus (priorità al cliente).",
+    "Creativity (creatività), control (controllo costante), collaboration (collaborazione), customization (personalizzazione), compliance (conformità) e cash flow (flusso di cassa).",
+    "Commitment (impegno), culture (cultura aziendale), continuous improvement (miglioramento continuo), co-operation (cooperazione), customer focus (priorità al cliente) e control (controllo costante).",
+    "Certification (certificazione), continuous improvement (miglioramento continuo), cooking (cottura), culture (cultura aziendale), convenience (convenienza) e cost (costo)."
+   ],
+   "corretta": 4
+  },
+  {
+   "n": 2,
+   "voce": "VF_02",
+   "domanda": "Che cos'è l'Action Plan (piano d'azione) nella gestione manageriale di un ristorante e come si sviluppa?",
+   "opzioni": [
+    "È un protocollo di emergenza e di primo soccorso da attivare esclusivamente in caso di infortuni fisici o incendi gravi nei locali di cucina.",
+    "È uno schema operativo che fissa gli obiettivi aziendali a breve, medio o lungo termine, sviluppandosi attraverso fasi che includono l'analisi di partenza, la SWOT analysis, la formulazione delle strategie e il controllo finale.",
+    "È un piano operativo focalizzato unicamente sulla definizione delle ricette standardizzate del menu e sulla determinazione del food cost massimo ammesso.",
+    "È un modulo amministrativo facoltativo compilato dai caporeparto per richiedere l'approvazione immediata di prodotti alimentari stagionali o pregiati.",
+    "È lo schema grafico dei turni di servizio settimanali utilizzato per organizzare le ore di presenza dei collaboratori in sala e in cucina.",
+    "È un documento contabile obbligatorio per legge che registra unicamente le transazioni finanziarie giornaliere e mensili effettuate con i fornitori esterni."
+   ],
+   "corretta": 1
+  },
+  {
+   "n": 3,
+   "voce": "VF_03",
+   "domanda": "Qual è la definizione corretta dello strumento del budget (bilancio di previsione) nell'impresa ristorativa?",
+   "opzioni": [
+    "È il bilancio consuntivo annuale che analizza l'andamento delle spese generali e le perdite effettive registrate negli ultimi cinque anni di attività.",
+    "È la riserva minima di denaro liquido depositata nella cassaforte dell'economato per far fronte a pagamenti immediati in caso di acquisti speculative.",
+    "È un registro facoltativo sul quale il magazziniere deve annotare cronologicamente i movimenti giornalieri di carico e scarico delle merci.",
+    "È un moltiplicatore invariato da applicare a tutti i piatti presenti nel menu per calcolare in modo approssimativo il prezzo di vendita finale.",
+    "È il documento ufficiale allegato al DVR che specifica analiticamente le funzioni, i compiti e i mansionari di ogni singola figura professionale dell'albergo.",
+    "È lo strumento della programmazione aziendale rivolto al breve periodo che evidenzia gli obiettivi economici e finanziari da realizzare nell'esercizio successivo, indicando le risorse da impiegare."
+   ],
+   "corretta": 5
+  },
+  {
+   "n": 4,
+   "voce": "VF_04",
+   "domanda": "Quali sono i compiti principali della figura del Food & Beverage Manager all'interno di un'impresa ristorativa di grandi dimensioni?",
+   "opzioni": [
+    "Gestire unicamente il servizio di accoglienza dei clienti in sala, la disposizione fisica dei tavoli e le prenotazioni telefoniche ed elettroniche.",
+    "Ricoprire il ruolo di primo responsabile esterno per la redazione del DVR e per la formazione sulla sicurezza sul lavoro dei dipendenti.",
+    "Supervisionare esclusivamente la pulizia dei locali cucina, la manutenzione delle cappe di aspirazione e il lavaggio manuale dei coltelli.",
+    "Pianificare, coordinare e controllare tutte le azioni e le fasi di lavoro del settore ristorazione, collaborando direttamente con la direzione e con i singoli caporeparto.",
+    "Compilare quotidianamente i registri obbligatori di carico e scarico della merce e verificare la temperatura delle confezioni al ricevimento.",
+    "Occuparsi esclusivamente dell'acquisto delle bevande alcoliche, della gestione della cantina e del servizio dei vini ai tavoli dei clienti."
+   ],
+   "corretta": 3
+  },
+  {
+   "n": 5,
+   "voce": "VF_05",
+   "domanda": "Che cosa si intende per mansionario nell'organizzazione del personale del ristorante?",
+   "opzioni": [
+    "Un documento scritto che specifica analiticamente le funzioni e i compiti di ogni singola figura professionale affinché ogni dipendente sappia esattamente cosa deve fare.",
+    "Un foglio plastificato obbligatorio da appendere in cucina contenente i numeri di telefono del soccorso sanitario e dei vigili del fuoco.",
+    "Il contratto collettivo nazionale di categoria che stabilisce la retribuzione minima oraria dei dipendenti a tempo determinato.",
+    "Un modulo riassuntivo che indica il consumo medio giornaliero delle referenze alimentari stoccate nei locali di magazzino.",
+    "Il registro delle presenze giornaliere sul quale i lavoratori annotano l'orario di inizio e fine del proprio turno di lavoro.",
+    "Lo schema grafico che descrive unicamente i livelli gerarchici dell'azienda, senza dettagli sui compiti operativi delle singole figure professionali."
+   ],
+   "corretta": 0
+  },
+  {
+   "n": 6,
+   "voce": "VF_06",
+   "domanda": "Che cos'è il CCNL nel settore ristorativo e quali parametri definisce solitamente in merito alla durata del lavoro?",
+   "opzioni": [
+    "È la normativa sanitaria nazionale che stabilisce i requisiti minimi strutturali e igienici per l'impianto di ventilazione della cucina.",
+    "È il piano di sicurezza aziendale che impone corsi formativi obbligatori di sedici ore complessive con aggiornamento biennale per tutti i lavoratori.",
+    "È il contratto collettivo nazionale del lavoro che disciplina i rapporti, le mansioni e gli orari nel settore, prevedendo solitamente contratti da 36 o 40 ore settimanali.",
+    "È un accordo aziendale facoltativo che prevede un massimo di 24 ore di lavoro settimanale strutturato esclusivamente su turno unico.",
+    "È il documento fiscale obbligatorio che deve accompagnare le merci durante il loro trasporto dal magazzino del fornitore al ristorante.",
+    "È la specifica tecnica ministeriale che impone l'obbligo di possedere porte REI resistenti al fuoco per cucine di qualsiasi dimensione."
+   ],
+   "corretta": 2
+  },
+  {
+   "n": 7,
+   "voce": "VF_07",
+   "domanda": "Quale normativa disciplina in Italia la tutela dei lavoratori e promuove la prevenzione degli infortuni sul lavoro nel settore alimentare?",
+   "opzioni": [
+    "Il codice civile italiano nella sezione relativa alla gestione delle scorte e ai metodi di valutazione CMP, FIFO e LIFO.",
+    "Il Testo Unico sulla Sicurezza sul Lavoro (TUSL), ovvero il D.Lgs. n. 81/2008.",
+    "La direttiva ministeriale sulle tecnologie innovative che regola l'uso in sicurezza del food printing 3D.",
+    "Il regolamento regionale sull'igiene degli alimenti e sull'autocontrollo basato sul sistema HACCP.",
+    "La legge fiscale nazionale che definisce i moduli obbligatori come il DDT, la fattura e la nota di accredito.",
+    "La normativa antincendio per le cucine professionali con potenzialità termica superiore a 30.000 Kcal."
+   ],
+   "corretta": 1
+  },
+  {
+   "n": 8,
+   "voce": "VF_08",
+   "domanda": "Che cos'è il DVR (Documento di Valutazione dei Rischi) e quali elementi deve necessariamente contenere?",
+   "opzioni": [
+    "È la scheda tecnica fornita dal produttore chimico che descrive esclusivamente le modalità d'uso e di diluizione di detergenti e disinfettanti.",
+    "È il modulo compilato dal medico competente dopo un infortunio grave, utilizzato per giustificare le assenze del lavoratore.",
+    "È un documento firmato dai soggetti della sicurezza che analizza i pericoli aziendali, contiene una relazione sui criteri adottati, indica le misure di prevenzione e protezione e prevede un programma di azioni migliorative.",
+    "La dichiarazione di conformità rilasciata dall'installatore dell'impianto elettrico e dell'impianto di ventilazione della cucina.",
+    "Il registro amministrativo nel quale il Food & Beverage manager inserisce i costi fissi per affitti, assicurazioni e software.",
+    "Il piano di evacuazione esposto al pubblico che traccia graficamente la posizione degli estintori e le uscite di sicurezza."
+   ],
+   "corretta": 2
+  },
+  {
+   "n": 9,
+   "voce": "VF_09",
+   "domanda": "Come si articola il percorso formativo obbligatorio sulla sicurezza sul lavoro stabilito dal Testo Unico per i lavoratori del settore alimentare (classificato a basso rischio)?",
+   "opzioni": [
+    "Ha una durata complessiva di otto ore, suddiviso in quattro ore di formazione generale e quattro ore di formazione specifica.",
+    "È composto da un addestramento pratico di trentadue ore focalizzato esclusivamente sulle manovre di primo soccorso e antincendio.",
+    "Ha una durata complessiva di sei ore, da aggiornare annualmente tramite corsi teorici organizzati fuori dall'orario di lavoro.",
+    "Si articola in dodici ore di formazione generale e due ore di formazione specifica sui rischi fisici derivanti dall'uso dei coltelli.",
+    "Prevede un percorso di quaranta ore incentrato interamente sull'ergonomia e sulla corretta movimentazione manuale dei carichi pesanti.",
+    "Prevede un modulo teorico-pratico di sedici ore, da svolgersi interamente online prima dell'inizio delle attività produttive."
+   ],
+   "corretta": 0
+  },
+  {
+   "n": 10,
+   "voce": "VF_10",
+   "domanda": "Con quale cadenza e attraverso quali modalità deve essere aggiornata la formazione obbligatoria sulla sicurezza dei lavoratori nel settore della ristorazione?",
+   "opzioni": [
+    "Ogni cinque anni (cadenza quinquennale) attraverso sessioni di sei ore da svolgersi obbligatoriamente durante l'orario di lavoro.",
+    "Ogni tre anni mediante un modulo di aggiornamento di dodici ore da seguire interamente in modalità e-learning asincrona.",
+    "Con cadenza semestrale attraverso un addestramento di quattro ore registrato direttamente all'interno del mansionario aziendale.",
+    "Con cadenza quinquennale tramite un corso pratico di dieci ore valutato e firmato esclusivamente dal medico competente.",
+    "Ogni due anni mediante una verifica scritta di tre ore gestita direttamente dal rappresentante dei lavoratori per la sicurezza (RLS).",
+    "Con cadenza annuale attraverso una sessione di otto ore da organizzare nei giorni festivi o durante i periodi di chiusura del locale."
+   ],
+   "corretta": 0
+  },
+  {
+   "n": 11,
+   "voce": "VF_11",
+   "domanda": "Secondo i requisiti strutturali e di igiene dei locali, come devono essere realizzate le pareti della cucina di un ristorante?",
+   "opzioni": [
+    "Devono essere tinteggiate con vernice idrorepellente fino al soffitto, senza requisiti specifici di resistenza al fuoco.",
+    "Devono essere lasciate in cemento armato a vista per garantire una maggiore resistenza termica ed evitare il distacco di calcinacci.",
+    "Devono essere isolate acusticamente con pannelli in sughero o legno grezzo per ridurre l'inquinamento acustico delle attrezzature.",
+    "Devono essere rivestite con piastrelle in ceramica porosa provviste di fughe larghe fino a un'altezza massima di un metro e mezzo.",
+    "Devono presentare fori di ventilazione aperti direttamente verso l'esterno per facilitare il ricambio d'aria naturale continuo.",
+    "Devono essere rivestite con materiale lavabile e ignifugo fino all'altezza di due metri."
+   ],
+   "corretta": 5
+  },
+  {
+   "n": 12,
+   "voce": "VF_12",
+   "domanda": "Qual è la funzione specifica e il requisito di sicurezza della parete esplodente all'interno di una cucina professionale?",
+   "opzioni": [
+    "È uno schermo protettivo mobile in metallo e vetro temperato da posizionare davanti al fry top durante il servizio.",
+    "Serve a isolare ermeticamente la zona lavaggio dalla zona cottura per impedire il passaggio di vapori, fumi e gas combusti.",
+    "Deve confinare con uno spazio aperto verso l'esterno per permettere il cedimento controllato in caso di onde d'urto causate da esplosioni.",
+    "Rappresenta la bussola a due porte che impedisce l'accesso diretto degli insetti e degli animali infestanti dall'esterno.",
+    "È una parete interna rivestita di materiali fonoassorbenti per assorbire i rumori molesti causati dall'uso delle lavastoviglie.",
+    "È una barriera dotata di rilevatori di fumo che si sgancia automaticamente in presenza di un principio di incendio sull'area di cottura."
+   ],
+   "corretta": 2
+  },
+  {
+   "n": 13,
+   "voce": "VF_13",
+   "domanda": "Quali sono le corrette azioni di primo soccorso da compiere immediatamente per trattare un lavoratore che ha subito un'ustione?",
+   "opzioni": [
+    "Applicare immediatamente uno strato abbondante di pomata o crema lenitiva, coprire con cotone idrofilo e fasciare strettamente.",
+    "Coprire interamente l'ustione con ghiaccio secco per almeno trenta minuti consecutivi per bloccare la distruzione dei tessuti.",
+    "Avvolgere immediatamente la zona colpita in una benda orlata asciutta senza effettuare alcun tipo di lavaggio preventivo.",
+    "Rimuovere con cautela i vestiti non aderenti alla pelle e sciacquare la parte colpita con acqua fredda corrente per almeno dieci minuti, evitando l'uso di pomate o unguenti.",
+    "Rimuovere con forza tutti i vestiti, compresi quelli eventualmente incollati alla lesione, e strofinare con disinfettante alcolico.",
+    "Immergere la parte ustionata in una vasca riempita con acqua saponata tiepida e applicare un laccio emostatico a monte dell'ustione."
+   ],
+   "corretta": 3
+  },
+  {
+   "n": 14,
+   "voce": "VF_14",
+   "domanda": "Qual è la differenza sostanziale tra le strategie di approvvigionamento speculative e quelle just in time nella gestione economica del ristorante?",
+   "opzioni": [
+    "Le speculative sono vietate dal codice civile, mentre il just in time rappresenta l'unico metodo ammesso per calcolare il bilancio.",
+    "Le speculative prevedono l'acquisto di merci approfittando di prezzi di mercato particolarmente vantaggiosi, mentre il just in time punta a ricevere le merci il giorno stesso del consumo senza accumulare scorte.",
+    "Le speculative si concentrano solo su prodotti non deperibili, mentre il just in time riguarda unicamente le carni e i pesci freschi.",
+    "Le speculative servono per evitare lo stock-out a breve termine, mentre il just in time serve per accumulare un overstock stagionale.",
+    "Le speculative richiedono l'uso esclusivo di e-commerce o e-tailer, mentre il just in time si affida solo a magazzini cash & carry.",
+    "Le speculative escludono l'uso dei consorzi di acquisto, mentre il just in time si basa unicamente su scorte di sicurezza tradizionali."
+   ],
+   "corretta": 1
+  },
+  {
+   "n": 15,
+   "voce": "VF_15",
+   "domanda": "Quali controlli analitici deve effettuare il magazziniere durante la fase di ricevimento delle merci per garantire la corretta gestione del magazzino?",
+   "opzioni": [
+    "Controllare unicamente se il prezzo riportato sulla fattura del fornitore coincide con il budget mensile approvato dal Food & Beverage Manager.",
+    "Pesare accuratamente lo scarto effettivo delle materie prime grezze prima di provvedere al loro stoccaggio nei frigoriferi.",
+    "Verificare che tutti i prodotti in entrata siano posizionati sui ripiani seguendo rigorosamente l'ordine inverso del metodo LIFO.",
+    "Registrare la scadenza di tutte le referenze deperibili sul giornale di magazzino utilizzando esclusivamente i codici a barre o i QR code.",
+    "Controllare che tutte le confezioni alimentari siano in sacchetti termoresistenti specifici per la cottura a bassa temperatura.",
+    "Verificare analiticamente lo stato delle confezioni, la temperatura tramite termometro nel rispetto dei parametri HACCP, l'etichettatura e la corrispondenza del peso con il DDT."
+   ],
+   "corretta": 5
+  },
+  {
+   "n": 16,
+   "voce": "VF_16",
+   "domanda": "Secondo il codice civile, come si differenziano i metodi di valutazione economica del magazzino denominati CMP, FIFO e LIFO?",
+   "opzioni": [
+    "Il CMP viene impiegato esclusivamente per i prodotti deperibili; il FIFO per i prodotti congelati; il LIFO per le merci stoccate in consorzi di acquisto.",
+    "Il CMP attribuisce ai prodotti il costo medio ponderato considerandoli come un insieme indistinto; il FIFO attribuisce ai prodotti in giacenza l'ultimo costo; il LIFO attribuisce il primo costo sopportato.",
+    "Il CMP valuta le uscite di magazzino in ordine inverso rispetto alle entrate; il FIFO considera le merci indistinte; il LIFO segue l'ordine cronologico.",
+    "Il CMP è un moltiplicatore fisso applicato al prezzo del piatto; il FIFO serve a calcolare il reorder point; il LIFO considera la percentuale di scarto edibile.",
+    "Il CMP richiede l'uso obbligatorio di lettori ottici; il FIFO si applica solo alle scorte speculative; il LIFO è utilizzato per calcolare l'overstock.",
+    "Il CMP attribuisce alle referenze il costo massimo ammesso; il FIFO attribuisce il costo standard; il LIFO si basa sul calcolo del food cost attuale."
+   ],
+   "corretta": 1
+  },
+  {
+   "n": 17,
+   "voce": "VF_17",
+   "domanda": "In un bilancio equilibrato di un'impresa ristorativa, quali percentuali di incidenza hanno mediamente le materie prime, le risorse umane e le spese generali?",
+   "opzioni": [
+    "Le materie prime incidono per il 30%, le risorse umane per il 40% e le spese generali per il 30%.",
+    "Le materie prime incidono per il 35%, le risorse umane per il 50% e le spese generali per il 15%.",
+    "Le materie prime incidono per il 45%, le risorse umane per il 45% e le spese generali per il 10%.",
+    "Le materie prime incidono per il 20%, le risorse umane per il 60% e le spese generali per il 20%.",
+    "Le materie prime incidono per il 50%, le risorse umane per il 30% e le spese generali per il 20%.",
+    "Le materie prime incidono per il 15%, le risorse umane per il 70% e le spese generali per il 15%."
+   ],
+   "corretta": 1
+  },
+  {
+   "n": 18,
+   "voce": "VF_18",
+   "domanda": "Quali sono le differenze definitorie tra i concetti di decorazioni e guarnizioni nell'allestimento e presentazione dei piatti?",
+   "opzioni": [
+    "Le decorazioni si realizzano esclusivamente tramite intaglio di frutta (carving), mentre le guarnizioni si producono tramite stampanti 3D.",
+    "Le decorazioni devono essere ridotte nelle quantità per lasciare protagonista il cibo, mentre le guarnizioni possono coprire l'intero piatto.",
+    "Le decorazioni sono sempre calde e cotte, mentre le guarnizioni sono elementi ornamentali freddi o non commestibili usati solo per vetrine e buffet.",
+    "Le decorazioni aggiungono consistenze per testare le ricette provvisorie, mentre le guarnizioni servono esclusivamente ad abbellire i buffet.",
+    "Le decorazioni sono composte unicamente da erbe aromatiche e salse tiepide, mentre le guarnizioni includono sculture artistiche di burro e ghiaccio.",
+    "Le decorazioni abbelliscono il piatto, possono essere non commestibili e non sono sempre a contatto con la pietanza, mentre le guarnizioni sono elementi edibili integrati nel piatto che aggiungono sapori, odori, colori e consistenze."
+   ],
+   "corretta": 5
+  },
+  {
+   "n": 19,
+   "voce": "VF_19",
+   "domanda": "Qual è la differenza fondamentale, a livello di temperature e stoccaggio, tra i sistemi organizzativi Cook & chill e Cook & freeze?",
+   "opzioni": [
+    "Il Cook & chill prevede la cottura e l'abbattimento immediato a temperatura positiva (+3 °C) con conservazione fino a 5 giorni, mentre il Cook & freeze prevede l'abbattimento e lo stoccaggio a temperatura negativa (-18 °C).",
+    "Il Cook & chill si applica esclusivamente alle verdure crude per conservarle fresche, mentre il Cook & freeze si utilizza solo per le carni speculative.",
+    "Il Cook & chill si realizza esclusivamente bagnomaria o in forni a vapore, mentre il Cook & freeze richiede l'uso dell'evaporatore rotante.",
+    "Il Cook & chill richiede un'umidità costante nei conservatori refrigerati, mentre il Cook & freeze si basa esclusivamente sul sottovuoto indiretto.",
+    "Il Cook & chill prevede il mantenimento costante della pietanza a +65 °C fino a due ore, mentre il Cook & freeze si basa sul congelamento a -10 °C.",
+    "Il Cook & chill dura al massimo due ore prima del servizio diretto, mentre il Cook & freeze consente stoccaggi fino a ventiquattro ore."
+   ],
+   "corretta": 0
+  },
+  {
+   "n": 20,
+   "voce": "VF_20",
+   "domanda": "In cosa consiste la Cottura a Bassa Temperatura (CBT) e quali sono i principali vantaggi economici e operativi che garantisce?",
+   "opzioni": [
+    "È la cottura in pentole a pressione tradizionali a temperature superiori a +110 °C per abbattere la carica batterica ed evitare gli sprechi.",
+    "Consiste nel rigenerare alimenti congelati a -18 °C posizionandoli all'interno di un bagno termostato riempito di acqua a +5 °C per ventiquattro ore.",
+    "Consiste nel cuocere cibi sottovuoto a temperature non superiori a +100 °C (tra +50 e +80 °C) per tempi lunghi, riducendo il calo di peso della carne al 15% (rispetto al 35-40% tradizionale), preservando i nutrienti e permettendo cotture notturne automatiche.",
+    "Consiste nel cuocere alimenti ad altissima temperatura (+140 °C) per attivare la reazione di Maillard in meno di due minuti, risparmiando manodopera.",
+    "È un metodo di preparazione che impiega esclusivamente stampanti 3D per estrudere ed essiccare gel alimentari tridimensionali a freddo.",
+    "È una tecnica di cottura rapida a vapore a +120 °C che aumenta il peso finale del prodotto grazie all'assorbimento forzato dell'umidità della camera."
+   ],
+   "corretta": 2
+  }
+ ],
+ "soglia": 0.8
+}

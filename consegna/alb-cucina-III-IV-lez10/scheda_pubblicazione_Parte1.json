@@ -1,0 +1,195 @@
+{
+ "materia": "Laboratorio dei servizi enogastronomici · Settore Cucina",
+ "titolo": "Il ristorante · Parte 1",
+ "durata_s": 5607.11,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Gestione manageriale e risorse umane",
+   "inizio_s": 38.59,
+   "quiz_s": 1550.716
+  },
+  {
+   "n": 2,
+   "titolo": "Sicurezza sul lavoro e primo soccorso",
+   "inizio_s": 1689.244,
+   "quiz_s": 4290.987
+  },
+  {
+   "n": 3,
+   "titolo": "Approvvigionamento e magazzino",
+   "inizio_s": 4413.762,
+   "quiz_s": 5471.042
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "QUIZ · Gestione manageriale e risorse umane",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "n": 1,
+     "domanda": "Che cosa si intende per qualità totale?",
+     "opzioni": [
+      "Solo la qualità dell'alimento prodotto",
+      "La qualità dell'alimento e dell'intero servizio, dalla prenotazione all'uscita del cliente",
+      "Il controllo dei prezzi dei fornitori"
+     ],
+     "corretta": 1
+    },
+    {
+     "n": 2,
+     "domanda": "Quale di queste è una delle cinque tipologie di qualità?",
+     "opzioni": [
+      "Qualità percepita",
+      "Qualità nascosta",
+      "Qualità ridotta"
+     ],
+     "corretta": 0
+    },
+    {
+     "n": 3,
+     "domanda": "Che cosa significa customer focus?",
+     "opzioni": [
+      "Controllo costante",
+      "Cooperazione tra gli operatori",
+      "Priorità al cliente"
+     ],
+     "corretta": 2
+    },
+    {
+     "n": 4,
+     "domanda": "Che cos'è il budget?",
+     "opzioni": [
+      "Il bilancio di previsione",
+      "Il contratto collettivo nazionale",
+      "L'analisi dei punti di forza e di debolezza"
+     ],
+     "corretta": 0
+    },
+    {
+     "n": 5,
+     "domanda": "Che cos'è un mansionario?",
+     "opzioni": [
+      "L'organizzazione dei turni",
+      "Il documento scritto che specifica funzioni e compiti di ogni figura",
+      "Il contratto collettivo nazionale del lavoro"
+     ],
+     "corretta": 1
+    }
+   ]
+  },
+  "Q2": {
+   "title": "QUIZ · Sicurezza sul lavoro e primo soccorso",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "n": 1,
+     "domanda": "Chi è il primo responsabile della sicurezza?",
+     "opzioni": [
+      "Il datore di lavoro",
+      "Il cuoco",
+      "Il cliente"
+     ],
+     "corretta": 0
+    },
+    {
+     "n": 2,
+     "domanda": "Che cos'è il DVR?",
+     "opzioni": [
+      "Il documento di trasporto",
+      "Il documento di valutazione dei rischi",
+      "Il dispositivo di protezione individuale"
+     ],
+     "corretta": 1
+    },
+    {
+     "n": 3,
+     "domanda": "Quanto dura la formazione obbligatoria per il settore alimentare, a basso rischio?",
+     "opzioni": [
+      "Quattro ore",
+      "Sedici ore",
+      "Otto ore"
+     ],
+     "corretta": 2
+    },
+    {
+     "n": 4,
+     "domanda": "Per quanto tempo si sciacqua un'ustione con acqua fredda corrente?",
+     "opzioni": [
+      "Almeno dieci minuti",
+      "Trenta secondi",
+      "Mai con l'acqua"
+     ],
+     "corretta": 0
+    },
+    {
+     "n": 5,
+     "domanda": "Qual è il numero unico europeo di emergenza?",
+     "opzioni": [
+      "118",
+      "115",
+      "112"
+     ],
+     "corretta": 2
+    }
+   ]
+  },
+  "Q3": {
+   "title": "QUIZ · Approvvigionamento e magazzino",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "n": 1,
+     "domanda": "Che cosa significa FIFO?",
+     "opzioni": [
+      "First in first out: il primo che entra è il primo che esce",
+      "Last in first out: l'ultimo che entra è il primo che esce",
+      "Il primo che arriva è l'ultimo a essere pagato"
+     ],
+     "corretta": 0
+    },
+    {
+     "n": 2,
+     "domanda": "Che cos'è lo stock-out?",
+     "opzioni": [
+      "L'eccedenza a magazzino",
+      "La mancata vendita per assenza di prodotto",
+      "Il documento di trasporto"
+     ],
+     "corretta": 1
+    },
+    {
+     "n": 3,
+     "domanda": "Latte: 30 litri al giorno, 5 giorni di approvvigionamento, 40 litri di scorta di sicurezza. Qual è il punto di riordino?",
+     "opzioni": [
+      "150 litri",
+      "70 litri",
+      "190 litri"
+     ],
+     "corretta": 2
+    },
+    {
+     "n": 4,
+     "domanda": "Quale metodo di valutazione dello stock è il più diffuso?",
+     "opzioni": [
+      "Il lifo",
+      "Il cmp, cioè il costo medio ponderato",
+      "Il fifo"
+     ],
+     "corretta": 1
+    },
+    {
+     "n": 5,
+     "domanda": "Che cosa certifica il DDT?",
+     "opzioni": [
+      "Le caratteristiche della merce",
+      "Il pagamento della merce",
+      "Lo stipendio del magazziniere"
+     ],
+     "corretta": 0
+    }
+   ]
+  }
+ }
+}
