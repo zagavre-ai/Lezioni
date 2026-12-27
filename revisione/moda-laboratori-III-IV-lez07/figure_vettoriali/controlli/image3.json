@@ -1,0 +1,78 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image3_00",
+   "render": "103 ⁻ Punto a catenella (trattino corto)",
+   "correct": "103 – Punto a catenella",
+   "x": 690,
+   "y": 15,
+   "w": 100,
+   "h": 38
+  },
+  {
+   "tile": "image3_00",
+   "render": "Rappresentazione grafica (grassetto)",
+   "correct": "Rappresentazione grafica regolare",
+   "x": 460,
+   "y": 305,
+   "w": 440,
+   "h": 35
+  },
+  {
+   "tile": "image3_01",
+   "render": "Aspetto reale (grassetto)",
+   "correct": "Aspetto reale regolare",
+   "x": 90,
+   "y": 105,
+   "w": 230,
+   "h": 30
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image3_02",
+   "x": 330,
+   "y": 95,
+   "desc": "Contorno nero in basso a destra del campione a tratteggio (curva da x330 a 400, y 100-140) mancante/interrotto",
+   "gravita": "media"
+  },
+  {
+   "tile": "image3_02",
+   "x": 10,
+   "y": 35,
+   "desc": "Tratteggio del simbolo con righe spezzate, contaminato di giallo",
+   "gravita": "media"
+  },
+  {
+   "tile": "image3_02",
+   "x": 480,
+   "y": 30,
+   "desc": "Linee del filo giallo nella rappresentazione grafica sbavate/più sottili e contorni scuri discontinui",
+   "gravita": "media"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image3_02",
+   "desc": "Giallo del filo più oliva/verdastro rispetto all'originale"
+  },
+  {
+   "tile": "image3_00",
+   "desc": "Riga 'Lavora solo un filo...' con parole in tinta viola-bluastra diverse ('diritto','si')"
+  },
+  {
+   "tile": "image3_00",
+   "desc": "Testo corrente reso in grassetto/semi-grassetto invece che regolare (stesso peso dell'originale)"
+  },
+  {
+   "tile": "image3_04",
+   "desc": "Testo corrente reso in grassetto/semi-grassetto invece che regolare (stesso peso dell'originale)"
+  },
+  {
+   "tile": "image3_05",
+   "desc": "Testo corrente reso in grassetto/semi-grassetto invece che regolare (stesso peso dell'originale)"
+  }
+ ]
+}

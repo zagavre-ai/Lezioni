@@ -1,0 +1,99 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image2_00",
+   "render": "101 ⁻ Punto a catenella (trattino corto)",
+   "correct": "101 – Punto a catenella (trattino en)",
+   "x": 700,
+   "y": 28,
+   "w": 95,
+   "h": 38
+  },
+  {
+   "tile": "image2_00",
+   "render": "Rappresentazione grafica (corsivo)",
+   "correct": "Rappresentazione grafica (tondo)",
+   "x": 467,
+   "y": 320,
+   "w": 440,
+   "h": 40
+  },
+  {
+   "tile": "image2_01",
+   "render": "Aspetto reale (grassetto) (diritto e rovescio)",
+   "correct": "Aspetto reale (diritto e rovescio) tutto regolare",
+   "x": 95,
+   "y": 118,
+   "w": 555,
+   "h": 35
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image2_00",
+   "x": 445,
+   "y": 305,
+   "desc": "Linea verticale divisoria tra Simbolo e Rappresentazione grafica mancante nella resa (y 305-560)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image2_00",
+   "x": 0,
+   "y": 305,
+   "desc": "Linea orizzontale sopra 'Simbolo/Rappresentazione grafica' mancante",
+   "gravita": "media"
+  },
+  {
+   "tile": "image2_02",
+   "x": 445,
+   "y": 0,
+   "desc": "Linea verticale divisoria x≈445 mancante nel tassello (y 0-520)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image2_01",
+   "x": 72,
+   "y": 100,
+   "desc": "Linea verticale sx di 'Aspetto reale' mancante nel tratto alto (y 100-245) e tratto orizzontale y≈303",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image2_00",
+   "x": 50,
+   "y": 490,
+   "desc": "Tratteggio del campione (simbolo) con riempimenti giallastri/linee spezzate",
+   "gravita": "media"
+  },
+  {
+   "tile": "image2_02",
+   "x": 50,
+   "y": 0,
+   "desc": "Tratteggio del simbolo con righe interrotte e macchie gialle",
+   "gravita": "media"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image2_00",
+   "desc": "Testo 'solo' di 'Lavora solo un filo' tinto viola, resto scuro"
+  },
+  {
+   "tile": "image2_00",
+   "desc": "Testo corrente reso in grassetto/semi-grassetto invece che regolare (stesso peso dell'originale)"
+  },
+  {
+   "tile": "image2_04",
+   "desc": "Testo corrente reso in grassetto/semi-grassetto invece che regolare (stesso peso dell'originale)"
+  },
+  {
+   "tile": "image2_05",
+   "desc": "Testo corrente reso in grassetto/semi-grassetto invece che regolare (stesso peso dell'originale)"
+  },
+  {
+   "tile": "image2_02",
+   "desc": "Giallo del filo più verdastro/scuro e tratteggio contaminato di giallo"
+  }
+ ]
+}

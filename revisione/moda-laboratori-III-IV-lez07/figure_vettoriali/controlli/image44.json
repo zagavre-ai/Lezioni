@@ -1,0 +1,44 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image44_00",
+   "render": "Schlzzo (lettere sovrapposte/illeggibili)",
+   "correct": "Schizzo",
+   "x": 80,
+   "y": 2,
+   "w": 100,
+   "h": 28
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image44_00",
+   "x": 35,
+   "y": 100,
+   "desc": "Punti/cuciture del primo e secondo schizzo: tratti ispessiti e fusi (più neri e grossi), perdono le linee fini",
+   "gravita": "media"
+  },
+  {
+   "tile": "image44_01",
+   "x": 45,
+   "y": 310,
+   "desc": "Terza figura: perde grigio e righe interne chiare, resa nera piena",
+   "gravita": "media"
+  },
+  {
+   "tile": "image44_01",
+   "x": 50,
+   "y": 480,
+   "desc": "Rettangolo grigio con righe chiare: reso nero pieno con una sola riga",
+   "gravita": "alta"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image44_01",
+   "desc": "Ultima figura grigia con tessitura resa nera piena"
+  }
+ ]
+}

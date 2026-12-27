@@ -1,0 +1,64 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": 0,
+   "render": "(sopraggitto   tre fili)",
+   "correct": "(sopraggitto a tre fili)",
+   "x": 670,
+   "y": 185,
+   "w": 260,
+   "h": 35
+  },
+  {
+   "tile": 0,
+   "render": "lembiᵃ è",
+   "correct": "lembi è",
+   "x": 750,
+   "y": 225,
+   "w": 160,
+   "h": 35
+  },
+  {
+   "tile": 0,
+   "render": "L'affermazione",
+   "correct": "L’affermazione",
+   "x": 35,
+   "y": 310,
+   "w": 200,
+   "h": 30
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": 2,
+   "desc": "contorno ondulato sinistro del disegno quasi del tutto assente (solo arco in alto)",
+   "gravita": "alta"
+  },
+  {
+   "tile": 4,
+   "desc": "linee orizzontali di sinistra spezzate/mancanti; tratto 'T' a sinistra",
+   "gravita": "alta"
+  },
+  {
+   "tile": 2,
+   "desc": "bordo sinistro tabella parziale",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": 0,
+   "desc": "'fili)' in blu scuro"
+  },
+  {
+   "tile": 0,
+   "desc": "riga '301 + EF 504 + EF 504).' con carattere piu' piccolo"
+  },
+  {
+   "tile": 0,
+   "desc": "testo corrente (non grassetto nell'originale) reso in semibold/bold; colonne verticali della tabella piu' pallide dell'originale"
+  }
+ ]
+}

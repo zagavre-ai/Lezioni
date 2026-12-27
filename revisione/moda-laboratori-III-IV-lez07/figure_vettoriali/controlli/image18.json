@@ -1,0 +1,80 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image18_00",
+   "render": "Rappresentazione in corsivo",
+   "correct": "Rappresentazione in tondo",
+   "x": 12,
+   "y": 18,
+   "w": 312,
+   "h": 36
+  },
+  {
+   "tile": "image18_00",
+   "render": "Impuntura con in corsivo",
+   "correct": "Impuntura con in tondo",
+   "x": 445,
+   "y": 258,
+   "w": 255,
+   "h": 38
+  },
+  {
+   "tile": "image18_01",
+   "render": "Larghezza [7 con glifo corrotto]mm",
+   "correct": "Larghezza 7 mm",
+   "x": 153,
+   "y": 215,
+   "w": 282,
+   "h": 40
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image18_00",
+   "x": 425,
+   "y": 300,
+   "desc": "righe verticali di separazione colonne della tabella assenti (nell'originale sono linee verdi chiare)",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image18_01",
+   "x": 135,
+   "y": 300,
+   "desc": "righe verticali di separazione colonne della tabella assenti (nell'originale sono linee verdi chiare)",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image18_02",
+   "x": 135,
+   "y": 300,
+   "desc": "righe verticali di separazione colonne della tabella assenti (nell'originale sono linee verdi chiare)",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image18_03",
+   "x": 135,
+   "y": 300,
+   "desc": "righe verticali di separazione colonne della tabella assenti (nell'originale sono linee verdi chiare)",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image18_00",
+   "x": 110,
+   "y": 330,
+   "desc": "contorno ondulato sinistro del tessuto interrotto da un vuoto",
+   "gravita": "media"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image18_00",
+   "desc": "intestazione verde più scuro dell'originale"
+  },
+  {
+   "tile": "image18_00",
+   "desc": "testo della cella più scuro/violaceo e più bold"
+  }
+ ]
+}

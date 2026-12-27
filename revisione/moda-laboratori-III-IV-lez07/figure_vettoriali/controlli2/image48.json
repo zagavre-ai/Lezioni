@@ -1,0 +1,16 @@
+{"text_missing":[],
+"text_wrong":[
+{"tile":"image48_00","render":"davanti i  dietro, bloccandoli","correct":"davanti e dietro, bloccandoli (la 'e' e' stata resa 'i')","x":560,"y":395,"w":120,"h":45}],
+"text_extra":[],
+"lines":[
+{"tile":"image48_07","desc":"fila di impunture/puntini sul bordo superiore della cintura resa come catena di glifi/tratti confusi e sovrapposti alla linea (x440-945, y~650-665 render); nell'originale e' una linea pulita con tratteggio regolare","gravita":"media"},
+{"tile":"image48_07","desc":"bordo inferiore con tratto spesso grigio/nero sdoppiato (x500-960,y~985 render); zip con testo nastro garbled piu' nero e pieno","gravita":"bassa"},
+{"tile":"image48_03/05","desc":"linea grigia orizzontale in piu' sotto l'ondina del bordo inferiore dello schizzo (x~680-865, y~55 della metà inferiore); tile15 segmento grigio x~785-960,y~135; tile19 x~675-875,y~90","gravita":"bassa"},
+{"tile":"image48_19","desc":"metro a nastro: tacche/segni di misura rese come puntini bianchi su banda nera spessa; spirale piu' spessa","gravita":"bassa"},
+{"tile":"image48_all","desc":"contorni dei disegni in nero pieno e piu' spessi (originale grigio matita piu' sottile); tratti spezzati simili","gravita":"media"},
+{"tile":"image48_00,03,06,09,12,15,18","desc":"bordo sinistro tabella con piccole interruzioni/sbavature; striscia verticale chiara a x~310 della colonna numeri con tacche","gravita":"bassa"}],
+"colori":[
+{"tile":"image48_00-23","desc":"sfondo esterno alla tabella (margini sx, dx e sotto) azzurro pallido nella resa; nell'originale e' bianco"},
+{"tile":"image48_00,01,02","desc":"intestazioni 'Numero fase' (solo 'Numero' grassetto), 'Descrizione della fase','Schizzo della fase' in peso regolare invece di grassetto; 'Attrezzatura occorrente' ok"},
+{"tile":"image48_00,03,06,09,12,15,18","desc":"numeri di fase 17-24 in peso regolare invece del grassetto (18,22,23,24 regular; 19,20,21 bold: incoerente)"},
+{"tile":"image48_all","desc":"campitura intestazione: originale azzurro-verde chiaro piu' saturo; resa un po' piu' grigia"}]}

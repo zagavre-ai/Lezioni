@@ -1,0 +1,85 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": 1,
+   "render": "mano ɑ ripo (a sovrapposta/glitch \"manoa ı\")",
+   "correct": "mano a ripo",
+   "x": 830,
+   "y": 440,
+   "w": 230,
+   "h": 40
+  },
+  {
+   "tile": 2,
+   "render": "raggiunto in peso leggero (non grassetto come l'originale, intestazione bold)",
+   "correct": "raggiunto",
+   "x": 520,
+   "y": 205,
+   "w": 250,
+   "h": 50
+  },
+  {
+   "tile": 20,
+   "render": "Bj in peso leggero (originale grassetto)",
+   "correct": "Bj grassetto",
+   "x": 525,
+   "y": 490,
+   "w": 50,
+   "h": 50
+  },
+  {
+   "tile": 23,
+   "render": "Bj in peso leggero (originale grassetto)",
+   "correct": "Bj grassetto",
+   "x": 525,
+   "y": 0,
+   "w": 50,
+   "h": 40
+  }
+ ],
+ "text_extra": [
+  {
+   "tile": 4,
+   "desc": "macchia/puntino scuro prima di \"e impuntu­re\" (riga \"…tre lait e impunture…\")",
+   "x": 350,
+   "y": 525,
+   "w": 40,
+   "h": 30
+  },
+  {
+   "tile": 7,
+   "desc": "stessa macchia/puntino prima di \"e impunture\"",
+   "x": 350,
+   "y": 20,
+   "w": 40,
+   "h": 30
+  },
+  {
+   "tile": 0,
+   "desc": "puntini sparsi dentro \"Tipi\", \"Parte\", \"alfa\" (intestazioni)",
+   "x": 60,
+   "y": 60,
+   "w": 760,
+   "h": 180
+  }
+ ],
+ "lines": [
+  {
+   "tile": 0,
+   "desc": "righe verticali dell'intestazione con piccole interruzioni/doppie (x~410,710)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": 2,
+   "desc": "tratti verticali sottili/doppi nell'intestazione a destra",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": 0,
+   "desc": "intestazioni: peso/spessore del testo bianco diverso (alcune leggere, altre bold); tabella nel complesso fedele"
+  }
+ ]
+}

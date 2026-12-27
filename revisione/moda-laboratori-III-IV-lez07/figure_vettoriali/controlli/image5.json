@@ -1,0 +1,88 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image5_00",
+   "render": "308–Punto annodatoa zig (spazi mancanti, 'a' sovrapposta alla 'o')",
+   "correct": "308 – Punto annodato a zig",
+   "x": 610,
+   "y": 15,
+   "w": 480,
+   "h": 40
+  },
+  {
+   "tile": "image5_05",
+   "render": "uguale. (corsivo)",
+   "correct": "uguale. (tondo)",
+   "x": 95,
+   "y": 75,
+   "w": 125,
+   "h": 35
+  },
+  {
+   "tile": "image5_00",
+   "render": "Rappresentazione grafica (grassetto)",
+   "correct": "regolare",
+   "x": 465,
+   "y": 310,
+   "w": 440,
+   "h": 35
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image5_02",
+   "x": 65,
+   "y": 0,
+   "desc": "Tratteggio del simbolo (due strati) in gran parte sparito/spezzato; linea di separazione tra i due strati resa viola/tratteggiata",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image5_02",
+   "x": 470,
+   "y": 20,
+   "desc": "Linee del filo (giallo e magenta) con contorni scuri spezzati e tratteggiate, spessore irregolare",
+   "gravita": "media"
+  },
+  {
+   "tile": "image5_02",
+   "x": 200,
+   "y": 60,
+   "desc": "Filo magenta verticale reso scuro quasi nero con contorno spesso",
+   "gravita": "media"
+  },
+  {
+   "tile": "image5_00",
+   "x": 65,
+   "y": 490,
+   "desc": "Linea superiore del campione tratteggiato resa rosa/puntinata",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image5_01",
+   "x": 72,
+   "y": 100,
+   "desc": "Linea verticale sx (x≈72) mancante da y 88 a ~190",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image5_02",
+   "desc": "Filo magenta reso bordeaux scuro/nero"
+  },
+  {
+   "tile": "image5_00",
+   "desc": "Parole 'fili','l'uno' in tinta viola diversa"
+  },
+  {
+   "tile": "image5_00",
+   "desc": "Testo corrente reso in grassetto/semi-grassetto invece che regolare (stesso peso dell'originale)"
+  },
+  {
+   "tile": "image5_04",
+   "desc": "Testo corrente reso in grassetto/semi-grassetto invece che regolare (stesso peso dell'originale)"
+  }
+ ]
+}

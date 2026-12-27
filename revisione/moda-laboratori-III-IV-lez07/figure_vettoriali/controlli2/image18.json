@@ -1,0 +1,42 @@
+{
+ "text_missing": [],
+ "text_wrong": [],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": 0,
+   "desc": "linea verticale a x=783 (colonna 'Classe del punto') mancante nel corpo",
+   "gravita": "media"
+  },
+  {
+   "tile": 1,
+   "desc": "linea verticale a x=133 mancante nel corpo",
+   "gravita": "media"
+  },
+  {
+   "tile": 2,
+   "desc": "linea verticale a x=783 mancante",
+   "gravita": "media"
+  },
+  {
+   "tile": 3,
+   "desc": "entrambe le linee verticali (x=133,563) assenti",
+   "gravita": "media"
+  },
+  {
+   "tile": 0,
+   "desc": "disegno margine surfilato: contorno spezzato in punti",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": 0,
+   "desc": "intestazione teal piu' scura (#64a39b vs #7fb0a8)"
+  },
+  {
+   "tile": 0,
+   "desc": "testo corrente (non grassetto nell'originale) reso in semibold/bold; colonne verticali della tabella piu' pallide dell'originale"
+  }
+ ]
+}

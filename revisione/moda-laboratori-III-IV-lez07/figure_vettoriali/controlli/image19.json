@@ -1,0 +1,60 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image19_00",
+   "render": "Annodato in corsivo",
+   "correct": "Annodato in tondo",
+   "x": 804,
+   "y": 245,
+   "w": 170,
+   "h": 38
+  },
+  {
+   "tile": "image19_01",
+   "render": "e minuscola/rimpicciolita (Larghezza e densità)",
+   "correct": "Larghezza e densità",
+   "x": 153,
+   "y": 5,
+   "w": 345,
+   "h": 40
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image19_00",
+   "x": 425,
+   "y": 300,
+   "desc": "righe verticali di separazione delle colonne assenti",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image19_01",
+   "x": 135,
+   "y": 300,
+   "desc": "righe verticali di separazione delle colonne assenti",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image19_02",
+   "x": 425,
+   "y": 300,
+   "desc": "righe verticali di separazione delle colonne assenti",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image19_03",
+   "x": 135,
+   "y": 300,
+   "desc": "righe verticali di separazione delle colonne assenti",
+   "gravita": "alta"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image19_00",
+   "desc": "intestazione verde più scuro dell'originale"
+  }
+ ]
+}

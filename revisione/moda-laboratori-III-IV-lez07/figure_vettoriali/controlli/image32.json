@@ -1,0 +1,66 @@
+{
+ "text_missing": [],
+ "text_wrong": [],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image32_02",
+   "x": 200,
+   "y": 250,
+   "desc": "Disegno tascabilità 'francese': contorno superiore, curva sinistra e linea destra verticale sottili MANCANTI (solo il tratteggio e la diagonale restano)",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image32_02",
+   "x": 880,
+   "y": 250,
+   "desc": "Disegno 'carrettiera': contorni sottili quasi del tutto spariti, restano trattini isolati",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image32_03",
+   "x": 0,
+   "y": 240,
+   "desc": "Disegno 'carrettiera' (parte dx) contorno e fianco destro sottile mancanti",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image32_03",
+   "x": 520,
+   "y": 250,
+   "desc": "Disegno 'jeans': contorno cintura, curva sx e fondo mancanti; resta tratteggio e tasca",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image32_04",
+   "x": 200,
+   "y": 0,
+   "desc": "Parti inferiori dei disegni: bordo basso (curva ondulata) e lato mancanti, restano pochi trattini",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image32_05",
+   "x": 500,
+   "y": 0,
+   "desc": "Disegno jeans parte bassa: contorno inferiore e lato sx mancanti (restano 2 trattini)",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image32_05",
+   "x": 0,
+   "y": 120,
+   "desc": "Linea del bordo inferiore disegno francese mancante",
+   "gravita": "media"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image32_02",
+   "desc": "Testo descrittivo ('sportivi', 'capi') con parole tinte viola/diverse; peso più pesante"
+  },
+  {
+   "tile": "image32_03",
+   "desc": "'Quasi' in tinta viola, peso diverso"
+  }
+ ]
+}

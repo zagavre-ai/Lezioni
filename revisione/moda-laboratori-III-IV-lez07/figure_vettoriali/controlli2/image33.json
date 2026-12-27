@@ -1,0 +1,143 @@
+{
+ "text_missing": [
+  {
+   "tile": 3,
+   "render": "",
+   "correct": "\".\" dopo \"davanti\" (originale \"dell'interno tasca con il davanti.\")",
+   "x": 560,
+   "y": 215,
+   "w": 60,
+   "h": 25
+  }
+ ],
+ "text_wrong": [
+  {
+   "tile": 3,
+   "render": "impunturaa   riva (a sovrapposta e spazio vuoto) x2",
+   "correct": "con impuntura a riva / dall'impuntura a riva",
+   "x": 237,
+   "y": 255,
+   "w": 260,
+   "h": 35
+  },
+  {
+   "tile": 3,
+   "render": "dell'interno tasca con il davanti (senza punto finale)",
+   "correct": "davanti.",
+   "x": 237,
+   "y": 215,
+   "w": 550,
+   "h": 25
+  },
+  {
+   "tile": 7,
+   "render": "Mapili (lettere sovrapposte, enorme, grassetto)",
+   "correct": "Mani e spilli",
+   "x": 455,
+   "y": 115,
+   "w": 205,
+   "h": 80
+  },
+  {
+   "tile": 0,
+   "render": "1 azzurro",
+   "correct": "1 nero",
+   "x": 115,
+   "y": 320,
+   "w": 20,
+   "h": 30
+  },
+  {
+   "tile": 1,
+   "render": "trattino di \"301 -\" alzato e staccato",
+   "correct": "301 -",
+   "x": 935,
+   "y": 300,
+   "w": 25,
+   "h": 12
+  },
+  {
+   "tile": 3,
+   "render": "2 azzurro; \"bordo\" in blu scuro",
+   "correct": "2 nero; \"bordo\" nero",
+   "x": 110,
+   "y": 235,
+   "w": 30,
+   "h": 30
+  },
+  {
+   "tile": 7,
+   "render": "3 azzurro",
+   "correct": "3 nero",
+   "x": 110,
+   "y": 140,
+   "w": 25,
+   "h": 30
+  },
+  {
+   "tile": 9,
+   "render": "4 azzurro; \"capo,\" blu scuro",
+   "correct": "4 nero; \"capo,\" nero",
+   "x": 110,
+   "y": 50,
+   "w": 30,
+   "h": 30
+  },
+  {
+   "tile": 10,
+   "render": "\"punto 504\" blu scuro",
+   "correct": "nero",
+   "x": 450,
+   "y": 140,
+   "w": 180,
+   "h": 30
+  }
+ ],
+ "text_extra": [
+  {
+   "tile": 7,
+   "desc": "Mani e spilli: testo sovrapposto/duplicato nella cella Attrezzatura",
+   "x": 455,
+   "y": 115,
+   "w": 205,
+   "h": 80
+  }
+ ],
+ "lines": [
+  {
+   "tile": 1,
+   "desc": "scollo del davanti: curva spezzata in segmenti, orlo punteggiato reso come trattini con puntini azzurri/arancio; curva tasca con puntini colorati",
+   "gravita": "media"
+  },
+  {
+   "tile": 4,
+   "desc": "scollo e lato sinistro del davanti: scollo spezzato, linea sinistra grigia al posto del nero, puntini colorati",
+   "gravita": "media"
+  },
+  {
+   "tile": 7,
+   "desc": "contorni degli schizzi tratteggiati/interrotti con puntini azzurri e arancio; cucitura a punti irregolare",
+   "gravita": "media"
+  },
+  {
+   "tile": 10,
+   "desc": "orlo cucitura tratteggiato con puntini azzurri, tratto doppio più spesso",
+   "gravita": "bassa"
+  },
+  {
+   "tile": 1,
+   "desc": "bordo destro tabella: filo azzurro in più verso x=993",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": 0,
+   "desc": "numeri di fase (1,2,3,4) in azzurro invece di nero; alcune parole del testo in blu scuro; testo tutto in grassetto invece di regular"
+  },
+  {
+   "tile": 1,
+   "desc": "puntini azzurri/arancio lungo le linee nere"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": 0,
+   "render": "308-Punto annodatœ  zig",
+   "correct": "308 – Punto annodato a zig",
+   "x": 610,
+   "y": 20,
+   "w": 480,
+   "h": 40
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": 2,
+   "desc": "filo inferiore rosa/magenta reso verde oliva scuro; contorno nero spezzato",
+   "gravita": "alta"
+  },
+  {
+   "tile": 0,
+   "desc": "linea superiore del simbolo tratteggiata e rosata invece che continua scura",
+   "gravita": "media"
+  }
+ ],
+ "colori": [
+  {
+   "tile": 2,
+   "desc": "magenta del filo inferiore (simbolo e rappresentazione) reso verde oliva/scuro"
+  },
+  {
+   "tile": 0,
+   "desc": "testo corrente (non grassetto nell'originale) reso in semibold/bold; colonne verticali della tabella piu' pallide dell'originale"
+  }
+ ]
+}

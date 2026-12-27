@@ -1,0 +1,458 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image34_00",
+   "x": 865,
+   "y": 95,
+   "w": 230,
+   "h": 50,
+   "render": "Cerniera C1 (la 'e' e '1' deformati)",
+   "correct": "Cerniera C1"
+  },
+  {
+   "tile": "image34_01",
+   "x": 60,
+   "y": 95,
+   "w": 60,
+   "h": 50,
+   "render": "'–' trasformato in trattino alto corto '¯' e spaziatura errata",
+   "correct": "C1 – Un"
+  },
+  {
+   "tile": "image34_01",
+   "x": 300,
+   "y": 95,
+   "w": 70,
+   "h": 50,
+   "render": "labbro di (lettere 'o' e 'di' deformate)",
+   "correct": "labbro di"
+  },
+  {
+   "tile": "image34_03",
+   "x": 280,
+   "y": 55,
+   "w": 40,
+   "h": 40,
+   "render": "'–' trasformato in trattino alto corto",
+   "correct": "C1 – Un"
+  },
+  {
+   "tile": "image34_03",
+   "x": 540,
+   "y": 55,
+   "w": 60,
+   "h": 40,
+   "render": "labbro (o deformata)",
+   "correct": "labbro"
+  },
+  {
+   "tile": "image34_01",
+   "x": 0,
+   "y": 165,
+   "w": 405,
+   "h": 45,
+   "render": "'to del tessuto tagliato' con spaziatura/dimensione incoerente ('tagliato' più grande)",
+   "correct": "to del tessuto tagliato"
+  },
+  {
+   "tile": "image34_16",
+   "x": 730,
+   "y": 345,
+   "w": 80,
+   "h": 50,
+   "render": "(B con la B più piccola/spostata e 'tacche)' abbassato",
+   "correct": "(B su A in corrispondenza delle tacche)"
+  },
+  {
+   "tile": "image34_18",
+   "x": 1060,
+   "y": 250,
+   "w": 40,
+   "h": 35,
+   "render": "'iI' (il deformato: due barre nere)",
+   "correct": "il"
+  },
+  {
+   "tile": "image34_19",
+   "x": 0,
+   "y": 255,
+   "w": 45,
+   "h": 35,
+   "render": "'iI' (il deformato)",
+   "correct": "il"
+  },
+  {
+   "tile": "image34_22",
+   "x": 905,
+   "y": 185,
+   "w": 110,
+   "h": 40,
+   "render": "sperta (spostata in alto sopra la riga)",
+   "correct": "sperta (sulla riga)"
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image34_00",
+   "x": 955,
+   "y": 270,
+   "desc": "linea ondulata grigia del lato destro del pezzo di tessuto (x≈955-975) assente/spezzata nel vettoriale",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_00",
+   "x": 285,
+   "y": 320,
+   "desc": "contorno nero spesso e frastagliato attorno ai pezzi rosa che nell'originale non c'è; aletta rossa con interno nero invece che rosso",
+   "gravita": "media"
+  },
+  {
+   "tile": "image34_01",
+   "x": 365,
+   "y": 270,
+   "desc": "linea ondulata grigia lato destro del pezzo di tessuto assente",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_01",
+   "x": 725,
+   "y": 290,
+   "desc": "bordo ondulato grigio sinistro di 'Fase 1' assente/ridotto a puntini",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_01",
+   "x": 0,
+   "y": 270,
+   "desc": "zigzag (cuciture) molto più spessi e neri; originale grigio scuro più sottile",
+   "gravita": "media"
+  },
+  {
+   "tile": "image34_02",
+   "x": 700,
+   "y": 240,
+   "desc": "contorno bianco/grigio del lembo e freccia lunga in alto (x≈870,y 180-285) resi come macchie nere e linea spezzata; mancano il bordo ondulato destro (x≈925) e l'angolo curvo",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_02",
+   "x": 590,
+   "y": 310,
+   "desc": "tessuto rosa con chiazze bianche, bordi neri irregolari e cerniera a macchie nere ingrossate",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_03",
+   "x": 160,
+   "y": 190,
+   "desc": "contorno bianco/grigio esterno del lembo (rettangolo con freccia lunga) assente; resa con macchie nere",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_03",
+   "x": 830,
+   "y": 240,
+   "desc": "bordo ondulato sinistro di 'Fase 4' assente",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_03",
+   "x": 890,
+   "y": 215,
+   "desc": "linguetta/orizzontale superiore resa con tratti irregolari e trattino staccato (x≈1160 offset)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image34_04",
+   "x": 180,
+   "y": 230,
+   "desc": "bordo ondulato grigio destro assente",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_04",
+   "x": 20,
+   "y": 230,
+   "desc": "orizzontale superiore con interruzioni; il montante verticale ha tratto più corto (termina a y≈940-566=375 invece di proseguire)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image34_05",
+   "x": 960,
+   "y": 0,
+   "desc": "linea ondulata grigia destra (x≈970) ridotta a pochi trattini neri",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_05",
+   "x": 285,
+   "y": 0,
+   "desc": "bordo del tessuto rosa con contorno scuro irregolare",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image34_06",
+   "x": 350,
+   "y": 0,
+   "desc": "linea ondulata grigia (x≈350-380) quasi assente: solo tratto nero y 800-920",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_06",
+   "x": 715,
+   "y": 0,
+   "desc": "linea ondulata grigia (x≈720-745) ridotta a trattini scuri",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_06",
+   "x": 130,
+   "y": 0,
+   "desc": "zigzag cucitura grigio resi neri e molto spessi (x≈130-150, 190, 925-935, 1020)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image34_06",
+   "x": 512,
+   "y": 0,
+   "desc": "linea verticale azzurra di separazione interrotta (assente da y≈400)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image34_07",
+   "x": 915,
+   "y": 0,
+   "desc": "linea ondulata grigia destra assente",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_07",
+   "x": 535,
+   "y": 470,
+   "desc": "piccolo lembo bianco con zig-zag (x 535-640,y 470-555) assente",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_07",
+   "x": 600,
+   "y": 0,
+   "desc": "cerniera con denti ingrossati e macchie nere",
+   "gravita": "media"
+  },
+  {
+   "tile": "image34_08",
+   "x": 490,
+   "y": 0,
+   "desc": "due linee ondulate grigie (x≈490-550) assenti",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_08",
+   "x": 835,
+   "y": 0,
+   "desc": "bordo ondulato grigio di Fase 4 assente",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_08",
+   "x": 920,
+   "y": 270,
+   "desc": "segni a tacca/uncino: ok ma tratto grigio originale reso nero",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image34_09",
+   "x": 175,
+   "y": 0,
+   "desc": "linea ondulata grigia (x≈175-205) assente",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_09",
+   "x": 30,
+   "y": 345,
+   "desc": "linea verticale interrotta fra y≈345 e y≈465",
+   "gravita": "media"
+  },
+  {
+   "tile": "image34_10",
+   "x": 965,
+   "y": 0,
+   "desc": "bordo ondulato destro quasi assente",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_11",
+   "x": 350,
+   "y": 0,
+   "desc": "linea ondulata grigia (x≈350-375) assente",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_11",
+   "x": 715,
+   "y": 0,
+   "desc": "linea ondulata (x≈715-745) frammentata",
+   "gravita": "media"
+  },
+  {
+   "tile": "image34_11",
+   "x": 930,
+   "y": 480,
+   "desc": "zigzag orizzontale in basso a destra frammentato",
+   "gravita": "media"
+  },
+  {
+   "tile": "image34_12",
+   "x": 540,
+   "y": 0,
+   "desc": "contorno ondulato esterno di B e zigzag (x 540-660) assente",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_12",
+   "x": 580,
+   "y": 0,
+   "desc": "contorno ondulato esterno destro e bordo inferiore (y≈510) assenti",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_12",
+   "x": 665,
+   "y": 300,
+   "desc": "zigzag a sinistra del lembo B e chiazza grigia a destra resi come macchie nere massicce",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_13",
+   "x": 495,
+   "y": 0,
+   "desc": "linea ondulata doppia (x 495-555) assente",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_13",
+   "x": 280,
+   "y": 300,
+   "desc": "zigzag e tratteggio del lembo bianco A/B assenti; resta solo qualche puntino",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_13",
+   "x": 850,
+   "y": 0,
+   "desc": "bordo ondulato sinistro e bordo inferiore ondulato (y≈505) di Fase 4 assenti",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_14",
+   "x": 180,
+   "y": 0,
+   "desc": "linea ondulata destra e bordo inferiore (y≈510) quasi assenti",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_15",
+   "x": 150,
+   "y": 350,
+   "desc": "FOTOGRAFIA della cerniera (tessuto bianco con zip blu) ricalcata in vettoriale (nero/rosso/blu) invece di restare immagine identica",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_15",
+   "x": 950,
+   "y": 170,
+   "desc": "zigzag del bordo (x≈1080) con tratto nero spesso",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image34_16",
+   "x": 0,
+   "y": 0,
+   "desc": "bordo inferiore ondulato del disegno sinistro (y≈165) quasi assente e linea ondulata destra (x≈365) ridotta a un trattino",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_16",
+   "x": 700,
+   "y": 0,
+   "desc": "bordo ondulato sinistro (x≈715) frammentato e linea inferiore assente",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_20",
+   "x": 200,
+   "y": 0,
+   "desc": "FOTOGRAFIA (zip blu su tessuto) ricalcata in vettoriale invece che immagine identica",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_21",
+   "x": 513,
+   "y": 0,
+   "desc": "linea verticale di separazione (x≈513, y 0-245) assente",
+   "gravita": "media"
+  },
+  {
+   "tile": "image34_22",
+   "x": 400,
+   "y": 255,
+   "desc": "bordo inferiore della cella (y≈262) assente",
+   "gravita": "media"
+  },
+  {
+   "tile": "image34_23",
+   "x": 0,
+   "y": 255,
+   "desc": "bordo orizzontale inferiore della tabella (y≈262) assente tranne un breve tratto (x 800-1010); verticali x≈700 si interrompono a y≈255",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image34_24",
+   "x": 0,
+   "y": 255,
+   "desc": "bordo inferiore della cella (y≈262) assente; verticale destra termina a y≈265",
+   "gravita": "media"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image34_00",
+   "desc": "Sottotitoli 'Schizzo della cerniera confezionata', 'Aspetto d…' in originale verde-acqua grassetto; nel vettoriale NERO regolare"
+  },
+  {
+   "tile": "image34_01",
+   "desc": "'Aspetto del tessuto tagliato' e 'Fase 1' originale verde-acqua grassetto, vettoriale nero regolare"
+  },
+  {
+   "tile": "image34_02",
+   "desc": "'Fase 2' verde-acqua grassetto nell'originale, nero regolare nel vettoriale"
+  },
+  {
+   "tile": "image34_03",
+   "desc": "'Fase 3', 'Fase 4' verde-acqua grassetto in originale, nero regolare nel vettoriale"
+  },
+  {
+   "tile": "image34_04",
+   "desc": "'Fase 4' (… e 4) verde-acqua grassetto in originale, nero regolare nel vettoriale"
+  },
+  {
+   "tile": "image34_00",
+   "desc": "Aletta rossa in cima: nell'originale rosso pieno, nel vettoriale con interno nero"
+  },
+  {
+   "tile": "image34_02",
+   "desc": "Rosa del tessuto con macchie bianche e puntini bordeaux; cerniera nera molto più massiccia"
+  },
+  {
+   "tile": "image34_03",
+   "desc": "Disegni: tutte le linee grigie dell'originale rese in nero pieno, molto più spesse"
+  },
+  {
+   "tile": "image34_15",
+   "desc": "Foto resa a colori piatti nero/rosso/blu invece dei colori fotografici originali"
+  }
+ ]
+}

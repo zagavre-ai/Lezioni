@@ -1,0 +1,13 @@
+{"text_missing":[],
+"text_wrong":[],
+"text_extra":[
+{"tile":"image39_16/17","desc":"doppia scritta FASCIONE nera sovrapposta a 'PIEGARE FASCIONE' azzurro (fase 5)","x":1020,"y":270,"w":160,"h":30}],
+"lines":[
+{"tile":"image39_01,04,07,10,13,16,19,22","desc":"linea verticale scura/blu in piu' sul bordo sinistro della colonna 'Numero fase'/'Descrizione' (x~58), assente nell'originale dove il filetto e' grigio-verde","gravita":"media"},
+{"tile":"image39_03,06,09,12,15,18,21","desc":"filo scuro/azzurro verticale sul bordo destro del tassello (bordo destro tabella) assente nell'originale","gravita":"media"},
+{"tile":"image39_00","desc":"nella fascia titolo compare una divisione verticale a x~800 assente nell'originale","gravita":"bassa"},
+{"tile":"image39_all","desc":"tratti dei disegni lievemente piu' spessi/neri che nell'originale (grigio scuro)","gravita":"bassa"}],
+"colori":[
+{"tile":"image39_03/06/09/12/15/18","desc":"numeri di fase 1-6 in peso leggero/light invece di grassetto"},
+{"tile":"image39_04,07,10,13,16,19","desc":"ultima riga di ogni descrizione resa in peso regolare/leggero invece del grassetto (es. 'punto 301 4/cm', 'diritto, ed eseguire la', 'stirandola')"},
+{"tile":"image39_all","desc":"etichette azzurre nei disegni (ROVESCIO/DIRITTO/FASCIONE/TESSUTO/FODERA) rese in peso leggero, in originale grassetto"}]}

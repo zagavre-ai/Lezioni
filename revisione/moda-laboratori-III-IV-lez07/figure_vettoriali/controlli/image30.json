@@ -1,0 +1,150 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image30_01",
+   "x": 860,
+   "y": 430,
+   "w": 160,
+   "h": 50,
+   "render": "mano a (sovrapposto/illeggibile 'manoαι')",
+   "correct": "mano a"
+  },
+  {
+   "tile": "image30_03",
+   "x": 820,
+   "y": 100,
+   "w": 80,
+   "h": 50,
+   "render": "A. filetto (punto/segno dopo A)",
+   "correct": "A filetto"
+  },
+  {
+   "tile": "image30_04",
+   "x": 535,
+   "y": 265,
+   "w": 245,
+   "h": 60,
+   "render": "superiore (parola spostata in basso, fuori riga)",
+   "correct": "superiore (sulla riga)"
+  },
+  {
+   "tile": "image30_04",
+   "x": 340,
+   "y": 515,
+   "w": 60,
+   "h": 50,
+   "render": "lait ‹e› (e deformata)",
+   "correct": "lait e"
+  },
+  {
+   "tile": "image30_07",
+   "x": 340,
+   "y": 0,
+   "w": 40,
+   "h": 50,
+   "render": "lait ‹e› (e deformata)",
+   "correct": "lait e"
+  },
+  {
+   "tile": "image30_09",
+   "x": 1060,
+   "y": 205,
+   "w": 40,
+   "h": 60,
+   "render": "ap (spostato in basso)",
+   "correct": "ap (sulla riga)"
+  },
+  {
+   "tile": "image30_10",
+   "x": 20,
+   "y": 215,
+   "w": 235,
+   "h": 70,
+   "render": "applicato (spostato in basso, sovrapposto a 'ad anello')",
+   "correct": "applicato sulla riga"
+  },
+  {
+   "tile": "image30_10",
+   "x": 20,
+   "y": 270,
+   "w": 200,
+   "h": 60,
+   "render": "ad anello e (sovrapposto alla riga sopra)",
+   "correct": "ad anello e"
+  },
+  {
+   "tile": "image30_13",
+   "x": 480,
+   "y": 100,
+   "w": 160,
+   "h": 50,
+   "render": "tempi (spostata in basso)",
+   "correct": "tempi (sulla riga)"
+  },
+  {
+   "tile": "image30_13",
+   "x": 560,
+   "y": 420,
+   "w": 230,
+   "h": 60,
+   "render": "sempiice (spostata in basso)",
+   "correct": "sempiice (sulla riga)"
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image30_00",
+   "x": 30,
+   "y": 280,
+   "desc": "sotto l'intestazione compaiono trattini/tracce spurie lungo tutto il bordo inferiore (frammenti di linea fuori posto)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image30_01",
+   "x": 500,
+   "y": 280,
+   "desc": "trattini spuri sotto l'intestazione",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image30_21",
+   "x": 500,
+   "y": 130,
+   "desc": "bordo inferiore tabella frastagliato/ondulato invece che retto",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image30_22",
+   "x": 500,
+   "y": 130,
+   "desc": "bordo inferiore tabella frastagliato",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image30_23",
+   "x": 400,
+   "y": 130,
+   "desc": "bordo inferiore tabella frastagliato",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image30_00",
+   "x": 0,
+   "y": 54,
+   "desc": "angoli intestazione: fessura bianca tra celle intestazione",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image30_00",
+   "desc": "Intestazioni di colonna ('Tipi considerat…') in originale grassetto, nel vettoriale 'Tipi' regolare/sottile; originale in genere testi più pesanti"
+  },
+  {
+   "tile": "image30_12",
+   "desc": "Codici in colonna 2 (F, O) più sottili/regolari rispetto al grassetto originale; anche Tm, C, P più leggeri"
+  }
+ ]
+}

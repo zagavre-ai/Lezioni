@@ -1,0 +1,88 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image7_00",
+   "render": "406— Punto a catenella (trattino sovrapposto al 6)",
+   "correct": "406 – Punto a catenella doppia a tre fili",
+   "x": 640,
+   "y": 20,
+   "w": 460,
+   "h": 38
+  },
+  {
+   "tile": "image7_04",
+   "render": "cucirino. (corsivo)",
+   "correct": "cucirino. (tondo)",
+   "x": 20,
+   "y": 118,
+   "w": 140,
+   "h": 35
+  },
+  {
+   "tile": "image7_00",
+   "render": "Rappresentazione grafica (grassetto)",
+   "correct": "regolare",
+   "x": 470,
+   "y": 312,
+   "w": 440,
+   "h": 35
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image7_02",
+   "x": 650,
+   "y": 0,
+   "desc": "Filo giallo con tratteggi/linee interrotte (parti sparite), contorno scuro irregolare",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image7_02",
+   "x": 505,
+   "y": 170,
+   "desc": "Filo viola/magenta reso nero e spesso; contorni sbavati",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image7_00",
+   "x": 640,
+   "y": 480,
+   "desc": "Rappresentazione grafica: linee gialle spezzettate",
+   "gravita": "media"
+  },
+  {
+   "tile": "image7_00",
+   "x": 45,
+   "y": 480,
+   "desc": "Simbolo: tratteggio con righe bianche/interrotte e filo giallo spezzato",
+   "gravita": "media"
+  },
+  {
+   "tile": "image7_02",
+   "x": 140,
+   "y": 105,
+   "desc": "Barretta magenta del simbolo irregolare/tratteggiata",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image7_02",
+   "desc": "Filo magenta/viola della rappresentazione grafica reso nero"
+  },
+  {
+   "tile": "image7_04",
+   "desc": "'11,4' tinto marrone"
+  },
+  {
+   "tile": "image7_00",
+   "desc": "Testo corrente reso in grassetto/semi-grassetto invece che regolare (stesso peso dell'originale)"
+  },
+  {
+   "tile": "image7_00",
+   "desc": "'fili' tinto viola"
+  }
+ ]
+}

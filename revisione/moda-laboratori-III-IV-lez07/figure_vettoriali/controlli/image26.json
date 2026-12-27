@@ -1,0 +1,53 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image26_00",
+   "render": "(sopraggitto   tre fili) - manca la 'a'",
+   "correct": "(sopraggitto a tre fili)",
+   "x": 670,
+   "y": 180,
+   "w": 350,
+   "h": 36
+  },
+  {
+   "tile": "image26_00",
+   "render": "lembi[glifo corrotto]è eseguita: 'è' coperto",
+   "correct": "unione di lembi è eseguita",
+   "x": 840,
+   "y": 222,
+   "w": 170,
+   "h": 36
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image26_02",
+   "x": 80,
+   "y": 220,
+   "desc": "curva sinistra del disegno quasi assente, lato superiore interrotto, linea tratteggiata verticale incompleta",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image26_04",
+   "x": 110,
+   "y": 110,
+   "desc": "linee orizzontali dei due simboli interrotte/tratteggiate (la prima inizia tardi, la seconda spezzata)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image26_02",
+   "x": 428,
+   "y": 15,
+   "desc": "righe verticali di tabella con piccola interruzione sotto l'intestazione",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image26_00",
+   "desc": "parole in blu/viola invece del nero uniforme"
+  }
+ ]
+}

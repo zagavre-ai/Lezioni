@@ -1,0 +1,17 @@
+{"text_missing":[],
+"text_wrong":[
+{"tile":"image40_05/06","render":"SCIOFASCIONE","correct":"SCIO FASCIONE (spazio tra ROVESCIO e FASCIONE)","x":0,"y":75,"w":280,"h":30},
+{"tile":"image40_17","render":"PIEGATURA in nero sottile","correct":"PIEGATURA azzurro grassetto","x":990,"y":55,"w":110,"h":30}],
+"text_extra":[
+{"tile":"image40_10/11","desc":"ROVESCIO nero sovrapposto alla scritta azzurra ROVESCIO FASCIONE","x":990,"y":400,"w":110,"h":30},
+{"tile":"image40_13","desc":"ROVESCIO nero sovrapposto a ROVESCIO azzurro","x":910,"y":100,"w":190,"h":30},
+{"tile":"image40_14","desc":"TESSUTO/CIO nero doppio sopra ROVESCIO TESSUTO azzurro","x":0,"y":95,"w":260,"h":30}],
+"lines":[
+{"tile":"image40_03,06","desc":"barrette piatte/tacche spurie sull'arco del cerchio (x~345-515) e rettangolino a sx del cerchio (x~152,y 645-800 render)","gravita":"media"},
+{"tile":"image40_0..22","desc":"filo azzurro/scuro verticale in piu' sul bordo sinistro e puntini scuri/azzurri sul bordo destro del tassello, assenti nell'originale","gravita":"media"},
+{"tile":"image40_all","desc":"contorni dei disegni in nero pieno e piu' spessi; originale grigio scuro sottile (tipo matita)","gravita":"media"}],
+"colori":[
+{"tile":"image40_00-02","desc":"intestazioni colonna 'Schizzo del capo','Numero fase','Descrizione delle fasi','Schizzo' in regolare nero; originale grassetto grigio-verde. 'Attrezzatura' nero grassetto vs grigio-verde"},
+{"tile":"image40_05,08","desc":"'Macchina' nero scuro e 'lineare' regolare: originale tutto grassetto grigio; 'punto 301 4/cm' regolare/peso diverso"},
+{"tile":"image40_07","desc":"'fodera' ed 'estremita'' in blu-notte nero, resto grigio; originale uniforme"},
+{"tile":"image40_all","desc":"etichette azzurre dei disegni in peso leggero, originale grassetto"}]}

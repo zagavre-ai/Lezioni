@@ -1,0 +1,37 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": 0,
+   "render": "101 ‾ Punto a catenella",
+   "correct": "101 – Punto a catenella",
+   "x": 700,
+   "y": 28,
+   "w": 60,
+   "h": 30
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": 2,
+   "desc": "contorni neri del disegno a catenella spezzati/tratteggiati, macchie gialle sui tratteggi del simbolo",
+   "gravita": "media"
+  },
+  {
+   "tile": 0,
+   "desc": "linee verticali della tabella piu' chiare",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": 1,
+   "desc": "fascia sfilacciata biancastra in alto alla fotografia (artefatto)"
+  },
+  {
+   "tile": 0,
+   "desc": "testo corrente (non grassetto nell'originale) reso in semibold/bold; colonne verticali della tabella piu' pallide dell'originale"
+  }
+ ]
+}

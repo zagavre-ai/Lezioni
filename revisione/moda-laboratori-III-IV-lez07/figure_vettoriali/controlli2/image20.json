@@ -1,0 +1,86 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": 0,
+   "render": "annodatoa  zig-",
+   "correct": "annodato a zig-",
+   "x": 20,
+   "y": 444,
+   "w": 440,
+   "h": 40
+  },
+  {
+   "tile": 0,
+   "render": "Immaginedl",
+   "correct": "Immagine d'esempio",
+   "x": 935,
+   "y": 15,
+   "w": 170,
+   "h": 30
+  },
+  {
+   "tile": 1,
+   "render": "Immagined'esempio",
+   "correct": "Immagine d'esempio",
+   "x": 0,
+   "y": 15,
+   "w": 250,
+   "h": 30
+  },
+  {
+   "tile": 4,
+   "render": "504 ¯ 1 ago (trattino rialzato)",
+   "correct": "504 - 1 ago",
+   "x": 320,
+   "y": 92,
+   "w": 80,
+   "h": 25
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": 0,
+   "desc": "disegno EF+304: linee sottili superiore e inferiore e curva sinistra spezzate/tratteggiate",
+   "gravita": "alta"
+  },
+  {
+   "tile": 2,
+   "desc": "disegno EF+504: lati e fondo a tratti",
+   "gravita": "media"
+  },
+  {
+   "tile": 4,
+   "desc": "fondo del disegno EF+504 quasi assente",
+   "gravita": "alta"
+  },
+  {
+   "tile": 6,
+   "desc": "fettuccia del disegno BS+301 resa con macchie teal/bianche invece di tratteggio fine",
+   "gravita": "media"
+  }
+ ],
+ "colori": [
+  {
+   "tile": 0,
+   "desc": "'EF + 304' in blu scuro, '+' piu' piccolo"
+  },
+  {
+   "tile": 2,
+   "desc": "rettangolo teal e schizzi neri sporchi a inizio foto (artefatti)"
+  },
+  {
+   "tile": 4,
+   "desc": "macchie nere a sinistra della foto"
+  },
+  {
+   "tile": 6,
+   "desc": "'puo' in blu scuro"
+  },
+  {
+   "tile": 0,
+   "desc": "testo corrente (non grassetto nell'originale) reso in semibold/bold; colonne verticali della tabella piu' pallide dell'originale"
+  }
+ ]
+}

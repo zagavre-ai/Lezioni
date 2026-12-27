@@ -1,0 +1,297 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": 16,
+   "render": "della tacce",
+   "correct": "dello tacce (cucitura d'usione dello tacce)",
+   "x": 920,
+   "y": 365,
+   "w": 100,
+   "h": 30
+  },
+  {
+   "tile": 18,
+   "render": "cremagliera del late il",
+   "correct": "cremagliera del late B.",
+   "x": 1070,
+   "y": 200,
+   "w": 30,
+   "h": 30
+  },
+  {
+   "tile": 19,
+   "render": "late il",
+   "correct": "late B.",
+   "x": 0,
+   "y": 200,
+   "w": 50,
+   "h": 30
+  },
+  {
+   "tile": 19,
+   "render": "(manca \"e\") \" il  lavoro,\"",
+   "correct": "e il lavoro,",
+   "x": 0,
+   "y": 260,
+   "w": 60,
+   "h": 30
+  },
+  {
+   "tile": 15,
+   "render": "eucttura (e minuscola invece di c aperta)",
+   "correct": "cucttura",
+   "x": 850,
+   "y": 340,
+   "w": 100,
+   "h": 30
+  },
+  {
+   "tile": 0,
+   "render": "Schizzo della cerniera confezionata in nero regular",
+   "correct": "teal grassetto",
+   "x": 135,
+   "y": 165,
+   "w": 665,
+   "h": 40
+  },
+  {
+   "tile": 1,
+   "render": "Aspetto d.../Fase 1 in nero regular",
+   "correct": "teal grassetto",
+   "x": 815,
+   "y": 165,
+   "w": 120,
+   "h": 40
+  },
+  {
+   "tile": 2,
+   "render": "Fase 2 nero regular",
+   "correct": "teal grassetto",
+   "x": 680,
+   "y": 115,
+   "w": 115,
+   "h": 40
+  },
+  {
+   "tile": 3,
+   "render": "Fase 3 / Fase 4 nero regular",
+   "correct": "teal grassetto",
+   "x": 310,
+   "y": 115,
+   "w": 120,
+   "h": 40
+  },
+  {
+   "tile": 4,
+   "render": "Fase 4 nero regular",
+   "correct": "teal grassetto",
+   "x": 0,
+   "y": 115,
+   "w": 55,
+   "h": 40
+  },
+  {
+   "tile": 1,
+   "render": "C1 ‾ Un labbro di 1,5 cm: trattino alzato e staccato, puntini sul testo",
+   "correct": "C1 – Un labbro di 1,5 cm",
+   "x": 0,
+   "y": 100,
+   "w": 480,
+   "h": 40
+  },
+  {
+   "tile": 3,
+   "render": "Cerniera C1 ‾ Un labbro...: trattino alzato, puntini",
+   "correct": "Cerniera C1 – Un labbro",
+   "x": 65,
+   "y": 55,
+   "w": 610,
+   "h": 40
+  },
+  {
+   "tile": 15,
+   "render": "campionata. in peso leggero, Labbro di 1,5 cm. in grassetto (invertiti)",
+   "correct": "Aspetto grafico... tutto stesso peso",
+   "x": 120,
+   "y": 240,
+   "w": 330,
+   "h": 120
+  },
+  {
+   "tile": 17,
+   "render": "\"ovi lato A. si produce un'ecendenza.\" in peso leggero",
+   "correct": "stesso peso del resto",
+   "x": 420,
+   "y": 380,
+   "w": 620,
+   "h": 35
+  },
+  {
+   "tile": 18,
+   "render": "\"Attrzezatura: macchina lineare\" in peso leggero",
+   "correct": "stesso peso",
+   "x": 50,
+   "y": 380,
+   "w": 540,
+   "h": 30
+  },
+  {
+   "tile": 22,
+   "render": "\"sperta\" spostato in basso a destra e leggero",
+   "correct": "sperta sulla stessa riga di \"e\"",
+   "x": 905,
+   "y": 545,
+   "w": 105,
+   "h": 35
+  },
+  {
+   "tile": 22,
+   "render": "\"sopraggona.\" leggero",
+   "correct": "stesso peso",
+   "x": 850,
+   "y": 205,
+   "w": 190,
+   "h": 30
+  }
+ ],
+ "text_extra": [
+  {
+   "tile": 1,
+   "desc": "puntini scuri sul testo del titolo \"Un labbro di\"",
+   "x": 100,
+   "y": 665,
+   "w": 400,
+   "h": 40
+  },
+  {
+   "tile": 3,
+   "desc": "puntini sul titolo \"Un labbro di\"",
+   "x": 300,
+   "y": 620,
+   "w": 250,
+   "h": 40
+  },
+  {
+   "tile": 0,
+   "desc": "puntini sul titolo \"Cerniera C1\"",
+   "x": 870,
+   "y": 665,
+   "w": 230,
+   "h": 40
+  },
+  {
+   "tile": 19,
+   "desc": "ghosting chiaro accanto a \"il lavoro\"",
+   "x": 30,
+   "y": 255,
+   "w": 100,
+   "h": 40
+  }
+ ],
+ "lines": [
+  {
+   "tile": 0,
+   "desc": "intero schizzo: contorni ondulati resi con bordo bordeaux/nero spesso e irregolare invece del tratto grigio morbido; tratteggio più spesso",
+   "gravita": "alta"
+  },
+  {
+   "tile": 2,
+   "desc": "cerniera fase 2: nastro rosato reso con macchie bordeaux scure a \"pelle di leopardo\"; dentini cerniera irregolari; perso il bordo grigio morbido; filo bianco (tratti perduti)",
+   "gravita": "alta"
+  },
+  {
+   "tile": 3,
+   "desc": "fase 3: stessi artefatti macchiati sul nastro; contorni ondulati interrotti/bianchi",
+   "gravita": "alta"
+  },
+  {
+   "tile": 5,
+   "desc": "nastro con bordo scuro/bordeaux e contorni ondulati a destra quasi a tratti bianchi",
+   "gravita": "media"
+  },
+  {
+   "tile": 6,
+   "desc": "contorno ondulato destro spezzato in tratti, parte sparita; zigzag di cucitura troppo nero/ingrassato",
+   "gravita": "alta"
+  },
+  {
+   "tile": 7,
+   "desc": "cerniera aperta: fondo rosato a macchie bordeaux; contorni grigi sostituiti da tratti bianchi/interrotti",
+   "gravita": "alta"
+  },
+  {
+   "tile": 8,
+   "desc": "stesso difetto nastro/cursore; linee ondulate quasi sparite",
+   "gravita": "alta"
+  },
+  {
+   "tile": 9,
+   "desc": "linea ondulata destra frammentata (tratti isolati)",
+   "gravita": "alta"
+  },
+  {
+   "tile": 10,
+   "desc": "linea verticale tabella (x~828) interrotta a metà tassello: tratto mancante sotto y~320",
+   "gravita": "media"
+  },
+  {
+   "tile": 12,
+   "desc": "cursore/tiretto: grosse macchie bordeaux; zigzag in basso a sinistra trasformato in tratti neri; contorni esterni bianchi/spariti",
+   "gravita": "alta"
+  },
+  {
+   "tile": 13,
+   "desc": "cursore e nastro macchiati; bordo ondulato dx quasi invisibile",
+   "gravita": "alta"
+  },
+  {
+   "tile": 14,
+   "desc": "linea ondulata dx ispessita e frammentata",
+   "gravita": "media"
+  },
+  {
+   "tile": 15,
+   "desc": "linee verticali della tabella a x~828 con interruzioni/tratti",
+   "gravita": "bassa"
+  },
+  {
+   "tile": 16,
+   "desc": "contorni disegno con tratti bianchi interrotti; bordo dx del lembo quasi sparito",
+   "gravita": "media"
+  },
+  {
+   "tile": 22,
+   "desc": "bordo inferiore tabella parziale: manca la maggior parte della riga in basso",
+   "gravita": "media"
+  },
+  {
+   "tile": 23,
+   "desc": "bordo inferiore della tabella e linea verticale mancanti/molto sbiaditi",
+   "gravita": "media"
+  },
+  {
+   "tile": 24,
+   "desc": "bordo inferiore tabella sbiadito e mancante",
+   "gravita": "media"
+  }
+ ],
+ "colori": [
+  {
+   "tile": 0,
+   "desc": "rosa/rosso: tessuto rosa pastello ok ma bordi e pieghe bordeaux scuro (originale rosso/rosa chiaro); linee grigie → nere"
+  },
+  {
+   "tile": 2,
+   "desc": "nastro a righe rosa → texture a chiazze bordeaux molto scure"
+  },
+  {
+   "tile": 1,
+   "desc": "sottotitoli teal bold → nero regular"
+  },
+  {
+   "tile": 3,
+   "desc": "dettagli rosso intenso in punti dove originale è grigio"
+  }
+ ]
+}

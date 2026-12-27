@@ -1,0 +1,53 @@
+{
+ "text_missing": [],
+ "text_wrong": [],
+ "text_extra": [
+  {
+   "tile": "image45_00",
+   "render": "Di",
+   "correct": "(nessun testo: al suo posto c'è il bottone con asola orizzontale)",
+   "x": 180,
+   "y": 160,
+   "w": 170,
+   "h": 200
+  }
+ ],
+ "lines": [
+  {
+   "tile": "image45_00",
+   "x": 165,
+   "y": 160,
+   "desc": "Bottone con filo orizzontale (primo schizzo) MANCANTE: sostituito da 'Di'",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image45_01",
+   "x": 350,
+   "y": 215,
+   "desc": "Bottone a croce: interruzione del cerchio a destra",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image45_01",
+   "x": 230,
+   "y": 420,
+   "desc": "Bottone quadrato: interruzione del cerchio in alto",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image45_02",
+   "x": 260,
+   "y": 665,
+   "desc": "Bottone quadrato: tratto interrotto in basso",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image45_02",
+   "x": 350,
+   "y": 740,
+   "desc": "Bottone con L: cerchio interrotto in alto a sx",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": []
+}

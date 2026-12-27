@@ -1,0 +1,141 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image41_13",
+   "render": "dell'entità (apostrofo dritto ')",
+   "correct": "dell‘entità (apostrofo ‘ come nell'originale)",
+   "x": 775,
+   "y": 262,
+   "w": 140,
+   "h": 55
+  },
+  {
+   "tile": "image41_01",
+   "render": "trattino corto e sollevato (˗) tra 'Orlo 01' e 'Orlo impunturato'",
+   "correct": "- (trattino normale, a metà altezza, come in 'Orlo 01 - Orlo')",
+   "x": 165,
+   "y": 38,
+   "w": 22,
+   "h": 30
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image41_04",
+   "x": 310,
+   "y": 258,
+   "desc": "bordo superiore del cinturino: tratto più spesso con interruzione/scalino tra x315 e x515",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image41_06",
+   "x": 185,
+   "y": 158,
+   "desc": "bordo superiore del tubo: piccolo stacco bianco nel tratto vicino a x185-195",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image41_20",
+   "x": 105,
+   "y": 300,
+   "desc": "orlo inferiore gamba sinistra: la curva è sostituita da una barra piatta più spessa (x125-310, y~315)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image41_20",
+   "x": 560,
+   "y": 312,
+   "desc": "orlo inferiore gamba destra: curva appiattita con barra piatta (x600-760)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image41_22",
+   "x": 605,
+   "y": 262,
+   "desc": "bordo destro del tessuto: spezzato con scalino a y~260, l'originale è continuo",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image41_22",
+   "x": 390,
+   "y": 402,
+   "desc": "bordo inferiore: tratto piatto più spesso tra x390 e x560 invece della linea ondulata",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image41_02",
+   "x": 5,
+   "y": 115,
+   "desc": "sotto la riga d'intestazione manca la linea di separazione marcata tra intestazione e prima riga (nel vettoriale resta solo bordo sottile)",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image41_00",
+   "desc": "riga delle intestazioni di colonna: nell'originale ha sfondo azzurro chiaro (~#DCE9EA), nel vettoriale è bianca"
+  },
+  {
+   "tile": "image41_01",
+   "desc": "riga delle intestazioni di colonna: nell'originale ha sfondo azzurro chiaro (~#DCE9EA), nel vettoriale è bianca"
+  },
+  {
+   "tile": "image41_02",
+   "desc": "riga delle intestazioni di colonna: nell'originale ha sfondo azzurro chiaro (~#DCE9EA), nel vettoriale è bianca"
+  },
+  {
+   "tile": "image41_03",
+   "desc": "riga delle intestazioni di colonna: nell'originale ha sfondo azzurro chiaro (~#DCE9EA), nel vettoriale è bianca"
+  },
+  {
+   "tile": "image41_00",
+   "desc": "intestazioni di colonna: originale in grassetto, colore verde-acqua scuro (~#7FA9A9) su fondo chiaro; nel vettoriale testo nero-blu non grassetto"
+  },
+  {
+   "tile": "image41_01",
+   "desc": "intestazioni di colonna: originale in grassetto, colore verde-acqua scuro (~#7FA9A9) su fondo chiaro; nel vettoriale testo nero-blu non grassetto"
+  },
+  {
+   "tile": "image41_02",
+   "desc": "intestazioni di colonna: originale in grassetto, colore verde-acqua scuro (~#7FA9A9) su fondo chiaro; nel vettoriale testo nero-blu non grassetto"
+  },
+  {
+   "tile": "image41_05",
+   "desc": "testo 'Eseguire il sopraggitto / sul fondo del capo': originale tutto grassetto blu-grigio (~#6D8CA6) su due righe; nel vettoriale 'Eseguire il sopraggitto' non grassetto, 'sul fondo' nero-blu grassetto, 'del capo' azzurro: colore e peso incoerenti (x220-880,y230-360)"
+  },
+  {
+   "tile": "image41_13",
+   "desc": "testo 'Piegare il diritto sul rovescio dell‘entità indicata e stirare': originale tutto grassetto blu-grigio; nel vettoriale prime due righe non grassetto e 'e' non grassetto (x220-1010,y185-395)"
+  },
+  {
+   "tile": "image41_21",
+   "desc": "'Impunturare dal diritto': originale grassetto blu-grigio, vettoriale non grassetto (x220-890,y255-310)"
+  },
+  {
+   "tile": "image41_12",
+   "desc": "numero '2': originale grigio (~#808080), vettoriale blu notte scuro (x1035-1070,y265-315)"
+  },
+  {
+   "tile": "image41_13",
+   "desc": "numero '2' a sinistra: originale grigio, vettoriale nero-blu (x0-30,y270-315)"
+  },
+  {
+   "tile": "image41_14",
+   "desc": "'Ferro da stiro': originale grigio (~#707070), vettoriale blu notte (x730-1100,y222-275)"
+  },
+  {
+   "tile": "image41_15",
+   "desc": "'...tiro' continuazione: originale grigio, vettoriale blu notte (x0-85,y230-275)"
+  },
+  {
+   "tile": "image41_22",
+   "desc": "'Macchina lineare punto annodato 301 3/cm e guida distanziatrice': originale tutto grigio (~#707070); vettoriale nero-blu grassetto tranne '301' grigio (x730-1100,y105-460)"
+  },
+  {
+   "tile": "image41_23",
+   "desc": "continuazione 'lineare/odato/rice': originale grigio, vettoriale blu notte (x0-190,y110-460)"
+  }
+ ]
+}

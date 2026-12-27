@@ -1,0 +1,85 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": 0,
+   "render": "SS (Superimposed Seam)  con 'Seam)' non corsivo",
+   "correct": "(Superimposed Seam) tutto in corsivo tranne parentesi",
+   "x": 58,
+   "y": 150,
+   "w": 270,
+   "h": 140
+  },
+  {
+   "tile": 0,
+   "render": "LS (Lapped Seam) non corsivo",
+   "correct": "(Lapped Seam) in corsivo",
+   "x": 58,
+   "y": 480,
+   "w": 260,
+   "h": 80
+  },
+  {
+   "tile": 2,
+   "render": "BS (Bound Seam) non corsivo",
+   "correct": "(Bound Seam) in corsivo",
+   "x": 58,
+   "y": 280,
+   "w": 250,
+   "h": 70
+  },
+  {
+   "tile": 4,
+   "render": "FS (Flat Seam) non corsivo",
+   "correct": "(Flat Seam) in corsivo",
+   "x": 55,
+   "y": 80,
+   "w": 200,
+   "h": 80
+  },
+  {
+   "tile": 3,
+   "render": "intimæ  utilizzata",
+   "correct": "intima e utilizzata",
+   "x": 620,
+   "y": 125,
+   "w": 300,
+   "h": 40
+  },
+  {
+   "tile": 6,
+   "render": "OS (Ornamental Stitchings) 'Ornamental' non corsivo",
+   "correct": "Ornamental corsivo",
+   "x": 55,
+   "y": 170,
+   "w": 230,
+   "h": 120
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": 1,
+   "desc": "linea del disegno in basso tratteggio mancante?  tabella: righe ok",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": 0,
+   "desc": "intestazione tabella teal piu' scura dell'originale"
+  },
+  {
+   "tile": 0,
+   "desc": "'strati' in blu scuro"
+  },
+  {
+   "tile": 3,
+   "desc": "'fondi' in blu scuro"
+  },
+  {
+   "tile": 2,
+   "desc": "'BS' con artefatti sulle lettere"
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image20_00",
+   "render": "Descrizione in corsivo",
+   "correct": "Descrizione in tondo",
+   "x": 10,
+   "y": 12,
+   "w": 205,
+   "h": 36
+  },
+  {
+   "tile": "image20_00",
+   "render": "Rappresentazione (riga 1) in corsivo, 'i' alterata",
+   "correct": "Rappresentazione in tondo",
+   "x": 524,
+   "y": 12,
+   "w": 310,
+   "h": 36
+  },
+  {
+   "tile": "image20_00",
+   "render": "Immagine d'esempio in corsivo con glifo corrotto 'Immaginhed'",
+   "correct": "Immagine d'esempio",
+   "x": 934,
+   "y": 12,
+   "w": 310,
+   "h": 36
+  },
+  {
+   "tile": "image20_01",
+   "render": "Immagine d'esempio in corsivo (glifo corrotto)",
+   "correct": "Immagine d'esempio in tondo",
+   "x": 0,
+   "y": 12,
+   "w": 250,
+   "h": 36
+  },
+  {
+   "tile": "image20_00",
+   "render": "annodato[a sovrapposta glifo corrotto]",
+   "correct": "annodato a",
+   "x": 270,
+   "y": 445,
+   "w": 115,
+   "h": 34
+  },
+  {
+   "tile": "image20_00",
+   "render": "zag (304) in corsivo/grassetto",
+   "correct": "zag (304) in tondo",
+   "x": 10,
+   "y": 488,
+   "w": 160,
+   "h": 34
+  },
+  {
+   "tile": "image20_00",
+   "render": "EF + 304 con '+' minuscolo",
+   "correct": "EF + 304",
+   "x": 10,
+   "y": 355,
+   "w": 155,
+   "h": 36
+  },
+  {
+   "tile": "image20_02",
+   "render": "EF + 504 con '+' minuscolo",
+   "correct": "EF + 504",
+   "x": 10,
+   "y": 512,
+   "w": 155,
+   "h": 34
+  },
+  {
+   "tile": "image20_04",
+   "render": "EF + 504 con '+' minuscolo",
+   "correct": "EF + 504",
+   "x": 10,
+   "y": 12,
+   "w": 155,
+   "h": 34
+  },
+  {
+   "tile": "image20_04",
+   "render": "504 ˉ 1 ago (trattino rimpicciolito e alzato)",
+   "correct": "504 - 1 ago",
+   "x": 320,
+   "y": 95,
+   "w": 140,
+   "h": 34
+  },
+  {
+   "tile": "image20_04",
+   "render": "e tre cucirini in corsivo",
+   "correct": "e tre cucirini in tondo",
+   "x": 10,
+   "y": 140,
+   "w": 225,
+   "h": 34
+  },
+  {
+   "tile": "image20_04",
+   "render": "BS + 301 in corsivo, '+' minuscolo",
+   "correct": "BS + 301 in tondo",
+   "x": 10,
+   "y": 540,
+   "w": 150,
+   "h": 20
+  },
+  {
+   "tile": "image20_06",
+   "render": "BS + 301 in corsivo",
+   "correct": "BS + 301 in tondo",
+   "x": 10,
+   "y": 40,
+   "w": 150,
+   "h": 34
+  },
+  {
+   "tile": "image20_06",
+   "render": "'può' in colore blu/viola",
+   "correct": "'può' stesso colore del testo",
+   "x": 10,
+   "y": 385,
+   "w": 65,
+   "h": 34
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image20_00",
+   "x": 590,
+   "y": 250,
+   "desc": "contorno del tessuto (curva sinistra, lato superiore e inferiore) spezzato in trattini e sbiadito/verdastro",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image20_02",
+   "x": 600,
+   "y": 370,
+   "desc": "disegno EF+504: curva sinistra e lato superiore/inferiore interrotti, tratteggio tealino",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image20_04",
+   "x": 620,
+   "y": 180,
+   "desc": "lato inferiore del disegno EF+504 tratteggiato e con colore verdastro",
+   "gravita": "media"
+  },
+  {
+   "tile": "image20_04",
+   "x": 600,
+   "y": 540,
+   "desc": "disegno BS+301: lato superiore interrotto, lato sinistro con trattini",
+   "gravita": "media"
+  },
+  {
+   "tile": "image20_06",
+   "x": 600,
+   "y": 40,
+   "desc": "disegno BS+301: lato superiore tratteggiato, hatching della fettuccia reso come macchie verdastre",
+   "gravita": "media"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image20_00",
+   "desc": "intestazione verde; testo descrizione più scuro/violaceo e più pesante"
+  },
+  {
+   "tile": "image20_02",
+   "desc": "striscia verde acqua in alto della foto a destra (y~295) non presente nell'originale (nero)"
+  }
+ ]
+}

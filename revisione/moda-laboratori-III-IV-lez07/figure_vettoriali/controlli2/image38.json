@@ -1,0 +1,130 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": 4,
+   "render": "\"si vuole e eseguire\" sovrapposto: \"sivuolœeseguire\"",
+   "correct": "Nota: se si vuole eseguire l'attaccatura",
+   "x": 555,
+   "y": 515,
+   "w": 260,
+   "h": 30
+  },
+  {
+   "tile": 4,
+   "render": "piegaturain (spazio mancante)",
+   "correct": "piegatura in",
+   "x": 715,
+   "y": 545,
+   "w": 140,
+   "h": 30
+  },
+  {
+   "tile": 5,
+   "render": "\"ilbordatore,è\" \"delfascione\" \"futuroovesc\" parole attaccate/sovrapposte",
+   "correct": "il bordatore, è / del fascione / (futuro rovescio",
+   "x": 0,
+   "y": 520,
+   "w": 990,
+   "h": 40
+  },
+  {
+   "tile": 6,
+   "render": "sivuolœ / piegaturain / \"tale\" \"poco\" \"alta\" \"presente\" in blu scuro",
+   "correct": "testo nero",
+   "x": 555,
+   "y": 10,
+   "w": 540,
+   "h": 90
+  },
+  {
+   "tile": 7,
+   "render": "\"appenaun\", \"delfascione\", \"(futuroovescio\" parole attaccate, parole in blu",
+   "correct": "appena un / del fascione / (futuro rovescio",
+   "x": 0,
+   "y": 20,
+   "w": 990,
+   "h": 90
+  },
+  {
+   "tile": 1,
+   "render": "punto 501 ⁻ / 7 mm ⁻ 4/cm: trattini alzati e staccati",
+   "correct": "punto 501 - / 7 mm - 4/cm",
+   "x": 795,
+   "y": 290,
+   "w": 60,
+   "h": 60
+  },
+  {
+   "tile": 0,
+   "render": "2 in blu serif",
+   "correct": "2 nero",
+   "x": 630,
+   "y": 445,
+   "w": 25,
+   "h": 30
+  },
+  {
+   "tile": 2,
+   "render": "3,4,5 in blu/arancio",
+   "correct": "nero",
+   "x": 630,
+   "y": 135,
+   "w": 25,
+   "h": 400
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": 1,
+   "desc": "rettangoli degli schizzi: contorni tratteggiati con puntini azzurri/arancio (originale tratto pieno nero)",
+   "gravita": "media"
+  },
+  {
+   "tile": 3,
+   "desc": "schizzi dei bordi: contorno interrotto a tratteggio, bordo superiore ingrossato",
+   "gravita": "media"
+  },
+  {
+   "tile": 5,
+   "desc": "schizzo F2: tratti diagonali interrotti e azzurri; tratteggio rettangolo",
+   "gravita": "media"
+  },
+  {
+   "tile": 6,
+   "desc": "riquadro della Nota: bordo destro e superiore mancanti, bordo inferiore a tratti",
+   "gravita": "media"
+  },
+  {
+   "tile": 7,
+   "desc": "riquadro Nota: bordo destro mancante, base debole",
+   "gravita": "media"
+  },
+  {
+   "tile": 0,
+   "desc": "fascia titolo: cesura bianca verticale a x~537 non presente nell'originale",
+   "gravita": "bassa"
+  },
+  {
+   "tile": 2,
+   "desc": "linee di riga tabella più sottili/sfumate e a tratti mancanti (x~745)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": 4,
+   "desc": "linea blu scura sotto la fascia titolo F2 (y~735) non presente",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": 4,
+   "desc": "parole nel blocco Nota e numeri fasi in blu scuro/blu invece di nero; puntini colorati sui contorni"
+  },
+  {
+   "tile": 0,
+   "desc": "tutto il testo in grassetto invece di regular"
+  }
+ ]
+}

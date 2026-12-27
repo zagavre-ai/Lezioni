@@ -1,0 +1,82 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image22_00",
+   "render": "(sopraggitto abbassato che si sovrappone a 'È eseguita'; 'a tre fili).' alzato e rimpicciolito",
+   "correct": "(sopraggitto a tre fili). sulla propria riga",
+   "x": 24,
+   "y": 208,
+   "w": 380,
+   "h": 40
+  },
+  {
+   "tile": "image22_00",
+   "render": "E eseguita (accento coperto)",
+   "correct": "È eseguita",
+   "x": 24,
+   "y": 252,
+   "w": 200,
+   "h": 36
+  },
+  {
+   "tile": "image22_00",
+   "render": "e minuscole/rimpicciolite (e cinque, ago e tre, ago e due)",
+   "correct": "e",
+   "x": 24,
+   "y": 295,
+   "w": 330,
+   "h": 40
+  },
+  {
+   "tile": "image22_00",
+   "render": "pulitura[e glifo corrotto] il punto",
+   "correct": "pulitura e il punto",
+   "x": 700,
+   "y": 515,
+   "w": 175,
+   "h": 36
+  },
+  {
+   "tile": "image22_02",
+   "render": "pulitura[e glifo corrotto] il punto",
+   "correct": "pulitura e il punto",
+   "x": 700,
+   "y": 12,
+   "w": 175,
+   "h": 36
+  },
+  {
+   "tile": "image22_02",
+   "render": "jeans e tes con 'e' rimpicciolita",
+   "correct": "jeans e tes",
+   "x": 880,
+   "y": 55,
+   "w": 160,
+   "h": 36
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image22_02",
+   "x": 65,
+   "y": 355,
+   "desc": "curva ondulata sinistra del disegno tratteggiata/interrotta",
+   "gravita": "media"
+  },
+  {
+   "tile": "image22_04",
+   "x": 80,
+   "y": 30,
+   "desc": "curva sinistra del disegno interrotta; bordo sinistro della tabella assente",
+   "gravita": "media"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image22_00",
+   "desc": "molte parole in blu/viola invece del nero uniforme"
+  }
+ ]
+}

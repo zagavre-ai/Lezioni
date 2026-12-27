@@ -1,0 +1,69 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image23_00",
+   "render": "annodato[a sovrapposta glifo corrotto] zig-zag",
+   "correct": "annodato a zig-zag",
+   "x": 890,
+   "y": 185,
+   "w": 210,
+   "h": 36
+  },
+  {
+   "tile": "image23_01",
+   "render": "(annodato) o a zig-zag con 'a' corrotta",
+   "correct": "(annodato a) zig-zag).",
+   "x": 0,
+   "y": 190,
+   "w": 110,
+   "h": 36
+  },
+  {
+   "tile": "image23_00",
+   "render": "e, con 'e' rimpicciolita",
+   "correct": "e,",
+   "x": 955,
+   "y": 145,
+   "w": 25,
+   "h": 30
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image23_02",
+   "x": 100,
+   "y": 20,
+   "desc": "curva ondulata sinistra del disegno completamente assente (si vedono solo puntini)",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image23_02",
+   "x": 285,
+   "y": 40,
+   "desc": "linea tratteggiata verticale interrotta/sbiadita",
+   "gravita": "media"
+  },
+  {
+   "tile": "image23_02",
+   "x": 115,
+   "y": 390,
+   "desc": "lati inferiori del disegno e linea del simbolo spezzati a tratti",
+   "gravita": "media"
+  },
+  {
+   "tile": "image23_04",
+   "x": 8,
+   "y": 20,
+   "desc": "bordo sinistro della tabella assente",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image23_00",
+   "desc": "parole in blu/viola/marrone invece del nero uniforme"
+  }
+ ]
+}

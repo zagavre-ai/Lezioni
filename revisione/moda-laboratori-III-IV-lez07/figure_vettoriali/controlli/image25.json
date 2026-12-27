@@ -1,0 +1,52 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image25_00",
+   "render": "EF304 + EF304 + SS301 (spazi mancanti, '+' piccoli e sollevati sopra la riga, testo sovrapposto e sfalsato)",
+   "correct": "EF 304 + EF 304 + SS 301",
+   "x": 36,
+   "y": 40,
+   "w": 458,
+   "h": 36
+  },
+  {
+   "tile": "image25_00",
+   "render": "(SS 301 + EF 304 + EF 304) con '+' minuscoli",
+   "correct": "(SS 301 + EF 304 + EF 304)",
+   "x": 430,
+   "y": 365,
+   "w": 470,
+   "h": 36
+  },
+  {
+   "tile": "image25_00",
+   "render": "unione di lembi: 'di lembi' non in grassetto",
+   "correct": "unione di lembi tutto in grassetto",
+   "x": 38,
+   "y": 238,
+   "w": 275,
+   "h": 36
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image25_02",
+   "x": 70,
+   "y": 180,
+   "desc": "lato superiore del disegno con vuoto, curva sinistra interrotta in basso, asta e simboli parzialmente spezzati",
+   "gravita": "media"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image25_00",
+   "desc": "parole in blu/viola/rosso scuro invece del nero"
+  },
+  {
+   "tile": "image25_00",
+   "desc": "intestazione: testo bianco sfalsato fuori dalla fascia"
+  }
+ ]
+}

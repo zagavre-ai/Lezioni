@@ -1,0 +1,59 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": 0,
+   "render": "EF304 + EF304 + SS301 (titolo impaginato male, '+' sopra, sovrapposto alla fascia e tagliato)",
+   "correct": "EF 304 + EF 304 + SS 301",
+   "x": 15,
+   "y": 25,
+   "w": 500,
+   "h": 60
+  },
+  {
+   "tile": 0,
+   "render": "e una di in grassetto, 'La' grassetto",
+   "correct": "testo regolare ('La' regolare, 'pulitura dei margini' grassetto)",
+   "x": 35,
+   "y": 135,
+   "w": 800,
+   "h": 60
+  },
+  {
+   "tile": 0,
+   "render": "l'entità",
+   "correct": "l’entità",
+   "x": 35,
+   "y": 410,
+   "w": 300,
+   "h": 30
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": 0,
+   "desc": "fascia titolo: testo che sfora il bordo inferiore con maschera bianca",
+   "gravita": "alta"
+  },
+  {
+   "tile": 2,
+   "desc": "linea tratteggiata e contorni ok; filo bassa spezzato",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": 0,
+   "desc": "'strati' e '304)' in blu; 'pu-' viola (tile 1)"
+  },
+  {
+   "tile": 0,
+   "desc": "riga 'la pulitura dei margini (SS 301...' con carattere piu' piccolo"
+  },
+  {
+   "tile": 0,
+   "desc": "titolo in fascia con testo bianco tagliato/spostato giu'"
+  }
+ ]
+}

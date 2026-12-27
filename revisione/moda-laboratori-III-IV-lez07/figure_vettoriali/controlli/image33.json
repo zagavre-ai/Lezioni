@@ -1,0 +1,136 @@
+{
+ "text_missing": [
+  {
+   "tile": "image33_03",
+   "x": 760,
+   "y": 210,
+   "w": 30,
+   "h": 30,
+   "t": "punto finale 'davanti.' (il punto dopo 'davanti' manca nel vettoriale)"
+  }
+ ],
+ "text_wrong": [
+  {
+   "tile": "image33_03",
+   "x": 480,
+   "y": 255,
+   "w": 50,
+   "h": 30,
+   "render": "impunturaa riva (la 'a' è doppia/sovrapposta, ammasso nero)",
+   "correct": "impuntura a riva"
+  },
+  {
+   "tile": "image33_03",
+   "x": 480,
+   "y": 340,
+   "w": 50,
+   "h": 30,
+   "render": "dall'impunturaa riva (la 'a' è doppia/sovrapposta)",
+   "correct": "dall'impuntura a riva"
+  },
+  {
+   "tile": "image33_07",
+   "x": 450,
+   "y": 135,
+   "w": 215,
+   "h": 45,
+   "render": "'Mani' enorme in grassetto con 'spilli' sovrapposto e 'e' mancante (testo illeggibile)",
+   "correct": "Mani e spilli"
+  },
+  {
+   "tile": "image33_00",
+   "x": 110,
+   "y": 320,
+   "w": 30,
+   "h": 35,
+   "render": "1 (cifra sottile, colore verde-acqua)",
+   "correct": "1 nero grassetto"
+  },
+  {
+   "tile": "image33_03",
+   "x": 110,
+   "y": 235,
+   "w": 30,
+   "h": 30,
+   "render": "2 (sottile, verde-acqua)",
+   "correct": "2 nero grassetto"
+  },
+  {
+   "tile": "image33_06",
+   "x": 110,
+   "y": 140,
+   "w": 30,
+   "h": 30,
+   "render": "3 (sottile, verde-acqua)",
+   "correct": "3 nero grassetto"
+  },
+  {
+   "tile": "image33_09",
+   "x": 110,
+   "y": 55,
+   "w": 30,
+   "h": 30,
+   "render": "4 (sottile/piccolo, verde-acqua)",
+   "correct": "4 nero grassetto"
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image33_01",
+   "x": 60,
+   "y": 0,
+   "desc": "contorni degli schizzi con frange di colore azzurro/arancio (aloni colorati sul tratto nero)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image33_04",
+   "x": 100,
+   "y": 120,
+   "desc": "tratto del collo dello schizzo tratteggiato/azzurro e frammentato; nell'originale puntinato grigio continuo",
+   "gravita": "media"
+  },
+  {
+   "tile": "image33_07",
+   "x": 100,
+   "y": 10,
+   "desc": "scollo dello schizzo spezzato in trattini azzurri invece del puntinato grigio",
+   "gravita": "media"
+  },
+  {
+   "tile": "image33_07",
+   "x": 995,
+   "y": 0,
+   "desc": "bordo destro tabella: sottile riga azzurra spuria al posto del bordo verde-acqua",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image33_10",
+   "x": 20,
+   "y": 60,
+   "desc": "cucitura a zig-zag/punteggiata dell'originale resa con linea nera piena molto più spessa e puntini azzurri",
+   "gravita": "media"
+  },
+  {
+   "tile": "image33_00",
+   "x": 33,
+   "y": 20,
+   "desc": "filo azzurro spurio sul bordo sinistro dell'intestazione",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image33_00",
+   "desc": "Corpo del testo delle celle (Cucire l'interno tasca…, Macchina lineare…, Rivoltare…, Appoggiare…, Unire e surfilare…, Tagliacuci…) nel vettoriale in GRASSETTO e tinta blu-viola; originale regolare nero/grigio scuro"
+  },
+  {
+   "tile": "image33_10",
+   "desc": "Alcune parole ('punto 504', 'o') in blu invece di nero"
+  },
+  {
+   "tile": "image33_01",
+   "desc": "Numeri di fase colorati verde-acqua sottili invece che neri grassetto"
+  }
+ ]
+}

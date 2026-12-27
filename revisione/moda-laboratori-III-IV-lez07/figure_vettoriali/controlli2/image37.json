@@ -1,0 +1,41 @@
+{
+ "text_missing": [],
+ "text_wrong": [],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": 0,
+   "desc": "righe di separazione righe tabella più chiare/sfumate (x=25..650)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": 2,
+   "desc": "linee orizzontali di riga sfocate e a tratti più chiare",
+   "gravita": "bassa"
+  },
+  {
+   "tile": 4,
+   "desc": "riga tra P4/P5 e linee verticali con sfumature chiare",
+   "gravita": "bassa"
+  },
+  {
+   "tile": 5,
+   "desc": "contorni schizzo con puntini/frange azzurri, tratto leggermente più spesso",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": 0,
+   "desc": "fascia intestazione teal più satura (#5a9f96 circa) e con angoli arrotondati; originale teal più chiaro #82b0aa"
+  },
+  {
+   "tile": 0,
+   "desc": "codici P1/P2.. in blu scuro/viola invece di nero; testo in grassetto invece di regular"
+  },
+  {
+   "tile": 4,
+   "desc": "P4 in viola scuro"
+  }
+ ]
+}

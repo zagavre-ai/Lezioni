@@ -1,0 +1,92 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image27_01",
+   "render": "ice): sempre con (due punti)",
+   "correct": "ice); sempre con (punto e virgola)",
+   "x": 0,
+   "y": 230,
+   "w": 110,
+   "h": 30
+  },
+  {
+   "tile": "image27_02",
+   "render": "Rov(escio) in corsivo",
+   "correct": "Rovescio in tondo",
+   "x": 1035,
+   "y": 162,
+   "w": 65,
+   "h": 34
+  },
+  {
+   "tile": "image27_03",
+   "render": "Rovescio in corsivo",
+   "correct": "Rovescio in tondo",
+   "x": 0,
+   "y": 162,
+   "w": 155,
+   "h": 34
+  },
+  {
+   "tile": "image27_00",
+   "render": "è impiegata con è rimpicciolita",
+   "correct": "è impiegata",
+   "x": 860,
+   "y": 445,
+   "w": 130,
+   "h": 32
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image27_02",
+   "x": 70,
+   "y": 490,
+   "desc": "curva sinistra del disegno e lato superiore a tratti",
+   "gravita": "media"
+  },
+  {
+   "tile": "image27_04",
+   "x": 90,
+   "y": 30,
+   "desc": "curva ondulata sinistra del disegno interrotta a trattini",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image27_04",
+   "x": 330,
+   "y": 100,
+   "desc": "retinatura grigia della fettuccia (zona x320-360) assente, linee verticali tratteggiate sbiadite",
+   "gravita": "media"
+  },
+  {
+   "tile": "image27_04",
+   "x": 110,
+   "y": 410,
+   "desc": "linee dei due simboli: prima linea spezzata (stub + tratto), seconda con vuoto vicino alla croce",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image27_04",
+   "x": 100,
+   "y": 350,
+   "desc": "lati inferiori del disegno con interruzioni",
+   "gravita": "media"
+  },
+  {
+   "tile": "image27_06",
+   "x": 14,
+   "y": 10,
+   "desc": "bordo sinistro della tabella assente nella resa",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image27_00",
+   "desc": "molte parole in blu/viola/marrone invece del nero uniforme"
+  }
+ ]
+}

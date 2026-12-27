@@ -1,0 +1,37 @@
+{
+ "text_missing": [],
+ "text_wrong": [],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": 0,
+   "desc": "linee verticali x=425 e x=783 assenti nel corpo",
+   "gravita": "media"
+  },
+  {
+   "tile": 1,
+   "desc": "linea verticale x=133 assente nel corpo",
+   "gravita": "media"
+  },
+  {
+   "tile": 2,
+   "desc": "linee verticali x=425 e x=783 assenti",
+   "gravita": "media"
+  },
+  {
+   "tile": 3,
+   "desc": "linea x=133 assente",
+   "gravita": "media"
+  }
+ ],
+ "colori": [
+  {
+   "tile": 0,
+   "desc": "intestazione teal piu' scura dell'originale"
+  },
+  {
+   "tile": 0,
+   "desc": "testo corrente (non grassetto nell'originale) reso in semibold/bold; colonne verticali della tabella piu' pallide dell'originale"
+  }
+ ]
+}

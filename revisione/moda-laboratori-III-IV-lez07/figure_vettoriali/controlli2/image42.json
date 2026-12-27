@@ -1,0 +1,13 @@
+{"text_missing":[],
+"text_wrong":[],
+"text_extra":[
+{"tile":"image42_00,01,02","desc":"puntini neri/schizzi sparsi sul titolo bianco 'Orlo 02 - Orlo impunturato su piegatura doppia' e trattino distaccato ('-' staccato in alto a x~1065,y~650 render tile00; x~20-35,y~650 tile01); glifo 'l' di Orlo con macchia","x":805,"y":60,"w":290,"h":50}],
+"lines":[
+{"tile":"image42_15","desc":"orlo dei due pantaloni: arco inferiore reso come barra piatta/dritta e spessa (x125-290 e 545-690) invece di curva sottile","gravita":"media"},
+{"tile":"image42_16,17,19,20","desc":"cerchio di dettaglio con piccole interruzioni bianche/puntini bianchi sul bordo (es. tile16 x~850-870,y~870-900; tile17 x~260-290,y~940-960)","gravita":"bassa"},
+{"tile":"image42_10","desc":"fondo gonna: segmento rettilineo spurio sul bordo inferiore a dx (x~510-650)","gravita":"bassa"},
+{"tile":"image42_00-23","desc":"filetti tabella con bordo irregolare/sbavato, specie a sx e dx e in basso (tile18 x~1085; tile21-23 bordo inferiore)","gravita":"bassa"},
+{"tile":"image42_all","desc":"tratti dei disegni un po' piu' spessi e neri","gravita":"bassa"}],
+"colori":[
+{"tile":"image42_00-02","desc":"intestazioni colonne in nero regolare; originale grassetto verde-grigio"},
+{"tile":"image42_20","desc":"campitura azzurra sotto l'orlo con bordi frastagliati e macchie bianche"}]}

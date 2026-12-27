@@ -1,0 +1,20 @@
+{"text_missing":[],
+"text_wrong":[
+{"tile":"image41_10/11/12","render":"dell'entità","correct":"dell`entità (apostrofo inclinato/accento grave nell'originale, refuso della prof)","x":340,"y":290,"w":120,"h":35},
+{"tile":"image41_00,01,02","render":"titolo banda bianca 'Orlo 01 - Orlo impunturato su piegatura semplice' con glifi rovinati: 'Orlo' con buchi/punti neri, 'impunturato', 'piegatura', 'semplice' doppi/sbavati","correct":"testo pulito bianco","x":960,"y":20,"w":140,"h":60}],
+"text_extra":[
+{"tile":"image41_00,01,02","desc":"puntini/schizzi neri sparsi sul titolo bianco in fascia (es. tile01 x~0-1100,y~620-640; tile02 x~90-270,y~620)","x":90,"y":50,"w":200,"h":30}],
+"lines":[
+{"tile":"image41_20","desc":"barre piatte spurie sul bordo inferiore degli orli dei due pantaloni (x125-310 e 600-760)","gravita":"media"},
+{"tile":"image41_22","desc":"bordo inferiore e lato destro del campione con segmenti spezzati/incerti (x~390-590,y~965 render; lato dx ~x610 con scalino)","gravita":"media"},
+{"tile":"image41_04","desc":"cintura: bordo superiore ispessito con tratto doppio (x~310-530)","gravita":"bassa"},
+{"tile":"image41_00-01","desc":"bordi tabella intestazione con piccole sbavature/interruzioni (x~15 e x~885-890); bordo sinistro tabella tratteggiato/irregolare","gravita":"bassa"},
+{"tile":"image41_09,10,17,18","desc":"filetti verticali/orizzontali con interruzioni e sbavature (x~185,x~700)","gravita":"bassa"},
+{"tile":"image41_all","desc":"tratti disegno leggermente piu' neri/spessi","gravita":"bassa"}],
+"colori":[
+{"tile":"image41_00-03","desc":"intestazioni colonne in nero regolare; originale grassetto grigio-verde sbiadito"},
+{"tile":"image41_05,11,21","desc":"descrizioni in peso leggero/regolare azzurro-grigio invece di grassetto (es. 'Eseguire il sopraggitto', 'Piegare il diritto...', 'Impunturare dal diritto')"},
+{"tile":"image41_05","desc":"'sul fondo del' in nero grassetto, 'capo' azzurro: originale uniforme azzurro-grigio"},
+{"tile":"image41_06","desc":"'sopraggitto' in leggero (resto grassetto)"},
+{"tile":"image41_09-23","desc":"testi macchina/attrezzatura ('Ferro da stiro','Macchina lineare punto annodato...') in blu-notte quasi nero; originale grigio. In tile22 '301' grigio mentre resto nero"},
+{"tile":"image41_10,12,20,21","desc":"numeri di fase (2 in navy, 3 in leggero) diversi dall'originale (grigio grassetto)"}]}

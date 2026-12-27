@@ -1,0 +1,80 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image12_00",
+   "render": "602 – (trattino corto in alto e distaccato)",
+   "correct": "602 – Punto piatto ornamentale con copertura...",
+   "x": 385,
+   "y": 25,
+   "w": 75,
+   "h": 32
+  },
+  {
+   "tile": "image12_00",
+   "render": "Rappresentazione grafica (grassetto)",
+   "correct": "regolare",
+   "x": 465,
+   "y": 315,
+   "w": 440,
+   "h": 35
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image12_02",
+   "x": 500,
+   "y": 0,
+   "desc": "Fili giallo e blu con tratteggi bianchi spezzati; contorni neri discontinui",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image12_02",
+   "x": 495,
+   "y": 190,
+   "desc": "Filo viola/scuro reso nero e rosa a pezzi, forma del filo alterata",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image12_02",
+   "x": 30,
+   "y": 0,
+   "desc": "Tratteggio simbolo con righe interrotte",
+   "gravita": "media"
+  },
+  {
+   "tile": "image12_00",
+   "x": 130,
+   "y": 470,
+   "desc": "Barra blu del simbolo con contorno scuro irregolare",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image12_02",
+   "desc": "Filo viola scuro (rappresentazione) reso nero/magenta"
+  },
+  {
+   "tile": "image12_02",
+   "desc": "Filo magenta barretta simbolo con macchie scure"
+  },
+  {
+   "tile": "image12_00",
+   "desc": "Testo corrente reso in grassetto/semi-grassetto invece che regolare (stesso peso dell'originale)"
+  },
+  {
+   "tile": "image12_04",
+   "desc": "Testo corrente reso in grassetto/semi-grassetto invece che regolare (stesso peso dell'originale)"
+  },
+  {
+   "tile": "image12_05",
+   "desc": "Testo corrente reso in grassetto/semi-grassetto invece che regolare (stesso peso dell'originale)"
+  },
+  {
+   "tile": "image12_00",
+   "desc": "'fili,' 'quattro' tinte viola"
+  }
+ ]
+}

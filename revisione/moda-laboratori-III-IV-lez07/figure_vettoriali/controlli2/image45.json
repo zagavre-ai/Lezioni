@@ -1,0 +1,9 @@
+{"text_missing":[],
+"text_wrong":[],
+"text_extra":[
+{"tile":"image45_00","desc":"scritta enorme 'Di' nera (carattere gigante) al posto del primo disegno: sostituisce il bottone con barretta orizzontale a 2 fori","x":175,"y":165,"w":170,"h":200}],
+"lines":[
+{"tile":"image45_00","desc":"MANCA il primo disegno: cerchio con occhiello a barra orizzontale (x165-355,y~160-375); sostituito dal testo 'Di'","gravita":"alta"},
+{"tile":"image45_00-02","desc":"cuciture dei bottoni (X, quadrato, L) con tratti piu' spessi/neri; intestazione 'Schizzo dell'aspetto dopo l'attaccatura' piu' grassetta e con bordo irregolare","gravita":"bassa"},
+{"tile":"image45_03/04","desc":"cerchi leggermente piu' spessi; ok per il resto","gravita":"bassa"}],
+"colori":[]}

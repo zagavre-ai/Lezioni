@@ -1,0 +1,25 @@
+{"text_missing":[],"text_wrong":[
+{"tile":"image46_00","render":"L'entità (apostrofo dritto)","correct":"L’entità (apostrofo curvo)","x":925,"y":120,"w":165,"h":35},
+{"tile":"image46_00","render":"l'affrancat... (apostrofo dritto)","correct":"l’affrancat... (apostrofo curvo)","x":925,"y":210,"w":170,"h":35},
+{"tile":"image46_00","render":"L'orlo è a s... (apostrofo dritto, è piccola)","correct":"L’orlo è a s...","x":925,"y":470,"w":170,"h":35},
+{"tile":"image46_01","render":"sottopuntoœ la sua (la 'e' sovrapposta al 'to', senza spazio)","correct":"sottopunto e la sua","x":420,"y":470,"w":110,"h":35},
+{"tile":"image46_01","render":"tutto in grassetto, 'cm' e '1' leggeri","correct":"testo regolare","x":0,"y":80,"w":892,"h":470},
+{"tile":"image46_02","render":"L'asola ha (apostrofo dritto)","correct":"L’asola ha (apostrofo curvo)","x":925,"y":320,"w":100,"h":35},
+{"tile":"image46_02","render":"all'interno. (apostrofo dritto)","correct":"all’interno.","x":925,"y":275,"w":175,"h":35},
+{"tile":"image46_03","render":"travettaœ il bottone (la 'e' sovrapposta, senza spazio)","correct":"travetta e il bottone","x":200,"y":320,"w":135,"h":35},
+{"tile":"image46_03","render":"testo in grassetto con parole in colori diversi (solo, sul, cucita, sul fianco, una, travetta)","correct":"testo regolare, un solo colore","x":0,"y":0,"w":892,"h":540}],
+"text_extra":[],
+"lines":[
+{"tile":"image46_00","x":440,"y":230,"desc":"cerchio di dettaglio con arco spezzato/mancante in alto e a sinistra (puntinato), contorno non continuo","gravita":"alta"},
+{"tile":"image46_00","x":350,"y":220,"desc":"tasca/tratteggi nel cerchio: tratti mancanti, bordo sinistro tasca spezzato, tratteggi della cucitura verticale persi","gravita":"alta"},
+{"tile":"image46_00","x":540,"y":215,"desc":"bottone in cerchio piccolo: dettaglio e doppio cerchio perso, resa grossolana","gravita":"media"},
+{"tile":"image46_00","x":470,"y":475,"desc":"cintura: tratteggi della cucitura più spessi, lembo pezzi sbavati","gravita":"media"},
+{"tile":"image46_00","x":590,"y":490,"desc":"cerchio destro: contorno e interno differente, tratti ingrossati","gravita":"media"},
+{"tile":"image46_02","x":665,"y":400,"desc":"linea del fianco destro interrotta (originale continua, qui il tratto ha uno stacco verticale intorno a y~390-410)","gravita":"alta"},
+{"tile":"image46_02","x":610,"y":80,"desc":"tratteggio del fianco destro rado/pesante in alto vs punteggiato fine","gravita":"media"},
+{"tile":"image46_02","x":530,"y":60,"desc":"cucitura ad asola/tratteggio verticale vicino al cerchio: tratto ispessito, punto nero spurio","gravita":"media"},
+{"tile":"image46_02","x":350,"y":10,"desc":"tratteggi cintura più spessi e frastagliati","gravita":"bassa"},
+{"tile":"image46_04","x":440,"y":195,"desc":"orlo inferiore: curva leggermente diversa e bordo sinistro spezzato","gravita":"bassa"}],
+"colori":[
+{"tile":"image46_01","desc":"testo corpo reso in blu notte/viola con alcune parole in colori diversi (viola, blu); originale nero uniforme"},
+{"tile":"image46_03","desc":"parole 'solo','sul','cucita','una','travetta' in viola/blu, resto grigio-blu; originale nero uniforme"}]}

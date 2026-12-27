@@ -1,0 +1,65 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": 1,
+   "render": "è a sottopuntœ   la sua altezza (e sovrapposto a \"o\": \"œ\")",
+   "correct": "e a sottopunto e la sua altezza",
+   "x": 130,
+   "y": 480,
+   "w": 450,
+   "h": 40
+  },
+  {
+   "tile": 3,
+   "render": "travettæ   il bottone (e sovrapposta ad \"a\")",
+   "correct": "travetta e il bottone",
+   "x": 0,
+   "y": 335,
+   "w": 330,
+   "h": 35
+  },
+  {
+   "tile": 0,
+   "render": "\"L'orlo\" in blu scuro",
+   "correct": "nero",
+   "x": 925,
+   "y": 475,
+   "w": 70,
+   "h": 30
+  }
+ ],
+ "text_extra": [
+  {
+   "tile": 1,
+   "desc": "\"Descrizïone\": i con segno extra nel titolo colonna",
+   "x": 150,
+   "y": 580,
+   "w": 500,
+   "h": 35
+  }
+ ],
+ "lines": [
+  {
+   "tile": 2,
+   "desc": "contorno destro della gonna: piccolo salto/interruzione a y~960 (x~668)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": 0,
+   "desc": "cerchi dettaglio: tratto a segmenti, punti interrotti sul bordo del cerchio superiore (y~680)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": 2,
+   "desc": "contorni gonna e cinturino con puntini e dettagli sbaffati",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": 0,
+   "desc": "testo regular → grassetto; una riga in blu scuro"
+  }
+ ]
+}

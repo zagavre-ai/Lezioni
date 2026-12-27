@@ -1,0 +1,11 @@
+{"text_missing":[],
+"text_wrong":[
+{"tile":"image44_00","render":"intestazione bianca 'Schizzo' resa come macchia illeggibile/garbled","correct":"Schizzo","x":80,"y":3,"w":105,"h":25}],
+"text_extra":[],
+"lines":[
+{"tile":"image44_01","desc":"terzo campione (barra piatta a doppia riga grigia con tratteggio orizzontale): reso come barra nera piena con una sola riga bianca, perdita del dettaglio (x55-210,y~495-530; terza voce in basso)","gravita":"media"},
+{"tile":"image44_02","desc":"idem barra nera piena invece di barra grigia a righe","gravita":"media"},
+{"tile":"image44_00/01","desc":"punti/zigzag: tratti ispessiti e impastati, i dentini fini dell'originale diventano blob (specie 1a e 2a figura tile00)","gravita":"bassa"},
+{"tile":"image44_01","desc":"filetti orizzontali di separazione piu' sottili/chiari ok; terzo filetto mancante dopo la barra? (nessuno)","gravita":"bassa"}],
+"colori":[
+{"tile":"image44_00","desc":"scritta bianca intestazione illeggibile, bianco impastato su fascia verde"}]}

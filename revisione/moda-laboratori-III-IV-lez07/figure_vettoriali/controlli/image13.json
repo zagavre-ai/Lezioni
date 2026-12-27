@@ -1,0 +1,79 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image13_00",
+   "render": "401-503 ⁻ Punto combinato (trattino corto)",
+   "correct": "401-503 – Punto combinato dall'unione dei due punti eseguita contemporaneamente",
+   "x": 385,
+   "y": 22,
+   "w": 80,
+   "h": 36
+  },
+  {
+   "tile": "image13_05",
+   "render": "diverso. (corsivo)",
+   "correct": "diverso. (tondo)",
+   "x": 95,
+   "y": 75,
+   "w": 140,
+   "h": 35
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image13_02",
+   "x": 600,
+   "y": 170,
+   "desc": "Blocco/stoffa 3D: contorni grigi sottili quasi tutti spariti (linee del volume del tessuto, y 170-340)",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image13_02",
+   "x": 500,
+   "y": 0,
+   "desc": "Filo con linee e tratteggi giallo/rosso rotti, scuri sbavati",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image13_02",
+   "x": 30,
+   "y": 0,
+   "desc": "Simbolo: tratteggio spezzato, tratti rossi-bianchi del filo spezzati",
+   "gravita": "media"
+  },
+  {
+   "tile": "image13_00",
+   "x": 640,
+   "y": 470,
+   "desc": "Linee gialle della rappresentazione grafica spezzate",
+   "gravita": "media"
+  },
+  {
+   "tile": "image13_05",
+   "x": 75,
+   "y": 0,
+   "desc": "Linea verticale divisoria x≈75 mancante",
+   "gravita": "media"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image13_02",
+   "desc": "Filo rosso/violetto reso nero spesso"
+  },
+  {
+   "tile": "image13_01",
+   "desc": "Artefatto verde sul bordo superiore della foto (x100-230,y~270)"
+  },
+  {
+   "tile": "image13_00",
+   "desc": "Testo corrente reso in grassetto/semi-grassetto invece che regolare (stesso peso dell'originale)"
+  },
+  {
+   "tile": "image13_04",
+   "desc": "Testo corrente reso in grassetto/semi-grassetto invece che regolare (stesso peso dell'originale)"
+  }
+ ]
+}

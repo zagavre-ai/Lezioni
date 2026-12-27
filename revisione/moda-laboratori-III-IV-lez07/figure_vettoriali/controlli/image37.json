@@ -1,0 +1,57 @@
+{
+ "text_missing": [],
+ "text_wrong": [],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image37_01",
+   "x": 635,
+   "y": 115,
+   "desc": "contorni degli schizzi con alone/trattini verde-acqua spuri (dashed azzurri)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image37_03",
+   "x": 650,
+   "y": 0,
+   "desc": "schizzo: tratti con filetti verde-acqua sul bordo",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image37_05",
+   "x": 630,
+   "y": 90,
+   "desc": "schizzo: contorno nero con tratteggio verde-acqua aggiunto sul bordo superiore e inferiore",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image37_00",
+   "x": 25,
+   "y": 12,
+   "desc": "intestazione: bordo inferiore arrotondato/con ombra e riga bianca sulle celle; originale squadrato",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image37_00",
+   "desc": "Intestazione colonne: verde-acqua più scuro/saturo (≈#5a9d96) nel vettoriale; l'originale è più chiaro e grigio (≈#80b0aa)"
+  },
+  {
+   "tile": "image37_00",
+   "desc": "Testi di tutte le celle in GRASSETTO nel vettoriale (originale regolare); intestazioni Codice/Denominazione/Numero fasi in grassetto invece che regolare"
+  },
+  {
+   "tile": "image37_00",
+   "desc": "Codici 'P1','P2'… in blu scuro nel vettoriale, nero nell'originale"
+  },
+  {
+   "tile": "image37_04",
+   "desc": "Parole 'vita', 'e', 'sulla', 'sul' in viola/marrone invece di nero (tinte irregolari nel testo)"
+  },
+  {
+   "tile": "image37_05",
+   "desc": "'sulla' in marrone, 'sul' in grigio-blu: colori incoerenti"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": 0,
+   "render": "l'applicazione, l'unione, l'aspetto, l'entita'",
+   "correct": "l’ ... (apostrofi tipografici)",
+   "x": 35,
+   "y": 185,
+   "w": 900,
+   "h": 300
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": 4,
+   "desc": "disegno BS+301+SS301: retinatura/ombreggiatura grigia della fettuccia assente; barra destra piu' marcata",
+   "gravita": "media"
+  },
+  {
+   "tile": 4,
+   "desc": "linee inferiori e simboli a sinistra spezzati (tratti mancanti)",
+   "gravita": "media"
+  },
+  {
+   "tile": 4,
+   "desc": "bordo sinistro tabella assente",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": 0,
+   "desc": "'una' e 'può' in blu scuro"
+  },
+  {
+   "tile": 0,
+   "desc": "testo corrente (non grassetto nell'originale) reso in semibold/bold; colonne verticali della tabella piu' pallide dell'originale"
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image42_00",
+   "render": "trattino corto e sollevato dopo 'Orlo O2'",
+   "correct": "- (trattino normale a metà altezza)",
+   "x": 1050,
+   "y": 55,
+   "w": 25,
+   "h": 40
+  },
+  {
+   "tile": "image42_01",
+   "render": "trattino corto e sollevato prima di 'Orlo impunturato'",
+   "correct": "- (trattino normale a metà altezza)",
+   "x": 12,
+   "y": 75,
+   "w": 25,
+   "h": 35
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image42_00",
+   "x": 25,
+   "y": 40,
+   "desc": "bordo superiore e inferiore della barra del titolo: macchie/tratteggio grigio-bianco frastagliato lungo i margini (originale netto)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image42_01",
+   "x": 0,
+   "y": 40,
+   "desc": "idem: bordo superiore/inferiore della barra del titolo con trattini frastagliati",
+   "gravita": "media"
+  },
+  {
+   "tile": "image42_02",
+   "x": 0,
+   "y": 40,
+   "desc": "idem bordo barra titolo; inoltre divisore verticale visibile dentro la barra del titolo a x~368 (assente nell'originale)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image42_05",
+   "x": 955,
+   "y": 245,
+   "desc": "bordo sinistro del tessuto nel cerchio: tratto nero spesso (x955-962, y245-480) invece di linea sottile",
+   "gravita": "media"
+  },
+  {
+   "tile": "image42_05",
+   "x": 965,
+   "y": 240,
+   "desc": "piega in alto a sinistra: contorno ridisegnato diverso, riempimento mancante",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image42_05",
+   "x": 900,
+   "y": 240,
+   "desc": "cerchio: piccolo stacco bianco sul bordo superiore sinistro (x~930,y~750 resa)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image42_06",
+   "x": 0,
+   "y": 335,
+   "desc": "bordo superiore del tessuto: tratto con striature bianche e spostamento (x60-190)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image42_09",
+   "x": 505,
+   "y": 235,
+   "desc": "orlo inferiore della gonna: segmento spostato/scalino tra x505 e x650",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image42_11",
+   "x": 0,
+   "y": 335,
+   "desc": "bordo superiore del tessuto: tratto interrotto da striature bianche (x40-190, y335-345)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image42_15",
+   "x": 120,
+   "y": 305,
+   "desc": "orlo inferiore gamba sinistra: curva sostituita da barra piatta (x125-290,y~315)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image42_15",
+   "x": 520,
+   "y": 315,
+   "desc": "orlo inferiore gamba destra: curva appiattita, barra piatta (x545-690)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image42_16",
+   "x": 860,
+   "y": 290,
+   "desc": "arco del cerchio in alto a sinistra: interrotto da puntini/trattini bianchi (cerchio non continuo)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image42_17",
+   "x": 150,
+   "y": 292,
+   "desc": "arco del cerchio in alto a destra: interrotto da trattini bianchi",
+   "gravita": "media"
+  },
+  {
+   "tile": "image42_19",
+   "x": 870,
+   "y": 180,
+   "desc": "arco del cerchio a sinistra: interrotto da trattini bianchi (x870-960,y180-320)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image42_20",
+   "x": 255,
+   "y": 235,
+   "desc": "arco del cerchio a destra: interrotto da trattini bianchi (x255-300,y235-280)",
+   "gravita": "media"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image42_00",
+   "desc": "riga delle intestazioni di colonna: nell'originale ha sfondo azzurro chiaro (~#DCE9EA), nel vettoriale è bianca"
+  },
+  {
+   "tile": "image42_01",
+   "desc": "riga delle intestazioni di colonna: nell'originale ha sfondo azzurro chiaro (~#DCE9EA), nel vettoriale è bianca"
+  },
+  {
+   "tile": "image42_02",
+   "desc": "riga delle intestazioni di colonna: nell'originale ha sfondo azzurro chiaro (~#DCE9EA), nel vettoriale è bianca"
+  },
+  {
+   "tile": "image42_00",
+   "desc": "intestazioni 'Schizzo del capo', 'Numero fase': originale grassetto serif verde-acqua; vettoriale regolare nero-blu"
+  },
+  {
+   "tile": "image42_01",
+   "desc": "'Descrizione delle fasi', 'Schizzo ...': originale grassetto verde-acqua, vettoriale regolare nero"
+  },
+  {
+   "tile": "image42_02",
+   "desc": "'...zo delle fasi', 'Attrezzatura': originale grassetto verde-acqua, vettoriale regolare nero"
+  },
+  {
+   "tile": "image42_04",
+   "desc": "numero '1': originale grassetto (serif), vettoriale sottile/regolare (x925-945,y340-380)"
+  },
+  {
+   "tile": "image42_05",
+   "desc": "'Ferro da stiro': vettoriale grassetto, originale regolare (x400-745,y335-385)"
+  },
+  {
+   "tile": "image42_05",
+   "desc": "tessuto nel cerchio: originale con campitura azzurro pallido (~#D5E5E7) in alto e in basso, nel vettoriale bianco (x950-1100,y235-480)"
+  },
+  {
+   "tile": "image42_06",
+   "desc": "fascia in alto a destra del cerchio: originale azzurro pallido riempito, vettoriale bianco (x0-250,y235-270)"
+  },
+  {
+   "tile": "image42_09",
+   "desc": "numero '2': originale regolare, vettoriale grassetto (x918-948,y440-485)"
+  },
+  {
+   "tile": "image42_10",
+   "desc": "'Piegare ulteriori 2 cm del diritto': testo grassetto nel vettoriale, regolare nell'originale (x78-720,y405-520)"
+  },
+  {
+   "tile": "image42_10",
+   "desc": "tessuto arrotolato a destra: originale campitura azzurro pallido (~#D3E4E6), vettoriale bianco (x950-1100,y335-560)"
+  },
+  {
+   "tile": "image42_11",
+   "desc": "'Ferro da stiro': testo grassetto nel vettoriale, regolare nell'originale (x400-745,y440-485)"
+  },
+  {
+   "tile": "image42_11",
+   "desc": "campitura azzurra del tessuto mancante nel vettoriale (x0-250,y330-560)"
+  },
+  {
+   "tile": "image42_13",
+   "desc": "campitura azzurra del tessuto in alto a destra mancante (x965-1100,y0-80)"
+  },
+  {
+   "tile": "image42_14",
+   "desc": "campitura azzurra del tessuto mancante (x0-250,y0-75)"
+  },
+  {
+   "tile": "image42_16",
+   "desc": "'Impunturare dal diritto': testo grassetto nel vettoriale, regolare nell'originale (x78-665,y475-520)"
+  },
+  {
+   "tile": "image42_17",
+   "desc": "'Macchina lineare': testo grassetto nel vettoriale, regolare nell'originale (x400-840,y475-520)"
+  },
+  {
+   "tile": "image42_19",
+   "desc": "'a 1,8 cm (luce visibile': grassetto, 'dal diritto)' regolare; originale tutto regolare (x78-630,y40-150)"
+  },
+  {
+   "tile": "image42_19",
+   "desc": "campitura azzurra sotto la piega nel cerchio mancante (x1035-1100,y115-145)"
+  },
+  {
+   "tile": "image42_20",
+   "desc": "'Macchina lineare' in grassetto nel vettoriale, originale regolare (x400-840,y0-20)"
+  },
+  {
+   "tile": "image42_20",
+   "desc": "campitura azzurra sulla striscia di tessuto mancante (x0-300,y100-150)"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image21_00",
+   "render": "un ago[e sovrapposta glifo corrotto]",
+   "correct": "un ago e tre cucirini",
+   "x": 890,
+   "y": 138,
+   "w": 70,
+   "h": 34
+  },
+  {
+   "tile": "image21_01",
+   "render": "[glifo corrotto] tre cucirini",
+   "correct": "e tre cucirini",
+   "x": 0,
+   "y": 145,
+   "w": 60,
+   "h": 28
+  },
+  {
+   "tile": "image21_00",
+   "render": "Rovescio in corsivo",
+   "correct": "Rovescio in tondo",
+   "x": 1030,
+   "y": 405,
+   "w": 70,
+   "h": 34
+  },
+  {
+   "tile": "image21_01",
+   "render": "Rovescio in corsivo",
+   "correct": "Rovescio in tondo",
+   "x": 0,
+   "y": 405,
+   "w": 155,
+   "h": 34
+  },
+  {
+   "tile": "image21_00",
+   "render": "jersey, con virgola in grassetto",
+   "correct": "jersey in grassetto, virgola in tondo",
+   "x": 590,
+   "y": 228,
+   "w": 115,
+   "h": 34
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image21_02",
+   "x": 100,
+   "y": 80,
+   "desc": "contorno ondulato sinistro del disegno quasi del tutto assente (solo frammenti), lato superiore e inferiore interrotti",
+   "gravita": "alta"
+  },
+  {
+   "tile": "image21_04",
+   "x": 120,
+   "y": 20,
+   "desc": "lato del disegno sopra i simboli e curva sinistra spezzati",
+   "gravita": "media"
+  },
+  {
+   "tile": "image21_04",
+   "x": 8,
+   "y": 358,
+   "desc": "bordo sinistro della tabella e primo tratto (x<305) del bordo inferiore assenti",
+   "gravita": "media"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image21_00",
+   "desc": "molte parole del testo in colore blu/viola (uniti, e, con, può, molto, usata, cucitura, Tale…) invece del nero uniforme"
+  }
+ ]
+}

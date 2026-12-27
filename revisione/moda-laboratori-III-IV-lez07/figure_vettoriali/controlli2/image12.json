@@ -1,0 +1,35 @@
+{
+ "text_missing": [],
+ "text_wrong": [],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": 2,
+   "desc": "contorni gialli a tratti, linee tratteggiate bianche",
+   "gravita": "media"
+  },
+  {
+   "tile": 0,
+   "desc": "tratto blu del simbolo irregolare",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": 2,
+   "desc": "filo viola scuro reso nero/grigio nel tratto spesso a sinistra; riga superiore con rosa invece di viola"
+  },
+  {
+   "tile": 0,
+   "desc": "'fili,' in viola/blu"
+  },
+  {
+   "tile": 0,
+   "desc": "sottile riga blu sotto la fascia del titolo"
+  },
+  {
+   "tile": 0,
+   "desc": "testo corrente (non grassetto nell'originale) reso in semibold/bold; colonne verticali della tabella piu' pallide dell'originale"
+  }
+ ]
+}

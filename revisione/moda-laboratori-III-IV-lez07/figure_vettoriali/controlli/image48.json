@@ -1,0 +1,252 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image48_00",
+   "render": "1/",
+   "correct": "17",
+   "x": 145,
+   "y": 390,
+   "w": 62,
+   "h": 55
+  },
+  {
+   "tile": "image48_06",
+   "render": "ll (la i di 'il' senza puntino)",
+   "correct": "il",
+   "x": 588,
+   "y": 225,
+   "w": 40,
+   "h": 60
+  },
+  {
+   "tile": "image48_00",
+   "render": "ı (i senza puntino) in 'Posizionare i passanti'",
+   "correct": "i",
+   "x": 665,
+   "y": 300,
+   "w": 25,
+   "h": 55
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image48_00",
+   "x": 305,
+   "y": 35,
+   "desc": "divisore verticale tra 'Numero fase' e 'Descrizione': striscia bianca/frastagliata (x~310,y35-205) invece di linea continua",
+   "gravita": "media"
+  },
+  {
+   "tile": "image48_01",
+   "x": 322,
+   "y": 35,
+   "desc": "divisori verticali dell'intestazione (x322 e x1075): striature bianche",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image48_02",
+   "x": 35,
+   "y": 35,
+   "desc": "divisore verticale a sinistra dell'intestazione: striscia bianca",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image48_00",
+   "x": 545,
+   "y": 95,
+   "desc": "'Descricione' reso in corpo più grande e più basso di 'della fase' (due altezze diverse)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image48_03",
+   "x": 680,
+   "y": 45,
+   "desc": "fondo del primo schizzo: onda sostituita da barra grigia piatta (x680-865,y~50)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image48_07",
+   "x": 430,
+   "y": 95,
+   "desc": "linea tratteggiata del bordo superiore: nel vettoriale è sbavata/puntinata (x430-945,y85-115)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image48_07",
+   "x": 715,
+   "y": 200,
+   "desc": "cerniera: nell'originale striscia sottile con scritte a mano; nel vettoriale barra nera piena molto più spessa (x715-760,y200-410)",
+   "gravita": "media"
+  },
+  {
+   "tile": "image48_07",
+   "x": 500,
+   "y": 415,
+   "desc": "fondo: segmenti grigio/neri sovrapposti (x500-960,y415-430)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image48_10",
+   "x": 545,
+   "y": 185,
+   "desc": "anello del passante: forma diversa e più spessa (x545-600,y185-230)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image48_13",
+   "x": 470,
+   "y": 400,
+   "desc": "bottone: cerchio pieno nero nel vettoriale, nell'originale cerchio con fessura (x485-540,y440-500)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image48_17",
+   "x": 785,
+   "y": 130,
+   "desc": "bordo inferiore: segmento grigio piatto sovrapposto (x785-960)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image48_19",
+   "x": 675,
+   "y": 85,
+   "desc": "bordo inferiore: barra grigia piatta (x675-875)",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image48_19",
+   "x": 525,
+   "y": 225,
+   "desc": "metro a nastro/gonna: punti e tacche del metro diventano punti bianchi su nero, fedeltà ridotta (x780-925,y230-345)",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image48_00",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_01",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_02",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_03",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_04",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_05",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_06",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_07",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_08",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_09",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_10",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_11",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_12",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_13",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_14",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_15",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_16",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_17",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_18",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_19",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_20",
+   "desc": "corpo tabella: originale con fondo azzurrino chiarissimo (~#EEF4F8) in tutte le celle; vettoriale bianco"
+  },
+  {
+   "tile": "image48_03",
+   "desc": "schizzo: originale tratto grigio scuro morbido/semitrasparente (~#444), vettoriale nero pieno (~#222) e più spesso"
+  },
+  {
+   "tile": "image48_01",
+   "desc": "schizzo: originale tratto grigio scuro morbido/semitrasparente (~#444), vettoriale nero pieno (~#222) e più spesso"
+  },
+  {
+   "tile": "image48_07",
+   "desc": "schizzo: originale tratto grigio scuro morbido/semitrasparente (~#444), vettoriale nero pieno (~#222) e più spesso"
+  },
+  {
+   "tile": "image48_10",
+   "desc": "schizzo: originale tratto grigio scuro morbido/semitrasparente (~#444), vettoriale nero pieno (~#222) e più spesso"
+  },
+  {
+   "tile": "image48_13",
+   "desc": "schizzo: originale tratto grigio scuro morbido/semitrasparente (~#444), vettoriale nero pieno (~#222) e più spesso"
+  },
+  {
+   "tile": "image48_16",
+   "desc": "schizzo: originale tratto grigio scuro morbido/semitrasparente (~#444), vettoriale nero pieno (~#222) e più spesso"
+  },
+  {
+   "tile": "image48_19",
+   "desc": "schizzo: originale tratto grigio scuro morbido/semitrasparente (~#444), vettoriale nero pieno (~#222) e più spesso"
+  },
+  {
+   "tile": "image48_03",
+   "desc": "numero '18': originale grassetto, vettoriale regolare (x140-205,y310-365)"
+  },
+  {
+   "tile": "image48_15",
+   "desc": "numero '23': originale grassetto, vettoriale regolare (x140-210,y425-480)"
+  },
+  {
+   "tile": "image48_18",
+   "desc": "numero '24': originale grassetto, vettoriale regolare (x140-210,y350-405)"
+  }
+ ]
+}

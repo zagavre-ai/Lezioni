@@ -1,0 +1,75 @@
+{
+ "text_missing": [],
+ "text_wrong": [
+  {
+   "tile": "image17_00",
+   "render": "Seam) non corsivo",
+   "correct": "Seam) in corsivo (come Superimposed)",
+   "x": 58,
+   "y": 250,
+   "w": 108,
+   "h": 40
+  },
+  {
+   "tile": "image17_01",
+   "render": "schiena, ecc. in corsivo",
+   "correct": "schiena, ecc. in tondo",
+   "x": 618,
+   "y": 250,
+   "w": 225,
+   "h": 40
+  },
+  {
+   "tile": "image17_02",
+   "render": "BS con S spezzata/artefatto",
+   "correct": "BS",
+   "x": 58,
+   "y": 282,
+   "w": 48,
+   "h": 32
+  },
+  {
+   "tile": "image17_05",
+   "render": "intima[e sovrapposta a glifo] utilizzata: la 'e' è un glifo corrotto",
+   "correct": "intima e utilizzata",
+   "x": 618,
+   "y": 120,
+   "w": 250,
+   "h": 36
+  }
+ ],
+ "text_extra": [],
+ "lines": [
+  {
+   "tile": "image17_05",
+   "x": 200,
+   "y": 100,
+   "desc": "contorno superiore-sinistro del tessuto e lato inferiore del disegno tratteggiati/sottilissimi, tratti interrotti",
+   "gravita": "media"
+  },
+  {
+   "tile": "image17_03",
+   "x": 300,
+   "y": 20,
+   "desc": "tratti con frange arancioni/sbavature sul tratto breve e sul bordo ondulato",
+   "gravita": "bassa"
+  },
+  {
+   "tile": "image17_00",
+   "x": 880,
+   "y": 200,
+   "desc": "linee del simbolo con bordi colorati arancio (sbavatura)",
+   "gravita": "bassa"
+  }
+ ],
+ "colori": [
+  {
+   "tile": "image17_00",
+   "desc": "intestazione tabella verde più scuro/saturo dell'originale (#549c94 vs #7fb0aa)"
+  },
+  {
+   "tile": "image17_05",
+   "desc": "testo colonna Uso più scuro/violaceo e più pesante dell'originale"
+  }
+ ]
+}
