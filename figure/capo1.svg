@@ -1,0 +1,316 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2880 3240" width="2880" height="3240">
+<title>Laboratori 4 - Pantalone base lunghezza a terra (capo 1): cartamodelli ridisegnati in vettoriale</title>
+<!-- mappa pagina->offset: pagina 7 offset y=0; pagina 8 offset y=1620 (coordinate pagina resa a 4x, 2880x1620) -->
+<rect width="2880" height="3240" fill="#fff"/>
+<g id="pagina7_cartamodelli">
+<g id="sagome_davanti_dietro_cintura">
+<polygon id="sagoma_davanti" points="750.0,1414.6 749.0,1413.0 745.0,1030.0 741.2,860.0 739.1,832.0 733.3,789.0 725.7,754.0 718.8,731.0 720.0,729.2 737.0,720.8 747.0,711.5 754.5,700.0 758.6,687.0 761.5,558.0 763.0,535.5 773.0,533.9 830.0,530.5 831.2,532.0 836.1,569.0 841.5,612.0 848.3,546.0 849.9,531.0 851.0,529.2 917.0,524.1 919.0,525.3 929.0,550.5 936.7,576.0 942.3,600.0 950.2,652.0 952.2,695.0 952.3,747.0 939.2,1030.0 941.4,1411.0 939.0,1413.2" fill="#5BC5F2" stroke="#9CA9AF" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon id="sagoma_dietro" points="1864.0,1430.9 1664.9,1432.0 1663.3,1429.0 1662.8,1059.0 1653.5,962.0 1642.0,880.0 1634.9,843.0 1628.2,816.0 1620.9,795.0 1613.8,780.0 1614.0,778.8 1617.0,777.8 1648.0,775.2 1656.0,771.9 1663.0,767.4 1672.0,758.9 1679.0,748.6 1683.1,740.0 1688.0,717.3 1709.3,560.0 1709.4,555.2 1779.0,565.9 1792.5,660.0 1805.1,572.0 1808.0,568.8 1871.0,576.9 1873.2,580.0 1882.5,623.0 1887.1,657.0 1889.2,684.0 1890.3,733.0 1889.3,763.0 1867.2,1062.0 1866.7,1426.0 1866.0,1429.9" fill="#5BC5F2" stroke="#9CA9AF" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon id="cintura_sagoma" points="2683.7,1083.0 2683.0,1084.6 2140.0,1085.0 2138.6,1082.0 2138.6,1043.0 2140.0,1040.4 2681.0,1040.4 2683.1,1041.0 2683.7,1043.0" fill="#5BC5F2" stroke="#9CA9AF" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="1760.6" y1="562.0" x2="1762.0" y2="772.0" stroke="#6497AC" stroke-width="3"/>
+<line x1="837.5" y1="1378.0" x2="837.5" y2="612.0" stroke="#6497AC" stroke-width="3"/>
+<line x1="1762.1" y1="784.0" x2="1765.1" y2="1364.0" stroke="#6497AC" stroke-width="3"/>
+</g>
+<g id="tracciati_grigi" fill="none">
+<polyline id="davanti_top-left_edge" points="287.2,534.1 358.2,530.4" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="davanti_top-right_edge" points="375.7,528.4 441.2,524.6" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="davanti_left_side_upper" points="284.2,676.0 287.2,534.1" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="davanti_F-I_curve" points="284.2,676.0 282.0,692.3 277.0,704.5 268.6,715.6 258.4,722.7 243.6,729.9" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="davanti_left_leg" points="243.6,729.9 253.5,766.9 260.2,800.0 264.5,838.0 266.8,876.0 270.3,1053.0 272.1,1209.3 272.6,1323.7 274.1,1415.4" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="davanti_bottom" points="274.1,1415.4 467.1,1413.6" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="davanti_right_side" points="441.2,524.6 446.7,529.6 452.6,542.7 461.1,568.0 467.4,594.9 473.5,627.9 477.8,673.0 478.9,711.0 479.8,720.0 478.0,747.0 476.9,783.0 465.9,1023.0 466.1,1158.0 468.1,1385.0 467.1,1413.6" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="davanti_center_line" points="358.6,530.4 360.2,543.0 362.3,575.8 364.7,599.7 362.8,617.6 362.4,629.5 363.5,749.0 365.1,839.0 365.5,913.0 366.8,976.0 367.4,1066.0 368.8,1144.0 369.3,1224.6 370.8,1305.1 371.7,1413.0" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="davanti_dart_left" points="358.2,530.4 360.4,545.0 360.9,560.0 362.8,580.9 367.2,606.7" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="davanti_dart_right" points="375.7,528.4 372.9,548.0 369.5,589.9 367.2,606.7" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="dietro_top_edge" points="1202.4,553.6 1359.4,576.6" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="dietro_dart_left" points="1270.4,562.0 1278.4,629.1 1280.6,640.6 1283.3,650.2" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="dietro_dart_right" points="1295.6,567.0 1287.2,628.0 1283.3,650.2" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="dietro_left_side_e_armpit" points="1202.4,553.6 1198.4,568.1 1196.7,577.0 1183.5,675.0 1178.7,714.7 1175.2,735.1 1166.9,753.6 1159.6,761.6 1147.9,771.8 1139.0,773.2 1130.1,775.7 1100.7,779.3" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="dietro_left_leg" points="1100.7,779.3 1105.3,782.4 1112.7,801.1 1118.6,821.9 1126.0,856.0 1132.3,894.0 1140.6,953.2 1153.1,1065.0 1153.6,1433.1" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="dietro_bottom" points="1153.6,1433.1 1358.8,1433.2" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="dietro_right_side" points="1359.4,576.6 1367.5,591.1 1370.8,605.9 1374.6,626.9 1378.2,656.0 1380.6,691.0 1381.6,729.0 1379.8,774.0 1377.9,792.0 1358.6,1068.0 1358.4,1409.0 1358.8,1433.2" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="dietro_center_line" points="1250.5,586.0 1255.5,1431.0" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="dietro_D4-D3_line" points="1153.0,1066.7 1358.0,1067.0" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="cintura_bottom" points="2138.0,997.3 2684.1,997.3" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="cintura_top" points="2138.1,950.9 2684.0,951.0" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="cintura_left" points="2138.0,997.3 2138.1,950.9" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="cintura_right" points="2684.0,951.0 2684.1,997.3" fill="none" stroke="#BBBFC1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="linee_trasformazione_rosse" fill="none" stroke="#F08C91" stroke-width="3.5">
+<path id="dav_top" d="M280.5,525.9 L478.0,523.5" stroke-dasharray="4.5 7.0 7.0 7.0 7.0 7.0 7.0 6.5 7.5 6.5 7.0 8.0 4.5 8.0 8.0 6.5 7.5 6.5 6.5 7.0 6.5 7.5 6.0 8.5 6.5 7.0 7.0 7.0 5.0"/>
+<path id="dav_sinistra_G-H" d="M281.8,524.0 L284.9,729.5" stroke-dasharray="5.5 6.5 8.0 7.0 7.5 7.0 7.0 7.5 7.5 6.5 7.0 8.5 6.5 8.0 5.5 9.5 5.5 9.0 5.0 9.5 4.5 23.5 7.5 7.0 6.5 8.0 4.5"/>
+<path id="dav_destra_A-E" d="M476.3,522.0 L487.5,1414.9" stroke-dasharray="5.0 7.0 6.5 7.5 6.5 7.0 6.5 7.0 6.5 7.0 7.0 7.0 6.5 7.5 6.5 7.0 7.0 7.0 6.5 87.0 4.5 9.0 5.5 8.0 6.5 7.0 7.0 7.0 6.5 8.0 7.0 7.5 6.5 6.5 7.5 6.5 7.0 7.5 7.0 7.0 7.0 7.0 7.0 7.0 7.0 7.0 7.0 7.5 7.0 6.5 7.0 7.5 6.5 7.5 7.0 7.0 7.0 6.5 7.0 7.5 7.0 6.5 7.5 7.0 7.5 6.5 7.5 6.5 7.5 7.0 7.0 6.5 7.5 6.5 7.0 7.5 6.5 8.0 6.5 7.0 7.0 6.5 7.0 7.5 7.0 7.0 7.5 6.0 8.0 6.5 7.5 6.5 7.5 7.0 7.0 6.5 7.5 6.5 7.0 7.5 7.0 7.5 6.5 7.0 6.5 7.5 6.5 7.5 7.5 6.5 7.5 6.0 8.0 6.5 7.5 7.0 4.5"/>
+<path id="dav_F-B" d="M284.5,677.1 L478.0,675.0" stroke-dasharray="7.5 6.5 7.5 6.5 7.5 7.5 7.5 6.5 7.0 7.5 6.5 7.5 7.5 7.0 7.0 7.5 7.5 6.5 7.0 7.0 8.0 7.0 7.0 6.5 8.0 7.0 7.5"/>
+<path id="dav_I-C" d="M245.0,728.9 L480.0,725.9" stroke-dasharray="4.5 8.0 7.5 6.5 7.5 4.5 9.5 7.5 7.5 6.5 7.0 7.5 7.5 7.0 7.0 6.5 5.5 10.0 7.0 6.5 7.0 7.5 7.5 7.0 7.0 7.5 7.0 7.5 7.0 6.5 7.5 7.5 7.5"/>
+<path id="dav_D2-D" d="M270.5,1033.0 L484.5,1032.3" stroke-dasharray="6.5 6.5 7.0 6.5 7.0 6.5 7.0 6.5 7.5 6.5 7.5 7.0 7.0 8.0 5.5 7.0 7.0 6.5 7.0 6.5 7.0 7.0 7.0 6.5 7.0 7.0 6.5 7.5 6.5 7.0 8.5"/>
+<path id="dav_asse_pince" d="M365.2,528.4 L367.9,610.4" stroke-dasharray="8.0 7.5 6.5 8.0 7.5 7.0 7.5 7.5 7.5 7.5 7.5"/>
+<path id="die_top" d="M1175.0,578.5 L1364.0,578.4" stroke-dasharray="4.5 10.0 11.5 5.0 7.5 10.5 8.0 8.5 8.0 9.5 10.0 7.0 9.5 8.5 9.0 7.0 9.5 7.0 12.0 5.0 9.0 7.5 5.0"/>
+<path id="die_F-B1" d="M1175.0,724.2 L1381.0,724.1" stroke-dasharray="10.0 8.5 8.0 8.5 7.5 8.5 8.0 8.5 7.5 9.0 7.5 9.0 7.5 8.5 7.5 9.0 7.5 8.5 8.0 8.5 8.0 8.5 9.5 6.5 8.0"/>
+<path id="die_I-C1" d="M1099.0,774.9 L1379.0,774.6" stroke-dasharray="5.5 10.0 9.5 10.5 12.5 8.5 8.0 9.0 7.5 9.0 7.5 9.0 7.5 9.0 7.5 9.5 7.0 9.5 7.0 9.5 7.5 9.0 7.5 9.0 7.5 9.5 7.0 9.0 7.5 9.5 11.0 5.5 7.5"/>
+<path id="die_asse_pince" d="M1282.7,580.0 L1282.8,662.5" stroke-dasharray="12.0 9.0 9.0 8.0 10.0 8.0 9.0 9.5 8.0"/>
+<path id="die_G_riga2" d="M1194.0,582.8 L1252.5,581.6" stroke-dasharray="7.5 9.0 9.5 5.5 11.0 5.5 10.5"/>
+<path id="die_D2-E2" d="M1162.5,997.5 L1162.5,1433.0" stroke-dasharray="8.0 8.0 8.5 7.5 8.5 8.0 8.5 8.5 8.0 8.5 8.5 8.0 9.0 7.5 9.0 8.0 8.5 8.0 8.5 8.0 9.0 8.0 8.5 8.0 8.5 8.0 8.5 8.0 9.0 7.5 9.0 8.0 8.5 8.5 8.5 7.5 9.0 8.0 8.0 9.0 8.0 8.5 8.5 7.5 9.0 8.0 8.5 8.5 8.5 8.0 8.5 7.5 4.5"/>
+<path id="die_D1-E1" d="M1350.3,984.0 L1346.2,1421.0" stroke-dasharray="6.0 8.0 8.5 7.5 8.5 7.5 9.0 7.0 8.5 8.5 8.0 8.5 8.5 8.0 8.5 8.0 8.5 8.0 9.0 7.5 9.0 8.0 9.0 7.5 9.0 7.5 9.0 8.0 8.5 8.0 9.0 7.5 8.5 8.0 9.0 8.0 9.0 8.0 8.5 7.5 8.5 8.0 9.0 8.5 8.5 8.0 8.5 7.5 8.5 8.5 9.0 8.0 8.5"/>
+<g id="tratti_curvi_o_isolati">
+<line x1="375.7" y1="526.5" x2="381.9" y2="523.3"/>
+<line x1="473.4" y1="521.7" x2="477.9" y2="527.3"/>
+<line x1="280.9" y1="530.0" x2="283.6" y2="523.8"/>
+<line x1="1175.5" y1="583.8" x2="1178.8" y2="575.9"/>
+<line x1="1340.5" y1="587.9" x2="1342.6" y2="598.1"/>
+<line x1="1176.4" y1="590.0" x2="1176.4" y2="600.0"/>
+<line x1="1181.9" y1="598.0" x2="1181.9" y2="608.0"/>
+<line x1="1345.3" y1="603.7" x2="1347.5" y2="613.1"/>
+<line x1="1176.3" y1="606.0" x2="1176.6" y2="616.0"/>
+<line x1="1175.9" y1="682.0" x2="1179.2" y2="669.6"/>
+<line x1="1176.9" y1="654.9" x2="1177.6" y2="663.9"/>
+<line x1="1178.0" y1="668.9" x2="1178.7" y2="678.9"/>
+<line x1="1175.9" y1="664.6" x2="1180.4" y2="652.5"/>
+<line x1="1178.9" y1="634.0" x2="1178.9" y2="648.0"/>
+<line x1="1179.0" y1="650.5" x2="1179.0" y2="662.0"/>
+<line x1="1179.1" y1="643.1" x2="1179.4" y2="631.0"/>
+<line x1="1178.7" y1="640.0" x2="1178.8" y2="633.5"/>
+<line x1="1178.8" y1="631.5" x2="1178.9" y2="618.0"/>
+<line x1="1178.7" y1="626.0" x2="1182.5" y2="615.2"/>
+<line x1="1350.3" y1="619.8" x2="1351.7" y2="630.0"/>
+<line x1="1354.2" y1="636.0" x2="1355.4" y2="646.0"/>
+<line x1="1357.5" y1="652.0" x2="1358.2" y2="662.1"/>
+<line x1="282.3" y1="668.1" x2="290.1" y2="679.6"/>
+<line x1="1359.8" y1="668.9" x2="1361.1" y2="680.0"/>
+<line x1="1176.5" y1="698.1" x2="1178.7" y2="684.0"/>
+<line x1="1361.9" y1="685.9" x2="1362.6" y2="696.0"/>
+<line x1="1176.9" y1="714.1" x2="1177.9" y2="701.9"/>
+<line x1="1362.8" y1="701.9" x2="1364.2" y2="712.1"/>
+<line x1="1175.6" y1="730.8" x2="1179.6" y2="721.5"/>
+<line x1="282.7" y1="726.0" x2="293.2" y2="729.5"/>
+<line x1="1176.4" y1="737.0" x2="1176.4" y2="747.0"/>
+<line x1="1364.1" y1="737.0" x2="1364.1" y2="746.0"/>
+<line x1="1364.1" y1="753.0" x2="1364.4" y2="762.0"/>
+<line x1="1176.3" y1="764.0" x2="1176.6" y2="754.0"/>
+<line x1="1101.1" y1="772.0" x2="1102.6" y2="780.1"/>
+<line x1="1143.9" y1="784.9" x2="1145.4" y2="794.1"/>
+<line x1="1362.6" y1="796.1" x2="1363.0" y2="787.0"/>
+<line x1="1147.3" y1="800.0" x2="1149.0" y2="811.0"/>
+<line x1="1362.0" y1="803.0" x2="1362.0" y2="812.0"/>
+<line x1="1150.5" y1="816.0" x2="1151.6" y2="826.9"/>
+<line x1="1360.9" y1="828.1" x2="1361.8" y2="819.0"/>
+<line x1="1152.9" y1="833.0" x2="1153.6" y2="843.0"/>
+<line x1="1360.2" y1="844.0" x2="1360.5" y2="835.0"/>
+<line x1="1154.9" y1="849.0" x2="1155.2" y2="860.0"/>
+<line x1="1359.7" y1="851.0" x2="1360.0" y2="861.0"/>
+<line x1="1156.5" y1="865.9" x2="1157.2" y2="876.1"/>
+<line x1="1358.5" y1="877.0" x2="1358.7" y2="867.0"/>
+<line x1="1157.7" y1="882.0" x2="1158.1" y2="892.0"/>
+<line x1="1357.8" y1="893.0" x2="1358.1" y2="883.9"/>
+<line x1="1158.9" y1="899.0" x2="1159.0" y2="909.0"/>
+<line x1="1356.8" y1="910.0" x2="1357.3" y2="900.0"/>
+<line x1="1159.7" y1="915.0" x2="1160.1" y2="925.0"/>
+<line x1="1356.0" y1="926.0" x2="1356.3" y2="916.0"/>
+<line x1="1160.3" y1="931.0" x2="1160.6" y2="941.0"/>
+<line x1="1354.9" y1="942.1" x2="1355.6" y2="932.9"/>
+<line x1="1160.9" y1="946.9" x2="1161.5" y2="957.0"/>
+<line x1="1354.1" y1="959.0" x2="1355.0" y2="949.0"/>
+<line x1="1161.6" y1="963.0" x2="1161.6" y2="973.0"/>
+<line x1="1353.5" y1="974.0" x2="1353.6" y2="965.0"/>
+<line x1="1161.7" y1="979.9" x2="1162.0" y2="990.0"/>
+<line x1="477.1" y1="1029.8" x2="485.0" y2="1036.9"/>
+<line x1="1162.0" y1="1049.5" x2="1168.2" y2="1061.4"/>
+<line x1="483.2" y1="1415.3" x2="488.6" y2="1410.7"/>
+<line x1="1161.7" y1="1412.1" x2="1166.8" y2="1427.1"/>
+</g></g>
+<g id="linee_guida_celesti" stroke="#46B8EE" stroke-width="2.6" stroke-linecap="round">
+<line x1="350.7" y1="510.2" x2="361.0" y2="524.0"/>
+<line x1="376.2" y1="510.1" x2="367.0" y2="525.0"/>
+<line x1="1286.7" y1="524.9" x2="1284.0" y2="566.0"/>
+<line x1="1258.0" y1="538.0" x2="1270.0" y2="561.5"/>
+<line x1="1310.0" y1="539.0" x2="1296.5" y2="566.5"/>
+<line x1="1201.0" y1="580.0" x2="1213.0" y2="595.0"/>
+<line x1="1085.0" y1="760.0" x2="1101.0" y2="774.0"/>
+<line x1="1082.5" y1="797.5" x2="1101.0" y2="782.5"/>
+</g>
+<g id="sigle_punti" font-family="Figtree">
+<text x="282.0" y="523.0" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">G</text>
+<text x="271.0" y="538.0" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">G1</text>
+<text x="300.0" y="549.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">G2</text>
+<text x="350.0" y="509.9" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">M</text>
+<text x="377.0" y="508.9" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">P</text>
+<text x="445.0" y="519.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">A1</text>
+<text x="485.5" y="529.0" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">A</text>
+<text x="348.6" y="544.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">P1</text>
+<text x="386.0" y="541.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">P2</text>
+<text x="377.0" y="622.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">Q</text>
+<text x="278.0" y="683.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">F</text>
+<text x="487.0" y="682.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">B</text>
+<text x="294.0" y="726.0" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">H</text>
+<text x="371.0" y="726.0" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">L</text>
+<text x="489.0" y="730.5" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">C</text>
+<text x="239.0" y="734.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">I</text>
+<text x="257.0" y="1038.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">D2</text>
+<text x="378.0" y="1029.0" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">N</text>
+<text x="454.5" y="1029.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">D1</text>
+<text x="493.0" y="1038.0" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">D</text>
+<text x="263.5" y="1421.5" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">E2</text>
+<text x="382.5" y="1410.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">O</text>
+<text x="456.5" y="1410.5" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">E1</text>
+<text x="495.0" y="1421.0" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">E</text>
+<text x="1288.0" y="517.0" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">H</text>
+<text x="1259.0" y="536.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">H1</text>
+<text x="1319.0" y="536.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">H2</text>
+<text x="1198.0" y="551.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">G4</text>
+<text x="1167.0" y="585.5" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">G</text>
+<text x="1217.0" y="601.0" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">G3</text>
+<text x="1326.0" y="594.5" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">A1</text>
+<text x="1382.5" y="583.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">A2</text>
+<text x="1286.0" y="680.5" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">L</text>
+<text x="1355.0" y="721.0" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">B</text>
+<text x="1355.0" y="772.0" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">C</text>
+<text x="1395.5" y="729.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">B1</text>
+<text x="1394.5" y="782.5" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">C1</text>
+<text x="1171.0" y="729.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">F</text>
+<text x="1139.5" y="770.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">I</text>
+<text x="1088.0" y="757.0" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">I1</text>
+<text x="1074.0" y="806.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">I2</text>
+<text x="1138.0" y="1073.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">D4</text>
+<text x="1178.5" y="1065.5" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">D2</text>
+<text x="1335.5" y="1065.5" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">D1</text>
+<text x="1376.5" y="1073.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">D3</text>
+<text x="1138.5" y="1437.5" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">E4</text>
+<text x="1177.5" y="1427.5" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">E2</text>
+<text x="1335.5" y="1427.5" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">E1</text>
+<text x="1376.0" y="1439.0" font-family="Figtree" font-size="17" font-weight="500" fill="#46B8EE" text-anchor="middle">E3</text>
+<text x="2129.0" y="956.5" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">C</text>
+<text x="2696.0" y="957.0" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">A</text>
+<text x="2129.0" y="1003.5" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">D</text>
+<text x="2695.5" y="1003.5" font-family="Figtree" font-size="17" font-weight="500" fill="#7C8187" text-anchor="middle">B</text>
+</g>
+<g id="scritte_sagome" fill="#fff">
+<text x="892.0" y="701.0" font-family="Figtree" font-size="16" font-weight="400" fill="#fff" text-anchor="middle" textLength="88.0" lengthAdjust="spacingAndGlyphs">Pantalone 1</text>
+<text x="892.5" y="738.0" font-family="Figtree" font-size="16" font-weight="400" fill="#fff" text-anchor="middle" textLength="61.0" lengthAdjust="spacingAndGlyphs">davanti</text>
+<text x="1797.0" y="789.0" font-family="Figtree" font-size="16" font-weight="400" fill="#fff" text-anchor="middle" textLength="90.0" lengthAdjust="spacingAndGlyphs">Pantalone 1</text>
+<text x="1805.0" y="833.0" font-family="Figtree" font-size="16" font-weight="400" fill="#fff" text-anchor="middle" textLength="56.0" lengthAdjust="spacingAndGlyphs">dietro</text>
+<text x="828.5" y="1224.5" font-family="Figtree" font-size="14" font-weight="400" fill="#fff" text-anchor="middle" transform="rotate(-90 828.5 1224.5)">DF</text>
+<text x="1750.0" y="1191.0" font-family="Figtree" font-size="14" font-weight="400" fill="#fff" text-anchor="middle" transform="rotate(-90 1750.0 1191.0)">DF</text>
+</g>
+<g id="didascalie">
+<text x="380.0" y="1505.0" font-family="Figtree" font-size="18" font-weight="400" fill="#7C8187" text-anchor="middle" textLength="190.0" lengthAdjust="spacingAndGlyphs">Tracciato del davanti</text>
+<text x="380.5" y="1528.0" font-family="Figtree" font-size="18" font-weight="400" fill="#7C8187" text-anchor="middle" textLength="165.0" lengthAdjust="spacingAndGlyphs">dei pantaloni base</text>
+<text x="845.5" y="1505.0" font-family="Figtree" font-size="18" font-weight="400" fill="#7C8187" text-anchor="middle" textLength="177.0" lengthAdjust="spacingAndGlyphs">Sagoma del davanti</text>
+<text x="846.0" y="1528.0" font-family="Figtree" font-size="18" font-weight="400" fill="#7C8187" text-anchor="middle" textLength="166.0" lengthAdjust="spacingAndGlyphs">dei pantaloni base</text>
+<text x="1254.5" y="1508.0" font-family="Figtree" font-size="18" font-weight="400" fill="#7C8187" text-anchor="middle" textLength="209.0" lengthAdjust="spacingAndGlyphs">Tracciato del dietro</text>
+<text x="1255.0" y="1537.0" font-family="Figtree" font-size="18" font-weight="400" fill="#7C8187" text-anchor="middle" textLength="196.0" lengthAdjust="spacingAndGlyphs">dei pantaloni base</text>
+<text x="1761.0" y="1507.0" font-family="Figtree" font-size="18" font-weight="400" fill="#7C8187" text-anchor="middle" textLength="194.0" lengthAdjust="spacingAndGlyphs">Sagoma del dietro</text>
+<text x="1761.5" y="1537.0" font-family="Figtree" font-size="18" font-weight="400" fill="#7C8187" text-anchor="middle" textLength="197.0" lengthAdjust="spacingAndGlyphs">dei pantaloni base</text>
+</g>
+</g>
+<g transform="translate(0,1620)">
+<g id="pagina8_vestibilita">
+<g id="sagome_grigie" fill="none">
+<polyline points="1798.2,481.7 1795.7,484.3 1794.2,487.0 1787.8,504.0 1779.7,531.0 1775.3,549.0 1769.4,580.0 1768.7,588.0 1767.2,596.0 1766.8,605.0 1765.2,618.0 1765.4,635.6" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1765.4,635.6 1958.6,635.6" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1958.6,642.7 1959.9,630.9 1959.9,617.0 1958.2,581.0 1957.9,546.0 1956.3,513.0 1955.9,490.8" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1881.6,486.2 1881.2,491.8 1881.3,489.8 1881.5,487.8 1881.6,486.2" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1962.2,642.7 1953.0,643.5 1768.1,643.4 1766.3,644.3 1764.9,647.0 1765.3,663.0 1767.0,685.0 1766.6,689.0 1764.6,695.0 1767.5,703.0 1768.9,716.0 1769.2,734.0 1770.9,751.0 1771.3,770.0 1772.9,786.0 1773.3,804.0 1774.8,821.0 1775.2,839.0 1776.8,856.0 1777.3,874.0 1778.7,890.0 1779.2,908.0 1780.7,925.0 1781.2,943.0 1782.7,960.0 1783.3,980.0 1784.4,990.0 1784.3,993.0 1782.5,997.9 1782.3,1000.1 1784.5,1006.0 1784.8,1009.0 1785.7,1375.9 1786.6,1379.7 1789.0,1381.4 1976.9,1381.7 1979.8,1381.1 1981.5,1378.9 1982.0,1163.0 1984.1,857.0 1985.9,814.0 1989.8,774.0 1993.7,749.0 1997.6,729.0 2006.2,695.6" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2006.2,695.6 2003.7,693.9 1994.9,689.7 1989.9,686.5 1983.9,681.8 1977.4,675.0 1972.2,668.0 1967.6,660.0 1964.6,653.1 1962.5,645.6 1962.2,642.7" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2271.1,626.6 2268.6,631.1 2268.4,641.0 2270.1,668.0 2270.9,693.0 2272.1,710.0 2272.4,727.0 2274.1,751.0 2274.4,769.0 2276.0,792.0 2276.4,812.0 2278.0,834.0 2278.4,854.0 2280.0,875.0 2280.4,897.0 2282.0,917.0 2282.3,938.0 2283.9,958.0 2284.3,980.0 2285.9,999.0 2286.3,1021.0 2287.9,1042.0 2288.0,1375.0 2287.5,1384.6" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2287.5,1384.6 2282.0,1385.6 2191.1,1385.8 2189.1,1385.5 2187.5,1384.5 2186.2,1381.9 2186.0,1293.0 2184.4,1200.0 2184.1,1092.0 2182.4,993.0 2182.1,892.0 2180.6,807.0 2180.1,691.0 2178.4,557.0 2186.1,477.0 2186.8,475.2 2188.2,473.8 2191.0,473.3 2218.0,474.3 2239.0,475.8 2258.0,475.9 2260.9,476.6 2262.4,478.0 2263.4,481.0 2264.2,499.0 2264.7,535.0 2266.2,564.0 2267.4,617.0 2268.4,620.7 2271.2,624.4" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2083.7,467.0 2152.2,470.3" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1727.9,1002.6 1731.5,996.0 1733.1,981.0 1736.0,938.0 1737.2,928.0 1738.0,912.0 1741.2,876.0 1742.0,860.0 1743.1,851.0 1744.0,835.0 1745.1,825.0 1745.5,815.0 1747.1,799.0 1747.4,790.0 1749.1,774.0 1749.4,764.0 1751.1,748.0 1751.4,737.0 1753.1,722.0 1754.2,702.0 1752.3,695.0 1752.7,692.9 1754.5,689.0 1755.0,686.0 1754.9,645.8" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1754.9,645.8 1751.9,643.8 1748.0,643.3 1550.0,643.4 1543.0,644.1" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1470.8,699.0 1472.0,705.1 1477.6,724.0 1483.5,749.0 1487.2,767.0 1494.9,811.0 1499.5,848.0 1500.9,856.0 1505.0,892.0 1505.4,900.0 1507.0,911.0 1507.4,922.0 1508.9,932.0 1509.4,944.0 1511.0,956.0 1511.3,968.0 1513.0,983.0 1513.1,993.0 1513.8,995.9 1516.4,999.8" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1516.9,1000.3 1514.0,1006.1 1513.4,1010.0 1513.4,1375.9 1514.2,1380.9" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1514.2,1380.9 1520.0,1381.6 1722.0,1381.9 1725.0,1381.0 1726.4,1379.3 1727.1,1376.2 1727.9,1276.0 1729.4,1195.0 1729.9,1116.0 1731.7,1012.0 1731.4,1008.1 1729.5,1004.3" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1667.0,472.7 1738.4,484.2" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1738.4,484.2 1742.6,500.0 1744.9,512.0 1748.8,537.0 1751.0,555.0 1751.4,563.0 1753.1,578.0 1754.7,612.0 1755.2,631.0 1754.8,633.0 1753.7,634.7 1751.9,635.6 1544.0,635.4" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1568.1,458.8 1571.2,458.1 1576.0,458.4 1630.0,466.6 1641.3,469.2" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1641.3,469.2 1641.5,471.0 1641.7,472.9 1642.0,474.9 1642.2,476.9 1642.4,478.9 1642.6,480.9" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1867.0,485.6 1867.2,490.0 1867.3,492.0 1867.0,485.6" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2152.2,470.3 2154.0,473.1 2154.8,476.0 2155.2,485.0 2156.7,494.0 2157.2,503.0 2158.7,512.0 2161.0,536.0 2162.7,685.0 2163.1,801.0 2164.7,925.0 2164.9,1017.0 2166.4,1141.0 2166.9,1265.0 2168.5,1381.1 2168.1,1383.1 2166.8,1384.8 2164.0,1385.8 2072.1,1385.8 2070.1,1385.5 2068.4,1384.6 2067.4,1382.9 2067.0,1381.0 2066.8,1170.0 2065.5,1000.0 2065.0,996.9 2062.1,992.2 2061.7,990.0 2064.3,984.1 2064.6,981.0 2063.2,965.0 2062.8,945.0 2061.3,928.0 2060.9,909.0 2059.3,891.0 2058.9,873.0 2057.5,856.0 2056.9,835.0 2055.3,818.0 2054.9,799.0 2053.3,780.0 2053.0,763.0 2051.3,744.0 2051.0,728.0 2049.4,708.0 2049.0,692.0 2047.4,671.0 2047.3,618.0 2049.4,593.0 2050.8,585.0 2051.4,578.0 2055.3,554.0 2059.4,535.0 2065.6,512.0 2071.9,492.0 2079.8,472.0 2081.8,468.7 2083.7,467.0" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1666.3,477.4 1666.8,474.6 1665.9,477.3 1665.4,479.2 1665.0,482.0" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1470.8,699.0 1500.0,695.9 1508.0,694.1 1514.1,691.7 1520.1,688.0 1525.3,683.0 1530.2,676.1 1535.1,666.1 1541.5,647.6 1543.0,641.0 1543.3,628.0 1565.8,473.0 1566.5,465.0 1568.1,458.8" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1798.2,481.7 1799.9,481.7 1801.9,481.8 1803.9,481.8 1805.9,481.9 1807.9,481.9 1809.9,482.0 1811.9,482.0 1813.9,482.1 1815.9,482.1 1817.9,482.2 1819.9,482.2 1823.0,482.4 1825.0,482.6 1827.0,482.8 1829.0,483.0 1831.0,483.2 1832.9,483.3 1834.9,483.5 1836.9,483.7 1838.9,483.9 1841.0,483.9 1843.0,484.0 1845.0,484.0 1847.0,484.0 1849.0,484.1 1851.0,484.1 1853.0,484.2 1855.0,484.2 1857.0,484.4 1859.0,484.7 1861.0,484.9 1863.0,485.1 1865.0,485.4 1867.0,485.6 1868.9,485.9 1866.4,485.6" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1882.1,486.2 1882.1,486.1 1884.1,486.0 1886.1,485.9 1888.1,485.9 1890.9,485.9 1892.9,485.9 1894.9,485.9 1896.9,486.0 1898.9,486.0 1900.9,486.0 1902.9,486.1 1904.9,486.1 1907.0,486.2 1909.0,486.4 1911.0,486.6 1913.0,486.7 1915.0,486.9 1917.0,487.0 1919.0,487.2 1920.9,487.4 1922.9,487.5 1924.9,487.7 1926.9,487.8 1929.0,487.9 1931.0,487.9 1933.0,488.0 1935.0,488.0 1937.0,488.1 1939.0,488.1 1941.0,488.2 1943.0,488.2 1945.0,488.3 1947.0,488.3 1950.0,488.7 1951.9,489.0 1954.6,490.0 1955.9,490.8" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2291.0,710.2 2297.4,728.3 2307.8,741.2 2317.5,749.4" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2317.5,1136.0 2317.5,749.4" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2291.0,710.2 2319.0,1134.0" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2337.9,750.8 2356.5,761.3" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2337.4,891.8 2337.9,750.8" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2356.5,761.3 2344.1,814.8 2341.9,838.9 2338.7,863.0 2337.4,891.8" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1641.3,469.2 1653.0,572.0" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1666.3,477.4 1653.0,572.0" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1866.4,485.6 1874.6,568.0" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1882.1,486.2 1874.6,568.0" fill="none" stroke="#C3C6C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="divisione_in_10_parti_linee_grigie" stroke="#C3C6C8" stroke-width="2.4" fill="none">
+<line x1="2404.6" y1="453" x2="2404.2" y2="1241"/>
+<line x1="2424.9" y1="453" x2="2425.0" y2="1241"/>
+<line x1="2445.3" y1="453" x2="2445.3" y2="1241"/>
+<line x1="2465.6" y1="453" x2="2465.6" y2="1241"/>
+<line x1="2485.9" y1="453" x2="2486.0" y2="1241"/>
+<line x1="2506.5" y1="453" x2="2506.6" y2="1241"/>
+<line x1="2527.0" y1="453" x2="2527.0" y2="1241"/>
+<line x1="2547.5" y1="453" x2="2547.6" y2="1241"/>
+<line x1="2568.0" y1="453" x2="2569.9" y2="1241"/>
+<line x1="2613.7" y1="453" x2="2613.8" y2="1241"/>
+<line x1="2638.0" y1="453" x2="2637.9" y2="1241"/>
+<line x1="2662.7" y1="453" x2="2662.7" y2="1241"/>
+<line x1="2687.3" y1="453" x2="2687.3" y2="1241"/>
+<line x1="2711.9" y1="453" x2="2711.9" y2="1241"/>
+<line x1="2735.9" y1="453" x2="2735.9" y2="1241"/>
+<line x1="2760.6" y1="453" x2="2760.7" y2="1241"/>
+<line x1="2785.3" y1="453" x2="2785.3" y2="1241"/>
+<line x1="2810.0" y1="453" x2="2809.7" y2="1241"/>
+</g>
+<g id="sagome_celesti_divise" fill="none">
+<polyline points="2757.8,465.9 2757.1,470.6 2757.4,468.6 2757.7,466.6 2757.8,465.9" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2546.5,493.0 2546.3,491.0 2546.2,489.0 2546.0,487.0 2542.9,484.6 2540.0,484.2 2538.0,484.1 2536.0,484.1 2534.0,484.0 2532.0,484.0 2530.0,483.9 2528.0,483.9 2526.0,483.8 2524.0,483.7 2522.0,483.7 2520.0,483.6 2518.0,483.6 2516.0,483.5 2514.0,483.5 2512.0,483.3 2510.0,483.1 2508.0,482.9 2506.0,482.7 2504.0,482.5 2502.0,482.3 2499.0,482.1 2497.0,482.1 2495.0,482.0 2493.0,482.0 2491.0,481.9 2489.0,481.8 2486.0,482.0 2483.6,483.4 2482.3,486.0 2482.0,489.0 2482.0,491.0" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2470.9,489.1 2470.7,487.2 2470.3,485.0 2468.9,481.4 2470.8,488.6" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2412.1,477.6 2469.9,480.5" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2547.6,608.2 2550.7,612.0 2554.5,620.9 2559.3,629.0 2566.0,637.0 2574.3,644.5 2575.8,648.7" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2547.6,607.2 2548.8,602.8 2549.1,600.0 2547.9,534.0" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2808.1,1229.8 2808.7,1150.0" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2735.7,463.0 2731.8,461.6 2692.9,455.9 2686.0,454.4 2677.0,453.4 2675.1,453.8 2673.6,455.1 2672.7,458.0 2653.4,590.0 2652.7,603.2 2648.8,611.1 2640.0,633.0" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2400.0,1230.0 2565.2,1229.9" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2811.4,1052.0 2812.2,915.0 2811.7,907.0 2813.3,898.0 2814.1,882.0 2817.2,849.0 2817.7,837.0 2819.1,825.0 2819.5,813.0 2821.0,801.0 2821.4,789.0 2823.0,776.0 2823.3,765.0 2824.9,751.0 2825.1,741.0 2826.3,732.0 2827.1,717.0 2830.1,684.0 2830.6,672.0 2832.1,659.0 2832.1,654.0 2829.9,647.0 2832.3,639.0 2832.4,613.0 2832.0,609.9 2829.8,604.0 2831.9,598.0 2832.4,595.0 2832.0,563.0 2828.2,527.0 2824.7,504.9 2819.9,480.9 2818.4,476.9 2816.9,475.4 2814.0,474.3 2771.0,467.5 2757.7,465.9" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2386.8,607.5 2384.1,611.2 2383.5,614.0 2383.5,642.0 2385.2,649.9 2384.0,657.0 2384.2,674.0 2385.8,692.0 2386.1,708.0 2387.4,721.0 2388.0,742.0 2389.3,755.0 2390.0,777.0 2391.1,787.0 2391.5,803.0 2393.0,821.0 2393.4,838.0 2394.9,854.0 2395.2,871.0 2396.9,889.0 2397.0,899.0 2399.5,907.0 2399.2,909.1 2397.4,914.0 2397.1,918.0 2398.6,1099.0 2398.8,1224.0 2400.0,1230.0" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2829.3,648.5 2827.5,649.4 2824.0,649.9 2626.0,649.9 2619.0,649.2 2608.0,649.1 2595.0,649.7 2588.0,650.8 2579.8,649.0 2571.0,649.8 2386.0,650.1" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2386.9,606.6 2384.8,603.7 2383.8,601.0 2384.1,588.0 2386.2,570.0 2389.8,548.1 2395.6,522.1 2401.0,503.0 2408.1,484.1 2412.1,477.6" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2596.1,675.0 2604.9,715.0 2610.2,745.0 2612.3,762.3 2615.3,780.4 2621.0,832.0 2626.0,897.0 2628.4,906.0 2626.8,914.0 2625.6,1224.0 2625.9,1227.1 2627.9,1229.6 2631.0,1230.3 2638.0,1229.8 2808.1,1229.8" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2580.1,675.0 2575.3,699.0 2571.3,725.0 2568.9,748.1 2567.1,778.9 2565.8,1220.0 2565.2,1229.9" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2547.6,607.2 2552.0,619.0 2560.7,631.2 2574.7,644.6 2589.9,651.1 2602.2,649.2" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2602.2,649.7 2613.7,648.1 2625.2,645.5 2640.6,633.7 2643.6,625.1 2648.6,613.7 2652.5,599.1" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2469.9,480.5 2477.5,551.0" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2483.9,482.0 2477.5,551.0" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2735.7,463.0 2745.8,549.0" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2757.7,465.9 2745.8,549.0" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2811.0,1052.0 2809.0,1150.0" fill="none" stroke="#7CCBF0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="numeri_parti">
+<text x="2396.5" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="6.0" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="2415.0" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="11.0" lengthAdjust="spacingAndGlyphs">2</text>
+<text x="2435.5" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="12.0" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="2456.0" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="11.0" lengthAdjust="spacingAndGlyphs">4</text>
+<text x="2476.0" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="11.0" lengthAdjust="spacingAndGlyphs">5</text>
+<text x="2497.0" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="13.0" lengthAdjust="spacingAndGlyphs">6</text>
+<text x="2518.0" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="13.0" lengthAdjust="spacingAndGlyphs">7</text>
+<text x="2538.5" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="12.0" lengthAdjust="spacingAndGlyphs">8</text>
+<text x="2558.5" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="12.0" lengthAdjust="spacingAndGlyphs">9</text>
+<text x="2581.0" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="17.0" lengthAdjust="spacingAndGlyphs">10</text>
+<text x="2602.0" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="17.0" lengthAdjust="spacingAndGlyphs">10</text>
+<text x="2626.0" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="13.0" lengthAdjust="spacingAndGlyphs">9</text>
+<text x="2650.5" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="12.0" lengthAdjust="spacingAndGlyphs">8</text>
+<text x="2675.0" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="11.0" lengthAdjust="spacingAndGlyphs">7</text>
+<text x="2700.0" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="13.0" lengthAdjust="spacingAndGlyphs">6</text>
+<text x="2724.5" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="12.0" lengthAdjust="spacingAndGlyphs">5</text>
+<text x="2748.5" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="10.0" lengthAdjust="spacingAndGlyphs">4</text>
+<text x="2773.0" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="11.0" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="2798.0" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="11.0" lengthAdjust="spacingAndGlyphs">2</text>
+<text x="2823.5" y="675.0" font-family="Figtree" font-size="19" font-weight="500" fill="#7C8187" text-anchor="middle" textLength="6.0" lengthAdjust="spacingAndGlyphs">1</text>
+</g>
+<g id="didascalia">
+<text x="2608.5" y="1274.0" font-family="Figtree" font-size="21" font-weight="400" fill="#7C8187" text-anchor="middle" textLength="411.0" lengthAdjust="spacingAndGlyphs">Dietro e davanti suddivisi in 10 parti</text>
+<text x="2609.0" y="1303.0" font-family="Figtree" font-size="21" font-weight="400" fill="#7C8187" text-anchor="middle" textLength="422.0" lengthAdjust="spacingAndGlyphs">uguali sul livello inforcatura. Ognuna</text>
+<text x="2608.5" y="1332.0" font-family="Figtree" font-size="21" font-weight="400" fill="#7C8187" text-anchor="middle" textLength="445.0" lengthAdjust="spacingAndGlyphs">riceverà la stessa quantità di vestibilità</text>
+<text x="2609.0" y="1361.0" font-family="Figtree" font-size="21" font-weight="400" fill="#7C8187" text-anchor="middle" textLength="360.0" lengthAdjust="spacingAndGlyphs">in base alla quantità di gradi da</text>
+<text x="2608.0" y="1390.0" font-family="Figtree" font-size="21" font-weight="400" fill="#7C8187" text-anchor="middle" textLength="246.0" lengthAdjust="spacingAndGlyphs">aggiungere o togliere.</text>
+</g></g>
+</g>
+</svg>
