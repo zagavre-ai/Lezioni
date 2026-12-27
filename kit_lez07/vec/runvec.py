@@ -20,7 +20,10 @@ CFG={
 if __name__=='__main__':
     names=sys.argv[1:] or list(CFG)
     for n in names:
-        t=time.time(); cfg=CFG[n]
+        t=time.time(); cfg=dict(CFG[n]); b=n.split('.')[0]
+        if os.path.exists(f'/home/user/w/vec/words/{b}.json'):
+            from applyfix import final_words
+            cfg.pop('extra_words',None); cfg['words']=final_words(b)
         svg,txt=vectorize(n,**cfg)
         base='/home/user/w/vec/svg/'+n.split('.')[0]; open(base+'.svg','w').write(svg)
         d=compare(n,base+'.svg',base)

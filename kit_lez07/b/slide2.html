@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Fig;src:url(file:///root/.fonts/Figtree-Regular.ttf)}
+@font-face{font-family:FigS;src:url(file:///root/.fonts/Figtree-SemiBold.ttf)}
+@font-face{font-family:FigB;src:url(file:///root/.fonts/Figtree-Bold.ttf)}
+@font-face{font-family:Bri;src:url(file:///root/.fonts/BricolageGrotesque-ExtraBold.ttf)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#fff;color:#0B1530;font-family:Fig}
+.k{position:absolute;left:60px;top:36px;font:700 22px FigB;letter-spacing:.14em;color:#2060AF}
+.rule{position:absolute;left:60px;right:60px;top:78px;height:2px;background:#CBD5E1}
+.foot{position:absolute;left:60px;bottom:24px;font:600 20px FigS;color:#2060AF;letter-spacing:.05em}
+#tt{position:absolute;left:60px;top:96px;width:1380px;font:400 50px/1.1 Bri;color:#2060AF}
+.sl{position:absolute;left:60px;width:1380px;opacity:0}
+#fig{position:absolute;left:60px;top:170px;width:1380px;height:620px;overflow:hidden;border-radius:14px;background:#fff;border:3px solid #CBD5E1;box-sizing:border-box;box-shadow:0 6px 18px rgba(60,70,90,.18);opacity:0}
+#fig img{position:absolute;max-width:none;opacity:0}
+.area{position:absolute;left:0;width:1380px;display:flex;flex-direction:column;gap:22px}
+.card{box-sizing:border-box;padding:20px 30px;border-radius:16px;background:#F4F6FA;border:3px solid #CBD5E1;line-height:1.4;color:#0B1530;opacity:0;position:relative}
+.card.on{border-color:#2060AF;box-shadow:0 0 0 7px #FFE600;background:#fff}
+.card.on::before{content:"";position:absolute;left:-30px;top:50%;margin-top:-9px;width:18px;height:18px;border-radius:9px;background:#FFE600;border:3px solid #2060AF}
+#nome{position:absolute;left:1470px;top:428px;width:420px;padding:12px 0 8px;text-align:center;background:#FFE600;color:#0B1530;font:700 32px FigB;transform:rotate(-2deg);border-radius:4px;box-shadow:0 4px 12px rgba(60,70,90,.25)}
+#mat{position:absolute;left:1470px;top:510px;width:420px;text-align:center;font:600 22px/1.3 FigS;color:#2060AF}
+#kwh{position:absolute;left:1500px;top:650px;font:700 22px FigB;letter-spacing:.12em;color:#2060AF}
+#kw{position:absolute;left:1500px;top:690px;width:380px;font:600 28px/1.35 FigS;list-style:none;margin:0;padding:0}
+#kw li{margin-bottom:8px;padding-left:22px;position:relative}#kw li::before{content:"";position:absolute;left:0;top:11px;width:10px;height:10px;background:#FFE600;border:2px solid #2060AF;border-radius:6px}
+</style></head><body>
+<div class="k">LA PROFESSORESSA SPIEGA</div><div class="rule"></div>
+<div id="tt"></div><div id="fig"></div><div id="root"></div>
+<div id="nome">Prof.ssa Piera Caputi</div><div id="mat">Laboratori tecnologici ed esercitazioni<br>Tecnico Sistema Moda · III-IV anno</div>
+<div id="kwh">PAROLE CHIAVE</div><ul id="kw"></ul><div class="foot" id="foot"></div>
+<script>
+/*DATA*/
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+document.getElementById('tt').textContent=D.title;
+document.getElementById('kw').innerHTML=D.kw.map(k=>'<li>'+k+'</li>').join('');
+const root=document.getElementById('root');const S=[];
+const fig=document.getElementById('fig');const FI=(D.figs||[]).map(f=>{const im=document.createElement('img');im.src='file://'+f.src;fig.appendChild(im);return im});
+D.slides.forEach((s,i)=>{const d=document.createElement('div');d.className='sl';d.style.top='0px';
+ let h='<div class="area" style="top:'+(s.imgs.length?'814px':'190px')+';font-size:'+s.fs+'px">'+s.cards.map(c=>'<div class="card">'+c.text+'</div>').join('')+'</div>';
+ d.innerHTML=h;root.appendChild(d);S.push(d)});
+const GL=0.6;
+function figstate(t){
+ const W=D.wins;let k=-1;for(let i=0;i<W.length;i++){if(t>=W[i].t)k=i}
+ if(k<0)return null;const w=W[k];const run=D.runs.find(r=>t>=r.t0&&t<r.t1);if(!run)return null;
+ let p=ease((t-w.t)/GL);let pw=(k>0&&W[k-1].run===w.run)?W[k-1]:null;
+ const g=(a,b)=>a+(b-a)*p;
+ const o=[];
+ if(pw&&pw.img===w.img){o.push({img:w.img,cx:g(pw.cx,w.cx),cy:g(pw.cy,w.cy),z:Math.exp(g(Math.log(pw.z),Math.log(w.z))),a:1})}
+ else if(pw){o.push({img:pw.img,cx:pw.cx,cy:pw.cy,z:pw.z,a:1-p});o.push({img:w.img,cx:w.cx,cy:w.cy,z:w.z,a:p})}
+ else o.push({img:w.img,cx:w.cx,cy:w.cy,z:w.z,a:1});
+ return {o,run};
+}
+function render(t){
+ {const st=figstate(t);FI.forEach(im=>im.style.opacity=0);
+  if(st){const r=st.run;fig.style.opacity=Math.min(ease((t-r.t0)/0.3),ease((r.t1-t)/0.3),1);
+   st.o.forEach(q=>{const f=D.figs[q.img],im=FI[q.img];im.style.width=(f.w*q.z)+'px';im.style.height=(f.h*q.z)+'px';im.style.left=(687-q.cx*q.z)+'px';im.style.top=(307-q.cy*q.z)+'px';im.style.opacity=q.a})}else fig.style.opacity=0}
+ D.slides.forEach((s,i)=>{const d=S[i];const a=s.t0,b=s.t1;const on=(t>=a-0.001&&t<b);
+  d.style.display=on?'block':'none';d.style.opacity=on?Math.max(ease((t-a)/0.3),i==0?1:0):0;
+  const cs=d.querySelectorAll('.card');
+  s.cards.forEach((c,j)=>{const e=cs[j];const p=ease((t-c.t0)/0.3);const act=t>=c.t0&&t<c.t1;e.style.opacity=t>=c.t0?(act?p:Math.min(1,0.55+0.45*(1-ease((t-c.t1)/0.3)))*Math.max(p,0)):0;e.style.transform='translateY('+(14*(1-p))+'px)';e.classList.toggle('on',act)})});
+ document.getElementById('foot').textContent='LABORATORI TECNOLOGICI ED ESERCITAZIONI · Pagina '+(D.page0+Math.max(0,D.slides.findIndex(s=>t>=s.t0&&t<s.t1)));
+}
+</script></body></html>
