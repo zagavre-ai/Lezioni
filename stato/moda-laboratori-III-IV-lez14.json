@@ -46,6 +46,10 @@
   {
    "quando": "27/12 16:13",
    "testo": "Ridisegno 10 figure: 3 agenti + controllo separato fatti, 2 giri. NON MONTO e NON RICODIFICO: nessuna figura rispetta 1,5 px rette / 2 px curve. Stato dopo il 2o giro (px a 4x, max): image7 23, image11 24, image12 67 (non spiegato), image13 4 px orig (peggiorata), image8 e image6 fasci 14-20 px orig, image6 collo/angoli 8-17 px orig, image14 15-17, image15 10-16, image17 27, image18 19-24. Le rette e le quote (testo vero Figtree) sono a posto. Il problema sono i FASCI di linee parallele 'Sviluppo' (image6, 8, 14, 17, 18) e gli incroci: nel raster sono fusi per aliasing e il numero esatto di linee NON si recupera dal file. Quindi il limite non e raggiungibile da pixel. Decisioni possibili: (a) Sara o la prof ci da i disegni originali vettoriali o ad alta risoluzione; (b) accetti lo scarto sui soli fasci, scritto nel rapporto, e monto; (c) fasci resi come banda piena e le altre linee a mano. Aspetto la scelta. Il video del 25/12 resta com'e. File SVG in work/vec/svg, CONTROLLO.md e rapporti A/B/C."
+  },
+  {
+   "quando": "27/12 18:45",
+   "testo": "RICONSEGNA lez14 Taglie su revisione-moda-laboratori-III-IV-lez14 (commit 30c62be, stato REVISIONATA). 10 figure rifatte in SVG (testo vero Figtree, colori originali), controllo separato in px sorgente a 4 giri: tutte OK con residui (dettagli in disegni_svg/CONTROLLO_DISEGNI.md e RAPPORTO). Residui: fasci Sviluppo fino a 4-7 px su pochi pixel (image6, 17, 18, 14), toppe di poligono in image6, didascalie in Figtree invece del serif. ATTENZIONE: i fasci non sono ricalco a linea centrale puro (nel raster sono fusi). Voce della prof intatta; ricodifica unica; 108719 fotogrammi, -16,5 LUFS, picco -1,2, nessuna pausa muta, jingle quiz +0,002. Controllo rapido ancora DA CORREGGERE solo per 'schermata identica oltre 3 min' (9 tratti): intervallo massimo senza cambio di card 68 s, per le animazioni Kore decidi tu. Refuso 'Garodo P1' (image6) mantenuto: da segnalare a Sara. Il controllo separato del par.11 sul video finale NON lanciato. Mi fermo."
   }
  ],
  "domande_sara": [],
@@ -59,5 +63,5 @@
    "testo": "Consegnata su revisione-moda-laboratori-III-IV-lez14. 60,4 min, 214 MB, -16,5 LUFS, picco -1,2 dBTP, nessuna pausa muta, jingle quiz 0,002 s. Controllo rapido: unico punto DA CORREGGERE = schermata uguale oltre 3 min (9 tratti 3,2-7,2 min nei pezzi lunghi della prof): servono altre animazioni Kore, decide la master. Non fatti: controllo al millesimo e agente separato; disegni pptx non ridisegnati; voci non ascoltate. Dettagli in RAPPORTO_REVISIONE.md"
   }
  ],
- "aggiornato": "2026-12-27 16:13:51"
+ "aggiornato": "2026-12-27 18:45:55"
 }
