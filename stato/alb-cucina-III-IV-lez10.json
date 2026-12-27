@@ -14,6 +14,10 @@
   {
    "quando": "27/12 11:41",
    "testo": "AGGIUNTA a testi_voci.json (stesso file, ora 96 voci, circa 4000 parole): voci dei 25 quiz (QZ*), delle 20 domande della verifica (VF_*, solo il testo della domanda) e le risposte comuni RISP_A..F. Servono perche' nessuna scheda puo' restare muta oltre 2,5 s. Le domande dei quiz sono scritte da me dal PDF: scambio/alb-cucina-III-IV-lez10/quiz.json, da approvare. Nota: l'xlsx della prof ha 20 domande, non 22."
+  },
+  {
+   "quando": "27/12 16:03",
+   "testo": "Stato: voci e acquerelli ricevuti, controllati (96 voci intere, bordi ok; da rigenerare perche' trascritte male: QZ4_4, T4_INS_COEFF, QZ4_3, QZ5_3 - ho riascoltato la trascrizione, ASR scambia % e /: probabile solo errore ASR, controlla a orecchio). Parte 1 (93,5 min, oltre 65: l'argomento 1-3 di Caputi e' lungo) e Parte 2 (57,4 min) montate con voci vere. Ora controllo rapido, dispense, rapporto. Consegna entro 29/12."
   }
  ],
  "domande_sara": [],
@@ -27,5 +31,5 @@
    "testo": "materiali presi dalla release lez06 (zip Lezione 10: mp4 105 min 852x480, pdf 49 pag, xlsx 22 domande, 5 mappe png, niente compiti). Titolo: Il ristorante. Nessun lavoro vecchio da riusare (non esistono rami voci/consegna/revisione per lez10). Trascrizione in corso. Lezione da 105 min: 2 Parti. Stima consegna: dipende dalle voci Kore (invio testi_voci dopo la trascrizione)."
   }
  ],
- "aggiornato": "2026-12-27 11:41:18"
+ "aggiornato": "2026-12-27 16:03:13"
 }
