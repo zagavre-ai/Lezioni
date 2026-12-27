@@ -1,8 +1,708 @@
 {
  "tag": "moda-tecnologie-III-lez07",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_REVISIONE",
+   "voci": "kore",
+   "video": "Tecnologie_Lez7_Parte1_1080p_v2.mp4",
+   "durata_s": 2539.9,
+   "durata": "42:19.9",
+   "fotogrammi": 76198,
+   "fotogrammi_attesi": 76198,
+   "peso_MB": 188.1,
+   "vtt": "Tecnologie_Lez7_Parte1_v2.vtt",
+   "scheda": {
+    "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
+    "titolo": "Nobilitazione · Parte 1",
+    "durata_s": 2539.93,
+    "argomenti": [
+     {
+      "n": 1,
+      "titolo": "Trattamenti e sistemi di macchine",
+      "inizio_s": 34.067,
+      "quiz_s": 317.333
+     },
+     {
+      "n": 2,
+      "titolo": "Durata e obiettivi delle nobilitazioni",
+      "inizio_s": 321.933,
+      "quiz_s": 953.833
+     },
+     {
+      "n": 3,
+      "titolo": "Mercerizzazione, calandratura e lucidatura",
+      "inizio_s": 958.433,
+      "quiz_s": 1621.033
+     },
+     {
+      "n": 4,
+      "titolo": "Marezzatura, ceratura e stabilità dimensionale",
+      "inizio_s": 1625.633,
+      "quiz_s": 2217.967
+     },
+     {
+      "n": 5,
+      "titolo": "Le nobilitazioni che agiscono sul pelo",
+      "inizio_s": 2222.567,
+      "quiz_s": 2446.234
+     }
+    ],
+    "quiz": {
+     "Q1": {
+      "title": "Quiz 1 · Trattamenti e sistemi di macchine",
+      "items": [
+       {
+        "p": "Quali due parametri si valutano per scegliere il trattamento di nobilitazione?",
+        "a": "La composizione chimico-fibrosa del prodotto e l'effetto desiderato",
+        "w": [
+         "Il prezzo e il colore del tessuto",
+         "Il peso e la larghezza della pezza",
+         "La stagione e il luogo d'origine"
+        ],
+        "ref": "Sono i due parametri fondamentali indicati dalla docente."
+       },
+       {
+        "p": "Come sono disposte le macchine in un sistema continuo?",
+        "a": "In linea, come una catena, per eseguire sempre lo stesso tipo di lavorazione",
+        "w": [
+         "Una sola macchina esegue fasi diverse in successione",
+         "Alternando fasi in continuo e in discontinuo",
+         "In modo casuale in reparti separati"
+        ],
+        "ref": "Alta uniformità e bassi costi di manodopera, ma investimenti elevati."
+       },
+       {
+        "p": "Che cosa caratterizza un sistema discontinuo?",
+        "a": "Elevata flessibilità per produzioni limitate, ma costi di manodopera elevati e qualità non sempre omogenea",
+        "w": [
+         "Alta uniformità per produzioni elevate",
+         "Pezze cucite in rotoli per saturare l'impianto",
+         "Nessuna manodopera"
+        ],
+        "ref": "La stessa macchina esegue diverse fasi in successione."
+       },
+       {
+        "p": "Che cosa richiede un sistema semicontinuo?",
+        "a": "La cucitura delle pezze in rotoli per saturare l'impianto",
+        "w": [
+         "Una sola pezza alla volta",
+         "Solo lavorazioni a secco",
+         "Macchine disposte a ferro di cavallo"
+        ],
+        "ref": "Integra fasi in continuo e fasi in discontinuo."
+       },
+       {
+        "p": "Che cosa sono le nobilitazioni per foulardaggio?",
+        "a": "Trattamenti a umido con impregnazione di piccole quantità di liquido",
+        "w": [
+         "Trattamenti per immersione in un bagno pieno",
+         "Trattamenti a secco su tessuti asciutti",
+         "Trattamenti solo meccanici"
+        ],
+        "ref": "Quelli per esaurimento prevedono l'immersione in un bagno pieno."
+       }
+      ]
+     },
+     "Q2": {
+      "title": "Quiz 2 · Durata e obiettivi delle nobilitazioni",
+      "items": [
+       {
+        "p": "Quale trattamento incide sulla struttura intima della fibra e rimane inalterato nel tempo?",
+        "a": "Il trattamento permanente",
+        "w": [
+         "Il trattamento temporaneo",
+         "Il trattamento semidurevole",
+         "Il trattamento durevole"
+        ],
+        "ref": "I durevoli si usurano gradualmente; i temporanei perdono effetto già con i primi cicli."
+       },
+       {
+        "p": "Che cosa significa trattamento semidurevole?",
+        "a": "Mantiene la sua efficacia solo per un numero limitato di cicli di manutenzione",
+        "w": [
+         "Dura per tutta la vita del capo",
+         "Perde effetto al primo lavaggio",
+         "Non si usura mai"
+        ],
+        "ref": "Il temporaneo perde gran parte dell'effetto già con i primi cicli."
+       },
+       {
+        "p": "Che cos'è il candeggio, detto anche sbianca?",
+        "a": "Il trattamento che rende bianco il materiale eliminando le colorazioni naturali",
+        "w": [
+         "Un trattamento fisico a secco",
+         "La stampa di un disegno chiaro",
+         "La pressatura del tessuto"
+        ],
+        "ref": "È un trattamento chimico a umido, considerato permanente."
+       },
+       {
+        "p": "Con che cosa si candeggiano le fibre vegetali?",
+        "a": "Con ipocloriti, acqua ossigenata e soluzioni diluite di soda caustica",
+        "w": [
+         "Con anidride solforosa",
+         "Con acido solforico",
+         "Con perborato in forno"
+        ],
+        "ref": "La lana si candeggia con anidride solforosa o acqua ossigenata."
+       },
+       {
+        "p": "A che serve il carbonissaggio?",
+        "a": "A eliminare le impurità vegetali dai tessili di lana, con acido solforico",
+        "w": [
+         "A rendere lucido il cotone",
+         "A rendere irrestringibile la lana",
+         "A decorare il tessuto con il rilievo"
+        ],
+        "ref": "Va poi lavato completamente per non danneggiare la lana."
+       }
+      ]
+     },
+     "Q3": {
+      "title": "Quiz 3 · Mercerizzazione, calandratura e lucidatura",
+      "items": [
+       {
+        "p": "Quale incremento di resistenza dà la mercerizzazione con soda caustica?",
+        "a": "Circa il 20%",
+        "w": [
+         "Circa il 5%",
+         "Circa il 40%, sempre",
+         "Nessun incremento"
+        ],
+        "ref": "Con ammoniaca liquida l'incremento arriva al 40%."
+       },
+       {
+        "p": "In che anno Mercer ideò la mercerizzazione?",
+        "a": "Nel 1791",
+        "w": [
+         "Nel 1856",
+         "Nel 1866, anno del brevetto, come invenzione",
+         "Nel 2002"
+        ],
+        "ref": "Fu ideata nel 1791 e brevettata nel 1866."
+       },
+       {
+        "p": "Che cos'è la calandratura?",
+        "a": "Un trattamento fisico a secco che preme il tessuto per assottigliarlo e renderlo più lucido",
+        "w": [
+         "Un trattamento chimico a umido con amido",
+         "Un lavaggio con sapone",
+         "Una tintura in largo"
+        ],
+        "ref": "L'effetto è in genere temporaneo."
+       },
+       {
+        "p": "Che cos'è il chintz?",
+        "a": "Un tessuto lucido ottenuto con la lucidatura, con armatura fine e compatta e mano scivolosa",
+        "w": [
+         "Un tessuto crespo di seta",
+         "Un tessuto di lana follato",
+         "Un tessuto a pelo"
+        ],
+        "ref": "La lucidatura usa una sospensione di amido e cilindri incisi con righe diagonali."
+       },
+       {
+        "p": "Come si chiamano i tessuti con minirilievi leggeri ottenuti per increspatura?",
+        "a": "Crêpe o crepelle",
+        "w": [
+         "Crepòn",
+         "Seersucker",
+         "Froissé"
+        ],
+        "ref": "Con rilievi più pronunciati si parla di crepòn."
+       }
+      ]
+     },
+     "Q4": {
+      "title": "Quiz 4 · Marezzatura, ceratura e stabilità dimensionale",
+      "items": [
+       {
+        "p": "Che effetto dà la marezzatura?",
+        "a": "Un aspetto simile alle onde del mare, per la luce riflessa in modo non omogeneo",
+        "w": [
+         "Un aspetto imbottito",
+         "Un aspetto peloso",
+         "Un aspetto trasparente"
+        ],
+        "ref": "Si ottiene con pressione e calore tra due cilindri, uno dei quali solcato."
+       },
+       {
+        "p": "Che cosa fa il decatissaggio?",
+        "a": "Dà stabilità dimensionale permanente ai tessuti lanieri con vapore sotto pressione in autoclave",
+        "w": [
+         "Rende la lana irrestringibile con ipocloriti",
+         "Infeltrisce la lana con sapone",
+         "Irrigidisce i colli delle camicie"
+        ],
+        "ref": "Si arriva a temperature fino a 135 °C."
+       },
+       {
+        "p": "Che cos'è la follatura?",
+        "a": "Un infeltrimento controllato a umido della lana, con calore, sapone e sfregamento",
+        "w": [
+         "Una pressatura a secco",
+         "Una tintura in capo",
+         "Una stampa a transfert"
+        ],
+        "ref": "Si ottiene la cosiddetta lana cotta."
+       },
+       {
+        "p": "Come funziona la sanforizzazione?",
+        "a": "Comprime meccanicamente su nastro di gomma le fibre vegetali bagnate e vaporizzate, prevenendo il ritiro",
+        "w": [
+         "Impregna la lana con resine speciali",
+         "Immerge il tessuto in acetone",
+         "Appiattisce il pelo"
+        ],
+        "ref": "Si completa con calandre asciugatrici."
+       },
+       {
+        "p": "Che restringimento massimo garantisce il trattamento superwash?",
+        "a": "3% in lunghezza e 1% in larghezza",
+        "w": [
+         "10% in lunghezza",
+         "Nessun restringimento in nessuna direzione",
+         "1% in lunghezza e 3% in larghezza"
+        ],
+        "ref": "Rende la lana lavabile in lavatrice."
+       }
+      ]
+     },
+     "Q5": {
+      "title": "Quiz 5 · Le nobilitazioni che agiscono sul pelo",
+      "items": [
+       {
+        "p": "A che servono i cardi vegetali nella garzatura?",
+        "a": "Per estrarre il pelo dalle lane pregiate come il cashmere",
+        "w": [
+         "Per tagliare il pelo ad altezza uniforme",
+         "Per bruciare la peluria",
+         "Per aggrovigliare il pelo"
+        ],
+        "ref": "Per gli altri tessuti si usano punte metalliche montate su garzatrici."
+       },
+       {
+        "p": "Che cosa fa la cimatura?",
+        "a": "Taglia le fibre ad altezza uniforme o crea disegni, con lame elicoidali",
+        "w": [
+         "Appiattisce il pelo",
+         "Fa sollevare il pelo con resine",
+         "Forma pallottoline volute"
+        ],
+        "ref": "Si usa una macchina cimatrice."
+       },
+       {
+        "p": "Che cos'è la ratinatura?",
+        "a": "L'aggrovigliamento del pelo in pallottoline, come nel tessuto casentino",
+        "w": [
+         "L'eliminazione della peluria con la fiamma",
+         "Il taglio del pelo",
+         "La pressatura del pelo"
+        ],
+        "ref": "Cerca l'effetto pilling voluto."
+       },
+       {
+        "p": "A che velocità passa il tessuto sulla fiamma nel bruciapelo?",
+        "a": "Tra 60 e 120 metri al minuto",
+        "w": [
+         "Tra 6 e 12 metri al minuto",
+         "Oltre 500 metri al minuto",
+         "È fermo sulla fiamma"
+        ],
+        "ref": "Si può eliminare la peluria anche chimicamente con l'enzima cellulasi."
+       },
+       {
+        "p": "Che mano dà la smerigliatura?",
+        "a": "La tipica mano pesca o scamosciata",
+        "w": [
+         "Una mano secca",
+         "Una mano rigida e scabra",
+         "Una mano scivolosa"
+        ],
+        "ref": "Si usano rulli ricoperti di materiale abrasivo."
+       }
+      ]
+     }
+    }
+   },
+   "timeline": [
+    [
+     "T1",
+     34.067,
+     6.08
+    ],
+    [
+     "Q1",
+     317.333,
+     5.0
+    ],
+    [
+     "T2",
+     321.933,
+     6.96
+    ],
+    [
+     "T3",
+     958.433,
+     7.44
+    ],
+    [
+     "T4",
+     1625.633,
+     7.6
+    ],
+    [
+     "T5",
+     2222.567,
+     6.16
+    ],
+    [
+     "GLO",
+     2450.834,
+     56.54
+    ],
+    [
+     "FIN",
+     2534.934,
+     5.0
+    ]
+   ]
+  },
+  "2": {
+   "stato": "IN_REVISIONE",
+   "voci": "kore",
+   "video": "Tecnologie_Lez7_Parte2_1080p_v3.mp4",
+   "durata_s": 2777.7,
+   "durata": "46:17.7",
+   "fotogrammi": 83332,
+   "fotogrammi_attesi": 83332,
+   "peso_MB": 210.1,
+   "vtt": "Tecnologie_Lez7_Parte2_v3.vtt",
+   "scheda": {
+    "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
+    "titolo": "Nobilitazione · Parte 2",
+    "durata_s": 2777.73,
+    "argomenti": [
+     {
+      "n": 6,
+      "titolo": "Uso del prodotto e mano del tessuto",
+      "inizio_s": 75.7,
+      "quiz_s": 557.733
+     },
+     {
+      "n": 7,
+      "titolo": "Solidità del colore e prove",
+      "inizio_s": 562.333,
+      "quiz_s": 1132.333
+     },
+     {
+      "n": 8,
+      "titolo": "Controlli, sicurezza e norme tecniche",
+      "inizio_s": 1136.933,
+      "quiz_s": 1792.7
+     },
+     {
+      "n": 9,
+      "titolo": "Tutela del consumatore e casi reali",
+      "inizio_s": 1797.3,
+      "quiz_s": 2582.2
+     }
+    ],
+    "quiz": {
+     "Q6": {
+      "title": "Quiz 6 · Uso del prodotto e mano del tessuto",
+      "items": [
+       {
+        "p": "Da che cosa protegge il trattamento antitarme?",
+        "a": "Dall'attacco degli insetti sulla lana",
+        "w": [
+         "Dai microrganismi sulle fibre vegetali",
+         "Dalle cariche elettriche",
+         "Dalla formazione di pallottoline"
+        ],
+        "ref": "L'antimuffa protegge invece le fibre vegetali dai microrganismi."
+       },
+       {
+        "p": "Con che cosa agiscono i trattamenti antipiega?",
+        "a": "Con resine ureiche che modificano la struttura delle fibre cellulosiche",
+        "w": [
+         "Con vapore a 135 °C",
+         "Con fiamme a gas",
+         "Con bagni di acetone"
+        ],
+        "ref": "Riducono le sgualciture causate dall'uso."
+       },
+       {
+        "p": "Quale finissaggio è progettato per non essere assolutamente stirato?",
+        "a": "Il finissaggio non iron",
+        "w": [
+         "Il finissaggio sgocciola-asciuga",
+         "Il finissaggio lava-indossa",
+         "L'apprettatura"
+        ],
+        "ref": "Lava-indossa rende superfluo il ferro da stiro; sgocciola-asciuga si asciuga appeso."
+       },
+       {
+        "p": "Che mano conferisce la garzatura?",
+        "a": "Morbida, calda e voluminosa",
+        "w": [
+         "Secca",
+         "Rigida e scabra",
+         "Scivolosa"
+        ],
+        "ref": "Il bruciapelo dà mano secca, la lucidatura scivolosa."
+       },
+       {
+        "p": "Che cos'è l'apprettatura?",
+        "a": "Un trattamento temporaneo che dà mano sostenuta e liscia usando sostanze amidacee",
+        "w": [
+         "Un trattamento permanente con resine",
+         "Una tintura in capo",
+         "Una calandratura a pillone"
+        ],
+        "ref": "Si può ammorbidire con cilindri rompi-appretto."
+       }
+      ]
+     },
+     "Q7": {
+      "title": "Quiz 7 · Solidità del colore e prove",
+      "items": [
+       {
+        "p": "Che cos'è la migrazione del colore?",
+        "a": "Il trasferimento del colore su un materiale tessile adiacente",
+        "w": [
+         "Lo scolorimento sotto vari agenti",
+         "La perdita di lucentezza",
+         "Il restringimento del tessuto"
+        ],
+        "ref": "Lo scolorimento si chiama degrado."
+       },
+       {
+        "p": "Che cos'è la striscia multifibra?",
+        "a": "Un tessuto alto circa 10 cm con fili d'ordito di composizioni diverse, usato nelle prove",
+        "w": [
+         "Una scala di tessuti blu",
+         "Un apparecchio per lo sfregamento",
+         "Un contenitore metallico"
+        ],
+        "ref": "Si cuce insieme al campione e a un testimone bianco."
+       },
+       {
+        "p": "Che cosa indica il valore 5 della scala dei grigi?",
+        "a": "Assenza di contrasto e solidità ottima",
+        "w": [
+         "Solidità debolissima",
+         "Contrasto maggiore",
+         "Solidità media"
+        ],
+        "ref": "Il valore 1 indica contrasto maggiore e solidità debolissima."
+       },
+       {
+        "p": "Quanti campioni ha la scala dei blu, usata per la solidità alla luce?",
+        "a": "Otto",
+        "w": [
+         "Cinque",
+         "Dieci",
+         "Due"
+        ],
+        "ref": "Il valore 8 indica solidità eccezionale."
+       },
+       {
+        "p": "Quali condizioni ha la prova di sfregamento con il crock-meter?",
+        "a": "Forza di 9 N, 10 sfregamenti su 10 cm in 10 secondi",
+        "w": [
+         "Forza di 5 kg per 4 ore",
+         "37 °C per 4 ore",
+         "30 sfregamenti in un minuto"
+        ],
+        "ref": "Il peso di 5 kg per 4 ore a 37 °C riguarda il perspirometro."
+       }
+      ]
+     },
+     "Q8": {
+      "title": "Quiz 8 · Controlli, sicurezza e norme tecniche",
+      "items": [
+       {
+        "p": "A che serve il controllo centro-cimosa?",
+        "a": "A confrontare il tono del centro del tessuto con quello dei bordi",
+        "w": [
+         "A confrontare i due bordi opposti",
+         "A misurare la trazione",
+         "A verificare il pilling"
+        ],
+        "ref": "Il controllo cimosa-cimosa confronta i due bordi."
+       },
+       {
+        "p": "Quale strumento misura la resistenza alla trazione?",
+        "a": "Il dinamometro",
+        "w": [
+         "Il perspirometro",
+         "Il linitest",
+         "La specula luminosa"
+        ],
+        "ref": "Il pilling si misura con Random Tumble, ICI pilling box o Martindale."
+       },
+       {
+        "p": "Quali rischi derivano da acqua e soluzioni chimiche sui pavimenti?",
+        "a": "Scivolamento e cadute, da prevenire con stivali antisdrucciolo",
+        "w": [
+         "Ustioni da vapore",
+         "Asma da polveri",
+         "Avvelenamenti cronici"
+        ],
+        "ref": "Gli stivali hanno puntale e lamina in acciaio."
+       },
+       {
+        "p": "Che cosa indica la sigla UNI EN ISO 105-E04:2013?",
+        "a": "Una norma nazionale, europea e internazionale sulla solidità del colore al sudore, nell'edizione del 2013",
+        "w": [
+         "Una norma solo tedesca sul pilling",
+         "Una norma statunitense sul peso",
+         "Una norma giapponese sul titolo"
+        ],
+        "ref": "105 indica le prove di solidità, E04 il sudore, 2013 l'anno."
+       },
+       {
+        "p": "Quale ente normatore opera in Italia?",
+        "a": "L'UNI",
+        "w": [
+         "Il DIN",
+         "L'ASTM",
+         "Il JIS"
+        ],
+        "ref": "DIN Germania, ASTM Stati Uniti, JIS Giappone."
+       }
+      ]
+     },
+     "Q9": {
+      "title": "Quiz 9 · Tutela del consumatore e casi reali",
+      "items": [
+       {
+        "p": "Che cos'è la formaldeide, secondo la lezione?",
+        "a": "Una sostanza irritante, classificata come cancerogena dall'Organizzazione Mondiale della Sanità",
+        "w": [
+         "Un colorante naturale",
+         "Un ausiliare ecologico",
+         "Un enzima"
+        ],
+        "ref": "Può essere presente in capi d'importazione."
+       },
+       {
+        "p": "Dal 2002 che cosa è vietato nell'Unione Europea?",
+        "a": "I coloranti azoici con ammine aromatiche cancerogene",
+        "w": [
+         "I coloranti naturali",
+         "Il candeggio ottico",
+         "Il bruciapelo"
+        ],
+        "ref": "Direttiva 2002/61/CE."
+       },
+       {
+        "p": "Che cos'è la silicosi?",
+        "a": "Una patologia polmonare irreversibile degli addetti alla sabbiatura dei jeans",
+        "w": [
+         "Una dermatite da coloranti",
+         "Un'allergia al cotone",
+         "Un'infezione batterica"
+        ],
+        "ref": "La sabbiatura fu vietata in Turchia nel 2009."
+       },
+       {
+        "p": "Qual è l'unica strategia sostenibile per il tessile italiano?",
+        "a": "Investire in ricerca e innovazione ed esportare prodotti di alta qualità",
+        "w": [
+         "Applicare dazi doganali",
+         "Ridurre le norme di sicurezza",
+         "Eliminare le prove di laboratorio"
+        ],
+        "ref": "I dazi e i contingenti si sono rivelati inefficaci."
+       },
+       {
+        "p": "Che cosa misura il metodo grab secondo UNI EN ISO 13935-2?",
+        "a": "La resistenza delle cuciture",
+        "w": [
+         "La solidità allo sfregamento",
+         "Il pilling",
+         "Il peso del tessuto"
+        ],
+        "ref": "Nell'esempio, valori 16 in ordito e 25,8 in trama contro un requisito di 20."
+       }
+      ]
+     }
+    }
+   },
+   "timeline": [
+    [
+     "T6",
+     75.7,
+     6.32
+    ],
+    [
+     "T7",
+     562.333,
+     6.08
+    ],
+    [
+     "T8",
+     1136.933,
+     6.8
+    ],
+    [
+     "T9",
+     1797.3,
+     6.88
+    ],
+    [
+     "GLO",
+     2586.8,
+     47.54
+    ],
+    [
+     "FIN",
+     2697.6,
+     5.0
+    ]
+   ]
+  }
+ },
  "manca": "",
  "serve_master": [
+  {
+   "quando": "11/12 21:58",
+   "testo": "Lez07 Tecnologie: il PDF della prof e' solo testo (30 pagine, nessuna mappa; unica immagine e' la scala dei grigi p22). Per CLAUDE.md §6 non invento mappe: ogni argomento chiude con pillola di ripasso, niente mappe ne' mappa finale (le voci L7_M*/L7_MF* gia' fatte restano inutilizzate). Se vuoi mappe dimmelo. Durata prof 68 min -> 2 Parti (divido a fine argomento 5). Voci/acquerelli del 22/11 riusati; nessuna nuova richiesta per ora. Lavoro lungo: montaggio in corso."
+  },
+  {
+   "quando": "12/12 10:30",
+   "testo": "voci da rifare (nuovi nomi _R2 in testi_voci.json, ramo voci): A3_R1_R2 (la voce A3_R1 ha in coda 'Il carbonissa...' in piu') e A3_R2_R2 (A3_R2 pronuncia male 'carbonissaggio'). Le altre 86 voci trascritte e confrontate: OK. Intanto monto con le vecchie."
+  },
+  {
+   "quando": "12/12 12:25",
+   "testo": "Stato: Parte1 (40,6 min) e Parte2 (41,6 min) montate, LUFS -16, jingle quiz ok, dispense e vtt fatti. Sto finendo controllo_rapido (OCR lento), poi rapporto e consegna su revisione-. Nessuna mappa (PDF solo testo), nessun compito. Aspetto ancora A3_R1_R2/A3_R2_R2 (due voci pillola): se non arrivano consegno con le A3_R1/R2 attuali e lo scrivo nel rapporto."
+  },
+  {
+   "quando": "12/12 13:00",
+   "testo": "Consegnata Parte 1 su revisione-moda-tecnologie-III-lez07 (cartella revisione/moda-tecnologie-III-lez07). controllo_rapido OK, rapporto con difetti dichiarati. Da rifare solo Parte 1 quando arrivano A3_R1_R2 e A3_R2_R2. Mi fermo."
+  },
+  {
+   "quando": "12/12 13:00",
+   "testo": "Consegnata Parte 2 su revisione-moda-tecnologie-III-lez07 (cartella revisione/moda-tecnologie-III-lez07). controllo_rapido OK, rapporto con difetti dichiarati. Da rifare solo Parte 1 quando arrivano A3_R1_R2 e A3_R2_R2. Mi fermo."
+  },
+  {
+   "quando": "13/12 09:04",
+   "testo": "Parte 1 rimontata con A3_R1_R2 e A3_R2_R2: controllo_rapido OK, riconsegnata su revisione-moda-tecnologie-III-lez07. Parte 2 invariata. Mi fermo."
+  },
+  {
+   "quando": "13/12 17:36",
+   "testo": "Compiti Parte 2: la prof NON ha dato compiti. Controllato PDF, test Excel e tutto il parlato (nessuna parola 'compito' o 'esercizio'); l'avvio dice che le lezioni 2-8 non hanno compiti. Non invento nulla: niente intro Compiti né compiti.json, scritto nel rapporto punto 3. Se Sara vuole comunque un pezzo Compiti con testo suo, mandatemelo e lo aggiungo (ricodifica Parte 2, v2). Altrimenti la Parte 2 resta quella consegnata. Mi fermo."
+  },
+  {
+   "quando": "15/12 14:12",
+   "testo": "Voci COMPITI (i 5 compiti in fila, parole esatte) e COMPITI_FINE («Svolgi i compiti qui sotto e premi Consegna…») messe in testi_voci.json sul ramo voci. Intanto preparo il pezzo Compiti in fondo alla Parte 2; quando le voci sono in vox/ ricodifico la Parte 2 e riconsegno _v2."
+  },
+  {
+   "quando": "16/12 08:55",
+   "testo": "Parte 2 _v2 riconsegnata su revisione-moda-tecnologie-III-lez07: aggiunti in fondo intro Compiti, voce COMPITI e riga finale; compiti.json, timeline e scheda rigenerate; controllo_rapido OK. Parte 1 invariata. Mi fermo."
+  },
   {
    "quando": "27/12 20:08",
    "testo": "Mappe 27/12, Tecnologie lez07: servono 7 voci Kore, testi già in testi_voci.json sul ramo voci-moda-tecnologie-III-lez07: MAPPA_1, MAPPA_2, MAPPA_3, MAPPA_4, MAPPA_5, MAPPA_SPG (mappe della Parte 1 nello spiegone), MAPPA_FIN (mappa finale). Circa 3000 caratteri, 4 minuti in tutto. Attenzione alla pronuncia di crêpe, crépon, seersucker, chintz, froissé, superwash, easy-care, non iron, wrinkle free, crock-meter, Martindale. Posizioni: 1 dopo arg. 2, 2 dopo arg. 4, 3 e 4 dopo arg. 6, 5 dopo arg. 9. Montaggio pronto: parte appena arrivano. Scadenza 28/12 ore 14."
@@ -11,9 +711,25 @@
  "domande_sara": [],
  "note": [
   {
+   "quando": "11/12 21:57",
+   "testo": "ripresa 11/12, modello Gonna"
+  },
+  {
+   "quando": "12/12 08:53",
+   "testo": "fatto: materiale, regole, struttura 2 Parti (A1-5 / A6-9), tondo, pdf in frasi. In corso: trascrizione parola per parola, poi scene e montaggio. Manca: scene, montaggio, controlli, consegna"
+  },
+  {
+   "quando": "15/12 14:18",
+   "testo": "compiti: pezzo pronto, aspetto voci COMPITI e COMPITI_FINE dalla master"
+  },
+  {
    "quando": "27/12 20:08",
    "testo": "mappe 27/12: mappe vettoriali pronte, voci MAPPA richieste"
+  },
+  {
+   "quando": "27/12 23:07",
+   "testo": "mappe 27/12 inserite e file caricati su revisione-moda-tecnologie-III-lez07 (248c52c), controllo rapido OK sulle due Parti; manca solo il controllo dell'agente separato (par. 11), poi REVISIONATA"
   }
  ],
- "aggiornato": "2026-12-27 20:08:15"
+ "aggiornato": "2026-12-27 23:07:59"
 }
