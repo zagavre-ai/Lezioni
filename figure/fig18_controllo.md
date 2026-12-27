@@ -5,8 +5,8 @@ Metodo: SVG ricavato dai pixel dell'originale (`image18.png` del pptx): riempime
 ## Misure (rasterizzazione a 4×, scritte escluse, px dell'originale)
 | direzione | media | p95 | p99 | max | % >1,5 px | % >2 px |
 |---|---|---|---|---|---|---|
-| originale → disegno | 0.24 | 0.5 | 0.56 | 0.9 | 0.0 | 0.0 |
-| disegno → originale | 0.25 | 0.5 | 0.75 | 2.75 | 0.24 | 0.06 |
+| originale → disegno | 0.21 | 0.35 | 0.5 | 1.06 | 0.0 | 0.0 |
+| disegno → originale | 0.21 | 0.35 | 0.56 | 1.0 | 0.0 | 0.0 |
 
 Rapporto inchiostro disegno/originale: 1.00.
 

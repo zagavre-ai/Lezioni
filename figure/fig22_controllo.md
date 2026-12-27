@@ -5,10 +5,10 @@ Metodo: SVG ricavato dai pixel dell'originale (`image22.png` del pptx): riempime
 ## Misure (rasterizzazione a 4×, scritte escluse, px dell'originale)
 | direzione | media | p95 | p99 | max | % >1,5 px | % >2 px |
 |---|---|---|---|---|---|---|
-| originale → disegno | 0.82 | 1.25 | 1.77 | 9.75 | 1.92 | 0.48 |
-| disegno → originale | 0.97 | 2.5 | 3.25 | 4.47 | 9.25 | 8.53 |
+| originale → disegno | 1.02 | 1.5 | 2.0 | 10.0 | 3.6 | 0.94 |
+| disegno → originale | 1.15 | 2.5 | 3.25 | 4.47 | 11.47 | 8.93 |
 
-Rapporto inchiostro disegno/originale: 0.88.
+Rapporto inchiostro disegno/originale: 0.85.
 
 ## Scritte (testo esatto, Figtree; dimensioni font nel viewBox: 11.83, 12.02 px)
 - SAGOME DEL CAPPOTTO A DOPPIO PETTO CON REVERS A LANCIA

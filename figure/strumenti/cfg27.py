@@ -5,7 +5,7 @@ def W(box,s,**k):
     return T(box,s,WH,bg=AZ,w=500,keep_border=True,**k)
 text=[W((626,842,676,870),'CP2'),W((610,880,694,910),'v.v. +3°'),W((594,918,710,950),'Fianchetto'),W((654,652,690,692),'DF',rot=-90),
       W((894,828,946,858),'CP2'),W((880,868,962,900),'v.v. +3°'),W((846,906,996,938),'Parte centrale'),W((858,566,894,604),'DF',rot=-90),
-      W((1112,392,1166,422),'CP2'),W((1098,430,1180,462),'v.v. +3°'),W((1068,468,1210,500),'Paramontura'),W((1204,388,1238,426),'DF',rot=-90),
+      W((1112,392,1166,422),'CP2'),W((1098,430,1180,462),'v.v. +3°'),W((1068,468,1210,500),'Paramontura'),W((1204,388,1229,426),'DF',rot=-90),
       T((118,1018,338,1056),'Mappa del dietro',GREY,w=400,wfit=1.1),T((794,1018,1032,1056),'Sagome del dietro',GREY,w=400,wfit=1.1)]
 CFGS=[dict(n=27,src=M%27,out=OUT%27,text=text,min_size=8,
  fills=[dict(name='azzurro',rgb=AZ,eps=1.4,minarea=250)],

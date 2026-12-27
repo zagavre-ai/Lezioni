@@ -191,7 +191,7 @@ def text_svg(it, found, used_chars, min_size=0):
     return out
 
 # ------------------------------------------------------------- geometria
-def classify(imgU, fills, lines, dwhite=None, white=WHITE):
+def classify(imgU, fills, lines, dwhite=None, dfill=None, white=WHITE):
     """Etichetta ogni pixel: ('F',i) fondo, ('L',j,base) linea. Ritorna label, tmap, base."""
     H, W = imgU.shape[:2]
     bases = [white] + [np.array(f['rgb'], float) for f in fills]
@@ -214,6 +214,8 @@ def classify(imgU, fills, lines, dwhite=None, white=WHITE):
                 ok &= (sat >= ln['sat'][0]) & (sat <= ln['sat'][1])
             if ln.get('notred'): ok &= ((imgU[..., 0] - imgU[..., 1]) < ln['notred'])
             if 'gb' in ln: ok &= (np.abs(imgU[..., 1] - imgU[..., 2]) <= ln['gb'])
+            if ln.get('awayfill'):
+                ok &= (dfill >= ln['awayfill'] * K)
             if ln.get('inside'):
                 ok &= (dwhite >= ln['inside'] * K)
             if 'hue' in ln:   # (canale a, canale b, minimo a-b)
@@ -332,7 +334,12 @@ def build(cfg):
     imgU = up(clean)
     fills = cfg.get('fills', []); lines = cfg.get('lines', [])
     dwhite = ndi.distance_transform_edt(~(np.linalg.norm(imgU - WHITE, axis=-1) < 14)) if any(l.get('inside') for l in lines) else None
-    lab, lline, lt, res = classify(imgU, fills, lines, dwhite)
+    dfill = None
+    if fills and any(l.get('awayfill') for l in lines):
+        fm = np.zeros(imgU.shape[:2], bool)
+        for f_ in fills: fm |= np.linalg.norm(imgU - np.array(f_['rgb'], float), axis=-1) < 40
+        dfill = ndi.distance_transform_edt(~fm)
+    lab, lline, lt, res = classify(imgU, fills, lines, dwhite, dfill)
     H, W = lab.shape
     parts = []
     # fondi: assegna i pixel-linea al fondo piu' vicino non-linea
@@ -363,6 +370,8 @@ def build(cfg):
         elif f.get('near'):
             nm = ndi.binary_dilation(bigcomps(fl == f['near']), iterations=f.get('near_d', 28))
             mk = (mk.astype(bool) & nm).astype(np.uint8)
+        if f.get('close_k'):
+            mk = cv2.morphologyEx(mk.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((f['close_k'], f['close_k']), np.uint8))
         if f.get('open_k'):
             mk = cv2.morphologyEx(mk.astype(np.uint8), cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (f['open_k'], f['open_k'])))
         if f.get('cut_white'):
@@ -379,7 +388,7 @@ def build(cfg):
                 wq = round(min(max(wd * f.get('wscale', 1.0), 0.3), 5) / 0.15) * 0.15
                 gr.setdefault(round(wq, 2), []).append(smooth_path(pts))
             for wq, ds in sorted(gr.items()):
-                parts.append('<path fill="none" stroke="%s" stroke-width="%.2f" stroke-linecap="round" stroke-linejoin="round" d="%s"/>' % (hexc(f['rgb']), wq, ' '.join(ds)))
+                parts.append('<path fill="none" stroke="%s" stroke-width="%.2f" stroke-linecap="round" stroke-linejoin="round" d="%s"/>' % (hexc(f.get('ring_rgb', f['rgb'])), wq, ' '.join(ds)))
             mk = thick
         mk = cv2.morphologyEx(mk, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)) if f.get('open', True) else mk
         cs, hier = cv2.findContours(mk, cv2.RETR_CCOMP, cv2.CHAIN_APPROX_NONE)

@@ -5,10 +5,10 @@ Metodo: SVG ricavato dai pixel dell'originale (`image17.png` del pptx): riempime
 ## Misure (rasterizzazione a 4×, scritte escluse, px dell'originale)
 | direzione | media | p95 | p99 | max | % >1,5 px | % >2 px |
 |---|---|---|---|---|---|---|
-| originale → disegno | 0.26 | 0.5 | 1.25 | 8.4 | 0.85 | 0.71 |
-| disegno → originale | 0.22 | 0.5 | 0.71 | 2.0 | 0.01 | 0.0 |
+| originale → disegno | 0.28 | 0.56 | 1.41 | 8.4 | 0.95 | 0.76 |
+| disegno → originale | 0.23 | 0.5 | 0.71 | 1.41 | 0.0 | 0.0 |
 
-Rapporto inchiostro disegno/originale: 1.02.
+Rapporto inchiostro disegno/originale: 0.99.
 
 ## Scritte (testo esatto, Figtree; dimensioni font nel viewBox: 10.0, 14.12, 14.29, 14.9 px)
 - E5
