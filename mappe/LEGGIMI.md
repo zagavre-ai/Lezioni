@@ -31,3 +31,9 @@ Esclusi:
    - Controllo rapido ESITO OK, con il foglio dei fotogrammi da guardare.
    - Riconsegna su `revisione-<tag>` con il RAPPORTO aggiornato (sezione «Mappe inserite 27/12»).
 7. Per il §11 lavora sui file della consegna con un agente separato e leggero.
+
+## Compiti della prof (Cucina 1–10, Tecnologie 1–8), aggiunto il 27/12 alle 24
+Il testo esatto dei compiti è in `mappe/compiti_cucina_tecnologie.json`, nel formato `tag: [titolo, materia, [domande]]`. Le lezioni consegnate senza compiti ora li hanno. Nella stessa riconsegna:
+- metti `compiti.json` sul ramo revisione, nel formato `{"titolo":…, "esercizi":[{"testo":…}]}`;
+- in fondo al video, dopo la sigla finale, l'intro «Compiti» con il jingle. Poi i compiti, uno alla volta con il bordo giallo, letti dalla voce Kore con le parole esatte della prof: una sola voce `COMPITI` con tutti i compiti in fila. Chiudi con la riga «Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti».
+- Se il video ha già i compiti, controlla che siano questi.
