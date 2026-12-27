@@ -1,0 +1,11 @@
+durata 55:30.0 (3330.0 s) | fotogrammi 99901 (attesi 99901) OK | peso 225.1 MB (214.7 MiB) OK | 1920x1080 OK
+quiz: jingle di riferimento o schede Q non trovati
+fermi immagine nei pezzi del docente: 1 DA GUARDARE [(1386.2, 1387.5, 'D3')]
+volume del parlato (mediana dei pezzi del docente): -16.0 LUFS OK
+sottotitoli: 515 blocchi, sovrapposti 0, oltre la fine 0, attacco sulla voce entro 0,3 s: 50% di 14 verificabili DA GUARDARE
+foglio di miniature: Ideazione_Lez14_Parte1_1080p.mp4.miniature.jpg
+ESITO: DA SISTEMARE: quiz, fermi, sottotitoli
+
+NOTE (chat di produzione, 27/12): il punto «quiz» non è eseguibile con questo strumento (cerca /home/claude/v5/snd/quiz.wav). Rifatto a parte con kit/suoni/quiz.wav: scarto dello scatto Q1–Q6 = +0,002 s (OK, tutti entro 0,05 s).
+Fermo immagine D3 1386,2–1387,5 s: il tondo della prof resta quasi fermo (differenza media 0,2 su 255 tra i fotogrammi, rumore del sensore); è la sua webcam, non un fotogramma duplicato. Da guardare.
+Sottotitoli: i tempi vengono dalla trascrizione parola per parola. Controllati a mano 2 attacchi (35,6 s e 430,5 s): giusti. Il controllo automatico usa una soglia di energia fissa e perde gli attacchi sommessi.

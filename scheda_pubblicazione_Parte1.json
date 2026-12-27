@@ -1,0 +1,375 @@
+{
+ "materia": "Ideazione, progettazione e industrializzazione dei prodotti di moda",
+ "titolo": "Il ’500 italiano · Parte 1",
+ "durata_s": 3330.03,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Contesto storico e nascita della moda",
+   "inizio_s": 234.3,
+   "quiz_s": 871.067
+  },
+  {
+   "n": 2,
+   "titolo": "Abbigliamento maschile",
+   "inizio_s": 874.967,
+   "quiz_s": 1158.0
+  },
+  {
+   "n": 3,
+   "titolo": "Abbigliamento femminile",
+   "inizio_s": 1161.9,
+   "quiz_s": 1559.9
+  },
+  {
+   "n": 4,
+   "titolo": "L'abbigliamento maschile nei dipinti",
+   "inizio_s": 1563.8,
+   "quiz_s": 1935.767
+  },
+  {
+   "n": 5,
+   "titolo": "Dettagli femminili nell'arte",
+   "inizio_s": 1939.667,
+   "quiz_s": 2875.733
+  },
+  {
+   "n": 6,
+   "titolo": "Dalla storia alla moda di oggi",
+   "inizio_s": 2879.633,
+   "quiz_s": 3064.733
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Contesto storico e nascita della moda",
+   "items": [
+    {
+     "p": "Da quale parola latina deriva «moda» e che cosa significa?",
+     "a": "Da modus: misura e regola",
+     "w": [
+      "Da mos: il carattere",
+      "Da vestis: l'abito",
+      "Da regula: la cucitura"
+     ],
+     "ref": "Moda viene dal latino modus: misura e regola."
+    },
+    {
+     "p": "Quale scoperta del 1492 sposta le rotte commerciali dal Mediterraneo all'Atlantico?",
+     "a": "La scoperta dell'America",
+     "w": [
+      "La caduta di Costantinopoli",
+      "L'invenzione della stampa",
+      "Il Concilio di Trento"
+     ],
+     "ref": "La scoperta dell'America sposta le rotte commerciali."
+    },
+    {
+     "p": "Quando avviene il Sacco di Roma e a opera di chi?",
+     "a": "Nel 1527, a opera dei Lanzichenecchi di Carlo V",
+     "w": [
+      "Nel 1492, a opera dei Turchi",
+      "Nel 1545, a opera dei Francesi",
+      "Nel 1600, a opera degli Spagnoli di Filippo II"
+     ],
+     "ref": "Il Sacco di Roma è del 1527, a opera dei Lanzichenecchi sotto Carlo V."
+    },
+    {
+     "p": "Da quale Rinascimento a quale stile passa l'Italia nel Cinquecento?",
+     "a": "Dal Rinascimento classico al Manierismo",
+     "w": [
+      "Dal Gotico al Barocco",
+      "Dal Manierismo al Rinascimento classico",
+      "Dal Barocco al Neoclassicismo"
+     ],
+     "ref": "L'Italia passa dal Rinascimento classico al Manierismo."
+    },
+    {
+     "p": "Quale influenza porta tessuti pesanti, colore nero, stecche e imbottiture?",
+     "a": "L'influenza spagnola",
+     "w": [
+      "L'influenza greca",
+      "L'influenza orientale",
+      "L'influenza inglese"
+     ],
+     "ref": "Tessuti pesanti, nero, stecche e imbottiture: influenza spagnola."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Abbigliamento maschile",
+   "items": [
+    {
+     "p": "Che cos'è il giuppone, o farsetto?",
+     "a": "Una giacca corta in vita, imbottita, a petto d'anitra",
+     "w": [
+      "Una veste lunga fino ai piedi",
+      "Un mantello a ruota",
+      "Un copricapo di velluto"
+     ],
+     "ref": "Il giuppone è una giacca corta in vita, imbottita."
+    },
+    {
+     "p": "Come si chiamano le arricciature della camicia al collo e ai polsi?",
+     "a": "Lattughe",
+     "w": [
+      "Gorgiere a ruota",
+      "Alamari",
+      "Baragoni"
+     ],
+     "ref": "Le arricciature della camicia formano le lattughe."
+    },
+    {
+     "p": "Che cosa rivelano i tagli verticali delle braghesse?",
+     "a": "La fodera interna",
+     "w": [
+      "La camicia di lino",
+      "Le calze in maglia",
+      "Il busto"
+     ],
+     "ref": "I tagli verticali rivelano la fodera interna."
+    },
+    {
+     "p": "Quale di queste è una sopravveste maschile per uscire?",
+     "a": "Il tabarro",
+     "w": [
+      "La faldiglia",
+      "Le pianelle",
+      "La sottana"
+     ],
+     "ref": "Robone, lucco, tabarro e cappa sono sopravvesti."
+    },
+    {
+     "p": "Com'è il lucco?",
+     "a": "Una veste sobria e lunga fino ai piedi, del cittadino fiorentino",
+     "w": [
+      "Un mantello corto con cappuccio",
+      "Una giacca corta imbottita",
+      "Un copricapo piatto"
+     ],
+     "ref": "Il lucco è una veste sobria lunga fino ai piedi."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Abbigliamento femminile",
+   "items": [
+    {
+     "p": "Quali sono i vestiti «per di sotto» femminili?",
+     "a": "La camicia di lino e la sottana, o gonnella",
+     "w": [
+      "La soprana e la zimarra",
+      "La faldiglia e il busto",
+      "Le pianelle e il mantello"
+     ],
+     "ref": "Per di sotto: camicia di lino e sottana o gonnella."
+    },
+    {
+     "p": "Che cosa fa il busto?",
+     "a": "Appiattisce il petto e allunga la vita",
+     "w": [
+      "Allarga la gonna a campana",
+      "Alza la statura",
+      "Copre le spalle"
+     ],
+     "ref": "Il busto appiattisce il petto e allunga la vita."
+    },
+    {
+     "p": "Che cos'è la faldiglia, o verducato?",
+     "a": "La struttura che allarga la gonna a campana",
+     "w": [
+      "Una camicia di lino",
+      "Una calzatura con zeppa",
+      "Un velo sulla spalla"
+     ],
+     "ref": "La faldiglia allarga la gonna a campana."
+    },
+    {
+     "p": "Come si chiamano anche le pianelle?",
+     "a": "Calcagnini",
+     "w": [
+      "Lattughe",
+      "Baragoni",
+      "Alamari"
+     ],
+     "ref": "Pianelle, o calcagnini."
+    },
+    {
+     "p": "Quanto potevano essere alte le zeppe delle pianelle, secondo la professoressa?",
+     "a": "Fino a cinquanta o sessanta centimetri",
+     "w": [
+      "Fino a dieci centimetri",
+      "Fino a venti centimetri",
+      "Fino a due metri"
+     ],
+     "ref": "Zeppe fino a cinquanta o sessanta centimetri."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · L'abbigliamento maschile nei dipinti",
+   "items": [
+    {
+     "p": "Che età ha il nobiluomo bergamasco del ritratto?",
+     "a": "Ventiquattro anni",
+     "w": [
+      "Quattordici anni",
+      "Quarantadue anni",
+      "Sessant'anni"
+     ],
+     "ref": "Il nobiluomo bergamasco ha ventiquattro anni."
+    },
+    {
+     "p": "Di che colore è il suo completo?",
+     "a": "Rosa, con ricami argentei",
+     "w": [
+      "Nero, senza ricami",
+      "Verde con ricami d'oro",
+      "Rosso con perle"
+     ],
+     "ref": "Completo rosa con ricami argentei."
+    },
+    {
+     "p": "Quale influenza mostra il completo ricamato?",
+     "a": "Quella spagnola",
+     "w": [
+      "Quella tedesca",
+      "Quella araba",
+      "Quella greca"
+     ],
+     "ref": "Completo rosa con ricami argentei: influenza spagnola."
+    },
+    {
+     "p": "Come si chiudono i farsetti dipinti?",
+     "a": "Con una fila di bottoni",
+     "w": [
+      "Con lacci sul retro",
+      "Con una cintura di cuoio",
+      "Con alamari d'oro"
+     ],
+     "ref": "Il farsetto si chiude con una fila di bottoni."
+    },
+    {
+     "p": "Quali sono le sopravvesti dipinte nel ritratto?",
+     "a": "Robone, zimarra, tabarro e mantello a ruota",
+     "w": [
+      "Solo le pianelle",
+      "Il busto e la faldiglia",
+      "Soltanto la berretta"
+     ],
+     "ref": "Robone, zimarra, tabarro e mantello a ruota."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Dettagli femminili nell'arte",
+   "items": [
+    {
+     "p": "Quale motivo decora l'abito di seta di Eleonora di Toledo?",
+     "a": "La melagrana",
+     "w": [
+      "La rosa",
+      "Il giglio",
+      "La conchiglia"
+     ],
+     "ref": "Abito di seta con motivo a melagrana."
+    },
+    {
+     "p": "Come sono chiamate anche le lattughe?",
+     "a": "Ninfe",
+     "w": [
+      "Gorgiere",
+      "Brodoni",
+      "Calcagnini"
+     ],
+     "ref": "Le lattughe sono dette anche ninfe."
+    },
+    {
+     "p": "Come sono dette anche i baragoni?",
+     "a": "Brodoni",
+     "w": [
+      "Lattughe",
+      "Alamari",
+      "Verducati"
+     ],
+     "ref": "I baragoni, o brodoni, cambiano forma nel secolo."
+    },
+    {
+     "p": "Che cosa è la zimarra?",
+     "a": "La sopravveste più celebre del tardo Cinquecento",
+     "w": [
+      "Un tipo di scarpa",
+      "Una camicia sottile",
+      "Un cerchio per la gonna"
+     ],
+     "ref": "La zimarra è la sopravveste più celebre del tardo Cinquecento."
+    },
+    {
+     "p": "Che cosa mostrano le maniche a sbuffo e le maniche larghe?",
+     "a": "Lo sviluppo orizzontale della figura",
+     "w": [
+      "Lo sviluppo verticale della figura",
+      "L'austerità del Concilio",
+      "La povertà della corte"
+     ],
+     "ref": "Maniche a sbuffo e larghe: sviluppo orizzontale della figura."
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · Dalla storia alla moda di oggi",
+   "items": [
+    {
+     "p": "Che cosa ispirano ancora oggi i volumi storici delle maniche?",
+     "a": "I designer di oggi",
+     "w": [
+      "Solo i musei",
+      "Solo i sarti di corte",
+      "Nessuno"
+     ],
+     "ref": "I volumi storici delle maniche ispirano i designer di oggi."
+    },
+    {
+     "p": "Quali maniche tornano nell'alta moda?",
+     "a": "Maniche a prosciutto e tagli a sbuffo",
+     "w": [
+      "Maniche corte lisce",
+      "Maniche a pipistrello",
+      "Maniche senza cuciture"
+     ],
+     "ref": "Maniche a prosciutto e tagli a sbuffo."
+    },
+    {
+     "p": "In quali anni sono citate le collezioni di alta moda?",
+     "a": "Duemiladue e duemilaquattro",
+     "w": [
+      "Millenovecento e millenovecentodieci",
+      "Duemilaventi e duemilaventidue",
+      "Milleseicento e milleseicentodue"
+     ],
+     "ref": "Alta moda del 2002 e del 2004."
+    },
+    {
+     "p": "Quanti bozzetti sono mostrati nella lezione?",
+     "a": "Due",
+     "w": [
+      "Uno",
+      "Quattro",
+      "Sei"
+     ],
+     "ref": "Due bozzetti."
+    },
+    {
+     "p": "Che cosa ha il bozzetto di gonna a palloncino?",
+     "a": "Tagli verticali e volant rossi",
+     "w": [
+      "Pizzo bianco",
+      "Strascico lungo",
+      "Ricami d'oro"
+     ],
+     "ref": "Gonna a palloncino, tagli verticali, volant rossi."
+    }
+   ]
+  }
+ }
+}
