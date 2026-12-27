@@ -201,7 +201,7 @@ function introC(){if(open)return;open='I';var el=$('intro');el.classList.remove(
 function ended(){S.end=true;save();draw();if(open)return;var i=STOPS.findIndex(function(s){return !passed(s.q)});if(i>=0)openQ(STOPS[i].q,i);else if(CT.ap.length||CT.vf.length||CT.gap.length||CT.mc.length){if(S.cons)openC();else introC()}}
 
 /* ---- compiti nel video ---- */
-var CT={vf:[],gap:[],mc:[],ap:[]};
+var CT={vf:[],gap:[],mc:[],ap:["Che cos'è il Divisionismo italiano, su quale principio ottico si basa la sua tecnica pittorica e in che modo gli artisti di questa corrente uniscono la ricerca sulla luce all'impegno sociale?", "Quali sono i valori chiave e gli obiettivi di rottura espressi da Filippo Tommaso Marinetti nel Manifesto del Futurismo del 1909 e attraverso quali innovazioni questo movimento trasforma la letteratura, la musica e le arti visive?", "In che modo Umberto Boccioni e Giacomo Balla interpretano in modo diverso la resa artistica del movimento, della velocità e dello spazio nelle loro opere pittoriche e scultoree?", "Quali caratteristiche contraddistinguono le sperimentazioni del Secondo Futurismo (con particolare riferimento a Fortunato Depero e all'Aeropittura) e la visione architettonica della Città Nuova elaborata da Antonio Sant'Elia?"]};
 var HS={};
 async function hh(t){var b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('telesio|'+String(t).trim().toLowerCase().replace(/\s+/g,' ')));return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('').slice(0,16)}
 (async function(){for(var i=0;i<CT.vf.length;i++)HS['vf'+i]=await hh(CT.vf[i][1]);for(i=0;i<CT.gap.length;i++)HS['g'+i]=await hh(CT.gap[i][1]);for(i=0;i<CT.mc.length;i++)HS['m'+i]=await hh(CT.mc[i].a);
