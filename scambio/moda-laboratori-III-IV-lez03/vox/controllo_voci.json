@@ -736,5 +736,327 @@
   "durata_s": 7.18,
   "bordo_fine": 0.0,
   "trascrizione": "La lunghezza finita è ua per 3 meno 10 cm, cioè 53 cm."
+ },
+ "FIG_4_SAGOMA": {
+  "r": 0.971,
+  "durata": 22.81,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_5_MAPPA": {
+  "r": 0.991,
+  "durata": 63.87,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_5_TRASF": {
+  "r": 1.0,
+  "durata": 33.85,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_5_SAGOMA": {
+  "r": 0.973,
+  "durata": 20.84,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_6_DIETRO": {
+  "r": 0.989,
+  "durata": 50.35,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_6_SAGOME_DIETRO": {
+  "r": 0.976,
+  "durata": 31.12,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_6_DAVANTI": {
+  "r": 0.978,
+  "durata": 71.81,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_6_BASCHINA": {
+  "r": 0.978,
+  "durata": 27.82,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_6_SAGOME_DAVANTI": {
+  "r": 0.979,
+  "durata": 33.85,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_7_DIETRO": {
+  "r": 0.984,
+  "durata": 46.73,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_7_BASCHINA_DIETRO": {
+  "r": 0.957,
+  "durata": 23.87,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_7_INFERIORE_DIETRO": {
+  "r": 0.935,
+  "durata": 16.96,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_7_DAVANTI": {
+  "r": 0.98,
+  "durata": 85.64,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_7_TASCHE": {
+  "r": 0.959,
+  "durata": 30.11,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_7_TASCHINO": {
+  "r": 0.976,
+  "durata": 28.22,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_7_SAGOMA_DAVANTI": {
+  "r": 0.947,
+  "durata": 23.19,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_8_MAPPA": {
+  "r": 0.982,
+  "durata": 70.78,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_8_BASCHINA": {
+  "r": 0.915,
+  "durata": 31.88,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_8_TELO": {
+  "r": 0.931,
+  "durata": 32.92,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_8_SOTTOGONNA": {
+  "r": 0.944,
+  "durata": 34.7,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_9_DIETRO": {
+  "r": 0.97,
+  "durata": 76.85,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_9_DAVANTI": {
+  "r": 0.989,
+  "durata": 52.39,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_9_SAGOMEDIETRO": {
+  "r": 0.949,
+  "durata": 19.61,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_9_SAGOMADAVANTI": {
+  "r": 1.0,
+  "durata": 19.19,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_10_DIETRO": {
+  "r": 0.991,
+  "durata": 62.63,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_10_BASCHINA": {
+  "r": 0.98,
+  "durata": 27.48,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_10_SAGOMEDIETRO": {
+  "r": 0.952,
+  "durata": 27.1,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_10_DAVANTI": {
+  "r": 0.997,
+  "durata": 57.7,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_10_SAGOMEDAVANTI": {
+  "r": 0.891,
+  "durata": 24.9,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "DA ASCOLTARE"
+ },
+ "FIG_11_DAVANTI": {
+  "r": 0.994,
+  "durata": 38.24,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_11_SAGOMA": {
+  "r": 1.0,
+  "durata": 20.73,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_11_CERCHIO": {
+  "r": 0.974,
+  "durata": 34.35,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_11_PIEGA": {
+  "r": 1.0,
+  "durata": 33.38,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_11_CONI": {
+  "r": 1.0,
+  "durata": 25.43,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_12_TELO": {
+  "r": 1.0,
+  "durata": 65.3,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_12_SAGOMA": {
+  "r": 1.0,
+  "durata": 13.92,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_13_TRACCIATO": {
+  "r": 0.941,
+  "durata": 65.73,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_13_SAGOMA": {
+  "r": 0.987,
+  "durata": 30.34,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_13_RUOTA": {
+  "r": 0.995,
+  "durata": 35.98,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_14_TRACCIATO": {
+  "r": 1.0,
+  "durata": 58.0,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_14_SAGOMA": {
+  "r": 1.0,
+  "durata": 21.9,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_14_RUOTA": {
+  "r": 1.0,
+  "durata": 35.7,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_15_DIETRO": {
+  "r": 0.96,
+  "durata": 72.72,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_15_SAGOMA_DIETRO": {
+  "r": 1.0,
+  "durata": 23.96,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_15_DAVANTI": {
+  "r": 0.963,
+  "durata": 77.6,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "FIG_15_SAGOMA_DAVANTI": {
+  "r": 1.0,
+  "durata": 21.41,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
