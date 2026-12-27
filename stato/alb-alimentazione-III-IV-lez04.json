@@ -1,6 +1,10 @@
 {
  "tag": "alb-alimentazione-III-IV-lez04",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -25,7 +29,11 @@
   {
    "quando": "23/12 01:16",
    "testo": "trascrizione fatta, voci/immagini inviate, in attesa; monto con segnaposto"
+  },
+  {
+   "quando": "27/12 11:18",
+   "testo": "27/12: pipeline pronta (prof nel tondo, card, schede blu, mappe BES, quiz). Rendo i pezzi della Parte 1 (circa 53 min); poi Parte 2 (circa 40 min). Mappe: voci MAPPA_1..5 ancora da arrivare, monto con durate stimate."
   }
  ],
- "aggiornato": "2026-12-27 10:53:24"
+ "aggiornato": "2026-12-27 11:18:33"
 }
