@@ -583,5 +583,54 @@
   "bordo_fine": 0.0,
   "trascrizione": "Verifica finale. Per completare la lezione, serve rispondere correttamente ad almeno l'80% delle domande.",
   "gruppo": true
+ },
+ "MAPPA_1_MODELLISTA": {
+  "r": 0.976,
+  "durata": 55.41,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_2_FIGURINO": {
+  "r": 1.0,
+  "durata": 48.18,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_STRUMENTI": {
+  "r": 0.978,
+  "durata": 52.7,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_TAGLIE": {
+  "r": 0.967,
+  "durata": 64.57,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5_TESSUTI": {
+  "r": 0.975,
+  "durata": 80.89,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_FINALE": {
+  "r": 0.977,
+  "durata": 46.51,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "RCP_MAPPE_PARTE1": {
+  "r": 1.0,
+  "durata": 21.22,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
