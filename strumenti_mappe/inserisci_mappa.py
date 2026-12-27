@@ -59,8 +59,8 @@ def scena(ins, suoni, lav, n):
     out = os.path.join(lav, f'scena{n}.mkv')
     t_coda = tot - coda
     fc = (f"[1:a]loudnorm=I=-16:TP=-1.5:LRA=7,aresample=48000,adelay={int(LEAD*1000)}|{int(LEAD*1000)},afade=t=out:st={Dv+LEAD-0.03:.3f}:d=0.03[v];"
-          f"[2:a]aresample=48000,volume=0.7,asplit=2[t1][t2];[t2]adelay={int(t_coda*1000)}|{int(t_coda*1000)}[t2d];"
-          f"[v][t1][t2d]amix=inputs=3:normalize=0:duration=longest,atrim=0:{tot:.3f},apad=whole_dur={tot:.3f}[a]")
+          f"[2:a]aresample=48000,volume=0.7,asplit=3[t1][t2][t3];[t2]adelay={int(t_coda*1000)}|{int(t_coda*1000)}[t2d];[t3]adelay={int((t_coda+2.0)*1000)}|{int((t_coda+2.0)*1000)}[t3d];"
+          f"[v][t1][t2d][t3d]amix=inputs=4:normalize=0:duration=longest,atrim=0:{tot:.3f},apad=whole_dur={tot:.3f}[a]")
     run(['ffmpeg', '-y', '-f', 'concat', '-safe', '0', '-i', txt, '-i', voce, '-i', os.path.join(suoni, 'trans.wav'),
          '-filter_complex', f"[0:v]fps=30,format=yuv420p[vv];{fc}", '-map', '[vv]', '-map', '[a]', '-t', f'{tot:.3f}',
          '-c:v', 'libx264', '-preset', 'ultrafast', '-crf', '12', '-c:a', 'pcm_s16le', '-ar', '48000', out])
