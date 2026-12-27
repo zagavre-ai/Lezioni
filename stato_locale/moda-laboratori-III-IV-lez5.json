@@ -22,6 +22,10 @@
   {
    "quando": "27/12 14:55",
    "testo": "Stato 27/12: voci nuove montate, Parti 1 e 2 codificate, controllo rapido OK. Il controllo separato ha trovato figure PDF capovolte: corrette. Ora, per il §8, 7 agenti ridisegnano a mano in SVG le 23 figure della prof; poi controllo separato a 4x. Figura 22 (pag. 32, screenshot di software con foto dei tessuti) non e' disegnabile in linee: disegno solo il disegnabile e lo dichiaro; dimmi se va tolta. Chiedo anche: senza compiti della prof, l'intro Compiti va omessa? Consegno dopo le figure."
+  },
+  {
+   "quando": "27/12 19:56",
+   "testo": "Mappe ricevute (5), le ridisegno in vettoriale BES con legenda. Le voci MP vecchie NON vanno bene (leggevano mappe diverse). Ho messo sul ramo voci-moda-laboratori-III-IV-lez5, in testi_voci.json, 41 testi nuovi MAPPA_n_kk (MAPPA_1_01..05, 2_01..09, 3_01..11, 4_01..09, 5_01..07): una voce per riquadro, nell'ordine in cui si accendono. Sigle spiegate (D A V cioe davanti ecc.), numeri in lettere, C A D con le lettere. Per favore genera quelle: intanto monto con durate stimate. ATTENZIONE: il repository avvisa che si avvicina alla quota di spazio (approaching size quota): consegnero i video a pezzi sul ramo revisione, ma conviene controllare la quota prima. Posizione mappe: M1 dopo arg.1, M2 dopo arg.2, M3 (copre 3-6) dopo arg.6, M4 (copre 7-10) dopo arg.10, M5 dopo arg.11. Titoli: aggiungo una domanda sopra ogni mappa, con parole della prof, e lo dichiaro."
   }
  ],
  "domande_sara": [],
@@ -47,5 +51,5 @@
    "testo": "Rimontate Parte 1 (52:23) e Parte 2 (30:44) con le 44 voci arrivate (approfondimenti 46-57 s). Mancano solo: INTRO_P1, INTRO_P2, AN4_4, AN4_6 e i 4 rifacimenti _R2 (AN5_5, AN5_6, AN7_5, AN2_7). Appena ci sono rifaccio COV1, COV2, AN4, AN5, AN7, AN2, poi volume, codifica, sottotitoli, controlli, consegna. In attesa: Sara mi risvegli."
   }
  ],
- "aggiornato": "2026-12-27 14:55:54"
+ "aggiornato": "2026-12-27 19:56:39"
 }

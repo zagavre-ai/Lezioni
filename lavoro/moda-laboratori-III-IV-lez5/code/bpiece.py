@@ -84,7 +84,10 @@ def spiegone(od,page):
         out=[]
         for i in range(0,len(items),2):
             a,b=items[i],items[i+1]
-            out.append({'lab':TOP[i//2],'txt':b['txt'].replace('Ripassiamo: ',''),'t':a['t'],'d':a['d']+0.5+b['d']})
+            it={'lab':TOP[i//2],'txt':b['txt'].replace('Ripassiamo: ',''),'t':a['t'],'d':a['d']+0.5+b['d']}
+            MI={0:1,1:2,5:3}   # argomento (indice) -> mappa da mostrare
+            if i//2 in MI: it['img']=W+f'mappe/mappa{MI[i//2]}.png'
+            out.append(it)
         return out
     return blue('RCP',od,'RIPASSO DELLA PARTE PRECEDENTE','Che cosa abbiamo visto','',voices=v,jingle=(JT+'repaso.wav',0.3),lead=3.8,gap=0.5,coda=2.0,page=page,heading_voice=True,single=True,pre_items=merge,extra={'itop':330,'ttop':140,'btop':262,'barw':300,'ktop':80},fs=44)
 def fine(part,od,page):

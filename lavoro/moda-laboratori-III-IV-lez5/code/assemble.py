@@ -4,6 +4,8 @@ from cfg import *
 from eng import *
 import bpiece as B
 import dpiece as DP
+import mpiece as MP
+MAPK={1:1,2:2,3:6,4:10,5:11}
 def ok(p): return os.path.exists(p) and os.path.getsize(p)>1000
 def reenc(src,out):
     subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-vf','scale=1920:1080,fps=30,format=yuv420p','-c:v','libx264','-preset','veryfast','-crf','14','-r','30','-c:a','aac','-b:a','256k','-ar','48000','-ac','2',out],check=True)
@@ -11,11 +13,11 @@ def plan(part):
     P=['SIG']
     if part==1:
         P+=['COV1']
-        for k in range(1,8): P+=[f'T{k}',f'D{k}',f'AN{k}',f'RIP{k}',f'Q{k}']
+        for k in range(1,8): P+=[f'T{k}',f'D{k}',f'AN{k}']+[f'MAP{m}' for m,kk in MAPK.items() if kk==k]+[f'RIP{k}',f'Q{k}']
         P+=['GLO1','RIE1','FIN1','SIGF']
     else:
         P+=['COV2','RCP']
-        for k in range(8,12): P+=[f'T{k}',f'D{k}',f'AN{k}',f'RIP{k}',f'Q{k}']
+        for k in range(8,12): P+=[f'T{k}',f'D{k}',f'AN{k}']+[f'MAP{m}' for m,kk in MAPK.items() if kk==k]+[f'RIP{k}',f'Q{k}']
         P+=['GLO2','RIE2','VER','FIN2','SIGF']
     return P
 def build_part(part,od,only=None):
@@ -44,6 +46,7 @@ def build_part(part,od,only=None):
             j=json.load(open(f'{od}/D{k}.json'));info[n]={'L':j['L'],'pages':len(j['groups'])};page+=len(j['groups']);continue
         if not ok(out):
             if n[0]=='T' : B.titolo(int(n[1:]),od,page)
+            elif n.startswith('MAP'): MP.mappa(int(n[3:]),od,page)
             elif n.startswith('AN'): B.approf(int(n[2:]),od,page)
             elif n.startswith('RIP'): B.ripasso(int(n[3:]),od,page)
             elif n[0]=='Q': B.quiz(int(n[1:]),od,page)
