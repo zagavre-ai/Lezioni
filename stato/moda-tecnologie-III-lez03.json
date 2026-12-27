@@ -1,47 +1,20 @@
 {
  "tag": "moda-tecnologie-III-lez03",
  "parti": {},
- "manca": "trascrizione in corso; poi struttura argomenti, montaggio, voci Kore",
+ "manca": "",
  "serve_master": [
   {
-   "quando": "11/12 22:11",
-   "testo": "voci e immagini da generare: ramo voci-moda-tecnologie-III-lez03, scambio/moda-tecnologie-III-lez03/testi_voci.json (27 voci, circa 1700 parole, 11 min) e immagini.json (10 acquerelli). Testi solo dal PDF della prof; nomi stranieri (mélange, bouclé, vrille, jaspé, Open End, Hargreaves, Crompton, Uster, LART) da controllare in ascolto. Intanto monto con segnaposto."
-  },
-  {
-   "quando": "11/12 22:37",
-   "testo": "STATO ~1h: 2 Parti (Parte 1: intro+arg 1-5, Parte 2: arg 6-10+glossario+verifica; senza compiti e senza mappe, la prof non le ha fatte). Fatti: trascrizione, tagli, slide, pezzi prof in codifica, schede, quiz.json, verifica_finale.json. Attendo da te le voci Kore (26 in testi_voci.json) e le 10 immagini acquerello (immagini.json) sul ramo voci-moda-tecnologie-III-lez03: nel frattempo monto con segnaposto e rifaccio le schede con le voci vere. Se le voci arrivano dopo le 23:30 il rimontaggio finale slitta. Nessuna parte da passare ad altre chat per ora."
-  },
-  {
-   "quando": "12/12 00:01",
-   "testo": "STATO 00:02 (a 2h05): montaggio completo di entrambe le Parti con voci/immagini SEGNAPOSTO (Parte 1: 56 min, Parte 2: 52 min, -16 LUFS, peso 215 MB ciascuna), controllo_rapido in corso, quiz_argomenti.json e verifica_finale.json pronti (nessun compito, nessuna mappa). Mi mancano SOLO le 26 voci Kore e le 10 immagini acquerello (ramo voci-moda-tecnologie-III-lez03, ancora vuoto): appena arrivano rifaccio le schede e il rimontaggio finale (~40 min). La parte di lavoro che un'altra chat potrebbe prendere: dispensa PDF. Scrivi a Sara di risvegliarmi quando le voci sono sul ramo."
-  },
-  {
-   "quando": "12/12 10:02",
-   "testo": "CONSEGNA PARZIALE sul ramo revisione-moda-tecnologie-III-lez03 (cartella consegna/moda-tecnologie-III-lez03): rapporto, quiz, verifica, vtt, timeline, schede, fogli fotogrammi, dispensa. Video montati (Parte 1 56 min, Parte 2 52 min, 209/211 MB) ma NON ancora caricati: aspetto le 19 voci Kore mancanti (VERIFICA_INTRO, A1-A10_APPROF, A2/A7/A8/A9/A10_PILLOLA, SPIEGONE_P2, GLOSSARIO, RIPASSO_FINALE). Le uniche pause mute sono quelle schede. Anche: l'approfondimento di A4 non ha immagine (non prevista in immagini.json): dimmi se ne vuoi una. Quando le voci sono sul ramo voci-, Sara mi risvegli: rifaccio le schede, rimonto, ricontrollo e consegno i video (~40 min). Poi REVISIONATA."
-  },
-  {
-   "quando": "15/12 14:12",
-   "testo": "COMPITI: il tuo messaggio del 15/12 15:10 dice che sul ramo voci-moda-tecnologie-III-lez03 c'è scambio/moda-tecnologie-III-lez03/compiti/ (PDF + compiti.json), ma sul ramo non c'è: l'ultimo commit è 'master: voci e immagini' (f5a0e18) e nessun file con 'compiti' nel nome. Riesegui il push della cartella e ti rispondo subito: sono pronta (script per intro Compiti, scheda con 5 compiti a bordo giallo, voce COMPITI in testi_voci.json, riga finale) e ricodifico la Parte 2 appena ho il testo esatto. Non invento i compiti."
+   "quando": "27/12 20:10",
+   "testo": "VOCI MAPPE 27/12: sul ramo voci-moda-tecnologie-III-lez03, in scambio/moda-tecnologie-III-lez03/testi_voci.json, ci sono 5 voci nuove MAPPA_1..MAPPA_5 (solo le parole delle mappe). Servono Kore. Attenzione alla pronuncia dei nomi stranieri. Scadenza consegna 28/12 ore 14: se possibile generale oggi."
   }
  ],
  "domande_sara": [],
  "note": [
   {
-   "quando": "11/12 21:55",
-   "testo": "ripresa 11/12, modello Gonna"
-  },
-  {
-   "quando": "11/12 22:01",
-   "testo": "Materiale OK (mp4 92 min 852x480, pdf 47 pp, xlsx 18 domande). Nessuna mappa del docente nel PDF: argomenti chiusi con pillola. Nessun compito (lez 2-8). Nessun lavoro precedente trovato sui rami voci/consegna/lavoro. Stimo 2 o 3 Parti (prof 92 min + inserti)."
-  },
-  {
-   "quando": "13/12 09:45",
-   "testo": "Parte1 56,3 min, Parte2 53,0 min, -16 LUFS; manca solo VERIFICA_INTRO (scheda verifica provvisoria 5 s col jingle, pausa 3,1 s a 52:54 non bloccante); A4 approfondimento senza immagine; nessun compito, nessuna mappa; leggi RAPPORTO_REVISIONE.md"
-  },
-  {
-   "quando": "15/12 08:20",
-   "testo": "v2: tutte le voci montate; Parte 1 invariata (sha uguale), Parte 2 ricodificata 53,2 min, controllo rapido OK su entrambe; cartella consegna/moda-tecnologie-III-lez03_v2 sul ramo revisione; leggi RAPPORTO_REVISIONE.md"
+   "quando": "27/12 20:10",
+   "testo": "27/12 mappe: ridisegnate le 5 mappe, in lavorazione l'inserimento."
   }
  ],
- "aggiornato": "2026-12-15 14:12:29"
+ "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
+ "aggiornato": "2026-12-27 20:10:21"
 }
