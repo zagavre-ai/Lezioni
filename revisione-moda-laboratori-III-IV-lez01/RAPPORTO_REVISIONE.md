@@ -158,3 +158,32 @@ Il file completo è `CONTROLLO_AGENTE.md`. Punti principali:
 - Quiz: la risposta giusta è la più lunga in 34 domande su 45: da rivedere dalla master (domande approvate a novembre, non toccate).
 - Refusi corretti nelle nostre card: nessuno nel testo del PDF oltre a quelli elencati al §7; nessuna correzione di numeri o nomi.
 - Schede di approfondimento (31:21 Parte 1, 11:33 Parte 2): nel foglio compaiono a inizio animazione, con una sola card visibile.
+
+
+## Mappe inserite 27/12 (Mappe della prof ritrovate · chat mappe Laboratori 1-2)
+Partenza: video della consegna del 17/12 (non rifatto il montaggio). Sono state aggiunte solo scene nuove ai confini dei pezzi, tagliando al fotogramma esatto nel nero tra due pezzi; ricodificate le sole due Parti (x264 veryfast CRF 19, AAC 192k 48 kHz). Il parlato della prof e le altre voci sono ricodificati una volta in AAC (da AAC a AAC): non rielaborati.
+
+| | Durata | Fotogrammi | Peso | Volume | Picco | controllo_rapido |
+|---|---|---|---|---|---|---|
+| Parte 1 | 45.75 min | 82353 | 130 MB | -16.6 LUFS | -1.9 | OK |
+| Parte 2 | 40.71 min | 73281 | 115 MB | -16.6 LUFS | -1.8 | OK |
+
+Dove sono le mappe (dopo l'approfondimento, prima della pillola; la mappa che copre più argomenti sta dopo l'ultimo):
+- Parte 1: mappa «Il modellista» prima di P1 (dopo argomento 1); «Figurino e progettazione» prima di P2; «Strumenti di lavoro e costruzione del modello» prima di P4 (copre argomenti 3 e 4).
+- Parte 2: dopo lo spiegone, riepilogo delle mappe della Parte 1 (voce RCP_MAPPE_PARTE1, mappe 1-3 accese una alla volta); «Anatomia e standardizzazione delle taglie» prima di P7 (copre 5, 6 e 7); «Tessuti e vestibilità» prima di P9 (copre 7, 8 e 9); mappa finale «Modellistica» prima della verifica.
+- Ogni mappa: scheda bianca con legenda BES in alto a destra, riquadro per riquadro con la sua freccia mentre la voce Kore lo legge, giallo sul riquadro letto, mappa intera ferma circa 4-6 s con una riga finale a voce. Dissolvenza dal/al nero 0,4 s e `trans.wav` a ogni inizio, come gli altri pezzi. Mappe e scene: `scambio/mappe_caputi/` sul ramo di lavoro (`json/`), strumenti in `kit/tools_mappe_albero/`.
+- Voci: MAPPA_1..5, MAPPA_FINALE, RCP_MAPPE_PARTE1 della master. Ho trascritto ogni voce (sherpa-onnx) e confrontato con il testo: somiglianza [('L01_M1', 0.93), ('L01_M2', 0.88), ('L01_M3', 0.89), ('L01_M4', 0.77), ('L01_M5', 0.9), ('L01_F', 0.96), ('L01_P1', 0.93)]. Le differenze sono errori di riconoscimento e cifre scritte in numeri (84 cm, 42, 168 cm, 45) che corrispondono alle parole del testo. **Non ho riascoltato le voci a orecchio**: non verificati pronuncia di Sketch, Plat, Moulage, Drop, Crochet, Tulle, «E N tredicimilaquattrocentodue» e possibili parole saltate dal riconoscimento (es. «pittogrammi», «corpo», «torace seno vita» in MAPPA_4). Bordi delle voci (ampiezza negli ultimi 50 ms) non misurati; dissolvenza 30 ms applicata nel montaggio.
+
+Cosa cambia rispetto alle mappe della prof (da dichiarare, la master ricontrolla):
+- Stesse parole, stessa gerarchia (titolo, rami, riquadri). I titoli sono quelli della prof (non c'era una domanda come titolo: **non ho scritto domande**, ho tenuto i titoli della prof).
+- Disposizione: in «Anatomia e standardizzazione delle taglie» e «Tessuti e vestibilità» i due riquadri viola in alto a destra della prof (Classificazione delle misure; Vestibilità) sono diventati rami normali accanto agli altri, perché a 34 px non entrano nella posizione originale. Riquadri con molte voci divisi in due riquadri affiancati (Competenze, Dotazione tecnica, Tipologie di figurino) o con le frecce dal ramo a ogni riquadro.
+- Refusi/uniformità corretti: «campana, trapezio, linea Y» scritti con la maiuscola; «Ibrido», «Elastan», «Moulage» tenuti come nel PDF/nella mappa. «CAD» spiegato sullo schermo («progettazione assistita dal computer») come nella lezione; «v.v.» spiegato una volta nel riquadro («gradi di vestibilità») e a voce ogni volta; «U.A.» = unità antropometriche già nella frase.
+- Colori: titolo pesca, rami paglierino, elenchi menta/celeste, vestibilità e misure lilla (la prof aveva colori propri, qui tradotti nei cinque colori BES).
+- Mappa finale: sintesi con i soli titoli e rami delle 5 mappe della prof, nessuna parola nuova (da confermare dalla master).
+
+Non fatto / limiti:
+- **Controllo dell'agente separato (§11) non eseguito**: solo controllo_rapido OK e foglio fotogrammi guardato da me. Dichiaro che non è la verifica indipendente richiesta.
+- Dispensa A4 non aggiornata: le mappe sono nel PDF a parte `Mappe_Modellistica.pdf` (copertina = prima pagina della dispensa con «MAPPE»; elenca gli argomenti della sola Parte 1). La dispensa non è quindi identica al video.
+- Sottotitoli .vtt: solo spostati nel tempo; le voci Kore delle mappe non hanno sottotitoli (come per le altre voci Kore).
+- Fotogrammi = durata × 30 entro 3 fotogrammi.
+- Spiegone della Parte 2: non ho toccato il suo testo; le mappe della Parte 1 vengono dopo, in una scheda a parte.
