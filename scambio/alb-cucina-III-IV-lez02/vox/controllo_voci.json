@@ -139,5 +139,40 @@
   "durata_s": 22.53,
   "bordo_fine": 0.0,
   "trascrizione": "Ripasso finale. Prima abbiamo classificato i prodotti ittici, poi abbiamo conosciuto pesci azzurri, bianchi ed acqua dolce. Abbiamo visto i diadromi, i sottoprodot, i mercati e l'acquacoltura. Abbiamo imparato a riconoscere la freschezza, a conservare. il pesce, a prepararlo e a cuocerlo."
+ },
+ "MAPPA_1_CLASSIFICAZIONE_PRODOTTI_ITTICI": {
+  "r": 0.988,
+  "durata": 81.6,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_2_QUALITA_ACQUACOLTURA_SOSTENIBILITA": {
+  "r": 0.984,
+  "durata": 71.03,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_SICUREZZA_PREPARAZIONE": {
+  "r": 0.99,
+  "durata": 76.72,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_COTTURE_PRODOTTI_ITTICI": {
+  "r": 1.0,
+  "durata": 36.27,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5_FINALE_RIEPILOGO_OPZIONALE": {
+  "r": 1.0,
+  "durata": 15.26,
+  "modello": "gemini-3.1-flash-tts-preview",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
