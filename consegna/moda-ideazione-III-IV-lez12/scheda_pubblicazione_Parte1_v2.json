@@ -1,0 +1,195 @@
+{
+ "materia": "Ideazione, progettazione e industrializzazione dei prodotti di moda",
+ "titolo": "Ideazione, progettazione e industrializzazione dei prodotti di moda · Lezione 12 · Il ’400 italiano · Parte 1",
+ "durata_s": 3007.75,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Il Rinascimento, le corti e i tessuti",
+   "inizio_s": 40.567,
+   "quiz_s": 993.319
+  },
+  {
+   "n": 2,
+   "titolo": "L'abbigliamento maschile",
+   "inizio_s": 1094.853,
+   "quiz_s": 2075.444
+  },
+  {
+   "n": 3,
+   "titolo": "L'abbigliamento femminile, i copricapi e gli accessori",
+   "inizio_s": 2179.677,
+   "quiz_s": 2897.489
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz · Il Rinascimento, le corti e i tessuti",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "testo": "In quale anno iniziò la cupola di Santa Maria del Fiore, opera di Filippo Brunelleschi?",
+     "opzioni": [
+      "1420",
+      "1492",
+      "1469",
+      "1500"
+     ],
+     "corretta": 0
+    },
+    {
+     "testo": "Che cosa sono le leggi suntuarie?",
+     "opzioni": [
+      "Leggi che regolano i matrimoni delle corti",
+      "Leggi che frenano gli eccessi del lusso",
+      "Leggi che vietano il commercio dei tessuti",
+      "Leggi che premiano i sarti"
+     ],
+     "corretta": 1
+    },
+    {
+     "testo": "Dove si concentrava la lavorazione del lino, da cui si ricava il guarnello?",
+     "opzioni": [
+      "In Umbria e in Toscana",
+      "A Milano e Cremona",
+      "A Bologna e Perugia",
+      "A Firenze e Genova"
+     ],
+     "corretta": 0
+    },
+    {
+     "testo": "Quale tessuto è indicato come il più costoso e raffinato?",
+     "opzioni": [
+      "Il fustagno",
+      "La seta",
+      "Il guarnello",
+      "Il lino"
+     ],
+     "corretta": 1
+    },
+    {
+     "testo": "Quale motivo decorativo è dominante e simboleggia fertilità e immortalità?",
+     "opzioni": [
+      "La melagrana",
+      "La griccia",
+      "Il cardo",
+      "Il cammino"
+     ],
+     "corretta": 0
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz · L'abbigliamento maschile",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "testo": "Quali capi fanno parte delle vesti strette per di sotto maschili?",
+     "opzioni": [
+      "Mazzocchio, berretta e cappello",
+      "Calze-brache, camicia e farsetto",
+      "Cioppa, giornea e lucco",
+      "Tabarro, mantello e lucco"
+     ],
+     "corretta": 1
+    },
+    {
+     "testo": "Di che cosa è fatto l'impasto che irrigidisce le pieghe a gherone dell'incannucciata?",
+     "opzioni": [
+      "Cera, pece e gesso da sartore",
+      "Cera, miele e sego",
+      "Pece, cenere e calce",
+      "Gesso, colla e amido"
+     ],
+     "corretta": 0
+    },
+    {
+     "testo": "Quale copricapo è la massima espressione dell'eleganza fiorentina?",
+     "opzioni": [
+      "Il balzo",
+      "Il mazzocchio",
+      "La berretta senza tesa",
+      "Il cappello di paglia"
+     ],
+     "corretta": 1
+    },
+    {
+     "testo": "Quale città è al primo posto nella produzione di armature in piastra d'acciaio?",
+     "opzioni": [
+      "Venezia",
+      "Milano",
+      "Firenze",
+      "Urbino"
+     ],
+     "corretta": 1
+    },
+    {
+     "testo": "Che cosa sono i galuppi?",
+     "opzioni": [
+      "Maestri armaioli",
+      "Soldati armati di roncone",
+      "Fanti con spada e scudo rotondo",
+      "Cavalieri muniti di lancia"
+     ],
+     "corretta": 3
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz · L'abbigliamento femminile, i copricapi e gli accessori",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "testo": "Com'è la silhouette ideale della donna del primo Rinascimento?",
+     "opzioni": [
+      "Piccola e tondeggiante, con capelli corti",
+      "Ampia, con pelle scura e fronte coperta",
+      "Rigida e squadrata, con vita bassa",
+      "Slanciata, con pelle chiara e fronte alta"
+     ],
+     "corretta": 3
+    },
+    {
+     "testo": "Come sono realizzate le maniche dell'abito femminile?",
+     "opzioni": [
+      "Cucite al corpino e non staccabili",
+      "Sempre molto corte e senza decorazioni",
+      "Sempre lunghe e larghe, senza spacchi",
+      "Separatamente, e si possono sostituire con lacci"
+     ],
+     "corretta": 3
+    },
+    {
+     "testo": "Quali pellicce sono estive?",
+     "opzioni": [
+      "Scoiattolo e agnello",
+      "Martora e zibellino",
+      "Lupo cerviero e martora",
+      "Ermellino e vaio"
+     ],
+     "corretta": 3
+    },
+    {
+     "testo": "Che cos'è il balzo?",
+     "opzioni": [
+      "Una lunga treccia avvolta in un velo",
+      "Una cintura d'argento regalata dallo sposo",
+      "Un velo di lino rettangolare drappeggiato",
+      "Un'acconciatura rotondeggiante a cono rovesciato, su supporto rigido"
+     ],
+     "corretta": 3
+    },
+    {
+     "testo": "Quanto potevano essere alte le pianelle con zeppe?",
+     "opzioni": [
+      "Fino a 50 cm",
+      "Fino a 100 cm",
+      "Fino a 25 cm",
+      "Fino a 10 cm"
+     ],
+     "corretta": 0
+    }
+   ]
+  }
+ }
+}

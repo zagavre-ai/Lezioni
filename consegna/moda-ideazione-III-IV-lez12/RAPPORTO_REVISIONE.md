@@ -81,3 +81,26 @@ Nota §8: le mappe sono disegnate in HTML/SVG vettoriale e non sono state sovrap
 ## 9. Come ricomporre il video
 `cat Ideazione_Lez12_ParteN_1080p.mp4.part* > Ideazione_Lez12_ParteN_1080p.mp4` e controllo con `SHA256.txt`.
 Verifica e quiz: `quiz_argomenti.json`, `verifica_finale.json`; compiti: `compiti.json`.
+
+## 10. Correzioni 28/12 (difetti BLOCCANTI del controllo B2)
+Consegna `_v2`: `Ideazione_Lez12_Parte1_1080p_v2.mp4` e `Ideazione_Lez12_Parte2_1080p_v2.mp4` (a pezzi da 90 MB, `SHA256_v2.txt`). Il montaggio non è stato rifatto: i fotogrammi fuori dai tratti corretti sono identici all'originale (confronto fotogramma per fotogramma con la v1: 0,00 di differenza). Audio copiato bit a bit dalla v1.
+
+**(a) Soluzione dei quiz e della verifica visibile nel video: CORRETTO.**
+- Parte 1: 15 schede (Q1, Q2, Q3, 5 domande ciascuna). Parte 2: 23 schede (Q4, Q5 e verifica di sbarramento da 13 domande).
+- In ogni domanda, dal momento in cui compare la risposta evidenziata con «Risposta corretta: X», il video resta sull'ultimo fotogramma prima della soluzione, fino al cambio di domanda. La voce, i tempi e la durata non cambiano.
+- Misurato sul video finale: nelle finestre di tutti i quiz e della verifica nessun fotogramma con la soluzione (conteggio pixel chiari della riga della soluzione sotto soglia).
+- Effetto collaterale: la barra gialla di avanzamento resta ferma per circa 4 s a ogni domanda (circa 7 s sull'ultima).
+
+**(b) Parte 1, 37:09–37:25, card «Le maniche costituiscono…» tagliata in fondo: CORRETTO.**
+- Slide rifatta: le prime due card restano attenuate, la terza (frase intera) è accesa, a 6 righe, testo 38 px, tutta dentro lo schermo; l'immagine della manica è spostata a destra della card. Dissolvenza di 9 fotogrammi. Colonna destra e piè di pagina invariati.
+- Il testo della card è quello del PDF del docente, non modificato.
+
+**Controlli sui file finali**
+- Durata e fotogrammi identici alla v1 (P1 90230 fotogrammi, 3007,749 s; P2 70840 fotogrammi, 2361,388 s); 1080p30, x264 CRF 19; pesi 162 e 151 MB.
+- Controllo rapido: Parte 1 ESITO OK (50,1 min, −16,3 LUFS, picco −2,0 dBTP, nessuna pausa muta); Parte 2 ESITO OK (39,4 min, −16,3 LUFS, picco −1,1 dBTP, nessuna pausa muta). Fogli dei fotogrammi e json `_v2` accanto ai video; foglio guardato.
+- `.vtt`, `timeline_ParteN_v2.json` e `scheda_pubblicazione_ParteN_v2.json`: contenuto identico alla v1, perché durata e tempi non cambiano (parole e voce invariate). Non rigenerati da zero, solo copiati con il nome `_v2`.
+
+**Residui e non verificato (da portare alla master)**
+- La **Dispensa PDF non è stata toccata** e contiene ancora i due difetti: pagina 59 con la vecchia card tagliata; pagine 27, 57, 81, 109, 136, 153 con «Risposta corretta» sull'ultima domanda di ogni quiz. Non erano nell'elenco dei bloccanti: va deciso se rifarla.
+- Giunzioni: i tempi dei fotogrammi ricodificati differiscono dall'originale di circa ±10 ms in alcuni punti (ereditato dal montaggio v1); scarto audio-video non rimisurato, audio identico alla v1.
+- Sincronia labbra, timbro e tagli del docente: non rimisurati (audio non toccato). Le MIGLIORIE di B2 per questa lezione non sono state toccate.
