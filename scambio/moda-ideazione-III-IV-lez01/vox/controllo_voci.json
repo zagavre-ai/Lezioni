@@ -104,5 +104,12 @@
   "durata_s": 58.31,
   "bordo_fine": 0.0,
   "trascrizione": "Gli arcieri reali della Guardia degli Immortali del IV secolo a.C. sono un capolavoro in mattoni vetrificati smaltati dal palazzo di Dario Ausa, alto 1,83. Indossano una tunica ampia con maniche voluminose, fermata da una cintura sotto il torace e decorazione. A rosetta nei toni del giallo, blu, ocra e marrone. Portano babbuce in cuoio con lacci e un copricapo aderente in feltro. Le armi sono una lancia, un arco sulla spalla destra e una faretra. I bassorilievi di Persepoli mostrano invece le delegazioni dei popoli soggetti. Lidi aus. Siria, Babilonia, i Batriani, Isaca, i medi, la cappadocia, la cidicia, gli scudri o frigi. Alla fine i Caunachess Sumero ispira un figurino moderno. Abito bianco a trapezio, con balze orizzontali e maniche blissettate."
+ },
+ "COMPITI": {
+  "r": 0.986,
+  "durata": 61.42,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
