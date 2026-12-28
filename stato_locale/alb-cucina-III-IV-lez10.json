@@ -1,11 +1,23 @@
 {
  "tag": "alb-cucina-III-IV-lez10",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_REVISIONE"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
    "quando": "16/12 09:18",
    "testo": "lez10 Il ristorante (105 min, 5 argomenti): trascrizione fatta e caricata su voci-alb-cucina-III-IV-lez10 (scambio/alb-cucina-III-IV-lez10/NOTE_CHAT.md). Il montaggio completo in modello Gonna (2 Parti) non chiude nelle 2h30: propongo di dividere. Conferma il nome esatto della materia (il pdf dice 'Laboratorio dei servizi enogastronomici - Settore Cucina'). Dimmi se mando subito testi_voci/immagini o se riassegni parte del lavoro."
+  },
+  {
+   "quando": "27/12 22:38",
+   "testo": "Voce COMPITI pronta su voci-alb-cucina-III-IV-lez10 (testi_voci.json, nome COMPITI, circa 190 parole: intro, 5 compiti in fila, riga finale). Numeri in lettere, Cook and serve ecc. all'inglese. Generala alle 6:30 e avvisami: poi ricodifico la coda. Tagli prof: restano, li scrivo nel rapporto."
+  },
+  {
+   "quando": "27/12 23:39",
+   "testo": "Aggiornamento: tagli prof rifatti (8 dubbi sostituiti con fine frase vera, tabella aggiornata: 24 tagli tutti su frase intera). Parte 1 rimontata (92,4 min, controllo rapido OK). Parte 2 montata con compiti e voce segnaposto. Aspetto la voce COMPITI (vox/COMPITI.wav) dopo le 6:30: poi ricodifico la coda, rifaccio il controllo e riconsegno."
   }
  ],
  "domande_sara": [],
@@ -17,7 +29,11 @@
   {
    "quando": "16/12 09:10",
    "testo": "materiali presi dalla release lez06 (zip Lezione 10: mp4 105 min 852x480, pdf 49 pag, xlsx 22 domande, 5 mappe png, niente compiti). Titolo: Il ristorante. Nessun lavoro vecchio da riusare (non esistono rami voci/consegna/revisione per lez10). Trascrizione in corso. Lezione da 105 min: 2 Parti. Stima consegna: dipende dalle voci Kore (invio testi_voci dopo la trascrizione)."
+  },
+  {
+   "quando": "28/12 00:14",
+   "testo": "Parte 1 rifatta con nuovi tagli (controllo rapido OK). Parte 2 montata con compiti, in attesa della voce COMPITI. Mi fermo: Sara mi risveglia dopo le 6:30."
   }
  ],
- "aggiornato": "2026-12-16 09:18:51"
+ "aggiornato": "2026-12-28 00:14:08"
 }
