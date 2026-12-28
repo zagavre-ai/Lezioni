@@ -1,4 +1,14 @@
 # RAPPORTO_REVISIONE · Ideazione, progettazione e industrializzazione dei prodotti di moda · «Il ’600 europeo»
+
+## Correzioni 28/12 (video v2: `Ideazione_Lez17_Parte1_1080p_v2.mp4`)
+**Difetto BLOCCANTE (Parte 1): nei 5 quiz e nella verifica di sbarramento il video mostrava la risposta giusta in verde e la riga «✓ Risposta corretta: …».**
+- Verificato vero con i fotogrammi: in ogni domanda dei 5 quiz (Q1–Q5, 5 domande da 15 s ciascuna, rivelazione per 6 s) e nelle 7 domande della verifica (rivelazione per 7 s ciascuna) compariva la soluzione.
+- Corretto: ho sostituito solo i fotogrammi della rivelazione con fotogrammi della stessa scheda nello stato neutro (opzioni tutte uguali, nessuna riga gialla). Lo sfondo blu animato è periodico (157 fotogrammi = 5,233 s), quindi ogni fotogramma sostituito ha lo sfondo giusto e il movimento continua senza salti. Nell'ultima domanda di ogni scheda, dove la scheda sfuma al blu scuro, ho applicato la stessa dissolvenza (stimata dall'originale) al fotogramma neutro. L'audio è identico all'originale (copiato, con gli stessi tempi: nessun ritocco al jingle, alle voci, né al sincrono).
+- Ricodificati solo i tratti dei 5 quiz e della verifica (x264 veryfast, CRF 20 come la v1); il resto del video è copiato senza ricodifica (stessi pacchetti). Fotogrammi 110 595, durata 3686,60 s come prima: **le soste della pagina non cambiano**, non serve `soste_*.json`. `.vtt` identico (tempi invariati), copiato come `_v2`.
+- Controllo sul video nuovo: rilevazione automatica di verde e di riga gialla in basso su tutte le schede quiz e sulla verifica (10 fotogrammi/s): zero fotogrammi con soluzione. Ho guardato i fogli di fotogrammi dell'ultimo tratto di Q1 e Q5.
+- Difetto introdotto e poi tolto durante la correzione: in 5 schede un singolo fotogramma della dissolvenza finale era verdastro (stima della dissolvenza sbagliata sui colori). Corretto interpolando i fotogrammi vicini; ricontrollato con le medie di colore degli ultimi 60 fotogrammi di ogni scheda (nessun salto), e guardato il foglio di Q5.
+- **Non verificato:** non ho riascoltato né confrontato l'audio dopo il rimontaggio (è la stessa traccia AAC dell'originale, copiata senza ricodifica; verificati numero di pacchetti 172 539 e i 6 salti di tempo che aveva già l'originale). Non ho guardato ogni singola domanda della verifica una per una: controllo fatto con la rilevazione automatica e con campioni. CRF 20 (non 19) come la v1.
+- Non toccato: tutti gli altri difetti della lezione (nessuno era segnato bloccante per la Parte 1 oltre a questo).
 Tag: moda-ideazione-III-IV-lez17 · Prof.ssa Caputi · 1 Parte (61,4 min, 353 MB, cioè 337 MiB)
 
 ## Esito dei controlli
