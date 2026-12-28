@@ -1,54 +1,14 @@
 {
  "tag": "alb-alimentazione-III-IV-lez04",
- "parti": {
-  "1": {
-   "stato": "IN_REVISIONE"
-  },
-  "2": {
-   "stato": "REVISIONATA"
-  }
- },
+ "parti": {},
  "manca": "",
  "serve_master": [
   {
-   "quando": "23/12 01:16",
-   "testo": "voci e immagini da generare: caricati su voci-alb-alimentazione-III-IV-lez04 (14 voci, 7 acquerelli). Materiale OK, video unito 57:15, trascrizione fatta (462 segmenti, 45 pause >1,2 s). Lezione lunga con 6 argomenti (ortaggi, gamme e cotture, frutta, legumi, funghi, erbe e spezie): con inserti, mappe e quiz supera 65 min, quindi 2 Parti (divisione dopo la frutta, circa min 40). Anomalie: la slide scrive 'Scienze e cultura dell'alimentazione', i compiti e il tuo avviso 'Scienza e cultura...': uso 'Scienza e cultura dell'alimentazione', confermami. Il lavoro è molto grande per una sola chat in 2h30: posso fare Parte 1; propongo di passare la Parte 2 (mappe, quiz, verifica, compiti) a un'altra chat."
-  },
-  {
-   "quando": "23/12 09:28",
-   "testo": "voci e acquerelli ricevuti, bordi 0,0 su tutte. COMPITI: il testo trascritto torna parola per parola (differenze solo di punteggiatura e un 'ammolla' del riconoscimento), OK. Da rifare domattina: A5_PILLOLA_FUNGHI (somiglianza 0,863: la trascrizione dà 'i epigi', 'i pogei', 'manita falloide', cioè epigei, ipogei e Amanita phalloides pronunciati male). Controllare l'ascolto anche in Z1_GLOSSARIO (Rhizobium) e A4_PILLOLA_LEGUMI (Fabaceae, Rhizobium). Il montaggio completo (circa 57 min di prof, schede, 5 mappe, 5 quiz, verifica, compiti, controlli) non chiude da sola in 2h30: propongo di passare la Parte 2 a un'altra chat; io monto la Parte 1."
-  },
-  {
-   "quando": "27/12 10:53",
-   "testo": "montaggio Parte 1 in corso. Mi servono 5 voci in più (testi_voci_2.json sul ramo voci-alb-alimentazione-III-IV-lez04: MAPPA_1..MAPPA_5, le mappe lette ramo per ramo) e il rifacimento di A5_PILLOLA_FUNGHI se puoi. Intanto monto con durate stimate e sostituisco appena arrivano. Le mappe sono 5, quella di legumi+funghi+tartufi è unica: i legumi chiudono con pillola e quiz senza mappa propria."
-  },
-  {
-   "quando": "27/12 15:12",
-   "testo": "Servono le voci MAPPA_1..MAPPA_5 (testi in testi_voci_2.json sul ramo voci). Senza, le mappe sono costruite ramo per ramo ma con la musica, senza Kore. Consegno comunque tutto il resto oggi/domani; quando arrivano ricostruisco solo le mappe."
+   "quando": "28/12 17:53",
+   "testo": "Lez. Alimentazione 4 (correzioni 28/12): le voci MAPPA_1..MAPPA_5 NON sono ancora in vox/ sul ramo voci-alb-alimentazione-III-IV-lez04 (c'e' solo testi_voci_2.json, commit 26c56f8). Servono per le 5 mappe senza voce. Attenzione all'ordine nel video: M1=ortaggi per parte/categoria/calibro = testo MAPPA_2; M2=cottura e gamme = testo MAPPA_1; M3=frutta = MAPPA_3; M5=legumi funghi tartufi = MAPPA_4; M6=erbe e spezie = MAPPA_5. Quando arrivano monto le mappe ramo per ramo (le scene si allungano: nuove soste da scrivere). Intanto tolgo le risposte dai quiz e dalla verifica."
   }
  ],
  "domande_sara": [],
- "note": [
-  {
-   "quando": "23/12 01:06",
-   "testo": "avvio 23/12, modello Gonna"
-  },
-  {
-   "quando": "23/12 01:16",
-   "testo": "trascrizione fatta, voci/immagini inviate, in attesa; monto con segnaposto"
-  },
-  {
-   "quando": "27/12 11:18",
-   "testo": "27/12: pipeline pronta (prof nel tondo, card, schede blu, mappe BES, quiz). Rendo i pezzi della Parte 1 (circa 53 min); poi Parte 2 (circa 40 min). Mappe: voci MAPPA_1..5 ancora da arrivare, monto con durate stimate."
-  },
-  {
-   "quando": "27/12 15:12",
-   "testo": "27/12 16:00: Parte 1 (49,3 min) e Parte 2 (30,6 min) montate, controllo rapido OK. Ricostruisco i pezzi del docente con le card riallineate (accensione piu vicina alla frase). Poi riassemblo, dispense, rapporto, consegna sul ramo revisione. Mappe senza voce: servono MAPPA_1..5 (testi_voci_2.json)."
-  },
-  {
-   "quando": "27/12 16:44",
-   "testo": "Consegnate Parte 1 (49,3 min) e Parte 2 (30,6 min) su revisione-alb-alimentazione-III-IV-lez04. Controllo rapido OK. Aperti: voci mappe, ritmo Caputi, accensione card (2/10 entro 1 s). Vedi RAPPORTO_REVISIONE.md."
-  }
- ],
- "aggiornato": "2026-12-27 16:44:45"
+ "note": [],
+ "aggiornato": "2026-12-28 17:53:22"
 }
