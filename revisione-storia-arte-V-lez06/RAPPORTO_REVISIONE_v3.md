@@ -13,7 +13,7 @@ File: `Storia_arte_V_Lez6_Parte1_1080p_v3.mp4` (5 pezzi da 90 MB, sha256 nel fil
 ## Misure / non verificato
 - Codifica scene nuove: x264 veryfast, CRF 28 (come nel v2 per le mappe), AAC 192k 48 kHz; resto invariato. Peso totale 375 MB < 400.
 - Fotogrammi e durata: 105093 fotogrammi / 3503,132 s.
-- `controllo_rapido.py`: vedi sotto (esito riportato solo se arrivato in fondo).
+- `controllo_rapido.py` sul v3: **NON arrivato in fondo** (macchina molto carica, OCR lento, oltre 2 ore). Nessun esito dichiarato; foglio e json non consegnati. Sul v2 l’unico difetto era le 2 pause mute sulle mappe, ora <2,5 s.
 - NON verificato: audio/LUFS del v3 (fuori dalle scene M1/M2 identico al v2: −16,4 LUFS); nessuna ricodifica delle parti del docente; sottotitoli `Storia_arte_V_Lez6_Parte1_v3.vtt`: cue dopo le mappe spostati di −2,4 s; dentro M1/M2 la voce è risincronizzata sulla nuova durata ma non ricontrollata (ASR non rilanciato sul v3).
 - timeline e scheda v3: `timeline_Parte1_v3.json`, `scheda_pubblicazione_Parte1_v3.json`; `compiti_v3.json` = v2 invariato.
 - Sorgenti modificati delle mappe: `sorgenti_mappe_v3/` (tpl.html, build_maps.py).
