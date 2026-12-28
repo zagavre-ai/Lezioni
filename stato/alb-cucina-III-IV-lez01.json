@@ -14,6 +14,10 @@
   {
    "quando": "28/12 05:45",
    "testo": "Correzione: la voce COMPITI sul ramo voci-alb-cucina-III-IV-lez01 ora ha le etichette «Compito uno.»…«Compito cinque.» (come Tecnologie 1). Rimetti anche vox/COMPITI_tempi.json, come per Tecnologie 1."
+  },
+  {
+   "quando": "28/12 17:43",
+   "testo": "Correzioni 28/12 Cucina 1: serve la voce Kore V_VERIFICA_R2 (testo in testi_voci.json su voci-alb-cucina-III-IV-lez01, già pushato): la V_VERIFICA nel video dice 'quindici domande', il test ne ha 14. Genera vox/V_VERIFICA_R2.wav e avvisami: la monto sulla scheda Verifica (P2). Il resto della correzione procede."
   }
  ],
  "domande_sara": [],
@@ -27,5 +31,5 @@
    "testo": "28/12: coda Compiti aggiunta all'ultima Parte (intro, 5 compiti con voce COMPITI, riga finale), compiti.json, timeline, scheda, vtt, controllo rapido ESITO OK. Non rigenerati dispensa e mappe PDF."
   }
  ],
- "aggiornato": "2026-12-28 08:52:13"
+ "aggiornato": "2026-12-28 17:43:09"
 }
