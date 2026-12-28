@@ -50,3 +50,46 @@ Ortografia, accenti e maiuscole nei testi delle schede; «forchetta», titoli e 
 - **Controllo rapido sul video nuovo: ESITO DA CORREGGERE.** -16.1 LUFS, picco -1.3 dBTP; errori: 11 pause mute oltre 2,5 s: 1:59 (2.7 s), 12:31 (2.7 s), 19:05 (4.5 s), 19:59 (2.7 s), 25:51 (2.7 s), 31:31 (2.7 s), 34:22 (4.5 s), 39:49 (2.7 s), 47:04 (2.7 s), 53:25 (2.7 s), 59:11 (2.7 s). Foglio dei fotogrammi guardato (ultimo fotogramma: scheda compiti con bordo giallo).
 - **Timeline, scheda di pubblicazione e sottotitoli** rigenerati: `timeline_Parte1.json` con CI/CO/CH, durata misurata sul file nuovo, `.vtt` con i blocchi dei compiti e della riga finale in fondo.
 - **Non fatto / non verificato:** dispensa A4 e PDF delle mappe non rigenerati (la dispensa non ha le pagine dei compiti); le slide dei compiti non hanno «Pagina N» nel piè di pagina (c'è solo la materia); controllo dell'agente separato non ripetuto; la voce della coda non è stata riascoltata da me.
+
+## Mappe inserite e coda compiti — 28/12
+
+**Titoli delle mappe scritti da noi** (le mappe del docente non hanno la domanda come titolo; uso le sue parole; dichiarato come da §6). Mappe ridisegnate in vettoriale con i colori BES e la legenda in alto a destra, scritte 34–46 px, costruite ramo per ramo con la voce Kore, riquadro acceso in giallo, mappa intera ferma 4 s. Mappe troppo grandi per il 34 px sono divise in 2–4 schermate dello stesso albero (stesse parole). I PNG originali non sono stati toccati.
+
+| Mappa | Dove | Titolo (nostro) | Titolo del docente |
+|---|---|---|---|
+| 1 | arg. 1 | Quali sono i concetti base della sicurezza alimentare? | SICUREZZA ALIMENTARE: CONCETTI BASE |
+| 2 | arg. 2-3 | Come si classificano gli alimenti e com'è fatta la filiera agroalimentare? | CLASSIFICAZIONI ALIMENTARI E FILIERA AGROALIMENTARE |
+| 3 | arg. 4 | Cosa sono la qualità aziendale, le ISO e la sostenibilità? | QUALITÀ AZIENDALE, ISO E SOSTENIBILITÀ |
+| 4 | arg. 5 | Quali sono i rischi, le fasi e i principi dell'HACCP? | HACCP: RISCHI, FASI E PRINCIPI |
+| 5 | arg. 6-7 | Quali sono le frodi alimentari, le certificazioni e l'etichettatura? | FRODI ALIMENTARI, CERTIFICAZIONI E ETICHETTATURA |
+| 6 | arg. 8-9 | Cosa sono la degustazione, la SSS e la Carta di Milano? | DEGUSTAZIONE, SSS E CARTA DI MILANO |
+
+**Montaggio:** ogni mappa è dopo l'approfondimento e prima della pillola dell'argomento (dopo l'ultimo argomento se ne copre più d'uno), con `trans.wav` e dissolvenza di 0,4 s. In fondo la **mappa finale** (rassegna di tutte le mappe con la voce MAPPA_FINALE).  Compiti: la coda c'era già (28/12), testi identici a `mappe/compiti_altre_lezioni.json`; nel `compiti.json` il titolo resta quello già consegnato.
+
+**PDF delle mappe:** `Mappe_A4_Lez2.pdf` (A4 orizzontale, vettoriale, copertina con «MAPPE»); sostituisce il PDF delle mappe precedente.
+
+**Controlli sul video finale:**
+- Lez2_Parte1: durata 76.9 min, 341 MB; controllo rapido **OK**; -16.2 LUFS, picco -1.4 dBTP; errori: nessuno; pause mute: nessuna.
+Audio ricostruito sul video finale (voce Kore normalizzata a −16 LUFS, limitatore per il picco).
+
+**Anomalie e punti per la master:**
+- Sigle (INRAN, ISO, HACCP, CCP, DOP, IGP, STG, CE) lette come nella mappa e **non espanse**: decide la master.
+- m5 «Permagricoltura» riportato come scritto dal docente (forse «Permacultura»): da verificare con il docente.
+- m3: il titolo-domanda cita la sostenibilità ma nella mappa c'è solo ISO 14001: titolo scritto con le parole della mappa.
+- m2: nel riquadro «Tracciamento» ci sono Tracciabilità e Rintracciabilità: riportato come nella mappa.
+- Refusi corretti nelle mappe: «iStandard»→«Standard» (m3), «ITeam»→«Team» (m4).
+- Le vecchie mappe M1 e M2 (prese dal PDF) sono state tolte dal video.
+- Durata: ora circa 77 minuti in una sola Parte. **Decide la master** se dividerla (CLAUDE.md §3.6: oltre 65 minuti si divide alla fine di un argomento).
+- Nota già presente prima del mio intervento (non bloccante): schede «Argomento» mute per 2,75 s.
+
+**Voci:** tutte le voci MAPPA_* sono arrivate dalla master e trascritte da lei. Io **non** le ho riascoltate; ho solo confrontato la trascrizione con il testo. 
+
+**Non verificato / non fatto:**
+- Voci non ascoltate (solo trascrizione).
+- Sottotitoli: spostati e allungati sui nuovi pezzi, ma **non rigenerati con il riconoscimento vocale** sul video finale; per mappe, mappa finale e spiegone-mappe le didascalie non sono generate.
+- Dispensa A4 **non rigenerata** (senza le pagine delle mappe); piè di pagina dei video con la sola materia (senza «Pagina N»).
+- Sincronia labbra/voce e timbro del docente non rimisurati: i pezzi del docente sono ricodificati senza altri filtri; il docente è tagliato solo nelle pause.
+- Tabella inizio/fine dei pezzi del docente: invariata, perché non ho tagliato nessun pezzo del docente (solo tolte le vecchie mappe M).
+- Nessuna immagine nuova da archivi: solo i PNG delle mappe del docente.
+
+**Nota:** le schede «Argomento» erano mute per 2,75 s: ho mixato il jingle `titolo.wav` all'inizio di ognuna (9 schede); timeline, scheda (`durata_s` reale) e `.vtt` rifatti dalla versione consegnata. L'agente separato leggero ha controllato solo Lez1 e Lez3; Lez2 no.
