@@ -60,3 +60,12 @@ Se le pause dei quiz e i titoli su due righe vanno corretti, serve rifare le sch
 
 ## Aggiornamento 16/12
 Parte 3 ricodificata solo per la scena compiti. Rifatti su di essa: controllo rapido (52,94 min, −16,8 LUFS, −1,2 dBTP, solo errore pause mute: 36), scatto jingle Q9/Q10/QT a 0,000 s, sottotitoli (283 blocchi), scheda, timeline, dispensa e mappe, pezzi da 90 MB e sha256 (6/6 OK). Il controllo dell'agente separato sulla Parte 3 non è stato ripetuto sul nuovo file.
+
+## Aggiornamento 28/12 · Coda «Compiti» (solo Parte 3)
+- **Cosa è cambiato:** dopo l'ultima domanda della verifica ora c'è la **sigla finale del kit** (5 s, con l'avviso dei diritti), poi l'intro «Compiti» (3,9 s, jingle `titolo.wav`), poi i 5 compiti uno alla volta con bordo e pallino gialli (una sola voce Kore `COMPITI`, tempi da `COMPITI_tempi.json`), poi la riga finale a voce e sullo schermo. Tolti la vecchia scheda compiti bianca (la card 2 era tagliata), il «Buon lavoro!» e la vecchia sigla.
+- **Testi:** i 5 compiti coincidono parola per parola con `mappe/compiti_cucina_tecnologie.json` (verificato in automatico). Voce `COMPITI` e `P2_COMPITI_FINE` della master, **non riascoltate** da me.
+- **Riga finale:** la voce della master dice «arrivano alla docente» (non «al docente»); schermo e sottotitoli coincidono con la voce.
+- **Montaggio:** corpo copiato senza ricodifica fino al minuto 51:07,9; da lì in poi ricodificato con gli stessi parametri (x264 veryfast CRF 19, AAC 192k 48 kHz) un solo pezzo. Niente rimontaggio del resto. Durata 52:45,4, fotogrammi 94 961 (= durata × 30), 185 MB, sha256 aggiornati.
+- **Controllo rapido:** −16,7 LUFS, −1,2 dBTP, nessun nome del docente nel piè di pagina, nessuna scheda con fasce, nessuna schermata ferma oltre 3 min. **ESITO DA CORREGGERE per un solo motivo, che c'era già prima e non riguarda la coda: 35 pause mute oltre 2,5 s dentro le schede quiz** (16:19–20:09, 32:53–37:21, 41:37–45:49). Nella coda nuova non c'è nessuna pausa muta. Per correggerle serve toccare le schede quiz (rimontaggio): decide la master.
+- **Non fatto / non verificato:** dispensa A4 e PDF delle mappe **non rigenerati** (le pagine dei compiti della dispensa restano quelle vecchie); controllo dell'agente separato non ripetuto; la coda l'ho guardata sul foglio e su 8 fotogrammi, non ascoltata.
+- Sottotitoli: aggiunti i blocchi dei compiti e della riga finale (voce Kore) in fondo al `.vtt`.
