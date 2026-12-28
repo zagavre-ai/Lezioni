@@ -842,5 +842,54 @@
   "bordo_fine": 0.0,
   "trascrizione": "Verifica finale. Per superarla serve almeno l'80% di risposte giuste.",
   "gruppo": true
+ },
+ "MAPPA_1_CICLO_SARTORIALE": {
+  "r": 1.0,
+  "durata": 52.78,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_2_PIAZZAMENTO_TAGLIO": {
+  "r": 0.965,
+  "durata": 47.06,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_CUCITURE_A_MANO": {
+  "r": 0.985,
+  "durata": 45.72,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_MACCHINE": {
+  "r": 0.954,
+  "durata": 48.05,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5_COMPONENTI_STIRO": {
+  "r": 1.0,
+  "durata": 59.5,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_FINALE": {
+  "r": 0.977,
+  "durata": 46.39,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "RCP_MAPPE_PARTE1": {
+  "r": 0.967,
+  "durata": 19.48,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
