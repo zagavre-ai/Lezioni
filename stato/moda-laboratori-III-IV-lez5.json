@@ -1,6 +1,10 @@
 {
  "tag": "moda-laboratori-III-IV-lez5",
- "parti": {},
+ "parti": {
+  "2": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -9,6 +13,11 @@
   }
  ],
  "domande_sara": [],
- "note": [],
- "aggiornato": "2026-12-28 09:36:00"
+ "note": [
+  {
+   "quando": "28/12 11:08",
+   "testo": "28/12: coda Compiti aggiunta all'ultima Parte (intro, compiti con voce COMPITI, riga finale), compiti.json, timeline, scheda, vtt, controllo rapido. Non rigenerati dispensa e mappe PDF."
+  }
+ ],
+ "aggiornato": "2026-12-28 11:08:17"
 }
