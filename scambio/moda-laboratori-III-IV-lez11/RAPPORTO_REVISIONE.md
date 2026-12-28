@@ -3,7 +3,7 @@
 **STATO: consegna con residui dichiarati** (cartamodelli, sottotitoli, controlli non fatti: vedi «NON verificato»). Le sei voci `_R2` sono arrivate e montate.
 
 ## Cosa c'è
-- Video unico, 55 min, 1920×1080, 30 fps, 342 MB circa, in pezzi da 90 MB con sha256. Una sola Parte (sotto i 65 min).
+- (v1; la consegna attuale è `_v2`, vedi «Correzioni 28/12») Video unico, 55 min, 1920×1080, 30 fps, 342 MB circa, in pezzi da 90 MB con sha256. Una sola Parte (sotto i 65 min).
 - Sigla 15 s, copertina «Giacche», 8 argomenti (titolo con jingle, docente nel tondo con card intere, approfondimento Kore con acquerello, cartamodello vettoriale per le giacche, pillola di ripasso, quiz da 5 domande), glossario, ripasso finale, verifica di sbarramento (7 domande dal test Excel, soglia 80%), sigla finale con avviso diritti, intro «Compiti», compiti letti da Kore con bordo giallo.
 - Nessuna mappa: i file della docente sono «NO MAPPE», ogni argomento chiude con la pillola.
 - `compiti.json`, `quiz_argomenti.json` (quiz da approvare dalla master), `verifica_sbarramento.json` (7 domande, tutte le opzioni del test; nel video 4 opzioni), `timeline_Parte1.json`, `scheda_pubblicazione_Parte1.json`, `.vtt`, dispensa A4 con testo invisibile.
@@ -51,3 +51,26 @@ Pezzi della docente interi: T1 2,0–270,4 · T2 271,3–492,1 · T3 492,9–797
 - Sottotitoli: bozza dalla trascrizione automatica con tempi proporzionali per frase, NON fatta col sub_finale.py (manca la sua libreria): da rifare sul video finale. Nella trascrizione restano errori (es. «colpini»).
 - Dispensa: 85 pagine A4 orizzontale = fotogrammi del video (copertina + slide finali di ogni schermata); testo invisibile da OCR italiano (non riletto).
 - Acquerelli piccoli nello schermo degli approfondimenti (immagine intera con margine, ma poco grande).
+
+---
+## Correzioni 28/12 (consegna `_v2`)
+
+**Difetto BLOCCANTE (controllo B):** dopo la sosta, nei quiz compariva «✓ Risposta giusta: X» con l'opzione giusta in giallo e le altre attenuate; stesso schema nella verifica di sbarramento.
+
+**Verificato (su tutto il video, non solo sui due fogli):** compariva in **tutte** le schede: Q1–Q8 (5 domande ciascuna, 40 risposte rivelate) e nella verifica (7 domande su 7). Lo schema era identico: a circa 2,3 s dalla fine di ogni domanda, scatto secco con bordo giallo sull'opzione giusta, altre opzioni attenuate, scritta «Risposta giusta» in basso a sinistra (la verifica ha 4 opzioni e domande su 2 righe, stessa cosa).
+
+**Fatto:** ho tolto la rivelazione da tutti i quiz (Q1–Q8, 40 domande) e da tutta la verifica (7 domande). Ora le opzioni restano tutte uguali, senza bordo giallo, senza attenuazione, senza «Risposta giusta», fino al cambio domanda/scheda (compresa la dissolvenza a nero finale). Le sorgenti delle scene dei quiz di questa lezione non sono sul repository, quindi **non ho ri-reso le schede**: ho ricostruito i fotogrammi dopo lo scatto dal video stesso, con questo metodo (**ripiego dichiarato**): per ogni fotogramma con rivelazione, la zona delle opzioni e la riga «Risposta giusta» sono sostituite con le opzioni del fotogramma immediatamente precedente lo scatto (senza rivelazione), mantenendo dal fotogramma originale lo sfondo animato blu (correzione di luminosità), la domanda, l'intestazione, la barra gialla del tempo e le dissolvenze. Fotogrammi toccati: 3.650 circa (Q1–Q8: 366–386 ciascuno; verifica: 650).
+- **Stessa durata:** 3277,11 s video, 98.303 fotogrammi, 3277,17 s audio, identici a prima. Pagina e soste non toccate (timeline e scheda ricopiati identici in `_v2`).
+- **Audio identico:** flusso AAC copiato senza ricodifica; md5 uguale al v1 (voce domanda, jingle quiz a +0,5 s e transizioni non toccati). Tutto il video fuori dalle 9 schede è copiato byte per byte (nessuna ricodifica); sono ricodificati (x264 veryfast CRF 19) solo i fotogrammi delle 9 schede e il loro gruppo di fotogrammi. I tempi dei fotogrammi (pts) sono identici all'originale.
+- Peso 343 MB, 1920×1080, 30 fps.
+
+**Verificato:**
+- Controllo automatico su **tutti i fotogrammi** delle 9 schede del video finale (giallo nel riquadro opzioni e nel punto di «Risposta giusta»): 0 fotogrammi con rivelazione (Q1–Q8 e verifica); decodifica completa del video finale senza errori.
+- Foglio 1 fps della verifica (7 domande) e dissolvenza finale di Q1 guardati: nessuna risposta visibile, nessuna cucitura visibile.
+- `controllo_rapido.py` sul finale: **ESITO OK** (−16,7 LUFS, picco −2,0 dBTP, nessuna pausa muta, nessun nome nel piè di pagina, nessuna fascia, nessuna schermata ferma oltre 3 min). Foglio `foglio_fotogrammi_..._v2.jpg` guardato: i due quiz del foglio (12:31, 42:06) non mostrano la risposta.
+
+**NON verificato / limiti:**
+- Il controllo leggero «separato» del §11 **non è stato fatto da un agente diverso**: l'ho fatto io, in modo automatico su tutti i fotogrammi dei quiz più i campioni visivi sopra. Non ho guardato uno per uno i fotogrammi dei quiz: il ripiego può lasciare differenze minime di sfondo nella zona opzioni (non viste nei campioni). Se la master vuole, un agente separato riguarda i 9 quiz.
+- Gli altri difetti MIGLIORIA del controllo B (sovrapposizione opzioni B/C a 53:12, scheda a 52:57 senza opzioni, «Grazie per l'attenzione» su nero, ecc.) **non sono stati toccati** (non bloccanti).
+- Dispensa e sottotitoli non toccati: la dispensa non contiene schede quiz.
+- File: `Laboratori_tecnologici_ed_esercitazioni_Giacche_Parte1_1080p_v2.mp4` in pezzi da 90 MB (`.parte_00–03`), `.sha256` (file intero e pezzi; ricomposizione con cat verificata), `timeline_Parte1_v2.json`, `scheda_pubblicazione_Parte1_v2.json` (durate invariate, ricopiati), `controllo_rapido_..._v2.json`, `foglio_fotogrammi_..._v2.jpg`, `compiti.json`. Rimossi dal ramo i pezzi del v1.
