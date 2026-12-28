@@ -7,7 +7,7 @@ Tag `moda-economia-III-IV-lez04` · docente Prof.ssa Piera Caputi · 17/12
 | Contenuto | sigla, copertina, argomenti 1–6 | sigla, spiegone, argomenti 7–9, glossario, ripasso finale con le 9 mappe, verifica di sbarramento, sigla finale con avviso diritti, intro «Compiti», compiti |
 | Durata | 53,7 min | 39,0 min |
 | Formato | 1920×1080, 30 fps, x264 veryfast CRF 19, AAC 192k 48 kHz | idem |
-| Peso | 231 MB | 199 MB |
+| Peso (v2) | 238 MB | 201 MB |
 | Volume | −15,4 LUFS, picco −1,2 dBTP | −16,1 LUFS, picco −1,4 dBTP |
 | Controllo rapido | **ESITO OK** | **ESITO OK** |
 
@@ -63,3 +63,27 @@ Vedi `tabella_tagli.md`: 10 pezzi, tutti finiscono su una frase intera (la frase
 ## Controllo separato (agente leggero, §11)
 Esaminati foglio dei fotogrammi, json e prime righe dei sottotitoli. Trovati due difetti, **corretti**: sottotitoli delle domande del quiz e della verifica fuori tempo (ora agganciati all'inizio di ogni «Domanda N», ultimo cue prima della fine del video). Non verificabili da quel controllo: pause audio (le misura il controllo rapido: OK), copertina, carattere, scatto quiz (misurato da me: OK). I sottotitoli corretti non sono stati ricontrollati da un secondo agente. Orari nella tabella dei tagli: fine pezzo = inizio della coda di 1 s.
 Lo strumento `controllo_rapido.py` ha richiesto `tesseract`, installato nell'ambiente.
+
+
+## Correzioni 28/12 (video `_v2`, solo scene dei quiz e della verifica)
+Difetti BLOCCANTI del controllo B2, corretti con il video della consegna precedente come unica sorgente (i sorgenti delle scene non sono nel ramo). **Audio non toccato** (traccia AAC copiata byte per byte da v1: stessi −15,4 / −16,1 LUFS, voci, jingle, sincronia). Numero di fotogrammi e durata invariati (P1 96 635 fotogrammi, P2 70 241): **i tempi di inizio delle schede quiz e verifica non cambiano**, quindi le soste della pagina restano giuste (`soste_moda-economia-III-IV-lez04-p1.json` e `-p2.json`, scritti comunque con t = inizio scheda + 1,8 s e verificati sul video v2 con un fotogramma per ciascuno: tutti su «Domanda 1 di N», nessuna risposta visibile).
+
+### 1) Risposta giusta con spunta ✓ e opzioni attenuate: CORRETTO (53 su 53 schede)
+- **Verificato sui fotogrammi:** il difetto era vero. In ogni domanda di ogni quiz la scheda restava pulita per circa 20 s e poi mostrava per 2,2 s (66 fotogrammi) la soluzione (opzione giusta col bordo verde e ✓, le altre attenuate); l'ultima domanda di ogni quiz teneva la soluzione per 4,7–4,9 s fino alla dissolvenza. Alla sosta (stop.t = inizio + 1,8 s) la scheda era pulita, quindi la risposta compariva solo **dopo** la sosta, ma il video prosegue e la risposta era comunque visibile nel video (anche saltando la sosta).
+- **Cosa ho fatto:** rimosso lo stato «soluzione» da tutte le domande: P1 Q1–Q6 (30 schede), P2 Q7–Q9 (15 schede) e verifica di sbarramento domande 1–8 (8 schede). I fotogrammi della soluzione sono sostituiti dagli ultimi fotogrammi puliti della stessa domanda, riprodotti all'indietro (andata e ritorno), così testo e sfondo animato restano continui; sull'ultima domanda di ogni scheda la dissolvenza a nero finale è ricostruita con lo stesso andamento (fattore di luminosità misurato sul fotogramma originale). Stesse domande, stesse opzioni, stessa grafica, stessa durata di ogni scheda e di ogni domanda.
+- **Misure:** rilevatore di verde (bordo/spunta) sul video v2, tutte le schede dei quiz e della verifica: 0 fotogrammi con verde sopra soglia (massimo 10 pixel su 130 000, rumore dello sfondo; nel v1 oltre 1 100). Fogli di fotogrammi a campione (metà di ogni scheda sostituita, P1 e P2 compresa la verifica D1–D8) guardati: nessuna spunta, nessuna opzione attenuata.
+- **Confronto con v1:** tutti i fotogrammi fuori dalle zone ricodificate sono **identici bit per bit** a v1 (framemd5 su tutta la Parte: 0 differenze fuori zona in P1 e in P2); tutti i fotogrammi delle schede con soluzione sono cambiati (0 uguali).
+
+### 2) Verifica, «Domanda 6 di 8» (P2 35:25–36:15): CORRETTO
+- Opzione F tagliata dal bordo inferiore e sovrapposta al piè di pagina: **verificato, vero**.
+- Ho ridisegnato la scheda con un layout che entra (tutta la scheda spostata di 70 px in alto, con titolo e spazio intatti; la riga F ridisegnata per intero con carattere Figtree SemiBold 34 px, etichetta Figtree Bold gialla, stessi colori e bordi; piè di pagina rimesso al suo posto, pulito). Le sei opzioni ora stanno intere, con il testo identico e la F che finisce circa 19 px sopra il piè di pagina, senza toccarlo. Testo delle opzioni a 34 px come prima. Rifatta per tutti i 1 507 fotogrammi della scheda (sfondo animato originale conservato) e senza la soluzione (vedi 1).
+- La stessa scheda era identica nella **dispensa** (pagina 203, F tagliata): sostituita l'immagine con il fotogramma nuovo (testo invisibile della pagina invariato). Non richiesto dal controllo B2, ma la dispensa deve essere identica al video.
+- Altre domande della verifica (1–5, 7, 8) e dei quiz: controllate sul foglio, nessuna opzione tagliata.
+
+- **Controllo rapido sul v2** (`controllo_rapido.py`): **ESITO OK** su Parte 1 e Parte 2 (−15,4 / −16,1 LUFS, picco −1,2 / −1,4 dBTP, 1920×1080 30 fps, 238 / 201 MB, nessuna pausa muta oltre 2,5 s, nessun nome nel piè di pagina). Fogli dei fotogrammi guardati (`foglio_fotogrammi_Economia_Lez4_Parte1_1080p_v2.jpg`, `…Parte2…`): schede quiz e verifica in blu scuro, senza spunta né opzioni attenuate. L'OCR del titolo in copertina dice «0/1 parole» su Parte 1 come già nel v1 (copertina non toccata).
+
+### Come è fatto il v2 / limiti
+- Ricodificate soltanto le parti di video attorno alle schede corrette (x264 veryfast CRF 19, 1920×1080, 30 fps, stesso SPS/PPS del v1); tutto il resto copiato dal v1 senza ricodifica. Tempi di presentazione di ogni fotogramma come in v1.
+- **Non verificato:** ascolto del video v2 (l'audio non è stato toccato, ma non ho riascoltato il file finale); riguardato a occhio solo un campione di schede (tutte le 8 della verifica e 2 per ogni quiz di P1; i quiz Q7–Q9 di P2 solo con il rilevatore di verde), le altre sono controllate con il rilevatore di verde e con il confronto fotogramma per fotogramma con v1; seamless del «va e vieni» dello sfondo animato: lo sfondo ha un movimento molto lento che per 2–5 s ritorna indietro (non percepibile come scatto nei fotogrammi guardati, non misurato).
+- Le migliorie non bloccanti del B2 (mappa «Dissonanza cognitiva» con testo fuori riquadro, compiti su schede bianche/riga finale ferma) **non sono state toccate** (fuori dai bloccanti). Il dubbio sui compiti è da verificare dalla master.
+- Rimossi dal ramo i pezzi del video v1, i json del controllo rapido e il foglio fotogrammi di v1; sostituiti da quelli del v2.
