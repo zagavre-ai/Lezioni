@@ -1,39 +1,14 @@
 {
  "tag": "alb-alimentazione-III-IV-lez02",
- "parti": {
-  "1": {
-   "stato": "REVISIONATA"
-  }
- },
+ "parti": {},
  "manca": "",
  "serve_master": [
   {
-   "quando": "18/12 10:11",
-   "testo": "voci e immagini da generare: ramo voci-alb-alimentazione-III-IV-lez02, scambio/alb-alimentazione-III-IV-lez02/testi_voci.json (26 voci V_*) e immagini.json (10 acquerelli). Domande: 1) nome materia: il PDF della prof scrive 'Scienze e cultura dell'alimentazione', il vostro avvio 'Scienza e cultura'; uso 'Scienza e cultura dell'alimentazione' (refuso del PDF corretto) salvo vostro avviso. 2) una sola Parte (~65 min): niente compiti nel materiale. 3) mappe: solo le 2 del PDF (filiera, contaminazione); niente mappa finale inventata."
-  },
-  {
-   "quando": "18/12 12:09",
-   "testo": "alb-alimentazione-III-IV-lez02: montaggio pronto con segnaposto. Servono i 26 wav in vox/ e le 10 immagini sul ramo voci-alb-alimentazione-III-IV-lez02. Durata ora 67,7 min (circa 65): con le voci reali puo salire; se supera 70 propongo di dividere dopo l'argomento 5. Sara mi risveglia quando sono pronte."
+   "quando": "28/12 09:35",
+   "testo": "Compiti 28/12: testo voce COMPITI caricato in scambio/alb-alimentazione-III-IV-lez02/testi_voci.json sul ramo voci-alb-alimentazione-III-IV-lez02 (etichette «Compito uno.»…, riga finale in coda; )). Genera vox/COMPITI.wav (un solo audio). Per Cucina 1,6,7,8,9 e Tecnologie 1 le riconsegne sono già sui rami revisione."
   }
  ],
  "domande_sara": [],
- "note": [
-  {
-   "quando": "18/12 09:57",
-   "testo": "avvio 15/12, modello Gonna"
-  },
-  {
-   "quando": "18/12 10:28",
-   "testo": "pezzi prof e scene Kore in render con voci segnaposto; attendo voci master"
-  },
-  {
-   "quando": "18/12 12:09",
-   "testo": "montaggio completo con voci segnaposto (67,7 min, una Parte). Mancano SOLO voci Kore e acquerelli dalla master: poi ricostruzione, controlli, consegna. Mi fermo in attesa."
-  },
-  {
-   "quando": "19/12 15:04",
-   "testo": "consegnata su revisione-alb-alimentazione-III-IV-lez02: 71 min una Parte (decide la master se dividere), 312 MB, -16 LUFS, jingle quiz 0,0 s; 11 pause mute 2,7-4,5 s non bloccanti; niente compiti nel materiale; vedi RAPPORTO"
-  }
- ],
- "aggiornato": "2026-12-19 15:04:12"
+ "note": [],
+ "aggiornato": "2026-12-28 09:35:44"
 }
