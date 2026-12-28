@@ -17,7 +17,7 @@ else:
     segs=json.load(open(D+'/tr.json'));wd=[]
     for s in segs:
         for t,p in s['parole']:
-            if p.startswith('▁') or not wd:wd.append([t,p.lstrip('▁')])
+            if p[:1] in ('▁',' ') or not wd:wd.append([t,p.lstrip('▁ ')])
             else:wd[-1][1]+=p
     txt=' '.join(w for _,w in wd);json.dump(wd,open(D+'/parole.json','w'),ensure_ascii=False)
     norm=lambda s:re.sub(r'[^a-zàèéìòù ]','',s.lower())
