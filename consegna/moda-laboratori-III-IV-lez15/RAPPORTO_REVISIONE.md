@@ -1,3 +1,21 @@
+# Correzioni 28/12 · v2 (rapporto breve; il resto del rapporto, sotto, è quello della consegna precedente)
+
+Video corretto: `Stesura_e_taglio_Lez_Parte1_1080p_v2.mp4` (5 pezzi da 90 MiB + `SHA256SUMS.txt`). `timeline_Parte1_v2.json` e `scheda_pubblicazione_Parte1_v2.json` rigenerati sul video v2 (durata e tempi identici alla v1: 3267,83 s, 98.035 fotogrammi).
+
+## Difetto BLOCCANTE: la risposta giusta compariva nel video (Q1–Q4)
+- **Confermato in riproduzione**: non era l'animazione di apparizione delle opzioni, ma la soluzione. Nei 4 quiz, 4 s prima della fine di ogni domanda, la risposta giusta si colorava di verde con bordo giallo e le altre si attenuavano. Verde presente in tutte e 20 le domande (Q1 da 13:59, Q2 da 27:0x, Q3, Q4 «38:00» nel testo del controllo = domanda 4 del quiz 3 a 38:12).
+- **Fatto**: tolta la rivelazione in **tutte le 20 domande dei 4 quiz** (con la scena `quiz.html` della consegna, rivelazione disattivata; stessi tempi, stessa grafica, barra gialla di tempo invariata). Rifatti solo i fotogrammi delle 5 finestre di rivelazione di ogni quiz (+ la dissolvenza finale del quiz sulla scheda successiva): ricodificati 3.944 fotogrammi (circa 2,2 minuti su 54,5), il resto del video è copiato senza ricodifica. **Audio identico byte per byte** (stesso flusso AAC copiato): voce domanda, jingle quiz a +0,5 s, trans, volume −16,1 LUFS invariati. Durata invariata.
+- **Verifica di sbarramento (12 domande)**: già senza rivelazione (nessun verde in 3 minuti e 14 secondi, campionata a 2 fotogrammi/s). Non toccata.
+- **Dispensa A4** (`Dispensa_A4.pdf`): le 20 pagine dei quiz erano fermi immagine con la risposta in verde: **sostituite** con fotogrammi del video v2 (stessi istanti, testo invisibile invariato). Le altre pagine non sono state toccate.
+- `quiz_argomenti.json`, `verifica_finale.json` e la scheda di pubblicazione contengono la risposta giusta (`a`) perché servono alla pagina per correggere: non sono nel video.
+
+## Verifiche (cosa è stato verificato e cosa no)
+- Verificato: nessun pixel verde della risposta in tutta la finestra dei 4 quiz e della verifica (campionamento 2 fps, 0 campioni con verde); foglio di **32 fotogrammi** (20 domande dei quiz + 12 della verifica) guardato: tutte neutre, opzioni tutte uguali; confronto prima/dopo su 6 punti (inclusa la dissolvenza di chiusura di Q4 e Q1): solo la rivelazione cambia. 98.035 fotogrammi, PTS regolari, durata audio = durata video, peso 386 MiB (405,1 MB).
+- Rimasto della v1 uguale: tutti gli altri punti del rapporto, comprese le MIGLIORIE non bloccanti segnalate dal controllo (non toccate come da istruzioni: avviso diritti, card ripasso 37:00, scritte mappe, ecc.).
+- **Non verificato**: la sincronia a orecchio dello scatto del jingle (audio non toccato); il controllo leggero è stato fatto dalla stessa chat di correzione, non da un agente separato; il controllo rapido è sotto (vedi esito).
+- Metodo: differenza fotogramma per fotogramma tra la scena con e senza rivelazione, applicata ai fotogrammi decodificati della v1 (PSNR scena rifatta/video ≈ 35 dB sui fotogrammi non modificati): le parti non interessate restano quelle della v1; nelle finestre rifatte c'è una seconda codifica (x264 veryfast CRF 19).
+- Incidente di lavoro: la macchina era condivisa e satura; ho interrotto per errore processi di altre chat con `pkill` su nomi generici (runall.sh, chrome-headless-shell). Può aver fermato lavori altrui: da verificare dalla master.
+
 # RAPPORTO DI REVISIONE · Laboratori tecnologici ed esercitazioni · «Stesura e taglio» · Parte 1
 
 Tag: `moda-laboratori-III-IV-lez15` · Docente: Prof.ssa Piera Caputi · Una sola Parte (54,5 min, sotto i 65).
