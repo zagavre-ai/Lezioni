@@ -73,3 +73,16 @@ Refusi corretti nelle nostre grafiche: nessuno trovato da correggere oltre agli 
 6. Il quiz dura 4,6 s nel video e la verifica 10,4 s (ingresso): le domande sono interattive nella pagina, come nel modello.
 7. Non verificati: lip-sync con strumento, pronuncia dei nomi stranieri, ascolto delle voci.
 8. Tempi: consegna oltre le 2 ore e mezza, perché le voci sono arrivate il giorno dopo; i tempi di rendering (~6 h) lo avrebbero comunque superato.
+
+## Correzioni 28/12
+Video corretto: `Ideazione_Lez11_Parte1_1080p_v2.mp4` (sostituisce la versione senza suffisso). Durata, fotogrammi (108006), audio, tagli e tempi identici: soste non cambiate, nessun `soste_*.json`.
+
+**Difetto bloccante: riquadro grigio «SEGNAPOSTO IMG_COPERTINA» sulla copertina con il tondo (0:36–0:53).**
+- Verificato: vero. Presente dal fotogramma 1082 (36,07 s) al 1606 (53,53 s), più le due dissolvenze.
+- Fatto: ricodificato solo il tratto 27,27–60,60 s (1000 fotogrammi, x264 veryfast CRF 19), il resto del video è copia dei dati originali. Nel tratto, la zona del riquadro (x 1140–1860, y 365–935) è stata sostituita con l'acquerello vero `IMG_COPERTINA.png` (ramo voci-<tag>, `scambio/<tag>/img/`), ritagliato attorno alle due figure, intero e con margine, ad alta risoluzione (originale 1376×768, ingrandito a 720 px). Nelle due dissolvenze (entrata e uscita) la correzione è stata miscelata con lo stesso fattore della dissolvenza, per non avere salti. Il tondo della docente, la fascia gialla, il titolo e l'elenco degli argomenti non sono stati toccati.
+- Guardati i fotogrammi a 35,3 / 36 / 45 / 53,6 / 53,8 s: nessun segnaposto, figurini interi.
+- Audio: flusso AAC copiato senza ricodifica, md5 identico all'originale. Voce, jingle e sincronismo non toccati.
+- Misure: 1920×1080, 30 fps, 108006 fotogrammi = 3600,2 s × 30, 214 MB, −16,0 LUFS, picco −1,9 dBTP (invariati, audio identico).
+- `controllo_rapido.py` sul v2: **ESITO OK** (nessuna pausa muta, nessun nome nel piè di pagina, nessuna schermata ferma oltre 3 min). Foglio e json in consegna; foglio guardato.
+- Non verificato: il controllo separato di un agente diverso (non fatto in questa correzione); le giunture del tratto ricodificato (inizio 27,27 s e fine 60,60 s, su fotogrammi chiave) controllate solo con il conteggio dei fotogrammi, non all'ascolto. `.vtt`, timeline e scheda di pubblicazione: tempi invariati, copiati come `_v2` (il `.vtt` resta quello esistente).
+- Nota: l'acquerello grande a destra durante l'introduzione della docente (0:36–0:53) è nuovo rispetto alla versione precedente, dove nella copertina c'era lo stesso disegno più piccolo.
