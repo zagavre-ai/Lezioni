@@ -1,6 +1,10 @@
 {
  "tag": "alb-cucina-III-IV-lez06",
- "parti": {},
+ "parti": {
+  "2": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "Coda Compiti: scene e montaggio pronti e provati (su Tecnologie 1). Aspetto vox/COMPITI.wav + COMPITI_tempi.json sul ramo voci-alb-cucina-III-IV-lez06; poi ricodifico l'ultima Parte e riconsegno.",
  "serve_master": [
   {
@@ -17,7 +21,11 @@
   {
    "quando": "28/12 06:03",
    "testo": "28/12 in attesa della voce COMPITI"
+  },
+  {
+   "quando": "28/12 08:52",
+   "testo": "28/12: coda Compiti aggiunta all'ultima Parte (intro, 5 compiti con voce COMPITI, riga finale), compiti.json, timeline, scheda, vtt, controllo rapido ESITO OK. Non rigenerati dispensa e mappe PDF."
   }
  ],
- "aggiornato": "2026-12-28 06:03:35"
+ "aggiornato": "2026-12-28 08:52:15"
 }
