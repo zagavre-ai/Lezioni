@@ -6,7 +6,7 @@ Modello: Gonna (prof nel tondo ripulito, fascia gialla, card intere, mappe BES, 
 ## 1. Esito dei controlli (misurati sui video finali)
 | | Parte 1 (argomenti 1–5) | Parte 2 (argomenti 6–10 + fine) |
 |---|---|---|
-| Durata | 42.39 min | 40.28 min |
+| Durata | 41.10 min | 38.99 min |
 | Formato | 1920x1080 30/1 | 1920x1080 30/1 |
 | Peso | 155 MB | 155 MB |
 | Volume | -16.3 LUFS | -16.2 LUFS |
@@ -110,3 +110,23 @@ Sulle scene la parte sinistra della slide (card) è sostituita dallo schema; tit
 **Montaggio.** Rimontate solo le finestre toccate (4 finestre da 25 s, 25 s, 84 s e 25 s intorno alle scene), ricodificate con gli stessi parametri x264 (veryfast, CRF 19, High@4.0, 30 fps); il resto del video è copiato senza ricodifica e l'audio è identico bit per bit. Fotogrammi 76306 = durata 2543,53 s × 30; passo dei pts costante. `controllo_rapido.py`: **ESITO OK** (42,39 min, 155 MB, −16,3 LUFS, picco −1,8 dBTP, nessuna pausa muta, nessuna schermata ferma oltre 3 min). Foglio dei fotogrammi guardato (lo schema compare a 18:32). Sha256 della Parte 1 rigenerato.
 **Dispensa.** Aggiunte 4 pagine con gli schemi (dopo le pagine 28 (due), 33 e 49), uguali al video, con testo invisibile. Il numero stampato nel piè di pagina resta quello della slide a cui appartengono (due pagine mostrano «Pagina 28», una «Pagina 33», una «Pagina 49»), quindi da lì in poi la pagina fisica del PDF è spostata di 1–4 rispetto al numero stampato. Da valutare dalla master.
 **Non verificato.** Scarto dei bordi di dissolvenza rispetto al silenzio: le scene cominciano/finiscono sui confini di frase della trascrizione (dove c'era silenzio rilevabile, dentro il silenzio; altrimenti sul confine della frase, mai dentro una parola, l'audio non è tagliato). Tempi di evidenziazione delle singole voci elenco stimati sulla trascrizione (±0,4 s). `timeline_Parte1.json`, `.vtt` e `scheda_pubblicazione_Parte1.json` non cambiano (durata e tempi identici). I 10 PDF delle mappe: le mappe sono già nostre (ridisegnate), non schemi raster della prof; non toccate. Il PDF delle mappe è fatto di immagini 1920×1080 come in consegna; se Sara vuole anche quello vettoriale va chiesto.
+
+## 11. Seconda correzione del 27/12 (master, da Sara): quiz senza domande né risposte nel video
+**Problema.** Le schede quiz animate mostravano le risposte giuste (spunta verde, crocette). Le risposte non devono comparire nel video: il quiz lo fa la pagina, che ferma il video.
+**Cosa è cambiato (Parte 1 e Parte 2).** Le 5 schede per argomento (50 schede in tutto) sono sostituite da **una scheda standard per argomento (10 schede)**: blu scuro a tutto schermo, «Quiz · 5 domande · per continuare serve almeno l'80%», senza domande e senza risposte, con `quiz.wav` a +0,5 s. Dissolvenza da/verso il nero come le altre schede. Footer: materia e «Pagina N» (N = la pagina della prima scheda quiz di prima: 9, 22, 39, 58, 72 / 85, 101, 116, 128, 146).
+- **Durata della scheda: 4,0 s, non 5 s.** Con 4,4 s il controllo rapido dava 5 pause mute da 2,7 s nella Parte 1 e 4 nella Parte 2 (coda del jingle + inizio del pezzo dopo, oltre il limite di 2,5 s); a 4,0 s non ce n'è nessuna. Se la master vuole 5 s serve un suono di coda: da decidere.
+- **Verifica finale («Mettiti alla prova»):** controllata, non mostra domande né risposte (solo titolo, «10 domande · per superarla serve almeno l'80% di risposte esatte» e la barra): lasciata com'è.
+- Il resto del video è identico: i pezzi sono tagliati sui confini delle schede (nel nero, senza voce); l'audio del resto è lo stesso, ricodificato AAC 192k 48 kHz con il resto in un'unica codifica (x264 veryfast CRF 19).
+**Misure sui video finali.**
+| | Parte 1 | Parte 2 |
+|---|---|---|
+| Durata | 41,10 min (2466,03 s; prima 42,39) | 38,99 min (2339,43 s; prima 40,28) |
+| Fotogrammi | 73981 = durata × 30 | 70183 = durata × 30 |
+| Peso | 138 MB | 139 MB |
+| Volume / picco | −16,3 LUFS / −2,2 dBTP | −16,2 LUFS / −3,1 dBTP |
+| Pause mute oltre 2,5 s | nessuna | nessuna |
+| `controllo_rapido.py` | **ESITO OK** | **ESITO OK** |
+| Scatto jingle quiz (`controllo_jingle`) | 5 su 5 OK (+0,005 s) | 5 su 5 OK (+0,005 s) |
+Ogni argomento ha ora un solo quiz nella timeline (Q1…Q10, 4,0 s). Rigenerati sul video finale: `timeline_ParteN.json`, `scheda_pubblicazione_ParteN.json` (tempi di inizio argomento e quiz), `.vtt` (tutti i tempi spostati di 15,5 s per ogni scheda sostituita; nessuna riga di sottotitoli cadeva dentro le schede), sha256, foglio dei fotogrammi (guardato) e json del controllo rapido. Il quiz vero resta in `quiz_argomenti.json` (invariato) per la pagina.
+**Dispensa.** Le 50 pagine con domande e risposte sono sostituite da 10 pagine «Quiz · 5 domande» (uguali al video, con testo invisibile). Il numero stampato resta quello originale (da una scheda alla successiva ci sono ora 4 numeri in meno di pagine fisiche), quindi i numeri nel piè di pagina hanno dei salti. Controllato: nel PDF non resta nessuna pagina con «Domanda … di 5».
+**Non verificato.** Pronuncia e resto non toccati. Non ho riascoltato le schede nuove a orecchio (solo misurato il jingle). Il PDF delle mappe non cambia.
