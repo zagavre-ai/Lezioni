@@ -1,6 +1,10 @@
 {
  "tag": "alb-cucina-III-IV-lez10",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "IN_REVISIONE"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -25,7 +29,11 @@
   {
    "quando": "16/12 09:10",
    "testo": "materiali presi dalla release lez06 (zip Lezione 10: mp4 105 min 852x480, pdf 49 pag, xlsx 22 domande, 5 mappe png, niente compiti). Titolo: Il ristorante. Nessun lavoro vecchio da riusare (non esistono rami voci/consegna/revisione per lez10). Trascrizione in corso. Lezione da 105 min: 2 Parti. Stima consegna: dipende dalle voci Kore (invio testi_voci dopo la trascrizione)."
+  },
+  {
+   "quando": "28/12 00:14",
+   "testo": "Parte 1 rifatta con nuovi tagli (controllo rapido OK). Parte 2 montata con compiti, in attesa della voce COMPITI. Mi fermo: Sara mi risveglia dopo le 6:30."
   }
  ],
- "aggiornato": "2026-12-27 23:39:43"
+ "aggiornato": "2026-12-28 00:14:08"
 }
