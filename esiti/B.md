@@ -1,0 +1,19 @@
+# Esiti controllo finale · chat B (Caputi moda)
+Verificato (per ogni lezione, sul video finale dell'ultimo `_vN` del ramo `revisione-<tag>`): durata video = `CFG.dur` della pagina; sha256 dei pezzi; fotogrammi a `stop.t` e `stop.t+2` di ogni sosta; fogli di fotogrammi ogni 25 s (ultimi 4 min ogni 8 s); controllo rapido (volume, pause mute, piè di pagina, fasce, schermate ferme); bordi tra i pezzi con i sottotitoli (frase finita sì/no); compiti nell'ultima Parte.
+Non verificato: costruzione delle mappe ramo per ramo e sincronia labbra (non visibili dai fogli); timbro della voce; pronuncia dei nomi stranieri; sottotitoli (a parte, per decisione di Sara). Le voci sono controllate solo sul testo dei sottotitoli.
+Le lezioni con riconsegna in corso (Laboratori 3, 4, 5, 13, Ideazione 1) sono controllate dopo le 20.
+
+### Chimica · Lez. 11 · Coloranti e stampe · 1 Parte · ESITO: BLOCCANTE
+Verificato: soste dei quiz Q1–Q5 e della verifica (tutte sulla scheda blu giusta, nessuna risposta visibile); durata pagina = video (−0,0 s); controllo rapido ESITO OK (−16,3 LUFS, picco −2,0 dBTP, nessuna pausa muta); tutti i 42 bordi della timeline (tutti «frase finita SÌ»; i due cambi senza voce SF/CI sono schede, non tagli del docente); struttura (sigla, copertina, ARG, 5 argomenti con titolo–prof–approfondimento–mappa–ripasso–quiz, conclusione, glossario, ripasso finale, mappa finale, verifica, sigla finale, Compiti); compiti presenti nell'ultima (unica) Parte, 5 domande lette fino alla riga finale «Svolgi i compiti…»; piè di pagina solo materia e «Pagina N»; nome del docente solo nella fascia gialla; nessun numero di lezione; titolo «Coloranti e stampe» uguale al rapporto; schede blu a tutto schermo senza fasce; legenda BES nelle mappe; voci lette sul vtt (approfondimento A1, ripasso M2, glossario, verifica, compiti): tutte intere.
+Non verificato: costruzione «ramo per ramo» delle mappe con la voce; grandezza esatta delle scritte delle mappe in pixel; sincronia labbra-voce; viso nel tondo fotogramma per fotogramma (a campione è centrato); pronuncia dei nomi stranieri; audio e voce della sigla finale (se muta); timbro; testo dei sottotitoli (escluso).
+Difetti:
+- [BLOCCANTE] Parte 1, 0:20–1:00 — Nella copertina, al posto dell'illustrazione, c'è il segnaposto con la scritta «acquerello in arrivo: IMG_COPERTINA» (nome di file visibile). Il rapporto dice che l'acquerello della copertina c'è: non è montato.
+- [MIGLIORIA] Parte 1, 56:12 — La sigla finale è una scheda nera «GRAZIE PER L'ATTENZIONE» con l'avviso dei diritti molto piccolo (circa 20 px, non 24 px bianco in basso al centro). Non è la sigla del kit. Dubbio: ascoltare se ha audio (dura 5 s).
+- [MIGLIORIA] Parte 1, 52:05–53:30 (conclusione) e due slide dell'argomento 1 (circa 5:00–7:30) — La stessa slide resta oltre 90 s (regola Caputi); il rapporto lo dichiara (100 s, 91,6 s, 91,4 s).
+- [MIGLIORIA] Parte 1, 55:50–56:02 — La mappa finale intera resta ferma più di 4 s (circa 12 s). Dubbio.
+- [MIGLIORIA] Parte 1, mappe 2, 3, 4, 5 (19:35, 30:50, 41:40, 50:00) — Le mappe occupano solo la metà alta dello schermo e le scritte nei rami sembrano piccole (dubbio: sotto i 34 px). Va misurato a piena risoluzione.
+- [MIGLIORIA] Parte 1, 30:25 — Approfondimento «I colori della natura»: l'immagine (fico d'India con la cocciniglia) è piccola e lascia vuoto mezzo riquadro. Anche 41:15 (telaio con matasse) è piccola.
+- [MIGLIORIA] Parte 1, 11:15, 32:05, 50:25–50:50, 54:44–55:24 — Schede di ripasso e ripasso finale: la barra gialla/oliva sotto l'ultima riga evidenziata sembra un'ombra sporca. Dubbio estetico.
+- [MIGLIORIA] Parte 1, 14:10, 17:30, 25:25, 36:40 — Alcune card finiscono con «:» («…includono:», «…vi sono:»): sono frasi del docente non concluse. Dubbio.
+- [MIGLIORIA] Parte 1, tondo del docente — Tondo sfocato (limite della sorgente 58 px, dichiarato nel rapporto).
+
