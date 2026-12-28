@@ -92,5 +92,47 @@
   "bordo_fine": 0.0,
   "trascrizione": "Ecco i sei argomenti di oggi. Identità e tutela del Made in Italy, Nord Ovest, Nord Est, Centro Italia, Abruzzo Molise, Campania e Puglia, e infine Basilicata, Calabria, Sicilia e Sardegna.",
   "gruppo": true
+ },
+ "MAPPA_1_MADE_IN_ITALY": {
+  "r": 0.992,
+  "durata": 62.24,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_2_NORD_OVEST": {
+  "r": 0.973,
+  "durata": 63.41,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_NORD_EST": {
+  "r": 1.0,
+  "durata": 50.52,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_CENTRO_ITALIA": {
+  "r": 0.991,
+  "durata": 77.47,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5_SUD_E_ISOLE": {
+  "r": 0.988,
+  "durata": 97.69,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "COMPITI": {
+  "r": 1.0,
+  "durata": 77.89,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
