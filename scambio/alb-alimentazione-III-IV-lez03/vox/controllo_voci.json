@@ -177,5 +177,12 @@
   "durata_s": 53.83,
   "bordo_fine": 0.0,
   "trascrizione": "Il glossario. Cariosside, il frutto secco dei cereali. Endosperma. La riserva di energia del chicco con l'amido. Glutine. Si forma da ialidina e glutenina, le proteine del frumento. Aburattamento. La separazione della farina. Dalle parti esterne del chicco. V, la forza della farina, cioè la capacità di trattenere la nidride carbonica. Alveografo, lo strumento che misura la forza V. Maillard, la reazione che dà aroma e colore bruno alla crosta del pane. Trafilatura. Il pasta. Assaggio della pasta attraverso fori di forme diverse. Pellagra, la malattia delle 3D, diarrea, dermatite e demenza. Solanina, la sostanza tossica della buccia e delle parti verdi della patata."
+ },
+ "COMPITI": {
+  "r": 0.995,
+  "durata": 90.15,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
