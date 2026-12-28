@@ -1,5 +1,7 @@
 > **Aggiornato il 28/12:** le sezioni «Consegna», «Misure», «Struttura» e «Cose NON verificate» qui sotto sono quelle della consegna precedente (video senza mappe e senza compiti): **le cifre (durate, pesi, LUFS, picchi) e le frasi «mappe assenti» / «compiti assenti» sono superate** dalla sezione «Mappe inserite 27/12» in fondo, che riporta le misure dei video nuovi.
 
+> **Aggiornato il 28/12:** le sezioni «Consegna», «Misure», «Struttura» e «Cose NON verificate» qui sotto sono quelle della consegna precedente (video senza mappe e senza compiti): **le cifre (durate, pesi, LUFS, picchi) e le frasi «mappe assenti» / «compiti assenti» sono superate** dalla sezione «Mappe inserite 27/12» in fondo, che riporta le misure dei video nuovi.
+
 # RAPPORTO · alb-cucina-III-IV-lez04 · Gastronomia internazionale 1 · Prof.ssa Caputi (modello Gonna)
 
 Una sola Parte, 52,9 min, 1920×1080 30 fps, 207 MB. Voci Kore e acquerelli arrivati dalla master il 16/12 (IMG_AP8 compreso).
@@ -38,6 +40,37 @@ Vedi `tabella_tagli.md`. Parole finali lette dal riconoscimento automatico (non 
 - Ritmo: nessuna card oltre 60 s calcolata a mano; schermata uguale oltre 90 s non misurata oltre al controllo rapido (nessuna >3 min).
 - Pronuncia dei nomi stranieri nelle voci (vedi 5).
 - Il tondo è ingrandito 2,1× dal 480p della registrazione (61 px → 124 px), qualità limitata dall'originale.
+
+## Mappe inserite 27/12 (e compiti 28/12) · Gastronomia internazionale
+Riconsegna con le mappe della docente (ridisegnate in vettoriale, colori BES, legenda, costruite riquadro per riquadro con la voce Kore) e con i **compiti** della docente (intro «Compiti» con jingle, un compito alla volta con il bordo giallo letto dalla voce Kore, riga di chiusura). Il resto del video è quello già consegnato, giuntato con dissolvenza di 0,4 s e `trans.wav` (due volte nei 4 s di mappa intera, per evitare pause mute oltre 2,5 s).
+
+### Dove sono le mappe
+- **Mappa 1** (Europa): dopo l'approfondimento 3.
+- **Mappa 5** (globalizzazione e cultura alimentare): dopo l'approfondimento 4 (la docente ne parla nell'argomento 4, quindi va prima della 2).
+- **Mappa 2** (area slava e mediterranea): dopo l'approfondimento 5.
+- **Mappa 3** (Asia): dopo l'approfondimento 6.
+- **Mappa 4** (Americhe): dopo l'approfondimento 8.
+Ogni scena: `trans.wav`, voce Kore da +1 s, un riquadro alla volta (giallo finché la voce lo dice), mappa intera ferma 4 s. Punti di taglio trovati sui fotogrammi (dissolvenza tra approfondimento e pillola); mai dentro la voce della docente.
+
+### Dichiarazioni
+- **Titoli scritti da noi** (nessuna mappa aveva la domanda); il riquadro centrale resta con le parole della docente.
+- **Colori BES:** pesca = centro; paglierino = titoli dei rami; menta = elenchi di piatti e prodotti; lilla = «Globalizzazione gastronomica» e sue voci (mappa 5); celeste non usato.
+- **Refusi corretti:** «Boeuf bourguignon» → «Bœuf bourguignon»; «Cevapcici» → «Ćevapčići». Titoli dei rami in maiuscolo/minuscolo.
+- **Sigle:** «BBQ ribs» resta così sullo schermo; la voce dice «BBQ cioè barbecue ribs». Da decidere se scrivere «BBQ (barbecue)» anche sullo schermo.
+- **Anomalie, non toccate:** Halva compare sia nella cucina slava sia nella mediterranea; Chimichurri (una salsa) è sotto «Carni»; le macroaree della mappa 1 non coincidono con la domanda del quiz 1 («Area Iberico-Atlantica…»).
+- **Da ascoltare per la pronuncia:** Ćevapčići, Bœuf, Smørrebrød, Jamón ibérico, Pastéis de Belém, Jiaozi e altri.
+- **Compiti:** testo esatto da `mappe/compiti_cucina_tecnologie.json`; nella voce «Costituzione… articolo nove» e simili sono scritti in lettere, parentesi sciolte con virgole; `compiti.json` nel ramo.
+
+### Misure
+- Parte 1: 52.9 → 60.2 min, 108363 fotogrammi attesi, 211 MB; mappe inserite 5; compiti sì. **controllo_rapido.py: ESITO OK**; LUFS -16.3, picco -1.1 dBTP; pause mute oltre 2,5 s: nessuna; nome docente nel piè di pagina: no; fasce sulle schede: no; schermate uguali oltre 3 min: nessuna. Foglio dei fotogrammi e json accanto al video.
+
+### Cosa NON è stato fatto o verificato
+- **Spiegone e mappa finale:** non inseriti. La docente non ha fatto una mappa unica (§6: non si inventa). Le proposte degli agenti di preparazione sono nel ramo `mappe-alb-cucina-III-IV-lez04` (`piano_inserimento.json`); decide la master.
+- **Dispensa:** non rifatta con le pagine delle mappe e dei compiti (il LEGGIMI non la chiedeva); il PDF delle mappe è a parte.
+- **Voci Kore:** generate e controllate dalla master. Io le ho trascritte con il riconoscimento automatico (modello multilingue), che sbaglia molte parole italiane: **non vale come confronto parola per parola**. L'ho usato solo per i tempi di ogni riquadro (inizio della frase, agganciato alle pause della voce). I tempi sono controllati sul foglio dei fotogrammi, non riquadro per riquadro.
+- **Confronto mappe con gli originali:** fatto a vista (ingrandimenti 2×) dall'agente di preparazione, non con un programma.
+- **Scheda dei compiti:** nella grafica compare il testo «centro studi TELESIO», non il logo.
+- Sincronia labbra/voce e timbro del docente: non toccati (il video originale è intatto, solo giuntato nei punti sotto).
 
 ## Mappe inserite 27/12 (e compiti 28/12) · Gastronomia internazionale
 Riconsegna con le mappe della docente (ridisegnate in vettoriale, colori BES, legenda, costruite riquadro per riquadro con la voce Kore) e con i **compiti** della docente (intro «Compiti» con jingle, un compito alla volta con il bordo giallo letto dalla voce Kore, riga di chiusura). Il resto del video è quello già consegnato, giuntato con dissolvenza di 0,4 s e `trans.wav` (due volte nei 4 s di mappa intera, per evitare pause mute oltre 2,5 s).
