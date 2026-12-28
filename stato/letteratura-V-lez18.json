@@ -1,14 +1,129 @@
 {
  "tag": "letteratura-V-lez18",
- "parti": {},
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA",
+   "video": "Letteratura_Lez18_Parte1_1080p.mp4",
+   "durata_s": 3031.1,
+   "durata": "50:31.1",
+   "fotogrammi": 90934,
+   "fotogrammi_attesi": 90934,
+   "peso_MB": 159.4
+  }
+ },
  "manca": "",
  "serve_master": [
   {
-   "quando": "28/12 17:35",
-   "testo": "Correzioni 28/12: serve la voce Kore COMPITI (nome COMPITI in testi_voci.json, ramo voci-letteratura-V-lez18): tutti i compiti in fila + riga finale. Appena arriva monto intro Compiti e compiti nel video."
+   "quando": "22/11 16:36",
+   "testo": "lez18: la mappa del prof di Montale ha 34 nodi: a 34 px non entra in uno schermo. La costruisco ramo per ramo con zoom (>=34 px) e alla fine mappa intera 4 s (testo piccolo). Se non va bene scrivetelo."
+  },
+  {
+   "quando": "22/11 17:37",
+   "testo": "lez18: aspetto le voci RMAP e RMAP2 (mappa del prof in 3 schermate, ramo voci-letteratura-V-lez18, richieste alle ~16:40 UTC). Senza la voce non chiudo la mappa. Tutto il resto è pronto: appena arriva assemblo (circa 25 min)."
+  },
+  {
+   "quando": "22/11 19:19",
+   "testo": "lez18: ricontrollate voi con controllo_severo.py (da noi non finisce). Residui da decidere: (1) tagliare o no il parlato sul montaggio a 9:01-9:10; (2) schede titolo/quiz/ripasso in blu scuro animato (§4) invece che bianche; (3) voce mappa RMAP3 da riascoltare (Le occasioni, Satura)."
+  },
+  {
+   "quando": "28/12 17:48",
+   "testo": "Correzioni 28/12: serve la voce Kore COMPITI (ramo voci-letteratura-V-lez18, testi_voci.json, nome COMPITI): tutti i compiti in fila + riga finale. Appena arriva monto intro Compiti e compiti nel video."
   }
  ],
  "domande_sara": [],
- "note": [],
- "aggiornato": "2026-12-28 17:35:06"
+ "note": [
+  {
+   "quando": "16/11 18:16",
+   "testo": "IN_REVISIONE: chat revisione 18 partita"
+  },
+  {
+   "quando": "16/11 23:25",
+   "testo": "consegna prevista 04:30 (ora italiana, 17/11). Ora: trascrizione e fotogrammi in corso"
+  },
+  {
+   "quando": "16/11 23:30",
+   "testo": "agg. 00:50 ITA: verifica D fatta (compiti ok, mappe nel video inventate -> da rifare, verifica 10 domande da produrre); trascrizioni in corso. consegna prevista 04:30"
+  },
+  {
+   "quando": "16/11 23:39",
+   "testo": "agg. 01:55 ITA: trascrizioni fatte; pagine del libro assenti nel video vecchio (7 pagine HD da inserire); mappe nel video erano inventate: voci R1-R6,RF inviate sul ramo voci; ora ricostruisco le slide. consegna prevista 04:30"
+  },
+  {
+   "quando": "16/11 23:45",
+   "testo": "agg. 02:00 ITA: 1a versione RAPPORTO_REVISIONE.md pushata su revisione-letteratura-V-lez18. Scoperto sfasamento strutturale argomenti 3-5 (quiz cambiano secondo). consegna prevista 04:30"
+  },
+  {
+   "quando": "16/11 23:59",
+   "testo": "agg. 03:00 ITA: slide nel modello pronte (74 pagine), pezzi del prof in montaggio, voci R ricevute. consegna prevista 04:30-05:00"
+  },
+  {
+   "quando": "16/11 23:59",
+   "testo": "CORREZIONE orario: ora italiana reale 00:59. Slide nel modello pronte, pezzi del prof in montaggio, voci R ricevute. consegna prevista 04:30"
+  },
+  {
+   "quando": "17/11 00:10",
+   "testo": "agg. 01:10 ITA: pezzi del prof D0-D2 montati, D3-D6 in codifica; PDF slide/mappe, quiz, verifica, compiti pronti; aspetto voci R3b/R4b/R6b. consegna prevista 04:30"
+  },
+  {
+   "quando": "17/11 07:27",
+   "testo": "08:27 ITA ripreso: consegna prevista 09:25 (ora italiana). Applico aggiornamenti 01:20-08:15 (card gialla sottile, transizioni+jingle, controlli)."
+  },
+  {
+   "quando": "17/11 07:31",
+   "testo": "08:31 ITA: rifatti con regole 01:20-08:15 (card gialla, jingle, transizioni, seme D0/D1 a fine frase); in codifica. consegna prevista 09:25"
+  },
+  {
+   "quando": "17/11 08:11",
+   "testo": "09:11 ITA: REVISIONATA, consegnata sul ramo revisione-letteratura-V-lez18 (durata 53:39,5 = 96585 fotogrammi; quiz 3,4,5 cambiano secondo, vedi rapporto §6). Punti non verificati: ascolto umano, true peak, voci R da riascoltare."
+  },
+  {
+   "quando": "17/11 17:19",
+   "testo": "18:19 ITA: ripresa: applico aggiornamento 08:45 (pronuncia: nomi come si pronunciano). Chiesta R6c (Ksènia, Drusilla). Aggiornamento ogni 20 min."
+  },
+  {
+   "quando": "17/11 17:40",
+   "testo": "18:40 ITA: riconsegnata con voce R6c (regola 08:45). Stessa durata/fotogrammi; jingle e picco rimisurati."
+  },
+  {
+   "quando": "22/11 16:35",
+   "testo": "correzioni 22/11: presa da revisione-letteratura-V-lez18 (chat lez18)"
+  },
+  {
+   "quando": "22/11 16:36",
+   "testo": "16:36 UTC: piano: 1 mappa sola BES (voce RMAP chiesta), card 40px, pause>2.5s, no già visto, PDF senza nome. Consegna prevista 19:15 UTC"
+  },
+  {
+   "quando": "22/11 16:44",
+   "testo": "16:44 UTC: slide nuove (card intere 40 px) pronte; codifica pezzi in corso; aspetto voce RMAP per la mappa. consegna prevista 19:15 UTC"
+  },
+  {
+   "quando": "22/11 17:08",
+   "testo": "17:08 UTC: 49 pezzi su 50 montati (card 40 px, pause tagliate, intro senza riquadro, no già visto); manca la mappa (aspetto voce RMAP2). Poi assemblaggio, controllo severo, PDF, consegna. Prevista 19:15 UTC"
+  },
+  {
+   "quando": "22/11 18:21",
+   "testo": "18:21 UTC: trovato e corretto sfasamento labbra dopo i tagli pause (1 fotogramma per taglio): rifaccio D2-D6 (~25 min), poi assemblo, controllo severo, consegna. Consegna prevista 19:25 UTC. Tutto il resto pronto (mappa 3 schermate con voce RMAP3, PDF, jingle OK, sync audio -0,015 s)."
+  },
+  {
+   "quando": "22/11 18:32",
+   "testo": "18:32 UTC: video definitivo assemblato (50:32,6, 90979 fotogrammi); controllo severo + agente indipendente in corso; sync audio -0,015 s, jingle 6/6, nessun fermo del prof. Consegna prevista 19:20 UTC"
+  },
+  {
+   "quando": "22/11 19:19",
+   "testo": "19:19 UTC REVISIONATA correzioni 22/11 fatte, durata 50:31,1 (90934 fotogrammi). ATTENZIONE: controllo_severo.py NON arrivato a esito (>40 min su questa macchina); fatto controllo con agente indipendente, difetti corretti e residui elencati in RAPPORTO §2 (residuo montaggio del prof a 9:01, tratti lunghi senza card accesa, schede su fondo bianco, VER->SFIN tagli secchi). Quiz 3,4,5 cambiano secondo (rapporto §5)."
+  },
+  {
+   "quando": "23/11 13:07",
+   "testo": "23/11 riparto: correzioni respinta master (quiz/titoli blu animato, schede mute, finale con sigla diritti, pause oltre 2,5 s, taglio 9:01-9:10). Controllo rapido in corso."
+  },
+  {
+   "quando": "23/11 13:52",
+   "testo": "REVISIONATA correzioni 22/11 fatte (riconsegna 23/11): schede titolo/quiz/ripasso/verifica/compiti in blu scuro animato, nessuna scheda muta (sottofondo), sigla finale kit + intro Compiti, taglio parlato sul montaggio 9:01-9:10. controllo_rapido ESITO OK, durata 49:57,9, -16,1 LUFS. Foglio e json sul ramo."
+  },
+  {
+   "quando": "05/12 23:59",
+   "testo": "Riconsegna 06/12 00:59 (ora italiana), commit 51cd1ee, file Letteratura_Lez18_Parte1_1080p.mp4: tolte le 15 schede blu di 0,5 s tra le slide (dissolvenza diretta, voce invariata), t_verifica=2974,833 nella scheda. controllo_rapido ESITO OK, foglio e json sul ramo."
+  }
+ ],
+ "aggiornato": "2026-12-28 17:48:54"
 }
