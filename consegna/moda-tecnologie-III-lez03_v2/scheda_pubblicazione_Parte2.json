@@ -1,37 +1,37 @@
 {
  "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
  "titolo": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda · Filatura · Parte 2",
- "durata_s": 3189.23,
+ "durata_s": 3494.1,
  "argomenti": [
   {
    "n": 6,
    "titolo": "Filati per maglieria, cucirini e ricamo",
    "inizio_s": 91.4,
-   "quiz_s": 800.833
+   "quiz_s": 878.133
   },
   {
    "n": 7,
    "titolo": "La titolazione",
-   "inizio_s": 812.8,
-   "quiz_s": 1158.267
+   "inizio_s": 890.1,
+   "quiz_s": 1305.4
   },
   {
    "n": 8,
    "titolo": "Il controllo di qualità dei filati",
-   "inizio_s": 1170.233,
-   "quiz_s": 1832.533
+   "inizio_s": 1317.366,
+   "quiz_s": 1979.666
   },
   {
    "n": 9,
    "titolo": "La sicurezza sul lavoro in filatura",
-   "inizio_s": 1844.5,
-   "quiz_s": 2713.6
+   "inizio_s": 1991.633,
+   "quiz_s": 2943.433
   },
   {
    "n": 10,
    "titolo": "Campionari e analisi dei difetti",
-   "inizio_s": 2725.567,
-   "quiz_s": 3059.5
+   "inizio_s": 2955.4,
+   "quiz_s": 3289.333
   }
  ],
  "quiz": {
@@ -310,5 +310,22 @@
     }
    ]
   }
- }
+ },
+ "mappe": [
+  {
+   "n": 1,
+   "inizio_s": 776.433,
+   "durata_s": 77.3
+  },
+  {
+   "n": 2,
+   "inizio_s": 1206.833,
+   "durata_s": 69.833
+  },
+  {
+   "n": 3,
+   "inizio_s": 2831.767,
+   "durata_s": 82.7
+  }
+ ]
 }

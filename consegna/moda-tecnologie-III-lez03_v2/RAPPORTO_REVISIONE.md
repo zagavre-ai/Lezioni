@@ -56,3 +56,33 @@ Immagini: 10 su 10 (1376×768, acquerelli, risoluzione generata dalla master). L
 - Parte 2: controllo_rapido ESITO OK (nessuna pausa muta, −16,9 LUFS, −3,7 dBTP), fotogrammi 95677 = 3189,23 s × 30, scatto dei quiz Q6–Q10 entro 0,015 s. Sottotitoli, timeline e scheda di pubblicazione della Parte 2 rigenerati sul video finale; dispensa della Parte 2 rigenerata.
 - Il controllo separato §11 è quello della v1 (leggero, su fogli e file); sulla v2 non è stato ripetuto da un agente separato: cambia una sola scheda.
 - Voce VERIFICA_INTRO non riascoltata.
+
+## Mappe inserite 27/12
+Le mappe ritrovate dalla prof (PNG in `mappe/tecnologie/`, ramo `mappe-caputi-27-12`, **non modificati**) sono state ridisegnate in vettoriale con i colori BES (legenda in alto a destra, testo ≥ 34 px, stesse parole e stessa struttura della prof) e inserite nelle Parti già consegnate **alla fine del loro argomento, prima della pillola di ripasso**. Ogni mappa si costruisce riquadro per riquadro con la voce Kore (riquadro in giallo finché la voce parla) e alla fine resta ferma 3,6 s (+ dissolvenze). Voci generate dalla master (`vox/MAPPA_*.wav`), testi su `voci-<tag>`.
+
+| Mappa | Parte | Minuto nel video nuovo | Durata scena | Durata voce | Titolo (domanda, scritto da noi con parole della prof) |
+|---|---|---|---|---|---|
+| 1 | Parte 1 | 10:22 | 71 s | 65 s | Che cos'è la filatura e quali sono i suoi cicli di lavorazione? |
+| 2 | Parte 1 | 34:19 | 61 s | 55 s | Quali sono i filatoi, i finissaggi e le tipologie di filato? |
+| — | Parte 1 | durata totale 56.3 → 58.5 min | | | |
+| 3 | Parte 2 | 12:56 | 77 s | 71 s | Che cos'è la torsione e come si classificano i filati? |
+| 4 | Parte 2 | 20:06 | 70 s | 64 s | Quali sono i filati fantasia e come si misura la titolazione? |
+| 5 | Parte 2 | 47:11 | 83 s | 77 s | Come si controlla la qualità dei filati e come si garantisce la sicurezza sul lavoro? |
+| — | Parte 2 | durata totale 53.2 → 57.0 min | | | |
+
+**Come è stato montato.** Il docente non è stato ricodificato: le Parti consegnate sono tagliate ai fotogrammi chiave ai confini di scena e la scena mappa è inserita con copia dei flussi (video e audio originali invariati; solo l'audio è stato rimosso da capo con normalizzazione lineare a −16 LUFS per rientrare nelle norme). Tagli sempre fra due scene, mai dentro una frase del docente. Timeline, `.vtt` (cue delle mappe dal testo delle voci), scheda di pubblicazione rigenerati con i tempi nuovi.
+
+**Controllo rapido (ESITO sul video finale):**
+- Parte 1: OK (-16.1 LUFS, picco -2.1 dBTP, nessuna pausa muta oltre 2,5 s)
+- Parte 2: OK (-16.0 LUFS, picco -2.2 dBTP, nessuna pausa muta oltre 2,5 s)
+Foglio dei fotogrammi guardato per ogni Parte.
+
+**PDF delle mappe:** `Mappe_Tecnologie_Lez3.pdf`, A4 orizzontale, vettoriale, copertina con «MAPPE», materia e titolo, nessun nome del docente.
+
+**Refusi / anomalie / dubbi:** vedi l'appendice qui sotto (`RAPPORTO_MAPPE_27-12.md`). Le espansioni di sigle messe nelle voci per la regola «sigle spiegate» e non presenti nel materiale della prof sono segnalate là e già scritte alla master.
+
+**Non verificato:** ascolto delle voci (pronuncia dei nomi stranieri); confronto «al millesimo» delle mappe da una sessione diversa; i sottotitoli delle mappe sono costruiti dal testo delle voci e non da ASR sul video finale; la dispensa A4 non è stata cambiata (non contiene le mappe, che sono nel PDF a parte); spiegone e mappa finale della lezione non rifatti (nessun ordine in tal senso).
+
+## Compiti (28/12)
+In fondo alla Parte 2, dopo la sigla finale con l'avviso dei diritti: intro «Compiti» di 3,5 s con jingle, poi le 5 domande della prof (parole esatte di `compiti.json`) lette dalla voce Kore (una sola voce `COMPITI`, generata dalla master) una alla volta con il bordo giallo, tempi presi dalla trascrizione della voce (copertura 0,989); chiude la riga «Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti». Titolo di `compiti.json`: «Filatura» (tolto «Lezione 3»). Timeline (COMPITI_INTRO, COMPITI), `.vtt` (cue dai testi) e scheda rifatti. La Parte 2 dura ora 58,2 min (compiti compresi). Il testo della voce non è stato riascoltato da me.
+**Parte 1:** è la stessa della consegna precedente con le sole mappe aggiunte (video in questa cartella). Segnalazioni della lez02/04 sul PDF mappe non valgono qui.
