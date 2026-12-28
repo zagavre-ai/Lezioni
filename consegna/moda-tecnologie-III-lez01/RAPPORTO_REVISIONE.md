@@ -69,3 +69,34 @@ Parte 3 ricodificata solo per la scena compiti. Rifatti su di essa: controllo ra
 - **Controllo rapido:** −16,7 LUFS, −1,2 dBTP, nessun nome del docente nel piè di pagina, nessuna scheda con fasce, nessuna schermata ferma oltre 3 min. **ESITO DA CORREGGERE per un solo motivo, che c'era già prima e non riguarda la coda: 35 pause mute oltre 2,5 s dentro le schede quiz** (16:19–20:09, 32:53–37:21, 41:37–45:49). Nella coda nuova non c'è nessuna pausa muta. Per correggerle serve toccare le schede quiz (rimontaggio): decide la master.
 - **Non fatto / non verificato:** dispensa A4 e PDF delle mappe **non rigenerati** (le pagine dei compiti della dispensa restano quelle vecchie); controllo dell'agente separato non ripetuto; la coda l'ho guardata sul foglio e su 8 fotogrammi, non ascoltata.
 - Sottotitoli: aggiunti i blocchi dei compiti e della riga finale (voce Kore) in fondo al `.vtt`.
+
+## Correzioni 28/12 (chat di correzione, Tecnologie lez. 1)
+Consegna nuova: file `_v2` (video a pezzi da 90 MB, `.vtt`, `timeline_ParteN_v2.json`, `scheda_pubblicazione_ParteN_v2.json`, `soste_moda-tecnologie-III-lez01-pN.json`, `SHA256SUMS_v2.txt`, `SHA256_interi_v2.txt`, controllo rapido e foglio dei fotogrammi delle 3 Parti). I vecchi video e i vecchi json non `_v2` sono stati tolti dal ramo (restano nella storia git). Le parole del docente non sono state toccate.
+
+### 1) Risposte visibili nei quiz e nella verifica — FATTO
+- **Verificato prima su fotogrammi:** vero. In ogni domanda (P1 520–567 s, P2, P3 e le 20 domande della verifica) dopo la pausa muta la risposta giusta si colorava di verde con «✓ Risposta X» e la spiegazione, e **anche la voce Kore leggeva la risposta e la spiegazione**.
+- **Correzione:** in ogni scheda domanda (QD* e QT_*: 70 schede in tutto, cioè P1 20 domande dei quiz, P2 20, P3 10 più le 20 della verifica) si è tenuto solo il tratto «domanda + risposte lette dalla voce», fino a 1,5 s dopo l'ultima parola; si è tolto tutto il resto (pausa muta, risposta verde, spiegazione parlata). Sorgenti delle scene non nel ramo: le schede non sono state ridisegnate, sono state **accorciate nel montaggio** (stessa grafica, stesse voci). Il passaggio alla scheda dopo è una dissolvenza di 0,4 s verso il suo primo fotogramma pulito.
+- **Montaggio:** il docente e tutte le altre schede sono copiati senza ricodifica (stream copy tra fotogrammi chiave); si sono ricodificati (x264 veryfast CRF 19, stesso profilo) solo i tratti con le schede quiz/verifica. Audio: tolti gli stessi intervalli dalla traccia e riscritta una sola volta in AAC 192k 48 kHz (una generazione AAC in più sul parlato del docente, campioni identici). Fotogrammi = durata × 30 (88 392 / 82 203 / 78 671).
+- **Prova finale:** analisi a 5 fotogrammi al secondo di tutte le schede QD*/QT_* dei tre video nuovi (7 108 fotogrammi): nessun fotogramma con la scheda verde della risposta (massimo 328 pixel «verdi» su 20 736, uguale al rumore di fondo; la risposta ne ha più di 4 000). Guardati a occhio i fotogrammi di P1 domanda 1 (domanda, risposte, dissolvenza, domanda successiva).
+
+### 2) Schede quiz mute oltre 5 s — FATTO (insieme al punto 1)
+- Prima: 6,0–6,5 s su ogni domanda; verifica P3 8,6–9,0 s. Ora: dopo l'ultima parola della voce restano 1,5 s di silenzio + al massimo 0,8 s di attacco della voce della scheda dopo, quindi **nessuna pausa muta oltre 2,5 s nelle schede quiz e nella verifica** (misurato con silencedetect −45 dB, 2,5 s sui tre video nuovi).
+- Restano pause mute di 2,8–4,2 s **fuori dai quiz** (non bloccanti, non toccate): sulle schede di mappa/ripasso, es. P1 7:51 (3,7), 8:35 (3,0), 21:16, 22:02, 32:34, 33:22, 46:03, 46:45; P2 11:04, 12:00, 21:03, 21:45, 31:27, 32:07, 42:54, 43:42; P3 16:19, 16:59, 31:11, 32:01, 38:03 (4,2 s). Sono la mappa intera ferma 4 s voluta dalla regola §6, quindi `controllo_rapido.py` segna ancora DA CORREGGERE per questo solo motivo (vedi sotto).
+- Nessuna voce nuova serve: non è stato scritto nessun `testi_voci.json` e non è stata mandata nessuna richiesta di voci alla master.
+- **Soste della pagina (la durata delle Parti è cambiata):** scritte in `soste_moda-tecnologie-III-lez01-p1/p2/p3.json` (t = inizio scheda Q + 1,8 s). Verificato con un fotogramma per ciascuno dei 11 tempi: cadono tutti sulla scheda blu «Quiz» (per VF la scheda «Verifica finale» da 20 domande).
+  - P1: Q1 519,333 · Q2 1326,767 · Q3 2006,766 · Q4 2810,234
+  - P2: Q5 724,733 · Q6 1309,333 · Q7 1931,6 · Q8 2627,0
+  - P3: Q9 1023,933 · Q10 1925,834 · VF 2289,334
+- **Durate nuove:** P1 2946,4 s (49,1 min, era 3393,1), P2 2740,1 s (45,7 min, era 3156,4), P3 2622,37 s (43,7 min, era 3165,4). Ogni Parte ora è sotto i 50 minuti perché le schede quiz sono più corte: se la master vuole 50–60 minuti per Parte va deciso a livello di divisione degli argomenti (io non ho spostato nulla).
+- Scatto del jingle quiz a +0,5 s: invariato (schede Q non toccate), misurato sui 11 Q/QT: scarto 0,000 s in P1 e P2, 0,021 s in P3 (stesso valore del file precedente, dovuto allo sfasamento di 21 ms del video del file originale di P3; mantenuto uguale con lo stesso offset del video, quindi sincronia docente invariata).
+- Sottotitoli: il vecchio `.vtt` non conteneva cue nelle schede quiz; sono stati solo spostati i tempi dei cue dopo i tagli (nessun cue perso: 390, 310, 297).
+
+### Cosa NON è stato fatto / non verificato
+- **Dispensa A4 e PDF mappe non rigenerati**: la dispensa mostra ancora le pagine quiz con la risposta verde («✓ Risposta C» e spiegazione, 20 pagine in P1, 20 in P2, 10 + la verifica in P3). È lo stesso difetto del video: serve sostituire quelle pagine con il fotogramma «domanda + risposte» del video nuovo. Decide la master.
+- Nelle schede quiz restano le migliorie non toccate (titolo su due righe che copre la prima risposta, ecc.).
+- Non rifatto l'ascolto del parlato e non ripetuto il controllo separato sul contenuto; solo il controllo rapido, il controllo dell'assenza delle risposte, delle pause, del jingle e dei fotogrammi.
+
+### Controllo rapido sui video `_v2` (aperti e guardati i fogli delle Parti 1 e 3; il foglio della Parte 2 è consegnato, non guardato a occhio)
+- P1 49,11 min, 159 MB, −16,6 LUFS, −1,9 dBTP · P2 45,67 min, 165 MB, −16,5 LUFS, −1,3 dBTP · P3 43,71 min, 160 MB, −16,8 LUFS, −1,9 dBTP; 1920×1080, 30 fps.
+- **ESITO DA CORREGGERE per un solo motivo, non bloccante e non toccato:** pause mute di 2,8–4,2 s su mappe/ripassi (P1 8, P2 8, P3 5). Nessuna pausa nelle schede quiz/verifica, nessun nome nel piè di pagina, nessuna scheda con fasce, nessuna schermata ferma oltre 3 minuti, titolo in copertina 10/11 parole (come prima).
+- Sui fogli le schede quiz/verifica mostrano domanda e risposte senza evidenza della risposta giusta.
