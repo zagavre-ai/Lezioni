@@ -1,0 +1,156 @@
+{
+ "A2_APPROF_2": {
+  "r": 1.0,
+  "durata": 32.6,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A2_PILLOLA_CLASSIFICAZIONE": {
+  "r": 1.0,
+  "durata": 33.68,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A3_APPROF_1": {
+  "r": 1.0,
+  "durata": 42.18,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A3_APPROF_2": {
+  "r": 1.0,
+  "durata": 42.88,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A3_APPROF_3": {
+  "r": 0.991,
+  "durata": 45.25,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A3_PILLOLA_CONSERVAZIONE": {
+  "r": 1.0,
+  "durata": 33.38,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A4_APPROF_1": {
+  "r": 0.983,
+  "durata": 45.87,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A4_APPROF_2": {
+  "r": 1.0,
+  "durata": 39.11,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A4_PILLOLA_NUTRIZIONE": {
+  "r": 1.0,
+  "durata": 32.16,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A5_APPROF_1": {
+  "r": 1.0,
+  "durata": 36.75,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A5_APPROF_2": {
+  "r": 1.0,
+  "durata": 47.53,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A5_PILLOLA_ITTICI": {
+  "r": 1.0,
+  "durata": 39.28,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A6_APPROF_1": {
+  "r": 0.99,
+  "durata": 42.79,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A6_APPROF_2": {
+  "r": 0.984,
+  "durata": 44.63,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "A6_PILLOLA_MOLLUSCHI": {
+  "r": 0.986,
+  "durata": 34.83,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_2": {
+  "r": 1.0,
+  "durata": 61.31,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4": {
+  "r": 1.0,
+  "durata": 58.3,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5": {
+  "r": 0.97,
+  "durata": 38.19,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "Z1_GLOSSARIO": {
+  "r": 1.0,
+  "durata": 81.78,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "Z2_RIPASSO_FINALE": {
+  "r": 0.993,
+  "durata": 65.42,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "Z3_COMPITI": {
+  "r": 0.991,
+  "durata": 91.41,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "Z4_SPIEGONE_PARTE2": {
+  "r": 1.0,
+  "durata": 80.68,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ }
+}
