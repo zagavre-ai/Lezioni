@@ -184,5 +184,54 @@
   "modello": "gemini-3.8-flash-lite-tts",
   "bordo_50ms": 0.0,
   "esito": "OK"
+ },
+ "MAPPA_1_COME_SI_CLASSIFICANO_I_CEREA": {
+  "r": 0.98,
+  "durata": 36.59,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_2_QUAL_E_L_ANATOMIA_DEL_CHICCO": {
+  "r": 1.0,
+  "durata": 34.41,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_CHE_COSA_SONO_IL_FRUMENTO_GL": {
+  "r": 0.973,
+  "durata": 67.77,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_COME_SI_FANNO_IL_PANE_E_LA_P": {
+  "r": 0.964,
+  "durata": 50.32,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5_QUALI_SONO_I_TUBERI": {
+  "r": 1.0,
+  "durata": 25.47,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_FINALE": {
+  "r": 1.0,
+  "durata": 15.28,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "SPIEGONE_MAPPE": {
+  "r": 1.0,
+  "durata": 12.74,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
