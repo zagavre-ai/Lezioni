@@ -33,6 +33,10 @@
   {
    "quando": "28/12 05:44",
    "testo": "COMPITI Lab 2: nella release moda-laboratori-III-IV-materiale c'e' COMPITI...zip con 'Lezione 2_ Sartoria.pdf' (5 domande). Ho aggiunto in fondo a testi_voci.json di voci-moda-laboratori-III-IV-lez02 la voce COMPITI (le 5 domande con le parole esatte della prof + riga finale 'Svolgi i compiti qui sotto e premi Consegna...'): serve da generare. Uso COMP1 ('Ora passa ai compiti') per l'intro. Il video di Lab 2 non aveva la coda compiti: la aggiungo dopo la sigla finale. NOTA: anche Lab 1 (gia' su Vimeo) non ha compiti: nello stesso zip c'e' 'Lezione 1_ Modellistica.pdf' con 5 domande; se vuoi li aggiungo dopo."
+  },
+  {
+   "quando": "28/12 06:03",
+   "testo": "Lab 2 riconsegnata su revisione-lez02 con mappe (P1 e P2 ESITO OK) e compiti.json. Controllo inizio voci MAPPA: la trascrizione di tutte e 5 comincia con il titolo/domanda del testo (verificato col riconoscimento, non a orecchio). Manca solo la voce COMPITI per la coda nel video: appena c'e' la inserisco e riconsegno la sola Parte 2."
   }
  ],
  "domande_sara": [],
@@ -60,7 +64,15 @@
   {
    "quando": "27/12 20:02",
    "testo": "mappe: grafica vettoriale pronta, in attesa voci Kore"
+  },
+  {
+   "quando": "28/12 06:03",
+   "testo": "28/12 mappe inserite P1, controllo rapido OK"
+  },
+  {
+   "quando": "28/12 06:03",
+   "testo": "28/12 mappe inserite P2 OK + compiti.json. MANCA coda compiti nel video: attendo voce COMPITI (testo su voci-lez02). Non fatto: agente separato §11, ascolto voci"
   }
  ],
- "aggiornato": "2026-12-28 05:44:20"
+ "aggiornato": "2026-12-28 06:03:39"
 }
