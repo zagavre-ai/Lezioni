@@ -1,6 +1,6 @@
 # Esiti · Controllo finale A · Mazzotti (28/12/2026)
 
-Aggiornato: 28/12 15:01 UTC · lezioni controllate: 11 · PRONTE 0 · MIGLIORIE 9 · BLOCCANTI 2
+Aggiornato: 28/12 15:40 UTC · lezioni controllate: 36 · PRONTE 6 · MIGLIORIE 26 · BLOCCANTI 4
 
 ## Cosa ho verificato e cosa no
 **Come ho controllato.** Ogni Parte è stata guardata sul video caricato su Vimeo (quello che vedono gli alunni, `CFG.vimeo` della pagina su `gh-pages`), in versione 720p (non il file 1080p del ramo `revisione`). Quindi il peso del file e i 1080p **non** sono stati misurati; i px delle scritte sono letti dal 720p.
@@ -159,3 +159,269 @@ DIFETTI:
 DIFETTI BLOCCANTI: nessuno
 VERIFICATO: durata video = pagina (2065,6 s); LUFS −16,1, nessuna pausa muta, nessuna scheda bianca, nessuna schermata ferma oltre 139 s (copertina con introduzione docente ~2 min 40 s, sotto i 3 minuti), nessun nome docente nel piè di pagina, nessuna scheda con fasce; soste Q1-Q4 su scheda QUIZ dell'argomento giusto, VF su «Verifica finale – La comunicazione»; nessuna risposta mostrata; copertina con titolo esatto, senza riquadro docente all'inizio, poi docente 4:3 con fascia gialla; max 3 card per slide, testo leggibile; approfondimento animato e pillola per tutti i 4 argomenti; glossario animato; 4 compiti; nessun numero di lezione.
 NON VERIFICATO: parole tagliate, sincrono, timbro, voci Kore, nome docente detto, bordo giallo a tempo, jingle, costruzione ramo per ramo delle mappe, ripasso finale argomento per argomento (non campionato), sottotitoli.
+
+---
+
+RIGA: Psicologia · Lez. 12 · La psicologia sociale · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 intera lezione] MIGLIORIA (da verificare) · Nessun approfondimento animato rilevato: né nei 24 fotogrammi (campione ogni ~2 min 40 s) né in struttura.json, dove nelle altre lezioni gli approfondimenti compaiono come schede scure e qui compaiono solo le pillole di ripasso (argomenti 1-4). Probabile mancanza dell'«almeno un approfondimento per argomento» (non dimostrabile con certezza dai soli fotogrammi).
+- [P1 intera lezione] MIGLIORIA (lieve) · La pillola di ripasso dell'argomento 5 (L'influenza sociale) non è stata rilevata (struttura.json ne segna 4 su 5; dopo la mappa a 60:07 si passa al quiz Q5 a 60:36).
+- [P1 62:28-62:43] MIGLIORIA (lieve) · Dopo la sigla finale «Grazie per l'attenzione» si passa direttamente ai compiti, senza scheda intro «Compiti» di ~3,5 s distinguibile; la riga di chiusura «Svolgi i compiti… Consegna» è presente a 64:06.
+- [P1 41:25 e altre soste Q] MIGLIORIA (lieve) · Subito dopo la sosta il fotogramma mostra la scheda quiz in sovrapposizione con «PAUSA DEL VIDEO · QUIZ» (titoli accavallati, es. «Quiz 3 / I pregiudizi»). La sosta a t è sulla scheda giusta.
+- [P1 intera lezione] MIGLIORIA (da verificare) · Mappe del docente per argomenti 2, 4, 5 e come mappa finale (stereotipi, attribuzione, influenza sociale); nessuna per gli argomenti 1 e 3 nel campione.
+DIFETTI BLOCCANTI: nessuno
+VERIFICATO: durata video = pagina (3848,0 s, ~64 min: una sola Parte, nel limite dei 65); LUFS −16,0, picco −1,8, nessuna pausa muta, nessuna scheda bianca, nessuna schermata ferma oltre 98 s, nessun nome docente nel piè di pagina, nessuna scheda con fasce; soste Q1-Q5 su scheda QUIZ dell'argomento giusto, VF su «Verifica finale – La psicologia sociale»; nessuna risposta mostrata; copertina con titolo esatto, senza riquadro docente all'inizio (poi docente 4:3 con fascia gialla); max 3 card per slide, testo leggibile; pillole in blu scuro a tutto schermo; mappe con legenda; glossario; sigla finale; 4 compiti con riga «Consegna»; nessun numero di lezione.
+NON VERIFICATO: parole tagliate, sincrono, timbro, voci Kore, nome docente detto, bordo giallo a tempo, jingle, costruzione ramo per ramo delle mappe, ripasso finale argomento per argomento, sottotitoli.
+
+---
+
+RIGA: Psicologia · Lez. 13 · Il mondo del lavoro · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 formato] MIGLIORIA · Frequenza 29,97 fps (30000/1001) invece di 30 fps esatti, segnalata come ERRORE dal controllo rapido; nelle altre lezioni controllate il video è 30/1. Da far verificare alla master sul file di consegna (potrebbe dipendere dalla ricodifica Vimeo).
+- [P1 11:01, 16:13, 24:31, 34:51] MIGLIORIA · Le schede delle soste Q1-Q4 sono generiche («QUIZ – Argomento N · 5 domande») su sfondo blu/verde diverso dalle altre lezioni, senza il titolo dell'argomento; la corrispondenza per numero è corretta (Argomento 1-4), ma manca il titolo dell'argomento previsto.
+- [P1 36:51-38:14] MIGLIORIA (lieve) · Dopo la sigla finale (scheda nera con linea animata e avviso dei diritti) i compiti partono senza scheda intro «Compiti» di ~3,5 s distinguibile; a 38:08 il campione cade su uno schermo vuoto (sfondo senza testo) prima della riga finale «Svolgi i compiti… Consegna».
+- [P1 intera lezione] MIGLIORIA (da verificare) · Una sola mappa del docente («Come può essere definito il concetto di "lavoro"?», 10:22, argomento 1); nessuna per gli altri argomenti né mappa finale; coerente con «solo mappe del docente», da confermare.
+DIFETTI BLOCCANTI: nessuno
+VERIFICATO: durata video = pagina (2296,9 s); LUFS −16,7 (entro ±1), picco −1,5, nessuna pausa muta oltre 2,5 s, una scheda bianca di 2 s a 0:24 (non oltre 2 s), nessun nome docente nel piè di pagina, nessuna scheda con fasce; soste Q1-Q4 su scheda QUIZ dell'argomento giusto (per numero), VF su «Verifica di sbarramento»; nessuna risposta mostrata; copertina con titolo esatto, senza riquadro docente all'inizio, poi docente 4:3 con fascia gialla; max 3 card per slide, testo leggibile; approfondimenti animati (3 visti), pillole, ripasso finale argomento per argomento, glossario, 4 compiti; nessun numero di lezione.
+NON VERIFICATO: parole tagliate, sincrono, timbro, voci Kore, nome docente detto, bordo giallo a tempo, jingle, costruzione ramo per ramo della mappa, sottotitoli.
+
+---
+
+RIGA: Psicologia · Lez. 14 · Il lavoro: relazioni umane e aspetti critici · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 0:45-1:30] MIGLIORIA (lieve) · Copertina: titolo scritto tutto in maiuscolo («IL LAVORO: RELAZIONI UMANE E ASPETTI CRITICI») anziché come il titolo esatto «Il lavoro: relazioni umane e aspetti critici»; la seconda riga arriva fino a pochi pixel dal riquadro del docente (non sotto, ma al limite).
+- [P1 22:18, 25:53] MIGLIORIA · Approfondimenti «Tre stili di direzione» e «Reti di Bavelas» su fondo bianco: una sola barra gialla in alto e tre piccole icone, tutto il resto dello schermo vuoto (nei fotogrammi campionati), senza voce visibile a schermo.
+- [P1 41:45-41:57] MIGLIORIA (da verificare) · Sigla finale con avviso dei diritti: struttura.json segna il testo dei diritti a 41:45 per 12 s, ma nei fotogrammi di coda campionati (VF a 41:46 e intro «COMPITI» a 41:55) non è visibile; da confermare. Intro «Compiti» presente; 4 compiti presenti con riga finale «Svolgi i compiti… Consegna» (42:48).
+- [P1 10:15, 19:41, 24:15, 27:31, 33:26, 38:51, 41:48] MIGLIORIA (lieve) · Dopo ogni sosta il fotogramma mostra la scheda quiz in sovrapposizione con titoli fantasma (testo accavallato); la sosta a t è sulla scheda giusta.
+- [P1 intera lezione] MIGLIORIA (da verificare) · Nessuna mappa per i singoli argomenti: una sola mappa del docente a fine lezione (41:10, «Che cos'è la psicologia del lavoro e quali sono i suoi ambiti di applicazione?»), costruita ramo per ramo (visibili 3 stadi); coerente con «solo mappe del docente», da confermare.
+DIFETTI BLOCCANTI: nessuno
+VERIFICATO: durata video = pagina (2570,7 s); LUFS −16,6, picco −4,8, nessuna pausa muta, nessuna scheda bianca, nessuna schermata ferma, nessun nome docente nel piè di pagina, nessuna scheda con fasce; soste Q1-Q6 su scheda QUIZ dell'argomento giusto, VF su «Verifica – Verifica di sbarramento»; nessuna risposta mostrata; docente 4:3 con fascia gialla e introduzione animata senza riquadro all'inizio; max 3 card per slide, testo leggibile; pillole di ripasso per tutti i 6 argomenti; ripasso finale; glossario non campionato; 4 compiti con intro «Compiti»; nessun numero di lezione.
+NON VERIFICATO: parole tagliate, sincrono, timbro, voci Kore, nome docente detto, bordo giallo a tempo, jingle, glossario, sottotitoli.
+
+---
+
+RIGA: Psicologia · Lez. 15 · La ricerca nelle scienze umane: principi e procedure · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 47:19-47:34] MIGLIORIA (lieve) · Dopo la sigla finale «Grazie per l'attenzione» (47:19) si passa direttamente al «Primo compito» senza scheda intro «Compiti» di ~3,5 s distinguibile nei fotogrammi campionati; i 4 compiti ci sono, uno alla volta, con riga finale «Svolgi i compiti… Consegna» (48:57).
+- [P1 17:20, 29:35, 43:53] MIGLIORIA (lieve) · Mappe: testo dei riquadri stimato attorno a 30 px a 1080p (verificato con ingrandimento a 29:35), poco sotto i 34 px; etichette delle frecce più piccole; legenda a 5 colori presente. La mappa di 17:20 è campionata con un solo ramo.
+- [P1 10:46-12:56] MIGLIORIA (indizio) · struttura.json segna un tratto quasi fermo di 130 s (e 152 s sulla copertina iniziale, entro i 3 min): possibile una card sola accesa oltre 60 s; nei fotogrammi a 11:13 e 13:16 le slide sono diverse, quindi non confermato.
+DIFETTI BLOCCANTI: nessuno
+VERIFICATO: durata video = pagina (2939,2 s); LUFS −16,5, picco −2,5, nessuna pausa muta, nessuna scheda bianca, nessun nome docente nel piè di pagina, nessuna scheda con fasce; soste Q1-Q3 su scheda QUIZ dell'argomento giusto, VF su «Verifica finale» (10 domande, 80%); nessuna risposta mostrata; copertina con titolo esatto, senza riquadro docente nei primi secondi, poi docente 4:3 con fascia gialla; slide «Di cosa parliamo» con voce che evidenzia; max 3 card per slide, testo leggibile; approfondimenti animati (6), ripassi rapidi, mappe del docente (3), ripasso finale, glossario, sigla finale, 4 compiti; nessun numero di lezione.
+NON VERIFICATO: parole tagliate, sincrono, timbro, voci Kore, nome docente detto, bordo giallo a tempo, jingle, costruzione ramo per ramo delle mappe, sottotitoli.
+
+---
+
+RIGA: Psicologia · Lez. 16 · La statistica: «misurare» i fenomeni · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 audio] MIGLIORIA · Picco a −0,5 dBTP (limite −1 dBTP): superamento di 0,5 dB, segnalato come ERRORE dal controllo rapido; LUFS −16,0 corretto.
+- [P1 24:18, 26:06, 29:42] MIGLIORIA · Immagini del docente (tabelle «numero di libri letti» e curva di Gauss) piccole dentro una card larga: le scritte nell'immagine (intestazioni di colonna, valori, etichette «bianca ascendente/discendente») sono illeggibili a dimensione normale.
+- [P1 42:02-43:10] MIGLIORIA · Compiti: testo piccolo (stima ~22-24 px a 1080p, etichette «COMPITO N» ancora più piccole), più piccolo che nelle altre lezioni; riga finale «Svolgi i compiti… Consegna» presente (43:10).
+- [P1 41:32-41:47] MIGLIORIA · Manca la sigla finale con l'avviso dei diritti e la scheda intro «Compiti» di ~3,5 s: dopo la scheda «Ultima tappa – Verifica finale» (41:32) si passa direttamente alla slide «Svolgi e consegna» con i 4 compiti.
+- [P1 43:00] MIGLIORIA (probabile falso positivo) · Il controllo rapido segnala il nome del docente nel piè di pagina a 43:00; nei fotogrammi a 43:04 e 43:10 la coda mostra solo la riga «arrivano al docente nel tuo quaderno dei compiti» e nessun nome: da non considerare, salvo conferma.
+- [P1 24:30-26:00, 32:30, 37:30] MIGLIORIA (indizio) · tratti quasi fermi di 83 e 90 s (24:16 e 28:04): possibile card sola accesa oltre 60 s; non confermato nei fotogrammi.
+- [P1 38:42] MIGLIORIA (da verificare) · Una sola mappa del docente («I concetti di "carattere" e di "frequenza": che cosa sono?»), campionata con soli 3 riquadri; nessuna mappa finale della lezione né per gli altri argomenti; coerente con «solo mappe del docente», da confermare.
+DIFETTI BLOCCANTI: nessuno
+VERIFICATO: durata video = pagina (2592,5 s); LUFS −16,0, nessuna pausa muta, nessuna scheda bianca, nessuna schermata ferma oltre 3 min, nessuna scheda con fasce; soste Q1-Q4 su scheda QUIZ dell'argomento giusto, VF su «Ultima tappa – Verifica finale» (10 domande, 80%); nessuna risposta mostrata; copertina con titolo esatto, senza riquadro docente nei primi secondi, poi docente 4:3 con fascia gialla (nome solo lì); max 3 card per slide, testo delle slide leggibile; pillole di ripasso per tutti i 4 argomenti; glossario; 4 compiti uno alla volta; nessun numero di lezione.
+NON VERIFICATO: parole tagliate, sincrono, timbro, voci Kore, nome docente detto, bordo giallo a tempo, jingle, costruzione ramo per ramo della mappa, approfondimenti animati degli argomenti 1, 2, 4 (non visti nel campione né in struttura.json), ripasso finale, sottotitoli.
+
+---
+
+RIGA: Psicologia · Lez. 17 · Adolescenza: disturbi e dipendenze · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 17:36, 23:05, 26:03, 30:12, 36:03, 38:12] MIGLIORIA · Le soste cadono sulla scheda QUIZ/Verifica giusta, ma quella scheda dura meno di 2 secondi: già a t+2 il video mostra la scheda titolo dell'argomento successivo («ARGOMENTO 2…», «ARGOMENTO 3…»), il Glossario (dopo Q5) e la sigla nera con i diritti (dopo VF). Nelle altre lezioni la scheda quiz resta almeno 2 s; qui il jingle di scatto (+0,5 s) e la lettura del titolo hanno pochissimo tempo. Da verificare sul file.
+- [P1 38:14-38:26] MIGLIORIA (lieve) · Dopo la sigla finale «Grazie per l'attenzione» (11 s, con avviso dei diritti) i compiti partono senza scheda intro «Compiti» di ~3,5 s distinguibile; il controllo rapido segna inoltre una schermata bianca di 2 s a 39:03 (passaggio tra compiti su fondo bianco).
+- [P1 39:34] MIGLIORIA (lieve) · La riga finale «Svolgi i compiti qui sotto e premi «Consegna»…» è piccolissima (~16-18 px a 1080p) in fondo alla slide dei compiti, fuori dal riquadro; sui compiti il testo è ~26 px.
+- [P1 intera lezione] MIGLIORIA (da verificare) · Una sola mappa del docente a fine lezione (37:56, «Quali sono i disagi adolescenziali e che cosa li scatena?»), campionata con 5 riquadri; nessuna mappa per i singoli argomenti; coerente con «solo mappe del docente», da confermare.
+DIFETTI BLOCCANTI: nessuno
+VERIFICATO: durata video = pagina (2376,9 s); LUFS −16,0, picco −1,3, nessuna pausa muta, nessun nome docente nel piè di pagina, nessuna scheda con fasce, nessuna schermata ferma oltre 109 s; soste Q1-Q5 su scheda QUIZ dell'argomento giusto, VF su «Verifica finale – Adolescenza: disturbi e dipendenze»; nessuna risposta mostrata; copertina con titolo esatto, senza riquadro docente nei primi secondi, poi docente 4:3 con fascia gialla; max 3 card per slide, testo leggibile; approfondimenti animati (3 visti), pillole per tutti i 5 argomenti, riepilogo finale, glossario, sigla finale con diritti, 4 compiti; nessun numero di lezione.
+NON VERIFICATO: parole tagliate, sincrono, timbro, voci Kore, nome docente detto, bordo giallo a tempo, jingle, costruzione ramo per ramo della mappa, approfondimenti degli argomenti 3 e 4 (non campionati), sottotitoli.
+
+---
+
+RIGA: Psicologia · Lez. 18 · Psicologia ambientale e società dei consumi · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 29:48-30:03] MIGLIORIA · Manca la sigla finale con l'avviso dei diritti e la scheda intro «Compiti» di ~3,5 s: dopo la scheda «Verifica finale – Verifica di sbarramento» (29:48) si passa direttamente alla slide «Svolgi i compiti» con i 4 compiti (visibili uno alla volta); la riga «Svolgi i compiti qui sotto e premi Consegna…» c'è, ma come quinta card della lista.
+- [P1 12:48, 15:48, 20:48, 27:08] MIGLIORIA · Le soste cadono sulla scheda QUIZ giusta, ma la scheda dura meno di 2 secondi: a t+2 il video mostra già la scheda titolo dell'argomento successivo («ARGOMENTO 2…», «ARGOMENTO 3…», «ARGOMENTO 4…») o il Glossario (dopo Q4). Poco tempo per il jingle di scatto (+0,5 s) e per leggere il titolo; da verificare sul file.
+- [P1 29:16] MIGLIORIA (lieve) · Scheda «RIPASSO FINALE» campionata con testo chiaro quasi invisibile (probabile dissolvenza), ultima riga già accesa.
+- [P1 29:33] MIGLIORIA (da verificare) · Una sola mappa del docente a fine lezione («Che cos'è la psicologia ambientale e dove si applica?»), campionata con 4 riquadri; nessuna mappa per i singoli argomenti; coerente con «solo mappe del docente», da confermare.
+DIFETTI BLOCCANTI: nessuno
+VERIFICATO: durata video = pagina (1873,1 s); LUFS −16,8 (entro ±1), picco −4,6, nessuna pausa muta, nessuna scheda bianca, nessuna schermata ferma, nessun nome docente nel piè di pagina, nessuna scheda con fasce; soste Q1-Q4 su scheda QUIZ dell'argomento giusto, VF su «Verifica finale – Verifica di sbarramento»; nessuna risposta mostrata; copertina con titolo esatto, senza riquadro docente all'inizio, poi docente 4:3 con fascia gialla; slide «Argomenti» con evidenziazione; max 3 card per slide, testo leggibile; approfondimenti animati (4), pillole di ripasso per tutti i 4 argomenti, ripasso finale, glossario, 4 compiti; nessun numero di lezione.
+NON VERIFICATO: parole tagliate, sincrono, timbro, voci Kore, nome docente detto, bordo giallo a tempo, jingle, costruzione ramo per ramo della mappa, sottotitoli.
+
+---
+
+RIGA: Scienze umane · Lez. 1 · L'antropologia: lo studio degli esseri umani · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 1:46] MIGLIORIA · pausa muta di 3,1 s sulla scheda blu «Argomento 1» (oltre 2,5 s)
+- [P1 15:23] MIGLIORIA · pausa muta di 3,0 s sulla scheda blu «Argomento 2»
+- [P1 10:01-11:43] MIGLIORIA · schermo quasi fermo per circa 102 s sulla slide «Elaborare una cultura» (card accesa sempre la stessa); analogo 2:34-3:55 (81 s): indizio dal json, da confermare
+VERIFICATO: durata video = pagina (2399,66 s); 5 soste (Q1-Q4 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica finale»); nessuna risposta mostrata; sigla, copertina con titolo esatto e senza riquadro docente nell'intro animata, argomenti, schede titolo, pillole, ripasso finale, glossario (10 di 12), sigla finale con avviso diritti, intro Compiti e 4 compiti presenti; mappa dell'argomento 3 (legenda BES in alto a destra, colori giusti, titolo = domanda); riquadro 4:3 con fascia gialla, viso centrato; fondo bianco; piè di pagina «SCIENZE UMANE · Pagina N» senza nome; nessun numero di lezione; LUFS −16,6, picco −2,2; nessuna scheda bianca.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore (pronuncia, nome docente detto), sottotitoli; se la sigla finale «Grazie per l'attenzione» ha audio; dimensione esatta dei testi delle mappe (720p, appaiono leggibili); costruzione ramo per ramo della mappa.
+
+---
+
+RIGA: Scienze umane · Lez. 2 · Storia e protagonisti dell'antropologia · Parti: 1 · ESITO: PRONTA
+DIFETTI:
+nessuno
+VERIFICATO: durata video = pagina (2223,98 s); 4 soste (Q1-Q3 sulla scheda QUIZ col titolo dell'argomento, VF sulla scheda «Verifica finale»); nessuna risposta mostrata; sigla, copertina con titolo esatto e senza riquadro docente fino a quando parla, schede titolo, pillole «In breve», quattro mappe del docente (domanda come titolo, legenda BES in alto a destra, colori giusti), glossario, ripasso finale, intro «Compiti» e 4 compiti + frase finale; riquadro 4:3 con fascia gialla, viso centrato; fondo bianco; piè di pagina solo «SCIENZE UMANE · Pagina N»; nessun numero di lezione; LUFS −16,3, picco −2,0, nessuna pausa muta; nessuna scheda bianca; nessuna schermata ferma oltre 60 s.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia; la sigla finale con avviso dei diritti (tra la sosta VF 35:00 e l'intro Compiti 35:23) non compare nei fotogrammi campionati: probabile ma non visto; sottotitoli.
+
+---
+
+RIGA: Scienze umane · Lez. 3 · Strategie di adattamento all'ambiente · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 39:51-40:44] MIGLIORIA · i compiti sono su pagine bianche «I compiti del prof» (Compito 1-4 e «Ora tocca a te / Consegna»), non su schede blu scure; manca l'intro «Compiti» di circa 3,5 s in blu scuro (i compiti però ci sono, 4 + frase finale)
+- [P1 17:50, 28:02, 36:32] MIGLIORIA · le tre pillole di ripasso hanno la tabella «Da ricordare / In breve» su fondo bianco (la scheda blu scura dura solo 8-10 s); a 36:32 il fotogramma è quasi vuoto (probabile dissolvenza, da confermare)
+- [P1 5:37-7:10] MIGLIORIA · una sola card («I cacciatori-raccoglitori oggi») sullo schermo per circa 93 s
+- [P1 32:16-33:33] MIGLIORIA · una sola card («Le criticità dello sviluppo») per circa 77 s
+- [P1 16:08] MIGLIORIA · approfondimento «Gli allevatori di oggi»: pagina quasi vuota, una sola piccola card in alto a sinistra e nessuna immagine
+- [P1 39:32] MIGLIORIA · la scheda della verifica (sosta VF) ha una grafica diversa dalle altre (pulsante play, «Pausa del video · Quiz», «premi Check, poi Continua», titolo «Verifica · Strategie di adattamento» invece di «Verifica finale»); parola straniera «Check»
+- [P1 39:06-39:21] MIGLIORIA · la mappa finale ha le scritte dei riquadri tutte in maiuscolo (le regole chiedono maiuscolo/minuscolo) e testo piccolo nei riquadri verdi (circa 19 px a 720p, da confermare ≥ 34 px a 1080p)
+VERIFICATO: durata video = pagina (2446,91 s); 5 soste (Q1-Q4 sulla scheda QUIZ col titolo giusto, VF sulla scheda di verifica); nessuna risposta mostrata; sigla, copertina con titolo esatto, riquadro docente 4:3 con fascia gialla solo quando parla; schede titolo argomento; glossario; mappa finale con domanda come titolo e legenda BES; sigla finale con avviso dei diritti; 4 compiti; fondo bianco; piè di pagina senza nome docente; nessun numero di lezione; LUFS −16,6, picco −1,4; nessuna pausa muta.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; costruzione ramo per ramo della mappa; assenza di mappe per argomento (il docente potrebbe averne).
+
+---
+
+RIGA: Scienze umane · Lez. 4 · Sistemi di pensiero e forme espressive · Parti: 1 · ESITO: PRONTA
+DIFETTI:
+nessuno
+VERIFICATO: durata video = pagina (2275,56 s); 5 soste (Q1-Q4 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica finale · Verifica di sbarramento»); nessuna risposta mostrata; sigla, copertina con titolo esatto e senza riquadro docente finché non parla; pillole di ripasso blu scure con righe che si accendono; ripasso finale; glossario (da OCR delle schede scure); intro «Compiti» blu scura e 4 compiti + «Consegna»; riquadro 4:3 con fascia gialla; fondo bianco; piè di pagina solo «SCIENZE UMANE · Pagina N»; nessun numero di lezione; LUFS −16,5, picco −2,9; nessuna pausa muta; nessuna card ferma oltre 60 s.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; la sigla finale con avviso dei diritti (dovrebbe stare tra la sosta VF 36:28 e l'intro Compiti 36:44) non compare nei fotogrammi campionati; non ho visto nessuna mappa del docente né mappa finale (campionamento ogni circa 95 s: potrebbero esserci o il docente non averne fatte); gli approfondimenti (13:25, 18:10) sono pagine bianche con poche card piccole e molto spazio vuoto, per gli argomenti 3 e 4 non ne ho visti.
+
+---
+
+RIGA: Scienze umane · Lez. 5 · Lo sguardo antropologico su parentela, famiglia, genere · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 4:10-5:46] MIGLIORIA · slide «Introduzione alla parentela» (Pagina 4) con una sola card e una sola parola chiave sullo schermo per circa 96 s
+- [P1 16:16-17:17] MIGLIORIA · slide «Le forme della discendenza» (Pagina 7) con una sola card ferma per circa 61 s (al limite)
+- [P1 29:37] MIGLIORIA · approfondimento «Il matrimonio come scambio»: nel fotogramma campionato la pagina è quasi vuota (solo due etichette e una riga in basso); può essere un'animazione a metà, da confermare
+VERIFICATO: durata video = pagina (2585,19 s); 5 soste (Q1-Q4 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica di sbarramento / Verifica finale»); nessuna risposta mostrata; sigla, copertina con titolo esatto e senza riquadro docente fino a quando parla; schede titolo argomento; pillole «Ripasso» blu scure; ripasso finale; glossario («Lessico», da OCR 38:24, 137 s); sigla finale nera con avviso dei diritti (41:25); 4 compiti + frase «Svolgi i compiti…»; riquadro 4:3 con fascia gialla; fondo bianco; piè di pagina senza nome docente; nessun numero di lezione; LUFS −16,1, picco −1,4; nessuna pausa muta.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; l'intro «Compiti» di 3,5 s (tra 41:25 e 41:40 non compare nei fotogrammi: il primo compito appare subito); mappe del docente e mappa finale: non ne ho viste nei fotogrammi campionati.
+
+---
+
+RIGA: Scienze umane · Lez. 6 · Lo sguardo antropologico sul sacro · Parti: 1 · ESITO: PRONTA
+DIFETTI:
+nessuno
+VERIFICATO: durata video = pagina (2873,98 s); 5 soste (Q1-Q4 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica di sbarramento · Dieci domande»); nessuna risposta mostrata; sigla; copertina con titolo esatto, riquadro docente solo quando parla (0:45), intro 2:52 (< 3 min); schede quiz/ripasso/ripasso finale blu scure a tutto schermo; mappa «Che cosa sono i riti, e come si distinguono?» con legenda BES in alto a destra e colori giusti; approfondimenti; intro «Compiti» blu e 4 compiti + «Consegna»; riquadro 4:3 con fascia gialla, viso centrato; slide su fondo bianco; piè di pagina «Scienze umane · Pagina N» senza nome docente; nessun numero di lezione; LUFS −16,3, picco −2,0; nessuna pausa muta; nessuna schermata ferma oltre 3 min.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; la sigla finale con avviso dei diritti (dovrebbe stare tra la sosta VF 45:54 e l'intro Compiti 46:13) non compare nei fotogrammi campionati; glossario (dall'OCR delle schede scure non risulta una scheda «Glossario», e non l'ho visto nel foglio: da controllare); costruzione ramo per ramo della mappa; mappa finale non vista.
+
+---
+
+RIGA: Scienze umane · Lez. 7 · Le grandi religioni del mondo · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 49:58] MIGLIORIA · scheda «Ripasso finale · Argomento per argomento»: nel fotogramma l'ultima riga («Sesto: taoismo, confucianesimo e shintoismo…») è tagliata dal bordo inferiore dello schermo e il settimo argomento non si vede; da confermare se è uno scorrimento animato o un testo che esce dallo schermo
+VERIFICATO: durata video = pagina (3098,32 s); 8 soste (Q1-Q7 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica finale · Verifica di sbarramento»); nessuna risposta mostrata; sigla; copertina con titolo esatto, riquadro docente solo da 0:45; scheda argomenti a 1:30; schede «Lo sapevi?» (blu), pillole di ripasso blu scure, glossario («Le parole della lezione»), mappa «Quali sono le religioni monoteistiche?» con legenda BES in alto a destra; 4 compiti + «Per finire / Svolgi i compiti…»; riquadro 4:3 con fascia gialla, viso centrato; fondo bianco; piè di pagina senza nome docente; nessun numero di lezione; LUFS −16,0, picco −1,9; nessuna pausa muta; nessuna schermata ferma oltre 3 min.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; la sigla finale con avviso dei diritti e l'intro «Compiti» di 3,5 s (tra la verifica 50:13 e il compito 1 a 50:28) non compaiono nei fotogrammi campionati; a +2 s dalle soste Q3-Q6 il fotogramma è nero e a Q7 è bianco (probabile dissolvenza dopo la scheda quiz, ma non determinabile senza il video: se durasse oltre 2,5 s lo avrebbe segnalato il controllo delle pause mute, che è vuoto); mappe del docente per gli altri argomenti non viste (campionamento ogni circa 130 s); testo della mappa visto solo a 720p, circa al limite dei 34 px a 1080p.
+
+---
+
+RIGA: Scienze umane · Lez. 8 · Sistemi economici e politici · Parti: 1 · ESITO: PRONTA
+DIFETTI:
+nessuno
+VERIFICATO: durata video = pagina (2430,53 s); 6 soste (Q1-Q5 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica finale»); nessuna risposta mostrata; sigla; copertina con titolo esatto, riquadro docente solo da 0:45, scheda argomenti con evidenziazione; schede titolo argomento, pillole di ripasso e approfondimenti blu scuri a tutto schermo; mappa «Quali sono le caratteristiche dei sistemi politici non centralizzati?» con legenda BES in alto a destra (vista in costruzione); glossario («I termini della lezione»); ripasso finale; 4 compiti + «Consegna»; riquadro 4:3 con fascia gialla, viso centrato; fondo bianco; piè di pagina senza nome docente; nessun numero di lezione; LUFS −16,0, picco −1,4; nessuna pausa muta; nessuna schermata ferma oltre 3 min.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; la sigla finale con avviso dei diritti (dovrebbe stare tra la verifica 39:05 e il compito 1 a 39:20) e l'intro «Compiti» di 3,5 s non compaiono nei fotogrammi campionati: il compito 1 appare già con l'etichetta «Compiti»; mappe degli altri argomenti non viste; costruzione ramo per ramo della mappa.
+
+---
+
+RIGA: Scienze umane · Lez. 9 · La sociologia: la scienza della società · Parti: 1 · ESITO: PRONTA
+DIFETTI:
+nessuno
+VERIFICATO: durata video = pagina (2267,52 s); 5 soste (Q1-Q4 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica di sbarramento · Verifica finale»); nessuna risposta mostrata; sigla; copertina con titolo esatto, riquadro docente solo da 0:45 (l'elenco argomenti si compone nei primi secondi); pillole di ripasso e ripasso finale blu scuri; mappa dell'argomento 2 e 4 mappe finali («Mappa finale 1 di 4 … 4 di 4», domanda come titolo, legenda BES in alto a destra, colori giusti); approfondimenti; glossario presente (33:51); 4 compiti + «Consegna»; riquadro 4:3 con fascia gialla, viso centrato; fondo bianco; piè di pagina senza nome docente; nessun numero di lezione; LUFS −15,9, picco −1,5; nessuna pausa muta; nessuna schermata ferma oltre 3 min.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; la sigla finale con avviso dei diritti e l'intro «Compiti» di 3,5 s (tra la verifica 36:37 e il compito 1 a 36:52) non compaiono nei fotogrammi campionati; il glossario è visto solo come elenco dei termini a 33:51 (senza definizioni, da come il fotogramma cade nell'animazione); costruzione ramo per ramo delle mappe.
+
+---
+
+RIGA: Scienze umane · Lez. 10 · Gli autori classici della sociologia · Parti: 1 · ESITO: PRONTA
+DIFETTI:
+nessuno
+VERIFICATO: durata video = pagina (3180,78 s); 6 soste (Q1-Q5 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Ora tocca a te · Verifica finale»); nessuna risposta mostrata; sigla; copertina con titolo esatto, riquadro docente solo da 0:45; scheda argomenti a 1:30; pillole di ripasso blu scure; approfondimenti; glossario («13 di 14» visto); 4 compiti (compito 1 di 4 … 4 di 4) + «Svolgi i compiti qui sotto / Premi Consegna»; riquadro 4:3 con fascia gialla, viso centrato; fondo bianco; piè di pagina senza nome docente; nessun numero di lezione; LUFS −16,6, picco −2,0; nessuna pausa muta; nessuna schermata ferma oltre 3 min.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; la sigla finale con avviso dei diritti e l'intro «Compiti» (tra la verifica 51:20 e il compito 1 a 51:35) non compaiono nei fotogrammi campionati; mappe del docente e mappa finale: non ne ho viste (campionamento ogni circa 130 s: potrebbero non esistere).
+
+---
+
+RIGA: Scienze umane · Lez. 11 · Le principali sociologie del Novecento · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 intero] MIGLIORIA · picco audio −0,7 dBTP (limite ≤ −1; il controllo rapido lo segnala come ERRORE, esito «DA CORREGGERE»); il volume integrato è a posto (−16,0 LUFS)
+- [P1 54:26-55:55] MIGLIORIA · i 4 compiti stanno insieme su una sola pagina «I compiti della lezione» con testo piccolo e fitto (stima circa 28 px a 1080p, al limite dei 30 px, da misurare); il bordo giallo li evidenzia uno alla volta, ma non sono uno per schermata come nelle altre lezioni
+- [P1 38:24] MIGLIORIA · slide «Le sociologie comprendenti e l'interazionismo simbolico» (Pagina 27): la terza card scende fino al piè di pagina e ne copre parte della scritta
+- [P1 54:11-54:26] MIGLIORIA · l'intro «Compiti» di circa 3,5 s non si vede: dopo la sigla finale compare subito la pagina dei compiti (da confermare, vedi non verificato)
+VERIFICATO: durata video = pagina (3351,91 s); 6 soste (Q1-Q5 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica finale»); nessuna risposta mostrata; sigla; copertina con titolo esatto, riquadro docente solo da 0:45; scheda argomenti; pillole di ripasso blu scure; approfondimenti (AGIL, sogno americano, Schütz e Garfinkel); glossario («Le parole della lezione»); sigla finale nera con avviso dei diritti (54:11); 4 compiti presenti; riquadro 4:3 con fascia gialla, viso centrato; fondo bianco; piè di pagina senza nome docente; nessun numero di lezione; LUFS −16,0; nessuna pausa muta; nessuna schermata ferma oltre 3 min.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; intro «Compiti» (vedi sopra); mappe del docente e mappa finale: non ne ho viste nei fotogrammi campionati; misura esatta dei caratteri dei compiti.
+
+---
+
+RIGA: Scienze umane · Lez. 12 · Norme, istituzioni, devianze e controllo · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 50:56-51:07] MIGLIORIA · sigla finale con l'avviso dei diritti non visibile: la scheda «Verifica di sbarramento» dura 10 s (50:56-51:06) e subito dopo parte l'intro «Compiti» (51:07-51:09), quindi non c'è lo spazio per la sigla di circa 15 s; nelle altre lezioni sta tra la verifica e i compiti (compiti presenti, intro «Compiti» presente)
+- [P1 50:54] MIGLIORIA · «Mappa finale della lezione»: nel fotogramma non si vede la legenda dei colori BES in alto a destra (le altre mappe della lezione ce l'hanno); può essere mappa in costruzione, da confermare
+- [P1 32:25-34:14] MIGLIORIA · slide «Forme moderne di devianza: il cybercrime e il femminicidio» (Pagina 22) con una sola card per circa 109 s
+- [P1 40:06-41:32] MIGLIORIA · slide «Il controllo sociale» (Pagina 26) con una sola card per circa 86 s
+VERIFICATO: durata video = pagina (3154,32 s); 7 soste (Q1-Q6 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica di sbarramento · Verifica finale»); nessuna risposta mostrata; sigla; copertina con titolo esatto, riquadro docente solo da 0:45; pillole di ripasso; mappe «Che cosa sono le norme sociali?» e «Quali sono le principali teorie sociologiche sulla devianza?» con legenda BES; mappa finale; approfondimenti; glossario (49:17); intro «COMPITI» blu e 4 compiti + «Consegna»; riquadro 4:3 con fascia gialla, viso centrato; fondo bianco; piè di pagina senza nome docente; nessun numero di lezione; LUFS −16,2, picco −1,7; nessuna pausa muta; nessuna schermata ferma oltre 3 min.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; costruzione ramo per ramo delle mappe; la slide «Forme moderne di devianza» (cybercrime, 33:57) cade nell'argomento 5 «Le teorie sulla devianza», dopo il quiz 4 sulla devianza (29:11): può essere come il docente ha ordinato il discorso, da controllare; gli approfondimenti (16:25, 23:00) sono slide di solo testo senza immagini.
+
+---
+
+RIGA: Scienze umane · Lez. 13 · La stratificazione sociale e le disuguaglianze · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 15:47–18:13] MIGLIORIA · ordine delle slide non progressivo: «Karl Marx (2/2)» (Pagina 9) compare prima di «Karl Marx (1/2)» (Pagina 8); stesso schema in «classi medie» (1/4 a 30:22, 3/4 a 32:48, di nuovo 1/4 a 35:13) e «mobilità sociale» (2/3 a 37:39, 3/3 a 40:05, 1/3 a 42:31). Può essere voluto (segue il parlato del docente): da controllare con la trascrizione.
+- [P1 8:30–10:56] MIGLIORIA · la stessa slide «Il sistema delle caste (1/2)» (Pagina 6) resta oltre 2 minuti; a 8:30 si vede solo la card «I paria», a 10:56 la card «Il sistema delle caste indiano» con «paria» attenuata: da controllare che le card non spariscano.
+- [P1 intera] MIGLIORIA · nessuna mappa (né per argomento né mappa finale) e nessun ripasso finale per argomento riconosciuti nei fotogrammi: se il docente ha fatto mappe, mancano; se non le ha fatte va bene (verificare con la master).
+VERIFICATO: durata video = pagina (3498,75 vs 3498,74); LUFS −16,3, picco −2,1, nessuna pausa muta, nessun nome nel piè di pagina; 5 soste (Q1–Q4 su scheda QUIZ con titolo giusto, VF su scheda Verifica finale); nessuna risposta visibile; copertina con titolo esatto e senza riquadro del docente (compare a 0:45); sigla, schede pillola e quiz in blu scuro a tutto schermo; docente 4:3 con fascia gialla, viso centrato; max 3 card per slide; fondo bianco; piè di pagina «SCIENZE UMANE · Pagina N»; glossario; sigla finale con avviso diritti; 4 compiti + riga finale «Svolgi i compiti…» sullo schermo; nessuna scheda bianca.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore e pronunce, jingle, intro «Compiti» da 3,5 s (non visibile nei fotogrammi), sincronia card-voce, immagini degli approfondimenti rispetto al parlato, leggibilità fine dei testi piccoli negli approfondimenti (720p).
+
+---
+
+RIGA: Scienze umane · Lez. 14 · L'industria culturale e la comunicazione di massa · Parti: 1 · ESITO: BLOCCANTE
+DIFETTI:
+- [P1 6:00] BLOCCANTE · pausa muta di 5,8 s sulla mappa «Che cos'è l'industria culturale?» (oltre 5 s; il controllo rapido la segnala).
+- [P1 29:28] BLOCCANTE · pausa muta di 5,8 s sulla mappa «Come si sviluppano la società e la cultura di massa?» (oltre 5 s).
+- [P1 41:54] MIGLIORIA · pausa muta di 4,9 s sulla scheda «VERIFICA FINALE» (coincide con la sosta VF; poco sotto 5 s).
+- [P1 16:01] MIGLIORIA · pausa muta di 4,0 s sulla scheda di ripasso «Dalla stampa popolare al cinema e alla musica».
+- [P1 38:47] MIGLIORIA · pausa muta di 4,6 s sulla scheda di ripasso «L'era digitale e i nuovi media».
+- [P1 42:14–43:07] MIGLIORIA · in fondo mancano la sigla finale con l'avviso dei diritti e l'intro «Compiti» con jingle: dalla Verifica si passa direttamente ai compiti.
+- [P1 42:14–43:07] MIGLIORIA · i 4 compiti stanno tutti insieme su una sola scheda (testo piccolo, riga finale con bordo giallo), non uno alla volta con il bordo giallo; scheda ferma circa 55 s.
+- [P1 ~23:39] MIGLIORIA · slide «Le teorie sociologiche sui mass media» (Pagina 12) con una sola card che resta circa 73 s (dal rilevamento «fermi oltre 30 s»).
+VERIFICATO: durata video = pagina (2589,35 vs 2589,34); LUFS −15,9, picco −2,5; nessun nome docente nel piè di pagina; 5 soste (Q1–Q4 su scheda QUIZ con titolo giusto, VF su scheda VERIFICA FINALE); nessuna risposta visibile; copertina con titolo esatto e senza riquadro docente (compare a 0:45); sigla iniziale; docente 4:3 con fascia gialla e viso centrato; max 3 card; fondo bianco; piè di pagina «SCIENZE UMANE · Pagina N»; due mappe con legenda in alto a destra e colori BES; pillole di ripasso, glossario, ripasso finale argomento per argomento e mappa finale presenti; 4 compiti presenti con riga finale «Svolgi i compiti…»; nessuna scheda bianca vuota.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore e pronunce, jingle, sincronia card-voce, immagini rispetto al parlato, dimensione precisa dei testi delle mappe e dei compiti (720p), costruzione ramo per ramo delle mappe, mappe per gli argomenti 2 e 4 (assenti: si assume che il docente non le abbia fatte).
+
+---
+
+RIGA: Scienze umane · Lez. 15 · La religione nella società contemporanea · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 40:02–41:40] MIGLIORIA · in fondo mancano la sigla finale con l'avviso dei diritti e l'intro «Compiti» con jingle: dalla scheda Verifica si passa direttamente ai compiti (che ci sono: 4 compiti + riga «Consegna»).
+- [P1 37:21–39:06] MIGLIORIA · non riconosciuto un ripasso finale «argomento per argomento»: dopo il glossario (37:21) c'è solo la mappa finale (39:06); da verificare con la master (la finestra tra i due fotogrammi non è coperta dal foglio).
+- [P1 intera] MIGLIORIA · nessuna mappa per argomento (solo la mappa finale a 39:06 e uno schema a frecce nell'approfondimento «Weber» a 18:14): se il docente ne ha fatte per argomento, mancano.
+- [P1 piè di pagina] MIGLIORIA (lieve) · il piè di pagina è «Scienze umane · Pagina N» in minuscolo e senza lo stile maiuscolo delle altre lezioni; copertina e slide con sfumature colorate di fondo (non bianco puro) rispetto al modello delle altre lezioni.
+VERIFICATO: durata video = pagina (2502,68 vs 2502,63); LUFS −16,5, picco −1,3 (nel limite), nessuna pausa muta, nessun nome docente nel piè di pagina; 5 soste (Q1–Q4 su scheda QUIZ con titolo giusto, VF su scheda Verifica finale); nessuna risposta visibile; copertina con titolo esatto e senza riquadro docente fino a 0:45 (elenco argomenti vuoto a 0:20, si riempie dopo); docente 4:3 con fascia gialla, viso centrato; max 3 card; pillole di ripasso presenti per gli argomenti 1–3 (4 fuso col glossario non distinguibile); glossario presente; 4 compiti uno alla volta con bordo giallo e riga di consegna; nessuna scheda bianca vuota.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore e pronunce, jingle, sincronia card-voce, immagini rispetto al parlato, costruzione ramo per ramo e colori BES della mappa finale (fotogramma intermedio, testo piccolo), pillola dell'argomento 4.
+
+---
+
+RIGA: Scienze umane · Lez. 16 · Il potere e la politica · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 40:55–42:33] MIGLIORIA · in fondo mancano la sigla finale con l'avviso dei diritti e l'intro «Compiti» con jingle: dalla Verifica si passa direttamente a «Compito 1 di 4» (i 4 compiti ci sono, uno alla volta con bordo giallo, più la scheda «Consegna»).
+- [P1 intera] MIGLIORIA · mappe solo per gli argomenti 2 e 3 («Quali sono le caratteristiche dello Stato moderno?», «Che cos'è il totalitarismo?»); non vista una mappa finale della lezione. Se il docente non ha fatto altre mappe va bene: da confermare con la master.
+VERIFICATO: durata video = pagina (2555,18 vs 2555,13); LUFS −15,7, picco −2,0, nessuna pausa muta, nessun nome docente nel piè di pagina; 6 soste (Q1–Q5 su scheda QUIZ con il titolo giusto dell'argomento, VF su scheda «Verifica finale · 10 domande»); nessuna risposta visibile; copertina con titolo esatto e senza riquadro docente prima di 0:45; docente 4:3 con fascia gialla, viso centrato; max 3 card; fondo bianco; piè di pagina «SCIENZE UMANE · PAGINA N»; 4 approfondimenti, 4 pillole di ripasso, ripasso finale argomento per argomento, glossario (da OCR); mappa del totalitarismo con legenda e colori BES; nessuna scheda bianca vuota.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore e pronunce, jingle, sincronia card-voce, immagini rispetto al parlato, costruzione ramo per ramo e dimensione delle scritte delle mappe (a 15:04 la mappa dello Stato moderno è solo all'inizio), glossario (non visto nei fotogrammi), pillola argomento 5 vista a 38:09 ma non il suo jingle.
+
+---
+
+RIGA: Scienze umane · Lez. 17 · La società globale e il suo futuro · Parti: 1 · ESITO: BLOCCANTE
+DIFETTI:
+- [P1 38:16–39:48] BLOCCANTE · compiti sbagliati/incompleti sullo schermo: in 8 fotogrammi consecutivi (38:16, 38:31, 38:46, 39:01, 39:11, 39:21, 39:31, 39:41, e 39:06 sul foglio) si vede sempre e solo «Compito 4» (Pagina 32 fissa), per circa 90 s senza che cambi; i compiti 1–3 non compaiono mai (la pagina dichiara 4 compiti, struttura OCR: scheda «COMPITI» di 121 s). Nell'altra lezione (16) i compiti compaiono uno alla volta. Da verificare con la master se la voce legge i compiti 1–3 mentre lo schermo resta su «Compito 4».
+- [P1 39:54] MIGLIORIA · mancano la sigla finale con l'avviso dei diritti e l'intro «Compiti» con jingle: dalla Verifica si passa direttamente alla scheda compiti; il video termina sulla riga «Svolgi i compiti… Consegna».
+- [P1 audio] MIGLIORIA · picco −0,5 dBTP (limite −1); LUFS −16,0 OK.
+- [P1 ~2:00–3:48] MIGLIORIA · schermata «Introduzione alla società globale» (Pagina 2–3, due card) ferma circa 109 s (rilevamento «fermi oltre 30 s», visibile nel foglio a 2:29 e 4:09).
+- [P1 1:30] MIGLIORIA (da controllare) · slide «Gli argomenti di oggi» a 1:30 con l'argomento 3 mancante (buco tra 2 e 4): probabile fotogramma di costruzione, ma non confermato.
+VERIFICATO: durata video = pagina (2396,29 vs 2396,27); nessuna pausa muta, nessun nome docente nel piè di pagina; 6 soste (Q1–Q5 su scheda QUIZ con titolo giusto, VF su scheda «Verifica finale – verifica di sbarramento»); nessuna risposta visibile; copertina con titolo esatto, riquadro docente solo da 0:45; docente 4:3 con fascia gialla, viso centrato; max 3 card; fondo bianco; piè di pagina «SCIENZE UMANE · Pagina N»; pillole di ripasso, glossario animato, mappa concettuale con legenda BES (37:26, in costruzione); nessuna scheda bianca vuota.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore e pronunce, jingle, sincronia card-voce, immagini rispetto al parlato, colori e dimensione scritte della mappa a fine costruzione, ripasso finale argomento per argomento (non visto), compiti letti dalla voce.
+
+---
+
+RIGA: Scienze umane · Lez. 18 · Il mondo del lavoro e le sue trasformazioni · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 41:45–43:19] MIGLIORIA (non confermata) · sigla finale con l'avviso dei diritti non vista: dopo la mappa finale (41:39) e la scheda Verifica si passa alla scheda blu «Compiti» (41:54, intro) e a «Compito 1 di 4» (42:09); nessun «Grazie / diritti» prima né dopo nei fotogrammi disponibili.
+- [P1 intera] MIGLIORIA (da confermare) · ripasso finale «argomento per argomento» non visto tra il glossario (40:37) e la mappa finale (41:39); da verificare con la master.
+VERIFICATO: durata video = pagina (2599,91 vs 2599,87); LUFS −16,2, picco −1,8, nessuna pausa muta, nessun nome docente nel piè di pagina; 5 soste (Q1–Q4 su scheda QUIZ con titolo giusto, VF su scheda «Verifica di sbarramento»); nessuna risposta visibile; copertina con titolo esatto, riquadro docente da 0:45 (non c'è nell'introduzione animata a 0:20); docente 4:3 con fascia gialla, viso centrato; max 3 card; fondo bianco; piè di pagina «SCIENZE UMANE · Pagina N»; 4 mappe con legenda (concetto centrale/parole chiave…), costruzione visibile a 17:09 e 38:49; pillole di ripasso, glossario, intro «Compiti» a 41:54 e «Compito 1 di 4» in blu scuro.
+NON VERIFICATO: i fotogrammi di coda arrivano solo fino a 42:09: il tratto 42:09–43:19 (compiti 2–4, riga «Consegna», eventuale sigla finale) non è visibile; tagli a metà frase, sincrono labiale, timbro, voci Kore e pronunce, jingle, sincronia card-voce, immagini rispetto al parlato; dimensione delle scritte delle mappe (nel foglio sembrano piccole, da misurare), colori BES completi.
