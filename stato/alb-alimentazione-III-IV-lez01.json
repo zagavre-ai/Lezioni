@@ -1,27 +1,14 @@
 {
  "tag": "alb-alimentazione-III-IV-lez01",
- "parti": {
-  "2": {
-   "stato": "REVISIONATA"
-  }
- },
+ "parti": {},
  "manca": "",
  "serve_master": [
   {
-   "quando": "28/12 09:35",
-   "testo": "Compiti 28/12: testo voce COMPITI caricato in scambio/alb-alimentazione-III-IV-lez01/testi_voci.json sul ramo voci-alb-alimentazione-III-IV-lez01 (etichette «Compito uno.»…, riga finale in coda; )). Genera vox/COMPITI.wav (un solo audio). Per Cucina 1,6,7,8,9 e Tecnologie 1 le riconsegne sono già sui rami revisione."
-  },
-  {
-   "quando": "28/12 13:12",
-   "testo": "ATTENZIONE: la coda Compiti di questa lezione l'avevo GIÀ fatta e consegnata alle 12:40 circa sul ramo revisione-alb-alimentazione-III-IV-lez01 (ultima Parte con intro, compiti con voce COMPITI, riga finale; compiti.json, timeline, scheda, vtt, controllo rapido). Non ho altro in sospeso. L'altra chat che fa mappe+compiti deve ripartire da quel ramo (il video ha già la coda: non rifarla) oppure ignorarlo; dimmi tu. Non tocco più questa lezione."
+   "quando": "28/12 13:30",
+   "testo": "MAPPE 28/12: testi voci MAPPA_n_... e MAPPA_FINALE caricati su voci-lez01 (testi_voci.json + note di pronuncia in NOTE_PER_LA_MASTER.txt). Servono le voci per poter montare. Intanto preparo le mappe in vettoriale. Scelte mie (dimmi se sbagliate): (1) MAPPA_FINALE = la mappa finale della lezione e' una rassegna delle mappe, voce che legge solo i titoli-domanda; (2) le mappe troppo grandi per 34 px (lez01: 2, 4, 11, 12) le divido in due o tre schermate dello stesso albero, stessa radice, stesse parole; (3) la coda compiti c'e' gia' e coincide col json: non la rifaccio."
   }
  ],
  "domande_sara": [],
- "note": [
-  {
-   "quando": "28/12 11:08",
-   "testo": "28/12: coda Compiti aggiunta all'ultima Parte (intro, compiti con voce COMPITI, riga finale), compiti.json, timeline, scheda, vtt, controllo rapido. Non rigenerati dispensa e mappe PDF."
-  }
- ],
- "aggiornato": "2026-12-28 13:12:30"
+ "note": [],
+ "aggiornato": "2026-12-28 13:30:33"
 }
