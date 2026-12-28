@@ -96,5 +96,8 @@ Difetto segnalato dal controllo B: Parte 1, 21:51–23:00, 27:33–28:30, 29:27,
 - Parte 2: non toccata (resta `_v1`).
 
 **Verificato:** formato, fotogrammi, durata; 4 fotogrammi (1290, 1310, 1350, 1386 s) guardati a mano: testo intero, nessuna sovrapposizione col tondo né con la fascia gialla.
-**Non verificato:** sincronia fine delle accensioni (±1–2 s, da trascrizione vtt); controllo_rapido: vedi esito sotto; risposte dei quiz visibili nelle Parti: non controllato da me (il controllo B le ha date per assenti).
+**Non verificato:** sincronia fine delle accensioni (±1–2 s, da trascrizione vtt);  risposte dei quiz visibili nelle Parti: non controllato da me (il controllo B le ha date per assenti).
 **Peso/sha256:** v2 vedi file `.sha256`; timeline/scheda/vtt `_v2` copiati identici (stessi tempi dei pezzi).
+
+**controllo_rapido.py sul v2: ESITO OK** (−16,4 LUFS, picco −1,9 dBTP, 0 pause mute, 0 fasce, 0 nome docente nel piè, 0 schermate ferme oltre 3 min, 124 MB, 1920×1080 30 fps). Foglio guardato: la nuova scheda a 21:51 è corretta. Controllo leggero separato da un altro agente: non fatto da me (il tool è stato eseguito da me stesso). 
+**Da segnalare alla master (non toccato):** a 4:45 (pagina 5, «Le categorie di piegatura…») c'è una card con 9 righe e testo piccolo (forse anch'esso sotto i 30 px): il controllo B l'ha messo tra le migliorie («4:00–5:00 elenchi lunghi»); non l'ho corretto perché non bloccante.
