@@ -159,3 +159,34 @@ Ogni scena: `trans.wav`, voce Kore da +1 s, un riquadro alla volta (giallo finch
 - **Confronto mappe con gli originali:** fatto a vista (ingrandimenti 2×) dall'agente di preparazione, non con un programma.
 - **Scheda dei compiti:** nella grafica compare il testo «centro studi TELESIO», non il logo.
 - Sincronia labbra/voce e timbro del docente: non toccati (il video originale è intatto, solo giuntato nei punti sotto).
+
+## Correzioni 28/12 · copertina deformata (BLOCCANTE) · video `_v2`
+
+**Difetto:** la tavola ad acquerello della copertina (soggetto 723×471 px nel file originale 1376×768) nel video era mostrata 375×219 (scala 0,52 in orizzontale, 0,465 in verticale): scarto **+10,7 %** (+11,2 % nella misura di C.md). Il montaggio usava una versione ritagliata e ridimensionata (`img_clean`) in un riquadro fisso. **Verificato sul video: vero.**
+
+**Dove compariva (tre scene, tutte rifatte):**
+- COP (copertina, 0:14,7–0:29,6);
+- D0 (introduzione della prof nel tondo, 0:29,3–1:20,2): ha la stessa tavola nella stessa posizione (non segnalata nei controlli, trovata guardando i fotogrammi);
+- ARGS («Gli argomenti di oggi», 1:19,9–1:36,8).
+Nessun'altra scena usa la copertina (cercato nel codice del montaggio: `COVIMG`/`IMG_COPERTINA` solo in cover/args/prof 0).
+
+**Che cosa ho fatto:** originale `IMG_COPERTINA.png` (ramo `voci-…`, 1376×768) mostrato con *contain*, senza stretch e senza taglio. Ho solo tolto dall'originale la sottile linea d'ombra della carta intorno al disegno (pixel fuori dal soggetto, margine di 14 px; il soggetto è intero), come già faceva la versione ripulita. Riquadro più grande di prima, così il disegno non resta piccolo: copertina e intro 900×502 (a destra in basso), argomenti 600×335. Stesse animazioni di prima (dissolvenza in entrata, ingrandimento lento). Sono stati sostituiti solo i pixel dell'immagine in quella zona, anche nelle dissolvenze tra scene (differenza calcolata sull'immagine vecchia). Il resto del fotogramma è invariato (PSNR 50–60 dB fuori dalla zona; solo la zona dell'immagine cambia).
+
+**Misure rapporto larghezza/altezza del soggetto (soglia 100), originale 723×471 = 1,535:**
+
+| Fotogramma | Prima | Dopo |
+|---|---|---|
+| COP 0:26 | 374×220 = 1,700 (+10,7 %) | 481×315 = 1,527 (−0,5 %) |
+| D0 0:50 | 373×220 = 1,695 (+10,4 %) | 480×314 = 1,529 (−0,4 %) |
+| ARGS 1:30 | 277×163 = 1,699 (+10,7 %) | 319×209 = 1,526 (−0,6 %) |
+
+Immagini A1–A6 (approfondimenti) e IMG_GLOSS: non toccate (scarti già ≤ 1,4 %).
+
+**Codifica e controlli:** ricodificati solo i fotogrammi 325–3074 (0:10,8–1:42,5, da keyframe a keyframe: x264 veryfast CRF 19, yuv444p come l'originale); il resto è copiato senza ricodificare. Audio: flusso AAC copiato, identico all'originale (md5 uguale), quindi voce, tempi, sincronia e volume invariati (−16,3 LUFS, −1,4 dBTP come prima). Fotogrammi 86311 = 2877,03 s × 30 (verificato). Durata, timeline e soste: identiche (`timeline_Parte1_v2.json` e `scheda_pubblicazione_Parte1_v2.json` rigenerati sul video nuovo, uguali ai precedenti); **la pagina non va aggiornata**, nessun `soste_…json`. Peso 178 MB. Sottotitoli `.vtt` invariati (tempi uguali).
+`controllo_rapido.py` sul video `_v2`: **ESITO OK**, arrivato in fondo (pause mute: nessuna; fasce: no; nome docente nel piè: no; schermate ferme oltre 3 min: no; titolo 2/2). Foglio dei fotogrammi guardato (24 fotogrammi): copertina nel fotogramma 0:59 corretta.
+
+**Dispensa:** le pagine 1 (copertina) e 2 (argomenti) avevano la tavola deformata: rifatte dal video nuovo (con testo invisibile da riconoscimento; il «Made In Italy» con la I maiuscola nello strato invisibile della pagina 1 resta, come già segnalato). Le altre 70 pagine sono quelle di prima. File `..._dispensa_v2.pdf`.
+
+**File:** `Laboratorio_enogastronomico_cucina_Lez5_Parte1_1080p_v2.mp4.parte_00/01` + `.sha256` (pezzi e file intero; ricomposto verificato), `controllo_rapido_…_v2.json`, `foglio_fotogrammi_…_v2.jpg`, `timeline_Parte1_v2.json`, `scheda_pubblicazione_Parte1_v2.json`, `compiti.json` (invariato). Sono stati tolti dal ramo i pezzi, il json e il foglio della versione precedente (restano nella cronologia git). Script della correzione in `montaggio_correzione_28_12/` (più `IMG_COPERTINA_pulita.png`).
+
+**Non verificato:** la sincronia labbra/voce e il timbro non sono stati rimisurati (l'audio è identico bit per bit e le immagini della prof non sono state toccate). Non ho riguardato a occhio ogni fotogramma delle 3 dissolvenze dove la tavola compare; ne ho guardati 9 (14,95 s, 26, 29,35, 29,5, 50, 80,0, 80,1, 90, 96,65 s): nessun residuo della vecchia immagine. Il controllo separato leggero del §11 non è stato fatto da un altro agente.
