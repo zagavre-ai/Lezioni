@@ -6,9 +6,13 @@
   {
    "quando": "28/12 05:42",
    "testo": "Compiti 28/12: caricata la voce COMPITI (testi_voci.json) sul ramo voci-moda-tecnologie-III-lez01. Un solo audio con i 5 compiti in fila e la riga finale. Sigle lette come scritte (DOP, IGP, HACCP...), numeri in lettere. Genera e rimetti in scambio/moda-tecnologie-III-lez01/vox/COMPITI.wav: poi aggiungo la coda al video e riconsegno."
+  },
+  {
+   "quando": "28/12 05:45",
+   "testo": "Tecnologie 1: la voce COMPITI (con COMPITI_tempi.json) c'è già sul ramo voci e il testo coincide col json del 27/12. Non serve rigenerarla (per un mio errore avevo toccato testi_voci.json, ripristinato). Rimonto solo l'ordine: sigla finale prima dell'intro Compiti."
   }
  ],
  "domande_sara": [],
  "note": [],
- "aggiornato": "2026-12-28 05:42:52"
+ "aggiornato": "2026-12-28 05:45:28"
 }
