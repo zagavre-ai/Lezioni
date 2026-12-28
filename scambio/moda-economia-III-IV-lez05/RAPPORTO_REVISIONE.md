@@ -91,3 +91,17 @@ Tutte entro il 3% (massimo scarto dopo: 0,6%). Prima: tutte tra −36% e −47%,
 **Non verificato:** non ho riguardato ogni fotogramma delle dissolvenze (sono 9 fotogrammi all'inizio e alla fine di ogni scena, campionati a occhio solo sulla copertina e A1; nella copertina l'ingresso è una dissolvenza dalla sigla: nei primi 0,3 s il riquadro della sigla è fermo mentre dissolve); l'ascolto del video; non ho rifatto dispensa e PDF delle mappe (le rifà la chat delle dispense dal video finale: le versioni in questa cartella mostrano ancora le immagini deformate); non ho ricontrollato il resto del video (Economia 5 non aveva altri difetti dichiarati in B2: restano i dubbi di B2 sul timbro −7,8/−7,5 dB e le voci A8/P8 con nomi stranieri sbagliati, non toccati qui).
 Nessuna nuova immagine né voce richiesta alla master: gli originali c'erano tutti (9 file 1376×768 in `img/`).
 Script usati, per riproducibilità: `correzioni_28_12/` (fix05.py, assemble.py, misura.py).
+
+**Prova che il difetto in Economia 5 era reale (non un falso positivo del bbox):** scala x e y del disegno nel video rispetto all'originale, bbox a soglia 200 (≤225, insensibile alle macchie pallide), a regime. Prima la scala orizzontale era circa la metà di quella verticale (figure schiacciate del 37–47%); dopo x/y = 1,00 (scarto massimo 0,6%). Fotogrammi prima/dopo guardati a occhio (figure strette e alte prima, proporzionate dopo).
+
+```
+COP: prima scala x 0.617 y 1.150 (x/y 0.537, deformata 46%) | dopo x 0.547 y 0.547 (x/y 1.001, scarto 0.1%)
+A1: prima scala x 0.727 y 1.320 (x/y 0.551, deformata 45%) | dopo x 0.634 y 0.632 (x/y 1.003, scarto 0.3%)
+A2: prima scala x 0.712 y 1.239 (x/y 0.574, deformata 43%) | dopo x 0.634 y 0.634 (x/y 0.999, scarto 0.1%)
+A3: prima scala x 0.737 y 1.322 (x/y 0.558, deformata 44%) | dopo x 0.631 y 0.634 (x/y 0.996, scarto 0.4%)
+A4: prima scala x 0.735 y 1.276 (x/y 0.576, deformata 42%) | dopo x 0.630 y 0.634 (x/y 0.994, scarto 0.6%)
+A5: prima scala x 0.698 y 1.326 (x/y 0.526, deformata 47%) | dopo x 0.634 y 0.633 (x/y 1.001, scarto 0.1%)
+A6: prima scala x 0.733 y 1.324 (x/y 0.553, deformata 45%) | dopo x 0.633 y 0.635 (x/y 0.997, scarto 0.3%)
+A7: prima scala x 0.739 y 1.166 (x/y 0.634, deformata 37%) | dopo x 0.630 y 0.630 (x/y 1.000, scarto 0.0%)
+A8: prima scala x 0.739 y 1.228 (x/y 0.602, deformata 40%) | dopo x 0.635 y 0.633 (x/y 1.003, scarto 0.3%)
+```
