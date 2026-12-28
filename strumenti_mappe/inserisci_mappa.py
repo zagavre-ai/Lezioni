@@ -23,6 +23,22 @@ def dur(f): return float(sh(['ffprobe', '-v', 'error', '-show_entries', 'format=
 def run(c):
     r = sh(c); assert r.returncode == 0, r.stderr[-1500:]
 
+def luma(vin, a, b):
+    """luminosità media di ogni fotogramma (30 fps) tra a e b secondi"""
+    r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', f'{a:.3f}', '-t', f'{b-a:.3f}', '-i', vin, '-vf', 'fps=30,scale=32:18,format=gray', '-f', 'rawvideo', '-'], capture_output=True)
+    d = r.stdout; n = 32 * 18
+    return [sum(d[i * n:(i + 1) * n]) / n for i in range(len(d) // n)]
+
+def trova_dissolvenza(vin, t, finestra=1.6):
+    """(inizio, fine) della dissolvenza AP->PIL vicino a t: luminosità che parte dal valore di prima e arriva a quello di dopo."""
+    a = max(0, t - finestra); L = luma(vin, a, t + finestra)
+    pre, post = L[0], L[-1]
+    if abs(pre - post) < 15: return None
+    tol = max(2.0, abs(pre - post) * 0.03)
+    i0 = max(i for i, x in enumerate(L) if abs(x - pre) <= tol and all(abs(y - pre) <= tol for y in L[:i + 1]))
+    i1 = min(i for i, x in enumerate(L) if abs(x - post) <= tol and all(abs(y - post) <= tol for y in L[i:]))
+    return round(a + i0 / 30, 3), round(a + i1 / 30, 3)
+
 def pause_voce(wav, soglia='-35dB', min_s=0.18):
     r = sh(['ffmpeg', '-i', wav, '-af', f'silencedetect=n={soglia}:d={min_s}', '-f', 'null', '-'])
     ini = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', r.stderr)]
@@ -76,18 +92,29 @@ def pezzo(vin, v0, a0, fine, out, tiene=0.0):
     run(c)
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument('piano'); a.add_argument('vin'); a.add_argument('vout'); a.add_argument('--lavoro', default='lavoro_mappe')
+    a = argparse.ArgumentParser(); a.add_argument('piano'); a.add_argument('vin'); a.add_argument('vout'); a.add_argument('--lavoro', default='lavoro_mappe'); a.add_argument('--solo-rileva', action='store_true')
     o = a.parse_args(); os.makedirs(o.lavoro, exist_ok=True)
     P = json.load(open(o.piano)); suoni = P['suoni']; DIS = P.get('dissolvenza', 0.5)
     ins = sorted(P['inserti'], key=lambda x: x['taglio_s']); D = dur(o.vin)
+    if o.solo_rileva:
+        for i in ins: print(i['taglio_s'], trova_dissolvenza(o.vin, i['taglio_s'])); 
+        return
     pezzi = []; prec = None
     for n, i in enumerate(ins):
         s = scena(i, suoni, o.lavoro, n)
         f = os.path.join(o.lavoro, f'orig{n}.mkv')
+        if i.get('auto', True):
+            dz = trova_dissolvenza(o.vin, i['taglio_s'])
+            assert dz, f"dissolvenza non trovata vicino a {i['taglio_s']}"
+            i['taglio_s'], i['_fine'] = dz; print('dissolvenza trovata', dz, flush=True)
+        else: i['_fine'] = i['taglio_s'] + DIS
+        i['_dis'] = round(i['_fine'] - i['taglio_s'], 3)
         if prec is None: pezzo(o.vin, 0.0, 0.0, i['taglio_s'], f)
-        else: pezzo(o.vin, prec + DIS, prec, i['taglio_s'], f, tiene=DIS)
-        pezzi += [f, s]; prec = i['taglio_s']
-    f = os.path.join(o.lavoro, f'orig{len(ins)}.mkv'); pezzo(o.vin, prec + DIS, prec, D, f, tiene=DIS); pezzi.append(f)
+        else: pezzo(o.vin, prec['_fine'], prec['taglio_s'], i['taglio_s'], f, tiene=prec['_dis'])
+        pezzi += [f, s]; prec = i
+    f = os.path.join(o.lavoro, f'orig{len(ins)}.mkv'); pezzo(o.vin, prec['_fine'], prec['taglio_s'], D, f, tiene=prec['_dis']); pezzi.append(f)
+    if P.get('coda_mp4'):  # scena «Compiti» dopo la sigla finale
+        c = os.path.join(o.lavoro, 'compiti.mkv'); run(['ffmpeg', '-y', '-i', P['coda_mp4'], '-c:v', 'libx264', '-preset', 'ultrafast', '-crf', '12', '-c:a', 'pcm_s16le', '-ar', '48000', '-r', '30', c]); pezzi.append(c)
     # catena di dissolvenze incrociate, una sola codifica finale
     ds = [dur(p) for p in pezzi]
     inp = sum([['-i', p] for p in pezzi], [])
