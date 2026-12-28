@@ -102,3 +102,19 @@ Lo ha fatto un agente diverso da chi ha montato (sul foglio dei fotogrammi, sul 
 - Un fotogramma a 37:45 sul foglio mostrava due card sovrapposte: era una dissolvenza di 0,3 s campionata a metà (controllato a 37:40: pulito).
 
 **Non verificato dall'agente:** sincronia labbra/voce, glossario/ripasso/verifica/sigla finale/compiti a video (visti solo in timeline, i fotogrammi sono stati guardati da me), pronuncia dei nomi latini, dimensione dei testi delle mappe a occhio.
+
+## Correzioni 28/12 (v2)
+
+Video nuovo: `Ideazione_Lez7_Parte1_1080p_v2.mp4` (3765,77 s, 112973 fotogrammi = durata × 30). Rifatta solo la sezione compiti; tutto il resto è lo stesso flusso del video precedente (fotogrammi e audio copiati senza ricodifica fino a 3693,73 s).
+
+**Difetto 1 · voce dei compiti troncata dalla fine del video.** CORRETTO. La voce `COMPITI` (vox/CMP.wav, 68,25 s) era tagliata a 53,3 s. Ora il video dura fino a 3765,77 s e la voce va per intero: compito 5 e riga finale «Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti.» finiscono a 3764,7 s, con circa 1 s di scheda finale. Dissolvenza della voce 30 ms all'inizio e 50 ms alla fine; volume abbassato di 3,1 dB come nel montaggio precedente (non rigenerata, nessuna voce nuova).
+
+**Difetto 2 · schermo e voce sfasati, compito 1 mai leggibile, testo fantasma.** CORRETTO. Scheda per scheda (una card alla volta, testo 40 px, bordo giallo e pallino): «Rispondi alle seguenti domande» (0 s), compiti 1–5 e riga di chiusura, ciascuna card accesa 0,3 s prima che la voce cominci. I cambi di card sono presi dalle pause della voce (silencedetect su CMP.wav): 3,4 · 15,2 · 26,9 · 40,4 · 50,2 · 62,2 s dall'inizio della scena. Fra una card e l'altra la vecchia si spegne (0,13 s) e la nuova si accende (0,2 s): nessuna sovrapposizione, quindi niente testo fantasma. Dissolvenza di 0,4 s dalla scheda blu «Compiti» alla prima card. Il testo sullo schermo è quello della voce (come prima, con le virgole al posto delle parentesi del PDF).
+
+**File rigenerati sul video finale:** `.vtt` (cue dei compiti riscritti con i tempi reali della voce; il resto invariato), `timeline_Parte1_v2.json` (CMP 69,3 s), `scheda_pubblicazione_Parte1_v2.json` (durata 3765,77 s), `soste_moda-ideazione-III-IV-lez07-p1.json` (Q1–Q6 e VF, inizio scheda + 1,8 s; la durata è cambiata solo in fondo, le soste prima non si spostano; verificati con un fotogramma Q1, Q2 e VF).
+
+**Verificato:** fogli di fotogrammi della scena nuova guardati (card giuste, in ordine, nitide); giuntura video su fotogramma chiave; giuntura audio senza vuoti (pacchetti consecutivi a 3693,717 s); formato 1920×1080, 30 fps, x264, AAC 48 kHz.
+**Non verificato:** la trascrizione della voce CMP non è stata rifatta (testo da `testi_voci.json` approvato dalla master e tempi dai silenzi); l'ascolto a orecchio della giuntura; il LUFS dell'intero file è stato misurato dal controllo rapido (vedi json).
+**Non toccato:** compito del docente e testi; la scheda «GRAZIE PER L'ATTENZIONE» (sigla finale) resta com'era.
+
+**Controllo rapido sul v2: ESITO OK** (LUFS −16,5; picco −3,1 dBTP; nessuna pausa muta oltre 2,5 s; 368 MB; 1920×1080 30 fps; titolo in copertina 2/2). Foglio e json accanto al video. Controllo separato di un agente diverso: non fatto in questa correzione.
