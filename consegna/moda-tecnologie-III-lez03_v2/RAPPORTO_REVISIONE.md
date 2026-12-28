@@ -86,3 +86,13 @@ Foglio dei fotogrammi guardato per ogni Parte.
 ## Compiti (28/12)
 In fondo alla Parte 2, dopo la sigla finale con l'avviso dei diritti: intro «Compiti» di 3,5 s con jingle, poi le 5 domande della prof (parole esatte di `compiti.json`) lette dalla voce Kore (una sola voce `COMPITI`, generata dalla master) una alla volta con il bordo giallo, tempi presi dalla trascrizione della voce (copertura 0,989); chiude la riga «Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti». Titolo di `compiti.json`: «Filatura» (tolto «Lezione 3»). Timeline (COMPITI_INTRO, COMPITI), `.vtt` (cue dai testi) e scheda rifatti. La Parte 2 dura ora 58,2 min (compiti compresi). Il testo della voce non è stato riascoltato da me.
 **Parte 1:** è la stessa della consegna precedente con le sole mappe aggiunte (video in questa cartella). Segnalazioni della lez02/04 sul PDF mappe non valgono qui.
+
+## Correzioni 28/12 (controllo B · BLOCCANTI)
+Il video non è stato ricodificato: ricomposti i pezzi, sha256 dei video interi uguali a `SHA256_interi.txt` (P1 1cd0e3de…, P2 904751f8…). Correzione solo di metadati.
+- **Soste Q1–Q5 (P1) e Q6–Q10, VF (P2) sbagliate** — FATTO. Tempi giusti in `soste_moda-tecnologie-III-lez03-p1.json` e `-p2.json` (radice del ramo) = inizio della scheda quiz/verifica nel video finale + 1,8 s. Ogni tempo verificato con un fotogramma ffmpeg: a quel secondo c'è la scheda blu «QUIZ» (o «Verifica finale», 18 domande) col titolo dell'argomento giusto, 11 su 11.
+  - P1: Q1 714,467 · Q2 1352,2 · Q3 2141,867 · Q4 2750,6 · Q5 3500,933
+  - P2: Q6 879,933 · Q7 1307,2 · Q8 1981,466 · Q9 2945,233 · Q10 3291,133 · VF 3403,8
+- **Durata pagina ≠ video** — video finale P1 = 3511,233 s (58,5 min), P2 = 3494,067 s (58,2 min). Pagina vecchia: P1 3379 s (−131,9 s), P2 3182 s (−311,6 s; CFG.final = null). Non toccata la pagina: la aggiorna la master con i file `_v3`.
+- **timeline e scheda `_v3`** — FATTO: `timeline_Parte1_v3.json`, `timeline_Parte2_v3.json`, `scheda_pubblicazione_Parte1_v3.json`, `scheda_pubblicazione_Parte2_v3.json`, con durata esatta del video finale, `soste_s` e blocco `final` (file, durata, sha256). I tempi delle schede erano già giusti nella v2; la scheda v2 aveva la durata arrotondata.
+- Rapporto v2 («nessuna mappa», «nessun Compiti», 54:05) non allineato: vale il rapporto mappe 27/12 (5 mappe, Compiti in P2). NON riscritto il testo sopra.
+- Non fatto: dubbi MIGLIORIA (scritte mappe, card «9;», apertura approfondimento 57:06).
