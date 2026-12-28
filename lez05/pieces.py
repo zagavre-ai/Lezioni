@@ -66,16 +66,16 @@ def static_card(nm,st,steps,D,audio_items=None):
     items=[(vox.bed(D,OUT+'pezzi/bed_%d.wav'%T),0)]+(audio_items or [])
     a=mix(items,D,OUT+'pezzi/%s_mix.wav'%nm)
     finish_piece(nm,'rows',seq,a,bg='dark',bgvideo=BG); open(OUT+'pezzi/%s.ok'%nm,'w').write('1')
-def quiz(n,title,items,page):
-    nm='Q%d'%n
+def quiz(n,title,items,page,nm=None,label=None,per=None):
+    nm=nm or 'Q%d'%n
     if os.path.exists(OUT+'pezzi/%s.ok'%nm): return
     import random; rnd=random.Random(n)
-    T=nfr(67.7); seq=[]
+    T=nfr(per*len(items) if per else 67.7); seq=[]
     with R() as r:
         r.load()
         for i,it in enumerate(items):
             o=[it['a']]+it['w']; rnd.shuffle(o)
-            st={'kind':'quiz','dark':True,'label':'METTITI ALLA PROVA · '+title.upper(),'idx':i,'tot':len(items),'q':{'p':it['p'],'o':o},'page':page}
+            st={'kind':'quiz','dark':True,'label':label or ('METTITI ALLA PROVA · '+title.upper()),'idx':i,'tot':len(items),'q':{'p':it['p'],'o':o},'page':page}
             f0=round(i*T/len(items)); f1=round((i+1)*T/len(items))
             seq+=anim_seq(r,'%s_q%d'%(nm,i),st,0,f1-f0)
     D=T/FPS

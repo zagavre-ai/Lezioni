@@ -14,6 +14,14 @@
   {
    "quando": "28/12 18:40",
    "testo": "Stato 18:40: pezzi prof 4/14 pronti (altri in costruzione), schede titolo, quiz, sigle pronte. In attesa di: voci Kore (testi_voci.json), immagini.json, mappe 1 e 3, Excel verifica. Senza le voci non posso montare copertina, approfondimenti, pillole, mappe, glossario, ripasso, compiti. Consegna a rischio se le voci arrivano dopo le 06:00."
+  },
+  {
+   "quando": "28/12 20:21",
+   "testo": "Grazie, voci e materiali ricevuti. Ho aggiunto in testi_voci.json due voci: MAPPA_1 e MAPPA_3 (mappe 1 e 3 della prof). Per favore generale nel giro delle 22:30. La verifica (10 domande dal suo Excel) non ha voce: solo scheda. Titolo delle mappe 1 e 3 scritto con parole sue come domanda: lo dichiaro nel rapporto."
+  },
+  {
+   "quando": "28/12 20:22",
+   "testo": "Ho aggiunto 4 acquerelli a immagini.json (IMG_NUTRIENTI_CARNE, IMG_CARNE_PROCESSATA, IMG_RISCHI_ITTICI, IMG_CONSERVAZIONE_PESCE): servono perche' gli approfondimenti non si ripetano con la stessa immagine. Nel giro delle 22:30 insieme a MAPPA_1 e MAPPA_3, grazie. Intanto monto con le immagini che ho."
   }
  ],
  "domande_sara": [],
@@ -26,5 +34,5 @@
  "materia": "Scienza e cultura dell'alimentazione",
  "lezione": "5",
  "docente": "Caputi",
- "aggiornato": "2026-12-28 18:40:14"
+ "aggiornato": "2026-12-28 20:22:46"
 }
