@@ -247,5 +247,12 @@
   "modello": "gemini-3.8-flash-lite-tts",
   "bordo_50ms": 0.0,
   "esito": "OK"
+ },
+ "V_VERIFICA_R2": {
+  "r": 1.0,
+  "durata": 8.0,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
