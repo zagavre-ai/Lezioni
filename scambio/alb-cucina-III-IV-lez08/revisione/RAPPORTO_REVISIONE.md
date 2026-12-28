@@ -88,3 +88,12 @@ Nessun taglio proposto: ho tolto solo pause lunghe. Il blocco p1c finisce su «�
 
 ## File
 Video a pezzi da 90 MB con sha256; `.vtt` (sottotitoli attivabili, spenti all'avvio: 565 e 529 voci, fatti sul video finale con i termini del materiale); `timeline_ParteN.json`; `scheda_pubblicazione_ParteN.json`; `controllo_rapido_*.json`; `foglio_fotogrammi_*.jpg`; `quiz_argomenti.json`, `verifica.json`; dispense e PDF delle mappe; `tabella_tagli.md`.
+
+## Aggiornamento 28/12 · Coda «Compiti» (Parte 2, ultima Parte)
+- **Cosa c'è ora in fondo:** verifica di sbarramento, poi la sigla finale del kit (5 s, con l'avviso dei diritti), poi l'intro «Compiti» (3,9 s, jingle `titolo.wav`), poi i 5 compiti della prof uno alla volta con bordo e pallino gialli, letti dalla voce Kore `COMPITI` della master (parole esatte, tempi dalla trascrizione della voce), poi la riga finale «Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti», a voce e sullo schermo. Mai il nome della prof.
+- **Sostituita la vecchia scheda statica** «Ci vediamo alla prossima / Questa lezione non ha compiti»: tolta; la sigla finale resta in fondo al corpo, poi i compiti.
+- **Testi:** i 5 compiti sono quelli di `mappe/compiti_cucina_tecnologie.json` (ramo `mappe-caputi-27-12`), identici; stesso testo in `compiti.json`. Sulla scheda sono scritti come nel json; nella voce numeri e sigle sono quelli del testo inviato alla master. Voce non riascoltata da me: la master l'ha trascritta e confrontata (r 0,95–1,00).
+- **Montaggio:** nessun rimontaggio. Corpo copiato fino al keyframe 2379,055 s; da lì ricodificato (stessi parametri) con dissolvenza in nero, sigla del kit e coda, in una sola codifica. Durata 41:07.2, fotogrammi 74013 (= durata × 30), 231 MB. Pezzi da 90 MB e sha256 rifatti.
+- **Controllo rapido sul video nuovo: ESITO OK.** -16.7 LUFS, picco -1.4 dBTP, nessun errore. Foglio dei fotogrammi guardato (ultimo fotogramma: scheda compiti con bordo giallo).
+- **Timeline, scheda di pubblicazione e sottotitoli** rigenerati: `timeline_Parte2.json` con CI/CO/CH, durata misurata sul file nuovo, `.vtt` con i blocchi dei compiti e della riga finale in fondo.
+- **Non fatto / non verificato:** dispensa A4 e PDF delle mappe non rigenerati (la dispensa non ha le pagine dei compiti); le slide dei compiti non hanno «Pagina N» nel piè di pagina (c'è solo la materia); controllo dell'agente separato non ripetuto; la voce della coda non è stata riascoltata da me.
