@@ -69,3 +69,25 @@ Verificato: controllo_rapido (ESITO OK), foglio dei fotogrammi guardato (24 foto
 - **3 slide della prof restano uguali oltre 90 s** (regola Caputi): conclusione 100 s, A1 91,6 s e 91,4 s. Cambia solo la card accesa. Nessuna card sola oltre 60 s (massimo 55 s). Proposta: dividere quelle 3 slide, ma cambierebbe la numerazione di pagina; non bloccante (§12).
 - Pausa muta della mappa: nel mezzo c'è un suono di transizione; se Sara lo vuole diverso si cambia.
 - Peso video 185 MB (sotto i 400). Consegna a pezzi da 90 MB: `Chimica_Lez11_Parte1_1080p.mp4.parte_00…02`, ricomporre con `cat` e controllare con il file `.sha256`.
+
+## Correzioni 28/12 (consegna `_v2`)
+Video corretto: `Chimica_Lez11_Parte1_1080p_v2.mp4` (pezzi `.parte_00…02` + `.sha256`). La v1 (`Chimica_Lez11_Parte1_1080p.mp4.parte_*`) resta nel ramo solo come riferimento: **vale la v2**.
+
+| Difetto BLOCCANTE (controllo B) | Esito |
+|---|---|
+| Copertina con il segnaposto «acquerello in arrivo: IMG_COPERTINA» al posto dell'illustrazione | **FATTO.** L'acquerello vero `IMG_COPERTINA.png` (1376×768, dal ramo `voci-`) è montato intero, senza tagli, nel punto già previsto dalla scena. Ri-renderizzata solo la copertina (stessa voce BENV, stessa durata 5,367 s, 161 fotogrammi) e rimontata a 15,02–20,39 s al posto della vecchia (nel controllo B il minuto era indicato come 0:20–1:00: la copertina sta a 0:15–0:20, la presentazione della prof che segue non è stata toccata). |
+
+Come è stato rimontato: nessuna ricodifica del resto del video. Flusso video e flusso audio della v1 sono stati tagliati ai punti di scheda (fotogramma chiave a 15,039 s e a 20,406 s) e la copertina nuova (x264 veryfast CRF 19, AAC 192k 48 kHz, 1080p 30 fps, stessi parametri) è stata inserita nello stesso posto. Fotogrammi video 103153 = come la v1; durata 3438,55 s (v1: 3438,54); peso 185 MB.
+
+Verificato:
+- fotogramma della copertina nel video finale guardato: illustrazione presente, intera, nessun testo di segnaposto;
+- i fotogrammi chiave del video v2 coincidono con quelli della v1 per tutti i 434 (scarto massimo 18 ms, solo nei primi secondi della sigla);
+- nessun altro segnaposto nel video: guardati gli approfondimenti A1, A3, A4, A5 (prisma, murice, cocciniglia, indaco, bagno, stampa, cromatografia presenti) e il foglio dei 24 fotogrammi; la copertina della dispensa PDF ha già l'immagine;
+- `controllo_rapido.py` sul video v2: **ESITO OK** (−16,3 LUFS, picco −2,3 dBTP, nessuna pausa muta oltre 2,5 s, nessun nome del docente nel piè di pagina, nessuna scheda con fasce, titolo 2/2 parole); foglio dei fotogrammi guardato.
+
+Non verificato:
+- il controllo da parte di un agente separato (§11) non è stato fatto: ho usato io il foglio e il json del controllo rapido;
+- la sincronia labbra-voce non è stata rimisurata: l'audio e il video della prof non sono stati toccati, ma non ho fatto una misura;
+- non ho riascoltato a orecchio l'audio al giunto dei tagli (solo la misura dei silenzi);
+- l'immagine della cocciniglia (A3) ha un bordo/ombra non bianco dietro l'illustrazione: non bloccante, non modificato.
+`timeline_Parte1_v2.json` identica alla v1 (durate delle scene invariate); `scheda_pubblicazione_Parte1_v2.json` con durata ricalcolata; i sottotitoli `.vtt` restano validi (stessa timeline).
