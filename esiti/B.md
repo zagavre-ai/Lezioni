@@ -22,6 +22,21 @@ Difetti:
 - [MIGLIORIA] Parte 1, 9:35 — dubbio: fotogramma con slide senza alcuna card (solo tondo e «Parole chiave» vuote), forse solo attimo di transizione tra due card.
 - [MIGLIORIA] Parte 1, tutto il file — dubbio: info.json dice sha256_ok = false e ci sono due versioni sul ramo (cartella originale e «_v3»); controllato il materiale della v3 (video del rapporto). La master confermi che pubblica la v3 integra.
 
+### Chimica · Lez. 5 · Fibre vegetali · 2 Parti · ESITO: BLOCCANTE
+Verificato: controllo rapido json (Parte 1 OK; Parte 2 DA CORREGGERE solo per pause mute); −16,1 LUFS; durata pagina = video (0,0 s) in entrambe; soste dei quiz Q1–Q3 (Parte 1), VF (Parte 2) sulla scheda blu giusta (Q4–Q7 non riguardate una a una); fogli di fotogrammi di entrambe le Parti; struttura da timeline (sigla, copertina, argomenti, approfondimenti, mappe MA/MB/MC/MD, ripassi, quiz, glossario, ripasso finale, verifica, sigla finale, Compiti); compiti nell'ultima Parte (4 compiti); spiegone in apertura della Parte 2; tondo con viso centrato; piè di pagina solo materia e «Pagina N»; nessun nome del docente fuori dalla fascia gialla; nessun numero di lezione; fondo bianco; mappe con legenda in alto a destra.
+Non verificato: tagli a metà frase del docente (il vtt non ha la sua voce; bordi.txt vuoto); voci Kore troncate o trascritte (nessun vtt utile); mappe «ramo per ramo»; scritte delle mappe ≥ 34 px (a occhio piccole); sincronia delle card; docente fermo; titolo esatto della copertina oltre «Fibre vegetali»; mappa/glossario/compiti oltre il primo letti a voce; sha256 (nota: sha256_ok true).
+Difetti:
+- [BLOCCANTE] Parte 1, 5:00–6:40 (e dopo ogni quiz: 25:00 circa, 42:42–43:20) — nel video compaiono le risposte del quiz: spunta ✓, opzione evidenziata in verde e spiegazione sotto (visibili su tempo_01 e tempo_07).
+- [BLOCCANTE] Parte 2, dopo le soste Q4–Q7 (es. 35:40 Q3, 43:49, 44:28 Q5) — stesso difetto: risposta corretta con ✓ e spiegazione mostrate nel video.
+- [MIGLIORIA] Parte 2, 1:01 — spiegone: l'ultima card esce dal riquadro e si sovrappone al piè di pagina («scotolatura e la pettinatura»).
+- [MIGLIORIA] Parte 2, 21:51 — approfondimento sul ramiè: ultima card tagliata in basso, fuori dal bordo dello schermo.
+- [MIGLIORIA] Parte 2, 13:15 — approfondimento sulla juta: ultima card tagliata in basso.
+- [MIGLIORIA] Parte 2, 33:34 — approfondimento canapa di Manila: ultima card tagliata/sovrapposta al piè di pagina.
+- [MIGLIORIA] Parte 2, pause mute oltre 2,5 s: 21:50 (3,1 s), 24:00 (2,6 s), 24:15 (2,6 s), 33:33 (2,8 s), 44:27 (2,7 s), 47:46 (3,0 s).
+- [MIGLIORIA] Parte 1, 0:00 — il primo fotogramma del foglio è nero (sigla, da riguardare se resta nero oltre 1 s: dubbio).
+- [MIGLIORIA] Parte 1, 4:10 e Parte 2, 33:38 / 41:47 — scritte delle mappe molto piccole (dubbio sotto 34 px).
+- [MIGLIORIA] Parte 1, 7:05 — card con refuso «maturazioni Maturazioni» (ripetizione nel testo del docente, da segnalare; in 22:32 la card «…fanno riferimento alla.» finisce a metà).
+
 ### Chimica · Lez. 11 · Coloranti e stampe · 1 Parte · ESITO: BLOCCANTE
 Verificato: soste dei quiz Q1–Q5 e della verifica (tutte sulla scheda blu giusta, nessuna risposta visibile); durata pagina = video (−0,0 s); controllo rapido ESITO OK (−16,3 LUFS, picco −2,0 dBTP, nessuna pausa muta); tutti i 42 bordi della timeline (tutti «frase finita SÌ»; i due cambi senza voce SF/CI sono schede, non tagli del docente); struttura (sigla, copertina, ARG, 5 argomenti con titolo–prof–approfondimento–mappa–ripasso–quiz, conclusione, glossario, ripasso finale, mappa finale, verifica, sigla finale, Compiti); compiti presenti nell'ultima (unica) Parte, 5 domande lette fino alla riga finale «Svolgi i compiti…»; piè di pagina solo materia e «Pagina N»; nome del docente solo nella fascia gialla; nessun numero di lezione; titolo «Coloranti e stampe» uguale al rapporto; schede blu a tutto schermo senza fasce; legenda BES nelle mappe; voci lette sul vtt (approfondimento A1, ripasso M2, glossario, verifica, compiti): tutte intere.
 Non verificato: costruzione «ramo per ramo» delle mappe con la voce; grandezza esatta delle scritte delle mappe in pixel; sincronia labbra-voce; viso nel tondo fotogramma per fotogramma (a campione è centrato); pronuncia dei nomi stranieri; audio e voce della sigla finale (se muta); timbro; testo dei sottotitoli (escluso).
