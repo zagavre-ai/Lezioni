@@ -6,9 +6,18 @@
   {
    "quando": "28/12 17:53",
    "testo": "Lez. Alimentazione 4 (correzioni 28/12): le voci MAPPA_1..MAPPA_5 NON sono ancora in vox/ sul ramo voci-alb-alimentazione-III-IV-lez04 (c'e' solo testi_voci_2.json, commit 26c56f8). Servono per le 5 mappe senza voce. Attenzione all'ordine nel video: M1=ortaggi per parte/categoria/calibro = testo MAPPA_2; M2=cottura e gamme = testo MAPPA_1; M3=frutta = MAPPA_3; M5=legumi funghi tartufi = MAPPA_4; M6=erbe e spezie = MAPPA_5. Quando arrivano monto le mappe ramo per ramo (le scene si allungano: nuove soste da scrivere). Intanto tolgo le risposte dai quiz e dalla verifica."
+  },
+  {
+   "quando": "28/12 19:55",
+   "testo": "Lez. Alimentazione 4: consegnato v2 (quiz e verifica senza risposte; durate/soste invariate). Mancano ancora le voci MAPPA_1..5 per le 5 mappe: appena ci sono, monto e riconsegno (soste cambiano)."
   }
  ],
  "domande_sara": [],
- "note": [],
- "aggiornato": "2026-12-28 17:53:22"
+ "note": [
+  {
+   "quando": "28/12 19:55",
+   "testo": "Correzioni 28/12: v2 sul ramo revisione-alb-alimentazione-III-IV-lez04. Quiz e verifica senza risposte (corretto, durate e soste invariate). Mappe senza voce: in attesa delle voci MAPPA_* (vedi serve_master)."
+  }
+ ],
+ "aggiornato": "2026-12-28 19:55:30"
 }
