@@ -107,5 +107,47 @@
   "durata_s": 41.09,
   "bordo_fine": 0.0,
   "trascrizione": "Approfondiamo la tavola dell'America Latina. Il peperoncino è l'ingrediente simbolo, in varietà come l'abanero e il gialapeno. In Brasile e in Argentina le carni di pregio, come la picagna, si preparano come ciurrasco o asado alla parriglia, accompagnato dal chimiciurri, una salsa verde di precoper. Perzemolo, aglio, olio e timo. I taccos sono tortlias di mais o di frumento. Ci sono anche i nacos con guacamole, le enciladas e le faitas di carne e peperoni. Tra i dolci spiccano il dolce de lece, il flan de lece, la banana fritta e il magarete dominicano a base di panna. nocch e latte di cocco."
+ },
+ "MAPPA_1_GASTRONOMIA_EUROPEA": {
+  "r": 0.958,
+  "durata": 93.21,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_2_AREA_SLAVA_E_MEDITERRANEA": {
+  "r": 0.902,
+  "durata": 63.1,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_GASTRONOMIA_ASIATICA": {
+  "r": 0.978,
+  "durata": 81.94,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_GASTRONOMIA_DELLE_AMERICHE": {
+  "r": 0.989,
+  "durata": 60.05,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5_GLOBALIZZAZIONE_E_CULTURA_ALIMENTARE": {
+  "r": 0.985,
+  "durata": 41.59,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "COMPITI": {
+  "r": 0.992,
+  "durata": 72.36,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
