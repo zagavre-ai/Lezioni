@@ -392,3 +392,59 @@ Difetti:
 - [MIGLIORIA] Parte 1, 53:44 — dubbio: il viso della prof nel tondo appare diverso/più piccolo che negli altri fotogrammi; da guardare.
 - [MIGLIORIA] Parte 1, argomenti 1, 2, 6 — nessuna mappa (il rapporto dice che la prof non l'ha fatta; per l'argomento 7 le mappe sono due, 7.1 e 7.2): da confermare con il materiale della prof.
 
+## Controllo immagini DEFORMATE (28/12, 21:30)
+Metodo: per ogni lezione ho ricomposto il video finale, preso un fotogramma ogni 8 s e cercato ogni immagine originale di `scambio/<tag>/img/` (ramo `voci-<tag>`) con una corrispondenza di punti caratteristici (trasformazione affine). Dal rapporto tra scala orizzontale e verticale ricavo lo scarto di proporzioni rispetto all'originale. Oltre il 3% = [DEFORMATA] = BLOCCANTE. Campioni: tutti i fotogrammi in cui l'immagine compare (non solo 3). Limiti: se un'immagine non è stata ritrovata (animazione, ritaglio, pochi punti) è «senza riscontro» e non conta come OK; due lezioni (Laboratori 1 e 5) non hanno originali sul ramo voci.
+
+- **chimica-III-IV-lez01** · 4 originali, 4 ritrovate nel video, 0 senza riscontro · nessuna deformazione oltre il 3%
+- **chimica-III-IV-lez02** · 5 originali, 5 ritrovate nel video, 0 senza riscontro · nessuna deformazione oltre il 3%
+- **chimica-III-IV-lez05** · 8 originali, 8 ritrovate nel video, 0 senza riscontro · [DEFORMATA] BLOCCANTE
+  - [DEFORMATA] IMG_A1_fusto.png: scarto -33.5% (rapporto 0.665, 5 fotogrammi, es. Parte 1 a 3:04)
+  - [DEFORMATA] IMG_A2_lino.png: scarto -33.4% (rapporto 0.666, 5 fotogrammi, es. Parte 1 a 23:12)
+  - [DEFORMATA] IMG_A3_canapa.png: scarto -33.4% (rapporto 0.666, 5 fotogrammi, es. Parte 1 a 40:24)
+  - [DEFORMATA] IMG_A4_juta.png: scarto -33.6% (rapporto 0.664, 4 fotogrammi, es. Parte 2 a 12:48)
+  - [DEFORMATA] IMG_A5_ramie.png: scarto -33.5% (rapporto 0.665, 5 fotogrammi, es. Parte 2 a 21:12)
+  - [DEFORMATA] IMG_A6_foglia.png: scarto -33.2% (rapporto 0.668, 4 fotogrammi, es. Parte 2 a 33:04)
+  - [DEFORMATA] IMG_A7_saggi.png: scarto -33.5% (rapporto 0.665, 5 fotogrammi, es. Parte 2 a 40:24)
+- **chimica-III-IV-lez10** · 6 originali, 6 ritrovate nel video, 0 senza riscontro · nessuna deformazione oltre il 3%
+- **chimica-III-IV-lez11** · 9 originali, 8 ritrovate nel video, 1 senza riscontro · nessuna deformazione oltre il 3%
+  - senza riscontro: IMG_A3_zafferano.png
+- **laboratori-III-IV-lez01** · 0 originali, 0 ritrovate nel video, 0 senza riscontro · non verificabile (nessun originale sul ramo voci)
+- **laboratori-III-IV-lez02** · 6 originali, 4 ritrovate nel video, 2 senza riscontro · nessuna deformazione oltre il 3%
+  - senza riscontro: IMG_cover.png, IMG_punti.png
+- **laboratori-III-IV-lez03** · 14 originali, 14 ritrovate nel video, 0 senza riscontro · nessuna deformazione oltre il 3%
+- **laboratori-III-IV-lez04** · 12 originali, 6 ritrovate nel video, 6 senza riscontro · nessuna deformazione oltre il 3%
+  - senza riscontro: IMG_P1_base.png, IMG_P1_jeans.png, IMG_P1_zampa.png, IMG_P2_balze.png, IMG_P2_bermuda.png, IMG_P2_pinocchietto.png
+- **laboratori-III-IV-lez06** · 10 originali, 9 ritrovate nel video, 1 senza riscontro · nessuna deformazione oltre il 3%
+  - senza riscontro: IMG_SCOZZESE.png
+- **laboratori-III-IV-lez07** · 12 originali, 11 ritrovate nel video, 1 senza riscontro · nessuna deformazione oltre il 3%
+  - dubbio (solo 13 punti in comune, non affidabile): IMG_PUNTI.png scarto -52.6%
+  - dubbio (solo 12 punti in comune, non affidabile): IMG_TASCA.png scarto 1148.4%
+  - senza riscontro: IMG_FASCIONE.png
+- **laboratori-III-IV-lez08** · 5 originali, 5 ritrovate nel video, 0 senza riscontro · nessuna deformazione oltre il 3%
+- **laboratori-III-IV-lez09** · 8 originali, 8 ritrovate nel video, 0 senza riscontro · nessuna deformazione oltre il 3%
+- **laboratori-III-IV-lez10** · 4 originali, 3 ritrovate nel video, 1 senza riscontro · nessuna deformazione oltre il 3%
+  - senza riscontro: IMG_B3_sposa.png
+- **laboratori-III-IV-lez11** · 9 originali, 7 ritrovate nel video, 2 senza riscontro · nessuna deformazione oltre il 3%
+  - senza riscontro: IMG_ARMANI.png, IMG_COPERTINA.png
+- **laboratori-III-IV-lez12** · 9 originali, 8 ritrovate nel video, 1 senza riscontro · nessuna deformazione oltre il 3%
+  - senza riscontro: IMG_sacco_midi.png
+- **laboratori-III-IV-lez13** · 6 originali, 6 ritrovate nel video, 0 senza riscontro · nessuna deformazione oltre il 3%
+- **laboratori-III-IV-lez14** · 7 originali, 5 ritrovate nel video, 2 senza riscontro · nessuna deformazione oltre il 3%
+  - senza riscontro: IMG_A3_CONFORM.png, IMG_A5_CAMICIA.png
+- **laboratori-III-IV-lez15** · 6 originali, 5 ritrovate nel video, 1 senza riscontro · nessuna deformazione oltre il 3%
+  - senza riscontro: foglio_PROVVISORIO_voci_segnaposto.jpg
+- **laboratori-III-IV-lez16** · 8 originali, 8 ritrovate nel video, 0 senza riscontro · nessuna deformazione oltre il 3%
+- **laboratori-III-IV-lez5** · 0 originali, 0 ritrovate nel video, 0 senza riscontro · non verificabile (nessun originale sul ramo voci)
+- **tecnologie-III-lez01** · 20 originali, 6 ritrovate nel video, 14 senza riscontro · nessuna deformazione oltre il 3%
+  - senza riscontro: IMG_A10_saturnide_quercia.png, IMG_A4_tosatura.png, IMG_A8_alpaca.png, IMG_A8_cammello.png, IMG_A8_capra_angora.png, IMG_A8_capra_kashmir.png, IMG_A8_coniglio_angora.png, IMG_A8_guanaco.png, IMG_A8_lama.png, IMG_A8_yak.png, IMG_A9_bozzoli_colori.png, IMG_A9_bozzolo_aspo.png, IMG_A9_cravatta_abito_sera.png, IMG_A9_tre_matasse_seta.png
+- **tecnologie-III-lez02** · 16 originali, 15 ritrovate nel video, 1 senza riscontro · nessuna deformazione oltre il 3%
+  - senza riscontro: IMG_P1_fibre_vegetali.png
+- **tecnologie-III-lez03** · 10 originali, 10 ritrovate nel video, 0 senza riscontro · nessuna deformazione oltre il 3%
+- **tecnologie-III-lez04** · 9 originali, 9 ritrovate nel video, 0 senza riscontro · nessuna deformazione oltre il 3%
+- **tecnologie-III-lez05** · 13 originali, 12 ritrovate nel video, 1 senza riscontro · nessuna deformazione oltre il 3%
+  - senza riscontro: IMG_pilling.png
+- **tecnologie-III-lez06** · 9 originali, 8 ritrovate nel video, 1 senza riscontro · nessuna deformazione oltre il 3%
+  - senza riscontro: IMG_A3_coloranti.png
+- **tecnologie-III-lez07** · 12 originali, 8 ritrovate nel video, 4 senza riscontro · nessuna deformazione oltre il 3%
+  - senza riscontro: IMG_T2_calandra.png, IMG_T2_chintz.png, IMG_T2_mantella.png, IMG_T7_operaio.png
+- **tecnologie-III-lez08** · 7 originali, 7 ritrovate nel video, 0 senza riscontro · nessuna deformazione oltre il 3%
