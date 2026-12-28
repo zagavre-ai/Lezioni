@@ -1,46 +1,14 @@
 {
  "tag": "alb-alimentazione-III-IV-lez03",
- "parti": {
-  "1": {
-   "stato": "REVISIONATA"
-  },
-  "2": {
-   "stato": "REVISIONATA"
-  }
- },
+ "parti": {},
  "manca": "",
  "serve_master": [
   {
-   "quando": "18/12 10:11",
-   "testo": "voci e immagini da generare: ramo voci-alb-alimentazione-III-IV-lez03, scambio/alb-alimentazione-III-IV-lez03/testi_voci.json (23 voci nuove, riuso INTRO1) e immagini.json (10 acquerelli). La prof non ha mappe: ogni argomento chiude con la pillola. Propongo 2 Parti: Parte 1 fino al riso incluso (~50 min), Parte 2 dal mais (spiegone Kore + fine). Intanto monto la prof nel tondo con card e segnaposto."
-  },
-  {
-   "quando": "19/12 14:19",
-   "testo": "Consegna pronta sul ramo revisione. Da decidere: nessun compito nel materiale (confermi?); 3 pillole da 3 righe; Parti 48,9 e 25,3 min. Dettagli nel rapporto."
+   "quando": "28/12 09:35",
+   "testo": "Compiti 28/12: testo voce COMPITI caricato in scambio/alb-alimentazione-III-IV-lez03/testi_voci.json sul ramo voci-alb-alimentazione-III-IV-lez03 (etichette «Compito uno.»…, riga finale in coda; )). Genera vox/COMPITI.wav (un solo audio). Per Cucina 1,6,7,8,9 e Tecnologie 1 le riconsegne sono già sui rami revisione."
   }
  ],
  "domande_sara": [],
- "note": [
-  {
-   "quando": "18/12 09:57",
-   "testo": "avvio 15/12, modello Gonna"
-  },
-  {
-   "quando": "18/12 10:04",
-   "testo": "18/12 10:15 presa. Materiali: 2 video registrati (27+27 min), PDF 21 pagine, xlsx test, NIENTE compiti, NIENTE mappe della prof (solo testo e 3 tabelle). Materia: Scienza e cultura dell'alimentazione (nel PDF: «Scienze e cultura dell'alimentazione»: refuso, correggo). Trascrizione fatta. Prof sempre nello stesso tondino (140 px, in basso a destra). Stima: con inserti Kore la lezione supera 65 min, quindi 2 Parti (fine Parte 1 dopo Il pane e la pasta). Faccio pipeline ffmpeg (prof nel tondo + card da PDF) mentre aspetto voci/immagini."
-  },
-  {
-   "quando": "18/12 11:12",
-   "testo": "18/12 11:15 FATTO: prof nel tondo ripulito + card dal PDF per tutti i 9 argomenti e l'introduzione (54 min, sincronizzate alla trascrizione), schede blu titolo/quiz/verifica, motore scene Kore provato. NON FATTO: tutto il resto, aspetto voci (23) e 10 acquerelli sul ramo voci-. Non chiude nelle 2h30: serve la generazione di domani mattina; la parte che può passare a un'altra chat non c'è, dipende solo dalle voci. Mi fermo; Sara mi risveglia quando le voci sono pronte. Codice e trascrizioni salvati sul ramo lavoro-alb-alimentazione-III-IV-lez03."
-  },
-  {
-   "quando": "19/12 14:19",
-   "testo": "Parte 1 consegnata su revisione-alb-alimentazione-III-IV-lez03: controllo rapido OK, agente separato eseguito, difetti residui nel RAPPORTO_REVISIONE.md (sez. 4 e 8)"
-  },
-  {
-   "quando": "19/12 14:19",
-   "testo": "Parte 2 consegnata su revisione-alb-alimentazione-III-IV-lez03: controllo rapido OK, agente separato eseguito, difetti residui nel RAPPORTO_REVISIONE.md (sez. 4 e 8)"
-  }
- ],
- "aggiornato": "2026-12-19 14:19:15"
+ "note": [],
+ "aggiornato": "2026-12-28 09:35:47"
 }
