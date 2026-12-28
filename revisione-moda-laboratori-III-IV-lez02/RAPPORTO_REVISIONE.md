@@ -35,7 +35,7 @@ La colonna «frase finita» si basa sul punto finale della trascrizione automati
 Parte 1: sigla, copertina (voce di benvenuto senza tondo, poi introduzione della prof nel tondo, 20 s), per ogni argomento titolo blu con jingle, prof con card, approfondimento animato Kore, pillola di ripasso (jingle) e scheda Quiz; glossario, riepilogo, sigla finale con avviso diritti. Parte 2: stessa cosa, aperta dallo spiegone (ripasso della Parte 1) e chiusa dalla scheda della verifica di sbarramento.
 Transizioni: dissolvenza di 0,35 s a ogni cambio di pezzo e `trans.wav`.
 - **Mappe:** il materiale della prof non ne ha: nessuna mappa, nessun PDF delle mappe; ogni argomento si chiude con la pillola.
-- **Compiti:** nessuno nel materiale: niente intro «Compiti» e niente `compiti.json`.
+- **Compiti:** trovati il 28/12 (zip COMPITI nella release materiale): vedi sezione Mappe inserite 28/12.
 - **Verifica di sbarramento:** il test Excel ha 12 domande (non 15): soglia 80% = 10 giuste su 12. Nel video c'è la scheda (8 s, voce Kore); le 12 domande sono in `verifica_finale.json`. Le risposte sbagliate sono 5 per domanda, come nel file.
 - **Quiz:** 10 quiz da 5 domande in `quiz_ParteN.json` (scheda di 4,5 s con jingle a +0,5 s, come in novembre).
 - Acquerelli: ricevuti 6 (copertina e approfondimenti 3, 5, 8, 9, 10), tutti usati; gli altri approfondimenti non hanno immagine.
@@ -67,3 +67,21 @@ Le schermate non sono identiche (la card in corso cambia), ma 14 slide durano ol
 
 ## 10. File
 `Laboratori_Lez2_ParteN_1080p.mp4.parte_00..02` + `.sha256` (ricomporre con `cat`), `.vtt`, `timeline_ParteN.json`, `scheda_pubblicazione_ParteN.json` (misurata sul file finale), `quiz_ParteN.json`, `verifica_finale.json`, `Slide_..._ParteN_A4.pdf` (dispensa con testo invisibile), foglio fotogrammi e json del controllo rapido, figure SVG, `frasi_non_lette.json`.
+
+
+## Mappe inserite 28/12 (chat mappe Laboratori 1-2)
+Partenza: video della consegna precedente (montaggio non rifatto). Scene nuove aggiunte ai confini dei pezzi, tagliando al fotogramma esatto nel nero; ricodificate le sole due Parti (x264 veryfast CRF 19, AAC 192k 48 kHz; l'audio già presente è ricodificato AAC→AAC).
+
+| | Durata | Fotogrammi | Peso | Volume | Picco | controllo_rapido |
+|---|---|---|---|---|---|---|
+| Parte 1 | 45.60 min | 82086 | 127 MB | -16.4 LUFS | -1.9 | OK |
+| Parte 2 | 47.17 min | 84910 | 129 MB | -16.4 LUFS | -2.0 | OK |
+
+Posizione: Parte 1: «Ciclo sartoriale e preparazione del tessuto» prima di P3; «Progettazione, piazzamento e taglio» prima di P5. Parte 2: all'inizio, riepilogo delle due mappe della Parte 1 (voce RCP_MAPPE_PARTE1); «Cuciture e lavorazioni a mano» prima di P8; «Macchine da cucire» prima di P9; «Componenti, rifiniture e stiro» prima di P10; mappa finale «Sartoria» prima della verifica.
+Ogni mappa: riquadro per riquadro con freccia mentre la voce Kore legge, giallo sul riquadro letto, legenda BES in alto a destra, mappa intera ferma circa 4-6 s, dissolvenza 0,4 s e `trans.wav`.
+Voci: MAPPA_1..5, MAPPA_FINALE, RCP_MAPPE_PARTE1 (master). Trascritte e confrontate col testo, somiglianza [('L02_M1', 0.95), ('L02_M2', 0.86), ('L02_M3', 0.88), ('L02_M4', 0.78), ('L02_M5', 0.95), ('L02_F', 0.95), ('L02_P1', 0.97)]; differenze = errori di riconoscimento e cifre. Inizio di MAPPA_4 trascritto: «Macchine da cucire. Macchina per cucire…», la domanda/titolo iniziale c'è; per MAPPA_1..5 ho controllato con la trascrizione che l'inizio corrisponde al testo (primi 9 termini). **Non ho riascoltato a orecchio**: pronuncia di nomi stranieri e bordi (ampiezza negli ultimi 50 ms) non verificati; dissolvenza 30 ms nel montaggio.
+Cosa cambia rispetto alle mappe della prof: stesse parole e gerarchia, titoli della prof (nessuna domanda scritta da me); riquadri lunghi divisi in più riquadri per rientrare a 34 px; colori tradotti nei 5 BES; mappa finale = solo titoli e rami delle 5 mappe, nessuna parola nuova.
+
+Compiti: `compiti.json` con le 5 domande della prof (PDF «Lezione 2: Sartoria» nella release moda-laboratori-III-IV-materiale, zip COMPITI, parole esatte). **La coda dei compiti nel video non è ancora inserita**: aspetto la voce COMPITI dalla master (testo su voci-moda-laboratori-III-IV-lez02, commit successivo a c043bff). Alla consegna della voce: intro «Compiti» 3,5 s + 5 card lette + riga finale, dopo la sigla finale, e riconsegna della sola Parte 2.
+
+Non fatto / limiti: controllo dell'agente separato (§11) non eseguito, solo controllo_rapido + foglio guardato da me; dispensa A4 non aggiornata (mappe in `Mappe_Sartoria.pdf`, copertina = prima pagina della dispensa con «MAPPE», elenca gli argomenti della sola Parte 1); sottotitoli .vtt solo spostati nel tempo, senza le voci Kore.
