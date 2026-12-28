@@ -66,3 +66,24 @@ Nessun difetto bloccante. Punti minori:
 - Nello strato di testo di `Mappe_A4_Parte1.pdf` la scritta «MAPPE» è solo nell'immagine.
 - Nel foglio della Parte 2 le mappe M3 e M4 sono campionate a metà costruzione: la mappa intera a 34 px non è stata vista dal controllore.
 - Non verificati dal controllore: sincronia labbra, timbro, bordi voci Kore, pronuncia, `test_finale.xlsx` non aperto.
+
+## Correzioni 28/12 (v2)
+**Difetto bloccante C2 (Alimentazione 12): schemi della docente mostrati come immagine ingrandita, sfocata, con scritte < 30 px, non rifatti in vettoriale.**
+
+Trovati nel video (scansione delle didascalie sotto i pezzi della docente + controllo dei fotogrammi) e nel PDF/pptx della docente (`Lezione 12 - Alimentazione equilibrata.pptx`, release `alb-alimentazione-III-IV-materiale`), 4 schemi-immagine, tutti rifatti in vettoriale (Figtree/Bricolage dal kit, fondo bianco, scritte ≥ 30 px, stesse parole e stesse frecce lette dall'immagine originale a piena risoluzione):
+
+| Parte | Tempo (s) | Schema | Immagine originale | Stato |
+|---|---|---|---|---|
+| P1 | 719,13–727,00 | «La respirazione cellulare» (Respirazione cellulare → carboidrati → glucosio → acido piruvico → acetil-CoA → ciclo di Krebs → catena di trasporto degli elettroni → fosforilazione ossidativa + ATP; proteine/amminoacidi/urea; trigliceridi/glicerolo/acidi grassi) | image2 | rifatto in 1 schermata |
+| P1 | 1071,43–1078,43 | «Il ciclo di Krebs» (6 settori, Acetil-CoA, NADH, NAD⁺, CO₂, FAD⁺, FA, ATP) | image5 | rifatto in 1 schermata |
+| P2 | 2247,38–2287,23 | «La razione alimentare equilibrata» (PASTI/LARN/…) | image17 | **diviso in 2 schermate** (troppe parole per ≥ 30 px): 2247,4–2267,4 radice + PASTI + LARN con Proteine, Lipidi, Glucidi; 2267,4–2287,2 radice + LARN con Vitamine e minerali, Acqua → Biomolecole. Dissolvenza 0,25 s tra le due |
+| P2 | 2832,68–2853,43 | «Il piatto del mangiar sano» (Harvard) | image16 | **diviso in 3 schermate**: piatto con le 4 sezioni, OLI SANI, ACQUA, MUOVITI! (2832,7–2839,5); consigli Oli sani/Ortaggi/Frutta (2839,5–2846,5); Acqua/Cereali integrali/Proteine sane + fonti (2846,5–2853,4) |
+
+- Audio e tempi identici: stessa voce, stessi tagli, stessa durata (P1 2362,17 s, P2 3540,83 s), fotogrammi = durata × 30 (70865 e 106225), md5 dell'audio identico all'originale in entrambe le Parti. Ricodificati solo i pezzi toccati (da keyframe a keyframe: P1 713,6–727,0 e 1070,7–1079,1; P2 2242,0–2292,0 e 2827,5–2860,9); il resto è copia dei pacchetti originali. Si cambia solo il riquadro a sinistra: tondo, fascia gialla, titolo, piè di pagina e didascalia restano quelli originali.
+- Le immagini generate sono in `schemi_vettoriali_v2/` (PNG 1440×780 sovrapposti al video).
+- **Non rifatte, dichiarato:** le illustrazioni decorative dentro gli schemi originali (orologio e piatto nella «razione», bottiglia/bicchiere/omino nel «piatto», braccio e fondo corpo nella «respirazione») sono ridisegnati in forma semplice (bottiglia e bicchiere stilizzati, MUOVITI! con icona semplice, nessun orologio/braccio): non sono parole né frecce. I loghi di Harvard non sono riprodotti; restano scritti i testi dei crediti.
+- Degli schemi elencati nel rapporto precedente (immagini 1, 2, 5, 16, 17 del pptx) nel video compaiono 2, 5, 16, 17. L'immagine 1 (Lipidi/Glucidi/Protidi → Acetil-CoA A) non l'ho trovata in nessuna Parte (didascalie e fotogrammi controllati; la scansione fotogramma per fotogramma della P2 non è finita, vedi «Non verificato»). Tabelle (MB, LAF adulti/adolescenti, circonferenza vita, Linee Guida, fermentazioni) e grafici (piramide della spesa energetica, torta dei pasti) erano già rifatti in vettoriale: **non toccati**; le tabelle hanno testo in alcuni casi sotto 30 px (non rientrano nel difetto segnalato, lo dichiaro come residuo per la master).
+- Osservazione (non toccata): la piramide «Spesa energetica giornaliera» (P2 ≈ 1186 s) resta sullo schermo meno di 1 s.
+- Dispensa A4 e PDF mappe **non rigenerati**: le pagine con questi quattro schemi contengono ancora le immagini vecchie.
+
+**Non verificato (28/12):** scansione completa di tutte le didascalie della Parte 2 a passo di 6 s (interrotta per il carico della macchina: gli schemi sono stati trovati con la scansione dei pezzi della docente a passo 2 s e con i fogli a 20 s); sincronia labbra e timbro (audio identico all'originale, non rimisurato); dispensa e PDF mappe.

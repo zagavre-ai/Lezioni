@@ -1,0 +1,131 @@
+{
+ "materia": "Scienza e cultura dell'alimentazione",
+ "titolo": "Alimentazione equilibrata · Parte 1",
+ "durata_s": 2362.17,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Bioenergetica, metabolismo e ATP",
+   "inizio_s": 31.333,
+   "quiz_s": 812.8
+  },
+  {
+   "n": 2,
+   "titolo": "Respirazione cellulare, fermentazione e produzione di energia",
+   "inizio_s": 817.1,
+   "quiz_s": 2357.867
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Bioenergetica, metabolismo e ATP",
+   "items": [
+    {
+     "p": "Che cosa studia la bioenergetica?",
+     "a": "I processi cellulari con cui l'organismo immagazzina, converte e rilascia energia.",
+     "w": [
+      "Solo la digestione degli alimenti nello stomaco.",
+      "Soltanto la respirazione dei polmoni.",
+      "La composizione chimica dell'acqua."
+     ],
+     "ref": "La bioenergetica è la disciplina che studia i processi cellulari attraverso i quali l'organismo immagazzina, converte e rilascia energia."
+    },
+    {
+     "p": "Che cos'è il catabolismo?",
+     "a": "La degradazione di molecole complesse in molecole più semplici per produrre energia sotto forma di ATP.",
+     "w": [
+      "La sintesi di molecole complesse che consuma energia.",
+      "La produzione di ossigeno nelle cellule.",
+      "L'eliminazione dell'urea attraverso le urine."
+     ],
+     "ref": "Catabolismo: processi di degradazione di molecole complesse (glucidi, lipidi, protidi) in molecole più semplici per produrre energia sotto forma di ATP."
+    },
+    {
+     "p": "Da quali componenti è formata la molecola di ATP?",
+     "a": "Una base azotata (adenina), uno zucchero (ribosio) e tre gruppi fosfato.",
+     "w": [
+      "Una base azotata (guanina), uno zucchero (glucosio) e due gruppi fosfato.",
+      "Solo tre gruppi fosfato.",
+      "Uno zucchero (ribosio) e un acido grasso."
+     ],
+     "ref": "La molecola di ATP è composta da una base azotata (adenina), uno zucchero (ribosio) e tre gruppi fosfato."
+    },
+    {
+     "p": "Che cosa succede quando la cellula ha bisogno di energia?",
+     "a": "L'ATP viene idrolizzato in ADP e Pi.",
+     "w": [
+      "L'ADP si trasforma in glucosio.",
+      "Il Pi si lega al ribosio.",
+      "L'ATP si trasforma in acetil-CoA."
+     ],
+     "ref": "Quando la cellula necessita di energia avviene una reazione di idrolisi che rompe il legame dell'ultimo gruppo fosfato: l'ATP diventa ADP e libera un gruppo fosfato libero, indicato come Pi."
+    },
+    {
+     "p": "Verso quale molecola comune converge il catabolismo dei macronutrienti?",
+     "a": "L'acetil-CoA (acetil coenzima A).",
+     "w": [
+      "L'urea.",
+      "L'acido lattico.",
+      "Il colesterolo."
+     ],
+     "ref": "Il catabolismo dei macronutrienti converge verso una molecola comune: l'acetil-CoA (acetil coenzima A)."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Respirazione cellulare, fermentazione e produzione di energia",
+   "items": [
+    {
+     "p": "Dove avviene la glicolisi?",
+     "a": "Nel citoplasma.",
+     "w": [
+      "Nel nucleo.",
+      "Nella matrice mitocondriale.",
+      "Nel fegato soltanto."
+     ],
+     "ref": "La glicolisi avviene nel citoplasma; una molecola di glucosio viene scissa in due di acido piruvico."
+    },
+    {
+     "p": "Quante molecole di acido piruvico si ottengono da una molecola di glucosio con la glicolisi?",
+     "a": "Due.",
+     "w": [
+      "Una.",
+      "Quattro.",
+      "Sei."
+     ],
+     "ref": "Una molecola di glucosio viene scissa in due di acido piruvico, producendo un guadagno netto di 2 ATP e 2 NADH."
+    },
+    {
+     "p": "Con quali tre nomi è conosciuta la via metabolica del ciclo di Krebs?",
+     "a": "Ciclo di Krebs, ciclo dell'acido citrico e ciclo degli acidi tricarbossilici (TCA).",
+     "w": [
+      "Ciclo di Berthelot, ciclo dell'urea e ciclo del glucosio.",
+      "Ciclo di Lorenz, ciclo del NAD e ciclo del piruvato.",
+      "Ciclo di Atwater, ciclo del Pi e ciclo del FAD."
+     ],
+     "ref": "La via metabolica ciclo di Krebs è conosciuta con tre nomi differenti: ciclo di Krebs, ciclo dell'acido citrico, ciclo degli acidi tricarbossilici (TCA)."
+    },
+    {
+     "p": "Qual è l'accettore finale degli elettroni nella catena respiratoria?",
+     "a": "L'ossigeno, che si riduce in acqua.",
+     "w": [
+      "L'anidride carbonica.",
+      "Il glucosio.",
+      "L'acido lattico."
+     ],
+     "ref": "L'accettore finale è l'ossigeno, questo otterrà elettroni e idrogenioni ceduti riducendosi successivamente in acqua."
+    },
+    {
+     "p": "In assenza di ossigeno, in che cosa viene ridotto il piruvato (fermentazione lattica)?",
+     "a": "In acido lattico, producendo solo 2 ATP.",
+     "w": [
+      "In acido citrico, producendo 38 ATP.",
+      "In urea, producendo 2 GTP.",
+      "In acetil-CoA, producendo 34 ATP."
+     ],
+     "ref": "In assenza di ossigeno il piruvato viene ridotto ad acido lattico (fermentazione lattica) per rigenerare il NAD+ necessario alla glicolisi, producendo solo 2 ATP."
+    }
+   ]
+  }
+ }
+}
