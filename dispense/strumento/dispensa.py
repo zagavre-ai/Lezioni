@@ -239,6 +239,70 @@ def riquadro_docente(im):
     return (COL_X, y0 + 100 - 8, 1920, y1 + 100 + 8)
 
 
+def _lunghe(maschera, minimo=200):
+    """Tratti orizzontali continui lunghi almeno `minimo` px: [(y, x0, x1)]."""
+    out = []
+    for y in np.where(maschera.sum(1) >= minimo)[0]:
+        m = np.concatenate(([0], maschera[y].astype(np.int8), [0]))
+        d = np.diff(m)
+        for x0, x1 in zip(np.where(d == 1)[0], np.where(d == -1)[0]):
+            if x1 - x0 >= minimo:
+                out.append((int(y), int(x0), int(x1) - 1))
+    return out
+
+
+def card_accesa_come_le_altre(a):
+    """a: array RGB float (intero fotogramma, fondo chiaro). La card «in corso» ha bordo blu scuro, alone
+    giallo, pallino e fondo più bianco: la ridisegna identica alle altre (fondo e bordo grigi, niente pallino)."""
+    r, g, b = a[..., 0], a[..., 1], a[..., 2]
+    blu = (b - r > 45) & (r < 120) & (b > 100)
+    blu[:200] = False
+    tratti = _lunghe(blu, 200)
+    # raggruppa i tratti per righe consecutive -> bordi orizzontali
+    gruppi = []
+    for y, x0, x1 in sorted(tratti):
+        for gr in gruppi:
+            if y - gr["y1"] <= 3 and abs(x0 - gr["x0"]) < 8 and abs(x1 - gr["x1"]) < 8:
+                gr["y1"] = y; break
+        else:
+            gruppi.append({"y0": y, "y1": y, "x0": x0, "x1": x1})
+    bg_card = np.array((248, 249, 252), np.float32); bordo = np.array((203, 210, 222), np.float32)
+    usati = set()
+    for i, t in enumerate(gruppi):
+        for k, bo in enumerate(gruppi):
+            if k <= i or i in usati or k in usati:
+                continue
+            if abs(t["x0"] - bo["x0"]) < 8 and abs(t["x1"] - bo["x1"]) < 8 and bo["y0"] - t["y1"] > 40:
+                usati.update((i, k))
+                x0, x1, y0, y1 = t["x0"], t["x1"], t["y0"], bo["y1"]
+                # rettangolo «vero» della card (come le altre: un poco più grande del bordo blu)
+                X0, X1, Y0, Y1 = x0 - 11, x1 + 11, y0 - 6, y1 + 6
+                ya, yb, xa, xb = max(Y0 - 8, 0), Y1 + 9, max(X0 - 17, 0), X1 + 18
+                sub = a[ya:yb, xa:xb]
+                yy, xx = np.mgrid[ya:yb, xa:xb]
+                testo = sub.max(2) < 200     # il testo e le sue sfumature scure restano
+                dentro = (yy >= y0 + 3) & (yy <= y1 - 3) & (xx >= x0 + 3) & (xx <= x1 - 3)
+                nuovo = np.full_like(sub, 255.0)
+                interno = (yy >= Y0) & (yy <= Y1) & (xx >= X0) & (xx <= X1)
+                nuovo[interno] = bg_card
+                vecchio_testo = dentro & testo
+                nuovo[vecchio_testo] = sub[vecchio_testo]
+                # sfumature chiare del testo (antialias) dentro la card: mescolo con il fondo nuovo
+                leggero = dentro & ~testo & (sub.min(2) < 238)
+                nuovo[leggero] = np.minimum(sub[leggero], bg_card)
+                sub[:] = nuovo
+                from PIL import Image as _I, ImageDraw as _D
+                tmp = _I.fromarray(np.clip(a[ya:yb, xa:xb], 0, 255).astype(np.uint8))
+                _D.Draw(tmp).rounded_rectangle((X0 - xa, Y0 - ya, X1 - xa, Y1 - ya), radius=12, outline=(203, 210, 222), width=2)
+                a[ya:yb, xa:xb] = np.asarray(tmp).astype(np.float32)
+    return a
+
+
+def _etichette(mask):
+    from scipy import ndimage
+    return ndimage.label(mask, structure=np.ones((3, 3)))
+
+
 def card_uguali(im):
     """Tutte le card leggibili allo stesso modo: scurisce il testo grigio delle card attenuate (fondo chiaro)
     o schiarisce quello delle card attenuate (fondo scuro) e toglie il giallo dell'evidenziazione."""
@@ -253,6 +317,10 @@ def card_uguali(im):
     chiaro = float(np.median(lum)) > 150
     out = reg.copy()
     if chiaro:
+        full = np.asarray(im).astype(np.float32)
+        full = card_accesa_come_le_altre(full)
+        reg = full[200:, :].copy(); out = reg.copy(); mx, mn = reg.max(2), reg.min(2)
+        giallo = (reg[..., 0] > 200) & (reg[..., 1] > 170) & (reg[..., 2] < 140) & (mx - mn > 80)
         grigio = (mx - mn < 30) & (mx < 225)
         v = reg[..., 0]
         scuro = v * (v / 225.0) ** 1.6
