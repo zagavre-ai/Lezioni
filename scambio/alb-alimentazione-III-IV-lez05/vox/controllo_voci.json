@@ -152,5 +152,19 @@
   "modello": "gemini-3.8-flash-tts",
   "bordo_50ms": 0.0,
   "esito": "OK"
+ },
+ "MAPPA_1": {
+  "r": 0.988,
+  "durata": 39.59,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3": {
+  "r": 1.0,
+  "durata": 52.0,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
