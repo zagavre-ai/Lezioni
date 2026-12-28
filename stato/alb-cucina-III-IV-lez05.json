@@ -34,6 +34,10 @@
   {
    "quando": "27/12 22:40",
    "testo": "Compiti 28/12: testo della voce COMPITI (parole esatte della prof + riga di chiusura) in testi_voci.json su voci-alb-cucina-III-IV-lez05: da generare. La lezione ha anche le voci MAPPA_* da generare (testi già su voci-alb-cucina-III-IV-lez05). Nota: per un mio errore il file era stato cancellato per pochi minuti dal ramo voci e ora è ripristinato (verificato)."
+  },
+  {
+   "quando": "28/12 08:27 UTC",
+   "testo": "28/12: RICONSEGNATA su revisione-alb-cucina-III-IV-lez05 (Parte unica, 48 min): 5 mappe + compiti in coda. Controllo rapido ESITO OK (−16,3 LUFS, picco −1,4); controllo separato sui file: nessun difetto bloccante. Da decidere (master): nome esatto della materia («Laboratorio dei servizi enogastronomici · Settore Cucina» nel video contro «Laboratori di servizi enogastronomici – settore cucina» nel json dei compiti); verifica di sbarramento: nel video c'è solo la scheda introduttiva, le 10 domande sono in verifica_Parte1.json (difetto già presente prima di questa riconsegna, §3); timbro D0 −22,7 dB (da ascoltare); Trentino-Alto Adige sotto «Nord-Ovest» e UNESCO senza spiegazione nella mappa della prof, lasciati; misure.txt e jingle del quiz non rifatti sul video nuovo; dispensa non rifatta."
   }
  ],
  "domande_sara": [],
