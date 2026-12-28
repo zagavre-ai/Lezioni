@@ -31,3 +31,20 @@ Cosa ho fatto:
 - Controllo rapido: vedi sezione sotto.
 - **Non verificato**: tagli a metà frase, sincrono labiale e il resto del video (non toccati, copia identica); pronuncia di R1 (voce già approvata dalla master nel video precedente); la dispensa/PDF mappe (non fa parte di questa correzione: se serve il PDF della mappa nuova, va rigenerato).
 - Titolo-domanda della mappa: da approvare.
+
+### Controllo rapido (`controllo_rapido.py`, arrivato in fondo) — ESITO: **DA CORREGGERE** (non OK)
+File: `controllo_rapido_Letteratura_Lez14_Parte2_1080p_v2.json`, `foglio_fotogrammi_Letteratura_Lez14_Parte2_1080p_v2.jpg` (guardato: 42:12 e 43:30 mostrano la mappa nuova).
+Misure: 1920×1080 30 fps, 47,12 min, 259 MB, LUFS −16,8, picco −2,4 dBTP, nessuna schermata identica oltre 3 min, titolo in copertina 2/2 parole.
+Errori segnalati, **tutti MIGLIORIE già presenti nel video di partenza e fuori dal bloccante** (non toccati, perché la regola è correggere solo il bloccante):
+1. pause mute 43:29 (4,4 s) e 45:23 (4,2 s): la prima è la mappa d'insieme (voce finita, schermata ferma 4,0 s come da regola, più la dissolvenza); la seconda è la scheda della verifica finale;
+2. «Prof. Giorgio Mazzotti» nel piè di pagina (128 fotogrammi);
+3. scheda con fasce sopra e sotto a 45:30 (verifica finale).
+Quindi **non posso scrivere «ESITO OK»**: la master deve decidere se pubblicare (sono non bloccanti, §12).
+Controllo separato da un agente diverso: non eseguito.
+
+### Consegna
+- `consegna/letteratura-V-lez14/Letteratura_Lez14_Parte2_1080p_v2.mp4.parte_00..02` (90 MB) + `.sha256` (ricomporre con `cat`).
+- timeline_Parte2_v2.json e scheda_pubblicazione_Parte2_v2.json (generata con `scheda_da_timeline.py` sul video finale, con `t_verifica` = 2724,3 s). La timeline è ricostruita dalla pagina (non c'era la timeline originale) e contiene i tempi della pagina: invariati.
+- Soste: invariate (stessa durata e stessi tempi), nessun `soste_*.json`.
+- `compiti.json`: non pertinente (compiti non toccati). `.vtt`: **non rigenerato** (il testo parlato non è cambiato; i sottotitoli precedenti restano validi, ma non li ho a disposizione).
+- Parte 1: nessuna modifica.
