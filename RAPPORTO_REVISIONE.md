@@ -53,3 +53,13 @@ Interiezioni e incespicamenti («Um», «Mm», «Okay, uh»), nei tempi dell'ori
 - Nessun controllo vettoriale separato di schemi: le sole figure sono le 5 mappe.
 - Glossario e compiti sono su fondo bianco; ripasso/titoli/quiz su blu scuro.
 - Fermo di 1,3 s nel tondo a 1386 s (webcam quasi ferma).
+
+## Correzioni 28/12 (v2)
+**Difetto BLOCCANTE: nel tondo della prof compare un dipinto fermo al posto del viso (Parte 1, 23:05–23:08 e 23:25–23:34).**
+- **Verificato, è vero.** Misurato fotogramma per fotogramma sul video v1: dipinto nel tondo a 1386,03–1387,83 s e a 1405,70–1414,17 s (con fotogrammi di passaggio ai bordi). Controllato anche nella registrazione originale della prof (`Lezione 14 … .mp4`, release `moda-ideazione-III-IV-materiale`): il difetto è già lì, la sua webcam si è spenta per qualche secondo e al suo posto compare lo schermo condiviso (frammento di abito). **Non esiste nessun altro file con il suo viso in quei secondi.**
+- **Fatto:** nel tondo, solo nelle finestre 1384,7–1388,9 s e 1404,2–1414,4 s, ho messo i fotogrammi puliti della stessa webcam presi da secondi vicini (1380,2–1384,4 s e 1393,5–1403,7 s, senza cursore né icona), con maschera circolare e dissolvenza di 0,2 s ai bordi. Ricodificato solo il tratto 1380,17–1417,77 s (da keyframe a keyframe), il resto è copiato senza ricodifica; l'audio è quello di v1, identico, non toccato. Nessuna parola della prof tagliata, durata e fotogrammi uguali a v1 (3330,03 s, 99901).
+- **Limite, da dire chiaro:** in quei 2,4 s e 8,5 s (più i margini) il viso è un'altra ripresa della prof che parla: **le labbra non sono sincronizzate con la voce** e il viso non è «fermo» ma non corrisponde alle parole. Non c'è modo di ricostruire il viso vero. Alternativa per Sara/master: coprire il tondo con una grafica Kore (non fatto: richiederebbe una voce).
+- Tolti di passaggio il cursore e l'icona «espandi» nella finestra 1384,7–1388,9 e 1404,2–1414,4 (migliorie, non richieste). Restano gli altri (1389–1393 s, dopo 1414,4 s): sono nella registrazione originale.
+- Non toccato: tutto il resto (nessun altro bloccante in B2 per questa lezione). Non rifatti: migliorie (sigla con parentesi quadre, riga finale dei compiti sullo schermo, ecc.).
+- `.vtt`, `timeline_Parte1_v2.json`, `scheda_pubblicazione_Parte1_v2.json`: tempi invariati (durata uguale), copie identiche. Nessuna `soste_*.json` necessaria (durata e tempi delle soste non cambiano).
+- Video nuovo: `Ideazione_Lez14_Parte1_1080p_v2.mp4` in 3 pezzi da 90 MB + sha256 (i pezzi v1 sono stati tolti dal ramo).
