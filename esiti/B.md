@@ -61,3 +61,13 @@ Difetti:
 - [MIGLIORIA] Parte 1, 14:10, 17:30, 25:25, 36:40 — Alcune card finiscono con «:» («…includono:», «…vi sono:»): sono frasi del docente non concluse. Dubbio.
 - [MIGLIORIA] Parte 1, tondo del docente — Tondo sfocato (limite della sorgente 58 px, dichiarato nel rapporto).
 
+### Laboratori tecnologici ed esercitazioni · Lez. 1 · Modellistica · 2 Parti · ESITO: MIGLIORIE
+Verificato: controllo rapido OK in entrambe le Parti (−16,6/−16,7 LUFS, picchi −1,9/−1,5, nessuna pausa muta, nessuna scheda con fasce, nessun nome nel piè di pagina); durata pagina = video; tutte le 6+4 soste (Q1–Q6, Q7–Q9, VF) cadono sulla scheda blu giusta; sha256 ok; compiti (5) presenti nella Parte 2, assenti nella Parte 1 (va bene); fogli dei fotogrammi: fondo bianco, tondo con fascia gialla, card ≤3, bordo giallo, mappe con legenda BES, schede blu a tutto schermo, titolo copertina «Modellistica», glossario, ripasso finale, mappa finale, verifica, sigla finale con diritti, compiti con bordo giallo; spiegone di apertura Parte 2; nessuna risposta del quiz visibile.
+Non verificato: tagli del docente a metà frase (il vtt non ha la sua voce); in particolare dubbio Parte 1, 0:58–1:01: la copertina del docente finisce su «…inerenti proprio» e dopo la scheda T1 riparte con «…professionali più importanti all'interno di questa» (bordi.txt dà NO?); voci Kore (testo/troncature, FIN1), «ramo per ramo» delle mappe, mappe ≥34 px, introduzione animata senza riquadro (0:00–0:33 non visibile sui fogli), sincronia labbra, pose del docente (fermo), timbro, bordo giallo a inizio frase, nomi stranieri.
+Difetti:
+- [MIGLIORIA] Parte 2, 40:34 — scheda finale «Grazie per l'attenzione, e buono studio» (FIN1, 5,8 s) prima della sigla: dubbio che sia muta; il vtt non ha voce Kore. Da controllare.
+- [MIGLIORIA] Parte 2, 38:04–38:49 — nel glossario il titolo «Glossario» tocca/si sovrappone alla prima card.
+- [MIGLIORIA] Parte 2, 40:49–41:19 — schede Compiti: piè di pagina «Laboratori tecnologici ed esercitazioni · Tecnico Sistema Moda · III-IV anno» senza «Pagina N» (deve essere solo materia e pagina).
+- [MIGLIORIA] Parte 1 (2745 s) e Parte 2 (2490 s) — il RAPPORTO_REVISIONE dichiara 2580,7 s e 2218,7 s: durate diverse dal video controllato (+164 s e +271 s). Dubbio: rapporto non aggiornato o video ricodificato.
+- [MIGLIORIA] Parte 2, 12:14 e 35:38 — timeline.json: P7/MAPPA4 e P9/MAPPA5 partono nello stesso istante (pezzi sovrapposti); nel video si vedono mappa e poi schema, quindi solo timeline da correggere (dubbio).
+
