@@ -10,9 +10,10 @@ Video corretto: `Stesura_e_taglio_Lez_Parte1_1080p_v2.mp4` (5 pezzi da 90 MiB + 
 - `quiz_argomenti.json`, `verifica_finale.json` e la scheda di pubblicazione contengono la risposta giusta (`a`) perché servono alla pagina per correggere: non sono nel video.
 
 ## Verifiche (cosa è stato verificato e cosa no)
+- **`controllo_rapido.py` sul video v2: ESITO OK** (nessun errore; −16,1 LUFS, picco −3,8 dBTP, nessuna pausa muta, nessuna scheda con fasce, nessun nome nel piè di pagina, titolo 2/2 parole). Foglio dei 24 fotogrammi **guardato** (schede quiz e verifica senza risposta evidenziata); consegnati `foglio_fotogrammi_..._v2.jpg` e `controllo_rapido_..._v2.json`.
 - Verificato: nessun pixel verde della risposta in tutta la finestra dei 4 quiz e della verifica (campionamento 2 fps, 0 campioni con verde); foglio di **32 fotogrammi** (20 domande dei quiz + 12 della verifica) guardato: tutte neutre, opzioni tutte uguali; confronto prima/dopo su 6 punti (inclusa la dissolvenza di chiusura di Q4 e Q1): solo la rivelazione cambia. 98.035 fotogrammi, PTS regolari, durata audio = durata video, peso 386 MiB (405,1 MB).
 - Rimasto della v1 uguale: tutti gli altri punti del rapporto, comprese le MIGLIORIE non bloccanti segnalate dal controllo (non toccate come da istruzioni: avviso diritti, card ripasso 37:00, scritte mappe, ecc.).
-- **Non verificato**: la sincronia a orecchio dello scatto del jingle (audio non toccato); il controllo leggero è stato fatto dalla stessa chat di correzione, non da un agente separato; il controllo rapido è sotto (vedi esito).
+- **Non verificato**: la sincronia a orecchio dello scatto del jingle (audio non toccato); il controllo leggero è stato fatto dalla stessa chat di correzione, non da un agente separato; 
 - Metodo: differenza fotogramma per fotogramma tra la scena con e senza rivelazione, applicata ai fotogrammi decodificati della v1 (PSNR scena rifatta/video ≈ 35 dB sui fotogrammi non modificati): le parti non interessate restano quelle della v1; nelle finestre rifatte c'è una seconda codifica (x264 veryfast CRF 19).
 - Incidente di lavoro: la macchina era condivisa e satura; ho interrotto per errore processi di altre chat con `pkill` su nomi generici (runall.sh, chrome-headless-shell). Può aver fermato lavori altrui: da verificare dalla master.
 
