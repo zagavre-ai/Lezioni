@@ -111,3 +111,27 @@ Agente separato (non ha montato; ha guardato fogli, json, mappe, compiti, verifi
 
 ## 10. Come è stato montato
 Pipeline unica: schede disegnate in HTML e codificate a pezzi, prof dal file originale (tondo ripulito, 2×), card dal PDF della prof, Kore dai file della master, jingle `titolo`, `repaso`, `quiz`, `trans` del kit, sigla della materia e sigla finale con avviso dei diritti del kit, glossario animato, ripasso finale, verifica di sbarramento con le 7 domande del test Excel della prof (risposta giusta + 3 sbagliate), compiti letti da Kore con le parole esatte della prof e con la riga finale «Svolgi i compiti qui sotto e premi Consegna…».
+
+
+## 11. Correzioni 28/12 (video `_v2`)
+Partenza: video v1 della consegna 27–28/12 (sha256 intero verificato). Ricodificate solo le finestre dei quiz e della verifica; il resto del video è copiato senza ricodifica (da un fotogramma chiave al successivo). Audio identico a v1 (copiato), durate invariate.
+
+### Bloccante 1 · Risposte dei quiz e della verifica dentro il video — CORRETTO
+- Verificato sul video v1: in tutti i 6 quiz (5 domande ciascuno = 30 domande) e nella verifica di sbarramento (7 domande) l'ultima parte di ogni domanda mostrava la risposta giusta in verde con la spiegazione «✓ …». Misura sui pixel verdi: 30 picchi nei quiz (136 fotogrammi ciascuno) e 7 nella verifica (159 fotogrammi ciascuno). Il dubbio sulla verifica era fondato: **anche la verifica mostrava le risposte**.
+- Correzione: per ogni domanda la rivelazione (compresa la dissolvenza che la precede e quella che la segue, con il fantasma della risposta) è stata sostituita con la **stessa scheda senza risposte**: ultimi 2,5 s prima della rivelazione riprodotti avanti e indietro (lo sfondo animato continua a muoversi, nessun fermo immagine), e una dissolvenza di 0,2 s verso la domanda successiva, come prima. Le schede sono quelle di prima (titolo, domanda, A–D), niente più «✓», niente verde.
+- Durate e tempi **invariati**: ogni domanda dura come prima, il jingle `quiz.wav` resta dov'era (+0,5 s dall'inizio della scheda, scarto 0,0 s: audio non toccato). **Le soste della pagina non cambiano**: non scrivo `soste_…json`.
+- Misura sul video nuovo (stessa misura dei pixel verdi): massimo 1015 pixel contro 5400–6200 delle risposte, cioè solo il colore dei bordi normale. Fotogrammi guardati: Q1 (9 punti), verifica (9 punti).
+- Finestre ricodificate (x264 veryfast CRF 19, maxrate 16M, stessi parametri del v1): P1 1187,4–1259,8 · 2169,4–2242,7 · 2897,1–fine; P2 454,6–526,9 · 928,1–1001,5 · 1454,2–1528,5 · 1640,1–1744,3.
+- Fotogrammi: P1 88745 (= 2958,17 s × 30), P2 55090 (= 1836,33 s × 30). Decodifica completa dei due file senza errori.
+- Il parlato del docente non è stato toccato. I sottotitoli `.vtt` non cambiano (copiati come `_v2`); `timeline_Parte*_v2.json` e `scheda_pubblicazione_Parte*_v2.json` rigenerati sul video nuovo (contenuto identico: i tempi non sono cambiati).
+
+### Bloccante 2 · Cinque mappe senza voce Kore (M1, M2, M3 in P1; M5, M6 in P2) — NON CORRETTO, in attesa della master
+- Verificato: vero, le cinque mappe (P1 1127,9 s, 2101,2 s, 2818,5 s; P2 862,2 s, 1397,6 s) hanno solo la musica.
+- Sul ramo `voci-alb-alimentazione-III-IV-lez04` **non ci sono voci `MAPPA_*`**: c'è solo `testi_voci_2.json` (commit 26c56f8, 27/12) con i testi di MAPPA_1…MAPPA_5, scritti con le sole parole delle mappe della docente e numeri in lettere («da zero a dieci gradi»). Riletti contro le mappe nel video: le parole coincidono. **Ordine nel video:** M1 = ortaggi per parte/categoria/calibro → testo MAPPA_2; M2 = cottura e gamme → testo MAPPA_1; M3 = frutta → MAPPA_3; M5 = legumi, funghi e tartufi → MAPPA_4; M6 = erbe aromatiche e spezie → MAPPA_5.
+- Scritto alla master (`stato.py --serve_master`, 28/12). Quando arrivano le voci: montare le mappe ramo per ramo (riquadro giallo mentre la voce parla, mappa intera ferma 4 s); le cinque scene si allungano (testi da 40 a 80 parole, cioè circa 16–32 s di voce: il margine rispetto ai 26–38 s attuali si vede solo a voce pronta), quindi **cambiano durata e soste** e va rifatto lo spiegone della Parte 2 solo se cambiano le mappe.
+- Il «Ripasso» della Parte 2 e il finale con le mappe non sono stati toccati.
+
+### Cosa NON ho verificato
+- Non ho ascoltato l'audio dei quiz/verifica nel video nuovo (non toccato: copiato dal v1); l'assenza di risposte a voce non è stata controllata con l'orecchio (nelle schede c'è solo musica e jingle).
+- Il controllo rapido (sotto) e il foglio dei fotogrammi sono rifatti sul video `_v2`.
+- Restano i difetti MIGLIORIE del controllo (approfondimenti sotto i 40 s, ritmo, accensione card, spiegone breve): non toccati, non erano bloccanti.
