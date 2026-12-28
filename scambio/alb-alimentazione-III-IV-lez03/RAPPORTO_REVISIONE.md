@@ -103,3 +103,9 @@ Audio ricostruito sul video finale (voce Kore normalizzata a −16 LUFS, limitat
 - Sincronia labbra/voce e timbro del docente non rimisurati: i pezzi del docente sono ricodificati senza altri filtri; il docente è tagliato solo nelle pause.
 - Tabella inizio/fine dei pezzi del docente: invariata, perché non ho tagliato nessun pezzo del docente (solo tolte le vecchie mappe M).
 - Nessuna immagine nuova da archivi: solo i PNG delle mappe del docente.
+
+**Difetti trovati dall'agente separato (non corretti, per la master):**
+- Parte 1 a 49:10 («Classificazione del riso»): nel foglio le 4 immagini sembrano icone rotte (da verificare sul video; scheda già presente prima delle mappe).
+- Parte 2, spiegone a 0:35 e 1:45: schede bianche (non bloccante §12).
+- m5 «Quali sono i tuberi?»: mappa scarna (solo il ramo Patata), così com'è nella mappa del docente.
+- `durata_s` delle schede aggiornata alla durata reale.
