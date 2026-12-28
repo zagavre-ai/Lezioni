@@ -62,3 +62,19 @@ Video a pezzi + sha256 · `.vtt` · `timeline_Parte1.json` · `scheda_pubblicazi
 
 ## 8. Aggiornamento 21/12
 Ricodificato solo per aggiungere mappe, compiti e PDF mappe; il resto non rifatto. Misure sul nuovo video: ESITO OK del controllo rapido, −16,8 LUFS, −1,7 dBTP, nessuna pausa muta oltre 2,5 s, scatti quiz a +0,003 s (7/7). Sottotitoli rigenerati (compiti e mappe inclusi): non riletti riga per riga. La dispensa non cambia (le mappe sono nel PDF a parte). Mappe: i tempi di ogni riquadro sono proporzionali al testo della voce (non misurati parola per parola).
+
+
+## Correzioni 28/12 (controllo finale A)
+**Difetto BLOCCANTE 1 · testo delle card minuscolo (P1 3:28-52:05, tutte le slide del docente) e «Ricapitolando» 52:05.**
+- **Verificato prima:** sul file 1080p del ramo revisione (fotogrammi a 3:28, 10:25) il difetto è **vero**: testo ~16 px (non 40 px), card in una striscia sottile, metà schermo vuoto.
+- **Corretto:** rifatte tutte le 25 slide del docente (pagine 2–26, compreso «Ricapitolando») con card a **38 px** (Figtree, titolo della card in grassetto), una frase intera per card (testo preso dalla dispensa, cioè dalle slide originali), massimo 3 card per slide, card alte quanto il testo, card accesa con bordo giallo e pallino, le altre attenuate; immagini del docente riprese a piena risoluzione dalla dispensa. Titolo, colonna destra (docente, fascia gialla, parole chiave), piè di pagina e audio sono **gli stessi del video precedente**.
+- **Tempi non toccati:** i momenti in cui si accende ogni card sono quelli misurati sul video precedente (5 fotogrammi al secondo, 65 stati); numero di card per slide uguale al numero di accensioni in tutte le 8 scene del docente (6/4/5/7/16/10/3/3). Durata identica: 3334,23 s, 100027 fotogrammi, stesso audio (copiato senza ricodifica), nessun pezzo del docente tagliato o spostato → **`soste` invariate** (non serve `soste_psicologia-I-II-lez03-p1.json`) e timeline invariata (`timeline_Parte1_v2.json` identica alla precedente).
+- **Montaggio:** non rifatto. Sono stati ricodificati (x264 veryfast CRF 21) solo i tratti delle 8 scene del docente (sopra la vecchia slide è stato steso il nuovo riquadro delle card); il resto del video è copiato senza ricodifica. Peso 340 MB.
+- **Cosa non è uguale a prima / limiti:**
+  - le parti in grassetto dentro le card sono rifatte a mano guardando i fotogrammi (16 card senza i due punti): possono differire di una parola dall'originale;
+  - nei 0,4 s di dissolvenza all'inizio e alla fine di ogni scena del docente (8 volte) si intravede per un attimo la vecchia slide sotto la nuova (dissolvenza breve, non rifatta);
+  - le slide con una sola card accesa per più di 60 s (p. 18: 132 s) restano come prima (miglioria, non toccata);
+  - non rifatto: glossario, quiz, mappe, compiti, sigla (non segnalati).
+- **Dispensa:** rifatta con le stesse slide nuove (card a 38 px, testo vero selezionabile); copertina invariata. Nel PDF le slide non hanno il riquadro del docente (come prima).
+- **Controllo rapido:** vedi `controllo_rapido_Psicologia_Lez03_Parte1_1080p_v2.json` e `foglio_fotogrammi_Psicologia_Lez03_Parte1_1080p_v2.jpg`.
+**Migliorie del controllo (sovrapposizione scheda quiz+pausa a t+2, sigla finale con diritti, card sola oltre 60 s, mappe del docente): non toccate, come da istruzioni.**
