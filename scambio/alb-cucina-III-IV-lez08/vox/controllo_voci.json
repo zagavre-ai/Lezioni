@@ -400,5 +400,12 @@
   "durata_s": 46.21,
   "bordo_fine": 0.0,
   "trascrizione": "Prima di ripartire, ripassiamo alla prima parte. Marketing ristorativo. Si studiano i bisogni della clientela e si costruisce l'offerta, con le 4P e le 4C. Il piano di marketing parte dall'analisi della situazione e finisce con la valutazione dei risultati. Il target si distingue per capacità. Dis spesa e per stile di vita con attenzione a disabilità, bambini e famiglie. Poi i regimi alimentari. Dalla dieta ordinaria alle diete per patologie specifiche. Poi la gestione della clientela, potenziali, casuali, saltuari e fidelizzati. Infine La promozione, tradizionale e digitale, con lo storytelling, il sito e i canali social."
+ },
+ "COMPITI": {
+  "r": 0.945,
+  "durata": 74.99,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
