@@ -151,5 +151,12 @@
   "durata_s": 42.24,
   "bordo_fine": 0.0,
   "trascrizione": "Come funziona il metabolismo energetico? Nutrienti ricchi di energia, carboidrati, lipidi, proteine. Con il processo ossidativo, cioè il catabolismo, diventano prodot finali poveri di energia. CO2, H2O, NH3. Questi diventano molecole precursori aminoacidi, zuccheri, acidi grassi, basi azotate. Con l'anabolismo, processo riduttivo, formano le macromolecole, proteine, polisaccaridi, acidi nucleici. Al centro ATP, NADH, NAD. D PH e FADH2."
+ },
+ "COMPITI": {
+  "r": 1.0,
+  "durata": 96.5,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
