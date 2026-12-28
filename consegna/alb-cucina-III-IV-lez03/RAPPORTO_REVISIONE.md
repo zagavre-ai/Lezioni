@@ -108,3 +108,38 @@ Ogni scena: `trans.wav`, voce Kore da +1 s, un riquadro alla volta (giallo finch
 - **Confronto mappe con gli originali:** fatto a vista (ingrandimenti 2×) dall'agente di preparazione, non con un programma.
 - **Scheda dei compiti:** nella grafica compare il testo «centro studi TELESIO», non il logo.
 - Sincronia labbra/voce e timbro del docente: non toccati (il video originale è intatto, solo giuntato nei punti sotto).
+
+## Correzioni 28/12 (revisione v2) · Pasticceria
+Video nuovi: `Cucina_Lez3_Parte1_1080p_v2` e `Cucina_Lez3_Parte2_1080p_v2` (a pezzi da 90 MB, sha256 accanto). Corretti solo i punti sotto; il resto è copiato fotogramma per fotogramma dal video precedente (solo le scene toccate sono ricodificate).
+
+### Difetto 1 · Parte 2, pezzo D9b del docente finiva a metà frase — CORRETTO
+- Vero: il video finiva su «Per chi soffre di celiachia possiamo utilizzare delle farine ovviamente…» (frase non finita), mentre la tabella dei tagli dichiarava la fine a 33:54.
+- Ora il pezzo finisce nella pausa dopo «…è in grado di assorbire al meglio l'acqua.» (taglio a 2034,733 s del video vecchio: la frase chiude a 2034,51 s, la frase successiva comincia a 2034,95 s; nella pausa il livello è −31 dB). Tolti 5,167 s (da 2034,733 a 2039,9 s del video vecchio): la voce della docente tolta è solo la frase non finita; nessuna parola aggiunta o cambiata. Dissolvenza audio di 30 ms in uscita, 20 ms in ingresso.
+- Tabella: D9b · Parte 2 · fine 33:54 (2034,7 s) · «…è in grado di assorbire al meglio l'acqua.» · frase finita: **sì**.
+- Conseguenza da sapere: le card della pagina 42 («Farine di pseudocereali…», «Polveri di frutta secca…», «Polveri di legumi…») erano mostrate durante la frase tolta e ora non compaiono più; le parole che le accompagnavano erano appunto la frase non finita.
+- Aggiornati: tempi di tutte le scene dopo il taglio (−5,167 s), `.vtt` (tolti i due cue della frase non finita, cue successivi spostati; corretto anche «Fizika» → «Fisica» in un cue), `timeline_Parte2_v2.json`, `scheda_pubblicazione_Parte2_v2.json`, `soste_alb-cucina-III-IV-lez03-p2.json` (ogni tempo verificato con un fotogramma sulla scheda blu).
+- **Nuova durata Parte 2: 2773,00 s (46:13), 83190 fotogrammi.** La pagina (CFG.dur e soste Q9, Q10, VF) va aggiornata dalla master: Q6 561,968 · Q7 1203,124 · Q8 1666,457 · Q9 2258,650 · Q10 2547,653 · VF 2683,471.
+
+### Difetto 2 · Parte 1, copertina con titolo e argomenti tagliati — CORRETTO
+- Vero: l'acquerello copriva il testo (titolo «Pa», elenco «La pas…»).
+- Rifatta la scena copertina (0:15,2–0:47,9; 984 fotogrammi): testo sulla sinistra con la stessa grafica della slide del titolo (stesso carattere, stessi colori, titolo esatto «Pasticceria», «Parte 1» e i 5 argomenti interi), acquerello a destra intero e con margine. Dissolvenze in ingresso e in uscita identiche a prima (stessa curva di luminosità); nessun riquadro del docente. La voce di benvenuto non è stata toccata.
+- L'acquerello è quello già nel video (ritagliato dal fotogramma 1920×1080 e ridotto all'88%), non il file originale della master: non perde nitidezza ma non è più grande di prima.
+- Controllato su fotogrammi a 15,8 · 16,5 · 30 · 46,5 · 47,4 s.
+
+### Difetto 3 · Parte 2, scheda finale muta ~7 s — CORRETTO alla radice (non accorciando la scheda)
+- Causa trovata: l'audio era più corto del video (Parte 2: 2772,3 contro 2778,2 s; Parte 1: 3224,4 contro 3226,9 s) perché le scene delle mappe avevano l'audio più corto di circa 1 s ciascuna. Quindi dopo ogni mappa tutte le voci arrivavano in anticipo: nella Parte 2 il quiz 10 di 1,9 s, la voce dei compiti di 5,9 s (la voce stava leggendo quando sullo schermo c'era ancora l'intro «Compiti», e la riga finale «Svolgi i compiti…» era già stata detta quando la card compariva).
+- Misurato per correlazione tra le voci Kore del ramo `voci-` (e i jingle `quiz.wav` e `titolo.wav`) e l'audio del video: dopo la correzione tutte le voci cadono alla stessa distanza dall'inizio della loro scena in tutta la Parte (Parte 2: +1,2–1,4 s per gli approfondimenti, +2,2–2,3 s per le pillole; Parte 1: +1,2–1,45 e +2,3–2,4; compiti +3,50 s dopo l'inizio della scena, cioè dopo l'intro).
+- Cosa ho fatto sull'audio (solo silenzio inserito nelle pause, nessuna parola toccata): Parte 1: +1,18 s dopo la mappa 1 e +1,17 s dopo la mappa 2 (metà in ciascuna delle due pause tra i `trans`); Parte 2: +1,00 s dopo la mappa 3 e +0,92 s dopo la mappa 4, e +3,95 s prima della voce dei compiti, dove nell'intro «Compiti» mancava il jingle: ho inserito `titolo.wav` (kit) a +0,1 s dall'inizio della scena, come nelle schede dei titoli.
+- Risultato: audio e video hanno la **stessa durata** in tutte e due le Parti (P1 3226,933 s / 96808 fotogrammi; P2 2773,000 s / 83190 fotogrammi). Dopo l'ultima voce della Parte 2 restano ~1,0 s di silenzio (la voce finisce a ~2771,95 s, il video a 2773,0). La scheda finale non è stata accorciata perché la voce ora la riempie.
+- La sigla finale (kit) parte ~0,4 s prima del cambio di scena (per non lasciare una pausa mute di 2,8 s tra il jingle della verifica e la sigla): non si nota ma lo dichiaro.
+- **Lip sync del docente dopo la mappa 1** (Parte 1) e dopo la mappa 3 (Parte 2): il video precedente aveva l'audio in anticipo di 1,2–2,4 s in quei tratti; ora l'audio è riallineato per costruzione (l'audio e il video del docente erano stati tagliati insieme prima dell'inserimento delle mappe). **Non ho misurato la sincronia delle labbra** (la misura sul movimento della bocca nel tondo non è affidabile: correlazione 0,08): da controllare ascoltando.
+
+### Misure dei video v2
+- Parte 1: ESITO OK (`controllo_rapido.py`), −16,9 LUFS, picco −2,2 dBTP, nessuna pausa mute oltre 2,5 s, 152 MB, 1920×1080 30 fps, decodifica completa senza errori.
+- Parte 2: vedi `controllo_rapido_Cucina_Lez3_Parte2_1080p.json` (ESITO nel file); pausa mute massima 2,41 s (misurata con silencedetect a −45 dB), decodifica completa senza errori.
+
+### NON verificato / limiti
+- Manca `tesseract` (non installabile qui): nel controllo rapido i due controlli OCR (nome del docente nel piè di pagina, titolo in copertina) non valgono; fatti a vista sui fogli e sulla copertina.
+- Voci non riascoltate né trascritte (nessun riconoscimento vocale disponibile): l'allineamento è misurato sull'inviluppo del volume, non sulle parole.
+- Non ricontrollati: dispensa, PDF delle mappe, sottotitoli di Parte 1 (invariati), la sosta/quiz della Parte 1 (tempi invariati, video invariato nei tempi).
+- Non toccate le migliorie non bloccanti (approfondimento 3 di 0,6 s, card oltre 60 s, tondo vuoto a 33:00 della Parte 1, rapporto vecchio con «spiegone non inserito», ecc.).
