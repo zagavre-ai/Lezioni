@@ -1,6 +1,6 @@
 # Esiti · Controllo finale A · Mazzotti (28/12/2026)
 
-Aggiornato: 28/12 16:58 UTC · lezioni controllate: 72 · PRONTE 6 · MIGLIORIE 52 · BLOCCANTI 14
+Aggiornato: 28/12 17:17 UTC · lezioni controllate: 85 · PRONTE 6 · MIGLIORIE 58 · BLOCCANTI 21
 
 ## Cosa ho verificato e cosa no
 **Come ho controllato.** Ogni Parte è stata guardata sul video caricato su Vimeo (quello che vedono gli alunni, `CFG.vimeo` della pagina su `gh-pages`), in versione 720p (non il file 1080p del ramo `revisione`). Quindi il peso del file e i 1080p **non** sono stati misurati; i px delle scritte sono letti dal 720p.
@@ -180,6 +180,175 @@ DIFETTI:
 - [P2 8:00–46:40] MIGLIORIA · le slide con le pagine del libro (T4, T5, T6, T9) mostrano scansioni con testo e note a piè di pagina molto piccoli (note illeggibili a 14:47 e 10:14); lunghi tratti con la stessa pagina (fino a circa 55 s).
 VERIFICATO: P1: durata video = pagina (2961,9 s); soste Q1 (27:07), Q2 (39:54), Q3 (49:15) sulla scheda blu «QUIZ» con il titolo giusto; LUFS −16,6, picco −2,1, nessuna pausa muta, nessuna scheda con fasce o bianca; sigla e copertina senza riquadro del docente (compare dopo 0:20); schede titolo, approfondimenti animati (6 inserti scuri), pillole, sigla finale con avviso dei diritti (nessun compito, normale per la Parte 1); fondo bianco, riquadro 4:3 con fascia gialla, max 3 card, nessun numero di lezione. P2: durata video = pagina (3278,5 s); sosta Q4 (51:18) sul quiz «Testi da La coscienza di Zeno», sosta VF (54:21) sulla scheda della verifica; LUFS −16,2, picco −1,5, nessuna pausa muta, nessun nome del docente nel piè di pagina; spiegone presente; approfondimenti; mappa del docente a colori BES con legenda in alto a destra; glossario; riepilogo finale; sigla finale con avviso dei diritti; nessuna schermata ferma oltre 3 min.
 NON VERIFICATO: tagli a metà frase, sincrono labiale, voci Kore (testo, pronuncia, nome del docente detto); costruzione ramo per ramo della mappa (si vede solo a mappa finita); pillole degli argomenti 1–2 di P1; titolo esatto della lezione («Italo Svevo» in copertina, «Parte 1/2» solo nel nome Vimeo); mappe per gli argomenti di P1 (non si vedono, forse il docente non le ha fatte); card sola oltre 60 s.
+
+---
+
+RIGA: Letteratura V · Lez. 14 · Luigi Pirandello · Parti: 2 · ESITO: BLOCCANTE
+DIFETTI:
+- [P2 42:12–43:34] BLOCCANTE · la mappa del professore non rispetta il modello: sfondo blu scuro con riquadri scuri e testo chiaro (non pastello pesca/celeste/paglierino/menta/lilla con testo blu notte); legenda a colori minuscola in alto a destra; nella fase di costruzione si legge, ma la mappa intera (43:30, 4,4 s muti) ha le scritte piccolissime e illeggibili (decine di riquadri, circa 4–5 px nel 720p), molto sotto i 34 px richiesti. Titolo «MAPPA CONCETTUALE · LUIGI PIRANDELLO» (non è la domanda del docente: da confermare).
+- [P2 0:20–1:30] MIGLIORIA · manca lo «spiegone»: dopo la sigla e la copertina (0:20) si passa direttamente al docente (1:30), senza il ripasso animato con voce Kore della Parte 1 (struttura.json: la prima scheda scura dopo la sigla è il titolo del primo argomento a 78 s).
+- [P2 45:26] MIGLIORIA · la scheda «Verifica finale» ha l'etichetta «VERIFICA FINALE» e la pillola «10 domande · per continuare almeno l'80%» in carattere a spaziatura fissa (tipo macchina da scrivere), non in Figtree Bold; il controllo rapido segnala fasce sopra e sotto a 45:30. La sosta VF cade correttamente su questa scheda.
+- [P2 43:29 e 45:23] MIGLIORIA · pause mute di 4,4 s e 4,2 s (mappa intera ferma; scheda verifica).
+- [P2 24:32] MIGLIORIA · slide del testo con una striscia sottile di tabella a testo piccolissimo (illeggibile, note del libro); altre slide con scansioni di pagine del libro (18:39, 22:34, 28:27–38:16) a testo piccolo e con la prima riga tagliata dal bordo della card (32:23, 38:16): è lo scorrimento della pagina, ma sul fermo immagine risulta tagliato.
+- [P2 45:41–45:56] MIGLIORIA · l'intro «Compiti» di circa 3,5 s non si vede (45:41 sigla «Grazie per l'attenzione», 45:56 già «Compito 1») e nella sigla finale a 45:41 non si vede l'avviso dei diritti (da confermare, i fotogrammi non coprono 45:42–45:55).
+- [P2 0:20, 0:45] MIGLIORIA · copertina: elenco degli argomenti in due colonne con testo molto piccolo (stimato sotto 30 px a 1080p).
+- [P2 per tutta la Parte] MIGLIORIA · «Prof. Giorgio Mazzotti» nel piè di pagina (128 fotogrammi).
+- [P1 per tutta la Parte] MIGLIORIA · «Prof. Giorgio Mazzotti» nel piè di pagina (136 fotogrammi, anche sul fotogramma del glossario a 44:35).
+- [P1 9:45–14:30, 20:45–27:00, 30:00–34:30] MIGLIORIA · schermate identiche per 4,8, 6,2 e 4,5 minuti (controllo rapido): una slide con 2 card ferma per oltre 4 minuti (10:29–14:17 «La visione del mondo e la «trappola» sociale»; 21:55–25:44 una sola card «L'umorismo come chiave»; 29:33–35:16 «Il fu Mattia Pascal»).
+- [P1 10:29–16:12, 21:55–25:44] MIGLIORIA · titoli slide incoerenti con la sezione: a 10:29 e 12:23 il titolo è «La visione del mondo e la «trappola» sociale» sotto l'etichetta «01 · Pirandello e la crisi…»; a 21:55–25:44 il titolo «Luigi Pirandello e la crisi del primo Novecento» è sotto l'etichetta «02 · La visione del mondo e l'umorismo».
+- [P1 28:56, 43:40] MIGLIORIA · pause mute di 2,8 s e 2,6 s su transizioni con testi sovrapposti (dissolvenza lunga con titolo «fantasma» sulla pillola a 28:57 e 43:41; le schede quiz hanno lo stesso effetto a +2 s).
+- [P1 45:26–45:43] MIGLIORIA · scheda finale «FINE – Fine della prima parte…» con carattere con grazie (serif) e fondo sfocato non del kit; segue una scheda quasi vuota (45:37) e la sigla finale (45:43) in cui l'avviso dei diritti non si vede (il video termina a 45:45).
+- [P1 0:20, 0:45] MIGLIORIA · copertina con l'elenco argomenti in due colonne a testo molto piccolo.
+VERIFICATO: P1: durata video = pagina (2745,5 s); soste Q1–Q4 (20:31, 29:00, 37:45, 43:44) sulle schede QUIZ giuste; LUFS −16,4, picco −2,8; nessuna scheda bianca; schede titolo, approfondimenti animati, pillole scure per ogni argomento, glossario, ripasso finale; copertina «Luigi Pirandello · Parte 1» senza riquadro del docente prima del parlato. P2: durata video = pagina (2827,0 s); soste Q1–Q6 (4:42, 9:41, 13:00, 20:36, 27:34, 41:25) tutte sulla scheda QUIZ con l'argomento giusto, VF su «Verifica finale»; LUFS −16,8, picco −2,4; nessuna risposta mostrata; 6 argomenti con pillole; glossario; ripasso finale; 4 compiti mostrati uno alla volta con bordo giallo e riga finale «Svolgi i compiti qui sotto e premi Consegna»; fondo bianco, riquadro 4:3 con fascia gialla, max 3 card, nessun numero di lezione.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, voci Kore (testo, pronuncia, nome del docente detto), lettura dei compiti a voce; costruzione ramo per ramo della mappa; approfondimenti dei singoli argomenti di P2 oltre ai fotogrammi visti; avviso dei diritti nella sigla finale di P1/P2.
+
+---
+
+RIGA: Letteratura V · Lez. 15 · La narrativa tra le due guerre · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 51:35–51:50] MIGLIORIA · manca la sigla finale del kit con l'avviso dei diritti: dopo la verifica (51:31) compare una scheda scura «Grazie per aver seguito la lezione» (51:35) e poi direttamente i compiti (51:50); l'intro «Compiti» di circa 3,5 s con jingle non si vede (i compiti sono comunque presenti).
+- [P1 51:50–52:58] MIGLIORIA · i compiti sono su fondo bianco con le card in tre schermate; i compiti 3 e 4 sono numerati «1» e «2» (52:25–52:52) invece di 3 e 4.
+- [P1 32:01–40:51] MIGLIORIA · i ritratti degli autori (Tozzi, Alvaro, Silone, Buzzati) accanto al titolo sono molto piccoli (circa 40 px nel 720p): immagine piccola; da controllare la risoluzione e la provenienza (devono venire dal materiale del docente).
+- [P1 12:25, 17:41, 30:13, 49:49] MIGLIORIA · nelle schede quiz, a +2 s dallo scatto c'è una doppia esposizione (titolo «QUIZ DEL VIDEO» e scritte «Rispondi · premi Controlla · poi Continua» sovrapposte al piè di pagina doppio): dissolvenza lunga con testi accavallati.
+VERIFICATO: durata video = pagina (3180,6 s); soste Q1 (12:23), Q2 (17:39), Q3 (30:11), Q4 (49:47) sulle schede blu «QUIZ» con l'argomento giusto, VF (51:31) sulla scheda «Verifica finale»; nessuna risposta mostrata; LUFS −16,5, picco −2,5; nessuna pausa muta, nessuna scheda bianca vuota, nessun nome del docente nel piè di pagina, nessuna schermata ferma oltre 3 minuti, nessuna scheda con fasce; copertina con titolo esatto e riquadro del docente non presente prima del parlato; pillole di ripasso scure per i 4 argomenti, approfondimenti animati (linea del tempo, parole chiave, schede autore e opera), glossario, ripasso finale, 4 compiti con riga finale «Svolgi i compiti… Consegna»; fondo bianco, riquadro 4:3 con fascia gialla, max 3 card, nessun numero di lezione.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, voci Kore (testo, pronuncia, nome del docente detto), lettura dei compiti a voce; presenza di mappe del docente (non se ne vedono: ok solo se il docente non le ha fatte); card sola oltre 60 s; avviso dei diritti (assente nei fotogrammi visti).
+
+---
+
+RIGA: Letteratura V · Lez. 16 · Umberto Saba · Parti: 1 · ESITO: BLOCCANTE
+DIFETTI:
+- [P1 53:30–55:05] BLOCCANTE · scheda muta di 94,6 s (controllo rapido, struttura.json 3210 s, 95 s): l'intro «Compiti» («Per la prossima volta») e i 4 compiti scorrono sullo schermo senza alcun audio, senza jingle e senza la lettura a voce Kore dei compiti (regola: compiti letti ad alta voce mentre compaiono). I 4 compiti e la riga finale «Svolgi i compiti qui sotto e premi Consegna» sono presenti a schermo.
+- [P1 49:21–51:38] MIGLIORIA · la mappa del docente è spezzata in due schermate separate, «Mappa · 1 di 2» (49:21, solo il ramo «Vita») e «Mappa · 2 di 2» (51:38, rami «Opere»: poesie e prosa), invece di restare unica; titolo «Mappa · N di 2», non la domanda del docente (da confermare). Il testo dei riquadri sembra sotto i 34 px a 1080p nella seconda parte (stimato circa 28 px; da verificare). I colori BES e la legenda in alto a destra ci sono.
+- [P1 non individuato] MIGLIORIA · il glossario animato non si trova: struttura.json non ha nessuna scheda «Glossario» (dopo la mappa c'è il riepilogo finale a 51:55 e subito la verifica).
+- [P1 14:55, 26:23] MIGLIORIA · gli «Schema di ripasso» di questi argomenti sono su fondo bianco (non scheda blu scura «PILLOLA DI RIPASSO» animata); anche tutte le altre pillole risultano bianche (struttura.json non registra alcuna pillola scura).
+- [P1 0:20–0:45] MIGLIORIA · il riquadro del docente è già visibile sulla copertina a 0:20 (introduzione animata con titolo e argomenti): il riquadro deve comparire solo quando il docente comincia a parlare.
+- [P1 21:48, 24:06, 26:23, 37:52, 42:27] MIGLIORIA · card con paragrafi lunghi (3–5 righe) e testo piccolo (stimato circa 27 px a 1080p) vicino al muro di testo, in particolare «La capra» a 42:27.
+- [P1 48:53] MIGLIORIA · pausa muta di 2,9 s sulla scheda quiz «La produzione in prosa».
+VERIFICATO: durata video = pagina (3305,3 s); soste Q1 (15:02), Q2 (26:37), Q3 (44:27), Q4 (48:52) sulle schede blu «QUIZ» con l'argomento giusto e VF (53:21) sulla scheda «Verifica finale»; nessuna risposta mostrata; LUFS −16,6, picco −1,4; nessun nome del docente nel piè di pagina; nessuna schermata ferma oltre 3 min, nessuna scheda con fasce o bianca vuota; titolo di copertina corretto; sigla finale con avviso dei diritti (53:25); fondo bianco, riquadro 4:3 con fascia gialla, max 3 card, nessun numero di lezione; mappa a colori pastello BES con legenda.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, voci Kore (testo, pronuncia, nome del docente detto); approfondimenti animati (le slide senza docente a 12:37, 24:06, 40:10 sembrano tali ma non si distinguono dalle slide); ripasso finale (51:55–53:29, non campionato); costruzione ramo per ramo della mappa; risoluzione del ritratto di Saba a 3:26 (sembra accettabile).
+
+---
+
+RIGA: Letteratura V · Lez. 17 · Giuseppe Ungaretti e l'Ermetismo · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 per tutta la Parte, anche su schede scure 21:29, 35:04, 52:38, 52:59, 53:08] MIGLIORIA · «Prof. Giorgio Mazzotti» nel piè di pagina (198 fotogrammi), compreso sulla scheda blu della verifica finale, sul riepilogo e su «Fine della lezione».
+- [P1 49:50–52:00] MIGLIORIA · il glossario animato non si trova: struttura.json non ha nessuna scheda «Glossario»; dopo il quiz 6 c'è la mappa (50:54) e poi il riepilogo finale «I sei argomenti» (51:56).
+- [P1 53:08–53:23] MIGLIORIA · l'intro «Compiti» di circa 3,5 s non si vede: dopo la scheda «Fine della lezione – Grazie per l'attenzione» (53:08) e la sigla finale (53:10) si passa subito a «Per casa – Compiti per la prossima lezione» (53:23); etichetta diversa da «Compiti».
+- [P1 52:59] MIGLIORIA · la scheda «Verifica finale» (sosta VF) non riporta la soglia dell'80% né il numero di domande in pillola gialla (solo «10 domande del professore su tutta la lezione»); piccola differenza di modello.
+VERIFICATO: durata video = pagina (3258,6 s); soste Q1 (12:21), Q2 (21:36), Q3 (27:52), Q4 (35:09), Q5 (44:07), Q6 (49:50) tutte sulle schede blu «QUIZ» con il titolo giusto; VF (52:59) sulla scheda «Verifica finale»; nessuna risposta mostrata; LUFS −16,9, picco −2,0; nessuna pausa muta, nessuna scheda bianca o con fasce, nessuna schermata ferma oltre 3 min; copertina con titolo esatto, senza riquadro del docente fino al parlato; schede titolo argomento, pillole scure («Schema di ripasso»), mappa del docente su fondo bianco con colori BES e legenda in alto a destra, riepilogo finale, sigla finale con avviso dei diritti (53:10), 4 compiti uno alla volta con bordo giallo e riga finale «Svolgi i compiti… Consegna»; fondo bianco, riquadro 4:3 con fascia gialla, max 3 card, nessun numero di lezione.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, voci Kore (testo, pronuncia, nome del docente detto), lettura dei compiti a voce; approfondimento animato di ogni argomento (a 48:39 compare una slide «Approfondimento»); costruzione ramo per ramo della mappa; dimensione esatta del testo delle card (sembra intorno a 28–30 px).
+
+---
+
+RIGA: Letteratura V · Lez. 18 · Eugenio Montale · Parti: 1 · ESITO: BLOCCANTE
+DIFETTI:
+- [P1 49:49–49:58] BLOCCANTE · i compiti non sono nel video: dopo la sigla finale (49:42) compaiono solo «I compiti della lezione – Rispondi · premi Consegna» (49:49) e la scheda «Compiti · Eugenio Montale – Quattro domande aperte sulla lezione» (49:55), poi il video finisce a 49:58. Le 4 domande del docente (compiti_ap = 4) non vengono mostrate né lette e manca la riga finale «Svolgi i compiti qui sotto e premi Consegna…».
+- [P1 46:50] MIGLIORIA · la mappa del docente è divisa in più schermate («MAPPA · 3 DI 3» a 46:50): deve restare unica; la schermata vista contiene solo il primo ramo (Eugenio Montale → Opere → raccolte di poesie → Ossi di seppia 1925). Le parti 1 e 2 non si vedono nei fotogrammi campionati. Titolo «MAPPA · N DI 3», non la domanda del docente (da confermare).
+- [P1 0:45, 32:16] MIGLIORIA · fotogrammi in piena dissolvenza con scritte accavallate (a 0:45 «Gli argomenti della lezione» sovrapposto a «Eugenio Montale» e al riquadro del docente; a 32:16 «Le occasioni» sovrapposto alla slide precedente); anche le schede quiz a +2 s mostrano doppia esposizione dei titoli (7:11, 13:33, 28:59, 33:31, 39:02, 45:28). Da verificare se la dissolvenza supera 1 s.
+- [P1 40:35] MIGLIORIA · il titolo «Ho sceso, dandoti il braccio, almeno un milione di scale» è su una riga fino al bordo del riquadro del docente (possibile sovrapposizione o titolo troppo vicino; da confermare: dovrebbe andare su 2 righe).
+VERIFICATO: durata video = pagina (2998,0 s); soste Q1 (7:09), Q2 (13:31), Q3 (28:57), Q4 (33:29), Q5 (39:00), Q6 (45:26) sulle schede blu «QUIZ» con il titolo giusto e VF (49:36) sulla scheda «Verifica finale – Eugenio Montale»; nessuna risposta mostrata; LUFS −16,1, picco −1,4; nessuna pausa muta, nessuna scheda con fasce o bianca, nessuna schermata ferma oltre 3 min, nessun nome del docente nel piè di pagina; copertina con titolo esatto senza riquadro prima del parlato; pillole di ripasso scure per i 6 argomenti, glossario (48:17), riepilogo finale a 6 punti, sigla finale con avviso dei diritti (49:42); fondo bianco, riquadro 4:3 con fascia gialla, max 3 card, nessun numero di lezione.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, voci Kore (testo, pronuncia, nome del docente detto); approfondimenti animati per argomento; costruzione ramo per ramo e colori delle mappe 1 e 2 (non campionate); dimensione del testo delle mappe; lettura a voce dei compiti (assenti).
+
+---
+
+RIGA: Letteratura V · Lez. 19 · Dal secondo dopoguerra a oggi · Parti: 1 · ESITO: BLOCCANTE
+DIFETTI:
+- [P1 50:18–50:20] BLOCCANTE · i compiti non sono nel video: dopo la sigla finale (50:12) compare solo la scheda su fondo bianco «Quattro compiti – Svolgili nella pagina della lezione» e il video finisce a 50:20 (2 s). I 4 compiti del docente (compiti_ap = 4) non vengono mostrati né letti, manca l'intro «Compiti» con jingle e la riga finale «Svolgi i compiti qui sotto e premi Consegna…».
+- [P1 47:59–48:04] MIGLIORIA · scheda bianca vuota di circa 5 s dopo il quiz 3 (struttura.json: 2879 s, 5 s), all'inizio della mappa; a +2 s dalla sosta Q3 il fotogramma è una dissolvenza grigio chiaro.
+- [P1 48:40] MIGLIORIA · mappa del docente su fondo bianco con colori BES e legenda in alto a destra, ma le scritte dei riquadri «Esponenti principali» sono piccole (stimate circa 28–30 px a 1080p, sotto i 34 richiesti); il titolo è «Dal secondo dopoguerra ad oggi» (non la domanda del docente, da confermare).
+- [P1 15:44, 17:49] MIGLIORIA · negli approfondimenti «Linea del tempo» le etichette sotto la linea (anni e parole, es. «Repubblica», «Costituente», «Boom economico») sono piccolissime e illeggibili.
+- [P1 12:30, 33:50] MIGLIORIA · le schede quiz a +2 s mostrano doppia esposizione dei titoli (l'argomento successivo «ARGOMENTO 2/3» sovrapposto al titolo del quiz).
+VERIFICATO: durata video = pagina (3020,8 s); soste Q1 (20:28), Q2 (33:48), Q3 (47:56) sulle schede blu «QUIZ» con il titolo giusto; VF (50:02) sulla scheda «Verifica finale» (blu scura, «10 domande · per continuare almeno l'80%»); nessuna risposta mostrata; LUFS −16,2, picco −1,5; nessuna pausa muta; nessun nome del docente nel piè di pagina; nessuna scheda con fasce, nessuna schermata ferma oltre 3 min; copertina con titolo esatto senza riquadro del docente fino al parlato; pillole di ripasso scure per i 3 argomenti, approfondimenti animati (linea del tempo, schede autore/opera, confronto), mappa unica del docente, glossario (48:55), ripasso finale, sigla finale con avviso dei diritti (50:12); fondo bianco, riquadro 4:3 con fascia gialla, max 3 card, nessun numero di lezione.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, voci Kore (testo, pronuncia, nome del docente detto); costruzione ramo per ramo della mappa (si vede solo a mappa finita); presenza di mappe per ogni argomento (c'è una sola mappa finale); lettura dei compiti (assenti).
+
+---
+
+RIGA: Letteratura V · Lez. 20 · Carlo Emilio Gadda · Parti: 1 · ESITO: BLOCCANTE
+DIFETTI:
+- [P1 47:38–47:46] BLOCCANTE · i compiti non sono nel video: dopo la sigla finale (47:31) compare «I compiti della lezione – 4 domande aperte» in dissolvenza (47:38) e la scheda «Compiti · Carlo Emilio Gadda – Quattro domande aperte sulla lezione. Rispondi e premi «Consegna»» (47:44); il video finisce a 47:46. Le 4 domande del docente (compiti_ap = 4) non sono mostrate né lette e non c'è la riga finale «Svolgi i compiti qui sotto e premi Consegna…».
+- [P1 per tutta la Parte, anche su schede scure] MIGLIORIA · «Prof. Giorgio Mazzotti» nel piè di pagina (184 fotogrammi), compreso sulla scheda blu «Verifica finale», sul riepilogo e sulle schede quiz a +2 s.
+- [P1 44:18–44:24] MIGLIORIA · scheda bianca vuota di circa 6 s (struttura.json: 2658 s, 6 s) subito dopo il quiz 6, prima della mappa.
+- [P1 47:31] MIGLIORIA · nella sigla finale («Grazie per l'attenzione») non si vede l'avviso dei diritti nei fotogrammi campionati (47:31); la sigla dura circa 6 s (da confermare).
+- [P1 8:57, 18:54, 34:50, 40:48, 42:48] MIGLIORIA · negli approfondimenti le card sono molto più alte del loro testo (2–3 righe in riquadri alti oltre mezza schermata, con grande spazio vuoto); a 16:55 una slide «Il pasticcio linguistico» ha solo il titolo e il corpo vuoto (probabile inizio animazione, da confermare). Tra 13:04 e 16:52 ci sono quattro tratti quasi consecutivi di schermo fermo da 40–56 s.
+- [P1 10:28, 20:22, 25:17, 31:17, 35:28, 44:16] MIGLIORIA · le schede quiz a +2 s sono in dissolvenza grigio chiara con doppia esposizione dei titoli e piè di pagina con «Prof. Giorgio Mazzotti» sovrapposto.
+VERIFICATO: durata video = pagina (2866,7 s); soste Q1 (10:26), Q2 (20:20), Q3 (25:15), Q4 (31:15), Q5 (35:26), Q6 (44:14) tutte sulle schede blu «QUIZ» con l'argomento giusto e VF (47:23) sulla scheda «Verifica finale – Carlo Emilio Gadda»; nessuna risposta mostrata; LUFS −16,6, picco −1,1; nessuna pausa muta; nessuna scheda con fasce, nessuna schermata ferma oltre 3 min; copertina con titolo esatto, senza riquadro del docente prima del parlato; schede titolo argomento, pillole di ripasso scure per i 6 argomenti, approfondimenti animati, mappa del docente a colori BES con legenda in alto a destra, glossario (struttura.json 2709 s), riepilogo; fondo bianco, riquadro 4:3 con fascia gialla, max 3 card, nessun numero di lezione.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, voci Kore (testo, pronuncia, nome del docente detto); completezza e costruzione ramo per ramo della mappa (la schermata a 44:47 mostra 5 riquadri, può essere a metà); dimensione del testo delle mappe; lettura dei compiti (assenti).
+
+---
+
+RIGA: Letteratura V · Lez. 21 · Cesare Pavese · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 1:45–6:30 e in tutte le slide col docente] MIGLIORIA · nome del docente nel piè di pagina («LETTERATURA ITALIANA V · Prof. Giorgio Mazzotti», 110 fotogrammi).
+- [P1 52:53] MIGLIORIA (al limite del bloccante) · pausa muta di 5,2 s sulla mappa del professore (la regola: mappa intera ferma 4 s; schede mute > 5 s sarebbero bloccanti, qui superato di 0,2 s).
+- [P1 31:07 e 40:21] MIGLIORIA · stessa slide dell'argomento 4 («I primi brevi romanzi… / Il compagno 1946») ripetuta a distanza (pagine 31 e 37): «già visto» BES; anche «Il compagno» ricompare nella scheda 38:02.
+- [P1 ~33:30–34:40] MIGLIORIA (da confermare) · fermo_oltre_30s indica 72 s quasi fermi a 33:28; dal foglio non si può escludere una sola card oltre 60 s.
+- [P1 51:53–53:00] MIGLIORIA (stima) · scritte della mappa del professore, a occhio ~24–26 px a 1080p (sotto i 34 richiesti) e riquadri molto densi di testo.
+VERIFICATO: soste Q1–Q5 tutte sulla scheda quiz blu scuro col titolo dell'argomento giusto, VF sulla scheda «Verifica finale»; nessuna risposta/spunta visibile; durata Vimeo = dur_cfg; LUFS −16,6, picco −1,8 OK; copertina con titolo, argomenti e nessun riquadro nei primi 20 s (docente solo dopo); riquadro 4:3 con fascia gialla; fondo bianco; schede titolo/ripasso/quiz blu scuro a tutto schermo; pillole di ripasso per i 5 argomenti; approfondimenti animati; mappa unica con legenda BES; glossario, riepilogo finale, verifica, intro «Compiti» (con 4 compiti nel json), sigla finale con avviso diritti; nessun numero di lezione; max 3 card per slide.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, voci Kore (pronuncia, nome del docente detto), timbro, sottotitoli, accensione card in sincrono, misura esatta del corpo del testo della mappa (solo stimato), costruzione ramo per ramo della mappa.
+
+---
+
+RIGA: Letteratura V · Lez. 22 · Elsa Morante · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 45:43–47:20] MIGLIORIA (stima) · mappa del professore con scritte a occhio ~24–26 px a 1080p (sotto i 34 richiesti) e riquadri molto densi di testo (es. «vita», «opere»); la mappa arriva dopo il quiz dell'argomento 5, come mappa finale unica.
+- [P1 47:21–48:20] MIGLIORIA lieve · schede di glossario e ripasso finale usano solo una parte dello schermo (testo piccolo in alto, grande spazio vuoto); nessun difetto di regola, solo resa.
+- [P1 48:31] MIGLIORIA lieve · «Fine della lezione» appare su fondo grigio con l'avviso dei diritti sovrapposto (probabile dissolvenza); controllare che non resti grigia a lungo (nel foglio una sola istantanea).
+VERIFICATO: soste Q1–Q5 sulla scheda quiz blu scuro col titolo giusto, VF sulla scheda «Verifica finale»; nessuna risposta visibile; durata Vimeo = dur_cfg; LUFS −16,4, picco −1,4, nessuna pausa muta; nessun nome del docente nel piè di pagina; nessuna fascia sulle schede; copertina con titolo «Elsa Morante» e argomenti, nessun riquadro del docente nei primi 45 s, riquadro 4:3 con fascia gialla dopo; pillole di ripasso per i 5 argomenti; mappa con legenda BES costruita per rami (45:43 inizia dal ramo «vita»); glossario, ripasso finale, VF, sigla finale con avviso diritti, intro Compiti (compiti_ap = 4); fondo bianco; max 3 card.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, voci Kore, timbro, sottotitoli, bordo giallo a inizio frase, lettura dei compiti a voce (nel video restano solo ~4 s di scheda «Compiti»: non si vede lettura), misura esatta del testo delle mappe, eventuali soste >60 s su una sola card (fermo 56 s a 15:04 e 40:04, sotto soglia).
+
+---
+
+RIGA: Letteratura V · Lez. 23 · Primo Levi · Parti: 1 · ESITO: BLOCCANTE
+DIFETTI:
+- [P1 45:52, 46:36, 47:16, 48:05] BLOCCANTE · le 4 mappe del professore hanno ciascuna una pausa muta di 6,0 / 6,0 / 5,4 / 5,3 s (schede mute oltre 5 s; la regola è mappa intera ferma 4 s).
+- [P1 45:08] MIGLIORIA · pausa muta 2,7 s (passaggio quiz 4 → mappa 1; nel fotogramma a +2 s la scheda quiz «La tregua» è sovrapposta alla mappa «Primo Levi · 1919-1987»).
+- [P1 49:47, 49:52, 50:06, 50:11] MIGLIORIA · pause mute di 3,6 / 4,6 / 3,5 / 3,8 s sul finale (Fine lezione, Verifica, Compiti).
+- [P1 11:28, 21:31, 30:41, 45:09, 49:54, 50:07, 50:13] MIGLIORIA · schede quiz/verifica/compiti con grafica diversa dal modello: fasce blu sopra e sotto (il json le segnala a 50:00), pallino giallo e etichette («5 domande · per continuare almeno l'80%», «VERIFICA FINALE», «COMPITI», «Rispondi e premi «Consegna»») in carattere da macchina da scrivere (DM Mono) e con maiuscole/minuscole diverse; dopo ~2 s dalla sosta il quiz si sovrappone al titolo dell'argomento successivo (doppia scritta a fantasma «La vita… / La sopravvivenza…»).
+- [P1 3:15 in poi, 20 fotogrammi] MIGLIORIA · nome del docente nel piè di pagina («Prof. Giorgio Mazzotti»).
+- [P1 dopo il quiz 4, 45:52–49:12] MIGLIORIA · le quattro mappe (1 di 4 … 4 di 4) sono messe tutte in fila alla fine, dopo l'ultimo quiz, e non dopo ciascun argomento; manca la mappa finale unica.
+- [P1 50:00] MIGLIORIA (da verificare) · nella sigla finale nera («GRAZIE PER L'ATTENZIONE») non si vede l'avviso dei diritti in basso.
+- [P1 9:25, 26:10, 38:44] MIGLIORIA (da verificare) · slide di approfondimento con titolo e sottotitolo ma corpo vuoto nei fotogrammi campione (probabile attesa dell'animazione; non verificabile).
+- [P1 mappe] MIGLIORIA (stima) · scritte delle mappe a occhio ~24–26 px a 1080p (sotto i 34).
+VERIFICATO: soste Q1–Q4 sulla scheda quiz blu scuro col titolo giusto (il quiz ha 4 argomenti → 4 quiz), VF sulla scheda «Verifica finale» Primo Levi; nessuna risposta visibile; durata Vimeo = dur_cfg; LUFS −16,5, picco −2,0; copertina con titolo «Primo Levi» e 4 argomenti, nessun riquadro prima del docente; riquadro 4:3 con fascia gialla; fondo bianco; pillole di ripasso per i 4 argomenti; glossario, ripasso finale, verifica, intro Compiti (compiti_ap = 4); colori BES e legenda nelle mappe; nessun numero di lezione.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, voci Kore, timbro, sottotitoli, accensione card, lettura dei compiti a voce, costruzione ramo per ramo (nelle mappe 2 e 3 si vedono costruzioni parziali), misura esatta del testo delle mappe, scheda titolo degli argomenti 3 e 4 (non campionata).
+
+---
+
+RIGA: Letteratura V · Lez. 24 · Leonardo Sciascia · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 49:46] MIGLIORIA · scheda bianca di 6 s subito dopo il quiz 3 (struttura.json: bianche_oltre_2s = 2986 s, 6 s); probabilmente la mappa «1 di 3» vuota prima della costruzione: nel foglio non si vede, da verificare.
+- [P1 49:46–53:00] MIGLIORIA · le tre mappe («1 di 3 … 3 di 3») sono tutte in fila alla fine, dopo l'ultimo quiz, non dopo ciascun argomento; manca la mappa finale unica.
+- [P1 54:28] MIGLIORIA · la scheda «Compiti» con «Leonardo Sciascia / Quattro domande aperte sulla lezione» è su fondo bianco (la scheda precedente 54:22 è blu scuro).
+- [P1 28:23] MIGLIORIA lieve · slide con 4 riquadri (una card larga + tre piccole): oltre il massimo di 3 card.
+- [P1 Q1/Q2/Q3, +2 s dalla sosta] MIGLIORIA lieve · ~2 s dopo l'inizio del quiz la scheda blu si dissolve in una sovrapposizione grigio-chiaro con doppia scritta del titolo (dissolvenza lenta); sulla scheda VF la pillola gialla copre la riga «10 domande su tutta la lezione».
+- [P1 vari] MIGLIORIA lieve · nelle slide di approfondimento il testo delle card piccole sembra vicino al limite (~28 px a 1080p, stima) e metà schermo resta vuota.
+VERIFICATO: soste Q1–Q3 sulla scheda quiz col titolo giusto (3 argomenti → 3 quiz), VF sulla scheda «Verifica finale»; nessuna risposta visibile; durata Vimeo = dur_cfg; LUFS −16,6, picco −2,4, nessuna pausa muta; nessun nome del docente nel piè di pagina; nessuna fascia; copertina con titolo e 3 argomenti, nessun riquadro del docente prima del parlato (compare a ~1:08); riquadro 4:3 con fascia gialla; fondo bianco; schede titolo di ogni argomento; «Ripasso con voce» + schema di ripasso per i 3 argomenti; mappe con legenda BES (2 di 3 e 3 di 3 viste); glossario, ripasso finale, verifica, intro Compiti (compiti_ap = 4), «Fine della lezione»/«Grazie per l'attenzione» (struttura.json, 15 s).
+NON VERIFICATO: tagli a metà frase, sincrono labiale, voci Kore, timbro, sottotitoli, accensione card, lettura dei compiti, avviso dei diritti nella sigla finale (frame non campionato), mappa 1 di 3, misura esatta del testo delle mappe, ramo per ramo.
+
+---
+
+RIGA: Letteratura V · Lez. 25 · Pier Paolo Pasolini · Parti: 1 · ESITO: BLOCCANTE
+DIFETTI:
+- [P1 38:37–39:38] BLOCCANTE · pausa muta di 60,7 s: le schede dei compiti (compito 1 di 4 … 4 di 4 e «Svolgi i compiti qui sotto e premi Consegna…») restano sullo schermo senza alcuna voce né jingle fino alla fine del video; i compiti non sono letti dalla voce Kore e non c'è l'intro «Compiti» di ~3,5 s con jingle.
+- [P1 38:31–38:43] MIGLIORIA · sigla finale con avviso dei diritti non visibile: dopo la scheda «Verifica finale» (38:29) c'è solo un fotogramma nero con una linea (38:31) e subito dopo i compiti; nel campione 38:43 non compare né «Grazie per l'attenzione» né l'avviso dei diritti.
+- [P1 35:30] MIGLIORIA (stima) · mappa del professore con riquadri molto densi di testo (es. «vita», «poesie»), scritte a occhio ~22–26 px a 1080p (sotto i 34 richiesti); arriva dopo il quiz 6 come mappa unica.
+- [P1 6:54, 10:41, 17:16, 24:21, 30:14] MIGLIORIA lieve · dopo ogni quiz la scheda del titolo del nuovo argomento compare con doppia scritta sfocata/a fantasma (dissolvenza che si sovrappone), e al quiz 6 la mappa «Pier Paolo Pasolini» si sovrappone al quiz (34:31).
+VERIFICATO: soste Q1–Q6 sulla scheda quiz blu scuro col titolo giusto (6 argomenti → 6 quiz), VF sulla scheda «Verifica finale»; nessuna risposta visibile; durata Vimeo = dur_cfg; LUFS −16,7, picco −2,1; nessun nome del docente nel piè di pagina; nessuna fascia; copertina con titolo «Pier Paolo Pasolini» e 6 argomenti, nessun riquadro prima del parlato; riquadro 4:3 con fascia gialla; fondo bianco; approfondimenti animati (5 schede, voce narrante presumibile); schema di ripasso visto per l'argomento 4 (23:57); mappa con legenda BES; glossario; ripasso finale; 4 compiti scritti (compiti_ap = 4); nessun numero di lezione.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, voci Kore, timbro, sottotitoli, accensione card, pillole di ripasso degli altri argomenti (non campionate: il json unisce le schede scure), ripasso finale degli argomenti 1–3, costruzione ramo per ramo della mappa, misura esatta del testo delle mappe.
+
+---
+
+RIGA: Letteratura V · Lez. 26 · Italo Calvino · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 0:15 in poi, 20 fotogrammi (compresi i compiti 51:37–52:54)] MIGLIORIA · nome del docente nel piè di pagina («LETTERATURA ITALIANA V · Prof. Giorgio Mazzotti»).
+- [P1 49:31] MIGLIORIA · pausa muta di 4,6 s sulla mappa del professore.
+- [P1 18:47 e 38:40] MIGLIORIA · le schede di ripasso («RIPASSO · 02», «RIPASSO · 04») sono su fondo bianco con righe sbiadite, non blu scuro come richiesto (le schede 600 s/635 s sono invece blu).
+- [P1 3:18–7:30 circa] MIGLIORIA (da confermare) · struttura.json dà tre tratti consecutivi quasi fermi di 90 s (176, 267, 359 s) sulla slide «La vita»: card 1 accesa a 3:18 e ancora a 5:31, cioè una card sola oltre 60 s e schermata quasi uguale per ~4 minuti (si muove solo il docente). Altri tratti fermi 50–94 s a 12:10, 23:40, 40:20, 43:00.
+- [P1 49:43–51:22] MIGLIORIA (da verificare) · dopo la mappa c'è il glossario (tabella su fondo chiaro con intestazione scura) e poi subito la Verifica finale: ripasso finale argomento per argomento non individuato in struttura.json né nei fotogrammi; il glossario ha righe grigie sbiadite in animazione.
+- [P1 9:56] MIGLIORIA lieve · slide di confronto «Calvino e Pavese» con 6 riquadri (2 colonne × 3), oltre il massimo di 3 card; stessa cosa a 16:34 (4 riquadri).
+- [P1 47:31–49:43] MIGLIORIA (stima) · mappa unica molto densa; scritte a occhio ~22–26 px a 1080p (sotto 34), riquadri «vita», «pensiero» pieni di testo.
+VERIFICATO: soste Q1–Q5 sulla scheda quiz blu scuro col titolo giusto, VF sulla scheda «Verifica finale · Italo Calvino»; nessuna risposta visibile; durata Vimeo = dur_cfg; LUFS −16,0, picco −1,0 (al limite ma entro); copertina con titolo e 5 argomenti; nessun riquadro prima del parlato; riquadro 4:3 con fascia gialla; fondo bianco; schede titolo degli argomenti (struttura.json); mappa con legenda BES, colori peach/celeste/paglierino/menta/lilla; 4 compiti scritti per intero (e letti: nessuna pausa muta oltre 4,6 s), sigla finale con avviso dei diritti a 53:00; nessuna fascia sulle schede; nessun numero di lezione.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, voci Kore, timbro, sottotitoli, accensione card, intro «Compiti» di ~3,5 s e jingle (nei campioni i compiti iniziano a 51:37 senza scheda introduttiva distinta), costruzione ramo per ramo della mappa, misura esatta del testo delle mappe.
 
 ---
 
