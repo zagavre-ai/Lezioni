@@ -29,6 +29,10 @@
   {
    "quando": "27/12 22:42",
    "testo": "MAPPE Lab 2: i testi delle voci (MAPPA_1..5, MAPPA_FINALE, RCP_MAPPE_PARTE1) sono GIA' su voci-moda-laboratori-III-IV-lez02 (commit c043bff, in fondo a testi_voci.json): nessuna scrittura da fare, solo generarli. Lez01 in montaggio con le voci ricevute."
+  },
+  {
+   "quando": "28/12 05:44",
+   "testo": "COMPITI Lab 2: nella release moda-laboratori-III-IV-materiale c'e' COMPITI...zip con 'Lezione 2_ Sartoria.pdf' (5 domande). Ho aggiunto in fondo a testi_voci.json di voci-moda-laboratori-III-IV-lez02 la voce COMPITI (le 5 domande con le parole esatte della prof + riga finale 'Svolgi i compiti qui sotto e premi Consegna...'): serve da generare. Uso COMP1 ('Ora passa ai compiti') per l'intro. Il video di Lab 2 non aveva la coda compiti: la aggiungo dopo la sigla finale. NOTA: anche Lab 1 (gia' su Vimeo) non ha compiti: nello stesso zip c'e' 'Lezione 1_ Modellistica.pdf' con 5 domande; se vuoi li aggiungo dopo."
   }
  ],
  "domande_sara": [],
@@ -58,5 +62,5 @@
    "testo": "mappe: grafica vettoriale pronta, in attesa voci Kore"
   }
  ],
- "aggiornato": "2026-12-27 22:42:02"
+ "aggiornato": "2026-12-28 05:44:20"
 }
