@@ -136,7 +136,7 @@ Video nuovi: `Cucina_Lez3_Parte1_1080p_v2` e `Cucina_Lez3_Parte2_1080p_v2` (a pe
 
 ### Misure dei video v2
 - Parte 1: ESITO OK (`controllo_rapido.py`), −16,9 LUFS, picco −2,2 dBTP, nessuna pausa mute oltre 2,5 s, 152 MB, 1920×1080 30 fps, decodifica completa senza errori.
-- Parte 2: vedi `controllo_rapido_Cucina_Lez3_Parte2_1080p.json` (ESITO nel file); pausa mute massima 2,41 s (misurata con silencedetect a −45 dB), decodifica completa senza errori.
+- Parte 2: ESITO OK (`controllo_rapido.py`), −16,7 LUFS, picco −2,7 dBTP, nessuna pausa mute oltre 2,5 s (la più lunga 2,41 s, tra il jingle della verifica e la sigla finale), 128 MB, 1920×1080 30 fps, decodifica completa senza errori. Foglio dei fotogrammi guardato: schede blu a tutto schermo, tondo, piè di pagina solo materia e pagina, intro «Compiti» con la card del compito.
 
 ### NON verificato / limiti
 - Manca `tesseract` (non installabile qui): nel controllo rapido i due controlli OCR (nome del docente nel piè di pagina, titolo in copertina) non valgono; fatti a vista sui fogli e sulla copertina.
