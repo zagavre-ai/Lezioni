@@ -240,5 +240,12 @@
   "durata_s": 35.31,
   "bordo_fine": 0.0,
   "trascrizione": "Ecco uno schema dei salumi italiani divisi per tipo di lavorazione. Insaccati freschi, da cuocere, cotecchino, zamone e salsiccia. Insaccati cotti, mortadella, cotta in stufe ad aria secca e würstel. Stagionati macinati, salame e soppressa veneta. A pezzatura unica, coppa o capocollo, lonza e culatello. Salati crudi. Brasaula, guanciale, lardo, pancetta, prosciutto crudo e spec. Salati cotti porchetta e prosciutto cotto."
+ },
+ "COMPITI": {
+  "r": 1.0,
+  "durata": 61.06,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
