@@ -165,8 +165,11 @@ def main():
     ap.add_argument("--out", required=True); ap.add_argument("--lavoro", default="lavoro_dispensa")
     ap.add_argument("--scheda", help="scheda_pubblicazione_ParteN.json: titoli esatti degli argomenti")
     ap.add_argument("--mappe-out", help="PDF delle mappe (copertina MAPPE, indice, una mappa per pagina)")
+    ap.add_argument("--togli-docente", default="1450,120,1920,585",
+                    help="x0,y0,x1,y1 (px a 1920x1080) del riquadro del docente + fascia; Caputi (tondo) è il predefinito")
     ap.add_argument("--solo-elenco", action="store_true", help="scrive solo l'elenco delle schermate")
     a = ap.parse_args()
+    a.togli_docente = tuple(int(v) for v in a.togli_docente.split(","))
 
     tl = json.load(open(a.timeline))
     fs = estrai_1fps(a.video, a.lavoro + "/f1")
@@ -183,6 +186,9 @@ def main():
     os.makedirs(a.lavoro + "/hi", exist_ok=True)
     for t, ty, k in sc:
         im = frame_alta(a.video, t, "%s/hi/%07.2f.jpg" % (a.lavoro, t))
+        if ty == "D":   # niente riquadro del docente né fascia col nome (richiesta di Sara, 28/12)
+            from PIL import ImageDraw
+            ImageDraw.Draw(im).rectangle(a.togli_docente, fill=(255, 255, 255))
         im = im.crop((0, 0, im.width, round(im.height * (1080 - CROP_BASSO) / 1080)))
         if im.width > JPG_W:
             im = im.resize((JPG_W, round(JPG_W * im.height / im.width)), Image.LANCZOS)
