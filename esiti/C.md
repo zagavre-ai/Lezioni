@@ -192,6 +192,102 @@
   - Segnalato dalla chat e da portare a Sara (non toccato): temperatura a voce «75 °C» (trascrizione automatica) contro +65 °C nel PDF; quiz scritti dalla chat e non ancora approvati dalla master; nome della materia (PDF «Laboratorio dei servizi enogastronomici - Settore Cucina» vs file di avvio «Laboratori enogastronomici cucina»).
 - NON VERIFICATO: controllo_rapido.py (non arrivato in fondo, vedi sopra; OCR del piè di pagina e «schermata identica oltre 3 min» quindi non misurati da me: ho solo il campione 1 fotogramma/40 s, senza casi evidenti oltre 90 s); sincronia card ±1 s sui 10 punti (la chat stessa dichiara solo 4/10 confermati e 29 card interpolate: da controllare a occhio); voci non verificate con trascrizione (nessun whisper): la chat segnala APPROF_1 e APPROF_3 con istruzioni di stile lette a voce, tagliate i primi 17 s, in APPROF_3 «servir.» e «aver.» dubbi, non riascoltate; pronuncia dei nomi stranieri (cook & chill, cook & hold, free-flow, event planner…) non verificata; nel .vtt il nome della prof non compare, ma i sottotitoli non sono stati riletti; giunzioni del docente: confrontate 9 fini-pezzo della tabella tagli (P1 1:01,8 / 5:41,5 / 17:06,9 / 26:55,7 / 38:18,7; P2 4:32,5 / 18:55,2 / 30:25,3 / 35:42,1) con le fini dei cue del .vtt (tutte coincidono entro ±0,2 s e chiudono la frase), ma non posso ascoltare né vedere il taglio nel video; sincronia labbra e timbro (−14,2 dB P1, −9,6 dB P2, dichiarati) non misurati; saturazione della sorgente dal min 31:11 dell'originale (dichiarata) non valutabile all'ascolto; quiz: scatto jingle a +0,5 s non rimisurato (dichiarato 0,000/−0,003 s); mappe: scritte ≥34 px e costruzione ramo per ramo solo a campione su fotogrammi (testo leggibile a 1080p, legenda BES in alto a destra presente); dispensa A4 e PDF mappe non aperti; approfondimenti e acquerelli non visti uno a uno (campione: confronto commerciale/collettiva, catena del caldo e freddo, banqueting, tavoli del buffet coerenti col testo); non verificato che «le immagini corrispondano a ciò che dice il docente» oltre al campione.
 
+Cucina 1 · [DEFORMATA] no
+Metodo: riquadro card (380x212, 1,792 = 1376/768) e ricerca MSE di (largh,alt) dell'originale nel riquadro; precisione ~±1%.
+- COPERTINA P1 @42s: orig 1376x768, mostrata 520x290, scarto +0,1%
+- A1 (P1 @285s): mostrata 380x212, 0,0%
+- A2 (P1 @1000s): 380x212, 0,0%
+- A3 (P1 @1400s): 380x212, 0,0%
+- A4 (P1 @2400s): 380x212, 0,0%
+- A5 (P2 @350s): 380x212, 0,0%
+- A6 (P2 @1105s): 380x212, 0,0%
+- A7 (P2 @1500s): 380x212, 0,0%
+- A8 (P2 @2370s): 380x212, 0,0%
+
+Cucina 2 · [DEFORMATA] no
+Card 1034x580 (1,783); fit MSE nel riquadro interno, precisione ~±1%.
+- azzurri (AP1 P1 @440s): orig 1376x768, mostrata ~1018x563, +1,0% (limite di risoluzione)
+- bianchi (AP2 P1 @1255s): +1,0%
+- anguilla_migrazione (AP3 P1 @1700s): +1,0%
+- acquacoltura (AP4 P1 @2195s): 0,0%
+- freschezza (AP5 P2 @580s): 0,0%
+- conservazione (AP6 P2 @995s): 0,0%
+- sfilettatura (AP7 P2 @1610s): 0,0%
+- molluschi_crostacei (AP8 P2 @2090s): +1,0%
+- cotture (AP9 P2 @2555s): +1,0%
+- acqua_dolce (ripasso "Prima di continuare" P2 @20s, card 980x548): -0,2%
+Non misurabile: copertina P1 (solo testo, nessuna immagine nel video: non e' un difetto di proporzioni).
+
+Cucina 3 · [DEFORMATA] no
+- COPERTINA Pasticceria (P1 @40s): orig 1376x768; SIFT+RANSAC (1730 inlier): scala x 1,0084, y 1,0077, mostrata ~1388x774, scarto +0,07% (l'immagine sborda di ~137 px a destra del fotogramma: ritaglio, non deformazione)
+- A1_conservazione (P1 @365s): card 860x480, scarto -1,2% (resid. di griglia)
+- A2_friabili (P1 @1150s): -0,2%
+- A3_sfoglia (P1 @1525,3s, fotogramma in dissolvenza, fit con guadagno): +0,7% (griglia)
+- A4_lievitati (P1 @1950s): +0,7%
+- A5_meringhe (P1 @2680s): +0,7%
+- A6_conserve (P2 @240s): -0,2%
+- A7_cacao (P2 @820s): +0,7%
+- A8_gelato (P2 @1365s): -0,2%
+- A10_fairtrade (P2 @2370s): +0,7%
+- ripasso Parte 2 (P2 @30s, usa A1): -1,2%
+Non misurati: A9 (nel video A9x1..x3 sono solo testo, nessuna immagine), A3_choux, cover_parte2 (non trovata in scena).
+
+Cucina 4 · [DEFORMATA] no
+Originali tutti 1376x768 (1.792). Rapporto sx/sy misurato su bbox contenuto (soglie 40/70), codice con object-fit:contain.
+- COPERTINA (P1 ~25 s): orig 1164x642 -> mostrata 679x378, scarto -0.9%
+- AN1 (~437 s): 1217x317 -> 710x183, +1.1%
+- AN3 (~1006 s): 1142x587 -> 676x347, +0.1%
+- AP4 (~1524 s): 923x632 -> 547x373, +0.4%
+- AN4 (~2464 s): 1145x433 -> 678x257, -0.2%
+- AP8 (~3168 s): 917x507 -> 539x299, -0.3%
+Non misurati: AN2, AP5, AP7.
+
+Cucina 5 · [DEFORMATA] SÌ (copertina, BLOCCANTE)
+Originali tutti 1376x768. Codice usa IMG_COPERTINA da /work/prod/img_clean/ (versione ripulita), non l'originale.
+- COPERTINA (24 s e 28 s): contenuto (tavola) orig 723x471 -> mostrata 375x219; sx 0.52, sy 0.465; scarto +11.2% (orizzontalmente allungata / verticalmente schiacciata) -> DEFORMATA. Visibile anche nella scena ARGS (~95 s) che riusa la stessa immagine (non misurata).
+- A1 marchi (515 s): 926x665 -> 528x377, +0.6%
+- A2 nordovest (978 s): 900x577 -> 514x325, +1.4%
+- A3 nordest (1366 s): 1271x259 -> 727x148, +0.1%
+- A4 centro (1690 s): 908x574 -> 519x329, -0.3%
+- A5 sud (1987 s): 975x625 -> 556x356, +0.1%
+- A6 isole (2390 s): 1047x417 -> 597x237, +0.3%
+Non misurata: IMG_GLOSS (non trovata nel fotogramma del glossario a 2600 s).
+
+Cucina 6 · [DEFORMATA] no
+Originali tutti 1376x768. Misura su bbox contenuto (soglia 70, per A4 anche 100/140); immagini mostrate in riquadro-card con contain.
+- COPERTINA (P1 32 s): orig COPERTINA -> mostrata 528x277, scarto +0.1%
+- A1 NOVELFOOD (P1 877 s): 625x400, -1.4%
+- A2 QUALITA (P1 1560 s): 662x398, -0.9%
+- A3 LIBERATERRA (P1 2350 s): 702x345, -0.1%
+- A4 CELIACHIA (P1 3086 s): 694x286; +4.7% a soglia 70 (rumore da tratti chiari della spiga), 0.998-1.008 a soglie 100/140 e scala x=0.688 = scala y attesa -> non deformata
+- A5 TIPICI (P2 840 s): 729x396, +0.6%
+- A6 HACCP (P2 1710 s): 740x505, +0.7%
+Non misurate: ALLERGENI, FILIERA, GAMME, TONNO, VINO (non viste nei fotogrammi campionati).
+
+Cucina 7 · [DEFORMATA] no
+- COPERTINA 0:25 (orig IMG_COPERTINA 1376x768): mostrata 770x432 (da bbox contenuto) — scarto -0.57%
+- A1 (Romani) 9:00 (1376x768): scala x 0.6446 / y 0.6445 — scarto +0.01%
+- A3 (piatti) 34:38 (1376x768): x 0.6319 / y 0.6309 — +0.16%
+- A5 (donazione) 62:45 (1376x768): x 0.6370 / y 0.6341 — +0.45%
+- A2, A4 senza immagine. Non misurate le immagini delle scene D.
+
+Cucina 8 · [DEFORMATA] no
+- COPERTINA P1 0:25 (IMG_cover_menu 1376x768): scala x 0.5799 / y 0.5812 (mostrata ~800x446) — scarto -0.22%
+- A1 P1 9:20 (IMG_marketing 1376x768): x 0.5817 / y 0.5815 — +0.03%
+- A2 P1 37:32 (IMG_social 1376x768): x 0.5806 / y 0.5785 — +0.37%
+- A3 P2 3:52 (IMG_storia_menu 1376x768): x 0.5810 / y 0.5810 — +0.01%
+- A4 P2 27:57 (IMG_progettazione 1376x768): x 0.5807 / y 0.5815 — -0.14%
+- Non misurate: immagini delle scene D/altre.
+
+Cucina 9 · [DEFORMATA] no
+(metodo: template matching 2D, scansione sx/sy sull'originale 1376x768)
+- COPERTINA P1 0:25 (IMG_COPERTINA 1376x768): mostrata 821x458 — scarto 0.0% (bbox -0.46%)
+- A1 P1 6:00 (IMG_A1_tipologie): miniatura 260x146 — -0.4%
+- A2 P1 27:15 (IMG_A2_mensa): miniatura 220x122 — +0.4%
+- A3 P2 4:55 (IMG_A3_planning): miniatura 440x246 — 0.0%
+- A4 P2 30:45 (IMG_A4_buffet): miniatura 300x168 — -0.4%
+- Nota: in lez09 le immagini degli approfondimenti sono miniature piccole (~160-440 px): precisione di misura ~±1.5%.
+
 Cucina 1 · risposte nel video: NESSUNA (P1 Q1-Q4, P2 Q5-Q8+VF; finestre -6..+108 s guardate)
 Cucina 2 · NESSUNA (P1 Q1-Q4, P2 Q5-Q9+VF)
 Cucina 3 · NESSUNA (P1 Q1-Q5, P2 Q6-Q10+VF)
@@ -211,4 +307,15 @@ Cucina 9 · risposte nel video: NESSUNA. P1 Q1, Q2 e P2 Q3, Q4, VF: finestra sto
 - Cucina 1, 2, 3, 4, 5, 6, 7, 9: **nessuna risposta** nel video (né spunte, né verde/rosso, né «risposta giusta»). Non verificato: audio. Cucina 8: risposte PRESENTI (bloccante, vedi sopra).
 - **Cucina 4 dopo il riallineamento della master: soste OK.** Q1–Q8 e VF cadono tutte sulla scheda blu «Quiz»/«Verifica finale» (fotogrammi a stop.t e +2 s); CFG.dur 3612,1 = durata video. Resta da fare: rigenerare timeline/scheda_pubblicazione sul video finale (i tempi quiz_s dei json erano quelli vecchi). In Cucina 4 dopo la verifica si vede solo «Grazie per l'attenzione», senza avviso dei diritti nei fotogrammi guardati.
 - Difetti visti di passaggio (non bloccanti): «Grazie per l'attenzione» nero/statico prima dei compiti in Cucina 2, 3, 4; Cucina 2 Parte 2 (Q5): card sola ferma ~90 s; Cucina 5 ~24:35 riga del glossario sovrapposta all'ultima card; Cucina 9, ~18 s dopo la verifica finale, «Compiti» sovrapposto alla prima domanda.
+
+### Controllo «immagini DEFORMATE» (richiesto da Sara 28/12 21:30) · Cucina 1–9
+Metodo: rapporto larghezza/altezza dell'immagine mostrata nel video (copertina + approfondimenti, 3–8 per lezione, a piena risoluzione) contro gli originali `scambio/<tag>/img/` sul ramo `voci-<tag>`; soglia 3%. Originali tutti 1376×768.
+- **Cucina 5 · [DEFORMATA] — BLOCCANTE.** Copertina, Parte 1, ~0:24–0:28: tavola 723×471 → 375×219, scala 0,52 in orizzontale e 0,465 in verticale, scarto **+11,2%** (allungata in larghezza, schiacciata in altezza). Compare allo stesso modo anche nella scena «Gli argomenti di oggi» (~1:35, non misurata). Nel montaggio la copertina è letta da `img_clean/IMG_COPERTINA.png`, versione ripulita dell'originale: da rifare con *contain*. Gli approfondimenti A1–A6 sono a posto (scarti ≤1,4%).
+- Cucina 1 · [DEFORMATA] no (copertina +0,1%, A1–A8 0,0%).
+- Cucina 2 · [DEFORMATA] no (9 immagini + ripasso, scarto max +1,0% = passo di misura). La copertina P1 è solo testo.
+- Cucina 3 · [DEFORMATA] no (copertina +0,07%, A1–A10 entro ±1,2%). Nota: la copertina sborda di circa 137 px a destra del fotogramma (ritaglio, non deformazione).
+- Cucina 4 · [DEFORMATA] no (copertina −0,9%, altre entro ±1,1%).
+- Cucina 6 · [DEFORMATA] no (scarti entro ±1,4%); A4 «celiachia» incerta (+4,7% con una soglia, 0,2–0,8% con le altre): considerata non deformata, da riguardare a occhio.
+- Cucina 7 · [DEFORMATA] no (max 0,57%). Cucina 8 · no (max 0,37%). Cucina 9 · no (miniature piccole 160–440 px, incertezza ±1,5%, scarti ≤0,46%).
+- Non misurato: le immagini non campionate (circa 3–8 per lezione); Cucina 10 (non ancora consegnata).
 
