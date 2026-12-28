@@ -300,3 +300,24 @@ Difetti:
 - [MIGLIORIA] dubbio, Parte 2, 50:37–50:52 — dopo «Buono studio» non si vede la sigla finale con l'avviso dei diritti (in basso, bianco, 24 px) né l'intro «Compiti»; il foglio salta da 50:37 a 50:52. Da controllare. Non visto nemmeno l'ultimo messaggio «Svolgi i compiti… premi Consegna» (il video finisce a 52:02, ultimo foglio 51:52).
 - [MIGLIORIA] dubbio, Parte 1, 0:00–9:59 e 11:00–20:38 — pillola di ripasso e approfondimento dell'argomento 1 e pillola dell'argomento 2 non visti nei fogli (si vedono: approfondimenti a 20:00, 30:00, 40:31; pillole a 31:00 e 41:46). Mappe per gli argomenti 2 e 3 non viste: forse il docente ha fatto una sola mappa (a 40:46); da confermare con le mappe del docente.
 
+### Tecnologie · Lez. 7 · Nobilitazione, Parte II · 2 Parti · ESITO: BLOCCANTE
+Verificato: soste quiz/VF (soste_1/2.jpg, entrambe le Parti), fogli tempo_01–03 e foglio_fotogrammi (Parte 1), durata pagina vs video, controllo rapido (ESITO OK, −16,3 LUFS, picco −1,6/−1,7, nessuna pausa mute, nessun nome nel piè di pagina), compiti CT.ap (5, presenti nella Parte 2), schede blu a tutto schermo, fondo bianco, piè di pagina solo materia + Pagina N, nome solo nella fascia gialla, tondo con viso centrato, colori e legenda delle mappe, spiegone a inizio Parte 2, glossario, ripasso finale, mappe finali, verifica, intro e compiti (Parte 2). sha256_ok vero in entrambe.
+Non verificato: tagli a metà frase del docente (il vtt non ha la sua voce; bordi.txt/timeline/vtt non erano nella cartella); sigla iniziale e copertina con titolo esatto (i fogli saltano da 0:00 nero a 1:00); sigla finale con avviso dei diritti (Parte 2, tra 44:52 e 45:07: il campionamento ogni 15 s non la mostra); voci Kore intere (nessun vtt); «ramo per ramo» delle mappe; scritte ≥34 px; sincronia labbra; pronuncia dei nomi stranieri; scatto del jingle quiz; schede quiz da 5 s (viste solo Quiz 1 e Quiz 4 in Parte 1).
+Difetti:
+- [BLOCCANTE] Parte 1, 15:03 (Q2, t=903,5 s) — la sosta del quiz cade sulla mappa, non sulla scheda «Quiz 2». CFG.dur della pagina è 2441,07 s contro 2539,93 s del video (−98,9 s): i tempi non sono stati aggiornati dopo l'inserimento delle mappe del 27/12.
+- [BLOCCANTE] Parte 1, 26:11 (Q3, t=1570,7 s) — la sosta cade sull'approfondimento «Sai perché il lino un tempo si candeggiava sul prato?». La scheda Quiz 3 è più avanti.
+- [BLOCCANTE] Parte 1, 35:21 (Q4, t=2120,9 s) — la sosta cade sull'approfondimento «Sai come si fa a rendere la lana lavabile…»; la scheda Quiz 4 è a circa 37:00.
+- [BLOCCANTE] Parte 1, 39:09 (Q5, t=2349,2 s) — la sosta cade sulla slide del docente (argomento 5, «Bruciapelo»), a metà spiegazione.
+- [BLOCCANTE] Parte 2, 7:38 (Q6, t=457,9 s) — la sosta cade sulla mappa mentre si costruisce, non sul quiz. CFG.dur 2569,2 s contro 2777,7 s del video (−208,5 s).
+- [BLOCCANTE] Parte 2, 17:12 (Q7, t=1032,5 s) — la sosta cade sulla slide del docente (argomento 7), non sulla scheda Quiz.
+- [BLOCCANTE] Parte 2, 28:13 (Q8, t=1692,9 s) — la sosta cade sulla slide del docente (argomento 8), non sulla scheda Quiz.
+- [BLOCCANTE] Parte 2, 40:09 (Q9, t=2409,4 s) — la sosta cade sulla slide del docente (argomento 9), non sulla scheda Quiz.
+- [BLOCCANTE] Parte 2, 41:23 (VF, t=2483,2 s) — la sosta della verifica cade sulla mappa finale del controllo qualità. La scheda «Verifica finale» nel video è a circa 44:52. Anche la top di VF è uguale a quella di Q9 (1695,67) nel CFG: dubbio sul CFG.
+  Nota: nel video le schede quiz e la verifica esistono (Quiz 1 a 5:19 corretto; Quiz 4 a 37:00; Verifica a 44:52); è la pagina che ha i tempi sbagliati. Solo Q1 è giusto.
+- [MIGLIORIA] Parte 1 e Parte 2, 0:00 — il fotogramma a 0:00 è nero (dubbio: probabile dissolvenza della sigla, non verificata).
+- [MIGLIORIA] Parte 2, 1:00 — titolo dello spiegone «Ripasso della prima parte.» con il punto finale (dubbio sul testo voluto).
+- [MIGLIORIA] Parte 2, 29:00 e 33:00 e 41:00 — schermi con una sola card e quasi vuoti (approfondimento senza immagine, argomento 9 con card vuota a 33:00): schermo povero, ma entro i limiti di durata (dubbio).
+- [MIGLIORIA] Parte 1, 15:00 e 36:00; Parte 2, 8:00 — nelle mappe grande spazio bianco tra legenda e mappa, mappa piccola nella metà bassa (dubbio sulle dimensioni delle scritte, non misurate).
+- [MIGLIORIA] Parte 1 e 2 — approfondimenti da 17–32 s invece di 40–60 s e pillole a 2 righe (dichiarato nel rapporto di consegna; dubbio sul rispetto del §3.3).
+- [MIGLIORIA] Parte 1 e 2 — dichiarati nel rapporto e non corretti: dispense A4 con contenuto sui due terzi della pagina, copertina Parte 1 con fondo bianco sui bordi delle card, acquerello di copertina con scritte in inglese.
+
