@@ -1,43 +1,14 @@
 {
  "tag": "alb-cucina-III-IV-lez06",
- "parti": {
-  "1": {
-   "stato": "REVISIONATA"
-  }
- },
+ "parti": {},
  "manca": "",
  "serve_master": [
   {
-   "quando": "16/12 09:09",
-   "testo": "Nome materia: nel materiale della prof (PDF e pptx) è «Laboratorio dei servizi enogastronomici - Settore Cucina» (singolare); nel tuo avvio e nel nome della sigla è «Laboratori». Uso quello della prof (Laboratorio dei servizi enogastronomici · Settore Cucina) in fascia, piè di pagina e copertina salvo tua risposta. Titolo lezione esatto: «Qualità». Nessun compito nello zip: niente intro Compiti."
-  },
-  {
-   "quando": "16/12 09:17",
-   "testo": "voci e immagini da generare: sul ramo voci-alb-cucina-III-IV-lez06 ci sono scambio/alb-cucina-III-IV-lez06/testi_voci.json (30 voci, tutte insieme), immagini.json (12 acquerelli) e quiz_argomenti.json (30 domande da approvare). Note: sei argomenti (la prof ha 5 mappe: l'argomento 'Allergie, intolleranze e celiachia' non ha mappa, chiude con pillola). La sigla HACCP nel materiale non è sciolta: la voce dice 'H A C C P'. I titoli delle mappe sono affermazioni, non domande: li riscrivo in domanda con le parole della prof e lo scrivo nel rapporto."
-  },
-  {
-   "quando": "18/12 08:35",
-   "testo": "Una sola voce da rifare: VERIFICA_INTRO dice 'quindici domande' ma il test Excel della prof ne ha TREDICI. Ho aggiunto VERIFICA_INTRO_R2 (testo corretto) in testi_voci.json sul ramo voci. Monto con la vecchia e sostituisco appena arriva. Acquerelli: IMG_ALLERGENI contiene la parola tedesca 'Milch' e IMG_GAMME ha 'PISSELLI' sulla busta: non li uso. Altre voci OK, montaggio in corso."
-  },
-  {
-   "quando": "18/12 11:27",
-   "testo": "Consegnata sul ramo revisione-alb-cucina-III-IV-lez06. Parte 1 (52,5 min) e Parte 2 (33,6 min): controllo rapido OK. Mancano: voce VERIFICA_INTRO_R2 (il test ha 13 domande, la voce dice quindici); nessun compito nella lezione. Difetto non bloccante: nella pillola dell'Argomento 6 la scritta mostra H A C C P staccato. Dettagli in RAPPORTO_REVISIONE.md."
+   "quando": "28/12 05:42",
+   "testo": "Compiti 28/12: caricata la voce COMPITI (testi_voci.json) sul ramo voci-alb-cucina-III-IV-lez06. Un solo audio con i 5 compiti in fila e la riga finale. Sigle lette come scritte (DOP, IGP, HACCP...), numeri in lettere. Genera e rimetti in scambio/alb-cucina-III-IV-lez06/vox/COMPITI.wav: poi aggiungo la coda al video e riconsegno."
   }
  ],
  "domande_sara": [],
- "note": [
-  {
-   "quando": "16/12 09:06",
-   "testo": "avvio 15/12, modello Gonna"
-  },
-  {
-   "quando": "16/12 09:09",
-   "testo": "Materiale trovato: video 66 min 852x480 (documento scorrevole + tondo prof), PDF 28 pag, xlsx test 15 domande, 5 mappe png, nessun compito. Rami vecchi voci/consegna/revisione NON esistono (solo stato): riparto da zero. Trascrizione in corso. Stima consegna: richiede voci Kore e acquerelli, mando i testi appena pronti il piano."
-  },
-  {
-   "quando": "16/12 09:30",
-   "testo": "Pronti: trascrizione, tagli per 6 argomenti, slide con card allineate, tondo e audio prof ripuliti (prova OK). In attesa di voci/acquerelli per le scene Kore. Non chiudo in 2h30: chiedo di spostare ad altra chat dispensa+PDF mappe+sottotitoli; montaggio Kore resta a me. Lavoro salvato su voci-alb-cucina-III-IV-lez06/lavoro."
-  }
- ],
- "aggiornato": "2026-12-18 11:27:21"
+ "note": [],
+ "aggiornato": "2026-12-28 05:42:39"
 }
