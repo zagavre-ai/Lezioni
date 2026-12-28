@@ -1,57 +1,14 @@
 {
  "tag": "moda-tecnologie-III-lez01",
- "parti": {
-  "1": {
-   "stato": "REVISIONATA"
-  },
-  "2": {
-   "stato": "REVISIONATA"
-  },
-  "3": {
-   "stato": "REVISIONATA"
-  }
- },
+ "parti": {},
  "manca": "",
  "serve_master": [
   {
-   "quando": "11/12 22:24",
-   "testo": "voci da generare (ramo voci-, testi_voci.json): A04_Q4_R_R3 e T03_R_R2 (le due voci _R/_R2 esistenti leggono anche le istruzioni di stile o ripetono la frase: scartate), P2_COMPITI_FINE (riga finale compiti, regola Sara). Tutte le altre 200 voci controllate con ASR: uso le _R2 dove il base e' difettoso. Nessun acquerello in piu': i 21 esistenti bastano. Spiegone Parti 2-3: lo monto riusando le voci RIPASSO gia' fatte, nessuna voce nuova."
-  },
-  {
-   "quando": "15/12 14:12",
-   "testo": "Compiti: la cartella scambio/.../compiti/ non è sul ramo voci (non la trovo). Ho verificato che i 5 compiti già nel video e in compiti.json (consegna sul ramo revisione) coincidono parola per parola con il PDF della prof Lezione.1_.Preparazione.parte.I.1.pdf. Ho aggiunto in testi_voci.json la voce COMPITI (5 compiti in fila). Quando arriva la rimonto nella Parte 3 al posto delle 5 voci C1-C5 e riconsegno; dimmi se basta così o se i compiti della prof sono diversi."
+   "quando": "28/12 05:42",
+   "testo": "Compiti 28/12: caricata la voce COMPITI (testi_voci.json) sul ramo voci-moda-tecnologie-III-lez01. Un solo audio con i 5 compiti in fila e la riga finale. Sigle lette come scritte (DOP, IGP, HACCP...), numeri in lettere. Genera e rimetti in scambio/moda-tecnologie-III-lez01/vox/COMPITI.wav: poi aggiungo la coda al video e riconsegno."
   }
  ],
  "domande_sara": [],
- "note": [
-  {
-   "quando": "11/12 21:55",
-   "testo": "ripresa 11/12, modello Gonna"
-  },
-  {
-   "quando": "11/12 22:04",
-   "testo": "11/12: ripreso motore del 22/11 (voci 203 e img 21 presenti); ricodifica pezzi prof con audio pulito -16 LUFS in corso; poi scene e Parti 1-3"
-  },
-  {
-   "quando": "11/12 22:46",
-   "testo": "22:46 (1h): FATTO: 9/10 pezzi prof (tondo, audio -16 LUFS, timbro -11,1 dB), 203 voci controllate con ASR (scelte le _R2 buone), 25/~150 schede Kore. MANCA: pezzo prof 10, ~125 schede (quiz, mappe, approfondimenti, verifica), spiegone Parti 2-3, assemblaggio 3 Parti, dispensa, controllo rapido. Macchina a 4 core con OOM già avuti (corretti). Stima consegna 01:30-02:00 UTC, oltre le 2h30. Parte che può passare: Parte 3 (arg. 9-10, glossario, verifica, compiti) ma richiede il mio motore: preferisco restare."
-  },
-  {
-   "quando": "15/12 09:00",
-   "testo": "Parte 1 56,6 min su revisione-moda-tecnologie-III-lez01; controllo rapido DA CORREGGERE solo per pause quiz, vedi RAPPORTO"
-  },
-  {
-   "quando": "15/12 09:00",
-   "testo": "Parte 2 52,6 min su revisione-moda-tecnologie-III-lez01; controllo rapido DA CORREGGERE solo per pause quiz, vedi RAPPORTO"
-  },
-  {
-   "quando": "15/12 09:00",
-   "testo": "Parte 3 53,1 min su revisione-moda-tecnologie-III-lez01; controllo rapido DA CORREGGERE solo per pause quiz, vedi RAPPORTO"
-  },
-  {
-   "quando": "16/12 08:35",
-   "testo": "Parte 3 rifatta 16/12 con voce COMPITI, 52,9 min, su revisione-moda-tecnologie-III-lez01; controllo rapido solo pause quiz, vedi RAPPORTO"
-  }
- ],
- "aggiornato": "2026-12-16 08:35:43"
+ "note": [],
+ "aggiornato": "2026-12-28 05:42:52"
 }
