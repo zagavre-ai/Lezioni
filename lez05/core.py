@@ -16,8 +16,8 @@ def man():
     return json.load(open(MAN)) if os.path.exists(MAN) else {}
 def reg(name,**kw):
     m=man(); m[name]=kw; json.dump(m,open(MAN,'w'),indent=1)
-def x264(extra=None):
-    return ['-c:v','libx264','-preset','veryfast','-crf','19','-pix_fmt','yuv420p','-r','30','-g','60','-keyint_min','60','-sc_threshold','0','-maxrate','16M','-bufsize','32M']
+def x264(extra=None,crf=19):
+    return ['-c:v','libx264','-preset','veryfast','-crf',str(crf),'-pix_fmt','yuv420p','-r','30','-g','60','-keyint_min','60','-sc_threshold','0','-maxrate','16M','-bufsize','32M']
 def concat_png(seq,listf):
     """seq=[(png,nframes)] -> file lista concat; ritorna n. fotogrammi"""
     n=0
@@ -26,7 +26,7 @@ def concat_png(seq,listf):
             f.write("file '%s'\nduration %.6f\n"%(p,k/FPS)); n+=k
         f.write("file '%s'\n"%seq[-1][0])
     return n
-def finish_piece(name,kind,seq,audio_wav,bg='white',tondo=None,bgvideo=None,alpha=False,fades=None):
+def finish_piece(name,kind,seq,audio_wav,bg='white',tondo=None,bgvideo=None,alpha=False,fades=None,crf=19):
     """Costruisce un pezzo: video (png in sequenza + eventuale bg video + tondo) + audio wav esattamente della stessa durata."""
     n=concat_png(seq,OUT+'pezzi/%s.lst'%name)
     D=n/FPS
@@ -43,7 +43,7 @@ def finish_piece(name,kind,seq,audio_wav,bg='white',tondo=None,bgvideo=None,alph
     fc='[1:v]format=rgba,fps=30[s];[0:v][s]overlay=0:0:shortest=0[b]'
     if tondo: fc+=';[b][2:v]overlay=1539:152:shortest=0[o]'
     else: fc+=';[b]null[o]'
-    cmd+=['-filter_complex',fc,'-map','[o]','-frames:v',str(n)]+x264()+['-an',v]
+    cmd+=['-filter_complex',fc,'-map','[o]','-frames:v',str(n)]+x264(crf=crf)+['-an',v]
     sh(cmd)
     # primo/ultimo fotogramma (senza tondo, per le transizioni)
     reg(name,kind=kind,video=v,audio=a,frames=n,dur=D,first=seq[0][0],last=seq[-1][0],bg=bg)

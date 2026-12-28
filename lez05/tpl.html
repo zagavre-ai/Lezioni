@@ -124,9 +124,10 @@ window.setup2=function(st){const R=document.getElementById('root');
   }
   if(st.kind==='cover'){
     let h='<div class="ctr" style="width:900px;justify-content:flex-start;padding-top:170px"><div class="k">VIDEOLEZIONE</div><div class="h" style="font-size:96px">'+esc(st.title)+'</div><div class="s">'+esc(st.sub)+'</div></div>';
-    h+='<div class="rows sm" style="top:560px;width:900px;left:120px">'+st.rows.map((c,i)=>'<div class="row" id="c'+i+'" style="font-size:32px;padding:10px 24px 10px 54px"><span class="dot" style="top:20px;left:22px"></span>'+c+'</div>').join('')+'</div>';
+    h+='<div class="rows sm" style="top:430px;width:820px;left:120px">'+st.rows.map((c,i)=>'<div class="row" id="c'+i+'" style="font-size:34px;padding:8px 24px 8px 54px"><span class="dot" style="top:19px;left:22px"></span>'+c+'</div>').join('')+'</div>';
     if(st.img) h+='<img class="cov" src="'+st.img+'">';
-    h+='<div class="foot"><span>Scienza e cultura dell’alimentazione</span><span>Pagina '+st.page+'</span></div>';R.innerHTML=h;
+    if(!st.nofoot) h+='<div class="foot"><span>Scienza e cultura dell’alimentazione</span><span>Pagina '+st.page+'</span></div>';
+    R.innerHTML=h;
   }
   if(st.kind==='quiz'){
     const q=st.q;

@@ -16,19 +16,30 @@ def final(part,mat='Scienza_cultura_alimentazione'):
     miss=[x for x in o if not os.path.exists(OUT+'pezzi/%s.ok'%x)]
     if miss: print('MANCANO',miss); return
     for x in o:
-        if x.startswith('P_D'): assemble.level_prof(x)
+        if x.startswith('P_D'):
+            assemble.level_prof(x); M=man()
+            if not M[x].get('lim'):
+                a=M[x]['audio']; oo=a.replace('.wav','_l.wav')
+                sh(['ffmpeg','-y','-v','error','-i',a,'-af','alimiter=limit=0.58:attack=2:release=50:level=disabled','-c:a','pcm_s16le',oo]); os.replace(oo,a)
+                p=M[x]; p['lim']=0.58; reg(x,**p); print('limitato',x,ebur(a),flush=True)
     name='Part%d'%part; base=OUT+name
     seq,tl,T=assemble.build_part(name,o,base)
     vo=base+'_video.mp4'; aw=base+'_audio.wav'
     sh(['ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',base+'_v.txt','-c','copy',vo])
     sh(['ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',base+'_a.txt','-c:a','pcm_s16le',aw])
     I,tp=ebur(aw); print('LUFS',I,'peak',tp)
-    g=-16-I; 
-    if abs(g)>0.3 or tp+g>-1.0:
-        af='volume=%.2fdB,alimiter=limit=0.89:level=disabled'%g
-        a2=base+'_audio2.wav'; sh(['ffmpeg','-y','-v','error','-i',aw,'-af',af,'-c:a','pcm_s16le',a2]); aw=a2; print('rilevato',ebur(aw))
+    g=-16-I
+    lim=0.62; src=aw
     out=OUT+'Scienza_alimentazione_Lez5_Parte%d_1080p.mp4'%part
-    sh(['ffmpeg','-y','-v','error','-i',vo,'-i',aw,'-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',out])
+    for it in range(8):
+        af='volume=%.2fdB,'%g+'aresample=192000,alimiter=limit=%.3f:attack=2:release=50:level=disabled,aresample=48000'%lim
+        a2=base+'_audio2.wav'; sh(['ffmpeg','-y','-v','error','-i',src,'-af',af,'-c:a','pcm_s16le',a2])
+        m4=base+'_audio.m4a'; sh(['ffmpeg','-y','-v','error','-i',a2,'-c:a','aac','-b:a','192k','-ar','48000',m4])
+        I2,tp2=ebur(m4); print('limite',lim,'-> AAC',I2,tp2,flush=True)
+        if tp2<=-1.0 and abs(I2+16)<=0.8: break
+        if it==0: g0=g
+        lim-=0.05
+    sh(['ffmpeg','-y','-v','error','-i',vo,'-i',m4,'-map','0:v','-map','1:a','-c','copy','-movflags','+faststart',out])
     print(out,dur(out),os.path.getsize(out)/1e6,'MB frames',round(dur(out)*30))
     json.dump(tl,open(OUT+'timeline_raw_Parte%d.json'%part,'w'))
     # timeline in formato lez04: etichette S,C,D0,G,Tn,Dn,An,Mn,Pn,Qn; la transizione e' unita al pezzo che la precede

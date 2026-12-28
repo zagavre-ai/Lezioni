@@ -32,7 +32,7 @@ def titolo(n,title,page,sub=None):
     with R() as r:
         r.load(); st={'kind':'titolo','dark':True,'k':'ARGOMENTO %d'%n,'title':title,'sub':sub,'page':page}
         seq=anim_seq(r,nm,st,0,150)
-    a=mix([(KIT+'suoni/titolo.wav',0)],5.0,OUT+'pezzi/%s_mix.wav'%nm)
+    a=mix([(vox.bed(5.0,OUT+'pezzi/bed_150.wav'),0),(KIT+'suoni/titolo.wav',0)],5.0,OUT+'pezzi/%s_mix.wav'%nm)
     finish_piece(nm,'titolo',seq,a,bg='dark',bgvideo=BG); open(OUT+'pezzi/%s.ok'%nm,'w').write('1')
 def slides_voice(nm,voice,slides,page,jingle='repaso.wav',v0=3.0,tail=1.2,sm=False,top=320,showall=False):
     """piu' schede scure (slides=[{label,title,rows,img}]) con righe accese dalla voce Kore"""
@@ -49,7 +49,7 @@ def slides_voice(nm,voice,slides,page,jingle='repaso.wav',v0=3.0,tail=1.2,sm=Fal
             st={'kind':'rows','dark':True,'label':s['label'],'title':s['title'],'rows':s['rows'],'page':page,'top':s.get('top',top),'sm':s.get('sm',sm),'img':s.get('img'),'showall':showall}
             f0=nfr(t) if j else 0; nx=nfr(ev[j+1][1]) if j+1<len(ev) else T
             if nx>f0: seq+=anim_seq(r,'%s_s%d'%(nm,g),st,k,nx-f0)
-    a=mix(([(KIT+'suoni/%s'%jingle,0)] if jingle else [])+[(vw,v0)],D,OUT+'pezzi/%s_mix.wav'%nm)
+    a=mix(([(KIT+'suoni/%s'%jingle,0)] if jingle else [(vox.bed(D,OUT+'pezzi/bed_%d.wav'%T),0)])+[(vw,v0)],D,OUT+'pezzi/%s_mix.wav'%nm)
     finish_piece(nm,'rows',seq,a,bg='dark',bgvideo=BG); open(OUT+'pezzi/%s.ok'%nm,'w').write('1')
     return D
 def rows_voice(nm,label,title,rows,voice,page,**kw):
@@ -120,7 +120,7 @@ def sentences(t):
 def zoom_bg(img,D,out):
     if os.path.exists(out): return out
     n=nfr(D)
-    sh(['ffmpeg','-y','-v','error','-i',img,'-vf',"scale=3840:2160:force_original_aspect_ratio=increase,crop=3840:2160,zoompan=z='1+0.12*on/%d':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=%d:s=1920x1080:fps=30"%(n,n),'-frames:v',str(n)]+x264()+['-an',out])
+    sh(['ffmpeg','-y','-v','error','-i',img,'-vf',"scale=3840:2160:force_original_aspect_ratio=increase,crop=3840:2160,zoompan=z='1+0.05*on/%d':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=%d:s=1920x1080:fps=30"%(n,n),'-frames:v',str(n)]+x264(crf=20)+['-an',out])
     return out
 def approf(nm,img,text,voice,tag='APPROFONDIMENTO',v0=0.9,tail=1.0):
     if os.path.exists(OUT+'pezzi/%s.ok'%nm): return
@@ -136,7 +136,7 @@ def approf(nm,img,text,voice,tag='APPROFONDIMENTO',v0=0.9,tail=1.0):
             if nx>f0: seq+=anim_seq(r,'%s_c'%nm,st,i,nx-f0)
     bgv=zoom_bg(img,D,OUT+'pezzi/%s_bg.mp4'%nm)
     a=mix([(vw,v0)],D,OUT+'pezzi/%s_mix.wav'%nm)
-    finish_piece(nm,'approf',seq,a,bg='dark',bgvideo=bgv); open(OUT+'pezzi/%s.ok'%nm,'w').write('1')
+    finish_piece(nm,'approf',seq,a,bg='dark',bgvideo=bgv,crf=22); open(OUT+'pezzi/%s.ok'%nm,'w').write('1')
 def mappa(nm,mk,voice,page,hold=4.0,v0=0.8,tail=0.8):
     if os.path.exists(OUT+'pezzi/%s.ok'%nm): return
     from maps import MAPS,node_text

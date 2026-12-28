@@ -19,7 +19,7 @@ def build_part(name,order,out):
     for i,n in enumerate(order):
         seq.append(n)
         if i+1<len(order):
-            k+=1; seq.append(pieces.tr(n,order[i+1],hash((name,k))%100000))
+            k+=1; seq.append(pieces.tr(n,order[i+1],(1000 if name=='Part1' else 2000)+k))
             M=man()
     # timeline
     t=0; tl=[]
