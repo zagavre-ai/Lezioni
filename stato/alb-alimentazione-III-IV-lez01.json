@@ -1,6 +1,10 @@
 {
  "tag": "alb-alimentazione-III-IV-lez01",
- "parti": {},
+ "parti": {
+  "2": {
+   "stato": "REVISIONATA"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -10,9 +14,13 @@
   {
    "quando": "28/12 13:53",
    "testo": "Aggiunta una voce piccola: SPIEGONE_MAPPE su voci-alb-alimentazione-III-IV-lez01 (solo i titoli delle mappe della Parte 1, per lo spiegone della Parte 2). Le altre voci MAPPA_n e MAPPA_FINALE sono gia' sul ramo: aspetto tutto per montare."
+  },
+  {
+   "quando": "28/12 18:43",
+   "testo": "Mappe 28/12 consegnate sul ramo revisione. Controllo rapido OK su tutte le Parti; agente separato su Lez1 e Lez3 (Lez2 no). DECIDI TU: 1) MAPPA_3 Lez1: la trascrizione ha le formule come simboli; col testo la voce e' intera da titolo a FADH2 (non ascoltata da me). 2) Sigle nelle mappe non espanse (INRAN, LARN, CREA, ATP, NADPH, HACCP, ISO, DPR...): regola BES, decidi se aggiungere. 3) Mappa finale = rassegna dei titoli con voce MAPPA_FINALE; mappe grandi divise in 2-4 schermate. 4) Lez2 ora 77 min in una Parte: dividere? 5) Non fatto: dispensa A4 senza mappe, sottotitoli non rigenerati con ASR, voci non ascoltate. 6) Difetti visti dall'agente: glossario IMC titolo sovrapposto (Lez1 P2), immagini riso rotte (Lez3 P1 49:10), spiegone bianco Lez3 P2. Dettagli in RAPPORTO_REVISIONE.md."
   }
  ],
  "domande_sara": [],
  "note": [],
- "aggiornato": "2026-12-28 13:53:07"
+ "aggiornato": "2026-12-28 18:43:05"
 }
