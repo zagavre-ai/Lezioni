@@ -202,3 +202,12 @@ Lavorato su fogli dei fotogrammi, json, timeline, scheda, .vtt e rapporto (non s
 8. «22 su 23»: le figure sono 23 (da 00 a 22); ridisegnate 22, la 22 no.
 9. Glossario e ripasso finale: la Parte 1 ha glossario/ripasso dei suoi 7 argomenti, la Parte 2 dei suoi 4 (non duplicati).
 10. Nessun taglio proposto dei pezzi della prof (decide Sara).
+
+## Aggiornamento 28/12 · Coda «Compiti» (Parte 2, ultima Parte)
+- **Cosa c'è ora in fondo:** sigla finale del kit (5 s, con l'avviso dei diritti), poi l'intro «Compiti» (3,9 s, jingle `titolo.wav`), poi i compiti della prof uno alla volta con bordo e pallino gialli, letti dalla voce Kore `COMPITI` della master (parole esatte, tempi dalla trascrizione della voce), poi la riga finale «Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti», a voce e sullo schermo. Mai il nome della prof.
+
+- **Testi:** i compiti sono quelli di `mappe/compiti_altre_lezioni.json` (ramo `mappe-caputi-27-12`), identici; stesso testo in `compiti.json`. Sulla scheda sono scritti come nel json; nella voce numeri e sigle sono quelli del testo inviato alla master. Voce non riascoltata da me: la master l'ha trascritta e confrontata (r 0,95–1,00).
+- **Montaggio:** nessun rimontaggio. Il video consegnato è copiato così com'è e la coda è accodata (x264 veryfast CRF 19, AAC 192k 48 kHz, stessi parametri). Durata 32:56.3, fotogrammi 59287 (= durata × 30), 240 MB. Pezzi da 90 MB e sha256 rifatti.
+- **Controllo rapido sul video nuovo: ESITO OK.** -16.8 LUFS, picco -2.9 dBTP, nessun errore. Foglio dei fotogrammi guardato (ultimo fotogramma: scheda compiti con bordo giallo).
+- **Timeline, scheda di pubblicazione e sottotitoli** rigenerati: `timeline_Parte2.json` con CI/CO/CH, durata misurata sul file nuovo, `.vtt` con i blocchi dei compiti e della riga finale in fondo.
+- **Non fatto / non verificato:** dispensa A4 e PDF delle mappe non rigenerati (la dispensa non ha le pagine dei compiti); le slide dei compiti non hanno «Pagina N» nel piè di pagina (c'è solo la materia); controllo dell'agente separato non ripetuto; la voce della coda non è stata riascoltata da me.
