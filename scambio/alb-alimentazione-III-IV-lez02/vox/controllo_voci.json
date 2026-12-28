@@ -157,5 +157,12 @@
   "durata_s": 74.8,
   "bordo_fine": 0.0,
   "trascrizione": "Ripasso finale sicurezza alimentare e buone pratiche. Salubrità, pacchetiene e doveri degli operatori del settore alimentare. Filiera dalla fattoria alla forchetta, con tracciabilità e rintracciabilità. Alimenti naturali o trasformati. Formati e i cinque gruppi. Norme ISO, cioè standard internazionali volontari per la qualità e per l'ambiente. Rischi e sistema HCCP, cioè analisi dei pericoli e punti critici di controllo, rischi fisici, chimici e biologici. Controllati con sette principi. Certificazioni europee. Denominazione di origine protetta, indicazione geografica protetta e specialità tradizionale garantita. Poi agricoltura biologica e integrata. Etichetta e frodi. Alterazione adulto. Interazione, sofisticazione e contraffazione. Degustazione. I sensi e i cinque sapori. Carta di Milano. Tre paradossi e tre obiettivi per un cibo equo e sostenibile."
+ },
+ "COMPITI": {
+  "r": 0.987,
+  "durata": 90.52,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
