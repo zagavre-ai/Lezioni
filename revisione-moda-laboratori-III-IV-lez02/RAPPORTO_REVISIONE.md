@@ -85,3 +85,16 @@ Cosa cambia rispetto alle mappe della prof: stesse parole e gerarchia, titoli de
 Compiti: `compiti.json` con le 5 domande della prof (PDF «Lezione 2: Sartoria», zip COMPITI della release moda-laboratori-III-IV-materiale, parole esatte). **Coda inserita il 28/12 nella Parte 2** dopo la sigla finale: intro «Compiti» 3,5 s con jingle e voce COMP1, poi 5 card lette dalla voce COMPITI (Kore, master) una alla volta con il bordo giallo, più la riga finale «Svolgi i compiti qui sotto e premi Consegna…». Tempi presi dalla trascrizione della voce (somiglianza 0,985). Parte 2 ricodificata: 47.97 min, 130 MB, -16.4 LUFS, controllo_rapido OK. Inizio voce COMPITI non riascoltato a orecchio.
 
 Non fatto / limiti: controllo dell'agente separato (§11) non eseguito, solo controllo_rapido + foglio guardato da me; dispensa A4 non aggiornata (mappe in `Mappe_Sartoria.pdf`, copertina = prima pagina della dispensa con «MAPPE», elenca gli argomenti della sola Parte 1); sottotitoli .vtt solo spostati nel tempo, senza le voci Kore.
+
+## Correzioni 28/12 (v2, solo Parte 1)
+Difetto segnalato dal controllo B: Parte 1, 21:51–23:00, 27:33–28:30, 29:27, «card molto lunghe con testo piccolo, dubbio sotto i 30 px».
+
+**Misura (sui fotogrammi del video consegnato, 1080p):**
+- 21:19–23:10 (pagina 28 «Piegatura e piazzamento»): una sola card con 14 righe, passo di riga 39 px, corpo del testo circa 28–29 px → **SOTTO i 30 px e muro di testo: difetto vero.** FATTO: la scena è stata divisa in 3 schermate (max 2 card ciascuna, bordo giallo acceso con il cambio di argomento della prof, testo 38 px, card alte quanto il testo; la tabella delle piegature 1A–2C compare con le sigle). Nuove card: (1) intro + tre categorie; (2) «Nel gergo tecnico…» + 1A, 1B (con la tabella); (3) 2A, 2B, 2C + «Una volta preparato il tessuto, si procede al piazzamento…». Testo identico al precedente; aggiunti solo due punti fermi mancanti (refusi: «asimmetrici.» e «sovrapposto.»). Accensioni a 21:37, 21:44, 22:02, 22:24, 23:02 circa, dalla trascrizione della prof (±1–2 s; non misurate frase per frase).
+- 27:33–28:30 (pagina 32, cintura) e 28:19–29:28 (pagina 33, taglie): testo a circa 36 e 40 px → **≥30 px, non è il difetto segnalato: NON toccate.** Restano card singole con più punti elenco (migliorie già note nel controllo B).
+- Audio del docente, durata e fotogrammi: invariati (audio copiato senza ricodifica; 82086 fotogrammi = 2736,2 s × 30, come prima). Il video è ricodificato una volta sola (x264 veryfast CRF 19), con le nuove card sovrapposte solo a 21:19.6–23:10.7; fuori da questa finestra l'immagine è la stessa.
+- Parte 2: non toccata (resta `_v1`).
+
+**Verificato:** formato, fotogrammi, durata; 4 fotogrammi (1290, 1310, 1350, 1386 s) guardati a mano: testo intero, nessuna sovrapposizione col tondo né con la fascia gialla.
+**Non verificato:** sincronia fine delle accensioni (±1–2 s, da trascrizione vtt); controllo_rapido: vedi esito sotto; risposte dei quiz visibili nelle Parti: non controllato da me (il controllo B le ha date per assenti).
+**Peso/sha256:** v2 vedi file `.sha256`; timeline/scheda/vtt `_v2` copiati identici (stessi tempi dei pezzi).
