@@ -1,31 +1,18 @@
 {
  "tag": "moda-ideazione-III-IV-lez03",
- "parti": {},
- "manca": "",
- "serve_master": [
-  {
-   "quando": "23/12 20:12",
-   "testo": "voci e immagini da generare: sul ramo voci-moda-ideazione-III-IV-lez03 in scambio/moda-ideazione-III-IV-lez03/ ci sono testi_voci.json (23 voci) e immagini.json (11 acquerelli). Mappe del prof: 4, senza domanda nel titolo (le scrivo io con le sue parole). Excel del test: solo 4 domande. Intanto monto con segnaposto."
-  },
-  {
-   "quando": "24/12 09:41",
-   "testo": "Voci e acquerelli ricevuti, ricostruisco con quelli veri. Resta provvisoria solo COVER1. Da riascoltare per i termini stranieri: MAP2 (frase 'efod per i sacerdoti' forse saltata), MAP4 (nezem, klaft), GLOSS, PIL4, A4_APPROF (haik, kalathos), RIPASSO ('stato' o 'statua'?). Consegno quando arriva COVER1."
-  },
-  {
-   "quando": "27/12 13:50",
-   "testo": "Consegnato sul ramo revisione-moda-ideazione-III-IV-lez03: video in 3 pezzi, controllo rapido ESITO OK, jingle OK, -15,9 LUFS. Da guardare nel RAPPORTO: voci MAP2/RIPASSO da riascoltare, quiz da approvare (alcune risposte giuste più lunghe), manca la mappa finale (la prof non l'ha fatta), sigla finale del kit con avviso nel riquadro blu."
+ "parti": {
+  "1": {
+   "stato": "REVISIONATA"
   }
- ],
+ },
+ "manca": "",
+ "serve_master": [],
  "domande_sara": [],
  "note": [
   {
-   "quando": "23/12 20:01",
-   "testo": "avvio 23/12 sera, modello Gonna"
-  },
-  {
-   "quando": "23/12 20:12",
-   "testo": "materiale scaricato, trascritto, struttura in 5 argomenti, 1 sola Parte"
+   "quando": "28/12 22:29",
+   "testo": "Correzioni 28/12: glossario rifatto dentro lo schermo (v2 Moda_Lez3_Parte1_1080p_v2.mp4), commit c786304 su revisione-moda-ideazione-III-IV-lez03"
   }
  ],
- "aggiornato": "2026-12-27 13:50:40"
+ "aggiornato": "2026-12-28 22:29:35"
 }
