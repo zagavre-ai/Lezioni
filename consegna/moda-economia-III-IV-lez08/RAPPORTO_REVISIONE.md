@@ -59,3 +59,32 @@ Punti minori (residui, non corretti):
 3. Riga P7bc della tabella: il punto prima di «anche» è della trascrizione automatica; la frase del pezzo finisce davvero su «fidelizzazione.».
 Non verificato dall'agente: sigla, copertina, spiegone, glossario, ripasso finale, sigla finale e compiti (il foglio ha solo 24 fotogrammi); timbro, sincronia, bordi delle voci. Il foglio non mostra le pause mute brevi: lo fa `controllo_rapido` (nessuna pausa oltre 2,5 s).
 Parole straniere nelle parole chiave (follower, networking, target, storytelling, coupon): sono termini del materiale della prof.
+
+## Correzioni 28/12 (video `_v2`, dispensa `_v2`)
+Difetto segnalato dal controllo B2 (BLOCCANTE): ripasso finale «Tutta la lezione, argomento per argomento» (v1 55:57–56:54, ora 55:57–56:54, stessa durata) con 7 card di cui ne entravano 5: la sesta (YouTube, LinkedIn, Instagram, Pinterest e Snapchat) usciva dal fondo e copriva il piè di pagina, la settima (Hermès) non si vedeva.
+
+**Fatto**
+- Ripasso diviso in **due schermate**, nessuna parola tagliata o cambiata:
+  - schermata 1 (da 55:57): card 1–5, identiche al v1 (fotogrammi originali, non toccati);
+  - schermata 2 (da 56:37,6): card 6 e 7, titolo «Tutta la lezione, argomento per argomento» e piè di pagina «… · Pagina 87». Card intere di 38 px (stessa grafica: Figtree, bordo giallo, pallino, card attenuate), una sola frase per card, bordo giallo sulla card letta: card 6 dal 56:38,1 (la voce comincia la frase), card 7 dal 56:46,6 (stesso istante del v1).
+  - Passaggio tra le due: dissolvenza di 0,7 s (56:37,25–56:37,95) dentro il silenzio della voce (la voce tace da 56:37,15 a 56:38,10). L'audio non è stato toccato.
+- Piè di pagina delle pagine dopo il ripasso scalato di 1 (ora il ripasso occupa le pagine 86 e 87): mappa finale 88, verifica 89, intro «Compiti» 90, compiti 91. Ritoccate solo le cifre, anche durante le dissolvenze.
+- **Dispensa** (`Dispensa_Lez8_Parte1_v2.pdf`, 92 pagine): la pagina del ripasso (pag. 87) è ora due pagine identiche alle due schermate del video (card 1–5 e card 6–7), con strato di testo invisibile; pagine seguenti con le stesse cifre del video.
+- Timeline: `RF` (3357,033, 40,567 s) e `RF2` (3397,6, 16,266 s); scheda rigenerata col tool del kit sul video finale (durata 3512,7 s, argomenti e quiz identici al v1).
+- Ricodificato solo il tratto 56:47,0–fine (da fotogramma chiave; il resto del video è copiato senza ricodifica): x264 veryfast CRF 19, 1920×1080, 30 fps, **105381 fotogrammi = 3512,7 s × 30**, 298 MB.
+- **Audio identico al v1 bit per bit** (stesso flusso AAC copiato: md5 uguale): parole del docente, voci Kore, jingle, volume e timbro invariati.
+
+**Verificato** (su fotogrammi del video v2 e sui file consegnati)
+- Fotogrammi guardati: dissolvenza 55:57→schermata 2, card 6 che entra, card 6/7 attive, fine ripasso e dissolvenza verso la mappa (la schermata 2 resta intera, nessuna card esce dal fondo, nessuna sovrapposizione con il piè di pagina), piè di pagina 87/88/89/90/91 sui fotogrammi delle schede interessate e sul foglio (ultimo fotogramma «Verifica finale … Pagina 89»).
+- Concatenazione dei pezzi da 90 MB = file intero (sha256 uguale); `controllo_rapido.py`: **ESITO OK** (nessuna pausa muta, nessun nome nel piè di pagina, nessuna scheda con fasce, nessuna schermata ferma oltre 3 minuti, titolo 2/2); foglio dei fotogrammi guardato.
+- Dispensa: pagine 85–92 viste, cifre del piè di pagina controllate ingrandite, testo invisibile estratto con `pdftotext`.
+
+**Da sapere / non verificato**
+- Lo sfondo blu animato della schermata 2 non è l'originale (non c'è nel ramo): è **ricostruito** fotogramma per fotogramma dalle strisce libere dei fotogrammi del v1 (tono e movimento uguali, si vede solo che le due card sono su sfondo morbido). Dalla dissolvenza finale in poi lo sfondo resta fermo (circa 0,8 s) mentre sfuma nella mappa.
+- Nel v1 gli ultimi 0,3 s del ripasso sfumavano al nero e poi tornavano chiari di colpo (scatto): nella schermata rifatta non c'è più (la dissolvenza verso la mappa parte dalla schermata chiara).
+- Non aggiunto `trans.wav` tra le due schermate: è lo stesso pezzo (stessa voce continua), dissolvenza solo nel silenzio. Se la master lo vuole, basta mixarlo in 56:37,2.
+- Tempi delle card 6 e 7: presi dal silenzio della voce e dai tempi del v1, **non** da una nuova trascrizione.
+- `tesseract` non è installabile nella macchina: per `controllo_rapido.py` (OCR del piè di pagina e del titolo) ho usato un sostituto con lo stesso uscita (rapidocr-onnxruntime). Il resto del controllo è quello del kit.
+- Non rifatti (audio identico): `controllo_jingle`, sincronia labbra, pronuncia delle voci, timbro. Non ascoltato il video. `.vtt` identico al v1 (stessi tempi), rinominato `_v2`. PDF delle mappe non toccato (non ho controllato se cita i numeri di pagina).
+- Controllo dell'agente separato (§11) non eseguito su questa correzione.
+- Strumenti usati: `correggi_rf.py`, `correggi_dispensa.py`, `ripasso_lib.py` (non nel repository; posso caricarli se servono).
