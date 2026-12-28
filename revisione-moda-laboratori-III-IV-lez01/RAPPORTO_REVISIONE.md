@@ -187,3 +187,6 @@ Non fatto / limiti:
 - Sottotitoli .vtt: solo spostati nel tempo; le voci Kore delle mappe non hanno sottotitoli (come per le altre voci Kore).
 - Fotogrammi = durata × 30 entro 3 fotogrammi.
 - Spiegone della Parte 2: non ho toccato il suo testo; le mappe della Parte 1 vengono dopo, in una scheda a parte.
+
+## Coda compiti 28/12 (Parte 2)
+Prima la lezione non aveva i compiti. Aggiunti dopo la sigla finale: intro «Compiti» 3,5 s con jingle e voce COMP1, poi le 5 domande della prof («Lezione 1: Modellistica», PDF nello zip COMPITI della release moda-laboratori-III-IV-materiale, parole esatte) lette dalla voce COMPITI (Kore, master; somiglianza con il testo 1,00), una card alla volta con il bordo giallo, e la riga finale «Svolgi i compiti qui sotto e premi Consegna…». `compiti.json` con le 5 domande. Ricodificata la sola Parte 2: 41.50 min, 116 MB, -16.7 LUFS, picco -1.5 dBTP, controllo_rapido OK (limitatore sul solo audio della coda). Voce non riascoltata a orecchio; controllo dell'agente separato non eseguito.
