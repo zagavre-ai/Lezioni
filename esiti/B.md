@@ -109,3 +109,18 @@ Difetti:
 - [MIGLIORIA] Parte 2, 42:11 — mappa 4: scritte interne che sul foglio sembrano sotto i 34 px: dubbio, non misurato.
 - [MIGLIORIA] Parte 1 e 2 — nel rapporto: titoli-domanda delle mappe 2–4 scritti dalla chat e acquerello di copertina con scritta «JUKI» sulla macchina: da far vedere alla master.
 
+### Laboratori · Lez. 9 · Sartoria (titolo della copertina non visto: non verificato) · 1 Parte · ESITO: BLOCCANTE
+Verificato: controllo rapido OK (−16 LUFS, picco −1,4 dBTP, nessuna pausa muta, nessuna schermata ferma oltre 3 min); soste Q1–Q4 e VF tutte sulla scheda blu giusta; durata pagina = video (0,0 s); sha256_ok true; compiti (4) presenti e mostrati uno alla volta con bordo giallo; struttura dai fogli (sigla, intro, 4 argomenti con approfondimento, mappa, quiz, ripasso, glossario, ripasso finale, mappa finale, verifica 9 domande, sigla finale, intro Compiti); fondo bianco; tondo della prof centrato e in movimento; nome solo nella fascia gialla; piè di pagina solo materia e «Pagina N»; nessun numero di lezione visto.
+Non verificato: tagli a metà frase del docente (il vtt non ha la sua voce; bordi.txt vuoto); titolo esatto in copertina (la copertina non è su nessun foglio); voci troncate (vtt vuoto); costruzione ramo per ramo delle mappe; ripasso/pillola dopo ogni argomento (visto solo «Ripasso rapido» dell'argomento 4 a 55:00); sincronia labbra; schede dei quiz tra un campione e l'altro; spiegone (non serve, Parte unica).
+Difetti:
+- [BLOCCANTE] Parte 1, 14:14 — nella scheda quiz dell'argomento 1 compaiono la risposta evidenziata e la riga «Risposta giusta: …».
+- [BLOCCANTE] Parte 1, 34:57 — stessa cosa nel quiz dell'argomento 2 (risposta evidenziata + «Risposta giusta»).
+- [BLOCCANTE] Parte 1, 46:00 e 56:00 — stessa cosa nei quiz degli argomenti 3 e 4 («Risposta giusta» e opzione accesa).
+- [BLOCCANTE] Parte 1, 59:29 e 59:44 — nella verifica di sbarramento (domande 4 e 5) è accesa una sola opzione con le altre spente: risposta visibile. (Dubbio se sia solo la selezione animata: va riguardato nel video.)
+- [MIGLIORIA] Parte 1, 3:00, 8:00, 29:00–30:00, 48:00 — la card attenuata sopra viene coperta da quella sotto: ultima riga tagliata («di chi lo indosserà.», «più stretto.», «sovrapposte.»).
+- [MIGLIORIA] Parte 1, 20:00 — blocco «Parole chiave» con titolo ma vuoto (già dichiarato dalla chat per l'argomento 4; qui è nell'argomento 2).
+- [MIGLIORIA] Parte 1, 61:14 — sigla finale: sul foglio si vede «GRAZIE PE…» in scrittura e l'avviso dei diritti molto piccolo (sotto i 24 px, dubbio). Non misurato se è muta: il controllo rapido non segnala pause.
+- [MIGLIORIA] Parte 1, 13:00, 34:00, 44:00 — scritte dentro i riquadri delle mappe sembrano sotto i 34 px (dubbio, non misurato).
+- [MIGLIORIA] Parte 1, 0:00 — primo fotogramma nero (dubbio: dissolvenza della sigla?). 12:00 e 25:00: schermata di approfondimento quasi vuota al campione (dubbio: animazione in corso).
+- [MIGLIORIA] Parte 1 — scatto jingle quiz a +0,03…+0,05 s invece di 0,0 s (dal rapporto della chat); voci T2_APPROF_A e VERIFICA_INTRO segnate dalla chat «da rigenerare».
+
