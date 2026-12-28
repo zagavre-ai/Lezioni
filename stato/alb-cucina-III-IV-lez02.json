@@ -1,76 +1,14 @@
 {
  "tag": "alb-cucina-III-IV-lez02",
- "parti": {
-  "1": {
-   "stato": "REVISIONATA",
-   "video": "Cucina_Lez2_Parte1_1080p.mp4",
-   "durata_s": 2168.9,
-   "durata": "36:08.9",
-   "fotogrammi": 65066,
-   "fotogrammi_attesi": 65068,
-   "peso_MB": 191.0,
-   "vtt": "Cucina_Lez2_Parte1.vtt"
-  },
-  "2": {
-   "stato": "REVISIONATA",
-   "video": "Cucina_Lez2_Parte2_1080p.mp4",
-   "durata_s": 2531.6,
-   "durata": "42:11.6",
-   "fotogrammi": 75949,
-   "fotogrammi_attesi": 75949,
-   "peso_MB": 234.1,
-   "vtt": "Cucina_Lez2_Parte2.vtt"
-  }
- },
+ "parti": {},
  "manca": "",
  "serve_master": [
   {
-   "quando": "15/12 07:34",
-   "testo": "voci e immagini da generare: ramo voci-alb-cucina-III-IV-lez02, scambio/alb-cucina-III-IV-lez02/testi_voci.json (20 voci) e immagini.json (12). DOMANDA: nome materia: PDF della prof dice 'Laboratorio dei servizi enogastronomici - Settore Cucina' (singolare), il vostro avvio 'Laboratori ... settore cucina': quale va in fascia gialla e piè di pagina? Nessun compito nella release (solo mp4, pdf, xlsx) quindi niente intro Compiti. Nel PDF non ci sono mappe: ogni argomento chiude con la pillola. Lezione 65 min di prof, 9 argomenti (quiz vecchi riusati), 2 Parti (arg. 1-4 e 5-9). Trascrizione fatta. Monto con segnaposto."
-  },
-  {
-   "quando": "17/12 10:40",
-   "testo": "Consegnata (2 Parti). Decisioni: 1) Parti di 36 e 42 min, sotto i 50 (totale 79, non allungate); 2) materia 'Laboratorio' (PDF) o 'Laboratori'? 3) sigla FAO estesa da me, non nel PDF: approvare o togliere; 4) niente compiti e niente mappe (non ci sono nel PDF); 5) sync 0,04 s non misurata, timbro misurato solo su T1 e T5. Dettagli in RAPPORTO_REVISIONE.md."
-  },
-  {
-   "quando": "27/12 20:10",
-   "testo": "Mappe 27/12: servono le voci MAPPA_1..4 (4 voci obbligatorie, +1 opzionale MAPPA_5_FINALE_RIEPILOGO_OPZIONALE) in testi_voci.json su voci-alb-cucina-III-IV-lez02. Mappe e piano di inserimento su ramo mappe-alb-cucina-III-IV-lez02 (cartella mappe_alb-cucina-III-IV-lez02, RAPPORTO_MAPPE_FASE1.md)."
-  },
-  {
-   "quando": "27/12 22:40",
-   "testo": "Compiti 28/12: testo della voce COMPITI (parole esatte della prof + riga di chiusura) in testi_voci.json su voci-alb-cucina-III-IV-lez02: da generare. Le voci delle mappe le ho già usate (lez02 montata, in controllo). Nota: per un mio errore il file era stato cancellato per pochi minuti dal ramo voci e ora è ripristinato (verificato)."
-  },
-  {
-   "quando": "28/12 08:27 UTC",
-   "testo": "28/12: RICONSEGNATA su revisione-alb-cucina-III-IV-lez02: 4 mappe (1 in Parte 1, 3 in Parte 2) costruite ramo per ramo con la voce Kore, compiti in coda alla Parte 2 (intro «Compiti», 5 compiti, voce COMPITI). Controllo rapido ESITO OK su entrambe le Parti; controllo separato sui file: nessun difetto bloccante. Dettagli e cose NON verificate nella sezione «Mappe inserite 27/12» del RAPPORTO. Da decidere (master): spiegone con le mappe della Parte 1 e mappa finale (la prof non ha fatto una mappa unica); dispensa A4 non rifatta con le pagine delle mappe e dei compiti; anomalia «4 filetti» / «4-8 filetti» lasciata come da docente."
+   "quando": "28/12 21:50",
+   "testo": "Correzioni 28/12 Cucina lez02. FATTO: P1 AP2 (azzurri) corretto con IMG_azzurri, consegnato su revisione-alb-cucina-III-IV-lez02 come Parte1_v2 (tempi/durata invariati, soste invariate). SERVONO 2 ACQUERELLI (Commons da qui bloccato, 429): IMG_mercato_ittico per P1 AP4 (finestra 2179,7-2196,9 s) e IMG_anisakis per P2 AP6 (finestra 977,6-987,8 s); testi gia in immagini.json sul ramo voci-alb-cucina-III-IV-lez02 (commit 3dc1fa7). Quando ci sono, avvisate: ricompongo solo quelle due scene."
   }
  ],
  "domande_sara": [],
- "note": [
-  {
-   "quando": "15/12 07:25",
-   "testo": "avvio 15/12, modello Gonna"
-  },
-  {
-   "quando": "15/12 07:35",
-   "testo": "07:45 fatto: prenotata, materiali scaricati (mp4 480p 65:01, pdf 40 pag, xlsx 15 domande), trascrizione completa (556 segmenti, parlato 58,8 min, 49 pause oltre 1,2 s, nessuna oltre 2,5 s), 20 testi voci + 12 immagini sul ramo voci. Criticita': tondo della prof nel video originale e' di circa 60 px su 480p con logo che lo sfiora: ingrandito 2x sara' sgranato; video sorgente solo 852x480. Manca: montaggio (attendo voci/immagini e nome materia), mappe non fattibili (la prof non ne ha). Riprendo al messaggio di Sara."
-  },
-  {
-   "quando": "17/12 09:10",
-   "testo": "17/12 ripresa: voci e immagini ricevute e trascritte (tutte presenti; R9 e V0 ok). Montaggio avviato: trascrizione allineata alle frasi del PDF (card), tagli/pause calcolati, slide e tondo ripulito pronti e provati su Argomento 6. Manca: pezzi (titoli, approfondimenti, pillole, quiz, glossario, verifica), assemblaggio 2 Parti, audio -16 LUFS, controlli, dispensa. Stima: consegna entro circa 4 ore (rendering 1080p lento: ~2x tempo reale). Nome materia usato: dal PDF della prof (Laboratorio dei servizi enogastronomici · Settore Cucina)."
-  },
-  {
-   "quando": "17/12 10:40",
-   "testo": "Consegnata sul ramo revisione-alb-cucina-III-IV-lez02, cartella consegna_alb-cucina-III-IV-lez02. controllo_rapido ESITO OK."
-  },
-  {
-   "quando": "17/12 10:40",
-   "testo": "Consegnata sul ramo revisione-alb-cucina-III-IV-lez02, cartella consegna_alb-cucina-III-IV-lez02. controllo_rapido ESITO OK."
-  },
-  {
-   "quando": "28/12 05:50",
-   "testo": "28/12: voci mappe e COMPITI ricevute e controllate sul ramo voci. Montaggio delle mappe e dei compiti in corso su tutte e quattro le lezioni (una Parte alla volta, controllo rapido dopo ogni codifica). Riconsegna su revisione-alb-cucina-III-IV-lez02 entro le 14. Lo stato resta REVISIONATA finché non ricaricata."
-  }
- ],
- "aggiornato": "2026-12-17 10:40:26"
+ "note": [],
+ "aggiornato": "2026-12-28 21:50:03"
 }
