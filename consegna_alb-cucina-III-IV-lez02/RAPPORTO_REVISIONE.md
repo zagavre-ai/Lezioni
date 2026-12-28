@@ -119,3 +119,18 @@ Ogni scena: `trans.wav`, voce Kore da +1 s, un riquadro alla volta (giallo finch
 - **Confronto mappe con gli originali:** fatto a vista (ingrandimenti 2×) dall'agente di preparazione, non con un programma.
 - **Scheda dei compiti:** nella grafica compare il testo «centro studi TELESIO», non il logo.
 - Sincronia labbra/voce e timbro del docente: non toccati (il video originale è intatto, solo giuntato nei punti sotto).
+
+## Correzioni 28/12 (controllo C, tre difetti bloccanti «immagine non corrispondente alla voce»)
+Verificati tutti e tre sul video con fotogramma e .vtt: **veri**.
+
+| Difetto | Esito | Cosa ho fatto |
+|---|---|---|
+| P1 AP2, 20:39–21:04 (acciuga, colatura di alici, tonno) sopra pesci bianchi | **Corretto** | Nel pannello immagine ho messo `IMG_azzurri` (acciuga, sardina, sgombro, tonno; l'acquerello originale della master, 1376×768, stesso del sig. AP1) da 1239,25 s a 1263,8 s; dissolvenza di 0,25 s e ritorno ai pesci bianchi quando la voce passa a «Tra i pesci bianchi, il branzino…» (la card cambia a 1263,8 s), dove l'immagine originale era già giusta. Voce, card, tempi e durata invariati. |
+| P1 AP4, 36:20–36:37 (vendita diretta, grande distribuzione, mercati ittici) sopra gabbie di acquacoltura | **Non corretto: manca l'immagine** | Serve un acquerello del mercato ittico. Wikimedia Commons: da questa rete le API rispondono 429 e il download è rifiutato («robot policy») da ore; nessun file scaricato. Ho scritto `IMG_mercato_ittico` in `immagini.json` sul ramo `voci-alb-cucina-III-IV-lez02`. Finestra da sostituire: 2179,7–2196,9 s (Parte 1). |
+| P2 AP6, 16:18–16:28 («Cos'è l'Anisakis? Un parassita…») sopra cassetta di sardine | **Non corretto: manca l'immagine** | Serve un'immagine dell'Anisakis. Stesso blocco di rete. Ho scritto `IMG_anisakis` in `immagini.json` (voci-). Finestra: 977,6–987,8 s (Parte 2); dopo («Come ci si protegge?», cottura/abbattimento) l'immagine della conservazione va bene. |
+
+Per i due casi aperti: candidati su Commons (non scaricati, solo da elenco categoria, licenze da ricontrollare): «Anisakis in O.keta.jpg» (CC0, 2896×2560), «Anisakis (YPM IZ 095327).jpeg» (CC0), «003 Anisakis nematode parasites in mackerel fish caught in Norway.jpg» (CC BY 3.0). Fotografie, non acquerelli: meglio gli acquerelli della master.
+
+**File:** `Cucina_Lez2_Parte1_1080p_v2.mp4.parte_00/01` (+ sha256 in `SHA256SUMS_v2.txt`, anche del file intero), `timeline_Parte1_v2.json`, `scheda_pubblicazione_Parte1_v2.json` (rigenerata con `scheda_da_timeline.py` sul video v2: identica alla v1), foglio fotogrammi e json di `controllo_rapido.py` (**ESITO OK**: 37,58 min, −16,6 LUFS, picco −2,7 dBTP, nessuna pausa muta, nessun nome nel piè, nessuna fascia, titolo 2/2 parole). Il `.vtt` e le soste (Q1–Q4) **restano quelli di prima**: tempi e durata identici (2254,7 s, 67641 fotogrammi); la pagina non va aggiornata. Parte 2: **non toccata** (video v1 valido; resta solo AP6).
+**Come:** solo la finestra 1235,83–1269,17 s ricodificata (x264 veryfast CRF 19, stesso formato della v1, yuv444p); il resto è copia dei pacchetti originali (fotogrammi fuori finestra identici, verificato su 5 punti); l'audio è copiato byte per byte (md5 identico alla v1).
+**Non verificato:** sincronia labbra/voce e timbro (non toccati, audio copiato); non ho riascoltato la finestra. Il foglio dei fotogrammi campiona 1 fotogramma ogni ~94 s: la finestra corretta l'ho controllata con fotogrammi mirati (1239,3 / 1241 / 1255 / 1263,9 / 1264,0 / 1270 s).
