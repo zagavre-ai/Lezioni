@@ -68,7 +68,7 @@ def cover(path,mappe=False):
     with R() as r:
         r.load(); r.setup(st); r.shot(f,0,1.0,alpha=True)
         if mappe:
-            r.pg.evaluate("()=>{const d=document.createElement('div');d.style.cssText='position:absolute;left:40px;top:215px;font:800 56px Bricolage Grotesque;color:#FFE600;letter-spacing:6px';d.textContent='MAPPE';document.querySelector('.ctr').appendChild(d)}")
+            r.pg.evaluate("()=>{const d=document.createElement('div');d.style.cssText='position:absolute;left:40px;top:300px;font:800 64px Bricolage Grotesque;color:#FFE600;letter-spacing:6px';d.textContent='MAPPE';document.querySelector('.ctr').appendChild(d);d.style.position='relative';d.style.top='20px';d.style.left='0px'}")
             r.shot(f,0,1.0,alpha=True)
     sh(['ffmpeg','-y','-v','error','-ss','3','-i',pieces.BG,'-i',f,'-filter_complex','[0][1]overlay','-frames:v','1','-q:v','2',img]); return img
 def build(pdf,imgs):

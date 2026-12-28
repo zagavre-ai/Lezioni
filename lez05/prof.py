@@ -8,7 +8,7 @@ SRC=W+'lez5.mp4'
 RANGE={'D0':(0,4),'D1a':(5,8),'D1b':(9,11),'D2a':(12,21),'D2b':(22,37),'D3a':(38,46),'D3b':(47,67),'D3c':(68,77),
        'D4a':(78,84),'D4b':(85,90),'D5a':(91,96),'D5b':(97,127),'D6a':(128,145),'D6b':(146,162)}
 IMG={5:'muscolo',9:'macello',19:'seurop',22:'tagli'}; IMGEND={'muscolo':7,'macello':10,'seurop':20,'tagli':25}
-IMGH={'macello':220,'tagli':400}
+IMGH={'macello':220,'tagli':340}
 LAY={'muscolo':'side','macello':'top','seurop':'imgleft','tagli':'top'}
 def src2out(iv,t):
     acc=0
@@ -17,13 +17,38 @@ def src2out(iv,t):
         if t<=b: return acc+(t-a)
         acc+=b-a
     return acc
+
+import bisect
+_segs=json.load(open(W+'trasc.json')); _tw=[]
+for _s in _segs:
+    _cur=None
+    for _t,_w in _s['parole']:
+        if _w.startswith(' ') or _cur is None:
+            if _cur: _tw.append(_cur)
+            _cur=[_t,_w.strip()]
+        else: _cur[1]+=_w
+    if _cur: _tw.append(_cur)
+_tt=[x[0] for x in _tw]
+_FILL=('ehm','um','uhm','eh','uh','mh','hm','mhm','e,','é,')
+def snap(t):
+    """porta t all'inizio della frase parlata che contiene la parola agganciata"""
+    i=bisect.bisect_right(_tt,t+0.01)-1
+    if i<0: return t
+    j=i
+    while j>0 and i-j<45:
+        pw=_tw[j-1][1]
+        if re.search(r'[.?!]$',pw) or _tt[j]-_tt[j-1]>1.2: break
+        j-=1
+    while j<i and re.sub(r'\W','',_tw[j][1].lower()) in ('ehm','um','uhm','eh','uh','mh','hm','mhm','e'): j+=1
+    s=_tt[j]
+    return s if t-s<=14 else t
 def times(ch):
     i0,i1=RANGE[ch]; e=edl[ch]; t0=e['t0']; t1=e['t1']
     ts=[al[i]['t'] for i in range(i0,i1+1)]; sc=[al[i]['score'] for i in range(i0,i1+1)]
     n=len(ts)
     good=[k for k in range(n) if sc[k]>=0.3 and t0-1<=ts[k]<=t1]
     out=[None]*n
-    for k in good: out[k]=ts[k]
+    for k in good: out[k]=snap(ts[k])
     out[0]=t0
     # interpolazione per parole tra ancore
     anch=[0]+[k for k in good if k>0]

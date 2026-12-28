@@ -22,7 +22,7 @@ def fix(w):
     m=re.match(r"^([^\wÀ-ÿ]*)(.*?)([^\wÀ-ÿ]*)$",w); a,c,b=m.groups(); l=c.lower()
     if l in FIX: return a+FIX[l]+b
     if len(l)>=6 and l not in VOC:
-        r=difflib.get_close_matches(l,list(VOC),1,0.86)
+        r=[x for x in difflib.get_close_matches(l,list(VOC),3,0.92) if x[0]==l[0] and abs(len(x)-len(l))<=1][:1]
         if r:
             n=VOC[r[0]]; c=n if not c[:1].isupper() else n[:1].upper()+n[1:]
     return a+c+b
@@ -87,7 +87,7 @@ def run(part):
     for k,st,du in tl:
         if k.startswith('P_D'):
             ch=k[2:]; e=prof.edl[ch]; iv=e['iv']
-            seg=[(st+src2out(iv,t),fix(w)) for t,w in tw if e['t0']-0.01<=t<=e['t1']]
+            seg=[(st+src2out(iv,t),fix(w)) for t,w in tw if e['t0']-0.01<=t<=e['t1'] and re.sub(r'\W','',w.lower()) not in ('ehm','um','uhm','eh','uh','mh','hm','mhm','ehh','umm') and not re.fullmatch(r'[EeÉé],',w)]
             allw+=seg
         elif k in VOICE:
             allw+=voice_words(VOICE[k],v0of(k),st)

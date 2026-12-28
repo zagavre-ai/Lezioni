@@ -29,7 +29,7 @@ def final(part,mat='Scienza_cultura_alimentazione'):
     sh(['ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',base+'_a.txt','-c:a','pcm_s16le',aw])
     I,tp=ebur(aw); print('LUFS',I,'peak',tp)
     g=-16-I
-    lim=0.62; src=aw
+    lim=float(os.environ.get('LIM0','0.55')); src=aw
     out=OUT+'Scienza_alimentazione_Lez5_Parte%d_1080p.mp4'%part
     for it in range(8):
         af='volume=%.2fdB,'%g+'aresample=192000,alimiter=limit=%.3f:attack=2:release=50:level=disabled,aresample=48000'%lim

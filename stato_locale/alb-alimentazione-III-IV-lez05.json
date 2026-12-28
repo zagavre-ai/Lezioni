@@ -1,6 +1,13 @@
 {
  "tag": "alb-alimentazione-III-IV-lez05",
- "parti": {},
+ "parti": {
+  "2": {
+   "stato": "IN_MONTAGGIO"
+  },
+  "1": {
+   "stato": "IN_MONTAGGIO"
+  }
+ },
  "manca": "",
  "serve_master": [
   {
@@ -29,10 +36,18 @@
   {
    "quando": "28/12 18:06",
    "testo": "presa da claude/confident-rubin-pim91h"
+  },
+  {
+   "quando": "28/12 21:31",
+   "testo": "21:35 Parte 2 montata e con ESITO OK al controllo rapido (46,5 min, 391 MB, -16,4 LUFS, picco -1,8 dBTP, quiz a 0,0 s). Parte 1 pronta tranne le mappe 1 e 3: aspetto le voci MAPPA_1 e MAPPA_3 (giro 22:30). Poi: sottotitoli, dispensa, PDF mappe, controllo con agente separato, consegna."
+  },
+  {
+   "quando": "28/12 22:49",
+   "testo": "23:05 Parti 1 e 2 montate (controllo rapido OK, Parte 1 394 MB, Parte 2 362 MB). Il controllo separato ha trovato card non sincronizzate in 7 punti su 13: sto rifacendo l'allineamento delle card e ricostruisco i 14 pezzi della prof (circa 2 ore). Consegna prevista entro le 04:00. Ancora in attesa dei 4 acquerelli in piu' (IMG_NUTRIENTI_CARNE, IMG_CARNE_PROCESSATA, IMG_RISCHI_ITTICI, IMG_CONSERVAZIONE_PESCE)."
   }
  ],
  "materia": "Scienza e cultura dell'alimentazione",
  "lezione": "5",
  "docente": "Caputi",
- "aggiornato": "2026-12-28 20:22:46"
+ "aggiornato": "2026-12-28 22:49:50"
 }

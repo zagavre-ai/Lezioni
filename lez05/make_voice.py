@@ -41,7 +41,7 @@ def run(only=None):
     for n,name in ((1,'A1_PILLOLA_CARNE'),(2,'A2_PILLOLA_CLASSIFICAZIONE'),(3,'A3_PILLOLA_CONSERVAZIONE'),(4,'A4_PILLOLA_NUTRIZIONE'),(5,'A5_PILLOLA_ITTICI'),(6,'A6_PILLOLA_MOLLUSCHI')):
         if only and 'PIL%d'%n not in only: continue
         rows=pillola(n,name,TOP[n-1])
-        pieces.rows_voice('PIL%d'%n,'RIPASSO',TOP[n-1],rows,vf(name),pg('PIL%d'%n),jingle='repaso.wav',sm=False)
+        pieces.rows_voice('PIL%d'%n,'RIPASSO',TOP[n-1],rows,vf(name),pg('PIL%d'%n),jingle='repaso.wav',sm=(sum(len(x) for x in rows)>430))
         print('ok PIL',n,flush=True)
     # mappe
     for n,vn in ((1,'MAPPA_1'),(2,'MAPPA_2'),(3,'MAPPA_3'),(4,'MAPPA_4'),(5,'MAPPA_5')):
