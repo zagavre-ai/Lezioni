@@ -27,7 +27,7 @@ SH = SW * (1080 - CROP_BASSO) / 1920   # altezza schermata
 JPG_W = 1920                 # risoluzione del video: non si ingrandisce (sarebbe solo più sfocato)
 BLU, BLU_NOTTE = (0x20/255, 0x60/255, 0xAF/255), (0x0B/255, 0x15/255, 0x30/255)
 
-SALTA = {"SIGLA", "SIGLAFIN", "COMPITI_INTRO"}
+SALTA = {"SIGLA", "SIGLAFIN", "COMPITI_INTRO", "QV"}   # QV = verifica finale: i quiz non vanno in dispensa
 NOMI = {"T": "Titolo", "D": "Lezione", "A": "Approfondimento", "M": "Mappa", "R": "Ripasso", "Q": "Quiz"}
 EPS_CAMBIO = 5.0     # differenza media (0-255) sulla fascia del titolo = cambio di slide
 FONT_DIR_CAND = ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"]
@@ -74,7 +74,7 @@ def scegli(tl, fs):
         if t == "T":
             scelte.append((a + 2, "T", k)); continue
         if t == "Q":
-            scelte.append((a + 2, "Q", k)); continue
+            continue    # i quiz non si inseriscono (Sara, 28/12)
         if k in ("MAPFIN",) or t == "M":
             scelte.append((max(a, z - 2), t, k)); continue
         # D, A, R, GLOSS, RIPFIN, COMPITI, QV: una schermata per slide (l'ultima prima del cambio)
@@ -100,6 +100,27 @@ def scegli(tl, fs):
             continue
         ris.append((t, ty, k)); prev = im
     return ris
+
+
+def card_uguali(im):
+    """Tutte le card leggibili allo stesso modo: scurisce il testo grigio delle card attenuate e
+    toglie il giallo dell'evidenziazione (bordo e pallino). Solo la colonna sinistra, sotto il titolo."""
+    a = np.asarray(im).astype(np.float32)
+    x1 = 1450
+    reg = a[200:, :x1]
+    mx, mn = reg.max(2), reg.min(2)
+    giallo = (reg[..., 0] > 200) & (reg[..., 1] > 170) & (reg[..., 2] < 140) & (mx - mn > 80)
+    grigio = (mx - mn < 30) & (mx < 225)
+    v = reg[..., 0]
+    scuro = v * (v / 225.0) ** 1.6
+    out = reg.copy()
+    for ch in range(3):
+        out[..., ch] = np.where(grigio, scuro, reg[..., ch])
+    # bordo e pallino gialli -> grigio chiaro delle altre card
+    for ch, val in enumerate((203, 210, 222)):
+        out[..., ch] = np.where(giallo, val, out[..., ch])
+    a[200:, :x1] = out
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 
 
 def ocr_pagina(ocr, img):
@@ -186,6 +207,8 @@ def main():
     os.makedirs(a.lavoro + "/hi", exist_ok=True)
     for t, ty, k in sc:
         im = frame_alta(a.video, t, "%s/hi/%07.2f.png" % (a.lavoro, t))
+        if ty == "D":
+            im = card_uguali(im)
         if ty == "D":   # niente riquadro del docente né fascia col nome (richiesta di Sara, 28/12)
             from PIL import ImageDraw
             ImageDraw.Draw(im).rectangle(a.togli_docente, fill=(255, 255, 255))
