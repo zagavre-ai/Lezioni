@@ -38,3 +38,7 @@ Foglio fotogrammi guardato per entrambe le Parti. Tabella dei tagli del docente:
 
 ## Tempi
 Presa alle 12:08, consegna oltre le 2 h 30 (rifacimento webcam e mappa a metà lavoro). Segnalato alla master.
+
+## Correzioni 28/12
+- **P1 audio (BLOCCANTE al limite, picco −0,5 dBTP):** non confermato. Misurato sul file originale 1080p della Parte 1 (pezzi ricomposti, sha256 uguale a `SHA256_video.txt`) con ffmpeg ebur128 true-peak: −16,0 LUFS, picco −1,3 dBTP, entro il limite di −1 dBTP. Il −0,5 veniva dal Vimeo 720p ricodificato. Nessuna modifica al video né all'audio.
+- Non verificato: altri punti dell'esito A (solo le migliorie, non toccate).
