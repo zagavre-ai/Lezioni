@@ -1,6 +1,6 @@
 # Esiti · Controllo finale A · Mazzotti (28/12/2026)
 
-Aggiornato: 28/12 16:36 UTC · lezioni controllate: 61 · PRONTE 6 · MIGLIORIE 47 · BLOCCANTI 8
+Aggiornato: 28/12 16:41 UTC · lezioni controllate: 65 · PRONTE 6 · MIGLIORIE 50 · BLOCCANTI 9
 
 ## Cosa ho verificato e cosa no
 **Come ho controllato.** Ogni Parte è stata guardata sul video caricato su Vimeo (quello che vedono gli alunni, `CFG.vimeo` della pagina su `gh-pages`), in versione 720p (non il file 1080p del ramo `revisione`). Quindi il peso del file e i 1080p **non** sono stati misurati; i px delle scritte sono letti dal 720p.
@@ -44,6 +44,49 @@ DIFETTI:
 - [P1 28:59 e 33:37] MIGLIORIA (da valutare) · la stessa pagina (Pagina 37, «La poesia, che risale al 1864…») ricompare due volte a distanza di 5 minuti, con la Pagina 41 in mezzo: possibile «già visto»
 VERIFICATO: durata video = pagina (3339,45 vs 3339,40); LUFS −15,2 (nel limite −16±1), picco −1,2; nessuna pausa muta, nessuna scheda con fasce, nessuna schermata ferma oltre 3 min; 8 soste (Q1–Q7 + VF) tutte sulla scheda QUIZ col titolo dell'argomento giusto, VF su «Verifica finale»; nessuna risposta sulle schede; copertina «La Scapigliatura» con argomenti, riquadro docente assente nell'intro animata e presente poi; riquadro 4:3 + fascia gialla, viso centrato; fondo bianco, schede blu scuro a tutto schermo; max 3 card per slide con bordo giallo; ripassi in blu scuro; mappa con legenda BES in alto a destra, scritte ≈34 px a 1080p (misurate sul ritaglio), colori BES; ripasso finale per argomento; nessun numero di lezione.
 NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore (qualità/pronuncia/nome del docente), glossario (nessuna scheda glossario identificata in struttura.json né nei fotogrammi: non posso dire se manca o non è campionato), mappa 1 di 2, sincronia card/frase, pillole e approfondimenti di tutti gli argomenti.
+
+---
+
+RIGA: Letteratura V · Lez. 3 · Giosuè Carducci · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 2:00–64:17] MIGLIORIA · nome del docente nel piè di pagina («LETTERATURA ITALIANA V · Prof. Giorgio Mazzotti», 221 fotogrammi)
+- [P1 17:51–28:51] MIGLIORIA (da valutare) · le stesse due card («L'evoluzione politica» / «L'anticlericalismo e la ragione») restano sullo schermo, uguali salvo l'evidenziazione delle parole, in 4 slide successive (Pagine 11, 13, 15, 17) per circa 8–11 minuti, con in mezzo solo l'approfondimento delle 26:06: schermata praticamente uguale oltre 3 minuti
+- [P1 0:45] MIGLIORIA · nell'introduzione animata, a 0:45 compare in dissolvenza la fascia gialla «Giorgio Mazzotti» (senza la foto) nell'angolo in basso a destra: riquadro vuoto prima che il docente parli; a 1:30 il riquadro è completo
+- [P1 61:50] MIGLIORIA · la mappa ha come titolo l'etichetta «MAPPA DEL PROFESSORE» e non la domanda del docente; legenda in alto a destra molto piccola (~9 px a 720p); la mappa è nei fotogrammi solo a metà costruzione
+- [P1 42:36, 45:21] MIGLIORIA · card-pagina del commento a «Pianto antico» con molto testo (quasi un muro di testo, riproduzione della pagina del docente)
+VERIFICATO: durata video = pagina (3957,91 vs 3957,87); LUFS −16,6, picco −1,6; nessuna pausa muta, nessuna scheda con fasce; 5 soste (Q1–Q4 + VF) tutte sulla scheda QUIZ col titolo giusto, VF su «Verifica finale»; nessuna risposta sulle schede; copertina «Giosuè Carducci» con argomenti; riquadro 4:3 con fascia gialla, viso centrato; fondo bianco, schede e ripassi in blu scuro a tutto schermo; max 3 card per slide con bordo giallo; approfondimento «Perché Carducci è il poeta ufficiale»; ripasso per argomento («Schema di ripasso»); mappa con colori BES, scritte grandi; ripasso finale 4 argomenti; sigla finale con avviso dei diritti; Compiti con 4 compiti scritti sullo schermo uno alla volta con bordo giallo e riga finale «Svolgi i compiti qui sotto e premi Consegna…»; nessun numero di lezione.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore (lettura dei compiti, pronuncia, nome del docente detto), sincronia card/frase, mappa completa (vista a metà costruzione), glossario (nessuna scheda glossario identificata nei fotogrammi né in struttura.json: non posso dire se manca), approfondimenti degli altri argomenti.
+
+---
+
+RIGA: Letteratura V · Lez. 4 · Naturalismo e Verismo · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 38:27] MIGLIORIA (lieve, da valutare) · la mappa del docente («Il Verismo») ha in alto l'etichetta «MAPPA DEL PROFESSORE» al posto della domanda del docente come titolo; la legenda BES è in alto a destra ma piccola; il riquadro paglierino «Concetto di immobilismo sociale (Verga)» appare con testo molto chiaro (forse fotogramma durante la dissolvenza)
+VERIFICATO: controllo rapido ESITO OK (LUFS −16,7, picco −2,1, nessuna pausa muta, nessun nome docente nel piè di pagina, nessuna scheda con fasce); durata video = pagina (2993,26 vs 2993,20); 5 soste (Q1–Q4 + VF): quiz sulla scheda blu «QUIZ» col titolo giusto, VF sulla scheda «Verifica finale · Naturalismo e Verismo» (10 domande, 80%); nessuna risposta sulle schede; copertina «Naturalismo e Verismo» con argomenti, riquadro docente assente a 0:45 e presente a 1:30; 4:3 con fascia gialla, viso centrato; fondo bianco, schede blu scuro a tutto schermo; max 3 card per slide con bordo giallo; approfondimenti animati per gli argomenti 1, 2, 3; ripassi per argomento; glossario («Le parole chiave»); ripasso finale; sigla finale con avviso dei diritti; Compiti: 4 compiti uno alla volta con bordo giallo + riga «Svolgi i compiti qui sotto e premi Consegna»; nessun numero di lezione.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore (lettura compiti, pronuncia di nomi francesi come Émile Zola/Rougon-Macquart, nome del docente detto), sincronia card/frase, approfondimento dell'argomento 4 (non nei fotogrammi campionati), glossario completo (visto in dissolvenza), mappa completa.
+
+---
+
+RIGA: Letteratura V · Lez. 5 · Giovanni Verga · Parti: 1 · ESITO: BLOCCANTE
+DIFETTI:
+- [P1 21:00, 23:29, 25:57, 40:47, 43:15, 45:44, 48:12, 50:40, 53:09] BLOCCANTE · le pagine antologiche del docente (T3 Rosso Malpelo, T5, T8, T12, T9 La roba, T10 Libertà) sono mostrate come immagine di pagina intera dentro una sola card: il testo in corpo piccolo misura, sull'ingrandimento del foglio, circa 12–17 px a 720p (≈18–25 px a 1080p, sotto i 28–30 px richiesti), le note a piè di pagina e le note laterali circa 8–9 px a 720p, praticamente illeggibili; la regola dice che se il testo non entra la slide si divide. Sul fotogramma 21:00 (Pagina 17) l'ultima riga della pagina è tagliata dal bordo della card
+- [P1 28:25, 33:22] MIGLIORIA · le schede «Schema di ripasso» (La svolta verso il Verismo; Il «ciclo dei Vinti») sono bianche: solo la scheda-titolo di 5 s è in blu scuro, il contenuto del ripasso è su fondo bianco con il riquadro del docente assente
+- [P1 59:04–59:19] MIGLIORIA · nel finale dopo la Verifica finale ci sono solo la scheda «Compiti» (intro «Svolgi gli esercizi della lezione e consegnali») e il video termina: non si vedono né si leggono i compiti (4 nella pagina) e non c'è la sigla finale con l'avviso dei diritti
+- [P1 55:37] MIGLIORIA (lieve) · mappa molto compressa: riquadri a contatto uno con l'altro in colonna, frecce tra i riquadri quasi invisibili (monconi), il riquadro in basso quasi a contatto con il piè di pagina; legenda molto piccola; titolo in alto «MAPPA DEL PROFESSORE» e non la domanda del docente
+VERIFICATO: controllo rapido OK (LUFS −16,4, picco −1,4, nessuna pausa muta, nessun nome docente nel piè di pagina, nessuna scheda con fasce); durata video = pagina (3559,91 vs 3559,87); 6 soste (Q1–Q5 + VF) tutte sulla scheda QUIZ col titolo giusto e VF su «Verifica finale»; nessuna risposta sulle schede; copertina «Giovanni Verga» con argomenti; riquadro 4:3 con fascia gialla, viso centrato; fondo bianco, schede blu scuro a tutto schermo; max 3 card per slide con bordo giallo; «Parole chiave» sotto le card, non sotto il docente; mappa BES con legenda; glossario («Le parole chiave della lezione», tabella); ripasso finale per argomento; nessun numero di lezione.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore (pronuncia, nome del docente detto), sincronia card/frase, approfondimenti animati e pillola dell'argomento 1 (non nei fotogrammi campionati: tra 1:14 e 10:37 si vedono solo slide con il docente), mappa completa (vista a metà costruzione), eventuale intro del docente oltre 3 minuti.
+
+---
+
+RIGA: Letteratura V · Lez. 6 · Decadentismo e Simbolismo · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 1:00–49:59] MIGLIORIA · nome del docente nel piè di pagina («LETTERATURA ITALIANA V · Prof. Giorgio Mazzotti», 124 fotogrammi)
+- [P1 50:12–50:14] MIGLIORIA · il video finisce 2 s dopo l'intro «Compiti» («Quattro domande aperte sulla lezione. RISPONDI E PREMI «CONSEGNA»»): i compiti (4 nella pagina) non si vedono né si leggono nel video
+- [P1 50:06] MIGLIORIA (da verificare) · la sigla finale «GRAZIE PER L'ATTENZIONE» nel fotogramma a 50:06 non mostra l'avviso dei diritti (nelle altre lezioni c'è sotto la sigla) e dopo 6 s si è già all'intro Compiti: l'avviso potrebbe mancare o essere troppo breve
+- [P1 13:36] MIGLIORIA (lieve) · pagina del docente con il testo francese di «Languore» in corpo molto piccolo (≈20 px a 1080p), poco leggibile; la traduzione a 15:41 è invece leggibile
+- [P1 47:32] MIGLIORIA (da valutare) · la mappa («MAPPA CONCETTUALE») compare subito dopo il Quiz 5 e nei fotogrammi campionati si vede solo in dissolvenza: struttura e leggibilità non verificabili
+VERIFICATO: durata video = pagina (3014,08 vs 3014,03); LUFS −16,6, picco −1,1, nessuna pausa muta, nessuna scheda con fasce; 6 soste (Q1–Q5 + VF) tutte sulla scheda QUIZ col titolo giusto, VF su «Verifica finale» (10 domande, 80%); nessuna risposta sulle schede; copertina «Decadentismo e Simbolismo» con i 5 argomenti, riquadro assente a 0:45 e presente a 1:30; 4:3 con fascia gialla, viso centrato; fondo bianco, schede blu scuro a tutto schermo; max 3 card per slide con bordo giallo; approfondimenti animati (senza docente) per più argomenti; schede «In sintesi» per ogni argomento; glossario («Le parole chiave», 3+3 voci); ripasso finale «I cinque argomenti»; nessun numero di lezione; nomi stranieri (Verlaine, Rimbaud, Mallarmé, Corbière, Huysmans) scritti correttamente.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore (pronuncia dei nomi e dei versi francesi, nome del docente detto), sincronia card/frase, mappa, immagine di Rimbaud (ritratto fotografico/ritratto: provenienza e risoluzione non verificabili dal fotogramma).
 
 ---
 
