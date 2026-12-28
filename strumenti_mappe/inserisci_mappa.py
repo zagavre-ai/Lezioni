@@ -123,7 +123,8 @@ def main():
         fv.append(f"[{cv}][{k}:v]xfade=transition=fade:duration={T}:offset={L - T:.3f}[xv{k}]"); cv = f'xv{k}'
         fa.append(f"[{ca}][{k}:a]acrossfade=d={T}:c1=tri:c2=tri[xa{k}]"); ca = f'xa{k}'
         L = L + ds[k] - T
-    run(['ffmpeg', '-y'] + inp + ['-filter_complex', ';'.join(fv + fa), '-map', f'[{cv}]', '-map', f'[{ca}]',
+    fa.append(f"[{ca}]alimiter=limit=0.8:level=false[afin]")
+    run(['ffmpeg', '-y'] + inp + ['-filter_complex', ';'.join(fv + fa), '-map', f'[{cv}]', '-map', '[afin]',
          '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-r', '30', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', o.vout])
     print('scritto', o.vout, round(dur(o.vout), 2), 's; attese', round(L, 2))
 
