@@ -103,3 +103,9 @@ Audio ricostruito sul video finale (voce Kore normalizzata a −16 LUFS, limitat
 - Sincronia labbra/voce e timbro del docente non rimisurati: i pezzi del docente sono ricodificati senza altri filtri; il docente è tagliato solo nelle pause.
 - Tabella inizio/fine dei pezzi del docente: invariata, perché non ho tagliato nessun pezzo del docente (solo tolte le vecchie mappe M).
 - Nessuna immagine nuova da archivi: solo i PNG delle mappe del docente.
+
+**Difetti trovati dall'agente separato (non corretti, per la master):**
+- Lez1 P2, glossario «Indice di massa corporea (IMC)»: il titolo su due righe tocca la riga di definizione (scheda già presente nel video consegnato).
+- Mappe molto fitte (P1 arg. 3 «Qual è la storia…», P2 m10/m11): le scritte sono 34–46 px nella pagina, ma nel foglio sembrano piccole; dichiarato che m11 ha una schermata a 36 px.
+- Timeline, scheda e `.vtt` della Parte 2 rifatti dopo un primo errore (doppia rimappatura); `durata_s` aggiornata alla durata reale in tutte le schede. Sottotitoli di mappe, mappa finale e spiegone-mappe non generati.
+- `NOTA_compiti.txt` (vecchia, contraddiceva `compiti.json`) rimossa.
