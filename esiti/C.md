@@ -1,10 +1,10 @@
-# Esiti controllo finale C · Caputi alberghiero (Cucina, Alimentazione) · 28/12
+# Esiti controllo finale C · Caputi alberghiero (solo Cucina 1–10) · 28/12
 
 **Verificato (per ogni lezione):** durata video = CFG.dur della pagina; soste quiz/verifica su fotogrammi a stop.t e +2 s; fogli di miniature (1 fotogramma ogni ~40 s); compiti in CT; audio (LUFS, picco, pause mute); sovrapposizioni e schede a vista.
 
 **NON verificato in nessuna lezione:** voci Kore trascritte e confrontate (manca un programma di trascrizione) e pronuncia dei nomi stranieri; labbra/voce ≤0,04 s e timbro; giunzioni del docente solo confrontate con la tabella dei tagli e il .vtt, non ascoltate; dispensa A4 e PDF mappe; scritte delle mappe misurate solo a vista; quiz da 5 domande e scatto a +0,5 s non misurato. Sottotitoli non contati.
 **Nota:** `controllo_rapido.py` richiede `tesseract`, non presente nel contenitore all'inizio: installato più tardi; dove scritto «non eseguito» le misure audio sono state fatte con ffmpeg direttamente.
-**Non ancora controllate (riconsegna in corso, dopo le 20):** Alimentazione 1, 2, 3 e Cucina 10.
+**Non ancora controllata (riconsegna in corso, dopo le 20):** Cucina 10. Alimentazione: la controlla la chat C2 (esiti/C2.md). Cucina 4: la pagina è stata riallineata dalla master (−10,3 s), da ricontrollare alla fine.
 
 ### Laboratorio dei servizi enogastronomici · Settore Cucina · Lez. 1 · Le carni · Parti: 2 · ESITO: BLOCCANTE
 - Video controllati: Cucina_Lez1_Parte1_1080p.mp4 (2699,78 s = 44:59,8; vimeo 1258307824; delta vs CFG.dur 0,00 s); Cucina_Lez1_Parte2_1080p.mp4 (2905,77 s = 48:25,8; vimeo 1258307884; delta 0,00 s). Soste: P1 Q1–Q4 su «Mettiti alla prova», P2 Q5–Q8 su «Mettiti alla prova» e VF sulla scheda «Verifica di sbarramento» (2824,2 s, dentro la scheda 2822,4–2833,8): tutte corrette, 8 quiz = 8 argomenti. Compiti: CT.ap con 5 compiti nella Parte 2 (ultima); CT vuoto nella P1.
@@ -28,6 +28,29 @@
   - Titolo esatto: «Le carni» (copertina, scheda_pubblicazione, .vtt) coerente; l'elenco ufficiale dei titoli di Sara non l'ho. Piè di pagina: a occhio, sui fogli, sempre «LABORATORIO… · SETTORE CUCINA · Pagina N», mai nome docente (la coda compiti senza «Pagina N»).
   - Mappe (solo argomento 3, 4 mappe, 31:00–33:40 circa): legenda BES in alto a destra, testo ≈36 px, riquadri costruiti uno alla volta con bordo giallo: OK a occhio. Non ho confrontato con il PDF della docente (non scaricato); nella mappa del carré il riquadro «Ulteriori tagli ottenuti disossando la lombata» non ha freccia dal riquadro centrale (vista a 1900 s, forse non ancora costruita).
   - I minuti dei fogli a 40 s possono scostarsi di 5–20 s dai minuti reali (per i difetti ho usato timeline_ParteN.json e frame mirati). Dispensa e PDF mappe non scaricati; sottotitoli non contati.
+
+### Laboratori dei servizi enogastronomici · Cucina · Lez. 3 · Pasticceria · Parti: 2 · ESITO: BLOCCANTE
+- Video controllati: Cucina_Lez3_Parte1_1080p.mp4 (3226,93 s = 53:47, vimeo 1258308008, delta vs CFG.dur 0,00 s, 96808 fotogrammi, sha256 uguale a quello della consegna); Cucina_Lez3_Parte2_1080p.mp4 (2778,17 s = 46:18, vimeo 1258308044, delta 0,00 s). Soste: P1 Q1–Q5 e P2 Q6–Q10 cadono tutte sulla scheda blu «Quiz» (5 quiz per 5 argomenti per Parte, 5 domande ciascuno); la sosta VF (2688,64) cade sulla scheda «Verifica finale» (12 domande, soglia 80%), non a fine video. CT.ap con 5 compiti nella Parte 2 (ultima); la Parte 1 non ne ha, giusto. Nessuna risposta (spunte, «Risposta A») nei fotogrammi dopo quiz e verifica.
+- Controllo rapido: P1 ESITO OK (−16,9 LUFS, picco −1,4 dBTP, nessuna pausa mute oltre 2,5 s, 152 MB); P2 ESITO OK (−16,7 LUFS, picco −3,3 dBTP, nessuna pausa mute, 128 MB). Lanciato da me: manca tesseract in questo ambiente, ho usato un finto tesseract, quindi i due controlli OCR (nome docente nel piè di pagina, titolo in copertina) dello script non valgono: li ho fatti a vista sui fogli (piè di pagina = solo «materia · Pagina N», titolo «Pasticceria» visibile).
+- BLOCCANTI:
+  - Parte 2, 33:55–34:00 (2035–2039,8 s) — docente tagliata a metà frase: il pezzo D9b finisce su «Per chi soffre di celiachia possiamo utilizzare delle farine ovviamente…» (frase non finita, il .vtt chiude con «…»; subito dopo entra la voce Kore «Mettiamo a confronto i tipi di lievitazione»). La tabella_tagli.md dichiara invece la fine a 33:54 («…assorbire al meglio l'acqua.»): non corrisponde al video finale.
+  - Parte 1, 0:15–0:48 circa — copertina con titolo e argomenti tagliati: il titolo si legge «Pa», la lista «La pas…», «Impas…», «Paste», «Merin…» (la figura dell'acquerello copre/ritaglia il testo) per circa 30 s con la voce di benvenuto; il titolo intero compare solo dopo, quando entra il tondo (0:48). Titolo esatto non leggibile in copertina.
+  - Parte 2, 46:11–46:18 (2771–2778 s) — l'audio finisce a 2772,3 s e l'ultima voce a ≈2771,1 s: la scheda finale «Svolgi i compiti qui sotto e premi Consegna…» resta muta circa 7 s (oltre i 5 s del §12). Non rilevato dal controllo rapido perché lo stream audio è più corto del video (5,9 s). Nella Parte 1 la differenza è 2,5 s (3224,4 → 3226,9): ok.
+- MIGLIORIE:
+  - Parte 1, 25:25 (1525,0–1525,6 s) — argomento 3 «Paste sfogliate e pasta choux»: l'approfondimento animato dura 0,6 s (A3 nella timeline), cioè non c'è; manca l'approfondimento richiesto (§3.3). Gli altri argomenti ne hanno almeno uno da 38–55 s.
+  - Parte 1, 0:00–0:15 — la sigla porta la scritta «[ALBERGHIERO · GASTRONOMIA]» tra parentesi quadre in carattere a spaziatura fissa (§11: niente parentesi quadre/macchina da scrivere); è la sigla del kit, da confermare.
+  - Parte 1, 4:30 (64 s), 6:42 (76 s), 15:45 (75 s) circa — una card sola accesa oltre 60 s (misura a 1 fotogramma/s sulla parte sinistra; nessuna schermata uguale oltre 90 s).
+  - Parte 1 e 2, card lunghe (5–6 righe) a circa 29–30 px (interlinea 49 px contro 58 px delle card normali a 40 px): testo rimpicciolito, es. P1 12:25 («Per quanto riguarda le torte classiche italiane…»), P1 40:20 («La densità di uno sciroppo…»), P1 33:30, P2 «Il cacao deriva dal frutto…» (≈9:40). Se la misura reale è sotto 30 px diventa bloccante (testo sotto 30 px): da misurare con strumento.
+  - Parte 1, 33:00 (1980 s) — al ritorno dalla professoressa il tondo è vuoto (cerchio bianco senza viso) per circa 1 s. Non ho finito la scansione sistematica degli altri ritorni (P1 e P2).
+  - Parte 2, 44:00–45:00 circa — il «Ripasso finale» elenca «2. gli impasti…», «5. le meringhe…», «10. il commercio…» con numero e iniziale minuscola (cosmetico).
+  - RAPPORTO_REVISIONE.md incoerente col video: dice «Spiegone… non inserito», ma lo spiegone c'è (Parte 2, 0:15–1:18, cinque argomenti della Parte 1 con le immagini, voce Kore). Da aggiornare il rapporto; nessun difetto nel video.
+- NON VERIFICATO:
+  - Voci non verificate con trascrizione (nessun whisper): numeri, nomi stranieri e pronuncia (brisée, sablé, Baumé, TpT «tant pour tant» aggiunto dalla chat, «forza doppia vu»), bordi delle voci (<0,03) e dissolvenze.
+  - Giunzioni del docente: confrontate solo le 21 giunzioni (11 in P1, 10 in P2) tra timeline e .vtt: tutte chiudono la frase tranne quella segnalata; non posso ascoltare né vedere il taglio sull'audio.
+  - Sincronia labbra/voce (0,04 s), timbro del docente (−9/−20 dB) e docente mai fermo: non misurati. Centratura del tondo controllata a campione sui fogli (viso centrato, ok), non su tutto.
+  - Colori BES e scritte ≥34 px delle 4 mappe: guardate a 1920×1080 su 2 mappe (P1 map1, P2 map3: legenda presente, scritte ≈34 px, costruzione ramo per ramo vista solo su pochi fotogrammi); le mappe 2 e 4 viste solo nei fogli. «Mappa intera ferma 4 s» non misurata.
+  - Non aperti: dispensa A4 e PDF delle mappe; sottotitoli esclusi come da istruzioni; scansione sistematica del tondo vuoto non completata (macchina molto carica).
+  - Nome docente nelle voci Kore: nel .vtt non compaiono «Caputi», «Piera» né «lezione N»; sullo schermo il nome sta solo nella fascia gialla.
 
 ### Laboratorio dei servizi enogastronomici – Settore cucina · Lez. 4 · Gastronomia internazionale 1 · Parti: 1 · ESITO: BLOCCANTE
 - Video controllati: Cucina_Lez4_Parte1_1080p.mp4 (ricomposto dai pezzi), 3612,1 s (60,2 min), 1920×1080 30 fps, 108363 fotogrammi (= durata×30 ✓), AAC 48 kHz, 221 MB (<400 ✓); Vimeo 1258308100; delta durata vs CFG.dur = 0,0 s.
