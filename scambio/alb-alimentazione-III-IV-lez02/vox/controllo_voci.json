@@ -164,5 +164,54 @@
   "modello": "gemini-3.8-flash-lite-tts",
   "bordo_50ms": 0.0,
   "esito": "OK"
+ },
+ "MAPPA_1_QUALI_SONO_I_CONCETTI_BASE_D": {
+  "r": 1.0,
+  "durata": 39.86,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_2_COME_SI_CLASSIFICANO_GLI_ALI": {
+  "r": 0.973,
+  "durata": 60.98,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_COSA_SONO_LA_QUALITA_AZIENDA": {
+  "r": 1.0,
+  "durata": 33.47,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_QUALI_SONO_I_RISCHI_LE_FASI_": {
+  "r": 1.0,
+  "durata": 35.64,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5_QUALI_SONO_LE_FRODI_ALIMENTA": {
+  "r": 0.982,
+  "durata": 44.71,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_6_COSA_SONO_LA_DEGUSTAZIONE_LA": {
+  "r": 1.0,
+  "durata": 40.94,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_FINALE": {
+  "r": 1.0,
+  "durata": 30.1,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
