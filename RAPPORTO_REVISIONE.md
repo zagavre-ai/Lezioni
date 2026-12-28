@@ -58,3 +58,48 @@ Solo il PDF della docente (alta risoluzione, ingrandite e ripulite) e gli acquer
 - **Controllo rapido sul video nuovo: ESITO OK.** -16.5 LUFS, picco -2.1 dBTP, nessun errore. Foglio dei fotogrammi guardato (ultimo fotogramma: scheda compiti con bordo giallo).
 - **Timeline, scheda di pubblicazione e sottotitoli** rigenerati: `timeline_Parte2.json` con CI/CO/CH, durata misurata sul file nuovo, `.vtt` con i blocchi dei compiti e della riga finale in fondo.
 - **Non fatto / non verificato:** dispensa A4 e PDF delle mappe non rigenerati (la dispensa non ha le pagine dei compiti); le slide dei compiti non hanno «Pagina N» nel piè di pagina (c'è solo la materia); controllo dell'agente separato non ripetuto; la voce della coda non è stata riascoltata da me.
+
+## Mappe inserite e coda compiti — 28/12
+
+**Titoli delle mappe scritti da noi** (le mappe del docente non hanno la domanda come titolo; uso le sue parole; dichiarato come da §6). Mappe ridisegnate in vettoriale con i colori BES e la legenda in alto a destra, scritte 34–46 px, costruite ramo per ramo con la voce Kore, riquadro acceso in giallo, mappa intera ferma 4 s. Mappe troppo grandi per il 34 px sono divise in 2–4 schermate dello stesso albero (stesse parole). I PNG originali non sono stati toccati.
+
+| Mappa | Dove | Titolo (nostro) | Titolo del docente |
+|---|---|---|---|
+| 1 | arg. 1 | Che differenza c'è tra alimentazione e nutrizione? | ALIMENTAZIONE E NUTRIZIONE: DIFFERENZA FONDAMENTALE |
+| 2 | arg. 2 | Com'è composto il corpo umano e che cos'è il metabolismo? | COMPOSIZIONE DEL CORPO UMANO E METABOLISMO |
+| 3 | arg. 2 | Che cos'è il metabolismo energetico? | METABOLISMO ENERGETICO |
+| 4 | arg. 3 | Qual è la storia dell'alimentazione? | STORIA DELL'ALIMENTAZIONE |
+| 5 | arg. 3 | Quali sono le figure storiche della scienza dell'alimentazione? | SCIENZA DELL'ALIMENTAZIONE: FIGURE STORICHE |
+| 6 | arg. 4 | Quali requisiti servono per definire un alimento? | REQUISITI PER DEFINIRE UN ALIMENTO |
+| 7 | arg. 4 | Come si classificano gli alimenti? | CLASSIFICAZIONE DEGLI ALIMENTI |
+| 8 | arg. 4 | Quali sono i cinque gruppi alimentari della classificazione INRAN? | CLASSIFICAZIONE INRAN (5 GRUPPI ALIMENTARI) |
+| 9 | arg. 4 | Quali sono gli alimenti accessori? | ALIMENTI ACCESSORI |
+| 10 | arg. 5 | Come si calcolano il fabbisogno energetico e l'IMC? | FABBISOGNO ENERGETICO E IMC |
+| 11 | dopo arg. 6 (Parte 2) | Che cosa sono fabbisogno, LARN, distribuzione calorica e linee guida? | FABBISOGNO, LARN, DISTRIBUZIONE CALORICA E LINEE GUIDA |
+| 12 | dopo arg. 8 (Parte 2) | Che cosa sono diete, sostenibilità ed enti di riferimento? | DIETE, SOSTENIBILITÀ E ENTI DI RIFERIMENTO |
+
+**Montaggio:** ogni mappa è dopo l'approfondimento e prima della pillola dell'argomento (dopo l'ultimo argomento se ne copre più d'uno), con `trans.wav` e dissolvenza di 0,4 s. In fondo la **mappa finale** (rassegna di tutte le mappe con la voce MAPPA_FINALE). Nella Parte 2 lo spiegone ripassa le mappe della Parte 1 (voce SPIEGONE_MAPPE). Compiti: la coda c'era già (28/12), testi identici a `mappe/compiti_altre_lezioni.json`; nel `compiti.json` il titolo resta quello già consegnato.
+
+**PDF delle mappe:** `Mappe_A4_Lez1.pdf` (A4 orizzontale, vettoriale, copertina con «MAPPE»); sostituisce il PDF delle mappe precedente.
+
+**Controlli sul video finale:**
+- Lez1_Parte1: durata 56.5 min, 209 MB; controllo rapido **OK**; -16.7 LUFS, picco -1.9 dBTP; errori: nessuno; pause mute: nessuna.
+- Lez1_Parte2: durata 38.2 min, 162 MB; controllo rapido **OK**; -16.7 LUFS, picco -3.6 dBTP; errori: nessuno; pause mute: nessuna.
+Audio ricostruito sul video finale (voce Kore normalizzata a −16 LUFS, limitatore per il picco).
+
+**Anomalie e punti per la master:**
+- Sigle nelle mappe (ATP, NADPH, FADH₂ in m3; INRAN in m8; LARN, FE in m11; CREA, SINU, MASAF, MIM, MUR, MIMIT… in m12): lette come nella mappa, **non espanse** da me perché la mappa del docente non le espande. Regola BES «ogni sigla si rispiega»: **decide la master** se aggiungere la spiegazione.
+- m2: «97%» nella mappa, ma la somma delle voci dà 100%: riportato come lo dice il docente.
+- m10: «40 → obesità grave» senza «≥»; nella mappa compare «tabella nel documento» che non è nella mappa: lasciati.
+- m11: livello «Adulti (LARN 2014)» come nella mappa.
+- m1 e m2 sostituiscono le mappe prese dal PDF (rimosse dal video: pezzi M vecchi, tagliati a frase intera, nelle pause).
+
+**Voci:** tutte le voci MAPPA_* sono arrivate dalla master e trascritte da lei. Io **non** le ho riascoltate; ho solo confrontato la trascrizione con il testo. Lez01 MAPPA_3 (r 0,75): la trascrizione ha le formule scritte come simboli (CO2, H2O, ATP, NADPH); confrontando con il testo, la voce è intera dal titolo a «FADH2», formule lette lettera per lettera. Da ascoltare a orecchio.
+
+**Non verificato / non fatto:**
+- Voci non ascoltate (solo trascrizione).
+- Sottotitoli: spostati e allungati sui nuovi pezzi, ma **non rigenerati con il riconoscimento vocale** sul video finale; per mappe, mappa finale e spiegone-mappe le didascalie non sono generate.
+- Dispensa A4 **non rigenerata** (senza le pagine delle mappe); piè di pagina dei video con la sola materia (senza «Pagina N»).
+- Sincronia labbra/voce e timbro del docente non rimisurati: i pezzi del docente sono ricodificati senza altri filtri; il docente è tagliato solo nelle pause.
+- Tabella inizio/fine dei pezzi del docente: invariata, perché non ho tagliato nessun pezzo del docente (solo tolte le vecchie mappe M).
+- Nessuna immagine nuova da archivi: solo i PNG delle mappe del docente.
