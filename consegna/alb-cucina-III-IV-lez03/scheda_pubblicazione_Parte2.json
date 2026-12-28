@@ -1,7 +1,7 @@
 {
  "materia": "Laboratori dei servizi enogastronomici – settore cucina",
  "titolo": "Pasticceria · Parte 2",
- "durata_s": 2549.77,
+ "durata_s": 2778.17,
  "argomenti": [
   {
    "n": 6,
@@ -25,13 +25,13 @@
    "n": 9,
    "titolo": "Il pane e le farine",
    "inizio_s": 1668.475,
-   "quiz_s": 2155.975
+   "quiz_s": 2262.017
   },
   {
    "n": 10,
    "titolo": "Il commercio equo e solidale",
-   "inizio_s": 2159.793,
-   "quiz_s": 2404.227
+   "inizio_s": 2265.835,
+   "quiz_s": 2551.02
   }
  ],
  "quiz": {
@@ -310,120 +310,5 @@
     }
    ]
   }
- },
- "verifica": {
-  "inizio_s": 2540.045,
-  "title": "Verifica finale · Pasticceria",
-  "soglia": 80,
-  "items": [
-   {
-    "p": "Quale temperatura deve raggiungere al cuore un prodotto dolce lievitato per verificare la corretta cottura?",
-    "a": "Circa +94 °C, con variazioni +92 °C - +98 °C (gradi centigradi)",
-    "w": [
-     "Circa +105 °C (gradi centigradi)",
-     "Circa +50 °C (gradi centigradi)",
-     "Circa +31 °C (gradi centigradi)"
-    ]
-   },
-   {
-    "p": "Qual è la percentuale minima di frutta richiesta dalla legislazione per poter definire una conserva come confettura extra?",
-    "a": "Superiore al 45%",
-    "w": [
-     "Almeno il 20%",
-     "Almeno il 60%",
-     "Esattamente il 15%"
-    ]
-   },
-   {
-    "p": "A quale temperatura si stabilizza il cioccolato fondente durante la fase finale del temperaggio (precristallizzazione)?",
-    "a": "31/32 °C (gradi centigradi)",
-    "w": [
-     "28/29 °C (gradi centigradi)",
-     "29/30 °C (gradi centigradi)",
-     "37 °C (gradi centigradi)"
-    ]
-   },
-   {
-    "p": "Quale tipo di farina di grano tenero presenta un contenuto proteico del 9% e pochissime fibre, risultando ideale per pasticceria e dolci?",
-    "a": "Farina tipo 00",
-    "w": [
-     "Farina tipo 0",
-     "Farina di grano duro",
-     "Farina tipo 2"
-    ]
-   },
-   {
-    "p": "Quale intervallo di temperatura è necessario per la corretta conservazione dei prodotti di pasticceria fresca artigianale (come bignè e creme)?",
-    "a": "Tra +3 °C e +12 °C (gradi centigradi)",
-    "w": [
-     "Sotto i -18 °C (gradi centigradi)",
-     "Esattamente +22 °C (gradi centigradi)",
-     "Sotto lo 0 °C (gradi centigradi)"
-    ]
-   },
-   {
-    "p": "Quale ingrediente non è presente nel cioccolato bianco, motivo per cui non viene considerato un vero e proprio cioccolato?",
-    "a": "La pasta di cacao",
-    "w": [
-     "Le sostanze lattiche",
-     "Il burro di cacao",
-     "Lo zucchero semolato"
-    ]
-   },
-   {
-    "p": "Che tipo di lievitazione caratterizza la cottura in forno della pasta choux?",
-    "a": "Lievitazione fisica con vapore acqueo",
-    "w": [
-     "Lievitazione con sistemi misti (laminazione + biologica)",
-     "Nessun tipo di lievitazione",
-     "Lievitazione biologica con lievito madre"
-    ]
-   },
-   {
-    "p": "Quale crema innovativa, ultracremosa e a base di cioccolato, richiede di maturare per almeno 4 ore a +4 °C prima di essere utilizzata o montata? (gradi centigradi)",
-    "a": "Crema namelaka",
-    "w": [
-     "Crema frangipane",
-     "Crema inglese",
-     "Crema mousseline"
-    ]
-   },
-   {
-    "p": "Quale valore ottimale in gradi Brix (°Bx) dovrebbe raggiungere una conserva di frutta per garantire un corretto bilanciamento zucchero/acqua?",
-    "a": "65 °Bx (gradi Brix)",
-    "w": [
-     "33 °Bx (gradi Brix)",
-     "45 °Bx (gradi Brix)",
-     "40 °Bx (gradi Brix)"
-    ]
-   },
-   {
-    "p": "Quale tipo di meringa si prepara versando uno sciroppo di zucchero a 115 °C - 121 °C sugli albumi mentre montano? (gradi centigradi)",
-    "a": "Meringa all'italiana",
-    "w": [
-     "Meringa alla giapponese",
-     "Meringa alla svizzera",
-     "Meringa alla francese"
-    ]
-   },
-   {
-    "p": "Qual è l'ordine di utilizzo degli ingredienti per la preparazione della pasta frolla secondo la classificazione degli impasti friabili?",
-    "a": "Si inizia lavorando i grassi e lo zucchero, poi si uniscono le uova e infine la farina",
-    "w": [
-     "Si montano le uova intere con lo zucchero e poi si uniscono farina e burro",
-     "Si lavora la farina con i grassi insieme allo zucchero, senza uova",
-     "Si montano i tuorli e gli albumi separatamente e infine si aggiunge la farina"
-    ]
-   },
-   {
-    "p": "Quale tipo di strumento è corretto utilizzare quando lo sciroppo di zucchero è caldo per misurarne accuratamente la densità?",
-    "a": "Termometri digitali o laser",
-    "w": [
-     "Densimetri a freddo",
-     "Barometri a bagnomaria",
-     "Termometri a mercurio per alimenti surgelati"
-    ]
-   }
-  ]
  }
 }
