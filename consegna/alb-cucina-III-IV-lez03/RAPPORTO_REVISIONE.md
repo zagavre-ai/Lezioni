@@ -1,5 +1,7 @@
 > **Aggiornato il 28/12:** le sezioni «Consegna», «Misure», «Struttura» e «Cose NON verificate» qui sotto sono quelle della consegna precedente (video senza mappe e senza compiti): **le cifre (durate, pesi, LUFS, picchi) e le frasi «mappe assenti» / «compiti assenti» sono superate** dalla sezione «Mappe inserite 27/12» in fondo, che riporta le misure dei video nuovi.
 
+> **Aggiornato il 28/12:** le sezioni «Consegna», «Misure», «Struttura» e «Cose NON verificate» qui sotto sono quelle della consegna precedente (video senza mappe e senza compiti): **le cifre (durate, pesi, LUFS, picchi) e le frasi «mappe assenti» / «compiti assenti» sono superate** dalla sezione «Mappe inserite 27/12» in fondo, che riporta le misure dei video nuovi.
+
 # RAPPORTO DI REVISIONE · alb-cucina-III-IV-lez03 · «Pasticceria»
 Laboratori dei servizi enogastronomici · settore cucina. Due Parti: Parte 1 (argomenti 1–5), Parte 2 (argomenti 6–10, aperta dallo spiegone).
 
@@ -57,6 +59,37 @@ Ogni scena: `trans.wav`, voce Kore da +1 s, un riquadro alla volta (giallo finch
 
 ### Dichiarazioni
 - **Titoli scritti da noi** con le parole del riquadro centrale della docente (nessuna mappa aveva la domanda; testi nel ramo `mappe-%(T)s`).
+- **Colori BES** per significato (l'abbinamento è nostro; le mappe originali avevano altri colori); il lilla è usato solo per «Obiettivo» nella mappa 4. Da ricontrollare.
+- **Mappa 3:** circa 60 righe: sta a 34 px solo con 4 colonne e circa 10 px di margine in basso.
+- **Sigla TpT** (marzapane): nella voce «TpT, cioè tant pour tant»; «tant pour tant» **non è nel materiale della docente** (aggiunto per la regola BES sulle sigle): da confermare o togliere. «Forza W»: la voce dice «forza doppia vu»; il valore «W <130-170» già segnalato in consegna resta com'è.
+- **Livelli:** nella mappa 1 «Pasticceria fresca:» e i quattro elementi dopo sono allo stesso livello, come nell'originale (probabile refuso di livello, non toccato). Linee dell'originale senza punta e in parte oblique: ora frecce ortogonali con la punta.
+- **Refusi:** nessuno trovato.
+- **Compiti:** testo esatto da `mappe/compiti_cucina_tecnologie.json`; nella voce «Costituzione… articolo nove» e simili sono scritti in lettere, parentesi sciolte con virgole; `compiti.json` nel ramo.
+
+### Misure
+- Parte 1: 51.4 → 53.8 min, 96807 fotogrammi attesi, 152 MB; mappe inserite 2; compiti no. **controllo_rapido.py: ESITO OK**; LUFS -16.9, picco -1.4 dBTP; pause mute oltre 2,5 s: nessuna; nome docente nel piè di pagina: no; fasce sulle schede: no; schermate uguali oltre 3 min: nessuna. Foglio dei fotogrammi e json accanto al video.
+- Parte 2: 42.5 → 46.3 min, 83346 fotogrammi attesi, 128 MB; mappe inserite 2; compiti sì. **controllo_rapido.py: ESITO OK**; LUFS -16.7, picco -3.3 dBTP; pause mute oltre 2,5 s: nessuna; nome docente nel piè di pagina: no; fasce sulle schede: no; schermate uguali oltre 3 min: nessuna. Foglio dei fotogrammi e json accanto al video.
+
+### Cosa NON è stato fatto o verificato
+- **Spiegone e mappa finale:** non inseriti. La docente non ha fatto una mappa unica (§6: non si inventa). Le proposte degli agenti di preparazione sono nel ramo `mappe-alb-cucina-III-IV-lez03` (`piano_inserimento.json`); decide la master.
+- **Dispensa:** non rifatta con le pagine delle mappe e dei compiti (il LEGGIMI non la chiedeva); il PDF delle mappe è a parte.
+- **Voci Kore:** generate e controllate dalla master. Io le ho trascritte con il riconoscimento automatico (modello multilingue), che sbaglia molte parole italiane: **non vale come confronto parola per parola**. L'ho usato solo per i tempi di ogni riquadro (inizio della frase, agganciato alle pause della voce). I tempi sono controllati sul foglio dei fotogrammi, non riquadro per riquadro.
+- **Confronto mappe con gli originali:** fatto a vista (ingrandimenti 2×) dall'agente di preparazione, non con un programma.
+- **Scheda dei compiti:** nella grafica compare il testo «centro studi TELESIO», non il logo.
+- Sincronia labbra/voce e timbro del docente: non toccati (il video originale è intatto, solo giuntato nei punti sotto).
+
+## Mappe inserite 27/12 (e compiti 28/12) · Pasticceria
+Riconsegna con le mappe della docente (ridisegnate in vettoriale, colori BES, legenda, costruite riquadro per riquadro con la voce Kore) e con i **compiti** della docente (intro «Compiti» con jingle, un compito alla volta con il bordo giallo letto dalla voce Kore, riga di chiusura). Il resto del video è quello già consegnato, giuntato con dissolvenza di 0,4 s e `trans.wav` (due volte nei 4 s di mappa intera, per evitare pause mute oltre 2,5 s).
+
+### Dove sono le mappe
+- **Mappa 1** (pasticceria, dolci e impasti base): Parte 1, dopo l'approfondimento 4.
+- **Mappa 2** (creme, meringhe e dessert): Parte 1, dopo l'approfondimento 5.
+- **Mappa 3** (zucchero, cioccolato, gelato e farine): Parte 2, dopo l'approfondimento 9.
+- **Mappa 4** (commercio equo e materie prime): Parte 2, dopo l'approfondimento 10.
+Ogni scena: `trans.wav`, voce Kore da +1 s, un riquadro alla volta (giallo finché la voce lo dice), mappa intera ferma 4 s. Punti di taglio trovati sui fotogrammi (dissolvenza tra approfondimento e pillola); mai dentro la voce della docente.
+
+### Dichiarazioni
+- **Titoli scritti da noi** con le parole del riquadro centrale della docente (nessuna mappa aveva la domanda; testi nel ramo `mappe-alb-cucina-III-IV-lez03`).
 - **Colori BES** per significato (l'abbinamento è nostro; le mappe originali avevano altri colori); il lilla è usato solo per «Obiettivo» nella mappa 4. Da ricontrollare.
 - **Mappa 3:** circa 60 righe: sta a 34 px solo con 4 colonne e circa 10 px di margine in basso.
 - **Sigla TpT** (marzapane): nella voce «TpT, cioè tant pour tant»; «tant pour tant» **non è nel materiale della docente** (aggiunto per la regola BES sulle sigle): da confermare o togliere. «Forza W»: la voce dice «forza doppia vu»; il valore «W <130-170» già segnalato in consegna resta com'è.
