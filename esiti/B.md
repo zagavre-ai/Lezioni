@@ -321,3 +321,12 @@ Difetti:
 - [MIGLIORIA] Parte 1 e 2 — approfondimenti da 17–32 s invece di 40–60 s e pillole a 2 righe (dichiarato nel rapporto di consegna; dubbio sul rispetto del §3.3).
 - [MIGLIORIA] Parte 1 e 2 — dichiarati nel rapporto e non corretti: dispense A4 con contenuto sui due terzi della pagina, copertina Parte 1 con fondo bianco sui bordi delle card, acquerello di copertina con scritte in inglese.
 
+### Tecnologie · Lez. 8 · Tessuti · 1 Parte · ESITO: MIGLIORIE
+Verificato: sha256 ok; durata pagina = video (0,0 s); controllo rapido ESITO OK (−16,3 LUFS, picco −1,9 dBTP, nessuna pausa muta, nessuna scheda con fasce, nessuna schermata ferma oltre 3 min, nessun nome nel piè di pagina); 7 soste Q1–Q7 e VF cadono tutte sulla scheda blu giusta (Quiz / Verifica di sbarramento, 13 domande); nel video nessuna risposta di quiz o verifica visibile; compiti presenti nell'ultima (unica) Parte: 5 compiti con bordo giallo, intro «Compiti» di 3,5 s; struttura da timeline e fogli: sigla, 7 argomenti con titolo, approfondimento «Lo sapevi?», pillola/ripasso blu, quiz, glossario (6 voci), ripasso finale, mappa finale, verifica, compiti; mappe presenti per argomenti 3, 4, 5, 7 e finale, con legenda BES in alto a destra e domanda come titolo; fondo bianco; tondo con viso centrato e fascia gialla; piè di pagina solo materia e «Pagina N»; nessun numero di lezione visto.
+Non verificato: tagli a metà frase del docente (vtt senza la voce della prof; bordi.txt vuoto «-»); voci troncate (nessun vtt, nessuna voce letta); mappe costruite ramo per ramo (si vede solo l'avvio a 62:13); copertina con titolo esatto e assenza del riquadro nell'introduzione (0:15–0:31 non è sui fogli); sigla finale con avviso diritti (3878–3883, non sui fogli); dimensioni in px di testo e mappe; labbra/voce; card sola oltre 60 s; pose ferme della prof.
+Difetti:
+- [MIGLIORIA] Parte 1, 0:15–0:31 e 64:38–64:43 — dubbio: copertina e sigla finale (avviso diritti) non visibili sui fogli, da controllare a mano.
+- [MIGLIORIA] Parte 1, 62:13–64:28 — dubbio: scritte delle mappe (e testo dei compiti a 64:58–65:58) sembrano vicine al minimo di 34 px/30 px; da misurare.
+- [MIGLIORIA] Parte 1, 53:44 — dubbio: il viso della prof nel tondo appare diverso/più piccolo che negli altri fotogrammi; da guardare.
+- [MIGLIORIA] Parte 1, argomenti 1, 2, 6 — nessuna mappa (il rapporto dice che la prof non l'ha fatta; per l'argomento 7 le mappe sono due, 7.1 e 7.2): da confermare con il materiale della prof.
+
