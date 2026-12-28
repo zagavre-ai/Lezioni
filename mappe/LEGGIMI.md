@@ -37,3 +37,9 @@ Il testo esatto dei compiti è in `mappe/compiti_cucina_tecnologie.json`, nel fo
 - metti `compiti.json` sul ramo revisione, nel formato `{"titolo":…, "esercizi":[{"testo":…}]}`;
 - in fondo al video, dopo la sigla finale, l'intro «Compiti» con il jingle. Poi i compiti, uno alla volta con il bordo giallo, letti dalla voce Kore con le parole esatte della prof: una sola voce `COMPITI` con tutti i compiti in fila. Chiudi con la riga «Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti».
 - Se il video ha già i compiti, controlla che siano questi.
+
+## Alimentazione 1, 2 e 3: mappe arrivate dalla prof il 28/12 (23 PNG)
+Sono in `mappe/alimentazione/`: lezione 1 con 12 mappe, lezione 2 con 6, lezione 3 con 5. Il numero X nel nome è l'ordine delle mappe nella lezione. La master ha controllato che corrispondono agli argomenti.
+- **Sostituiscono** le mappe che le lezioni 1 e 2 avevano preso dal PDF.
+- Si fanno come le altre: ridisegnate in vettoriale BES, costruite ramo per ramo con la voce Kore alla fine del loro argomento, mappa finale, spiegone, PDF delle mappe.
+- Nella stessa riconsegna va anche la **coda dei compiti** (testo in `mappe/compiti_altre_lezioni.json`, voce COMPITI già pronta sul ramo voci).
