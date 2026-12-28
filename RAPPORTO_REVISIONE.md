@@ -1,3 +1,5 @@
+> **Aggiornato il 28/12:** le sezioni «Consegna», «Misure», «Struttura» e «Cose NON verificate» qui sotto sono quelle della consegna precedente (video senza mappe e senza compiti): **le cifre (durate, pesi, LUFS, picchi) e le frasi «mappe assenti» / «compiti assenti» sono superate** dalla sezione «Mappe inserite 27/12» in fondo, che riporta le misure dei video nuovi.
+
 # RAPPORTO DI REVISIONE · alb-cucina-III-IV-lez05 · Parte 1
 
 Materia (scritta come la scrive la prof nel suo PDF e nel video): **Laboratorio dei servizi enogastronomici · Settore Cucina**
@@ -125,3 +127,35 @@ Eseguito da un agente separato, solo su foglio, json e file di consegna (non ha 
 7. Acquerelli e approfondimenti: già in sezione 7.
 
 Non verificabile dall'agente: audio, sincronia, pronuncia, tagli a metà frase (confronto con la trascrizione fatto da me nella tabella della sezione 2), sigla finale (nel foglio non c'è un fotogramma: è nella timeline come SIGF e `controllo_rapido` non segnala errori).
+
+## Mappe inserite 27/12 (e compiti 28/12) · Made in Italy
+Riconsegna con le mappe della docente (ridisegnate in vettoriale, colori BES, legenda, costruite riquadro per riquadro con la voce Kore) e con i **compiti** della docente (intro «Compiti» con jingle, un compito alla volta con il bordo giallo letto dalla voce Kore, riga di chiusura). Il resto del video è quello già consegnato, giuntato con dissolvenza di 0,4 s e `trans.wav` (due volte nei 4 s di mappa intera, per evitare pause mute oltre 2,5 s).
+
+### Dove sono le mappe
+- **Mappa 1** (Made in Italy, valorizzazione, certificazioni): dopo l'approfondimento 1.
+- **Mappa 2** (Nord-Ovest): dopo l'approfondimento 2.
+- **Mappa 3** (Nord-Est): dopo l'approfondimento 3.
+- **Mappa 4** (Centro Italia; copre argomenti 4 e 5, perché Abruzzo e Molise sono nel 5): dopo l'approfondimento 5.
+- **Mappa 5** (Sud e isole; argomenti 5 e 6): dopo l'approfondimento 6.
+Ogni scena: `trans.wav`, voce Kore da +1 s, un riquadro alla volta (giallo finché la voce lo dice), mappa intera ferma 4 s. Punti di taglio trovati sui fotogrammi (dissolvenza tra approfondimento e pillola); mai dentro la voce della docente.
+
+### Dichiarazioni
+- **Titoli (domanda) scritti da noi** (nessuna mappa l'aveva), ad esempio «Che cosa sono il Made in Italy, la valorizzazione e le certificazioni?» e «Quali sono i prodotti e i piatti del Nord Italia occidentale?».
+- **Colori BES:** pesca = centro; mappa 1: Italian sounding, Certificazioni UE e Made in Italy in paglierino, Fattori della varietà in menta, Tutela e riconoscimenti in lilla; mappe 2–5: tutte le regioni in menta.
+- **Struttura:** nell'originale ogni regione ha un riquadro titolo e un riquadro elenco uniti da una linea; a 34 px non entrano: un solo riquadro per regione. Frecce dal centro ai rami, con la punta.
+- **Sigle:** DOP, IGP, STG e UE sono spiegate ogni volta nella voce (definizioni dal quiz 1 della lezione); UNESCO non è spiegata (l'espansione non è nel materiale).
+- **Refusi:** nessuno trovato. «Pecora alla cottora» è un piatto abruzzese vero.
+- **Anomalie, non toccate:** il Trentino-Alto Adige sta nella mappa «Nord Italia occidentale» ma geograficamente è Nord-Est; nell'originale «Tiramisù» (mappa 3) è tagliato dal bordo del riquadro.
+- **Da ascoltare per la pronuncia:** Spätzle, Goulash, Jambon de Bosses, Cjarsons, 'Nduja, Pasta cu' muddica, Culurgiones.
+- **Compiti:** testo esatto da `mappe/compiti_cucina_tecnologie.json`; nella voce «Costituzione… articolo nove» e simili sono scritti in lettere, parentesi sciolte con virgole; `compiti.json` nel ramo.
+
+### Misure
+- Parte 1: 40.4 → 48.0 min, 86310 fotogrammi attesi, 178 MB; mappe inserite 5; compiti sì. **controllo_rapido.py: ESITO OK**; LUFS -16.3, picco -1.4 dBTP; pause mute oltre 2,5 s: nessuna; nome docente nel piè di pagina: no; fasce sulle schede: no; schermate uguali oltre 3 min: nessuna. Foglio dei fotogrammi e json accanto al video.
+
+### Cosa NON è stato fatto o verificato
+- **Spiegone e mappa finale:** non inseriti. La docente non ha fatto una mappa unica (§6: non si inventa). Le proposte degli agenti di preparazione sono nel ramo `mappe-alb-cucina-III-IV-lez05` (`piano_inserimento.json`); decide la master.
+- **Dispensa:** non rifatta con le pagine delle mappe e dei compiti (il LEGGIMI non la chiedeva); il PDF delle mappe è a parte.
+- **Voci Kore:** generate e controllate dalla master. Io le ho trascritte con il riconoscimento automatico (modello multilingue), che sbaglia molte parole italiane: **non vale come confronto parola per parola**. L'ho usato solo per i tempi di ogni riquadro (inizio della frase, agganciato alle pause della voce). I tempi sono controllati sul foglio dei fotogrammi, non riquadro per riquadro.
+- **Confronto mappe con gli originali:** fatto a vista (ingrandimenti 2×) dall'agente di preparazione, non con un programma.
+- **Scheda dei compiti:** nella grafica compare il testo «centro studi TELESIO», non il logo.
+- Sincronia labbra/voce e timbro del docente: non toccati (il video originale è intatto, solo giuntato nei punti sotto).
