@@ -271,3 +271,15 @@ Difetti:
 - [MIGLIORIA] Parte 1, 33:22 — dubbio: una sola card sulla slide Jacquard (dura una sola frase; non misurato oltre 60 s).
 - [MIGLIORIA] Parte 1, 34:22 e Parte 2, 41:31 — dubbio: le mappe finali sono piccole sul foglio (scritte ≈ 12–14 px nel campione a 1/4): da misurare a 1080p se ≥34 px.
 
+### Tecnologie · Lez. 5 · Tessitura · Parte II · 1 Parte · ESITO: MIGLIORIE
+Verificato: controllo rapido ESITO OK (−16,2 LUFS, picco −1,8 dBTP, nessuna pausa muta, nessun nome docente nel piè di pagina, nessuna scheda con fasce, nessuna schermata ferma oltre 3 min); durata pagina = video (0,0 s); soste Q1–Q6 e VF cadono tutte sulle schede blu «Quiz» / «Verifica» (nessuna risposta visibile); compiti `ap` presenti (5, testi uguali al json e letti nel vtt); struttura da timeline e fogli: sigla, benvenuto, copertina con titolo «Tessitura · Parte II», 6 argomenti ciascuno con titolo, approfondimento, ripasso e quiz, 4 mappe (1 per argomenti 1–3, poi 4, 5, 6), glossario, ripasso finale, mappe della lezione, verifica, «Fine della lezione», compiti 1–5 di 5; mappe con legenda in alto a destra, colori BES; piè di pagina solo materia e «Pagina N»; fondo bianco; nessun numero di lezione; schede titolo/quiz/ripasso/riepilogo in blu a tutto schermo; tondo con fascia gialla, viso centrato nei fogli; 3 voci lette nel vtt (ripasso 15:00, glossario 55:00, compiti e frase finale): intere, nessuna troncata.
+Non verificato: tagli a metà frase del docente (il vtt non ha la sua voce; nel bordi.txt tutte le frasi del docente risultano «SI»); «ramo per ramo» delle mappe; scritte delle mappe ≥ 34 px (dai fogli non misurabile); scatto del quiz a +0,5 s; sincronia labbra; ascolto delle pronunce straniere (Raschel, bobinet, malines, Martindale, LART); pose del docente (fermo o no); sigla finale con avviso diritti (vedi dubbio).
+Difetti:
+- [MIGLIORIA] Parte 1, 57:31 — dubbio: nel foglio la scheda «Compiti» (intro) appare con fondo quasi bianco e scritta bianca; potrebbe essere solo la dissolvenza, ma se è una scheda bianca va sistemata.
+- [MIGLIORIA] Parte 1, 57:23–57:28 — dubbio: la sigla finale con l'avviso dei diritti non si vede in nessun fotogramma (a 57:20 c'è solo «Fine della lezione», poi la timeline dà SF 5 s e CI 4 s). Da controllare che l'avviso ci sia.
+- [MIGLIORIA] Parte 1, 0:00 — dubbio: il primo fotogramma è nero (sigla); probabile dissolvenza d'ingresso.
+- [MIGLIORIA] Parte 1, 42:50 — dubbio: la mappa «Come si garantisce la sicurezza…» occupa solo la metà bassa dello schermo con molto spazio vuoto sopra; le scritte potrebbero essere piccole (sotto 34 px) rispetto a «mappe grandi».
+- [MIGLIORIA] Parte 1, 42:24 — la voce della mappa 3 ha somiglianza col testo 0,903 (le altre 0,98–0,99): riascoltare.
+- [MIGLIORIA] Parte 1, 16:03–16:05 (e Q3–Q6) — a stop+2 s la scheda Quiz è già in dissolvenza verso il bianco/grigio; dubbio solo se la sosta cade vicino alla fine della scheda (la scheda dura ~4 s).
+- Nota: sha256_ok = false (solo nota, non valutato).
+
