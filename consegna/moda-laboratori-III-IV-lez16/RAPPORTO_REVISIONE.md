@@ -1,4 +1,32 @@
 # RAPPORTO DI REVISIONE · Laboratori tecnologici ed esercitazioni · «Lavorazione»
+
+## Correzioni 28/12 (consegna `_v2`)
+Controllo finale del 28/12: 3 difetti BLOCCANTI (più «stesso schema probabile» sulle altre schede). Corretti solo quelli; montaggio, parole del docente, voci e audio non toccati.
+
+**Causa.** Nelle schede quiz e verifica la risposta giusta veniva evidenziata in verde (e le altre attenuate) negli ultimi 3,2 s di ogni domanda. Controllo fatto su **tutte** le schede, non solo sulle tre segnalate: l'errore c'era in **tutte** le 5 domande di Q1, Q2, Q3, Q4, Q5 (25 domande) e in **tutte** le 12 della verifica (VF). Prima della correzione: 30 fotogrammi a 2 fps con verde in ogni quiz (3 s × 5 domande) e 72 nella verifica (3 s × 12).
+
+| Difetto | Dove (video `_v1`) | Fatto | Verificato |
+|---|---|---|---|
+| Parte 1, 15:00 – quiz Q1, domanda 2 (B «Circa 3 mm» in verde, altre attenuate) | Q1 inizia a 14:33,5 | **Corretto**: nessuna opzione evidenziata né attenuata; la scheda resta neutra fino alla fine della domanda | sì: foglio con un fotogramma per ognuna delle 15 domande della Parte 1 (tutti neutri); scansione del verde a 2 fps su Q1–Q3: 0 pixel verdi |
+| Parte 2, 34:28 – verifica, domanda 3 («1,5 cm» in verde) | VF inizia a 33:48,9 | **Corretto** (come sopra) | sì: fotogramma neutro; scansione a 2 fps su tutta la verifica: 0 pixel verdi |
+| Parte 2, 35:28 – verifica, domanda 8 (A in verde) | idem | **Corretto** (come sopra) | sì: idem |
+| Stesso schema su Q1–Q5 e VF | P1: Q1, Q2, Q3; P2: Q4, Q5, VF | **Corretto ovunque** (37 domande: 15 in Parte 1, 22 in Parte 2) | sì: foglio dei 15 + 22 fotogrammi, tutti neutri; scansione del verde: 0 su tutte le 6 schede; prova di controllo dello stesso scanner sul `_v1`: 30/30/30/30/30/72 fotogrammi con verde |
+
+**Come.** Le schede sono state ri-renderizzate con la scena `dark.html` del montaggio (stessi dati, stesso ordine delle opzioni, stessa pagina, ma senza rivelazione: `t_rev` = infinito) e sovrapposte al video `_v1` solo negli intervalli delle domande (da 3,2 s prima della fine di ogni domanda fino alla sua fine). Il resto del video è quello del `_v1`; poi ricodifica unica x264 veryfast CRF 19, AAC **copiata senza ricodificare**. Allineamento dei fotogrammi sul video misurato per ogni scheda (scarto ±1 fotogramma).
+- L'ordine delle 6 opzioni della verifica (mescolate nel montaggio con un generatore casuale) è stato ricostruito leggendo il video `_v1` per tutte le 12 domande e controllato: l'indice della risposta giusta coincide in tutte le 12 con quello del generatore.
+- Fuori dagli intervalli corretti i fotogrammi nuovi e vecchi sono uguali (scarto medio di grigio ≈ 0,1 su 255, rumore di ricodifica); dentro, cambia solo l'area delle opzioni.
+- **Audio identico bit per bit** al `_v1` (md5 del flusso AAC uguale in entrambe le Parti): jingle `quiz.wav` a +0,5 s e tutte le voci invariati, quindi scarto come prima. Durata invariata: Parte 1 3094,06 s, 92819 fotogrammi; Parte 2 2258,93 s, 67768 fotogrammi. `timeline_*_v2.json`, `scheda_pubblicazione_*_v2.json`, `.vtt` e `compiti.json` non cambiano nei tempi (durata uguale al nuovo video).
+- Non è stato usato il ripiego del fotogramma precedente: le schede sono state ri-renderizzate davvero.
+
+**Misure dei video `_v2`.** `controllo_rapido.py`: **ESITO OK** in entrambe le Parti (json e fogli in consegna, fogli guardati). Parte 1: 232 MB, −16,0 LUFS, picco −1,6 dBTP; Parte 2: 219 MB, −16,1 LUFS, picco −1,8 dBTP; 1920×1080, 30 fps; nessuna pausa muta; nessuna schermata ferma oltre 3 minuti. Pezzi da 90 MB con sha256 (primo rigo: il video intero).
+- Controllo leggero separato (script indipendente dal montaggio: scansione dei pixel verdi a 2 fps nelle 6 schede, foglio di tutte le 37 domande, confronto con il `_v1`): nessun difetto residuo sul punto corretto.
+
+**Non verificato / limiti.**
+- Il resto del rapporto (sezioni sotto) è quello del 27/12 e non è stato rifatto: tagli del docente, voci, tempi delle card, sincronismo non sono stati rimisurati (non toccati; audio identico).
+- Scansione del verde fatta solo sulle 6 schede quiz/verifica (le uniche scene con la rivelazione nel montaggio), non su tutto il video.
+- Le Migliorie del controllo (tavole tagliate, mappe con scritte piccole, scheda «Compiti» scura, ecc.) **non** sono state toccate: erano non bloccanti.
+- Il video è una ricodifica del `_v1` (una generazione in più); sul foglio dei fotogrammi non si vedono differenze.
+- I file del `_v1` (pezzi, sha256, json del controllo, foglio) sono stati tolti dal ramo e sostituiti dai `_v2`; restano nella storia del ramo (commit `3a2eac0`).
 Tag `moda-laboratori-III-IV-lez16` · docente: Prof.ssa Caputi · 23/12
 
 ## 1. Stato della consegna (aggiornato 27/12)
