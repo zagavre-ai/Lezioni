@@ -4,11 +4,11 @@
  "manca": "",
  "serve_master": [
   {
-   "quando": "28/12 20:35",
-   "testo": "Correzioni 28/12 consegnate sul ramo revisione-letteratura-V-lez09 (P1 e P2 v2). Fatti i bloccanti: pause mappe P1/P2, scheda Verifica tolta da P1, testo grande P1 (p19,p20,T2), ripassi P2 rifatti (voci S5-S8 gia' giuste, nessuna voce nuova), pagina Gelsomino P2. Da fare alla master: aggiornare dur/soste/tappe delle pagine (soste_*.json); P2 senza sigla finale e compiti letti (serve voce COMPITI, non l'ho fatto: era segnato miglioria)."
+   "quando": "28/12 21:50",
+   "testo": "Gruppo Lett. V 5,7,8,9,12,13,14: tutti i bloccanti corretti e consegnati su revisione-<tag> (lez14 in consegna/letteratura-V-lez14/). Controllo leggero separato fatto: tutte PASSANO tranne lez9 (vedi sotto). DECISIONI TUE: (1) lez9 P2 finisce senza sigla finale e senza compiti letti (§12 bloccante): serve voce COMPITI e sigla; mancano i testi, dimmi se li scrivo io su voci-letteratura-V-lez09. (2) lez8 P2: compiti non letti nel video, serve voce COMPITI (compiti.json sul ramo). (3) lez5: 8 scene con intestazioni dell'editore a 21-28 px (non lette dal docente): ridigitare o lasciare? (4) lez9: testo della poesia Il gelsomino notturno trascritto da noi, ricontrollalo; lez8: libro stampa Laudi 1904, il docente dice 1903, lasciato come sul libro. PAGINE/VIMEO: lez7 dur 3072.64; lez9 P1 dur 3200.87, P2 dur 3348.83 con soste Q1 1169.33 Q2 2013.07 Q3 2910.83 Q4 3259.1 VF 3331.97; lez12 soste e tappe in soste_*.json, durata video 3409.5 (pagina 3398.2), sottotitoli pagina +14 s per argomento fuori sincrono; lez13 P2 dur 3358.7. Timeline e schede v2 ricostruite dalle pagine (sorgenti assenti). Voci COMPITI lez7 e lez13 non riascoltate dagli autori."
   }
  ],
  "domande_sara": [],
  "note": [],
- "aggiornato": "2026-12-28 20:35:26"
+ "aggiornato": "2026-12-28 21:50:05"
 }
