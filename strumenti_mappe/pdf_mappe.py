@@ -14,13 +14,22 @@ disp, materia, out, *mappe = sys.argv[1:]
 W, H = 841.89, 595.28
 def overlay(fn):
     b = io.BytesIO(); c = canvas.Canvas(b, pagesize=(W, H)); fn(c); c.save(); b.seek(0); return PdfReader(b).pages[0]
-# copertina: colore di sfondo campionato accanto a «Parte N», poi copertura + «MAPPE»
-img = pdfium.PdfDocument(disp)[0].render(scale=1).to_pil().convert('RGB')
-px = img.getpixel((int(46), int(352)))   # sfondo blu notte a sinistra di «Parte N» (px = pt a scala 1)
+# copertina: la pagina della dispensa è resa in immagine (così il vecchio testo «Parte N» non resta nascosto sotto); «Parte N» è coperto e al suo posto va «MAPPE»;
+# lo strato di testo invisibile ha solo materia, titolo e «MAPPE»
+from PIL import ImageDraw, ImageFont
+SC = 3
+img = pdfium.PdfDocument(disp)[0].render(scale=SC).to_pil().convert('RGB')
+px = img.getpixel((int(46 * SC), int(352 * SC)))
+dr = ImageDraw.Draw(img); dr.rectangle([44 * SC, 332 * SC, 190 * SC, 372 * SC], fill=px)
+dr.text((50 * SC, 337 * SC), 'MAPPE', font=ImageFont.truetype(FONT, 26 * SC), fill=(255, 230, 0))
+titolo = os.environ.get('TITOLO', '')
 def cop(c):
-    c.setFillColorRGB(px[0] / 255, px[1] / 255, px[2] / 255); c.rect(44, H - 372, 140, 40, stroke=0, fill=1)
-    c.setFillColorRGB(1, 0.902, 0); c.setFont('FigBold', 26); c.drawString(50, H - 364, 'MAPPE')
-w = PdfWriter(); p0 = PdfReader(disp).pages[0]; p0.merge_page(overlay(cop)); w.add_page(p0)
+    import tempfile
+    f = tempfile.mktemp(suffix='.jpg'); img.save(f, quality=92); c.drawImage(f, 0, 0, W, H)
+    t = c.beginText(50, 60); t.setTextRenderMode(3); t.setFont('FigBold', 12)
+    for r in (materia, titolo, 'MAPPE'): t.textLine(r)
+    c.drawText(t)
+w = PdfWriter(); w.add_page(overlay(cop))
 for n, m in enumerate(mappe, 1):
     src = PdfReader(m).pages[0]; sw, sh = float(src.mediabox.width), float(src.mediabox.height)
     k = W / sw; hh = sh * k
