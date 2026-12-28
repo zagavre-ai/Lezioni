@@ -188,5 +188,47 @@
   "modello": "gemini-3.8-flash-tts",
   "bordo_50ms": 0.0,
   "esito": "OK"
+ },
+ "MAPPA_1_PASTICCERIA_IMPASTI_BASE": {
+  "r": 0.995,
+  "durata": 69.34,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_2_CREME_MERINGHE_DESSERT": {
+  "r": 0.991,
+  "durata": 64.36,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_ZUCCHERO_CIOCCOLATO_GELATO_FARINE": {
+  "r": 0.975,
+  "durata": 101.84,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_4_COMMERCIO_EQUO": {
+  "r": 1.0,
+  "durata": 36.55,
+  "modello": "gemini-3.8-flash-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPE_FINALE_RIEPILOGO": {
+  "r": 1.0,
+  "durata": 13.03,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "COMPITI": {
+  "r": 0.992,
+  "durata": 77.39,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
