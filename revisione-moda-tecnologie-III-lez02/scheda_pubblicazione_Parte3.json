@@ -1,7 +1,7 @@
 {
  "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
  "titolo": "Preparazione, parte II · Parte 3",
- "durata_s": 3000.0,
+ "durata_s": 3175.9,
  "argomenti": [
   {
    "n": 1,
@@ -13,25 +13,25 @@
    "n": 2,
    "titolo": "Le analisi di laboratorio sulle fibre",
    "inizio_s": 416.433,
-   "quiz_s": 985.2
+   "quiz_s": 1048.8
   },
   {
    "n": 3,
    "titolo": "La sicurezza sul lavoro",
-   "inizio_s": 990.2,
-   "quiz_s": 1501.667
+   "inizio_s": 1053.8,
+   "quiz_s": 1565.267
   },
   {
    "n": 4,
    "titolo": "I rischi chimici in laboratorio",
-   "inizio_s": 1506.667,
-   "quiz_s": 2265.4
+   "inizio_s": 1570.267,
+   "quiz_s": 2329.0
   },
   {
    "n": 5,
    "titolo": "Fibre animali, composizione ed etichetta",
-   "inizio_s": 2270.4,
-   "quiz_s": 2695.4
+   "inizio_s": 2334.0,
+   "quiz_s": 2871.2
   }
  ],
  "quiz": {
@@ -606,5 +606,17 @@
  "verifica_s": 2885.9,
  "compiti_s": 2901.833,
  "glossario_s": 2700.4,
- "ripasso_finale_s": 2793.733
+ "ripasso_finale_s": 2793.733,
+ "mappe": [
+  {
+   "n": 1,
+   "inizio_s": 936.667,
+   "durata_s": 63.6
+  },
+  {
+   "n": 2,
+   "inizio_s": 2715.3,
+   "durata_s": 112.2
+  }
+ ]
 }

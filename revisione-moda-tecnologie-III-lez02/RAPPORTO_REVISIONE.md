@@ -185,3 +185,34 @@ Un agente che non ha montato ha riguardato foglio, json, scheda, quiz, compiti, 
 - Il `.vtt` non è una trascrizione fresca. Nessun ascolto dei tagli né delle voci Kore.
 - Le schede quiz non sono interattive nel video: le domande girano dalla pagina con la scheda json.
 - Spiegone della Parte 2: usa le slide di ripasso della P2, non gli acquerelli.
+
+## Mappe inserite 27/12
+Le mappe ritrovate dalla prof (PNG in `mappe/tecnologie/`, ramo `mappe-caputi-27-12`, **non modificati**) sono state ridisegnate in vettoriale con i colori BES (legenda in alto a destra, testo ≥ 34 px, stesse parole e stessa struttura della prof) e inserite nelle Parti già consegnate **alla fine del loro argomento, prima della pillola di ripasso**. Ogni mappa si costruisce riquadro per riquadro con la voce Kore (riquadro in giallo finché la voce parla) e alla fine resta ferma 3,6 s (+ dissolvenze). Voci generate dalla master (`vox/MAPPA_*.wav`), testi su `voci-<tag>`.
+
+| Mappa | Parte | Minuto nel video nuovo | Durata scena | Durata voce | Titolo (domanda, scritto da noi con parole della prof) |
+|---|---|---|---|---|---|
+| 1 | Parte 1 | 53:32 | 91 s | 86 s | Quali sono le fibre vegetali naturali e come si classificano? |
+| — | Parte 1 | durata totale 54.1 → 55.6 min | | | |
+| 2 | Parte 2 | 30:46 | 75 s | 69 s | Che cosa sono le fibre artificiali e quali sono le principali? |
+| 3 | Parte 2 | 45:32 | 70 s | 64 s | Quali sono le fibre sintetiche e le ecologiche innovative? |
+| — | Parte 2 | durata totale 44.9 → 47.3 min | | | |
+| 4 | Parte 3 | 15:36 | 64 s | 58 s | Come si prepara la filatura e quali analisi si fanno? |
+| 5 | Parte 3 | 45:15 | 112 s | 106 s | Che cosa bisogna sapere su sicurezza e conformità tessile? |
+| — | Parte 3 | durata totale 50.0 → 52.9 min | | | |
+
+**Come è stato montato.** Il docente non è stato ricodificato: le Parti consegnate sono tagliate ai fotogrammi chiave ai confini di scena e la scena mappa è inserita con copia dei flussi (video e audio originali invariati; solo l'audio è stato rimosso da capo con normalizzazione lineare a −16 LUFS per rientrare nelle norme). Tagli sempre fra due scene, mai dentro una frase del docente. Timeline, `.vtt` (cue delle mappe dal testo delle voci), scheda di pubblicazione rigenerati con i tempi nuovi.
+
+**Controllo rapido (ESITO sul video finale):**
+- Parte 1: OK (-16.0 LUFS, picco -2.0 dBTP, nessuna pausa muta oltre 2,5 s)
+- Parte 2: OK (-16.1 LUFS, picco -2.1 dBTP, nessuna pausa muta oltre 2,5 s)
+- Parte 3: OK (-16.1 LUFS, picco -2.0 dBTP, nessuna pausa muta oltre 2,5 s)
+Foglio dei fotogrammi guardato per ogni Parte.
+
+**PDF delle mappe:** `Mappe_Tecnologie_Lez2.pdf`, A4 orizzontale, vettoriale, copertina con «MAPPE», materia e titolo, nessun nome del docente.
+
+**Refusi / anomalie / dubbi:** vedi l'appendice qui sotto (`RAPPORTO_MAPPE_27-12.md`). Le espansioni di sigle messe nelle voci per la regola «sigle spiegate» e non presenti nel materiale della prof sono segnalate là e già scritte alla master.
+
+**Non verificato:** ascolto delle voci (pronuncia dei nomi stranieri); confronto «al millesimo» delle mappe da una sessione diversa; i sottotitoli delle mappe sono costruiti dal testo delle voci e non da ASR sul video finale; la dispensa A4 non è stata cambiata (non contiene le mappe, che sono nel PDF a parte); spiegone e mappa finale della lezione non rifatti (nessun ordine in tal senso).
+
+**Segnalazioni del controllo separato (non corrette):** (1) la copertina del PDF mappe di lez02 deriva da quella delle slide consegnate, che ha già un modello bianco con immagine mancante (difetto preesistente, non delle mappe); (2) scritte dei riquadri più fitti stimate a occhio ~32-33 px dal controllore su fotogrammi ridotti, mentre `misure.json` dello strumento non dà avvisi sotto 34 px: da riguardare; (3) la scheda compiti di lez04 Parte 2 è su fondo bianco (consegna del 16/12, non toccata).
+

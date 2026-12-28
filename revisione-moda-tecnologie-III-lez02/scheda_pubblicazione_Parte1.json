@@ -1,7 +1,7 @@
 {
  "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
  "titolo": "Preparazione, parte II · Parte 1",
- "durata_s": 3245.2,
+ "durata_s": 3336.7,
  "argomenti": [
   {
    "n": 1,
@@ -31,7 +31,7 @@
    "n": 5,
    "titolo": "Le nuove fibre vegetali",
    "inizio_s": 3058.767,
-   "quiz_s": 3240.2
+   "quiz_s": 3331.667
   }
  ],
  "quiz": {
@@ -310,5 +310,12 @@
     }
    ]
   }
- }
+ },
+ "mappe": [
+  {
+   "n": 1,
+   "inizio_s": 3212.2,
+   "durata_s": 91.467
+  }
+ ]
 }
