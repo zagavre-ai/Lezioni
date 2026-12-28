@@ -102,3 +102,17 @@ Ogni scena: `trans.wav`, voce Kore da +1 s, un riquadro alla volta (giallo finch
 - **Confronto mappe con gli originali:** fatto a vista (ingrandimenti 2×) dall'agente di preparazione, non con un programma.
 - **Scheda dei compiti:** nella grafica compare il testo «centro studi TELESIO», non il logo.
 - Sincronia labbra/voce e timbro del docente: non toccati (il video originale è intatto, solo giuntato nei punti sotto).
+
+## Correzioni 28/12
+Il video **non è stato toccato** (stesso sha256 `0df714c2…ccc5d` dei pezzi sul ramo, 3612,1 s, 108363 fotogrammi); nessuna ricodifica, quindi nessuna versione `_vN+1`.
+
+**Bloccante: `timeline_Parte1.json` e `scheda_pubblicazione_Parte1.json` con i tempi vecchi → corretto.**
+- Dal video finale ricomposto ho misurato le transizioni: schede blu (rilevate a 4 fotogrammi/s su tutta la durata, poi affinate a 30 fps attorno ai tagli) e, per ogni scheda, un fotogramma a +1,8 s e a +3 s.
+- Q1–Q3, T1–T4, MAP1–MAP2: invariati. Da Q4 in poi i tempi scendono di circa 10,7 s (ripasso più corto prima di ogni Quiz). Nuovi inizi scheda (s): Q4 1610,0 · T5 1614,8 · Q5 2063,9 · T6 2068,7 · Q6 2605,9 · T7 2610,7 · Q7 2915,07 · T8 2919,87 · Q8 3280,4 · GL 3285,2 · RF 3392,2 · VER 3508,18 · SF 3530,5 · COMPITI 3535,2. MAP3–MAP5 restano ai tempi di prima (verificati sui picchi di cambio scena).
+- Verifica: per Q1–Q8 e per la Verifica finale ho guardato un fotogramma a inizio+1,8 s e a +3,0 s: in tutti i casi è la scheda blu «Quiz» (o «Verifica finale») con i pallini che si accendono. Nel Q8 i pallini sono 2 a +1,8 s (inizio ≈ 0,2 s più tardi, già messo a 3280,4).
+- `soste_alb-cucina-III-IV-lez04-p1.json` (inizio scheda + 1,8): `{"Q1":493.9,"Q2":733.2,"Q3":1154.44,"Q4":1611.8,"Q5":2065.7,"Q6":2607.7,"Q7":2916.87,"Q8":3282.2,"VF":3509.98}`. Durata Parte 1 invariata: 3612,1 s. Le soste della pagina erano già state sistemate dalla master: queste combaciano con quelle del video.
+- Precisione dei tempi: ±0,2 s (le schede entrano in dissolvenza); le durate delle schede sono quelle della timeline di montaggio, non rimisurate una per una. I tempi di MAP, GL, RF e COMPITI sono confermati da picchi di cambio scena, non da fotogrammi uno per uno.
+
+**Miglioria (non toccata): sigla finale.** Dopo la verifica: «Buono studio!» (3521–3530) → sigla nera con «Grazie per l'attenzione» e logo → intro «Compiti». Sui fotogrammi 3532 e 3534 l'avviso dei diritti **c'è** (riquadro in basso a 3532, scritta tenue a 3534): il «Grazie per l'attenzione» non è muto-senza-avviso come segnalato dal controllo C2. Resta il fatto che la sigla è nera e statica ~5 s con avviso poco leggibile a 3534: miglioria, non toccata.
+
+**Non verificato:** controllo_rapido.py non rilanciato (tesseract assente, video non cambiato; vale il json già consegnato, ESITO OK); audio, voci, sincronia, mappe e dispensa non riesaminati (fuori ambito).
