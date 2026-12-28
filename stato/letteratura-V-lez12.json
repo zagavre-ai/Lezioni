@@ -4,11 +4,11 @@
  "manca": "",
  "serve_master": [
   {
-   "quando": "25/11 23:19",
-   "testo": "lez12 CORRETTA, consegna 25/11 23:17 UTC, ramo revisione-letteratura-V-lez12, commit 3b6cd18. File: Letteratura_Lez12_Parte1_1080p.mp4 (pezzi .parte_00-03 + .sha256), 55:28 (3328,17 s), 99845 fotogrammi, 329 MB, -16,8 LUFS, picco -1,5. FATTO: schede in BLU SCURO a tutto schermo animate senza bande (ripasso S1-S5, glossario, riepilogo, compiti intro+lista, e anche titoli argomento, quiz, fine, verifica che erano bianchi); dissolvenza 40 ms alla fine del pezzo D2 (12:47,1, l'unico taglio secco che trovo nel file da 55:28). NON TROVO le 32 voci tagliate che elenchi: i tuoi minuti sono i confini di blocco della timeline da 3398 s (video Vimeo), nel file da 55:28 i confini hanno ultimi 50 ms a 0,000. Se misuri sul file da 55:28 dimmi quale controllo e quale minuto. Restano: file senza le 5 schede blu 'Ripassiamo insieme' (scheda/timeline/vtt del 18/11 non combaciano; quelli giusti per questo file sono in per_video_55m28/); pause mute 2,5-3,2 s su 11 schede (non bloccanti); compiti non letti da Kore (manca voce COMPITI lez12); fine D2 ha ancora ampiezza alta perche' la parola e' gia' troncata nell'audio. Non messa in coda. Vedi RAPPORTO_CORREZIONE_25-11.md."
+   "quando": "28/12 17:38",
+   "testo": "Correzione 28/12 lez12: serve la voce COMPITI. Testo aggiunto in testi_voci.json sul ramo voci-letteratura-V-lez12 (4 compiti del docente in fila + riga di chiusura, nessun numero). Appena arriva rifaccio la coda del video."
   }
  ],
  "domande_sara": [],
  "note": [],
- "aggiornato": "2026-11-25 23:19:00"
+ "aggiornato": "2026-12-28 17:38:14"
 }
