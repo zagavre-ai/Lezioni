@@ -81,3 +81,25 @@ Nessun taglio extra fatto. Si potrebbe accorciare l'introduzione dell'argomento 
 
 ## Per ricomporre il video
 `cat Ideazione_Lez16_Parte1_1080p.mp4.parte_* > Ideazione_Lez16_Parte1_1080p.mp4` e `sha256sum -c Ideazione_Lez16_Parte1_1080p.mp4.sha256`.
+
+## Correzioni 28/12 (video v2)
+Difetti BLOCCANTI del controllo B2, uno per uno. Montaggio non rifatto: cambia solo la scena della mappa «Influenze europee sul costume italiano» (argomento 10, 49:41–50:25). Audio, voci, durata e numero di fotogrammi (99932) sono identici alla v1.
+
+**(a) Mappa «Influenze europee», box «Stile francese» e «Stile olandese»: corretto.**
+- Causa: nel riquadro con «Donna» e «Uomo» l'elenco veniva messo di fianco alle etichette e la box era troppo bassa, quindi il testo usciva dal box e si sovrapponeva al titolo e ai puntini.
+- Fatto: ridisegnato quel ramo con le stesse parole, ora «Donna» e «Uomo» sono titoli in grassetto sopra i loro elenchi, ogni voce su una riga, box alte quanto il testo. Colori BES e legenda invariati. Scritte a 34 px.
+- Montaggio: ricodificata solo la scena dal fotogramma 89555 (49:45) al 90804 (50:26, un gruppo di fotogrammi chiave intero); il resto del video è copiato senza ricodificare, audio copiato senza toccarlo. La dissolvenza di uscita (0,35 s) verso il ripasso è ricomposta con la mappa nuova (niente fantasma del testo vecchio, verificato sui fotogrammi 3024,3–3024,6 s).
+- Temporizzazione: i riquadri compaiono e si accendono in giallo all'inizio della frase della voce Kore (istanti misurati sulle pause della voce: 0,8 / 4,9 / 15,3 / 27,4 s dall'inizio della scena). Nella v1 erano leggermente sfasati (fino a 0,6 s).
+- Mappa ferma a mappa intera: circa 4 s (invariato).
+- Stesso difetto nella dispensa (pagina 88) e nel PDF mappe (pagina 5): sostituita l'immagine di quella pagina con la mappa nuova, strato di testo invisibile invariato.
+- Non verificato: costruzione ramo per ramo ascoltata con la voce a ogni frase (verificato solo con fotogrammi a campione); non ho rimisurato le altre mappe (1, 3, 5, finale).
+- Resta come nella v1: etichette francese/olandese della mappa come le disegna la prof (scambiate rispetto alle slide). Da dire alla prof.
+
+**(b) Compiti sul Cinquecento: DUBBIO verificato, NON corretto.**
+- Verificato: nel file COMPITI della prof (release `moda-ideazione-III-IV-materiale`, zip COMPITI) il PDF «Lezione 16_ Il ‘600 italiano.pdf» contiene proprio queste 5 domande sul Cinquecento (corte francese, verdugale, lanzichenecchi, Carlo V e Filippo II, Elisabetta I), quasi uguali a quelle della Lezione 15. Un file dei compiti sul Seicento italiano non c'è né nello zip COMPITI né in scambio-caputi né nelle release.
+- Non invento: compiti, `compiti.json` e voce COMPITI lasciati come sono (parole esatte della prof). Domanda inviata alla master con stato.py: serve da Sara/prof il file giusto. Se arriva, si rifà solo la scena compiti e la voce COMPITI (testo in `testi_voci.json`).
+
+**Altri file.** `.vtt`, `timeline_Parte1_v2.json` e `scheda_pubblicazione_Parte1_v2.json`: stessi tempi della v1 (durata e scene invariate), copiati con il nome v2; il .vtt non cambia. Nessun file `soste_` necessario: la durata non cambia (soste ai tempi della v1).
+Nota tecnica: il contenitore dichiara 3331,03 s (v1: 3331,07 s) per la durata dell'ultimo pacchetto; i fotogrammi sono gli stessi (99932).
+
+**Controllo rapido sul video v2:** al momento della consegna non è ancora arrivato in fondo (la macchina è molto carica, la fase OCR è lenta). Il foglio e il json qui accanto sono quelli della v1: NON sono un esito per la v2. Verificato a mano sulla v2: 1920×1080, 30 fps, h264 High, peso 310 MB, 99932 fotogrammi (come v1), decodifica completa senza errori, dts monotoni, audio copiato dalla v1 (stessi LUFS, stesse pause). Da rilanciare: `controllo_rapido.py` sul v2.
