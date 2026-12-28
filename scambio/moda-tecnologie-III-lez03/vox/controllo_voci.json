@@ -196,5 +196,12 @@
   "modello": "gemini-3.1-flash-tts-preview",
   "bordo_50ms": 0.0,
   "esito": "OK"
+ },
+ "COMPITI": {
+  "r": 0.992,
+  "durata": 70.01,
+  "modello": "gemini-2.5-flash-preview-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
