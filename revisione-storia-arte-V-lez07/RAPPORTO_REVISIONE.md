@@ -184,3 +184,16 @@ Nessun difetto bloccante. Corretti dopo il controllo: refusi «Marc Chagall» e 
 - Copertine di dispensa e mappe: solo materia e titolo (senza elenco argomenti).
 - Dispensa: lo strato di testo invisibile può mostrare «Brâncu?i» (glifo ș) nelle pagine 25–29 e 38.
 - Fonte-quiz: il controllo `controllo_finale.py` non ha potuto verificare i quiz (riferimenti non trovati); il jingle quiz è stato misurato con `controllo_jingle.py` (scarto +0,005 s).
+
+## Correzioni 28/12
+
+Video di riferimento: `Storia_arte_Lez7_Parte1_1080p_v2.mp4` (ricomposto dai pezzi, sha256 verificato, durata 3339,6 s). Nessuna ricodifica, nessun montaggio toccato.
+
+1. **Durata Vimeo 3339,7 s ≠ pagina 3201,8 s (+138 s)** — VERIFICATO, vero ma non è un difetto del file. Il file `_v2` del ramo dura 3339,6 s, cioè quanto Vimeo: il video caricato su Vimeo è la `_v2`. La pagina (`CFG.dur` = 3201,77; soste Q1 531,5 … VF 3113,57) è ferma alla versione precedente. Non ho toccato la pagina. **Alla master:** aggiornare `CFG.dur` a 3339,6 e le soste con `soste_storia-arte-V-lez07-p1.json` (anche i `top` di ogni tappa vanno riallineati alla timeline v2).
+2. **Soste fuori dalle schede** — VERIFICATO: i tempi della pagina sono quelli della versione vecchia; sul video `_v2` cadono su pillole/approfondimenti/mappe/slide perché il video è più lungo. Corretti in `soste_storia-arte-V-lez07-p1.json`: t = inizio scheda (da `timeline_Parte1_v2.json`) + 1,8 s:
+   `{"Q1":539.9,"Q2":1078.5,"Q3":1401.1,"Q4":1802.2,"Q5":2310.6,"Q6":2575.9,"Q7":3071.5,"VF":3242.6}`
+   Ogni tempo controllato estraendo il fotogramma dal video `_v2`: Q1…Q7 mostrano la scheda blu «Quiz N» con il titolo giusto dell'argomento (Il nuovo volto di Parigi; Matisse e i Fauves; L'evoluzione di Matisse; Picasso e Braque; Le fasi del Cubismo; Il Cubismo dei Salons, l'Orfismo e la scultura; Rousseau, Chagall e Modigliani); VF mostra «Verifica finale · Le Avanguardie a Parigi» (10 domande, 80%).
+3. **QUIZ del Cubismo dei Salons a ≈42:54 con testo in dissolvenza** — NON è un difetto alla sosta: a 42:54 (2574,1 s) inizia la scheda, e a +1,8 s (2575,9 s, la sosta Q6) titolo e testi sono già pieni e leggibili (fotogramma controllato). Nessuna modifica.
+4. Sigla finale con diritti: miglioria, non toccata.
+
+Non verificato: voci, tagli, sincrono (fuori incarico). `controllo_rapido.py` non rilanciato: il video non è stato modificato (esito della v2 già nel ramo: `controllo_rapido_Storia_arte_Lez7_Parte1_1080p_v2.json`).
