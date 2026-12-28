@@ -45,3 +45,18 @@ Usate solo le pagine 1 e 2 del PDF del prof (industria culturale; società di ma
 - Dispensa: stesse slide bianche del video con riquadro del prof (un fotogramma) e strato di testo invisibile; non include schede blu né quiz. Copertina solo materia e titolo.
 - Quiz (4×5) scritti da me dal materiale del prof: **da approvare dalla master**.
 - Nome della materia nei file: «Scienze umane». I nomi dei file contengono «Lez14» come richiesto dal formato di consegna.
+
+## Correzioni 28/12 (video `_v2`)
+Video nuovo: `video/Scienze-umane_Lez14_Parte1_1080p_v2.mp4` (pezzi da 90 MB + sha256 `afd14a7d…df381`). Durata 2585,13 s (prima 2589,34): tolti 4,2 s in tutto. 1920×1080, 30 fps, 77.554 fotogrammi, x264 veryfast CRF 19, AAC 192k 48 kHz, 307 MB. LUFS −15,9, picco −2,4 dBFS. Parole del docente non toccate.
+
+| Difetto | Cosa fatto |
+|---|---|
+| BLOCCANTE · pausa muta 5,8 s sulla mappa «Che cos'è l'industria culturale?» (~6:00) | Tolti 2,1 s (da 6:02,0 a 6:04,1 del vecchio video) di silenzio assoluto sulla scheda di ripasso che segue la mappa, prima che parli la voce. La pausa passa a 3,7 s (misurata con silencedetect −45 dB). La mappa intera resta ferma circa 4 s, non toccata. Voce e card restano in sincrono (il taglio cade tutto nel silenzio). |
+| BLOCCANTE · pausa muta 5,8 s sulla mappa «Come si sviluppano la società e la cultura di massa?» (~29:28) | Come sopra: tolti 2,1 s (da 29:30,0 a 29:32,1 del vecchio video). Pausa ora 3,6 s. |
+
+Come: una sola ricodifica (taglio sui due punti, resto identico); l'audio è stato rifatto con le pause riempite di silenzio (il vecchio file aveva «buchi» di 3,7 s nei tempi dell'audio prima di ogni ripasso), così i tempi restano giusti.
+
+- **Soste** (`soste_scienze-umane-III-V-lez14-p1.json`): Q1 397,785 · Q2 1010,718 · Q3 1804,818 · Q4 2359,518 · VF 2512,051 (inizio scheda + 1,8 s). Verificati con un fotogramma: a ogni inizio scheda c'è la scheda QUIZ / VERIFICA FINALE, e al tempo indicato è ancora sulla scheda giusta.
+- `timeline_Parte1_v2.json`, `scheda_pubblicazione_Parte1_v2.json` (durata e tempi spostati), `Scienze-umane_Lez14_Parte1_1080p_v2.vtt` (sottotitoli ricalcolati con lo stesso spostamento; nessuna frase cade nei tagli). I file `_v1` senza suffisso restano come prima; la timeline e la scheda `_v2` sono quelle da usare.
+- **Non fatto (migliorie, non obbligatorie):** pause mute 3,9 s (ripasso arg. 2, ~16:00), 4,6 s (ripasso arg. 4, ~38:47), 4,9 s (VF ~41:54): restano. Per portarle sotto 2,5 s serve tagliare altro silenzio sulle schede di ripasso: non l'ho fatto per non toccare altro. Sigla finale / intro «Compiti» / compiti uno alla volta: non fatti (migliorie).
+- **Non verificato:** ascolto del punto di taglio (solo misure e fotogrammi); sincrono labiale dopo la ricodifica (video e voce del docente non toccati, stessa codifica).
