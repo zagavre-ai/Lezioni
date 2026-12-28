@@ -24,7 +24,7 @@ MARG = 10 * mm
 SW = A4W - 2 * MARG          # larghezza schermata
 CROP_BASSO = 60              # px tolti in basso: il piè di pagina del video, sostituito dal nostro
 SH = SW * (1080 - CROP_BASSO) / 1920   # altezza schermata
-JPG_W = 2200                 # ~200 dpi sulla pagina
+JPG_W = 1920                 # risoluzione del video: non si ingrandisce (sarebbe solo più sfocato)
 BLU, BLU_NOTTE = (0x20/255, 0x60/255, 0xAF/255), (0x0B/255, 0x15/255, 0x30/255)
 
 SALTA = {"SIGLA", "SIGLAFIN", "COMPITI_INTRO"}
@@ -154,7 +154,7 @@ def piede(c, materia, n):
 
 
 def frame_alta(video, t, dest):
-    sh(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", video, "-frames:v", "1", "-q:v", "2", dest])
+    sh(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", video, "-frames:v", "1", dest])
     return Image.open(dest).convert("RGB")
 
 
@@ -185,7 +185,7 @@ def main():
     pagine = []   # (img, righe_ocr, tipo, chiave)
     os.makedirs(a.lavoro + "/hi", exist_ok=True)
     for t, ty, k in sc:
-        im = frame_alta(a.video, t, "%s/hi/%07.2f.jpg" % (a.lavoro, t))
+        im = frame_alta(a.video, t, "%s/hi/%07.2f.png" % (a.lavoro, t))
         if ty == "D":   # niente riquadro del docente né fascia col nome (richiesta di Sara, 28/12)
             from PIL import ImageDraw
             ImageDraw.Draw(im).rectangle(a.togli_docente, fill=(255, 255, 255))
@@ -236,7 +236,7 @@ def scrivi(out, a, cop, corpo, nome_indice, voci, etichetta):
     def schermata(p, num):
         im, righe = p[0], p[1]
         x0, y0 = MARG, (A4H - SH) / 2 + 4 * mm
-        buf = io.BytesIO(); im.save(buf, "JPEG", quality=82, optimize=True, subsampling=0); buf.seek(0)
+        buf = io.BytesIO(); im.save(buf, "JPEG", quality=95, optimize=True, subsampling=0); buf.seek(0)
         c.drawImage(ImageReader(buf), x0, y0, SW, SH)
         c.saveState()
         testo_invisibile(c, righe, x0, y0, SW, SH, im.width, im.height)
