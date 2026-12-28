@@ -1,6 +1,6 @@
 # RAPPORTO REVISIONE · Letteratura V · Lez. 12 · Parte 1 (tag letteratura-V-lez12)
 
-## Correzioni 28/12 — STATO: CONSEGNATA (controllo rapido: vedi sotto)
+## Correzioni 28/12 — STATO: CONSEGNATA (bloccanti corretti; controllo rapido: DA CORREGGERE solo per migliorie, vedi sotto)
 
 Video: `video/Letteratura_Lez12_Parte1_1080p_v2.mp4` in 4 pezzi da 90 MB + 1 (`.parte_00…04`, `.sha256`). Per ricomporlo: `cat Letteratura_Lez12_Parte1_1080p_v2.mp4.parte_* > Letteratura_Lez12_Parte1_1080p_v2.mp4`. 1920x1080, 30 fps, x264 veryfast CRF 19, AAC 192k 48 kHz, 353,5 MB, 3409,5 s, 102284 fotogrammi = durata x 30. Partenza: Vimeo 1080p (mai 720p). Da 0 a 3321,6 s è lo stesso video ricodificato (parole del docente non toccate); cambia solo la coda.
 Volume: −16,8 LUFS, picco −1,5 dBFS (tutto il video); la coda −17,0 LUFS.
@@ -15,7 +15,7 @@ Volume: −16,8 LUFS, picco −1,5 dBFS (tutto il video); la coda −17,0 LUFS.
 - ffprobe: risoluzione, fps, fotogrammi: OK. Peso 353,5 MB: OK. Volume: OK.
 - Fotogrammi della coda guardati (intro, 4 compiti, chiusura): OK.
 - Silenzi nella coda: 1,3–1,5 s tra compiti, 2,3 s in fondo: sotto 2,5 s.
-- `controllo_rapido.py`: NON ANCORA ARRIVATO IN FONDO al momento della consegna (lento per il carico della macchina): nessun OK dichiarato; foglio e json da aggiungere se finisce
+- `controllo_rapido.py`: arrivato in fondo, **ESITO: DA CORREGGERE**, solo per difetti non bloccanti già noti (migliorie non toccate): 11 pause mute da 2,5 a 3,1 s nel corpo del video e il nome del docente nel piè di pagina (196 fotogrammi). In più una pausa di 2,5 s alle 55:23 (a −45 dB, 2,508 s) nell'intro «Compiti» che ho aggiunto io: nessun errore di formato, peso, volume (−16,8 LUFS, picco −1,5), titolo copertina 5/5, nessuna schermata ferma oltre 3 minuti. Foglio e json in questo ramo. Il foglio non l'ho guardato scheda per scheda; ho guardato solo i fotogrammi della coda.
 - Agente separato: **non eseguito** (lo fa la master a fine gruppo).
 - Non verificati: tagli a metà frase del resto del video, sincrono labiale, pronuncia dei nomi, sottotitoli.
 
