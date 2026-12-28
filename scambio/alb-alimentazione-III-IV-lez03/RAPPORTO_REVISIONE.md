@@ -66,3 +66,40 @@ Nessuna proposta: non ho trovato parti da togliere oltre alle pause.
 - **Controllo rapido sul video nuovo: ESITO OK.** -16.2 LUFS, picco -1.1 dBTP, nessun errore. Foglio dei fotogrammi guardato (ultimo fotogramma: scheda compiti con bordo giallo).
 - **Timeline, scheda di pubblicazione e sottotitoli** rigenerati: `timeline_Parte2.json` con CI/CO/CH, durata misurata sul file nuovo, `.vtt` con i blocchi dei compiti e della riga finale in fondo.
 - **Non fatto / non verificato:** dispensa A4 e PDF delle mappe non rigenerati (la dispensa non ha le pagine dei compiti); le slide dei compiti non hanno «Pagina N» nel piè di pagina (c'è solo la materia); controllo dell'agente separato non ripetuto; la voce della coda non è stata riascoltata da me.
+
+## Mappe inserite e coda compiti — 28/12
+
+**Titoli delle mappe scritti da noi** (le mappe del docente non hanno la domanda come titolo; uso le sue parole; dichiarato come da §6). Mappe ridisegnate in vettoriale con i colori BES e la legenda in alto a destra, scritte 34–46 px, costruite ramo per ramo con la voce Kore, riquadro acceso in giallo, mappa intera ferma 4 s. Mappe troppo grandi per il 34 px sono divise in 2–4 schermate dello stesso albero (stesse parole). I PNG originali non sono stati toccati.
+
+| Mappa | Dove | Titolo (nostro) | Titolo del docente |
+|---|---|---|---|
+| 1 | arg. 1 | Come si classificano i cereali? | CLASSIFICAZIONE DEI CEREALI |
+| 2 | arg. 1 | Qual è l'anatomia del chicco? | ANATOMIA DEL CHICCO |
+| 3 | arg. 3-4 | Che cosa sono il frumento, gli sfarinati e la molitura? | FRUMENTO, SFARINATI E MOLITURA |
+| 4 | arg. 5 | Come si fanno il pane e la pasta? | PANE E PASTA |
+| 5 | arg. 9 (Parte 2) | Quali sono i tuberi? | TUBERI |
+
+**Montaggio:** ogni mappa è dopo l'approfondimento e prima della pillola dell'argomento (dopo l'ultimo argomento se ne copre più d'uno), con `trans.wav` e dissolvenza di 0,4 s. In fondo la **mappa finale** (rassegna di tutte le mappe con la voce MAPPA_FINALE). Nella Parte 2 lo spiegone ripassa le mappe della Parte 1 (voce SPIEGONE_MAPPE). Compiti: la coda c'era già (28/12), testi identici a `mappe/compiti_altre_lezioni.json`; nel `compiti.json` il titolo resta quello già consegnato.
+
+**PDF delle mappe:** `Mappe_A4_Lez3.pdf` (A4 orizzontale, vettoriale, copertina con «MAPPE»); sostituisce il PDF delle mappe precedente.
+
+**Controlli sul video finale:**
+- Lez3_Parte1: durata 52.4 min, 184 MB; controllo rapido **OK**; -16.2 LUFS, picco -2.1 dBTP; errori: nessuno; pause mute: nessuna.
+- Lez3_Parte2: durata 28.0 min, 107 MB; controllo rapido **OK**; -16.3 LUFS, picco -2.7 dBTP; errori: nessuno; pause mute: nessuna.
+Audio ricostruito sul video finale (voce Kore normalizzata a −16 LUFS, limitatore per il picco).
+
+**Anomalie e punti per la master:**
+- m1: il miglio compare tra i senza glutine ma non nella classificazione botanica: riportato come nella mappa.
+- m3: sigle DPR e W non espanse (decide la master).
+- m4: «12,50%» e fasi senza lievitazione e sale: come nella mappa.
+- m2: triangolo rosso decorativo non riprodotto.
+
+**Voci:** tutte le voci MAPPA_* sono arrivate dalla master e trascritte da lei. Io **non** le ho riascoltate; ho solo confrontato la trascrizione con il testo. 
+
+**Non verificato / non fatto:**
+- Voci non ascoltate (solo trascrizione).
+- Sottotitoli: spostati e allungati sui nuovi pezzi, ma **non rigenerati con il riconoscimento vocale** sul video finale; per mappe, mappa finale e spiegone-mappe le didascalie non sono generate.
+- Dispensa A4 **non rigenerata** (senza le pagine delle mappe); piè di pagina dei video con la sola materia (senza «Pagina N»).
+- Sincronia labbra/voce e timbro del docente non rimisurati: i pezzi del docente sono ricodificati senza altri filtri; il docente è tagliato solo nelle pause.
+- Tabella inizio/fine dei pezzi del docente: invariata, perché non ho tagliato nessun pezzo del docente (solo tolte le vecchie mappe M).
+- Nessuna immagine nuova da archivi: solo i PNG delle mappe del docente.
