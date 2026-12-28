@@ -113,3 +113,34 @@ Tutti i pezzi cominciano e finiscono su una frase intera (la punteggiatura è qu
 ## 10. File
 
 Video a pezzi da 90 MiB con sha256; `.vtt`; `timeline_Parte1/2.json`; `scheda_pubblicazione_Parte1/2.json`; `compiti.json`; `quiz_argomenti.json`; `verifica_sbarramento.json`; dispensa A4; PDF delle mappe; foglio dei fotogrammi e json del controllo rapido per Parte.
+## Correzioni 28/12
+
+Controllo B2 (28/12): due difetti BLOCCANTI nella Parte 2. La Parte 1 non è stata toccata. Video corretto: `Ideazione_Lez10_Parte2_v2_1080p.mp4` (a pezzi da 90 MiB, `.sha256` accanto). Il video v1 della Parte 2 è stato tolto da questo ramo.
+
+**Difetto 1 · Parte 2, 59:59–60:45, compiti 3, 4, 5 non compaiono (scheda bianca con «Terzo compito.») · CORRETTO.**
+- Ho riscontrato il difetto sul video v1 (fotogrammi a 59:26–60:40: dal «Terzo compito» in poi solo la scritta, nessuna card).
+- Ho rifatto tutta la scheda «Compiti» (da 59:24,3 alla fine, 81,6 s), con la stessa grafica del v1 (fondo bianco, card con bordo giallo, 50 px, intestazione «COMPITI», piè di pagina con la sola materia).
+- Una card alla volta, con bordo giallo, nel momento in cui la voce Kore comincia: «Compiti. Rispondi alle seguenti domande.», poi compiti 1, 2, 3, 4, 5, poi la frase finale «Svolgi i compiti qui sotto e premi Consegna: arrivano al docente nel tuo quaderno dei compiti.», che ora si legge sullo schermo e resta fino alla fine. Sopra ogni card l'etichetta «PRIMO COMPITO» … «QUINTO COMPITO».
+- I tempi sono presi dalla voce `COMPITI.wav` (`COMPITI_tempi.json` più le pause misurate con silencedetect). Controllati sul video: i cambi cadono nelle pause tra un compito e l'altro (3568,97 · 3582,63 · 3597,63 · 3609,81 · 3623,35 · 3638,4 s), con una dissolvenza di 0,3 s.
+- Il testo sullo schermo è quello della voce (parentesi rese con virgole, come nel v1); il testo esatto della docente resta in `compiti.json`, invariato.
+- La voce non è stata rigenerata né toccata: l'audio del v1 è copiato così com'è.
+
+**Difetto 2 · Parte 2, 0:16–1:08, spiegone con titoli e immagini sfasati · CORRETTO.**
+- Causa: le card erano agganciate a tempi sbagliati (le ultime frasi della voce erano compresse in pochi decimi di secondo) e i titoli erano quelli della Parte 2.
+- Ho rifatto la scheda dello spiegone (15,8–63,87 s) con i titoli degli argomenti della Parte 1: «La civiltà indiana» (3 card), «La civiltà cinese: storia, arte e seta», «Il costume cinese: dalla veste a draghi al vestito di giada», «Il Giappone: storia, tintura e kimono» (2 card). Le immagini sono le stesse acquerelli già nel v1 (IMG_INDIA, IMG_SETA, IMG_PAO, IMG_KIMONO), ora ognuna con il suo argomento. All'inizio (frase «Prima di continuare, ripassiamo la prima Parte.») c'è il titolo «Ripasso della prima Parte» con la card, senza immagine: non c'è più la scheda vuota.
+- Ogni card si accende con bordo giallo quando la voce comincia la frase; le card già lette restano visibili, attenuate (al massimo 3 per slide). Le frasi sono quelle di `testi_voci.json` (SP2), che la voce legge: nessuna parola nuova.
+- Tempi delle frasi: nel file voce SP2.wav i confini tra le frasi sono stati ricavati dalle pause (silencedetect) e dal numero di sillabe di ogni frase, **non da una trascrizione automatica** (la trascrizione non è disponibile qui). Il confine tra le frasi del costume cinese e di Giappone e le pause lunghe coincidono con i silenzi misurati; le pause interne ad alcune frasi sono state assegnate per stima. Margine di errore atteso sotto 0,3 s: da riascoltare a campione.
+- Nello spiegone non compare il nome della docente né il suo riquadro.
+
+**Come è stato montato (nessun rifacimento del montaggio).** Ricodificati solo i due tratti rifatti (x264 veryfast CRF 19, GOP 2 s); tutto il resto del video v1 è copiato senza ricodifica e unito con concat sui fotogrammi chiave; audio v1 copiato identico. Il montaggio è esatto: 109375 fotogrammi (= durata × 30), durata 3645,83 s uguale al v1, timestamp senza salti alle giunture.
+
+**Misure del v2.** 1920×1080 30 fps, x264 High, AAC 192k 48 kHz, 374 MB (392.369.252 byte), −16,1 LUFS, picco −3,0 dBTP, nessuna pausa muta oltre 2,5 s. `controllo_rapido.py`: **ESITO OK**; foglio dei fotogrammi e json accanto al video. Soste invariate (durata e posizione di quiz e verifica identiche al v1): non serve `soste_*.json`.
+
+**File rigenerati.** `Ideazione_Lez10_Parte2_v2.vtt`: ho corretto i tempi dei sottotitoli dello spiegone e dei compiti (nel v1 erano compressi o sfasati); gli altri sottotitoli sono quelli del v1, identici, perché il resto del video non si è mosso. `timeline_Parte2_v2.json` e `scheda_pubblicazione_Parte2_v2.json`: identici al v1 (stessi tempi di tutti i pezzi), rinominati _v2; **non rigenerati con lo strumento**, perché nessun tempo è cambiato.
+
+**Non verificato / limiti.**
+- Il controllo del §11 «agente separato» non è stato fatto: ho guardato io i fotogrammi prima/dopo e il foglio.
+- Pronuncia e sincronia voce-card dello spiegone: non ascoltate; per i motivi sopra i tempi sono stimati dalle pause.
+- Sincronia labbra della docente: non toccata (audio e video della docente copiati).
+- Il disco condiviso era quasi pieno: nessun problema sul risultato, ma il controllo rapido è stato rilanciato una volta.
+- Le migliorie B2 (tondo basso, cifre nell'approfondimento, mappa Africa, glossario piccolo, immagini piccole) non sono state toccate: non bloccanti.
