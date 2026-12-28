@@ -63,3 +63,25 @@ Dieci acquerelli della master (1376×768), nessuno tagliato. Nessuna immagine di
 
 ## 8. Proposte di taglio della prof (decide Sara)
 Nessun taglio fatto oltre alle pause. Candidati da valutare: i riempitivi isolati («Um», «Uh») e le divagazioni attorno ai segmenti 127–135 della trascrizione (argomento 4).
+
+---
+
+## Correzioni 28/12 (dopo il controllo C2) · video v2
+
+Consegna: `Scienza_alimentazione_Lez11_Parte1_1080p_v2.mp4` (3 pezzi da 90 MB + `.sha256`), `…_v2.vtt`, `timeline_Parte1_v2.json`, `scheda_pubblicazione_Parte1_v2.json`, `soste_alb-alimentazione-III-IV-lez11-p1.json`, `Dispensa_Micronutrienti.pdf` aggiornata, foglio fotogrammi e json del controllo rapido sul v2. Il video v1 (e il suo foglio/json) restano nella storia del ramo, non più nella cartella. Non rifatto il montaggio: toccate solo 7 scene.
+
+### Bloccante 1 · risposte di quiz e verifica visibili nel video — CORRETTO
+Verificato sul v1: in tutti e 5 i quiz e nella verifica la risposta giusta si accendeva in verde, le altre si spegnevano e compariva la riga con «✓». Il difetto era vero.
+- **Quiz 1–5:** la scheda lunga 60 s è sostituita da una scheda breve di 7,0 s (210 fotogrammi), stessa grafica blu scuro animata: «QUIZ · 5 domande · per continuare serve almeno l'80% (4 risposte esatte su 5)», piè di pagina con lo stesso numero di pagina di prima. Niente domande, niente opzioni, niente risposte, niente spiegazioni nel video: le domande restano solo nella pagina della lezione (`quiz_argomenti.json`, invariato). Il jingle `quiz.wav` è quello del v1, a +0,5 s dall'inizio della scheda (misurato nel v2: scarto +0,031/+0,032/+0,032/+0,032/+0,032 s rispetto alla timeline, cioè 1 fotogramma, come nel v1; rispetto al primo fotogramma della scheda il jingle cade a +0,50 s).
+- **Verifica di sbarramento:** la scheda di 110,9 s (voce Kore «Verifica finale. Rispondi alle sei domande…», jingle, poi 6 domande con rivelazione) è ridotta a 12,4 s: titolo «VERIFICA FINALE», «6 domande · per superarla serve almeno l'80% (5 risposte esatte su 6)», voce Kore e jingle **del v1 intatti** (non servono voci nuove), niente domande né risposte. La verifica resta dentro il video come scheda con sosta, e le sei domande del test Excel restano nella pagina (`verifica_sbarramento.json`, invariato).
+- Dissolvenza di uscita di 0,5 s sul testo e di 0,3 s sull'audio a fine scheda. Piè di pagina: i numeri «Pagina N» saltano dopo ogni quiz (es. dal quiz di Pagina 9 si passa a Pagina 14) e dopo la verifica, perché le pagine di domande non ci sono più; non rinumerati per non toccare le altre scene.
+- **Soste da aggiornare nella pagina** (`soste_alb-alimentazione-III-IV-lez11-p1.json`, inizio scheda + 1,8 s, verificato con un fotogramma per ciascuna: tutti sulla scheda «QUIZ» / «VERIFICA FINALE»): Q1 405,67 · Q2 957,05 · Q3 1281,10 · Q4 1901,12 · Q5 3047,55 · VF 3257,57. Durata nuova: **3372,78 s (56 min 13 s)**, v1 3737,91 s. Anche `inizio_s`/`quiz_s` degli argomenti in `scheda_pubblicazione_Parte1_v2.json` sono ricalcolati: **la pagina va aggiornata dalla master** (durata + soste).
+- **Dispensa:** le pagine dei quiz (5 per quiz) e della verifica (6) mostravano le risposte: sostituite con una sola pagina per quiz e una per la verifica (scheda come nel video, con testo invisibile). Ora 75 pagine (erano 100), «Pagina N» come nel video.
+- Come: ricodificati solo i gruppi di fotogrammi attorno alle sette scene (da un fotogramma chiave all'altro, x264 veryfast CRF 19, stesse impostazioni), il resto del video è copiato senza ricodificare; l'audio è ricodificato una volta (AAC 192k, 48 kHz) con un guadagno di −0,3 dB e un limitatore perché la ricodifica aveva portato il picco a −0,6 dBTP.
+
+### Bloccante 2 · frammento «messe in atto.» a fine A4_P1 — CONFERMATO come frammento, tolto
+- Non ho potuto trascrivere: il modello di riconoscimento vocale non è scaricabile (rete bloccata verso huggingface.co), quindi **nessuna conferma da trascrizione locale**. Ho analizzato l'audio (volume a finestre da 0,1 s) e il .vtt: frase finita «…già di disidratazione.» a 1799,3 s; pausa vera a 1799,7–1800,1 s (−37…−41 dB, rumore di fondo); poi **un brevissimo parlato di circa 1 s (1800,2–1801,25 s, −15…−20 dB)**, cioè il «messe in atto.» del .vtt, senza frase che lo regga prima; poi silenzio fino alla scheda successiva. È una coda senza inizio dopo una frase già conclusa: tagliata.
+- Taglio nella pausa a 1800,133 s (v1): dissolvenza video 0,35 s verso il blu notte della scheda, audio con dissolvenza di 25 ms nel rumore di fondo. Tolto 1,7 s (51 fotogrammi); nient'altro toccato. Cue tolta dal .vtt (e tutti i tempi dei sottotitoli sono riallineati).
+- **Da riascoltare a Sara/master:** non ho una prova di trascrizione che quel frammento fosse la coda di una frase tagliata (e non, per esempio, un commento a parte della prof): l'ho tolto perché era un parlato senza inizio. Se la master lo vuole indietro, basta rimettere la finestra 1800,2–1801,25 s del v1.
+
+### Misure sul v2

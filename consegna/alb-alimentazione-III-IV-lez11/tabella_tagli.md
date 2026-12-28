@@ -5,7 +5,7 @@
 | A2_P1 | 10:27 | …Cat um Sono essenziali per la coagulazione del sangue. | sì |
 | A2_P2 | 13:23 | …vece esserci una carenza può portare appunto questa anemia perniciosa. | sì |
 | A3_P1 | 20:35 | …stri denti, quindi per il suo smalto e per la prevenzione della caria. | sì |
-| A4_P1 | 30:01 | …può esserci anche una situazione già di disadratazione. messe in atto. | sì |
+| A4_P1 | 27:21 | …può esserci anche una situazione già di disidratazione. | sì (tolto il frammento «messe in atto.»; il pezzo ora finisce a 1800,13 s del video v1 invece di 1801,8 s; i minuti delle altre righe sono quelli del video v1) |
 | A4_P3 | 32:02 | …r la valutazione appunto della sicurezza igienica dei nostri alimenti. | sì |
 | A5_P1 | 40:14 | …oduzioni, come può essere la produzione di grana, formaggi e così via. | sì |
 | A5_P2 | 43:31 | …sidativo. che comporta ovviamente un danneggiamento di cellule stesse. | sì |
