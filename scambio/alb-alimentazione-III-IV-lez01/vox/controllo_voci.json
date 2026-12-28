@@ -158,5 +158,103 @@
   "modello": "gemini-3.8-flash-lite-tts",
   "bordo_50ms": 0.0,
   "esito": "OK"
+ },
+ "MAPPA_1_CHE_DIFFERENZA_C_E_TRA_ALIME": {
+  "r": 0.98,
+  "durata": 40.83,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_2_COM_E_COMPOSTO_IL_CORPO_UMAN": {
+  "r": 1.0,
+  "durata": 65.55,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_3_CHE_COS_E_IL_METABOLISMO_ENE": {
+  "r": 0.747,
+  "durata": 32.03,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "DA ASCOLTARE"
+ },
+ "MAPPA_4_QUAL_E_LA_STORIA_DELL_ALIMEN": {
+  "r": 1.0,
+  "durata": 119.44,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_5_QUALI_SONO_LE_FIGURE_STORICH": {
+  "r": 1.0,
+  "durata": 38.38,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_6_QUALI_REQUISITI_SERVONO_PER_": {
+  "r": 1.0,
+  "durata": 16.95,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_7_COME_SI_CLASSIFICANO_GLI_ALI": {
+  "r": 1.0,
+  "durata": 43.69,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_8_QUALI_SONO_I_CINQUE_GRUPPI_A": {
+  "r": 1.0,
+  "durata": 43.03,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_9_QUALI_SONO_GLI_ALIMENTI_ACCE": {
+  "r": 1.0,
+  "durata": 11.16,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_10_COME_SI_CALCOLANO_IL_FABBISO": {
+  "r": 1.0,
+  "durata": 65.39,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_11_CHE_COSA_SONO_FABBISOGNO_LAR": {
+  "r": 0.987,
+  "durata": 140.14,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_12_CHE_COSA_SONO_DIETE_SOSTENIB": {
+  "r": 1.0,
+  "durata": 89.49,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "MAPPA_FINALE": {
+  "r": 1.0,
+  "durata": 44.24,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
+ },
+ "SPIEGONE_MAPPE": {
+  "r": 1.0,
+  "durata": 37.77,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
