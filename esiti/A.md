@@ -1,6 +1,6 @@
 # Esiti · Controllo finale A · Mazzotti (28/12/2026)
 
-Aggiornato: 28/12 15:40 UTC · lezioni controllate: 36 · PRONTE 6 · MIGLIORIE 26 · BLOCCANTI 4
+Aggiornato: 28/12 15:55 UTC · lezioni controllate: 44 · PRONTE 6 · MIGLIORIE 33 · BLOCCANTI 5
 
 ## Cosa ho verificato e cosa no
 **Come ho controllato.** Ogni Parte è stata guardata sul video caricato su Vimeo (quello che vedono gli alunni, `CFG.vimeo` della pagina su `gh-pages`), in versione 720p (non il file 1080p del ramo `revisione`). Quindi il peso del file e i 1080p **non** sono stati misurati; i px delle scritte sono letti dal 720p.
@@ -21,6 +21,46 @@ Aggiornato: 28/12 15:40 UTC · lezioni controllate: 36 · PRONTE 6 · MIGLIORIE 
 - le **risposte** dei quiz sono controllate solo sui fotogrammi delle schede quiz alle soste, non su tutto il video;
 - mappe «costruite ramo per ramo» solo dove i fotogrammi campione lo mostrano.
 
+
+---
+
+RIGA: Storia dell'arte V · Lez. 1 · Il Neoclassicismo · Parti: 2 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 39:12] MIGLIORIA · nell'approfondimento «Il Teatro alla Scala» la sesta riga («Inaugurazione nel 1778 con L'Europa riconosciuta di Salieri») esce dal fondo della slide e finisce tagliata sotto il piè di pagina.
+- [P1 12:29] MIGLIORIA · la card parla delle figure umane di Piranesi ma l'immagine è il dipinto di Hackert (Goethe al Colosseo), già usato a 10:49 e 14:08: immagine non esattamente quella detta dal docente (non è un'opera di altro argomento).
+- [P2 38:27] MIGLIORIA (da confermare) · nella mappa finale «Che cos'è il Neoclassicismo?» la freccia grande parte da un punto vuoto sotto il titolo, senza il riquadro di partenza (concetto centrale pesca non visibile); fotogramma a metà costruzione, quindi può essere solo l'animazione: da riguardare a mappa completa. Legenda BES in alto a destra presente.
+- [P2 39:36-40:50] MIGLIORIA lieve · i compiti 3 e 4 sono blocchi lunghi (5 righe, caratteri piccoli nel 720p), ma sono le parole del docente lette dalla voce.
+VERIFICATO (P1): soste Q1 (19:56), Q2 (28:44), Q3 (39:54) tutte sulla scheda blu QUIZ col titolo giusto; durata video = pagina (2397 s); LUFS −16,5, picco −1,6; nessuna pausa muta, nessuna scheda con fasce, nome docente non nel piè di pagina (solo «STORIA DELL'ARTE V · Pagina N»); fondo bianco; riquadro 4:3 con fascia gialla, viso centrato; copertina senza docente all'inizio, titolo «Il Neoclassicismo»; per ogni argomento approfondimento animato e pillola di ripasso blu scura; nessuna card sola oltre 60 s (fermi max 56 s); nessuna scheda bianca vuota; nessun numero di lezione; immagini delle opere coerenti con gli argomenti (Colosseo, Boullée, Soufflot Pantheon, Piermarini, Kedleston, Brandeburgo, Walhalla).
+NON VERIFICATO (P1): durata dell'introduzione del docente sulla copertina (≤3 min: il docente compare tra 0:45 e 1:30, la slide «Argomenti» a 4:09 e il titolo del 1° argomento a 4:59, momento del passaggio non visibile); schede titolo degli argomenti 2 e 3 (struttura.json rileva solo quella a 4:59, non le altre: non sono visibili nel foglio); mappe del docente (nessuna nella Parte, non si sa se il docente ne ha fatte); voci Kore, tagli a metà frase, sincrono, sottotitoli; spiegone (non richiesto in P1).
+VERIFICATO (P2): soste Q4 (16:28), Q5 (34:54) sulla scheda QUIZ col titolo giusto; VF (39:07) sulla scheda «Verifica finale · Verifica di sbarramento» (10 domande, 80%); durata video = pagina (2461 s); LUFS −16,4, picco −1,1; nessuna pausa muta, nessuna fascia, nome docente non nel piè di pagina; spiegone «Ripasso della parte precedente» dopo la sigla; schede titolo/pillola/ripasso finale blu; glossario; ripasso finale argomento per argomento; mappa finale con legenda; sigla finale con avviso dei diritti; compiti 1-4 e riga finale «Svolgi i compiti… Consegna»; nessun numero di lezione; immagini coerenti con i titoli (Winckelmann, Canova, David, Ingres); la pagina HTML contiene 2 approfondimenti (non campionati nel foglio).
+NON VERIFICATO (P2): mappa finale completa (un solo fotogramma, a metà costruzione); intro «Compiti» di ~3,5 s con jingle (non distinguibile); pillola dell'argomento 5; nome del docente nelle voci Kore; voci, tagli, sincrono, sottotitoli.
+
+---
+
+RIGA: Storia dell'arte V · Lez. 2 · Il Romanticismo · Parti: 2 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 3:49] MIGLIORIA (da confermare) · sulla slide «Gli argomenti di oggi» la card «5 Preraffaelliti, Arts and Crafts e Neogotico» compare in alto, sopra il titolo e sotto il logo, mentre il resto dell'elenco non si vede: sembra la lista fotografata a metà animazione o fuori posto.
+- [P1 49:44] MIGLIORIA · «I ritratti degli alienati»: l'immagine dei cinque ritratti (Géricault) contiene piccole didascalie incorporate sotto i primi tre quadri, illeggibili: immagine presa da una pagina/schermata, non pulita.
+- [P1 54:50-57:23] MIGLIORIA lieve (da confermare) · «Hayez: ritratto e sentimento»: la tela di destra (La meditazione) appare slavata/scolorita rispetto a quella di sinistra.
+- [P1 20:03, 32:19, 44:43, 61:00] MIGLIORIA lieve · sulle schede quiz il piè di pagina dice «STORIA DELL'ARTE» e non la materia esatta «Storia dell'arte V» (come nelle slide). Vale anche per P2 (10:26).
+- [P2 15:10-16:33] MIGLIORIA · nella scheda dei compiti l'etichetta «COMPITI · IL ROMANTICISMO» in alto a sinistra si sovrappone al logo Telesio; testo dei compiti piccolo rispetto allo spazio vuoto della scheda.
+- [P2 fine] MIGLIORIA · manca la sigla finale con l'avviso dei diritti: dopo la verifica (14:51) si passa direttamente ai compiti e il video termina sul compito 4 e sulla riga «Svolgi i compiti…» (l'avviso dei diritti c'è solo alla fine di P1). Intro «Compiti» di ~3,5 s: a 14:55 c'è un fotogramma quasi nero con scritta sfumata, non distinguibile.
+VERIFICATO: P1: soste Q1 20:03, Q2 32:19, Q3 44:43, Q4 61:00 tutte su scheda blu QUIZ col titolo giusto; P2: Q5 10:26 su QUIZ giusto, VF 14:49 sulla scheda «VERIFICA FINALE · 10 domande · 80%»; durate video = pagina (P1 3672 s, P2 996 s); LUFS −16,4/−16,3, picchi −1,0/−1,7; nessuna pausa muta, nessuna scheda con fasce, nessun nome docente nel piè di pagina (solo nella fascia gialla); fondo bianco, riquadro 4:3 con viso centrato; copertina animata senza docente, il docente compare a 1:16, elenco argomenti a ≤3:49 (introduzione ≈2,5 min); P1 chiude con «FINE DELLA PARTE 1» e sigla/avviso dei diritti; P2 si apre con lo spiegone «Rivediamo insieme gli argomenti» con le immagini di P1; ogni argomento ha scheda titolo, slide, pillola di ripasso blu e quiz; approfondimenti presenti (Stourhead, Zattera della Medusa, ritratti degli alienati, Libertà, Bacio, Casa rossa); glossario, ripasso finale argomento per argomento, mappa finale del docente con titolo-domanda, legenda in alto a destra e colori BES (pesca, celeste, paglierino, menta) costruita ramo per ramo; compiti 1-4 con riga finale «Consegna»; nessun numero di lezione; immagini coerenti con i titoli (Goethe/Tischbein, Friedrich, Goya, Constable, Turner, Géricault, Delacroix, Hayez, Rossetti/Millais, Westminster); card ≤3 per slide; nessuna card sola oltre 60 s (fermo max 84 s solo sulla copertina dell'introduzione).
+NON VERIFICATO: mappa finale completa a riposo e sua durata (4 s); mappe per argomento (non risultano nella pagina); voci Kore e nome del docente detto da Kore, tagli a metà frase, sincrono, sottotitoli; intro «Compiti» di P2.
+
+---
+
+RIGA: Storia dell'arte V · Lez. 3 · Il Realismo · Parti: 2 · ESITO: BLOCCANTE
+DIFETTI:
+- [P1 39:52-41:44] BLOCCANTE · la slide intitolata «La Mole Antonelliana» (e la parola chiave «Mole Antonelliana») mostra la foto di un palazzo neogotico rosa con portico e piccola torre, che sembra il Caffè Pedrocchi/Pedrocchino di Padova, non la Mole di Torino (alta torre con guglia); la card accanto parla di «muratura e tiranti in ferro… altissima guglia». Immagine di un'altra opera rispetto al titolo; la stessa foto compare anche a 42:50 nell'approfondimento «Nell'800 l'Italia cambia». Nessuna didascalia con nome dell'opera.
+- [P1 4:38] MIGLIORIA · approfondimento «Il Realismo nasce in un mondo che cambia in fretta»: l'immagine (dipinto di Daumier, a quanto pare) è piccola, in basso a destra, con tutto il resto dello schermo vuoto; immagine piccola/poco leggibile.
+- [P1 0:20-1:30] MIGLIORIA lieve · sulla copertina l'elenco ARGOMENTI è in un riquadro con testo molto piccolo (circa 20 px nel 720p) e molto spazio vuoto; titolo cover «Il Realismo» a posto.
+- [P1 9:15, 21:43, 44:23; P2 18:22, 31:59] MIGLIORIA lieve · sulle schede quiz il piè di pagina dice «STORIA DELL'ARTE» invece della materia esatta «Storia dell'arte V».
+- [P2 33:01] MIGLIORIA · «Ripasso finale della lezione» è su fondo bianco (3 card), non in blu scuro a tutto schermo come le altre schede di ripasso/riepilogo.
+- [P2 fine] MIGLIORIA · manca la sigla finale con l'avviso dei diritti dopo la verifica: dopo la scheda «FINE · Il Realismo · Alla fine: i compiti» (33:48) vengono i compiti e il video termina sulla riga «Svolgi i compiti… Consegna» (l'avviso dei diritti c'è solo alla fine di P1, a 44:28).
+- [P2 16:52] MIGLIORIA (da confermare) · mappa «Che cos'è il Realismo in Francia?»: scritte al limite del minimo (circa 30 px a 1080p) e miniature delle opere molto piccole dentro la mappa; il resto della mappa è leggibile, con legenda in alto a destra e colori BES.
+VERIFICATO: P1: soste Q1 9:15, Q2 21:43, Q3 44:23 su scheda blu QUIZ col titolo giusto; P2: Q4 18:22, Q5 31:59 su QUIZ giusti, VF 33:36 sulla scheda «Verifica finale · Storia dell'arte V · Il Realismo» (80%); durate = pagina (P1 2671 s, P2 2114 s); LUFS −16,3/−16,4, picchi −1,9/−1,9; nessuna pausa muta, nessuna scheda con fasce, nome docente non nel piè di pagina; fondo bianco; riquadro 4:3 con fascia gialla e viso centrato; copertina senza docente fino a 0:20, docente poi dal ≈0:45; P1: pillole di ripasso blu e approfondimenti presenti, termina con quiz e avviso dei diritti; P2: spiegone con gli argomenti 1-3 e immagini di P1, mappe del docente (Francia e Italia) con legenda e colori BES costruite ramo per ramo, compiti 1-4 letti uno alla volta con bordo giallo, riga finale «Consegna», niente numero di lezione, nome del docente non nelle schede; immagini coerenti con i titoli: Crystal Palace, Étoile/Haussmann, Galleria Vittorio Emanuele II, Brighton Pavilion, Opéra Garnier, Millet, Courbet, Daumier, Fattori, Signorini; card ≤3 per slide; nessuna card sola oltre 60 s (massimo 61 s a 2:12 in P2, al limite).
+NON VERIFICATO: glossario in P2 (non compare nel foglio; il tratto scuro 32:05-32:44 indicato da struttura.json potrebbe contenerlo); schede titolo degli argomenti 2, 3 e 5 (struttura.json rileva solo la prima di ogni Parte); intro «Compiti» di ~3,5 s con jingle; mappa finale a riposo (a 33:33 sembra con fondo azzurro-grigio, probabilmente una dissolvenza); voci Kore e nome del docente detto da Kore, tagli a metà frase, sincrono, sottotitoli.
 
 ---
 
@@ -425,3 +465,54 @@ DIFETTI:
 - [P1 intera] MIGLIORIA (da confermare) · ripasso finale «argomento per argomento» non visto tra il glossario (40:37) e la mappa finale (41:39); da verificare con la master.
 VERIFICATO: durata video = pagina (2599,91 vs 2599,87); LUFS −16,2, picco −1,8, nessuna pausa muta, nessun nome docente nel piè di pagina; 5 soste (Q1–Q4 su scheda QUIZ con titolo giusto, VF su scheda «Verifica di sbarramento»); nessuna risposta visibile; copertina con titolo esatto, riquadro docente da 0:45 (non c'è nell'introduzione animata a 0:20); docente 4:3 con fascia gialla, viso centrato; max 3 card; fondo bianco; piè di pagina «SCIENZE UMANE · Pagina N»; 4 mappe con legenda (concetto centrale/parole chiave…), costruzione visibile a 17:09 e 38:49; pillole di ripasso, glossario, intro «Compiti» a 41:54 e «Compito 1 di 4» in blu scuro.
 NON VERIFICATO: i fotogrammi di coda arrivano solo fino a 42:09: il tratto 42:09–43:19 (compiti 2–4, riga «Consegna», eventuale sigla finale) non è visibile; tagli a metà frase, sincrono labiale, timbro, voci Kore e pronunce, jingle, sincronia card-voce, immagini rispetto al parlato; dimensione delle scritte delle mappe (nel foglio sembrano piccole, da misurare), colori BES completi.
+
+---
+
+RIGA: Scienze umane · Lez. 19 · La società multiculturale · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 31:10–32:33] MIGLIORIA · in fondo mancano la sigla finale con l'avviso dei diritti e l'intro «Compiti» con jingle: dalla scheda «Verifica di sbarramento» si passa direttamente a «Compito 1» (i 4 compiti ci sono, uno alla volta, più la riga «Consegna»).
+- [P1 ~24:56–26:13] MIGLIORIA · slide «Oltre il multiculturalismo: la prospettiva interculturale» (Pagina 20) con una sola card visibile per circa 77 s (rilevamento «fermi oltre 30 s», visibile a 25:07).
+- [P1 intera] MIGLIORIA (da confermare) · mappe solo per l'argomento 1 («Come sono nate le società multiculturali?», 11:32) e la mappa finale (30:55); nessuna per gli argomenti 2, 3 e 4: va bene solo se il docente non le ha fatte.
+VERIFICATO: durata video = pagina (1955,52 vs 1955,50); LUFS −16,1, picco −2,4, nessuna pausa muta, nessun nome docente nel piè di pagina; 5 soste (Q1–Q4 su scheda QUIZ con titolo giusto, VF su scheda «Verifica di sbarramento · Dieci domande»); nessuna risposta visibile; copertina con titolo esatto «La società multiculturale», senza riquadro docente a 0:20 (compare a 0:45); docente 4:3 con fascia gialla, viso centrato; max 3 card; fondo bianco per le slide; piè di pagina «Scienze umane · Pagina N»; 4 pillole di ripasso, ripasso finale argomento per argomento, glossario, mappe con legenda BES; nessuna scheda bianca vuota; nessuna pausa muta.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore e pronunce, jingle, sincronia card-voce, immagini rispetto al parlato, costruzione ramo per ramo della mappa 1 (vista solo all'inizio), dimensione esatta delle scritte delle mappe, colori BES a mappa completa dell'argomento 1.
+
+---
+
+RIGA: Scienze umane · Lez. 20 · La ricerca: concetti e problemi · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 34:26–34:50] MIGLIORIA · sigla finale con l'avviso dei diritti e intro «Compiti» con jingle non confermati: l'OCR rileva il testo dei diritti per 20 s a 34:26, ma i fotogrammi a 34:27 e 34:35 mostrano la scheda «VERIFICA FINALE» e a 34:50 si è già su «COMPITO 1» (etichetta «COMPITI» piccola in alto, nessuna scheda intro dedicata). Da verificare con la master.
+- [P1 ~23:24] MIGLIORIA (lieve, da controllare) · nell'approfondimento «Le quattro scale di Stevens» la scritta «A INTERVALLI / zero convenzionale» sembra più larga della sua barra e sfiora la barra «ORDINALE».
+- [P1 intera] MIGLIORIA (da confermare) · mappe viste per gli argomenti 1 (9:49) e 4 (33:59) e nessuna per 2 e 3; nessun ripasso finale argomento per argomento riconosciuto (c'è il glossario a 32:28). Va bene se il docente non ha fatto altre mappe.
+VERIFICATO: durata video = pagina (2175,08 vs 2175,04); LUFS −16,7, picco −1,4, nessuna pausa muta, nessun nome docente nel piè di pagina; 5 soste (Q1–Q4 su scheda QUIZ con titolo giusto, VF su scheda «VERIFICA FINALE»); nessuna risposta visibile; copertina con titolo esatto, senza riquadro docente a 0:20 (compare a 0:45); docente 4:3 con fascia gialla, viso centrato; max 3 card; fondo bianco; piè di pagina «SCIENZE UMANE · Pagina N»; 4 pillole di ripasso, 4 approfondimenti, glossario, 4 compiti uno alla volta più riga «Consegna».
+NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore e pronunce, jingle, sincronia card-voce, immagini rispetto al parlato, costruzione ramo per ramo e dimensione delle scritte delle mappe (viste in costruzione), legenda completa dei colori BES a mappa finita.
+
+---
+
+RIGA: Scienze umane · Lez. 21 · La ricerca in antropologia · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 32:17] MIGLIORIA · la chiusura è una scheda «Fine della lezione – La ricerca in antropologia»: manca la sigla finale del kit con l'avviso dei diritti (nessun testo sui diritti visibile) e manca l'intro «Compiti» con jingle (si passa subito a «Compiti 1 e 2 di 4»).
+- [P1 32:32–33:55] MIGLIORIA · i compiti compaiono due alla volta («Compiti 1 e 2 di 4», «Compiti 3 e 4 di 4») invece che uno alla volta con il bordo giallo; testo piccolo.
+- [P1 33:55] MIGLIORIA · ultimo fotogramma con artefatto grafico: scheda compiti con fondo celeste chiaro, rettangolo nero in alto a destra e etichetta «COMPITI» su riquadro nero; probabile errore di dissolvenza finale, da guardare.
+- [P1 intera] MIGLIORIA (da confermare) · nessuna mappa (né per argomento né finale) in tutta la lezione: va bene solo se il docente non ne ha fatte.
+VERIFICATO: durata video = pagina (2037,18 vs 2037,13); LUFS −15,8, picco −1,1 (nel limite), nessuna pausa muta, nessun nome docente nel piè di pagina; 5 soste (Q1–Q4 su scheda QUIZ con titolo giusto, VF su scheda «VERIFICA DI SBARRAMENTO»); nessuna risposta visibile; copertina con titolo esatto «La ricerca in antropologia», senza riquadro docente a 0:20 (compare a 0:45); docente 4:3 con fascia gialla, viso centrato; max 3 card; slide su fondo bianco; piè di pagina «Scienze umane · Pagina N»; 4 approfondimenti, 4 pillole di ripasso, glossario, ripasso finale argomento per argomento, compiti 1–4 presenti; nessuna scheda bianca vuota.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore e pronunce, jingle, sincronia card-voce, immagini rispetto al parlato, compiti letti dalla voce, leggibilità fine dei testi piccoli (720p).
+
+---
+
+RIGA: Scienze umane · Lez. 22 · La ricerca in sociologia · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 29:02] MIGLIORIA · la chiusura è una scheda «Fine della lezione – La ricerca in sociologia»: manca la sigla finale del kit con l'avviso dei diritti (nessun testo sui diritti visibile) e manca l'intro «Compiti» con jingle (si passa subito a «Compiti 1 e 2 di 4»).
+- [P1 29:17–30:40] MIGLIORIA · i compiti compaiono due alla volta («Compiti 1 e 2 di 4», «Compiti 3 e 4 di 4») invece che uno alla volta con il bordo giallo; testo piccolo; scheda compiti 3–4 ferma circa 45 s.
+- [P1 26:13] MIGLIORIA (da confermare) · una sola mappa in tutta la lezione («Quali sono le caratteristiche della ricerca in sociologia?», vista solo all'inizio, con la legenda in alto a destra); nessuna mappa per argomento: va bene solo se il docente non ne ha fatte.
+VERIFICATO: durata video = pagina (1842,39 vs 1842,33); LUFS −15,9, picco −1,1 (nel limite), nessuna pausa muta, nessun nome docente nel piè di pagina; 5 soste (Q1–Q4 su scheda QUIZ con titolo giusto, VF su scheda «VERIFICA DI SBARRAMENTO»); nessuna risposta visibile; copertina con titolo esatto «La ricerca in sociologia», senza riquadro docente a 0:20 (compare a 0:38–0:45); docente 4:3 con fascia gialla, viso centrato; max 3 card; slide su fondo bianco; piè di pagina «Scienze umane · Pagina N»; 4 approfondimenti, 4 pillole di ripasso, glossario, ripasso finale argomento per argomento, compiti 1–4 presenti; nessuna scheda bianca vuota.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore e pronunce, jingle, sincronia card-voce, immagini rispetto al parlato, compiti letti dalla voce, costruzione ramo per ramo e colori BES della mappa (vista all'inizio), leggibilità fine dei testi piccoli (720p).
+
+---
+
+RIGA: Scienze umane · Lez. 23 · Ricerche classiche e proposte operative · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 29:05–29:20] MIGLIORIA · manca la sigla finale con l'avviso dei diritti: dalla scheda «Verifica finale» (29:05) si passa direttamente alla scheda «COMPITI – Da svolgere e consegnare» (29:20), seguita da compiti 1–4 uno alla volta e dalla scheda «Consegna» (ben fatti).
+- [P1 1:30 e 1:55] MIGLIORIA (da guardare) · in due fotogrammi (slide «Gli argomenti di oggi» a 1:30 e «Ricerche-modello nelle Scienze umane» a 1:55) l'intero fondo appare grigio chiaro invece che bianco puro; può essere una dissolvenza ma compare in due campioni distinti.
+- [P1 intera] MIGLIORIA (da confermare) · nessuna mappa (né per argomento né finale) in tutta la lezione: va bene solo se il docente non ne ha fatte.
+VERIFICATO: durata video = pagina (1845,06 vs 1845,00); LUFS −16,9, picco −1,4, nessuna pausa muta, nessun nome docente nel piè di pagina; 5 soste (Q1–Q4 su scheda QUIZ con titolo giusto, VF su scheda «Verifica / Verifica finale»); nessuna risposta visibile; copertina con titolo esatto «Ricerche classiche e proposte operative», senza riquadro docente a 0:20 (compare a 0:45); docente 4:3 con fascia gialla, viso centrato; max 3 card; fondo bianco nelle slide; piè di pagina «SCIENZE UMANE · Pagina N»; approfondimenti animati, pillola di ripasso (13:27), glossario, «RIPASSO FINALE» argomento per argomento, intro «COMPITI», compiti 1–4 e riga di consegna; nessuna scheda bianca vuota.
+NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore e pronunce, jingle, sincronia card-voce, immagini rispetto al parlato, compiti letti dalla voce, pillole di ripasso degli argomenti 1, 3 e 4 (viste solo la 2 a 13:27; le altre possono essere fuse con le schede dark vicine), durata dell'intro «Compiti» (3,5 s).
