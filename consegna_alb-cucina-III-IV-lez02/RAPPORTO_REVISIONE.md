@@ -1,3 +1,5 @@
+> **Aggiornato il 28/12:** le sezioni «Consegna», «Misure», «Struttura» e «Cose NON verificate» qui sotto sono quelle della consegna precedente (video senza mappe e senza compiti): **le cifre (durate, pesi, LUFS, picchi) e le frasi «mappe assenti» / «compiti assenti» sono superate** dalla sezione «Mappe inserite 27/12» in fondo, che riporta le misure dei video nuovi.
+
 # Rapporto di revisione · Prodotti ittici (alb-cucina-III-IV-lez02)
 Materia (come nel PDF): «Laboratorio dei servizi enogastronomici · Settore Cucina». L'avvio della master dice «Laboratori»: **da confermare**.
 
@@ -57,6 +59,36 @@ Parte 2: sigla, spiegone della Parte 1, argomenti, argomenti 5–9 come sopra, g
 - Nessun inserto Kore oltre a un approfondimento per argomento. Nessuna immagine da Wikimedia usata; acquerelli della master.
 - Il revisore separato non ha verificato audio, mappe, verifica e sigla finale.
 - Sottotitoli: errori del riconoscimento corretti con il vocabolario del PDF; numeri come nel testo della voce.
+
+## Mappe inserite 27/12 (e compiti 28/12) · Prodotti ittici
+Riconsegna con le mappe della docente (ridisegnate in vettoriale, colori BES, legenda, costruite riquadro per riquadro con la voce Kore) e con i **compiti** della docente (intro «Compiti» con jingle, un compito alla volta con il bordo giallo letto dalla voce Kore, riga di chiusura). Il resto del video è quello già consegnato, giuntato con dissolvenza di 0,4 s e `trans.wav` (due volte nei 4 s di mappa intera, per evitare pause mute oltre 2,5 s).
+
+### Dove sono le mappe
+- **Mappa 1** (classificazione): Parte 1, tra l'approfondimento 1 e la pillola 1.
+- **Mappa 2** (qualità, acquacoltura, sostenibilità; argomenti 4–5): Parte 2, dopo l'approfondimento 5.
+- **Mappa 3** (sicurezza e preparazione; argomenti 6–8): Parte 2, dopo l'approfondimento 8.
+- **Mappa 4** (cotture): Parte 2, dopo l'approfondimento 9.
+Ogni scena: `trans.wav`, voce Kore da +1 s, un riquadro alla volta (giallo finché la voce lo dice), mappa intera ferma 4 s. Punti di taglio trovati sui fotogrammi (dissolvenza tra approfondimento e pillola); mai dentro la voce della docente.
+
+### Dichiarazioni
+- **Titoli (domanda) scritti da noi, perché nessuna mappa l'aveva:** 1 «Come si classificano i prodotti ittici e quali sono le loro caratteristiche?»; 2 «Come si valutano qualità, acquacoltura e sostenibilità?»; 3 «Come si garantiscono la sicurezza alimentare e la preparazione?»; 4 «Quali sono le tecniche di cottura dei prodotti ittici?».
+- **Colori BES** (scelti per significato): pesca = riquadro centrale; paglierino = titoli dei rami; menta = elenchi di esempi; celeste = segni di freschezza e lavorazioni; lilla = Anisakis e vantaggi della CBT.
+- **Refusi:** nessuno di ortografia. Solo tipografia: maiuscole, segno meno vero in «−20 °C», «−18 °C», apostrofo in «Sott’olio».
+- **Struttura:** stesse parole e stessi rami; le frecce (senza punta nell'originale) hanno la punta e vanno tutte dal centro al titolo del ramo e alla card.
+- **Anomalie, non toccate:** «4 filetti» nella mappa 3 (la docente a lezione dice «4-8 filetti»); sigle GDO e FAO sullo schermo come nell'originale (la voce le spiega).
+- **Compiti:** testo esatto da `mappe/compiti_cucina_tecnologie.json`; nella voce «Costituzione… articolo nove» e simili sono scritti in lettere, parentesi sciolte con virgole; `compiti.json` nel ramo.
+
+### Misure
+- Parte 1: 36.1 → 37.6 min, 67641 fotogrammi attesi, 107 MB; mappe inserite 1; compiti no. **controllo_rapido.py: ESITO OK**; LUFS -16.6, picco -2.7 dBTP; pause mute oltre 2,5 s: nessuna; nome docente nel piè di pagina: no; fasce sulle schede: no; schermate uguali oltre 3 min: nessuna. Foglio dei fotogrammi e json accanto al video.
+- Parte 2: 42.2 → 46.6 min, 83883 fotogrammi attesi, 137 MB; mappe inserite 3; compiti sì. **controllo_rapido.py: ESITO OK**; LUFS -16.6, picco -1.2 dBTP; pause mute oltre 2,5 s: nessuna; nome docente nel piè di pagina: no; fasce sulle schede: no; schermate uguali oltre 3 min: nessuna. Foglio dei fotogrammi e json accanto al video.
+
+### Cosa NON è stato fatto o verificato
+- **Spiegone e mappa finale:** non inseriti. La docente non ha fatto una mappa unica (§6: non si inventa). Le proposte degli agenti di preparazione sono nel ramo `mappe-alb-cucina-III-IV-lez02` (`piano_inserimento.json`); decide la master.
+- **Dispensa:** non rifatta con le pagine delle mappe e dei compiti (il LEGGIMI non la chiedeva); il PDF delle mappe è a parte.
+- **Voci Kore:** generate e controllate dalla master. Io le ho trascritte con il riconoscimento automatico (modello multilingue), che sbaglia molte parole italiane: **non vale come confronto parola per parola**. L'ho usato solo per i tempi di ogni riquadro (inizio della frase, agganciato alle pause della voce). I tempi sono controllati sul foglio dei fotogrammi, non riquadro per riquadro.
+- **Confronto mappe con gli originali:** fatto a vista (ingrandimenti 2×) dall'agente di preparazione, non con un programma.
+- **Scheda dei compiti:** nella grafica compare il testo «centro studi TELESIO», non il logo.
+- Sincronia labbra/voce e timbro del docente: non toccati (il video originale è intatto, solo giuntato nei punti sotto).
 
 ## Mappe inserite 27/12 (e compiti 28/12) · Prodotti ittici
 Riconsegna con le mappe della docente (ridisegnate in vettoriale, colori BES, legenda, costruite riquadro per riquadro con la voce Kore) e con i **compiti** della docente (intro «Compiti» con jingle, un compito alla volta con il bordo giallo letto dalla voce Kore, riga di chiusura). Il resto del video è quello già consegnato, giuntato con dissolvenza di 0,4 s e `trans.wav` (due volte nei 4 s di mappa intera, per evitare pause mute oltre 2,5 s).
