@@ -64,7 +64,7 @@ def video(html_s, stati_ev, t_end, audio_fn, out, wd, nome):
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-vf', 'fps=30,format=yuv420p,fade=t=in:st=0:d=0.4:color=black,fade=t=out:st=%.3f:d=0.4:color=black' % (t_end - 0.4), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '12', v], check=True)
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', v, '-i', audio_fn, '-c:v', 'copy', '-c:a', 'pcm_s16le', '-shortest', out], check=True)
 def main():
-    testi, vox, voxi, out_i, out_c, piede = sys.argv[1:7]
+    testi, vox, voxi, out_i, out_c, piede = sys.argv[1:7]; SM.o_out_path = os.path.splitext(out_c)[0] + ".x"
     T = json.load(open(testi)); wd = tempfile.mkdtemp(prefix='comp_'); FPS = 30
     # intro: 3,5 s, jingle titolo.wav a 0, voce COMP1 a 0,9 s
     ev = [(0.0, [], None, None, None)] + [(0.1 + 0.06 * k, ['I'], None, (k + 1) / 6, ['I']) for k in range(5)] + [(0.4, ['I'], None, None, None)]
