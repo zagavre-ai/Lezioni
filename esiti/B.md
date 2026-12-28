@@ -238,3 +238,23 @@ Difetti:
 - [MIGLIORIA] Parte 1 e Parte 3, 0:00 — primo fotogramma tutto nero (probabile dissolvenza della sigla); dubbio.
 - [MIGLIORIA] Dubbio generale: nel rapporto di consegna P1 si dice «Mappe: nessuna» e durata 54:05, ma il video ha 1 mappa (3212 s) e dura 55:36; il rapporto non è allineato al video finale (rapporto del 17/12, mappe aggiunte il 27/12).
 
+### Tecnologie dei materiali e dei processi produttivi e organizzativi della moda · Lez. 3 · Filatura · 2 Parti · ESITO: BLOCCANTE
+Verificato: controllo rapido json (ESITO OK, −16,1 e −16,0 LUFS, picchi −2,1/−2,2, nessuna pausa muta, nessuna fascia, nessuna schermata ferma >3 min); soste (CFG) contro i fotogrammi; fogli ogni 60 s e foglio dei fotogrammi di entrambe le Parti; struttura da timeline (sigla, spiegone P2, argomenti, mappe, ripassi, quiz, glossario, ripasso finale, verifica, intro Compiti, compiti letti nel vtt); piè di pagina (solo materia e «Pagina N»); fondo bianco, schede blu a tutto schermo; tondo con fascia gialla; nessuna risposta del quiz visibile nei fogli; bordi voci (bordi.txt) e vtt a campione (spiegone P2, compiti P2, approfondimenti).
+Non verificato: tagli a metà frase del docente (il vtt non ha la sua voce); «ramo per ramo» delle mappe e voce delle mappe; misura in pixel delle scritte delle mappe (a occhio sui fogli sono piccole, dubbio); contenuto del quiz e della verifica; sigla finale con avviso dei diritti (non vista sui fogli di P2: dopo la verifica c'è subito «Compiti»); pronuncia dei nomi stranieri; sha256 (non presente nell'info.json).
+Difetti:
+- [BLOCCANTE] Parte 1, sosta Q1 a 10:43 (643,87 s) — la sosta cade sulla mappa 1 mentre si costruisce, non sulla scheda Quiz. Il quiz vero è a 11:52 circa.
+- [BLOCCANTE] Parte 1, sosta Q2 a 21:21 — cade su «Approfondimento · I filatoi», non sul Quiz (nel video il Quiz 2 è a circa 22:30).
+- [BLOCCANTE] Parte 1, sosta Q3 a 33:30 — cade sul docente («I filati e le loro lavorazioni»), non sul Quiz (video: circa 35:40).
+- [BLOCCANTE] Parte 1, sosta Q4 a 43:38 — cade sul docente («La torsione»), non sul Quiz (video: circa 45:48).
+- [BLOCCANTE] Parte 1, sosta Q5 a 56:09 — cade sul docente («I filati a fantasia»), non sul Quiz (video: circa 58:19). La Parte 1 dura 58,5 min nel video, 56,3 min nella pagina: dur_pagina_vs_video = −131,9 s (deve essere ≤ 1 s). La pagina usa i tempi della v1 senza le mappe.
+- [BLOCCANTE] Parte 2, sosta Q6 a 13:23 — cade sulla mappa 1, non sul Quiz (video: circa 14:38).
+- [BLOCCANTE] Parte 2, sosta Q7 a 19:20 — cade sul docente (La titolazione) e a +2 s sull'approfondimento, non sul Quiz (video: circa 21:45).
+- [BLOCCANTE] Parte 2, soste Q8 a 30:34, Q9 a 45:15, Q10 a 51:01 — tutte sul docente, non sul Quiz (video: circa 32:59, 49:03, 54:49).
+- [BLOCCANTE] Parte 2, sosta VF a 52:54 (3173,97 s) — cade sul docente («Campionari e analisi dei difetti»), non sulla scheda della verifica (nel video la verifica è a circa 56:42). Dur. pagina 53,0 min contro video 58,2 min: dur_pagina_vs_video = −311,6 s. Il video si ferma sul docente e il quiz/verifica non compaiono al momento giusto; gli alunni non fanno i quiz e la verifica di sbarramento.
+- [BLOCCANTE] Parte 2, CFG.final = null e dur pagina 3182 s contro video 3494 s: la pagina non è stata rigenerata dopo l'inserimento delle 5 mappe (rapporto mappe 27/12). Vanno rigenerati CFG/timeline/scheda_pubblicazione sul video finale. Stessa causa per la Parte 1 (dur 3379 contro 3511).
+- [MIGLIORIA] Parte 1, 10:58 e Parte 2, 13:20 / 20:37 / 47:18 — scritte delle mappe piccole a occhio sui fogli (dubbio: ≥ 34 px non misurato). Nella mappa 5 (47:18) il titolo su 2 righe è piccolo.
+- [MIGLIORIA] Parte 2, 19:06 (vtt) — la card «Conversione da denari a tex … per la costante 9;» finisce con «9;» (frase del docente tagliata in due card, come scritto nel suo PDF): dubbio, non misurato.
+- [MIGLIORIA] Parte 1, 57:06–58:00 — approfondimento «I filati a fantasia» con la parte alta della scheda vuota per i primi secondi (57:06), solo immagine: dubbio.
+- [MIGLIORIA] Il RAPPORTO_REVISIONE v2 dice «nessuna mappa» e «nessun Compiti», ma il video ha 5 mappe e i Compiti (P2): rapporto non aggiornato.
+- [MIGLIORIA] Mappe con titolo-domanda scritto dalla chat (dichiarato nel rapporto mappe): da far confermare dalla master.
+
