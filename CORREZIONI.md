@@ -41,3 +41,9 @@ Le genera **solo la master**. Scrivi i testi in `testi_voci.json` (o `immagini.j
 - Commit senza firma, a nome di Sara. Mai video sul ramo `main`.
 
 Lavora in primo piano, con più agenti in parallelo (un agente per lezione). Scadenza: **domani 29/12 alle 10**. Se non ce la fai, scrivilo subito alla master.
+
+## Aggiunta 28/12, 21:30: immagini deformate (BLOCCANTE)
+In Economia 5 la copertina ad acquerello (`IMG_COPERTINA.png`, 1376×768) nel video è **schiacciata**: è stata stirata dentro un riquadro quasi quadrato (circa 800×860) senza mantenere le proporzioni, e la figura risulta magra e allungata.
+- **Regola:** ogni immagine mantiene le proporzioni originali (*contain*, mai *stretch*). Se il riquadro ha un'altra forma, l'immagine si centra con un margine bianco, oppure si cambia la forma del riquadro. Mai tagliarla.
+- **Controllo:** confronta il rapporto larghezza/altezza dell'immagine nel video con il file originale (`scambio/<tag>/img/*.png` sul ramo `voci-<tag>`). Uno scarto oltre il 3% è difetto bloccante.
+- **Correzione:** rifai solo le scene con le immagini deformate.
