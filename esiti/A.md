@@ -1,6 +1,6 @@
 # Esiti · Controllo finale A · Mazzotti (28/12/2026)
 
-Aggiornato: 28/12 18:37 UTC · lezioni controllate: 113 · PRONTE 6 · MIGLIORIE 79 · BLOCCANTI 28
+Aggiornato: 28/12 19:02 UTC · lezioni controllate: 121 · PRONTE 6 · MIGLIORIE 86 · BLOCCANTI 29
 
 ## Cosa ho verificato e cosa no
 **Come ho controllato.** Ogni Parte è stata guardata sul video caricato su Vimeo (quello che vedono gli alunni, `CFG.vimeo` della pagina su `gh-pages`), in versione 720p (non il file 1080p del ramo `revisione`). Quindi il peso del file e i 1080p **non** sono stati misurati; i px delle scritte sono letti dal 720p.
@@ -453,6 +453,121 @@ DIFETTI:
 - [P1 49:57] MIGLIORIA · mappa finale della lezione non vista (solo ripasso finale argomento per argomento, 49:57–51:37); non escluso per campionamento.
 VERIFICATO: durata video = pagina (3197,5 s, dur_uguale True); LUFS −16,4, picco −1,5, nessuna pausa muta, nessuna scheda bianca, nessuna schermata ferma >3 min (fermi max 56 s); soste Q1–Q5 tutte sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica finale»; nessuna risposta/spunta sulle schede; copertina col titolo esatto, nessun riquadro del docente nella copertina iniziale, riquadro 4:3 con fascia gialla e nome solo lì; piè di pagina «STORIA · Pagina N»; fondo bianco, schede blu scuro a tutto schermo; max 2–3 card per slide, card intere; per ogni argomento scheda titolo/pillola/quiz e approfondimento (visti per arg. 1, 4; non visti 2, 3 nel campionamento); mappa dell'argomento 4 corretta (colori BES, legenda, ramo per ramo non verificabile); glossario (2 voci) e ripasso finale presenti; compiti 4 presenti; nessun numero di lezione.
 NON VERIFICATO: tagli a metà frase, timbro e sincronismo labiale del docente, voce Kore (pronuncia, nome del docente), costruzione ramo per ramo delle mappe, bordo giallo a tempo con la trascrizione, sottotitoli, dimensione precisa dei caratteri, presenza di approfondimenti negli argomenti 2 e 3.
+
+---
+
+RIGA: Storia V · Lez. 8 · Il dopoguerra italiano (1919-1925) e il fascismo · Parti: 2 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 0:15-3:27] MIGLIORIA · introduzione del docente sulla copertina: schermata uguale per 3,2 minuti (controllo rapido) e oltre il limite di 3 minuti prima della slide degli argomenti; la slide «Di cosa parliamo» separata non si vede (la lista argomenti è già nella copertina).
+- [P1 50:39 e 51:28] MIGLIORIA · due pause mute di 2,6 s: scheda «RIPASSO» vuota con solo titolo (50:39) e inizio della scheda quiz Q3 (51:28).
+- [P1 18:16, 33:19, 50:26] MIGLIORIA (lieve) · negli approfondimenti animati l'ultima card evidenziata scende sul piè di pagina / sulla barra gialla e copre «Pagina N» (visto in 3 fotogrammi; può essere un momento dell'animazione).
+- [P1 intera] MIGLIORIA (da verificare) · nessuna mappa del docente vista in nessuno dei 3 argomenti (foglio ogni ~2 min, nessuna scheda mappa nella struttura); le mappe degli argomenti 1, 2 e 3 esistono (si vedono in miniatura nello spiegone di P2): mancano nella Parte o sfuggono al campionamento. Le pillole (1103, 2037, 3033) ci sono, la seconda dura 107 s.
+- [P2 0:20-1:30] MIGLIORIA · spiegone con immagini piccole e poco nitide (foto d'epoca ridotte, una mini-mappa illeggibile dentro l'immagine «2. La vittoria mutilata…»), tanto bianco intorno e immagine che sfiora/copre il piè di pagina («STORIA» deformato a 0:20 e 1:15).
+- [P2 3:45, 31:21, 36:22, 38:52, 41:23] MIGLIORIA · nelle «Parole chiave» le voci lunghe escono dal bordo destro e sono tagliate («MVSN = Milizia volontaria per la sicur…», «PNF = Partito Nazionale Fascista» al limite del bordo).
+- [P2 28:50] MIGLIORIA (lieve) · approfondimento «La Marcia su Roma, passo per passo»: ultima card sovrapposta al piè di pagina.
+- [P2 58:35 e 58:41] MIGLIORIA · pause mute di 4,4 s (mappa «Come Mussolini conquista il potere?» ferma e muta) e 2,7 s (scheda Verifica finale); a 29:01 pausa di 2,5 s sulla scheda RIPASSO (al limite).
+- [P2 4-7] MIGLIORIA (da verificare) · nessuna mappa per argomento negli argomenti 4–7; compaiono solo due mappe in fila a 58:31 («Come nasce e si sviluppa il movimento fascista?», che è dell'argomento 3 di P1) e 58:36, a 5 s di distanza una dall'altra, dopo il quiz Q7 e il glossario. Non c'è una mappa finale unica.
+- [P2 43:53] MIGLIORIA (da verificare) · approfondimento «Il primo governo Mussolini…» visto con solo il titolo e il corpo vuoto (potrebbe essere l'inizio dell'animazione).
+VERIFICATO: durate video = pagina (P1 3096,2 s; P2 3611,9 s); LUFS −16,5/−16,0, picchi −1,4/−1,0; soste Q1–Q3 (P1) e Q4–Q7 + VF (P2) tutte sulla scheda giusta, con titolo dell'argomento corretto; nessuna spunta/risposta; copertina col titolo esatto, nessun riquadro docente prima che parli; riquadro 4:3 con fascia gialla, viso centrato; nome del docente solo nella fascia; piè di pagina solo «STORIA · Pagina N»; niente numero di lezione; fondo bianco, schede quiz/ripasso/verifica blu scuro a tutto schermo; max 2 card per slide; spiegone di P2 presente dopo la sigla e copre i 3 argomenti di P1; P2: glossario (da OCR), compiti 4 con bordo giallo uno alla volta + riga finale «Svolgi i compiti… Consegna», sigla finale «Grazie per l'attenzione» con avviso diritti (muta? non verificabile); P1 chiude con la scheda «Grazie per l'attenzione» con avviso.
+NON VERIFICATO: tagli a metà frase, timbro e sincronismo labiale, voce Kore (nome del docente, pronuncia di nomi come Matteotti, Acerbo), bordo giallo a tempo con la trascrizione, costruzione ramo per ramo delle mappe, presenza dell'intro «Compiti» con jingle (tra 58:46 e 59:01 non campionato), contenuto dei quiz e della verifica.
+
+---
+
+RIGA: Storia V · Lez. 9 · L'Italia del regime fascista · Parti: 2 · ESITO: BLOCCANTE
+DIFETTI:
+- [P2 48:22-49:54] BLOCCANTE · dopo la sosta VF (48:21, scheda «Verifica finale» corretta) il video continua per ~92 s con schede mute «Verifica finale · Domanda N di 10» (domande con opzioni A-D scritte sullo schermo, es. «Domanda 8 di 10» a 49:30, «Domanda 10 di 10» a 49:45): pausa muta di 92,4 s (controllo rapido) su schede che cambiano ogni ~9 s senza voce né jingle. Nelle altre lezioni la verifica è una sola scheda di pochi secondi: qui le 10 domande sono ripetute dentro il video (attesa muta oltre 5 s; possibile duplicato del test Excel).
+- [P2 50:00-51:10] MIGLIORIA · mancano l'intro «Compiti» (~3,5 s con jingle) e la sigla finale con l'avviso dei diritti: dopo la verifica si passa direttamente a «Esercizio 1» e il video finisce sulla scheda «Consegna» (51:08). Compiti presenti (4, uno alla volta con bordo giallo, riga finale «Svolgi i compiti… Consegna»).
+- [P2 intera] MIGLIORIA · glossario assente in P2 (c'è solo a fine P1, 41:18, con termini della sola P1: Leggi Fascistissime, Podestà, OVRA, Confino, Plebiscito); l'ultima Parte non ha glossario né mappa finale della lezione.
+- [P1 18:39 e 18:57; P2 8:42, 23:59, 39:57] MIGLIORIA · le mappe restano ferme e mute 5,0–5,3 s (limite 4 s; controllo rapido: P1 5,0 e 5,3 s; P2 5,3, 5,2, 5,3 s).
+- [P2 34:01-37:11, 42:32, 46:09] MIGLIORIA · schermate con una sola card evidenziata e nessun altro cambiamento per 74 s (34:01), 115 s (~35:16-37:11), 73 s (42:32) e 61 s (46:09) (fermi_oltre_30s, confermato sul foglio: stessa slide con docente).
+- [P2 0:20-1:30] MIGLIORIA · spiegone: una sola card per slide con molto bianco, immagini piccole con testo illeggibile dentro (es. miniatura a 1:30); a 0:20 per ~16 s la scheda «Che cosa abbiamo visto nella prima parte» ha solo il titolo.
+- [P2 9:35, 11:43, 13:51] MIGLIORIA (lieve) · nota delle sigle («INFPS = … · INPS = …») va a capo e l'ultima riga («Sociale») si sovrappone al bordo/piè di pagina.
+- [P1 25:30] MIGLIORIA · approfondimento «Mussolini dal balcone di Palazzo Venezia»: immagine piccola (miniatura verticale con testo illeggibile) in una slide quasi vuota.
+- [P1 0:45-2:38] nota · introduzione del docente su copertina, poi «Gli argomenti di oggi»: nessun difetto.
+VERIFICATO: durate video = pagina (P1 2533,7 s; P2 3070,8 s); LUFS −16,8/−16,8, picchi −1,7/−1,5; soste Q1–Q5 (P1) e Q6–Q10 + VF (P2) sulle schede giuste col titolo giusto, nessuna spunta/risposta sulle schede quiz; copertina col titolo esatto senza riquadro docente, riquadro 4:3 con fascia gialla e nome solo lì; piè di pagina solo «STORIA V · Pagina N»; niente numero di lezione; fondo bianco, schede blu scuro a tutto schermo; max 2 card per slide; P1: sigla, copertina, argomenti, approfondimenti (arg. 1, 3, 4), mappe (2 di 2) del docente con colori BES e legenda, pillole con quiz, glossario, ripasso finale, chiusura con sigla/diritti; P2: spiegone della Parte 1 dopo la sigla, mappe di 6, 8, 10 prima del quiz, ripasso finale, compiti 4; nessuna scheda bianca oltre 2 s.
+NON VERIFICATO: tagli a metà frase, timbro e sincronismo, voce Kore, bordo giallo con trascrizione, costruzione ramo per ramo delle mappe, dimensione esatta dei caratteri, contenuto di quiz e verifica, sottotitoli.
+
+---
+
+RIGA: Storia V · Lez. 10 · La Germania da Weimar al nazismo · Parti: 2 · ESITO: MIGLIORIE
+DIFETTI:
+- [P2 intera] MIGLIORIA · glossario assente nella Parte 2 (ultima): il glossario c'è solo a fine P1 (60:56–62:00, termini della sola P1: Piano Dawes, Locarno, Iperinflazione, Putsch di Monaco, Mein Kampf, Spazio vitale); in P2 dopo il quiz Q8 vanno direttamente ripasso finale, «La lezione è finita», verifica, sigla, compiti.
+- [P1 intera] MIGLIORIA (da verificare) · nessuna mappa del docente vista negli argomenti 1–4 (foglio ogni ~2,5 min, nessuna scheda mappa); lo spiegone di P2 dice «Ecco la mappa del partito nazista», quindi almeno una mappa dovrebbe esistere in P1. In P2 compare una sola mappa («Come funziona il regime nazista?», 42:59, prima del quiz Q7); non viste per gli argomenti 5, 6, 8.
+- [P1 19:24, 60:26; P2 0:45–1:30, 54:06–54:36, P1 61:51] MIGLIORIA (lieve) · schede di ripasso, spiegone, «Ripasso finale», «Fine della parte/lezione» in blu medio brillante con strisce diagonali, più chiaro del blu scuro delle schede quiz (modello Spagnolo); la verifica finale (54:23) idem.
+- [P1 61:58] MIGLIORIA (lieve) · scheda «Fine della prima parte»: il logo in alto a sinistra mostra un artefatto a barre verticali durante la transizione.
+- [P1 45:17, P2 12:46] MIGLIORIA (lieve) · approfondimenti con immagine piccola in colonna destra (distintivo NSDAP, manifesto di propaganda) e didascalia minuscola.
+- [P2 54:21-54:51] nota · tra la sigla finale (54:36) e «Compito 1 di 4» (54:51) l'intro «Compiti» di ~3,5 s non è stata campionata: da non dare per mancante.
+VERIFICATO: durate = pagina (P1 3726,8 s; P2 3346,0 s); LUFS −16,8/−16,8, picchi −2,0/−2,3; nessuna pausa muta oltre 2,5 s in entrambe, nessuna scheda bianca, nessuna schermata ferma oltre 3 min (controllo rapido OK per P1 e P2); soste Q1–Q4 (P1) e Q5–Q8 + VF (P2) tutte sulla scheda QUIZ/VERIFICA giusta; nessuna spunta/risposta; copertina col titolo esatto, nessun riquadro docente fino all'inizio della voce, riquadro 4:3 con fascia gialla e nome solo lì; piè di pagina «STORIA · Pagina N»; niente numero di lezione; fondo bianco; max 3 card per slide; pillole di ripasso con voce a evidenziazione; approfondimenti (P1 arg. 3, P2 arg. 5, 8); glossario P1; spiegone di P2 subito dopo la sigla e coerente con P1; ripasso finale; sigla finale con avviso dei diritti (P1 e P2); compiti 4 + riga finale «Svolgi i compiti… Consegna» in P2; nessun nome del docente fuori dalla fascia.
+NON VERIFICATO: tagli a metà frase, timbro e sincronismo, voce Kore (pronuncia di Gleichschaltung, Mein Kampf, Reichstag, Lebensraum), bordo giallo con trascrizione, ramo per ramo delle mappe, quiz e verifica (contenuti), sottotitoli.
+
+---
+
+RIGA: Storia V · Lez. 11 · L'URSS di Stalin (1924-1939) · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 39:51-40:06] MIGLIORIA · sigla finale con avviso dei diritti non vista: dopo il glossario (38:56) c'è la scheda «Per oggi è tutto · Ora tocca a te: verifica finale e compiti» (39:51), la scheda Verifica finale (39:58) e l'intro «Compiti» (40:06, con «Ora tocca a te»); non compare nessuna scheda con «© Centro Studi Telesio…». Compiti presenti e corretti (4 esercizi, bordo giallo, riga finale «Svolgi i compiti… Consegna»).
+- [P1 38:56-39:51] MIGLIORIA (da verificare) · ripasso finale argomento per argomento e mappa finale della lezione non visti tra il glossario («Altre parole da ricordare», 3 voci) e «Per oggi è tutto»; la struttura non ha alcuna scheda «RIPASSO FINALE». Potrebbero sfuggire al campionamento (~1,7 min).
+- [P1 intera] MIGLIORIA (da verificare) · una sola mappa del docente vista, per l'argomento 1 («Come giunge al potere assoluto Stalin?», 7:47); nessuna mappa per gli argomenti 2–6 nei fotogrammi.
+VERIFICATO: durata video = pagina (2491,8 s); LUFS −16,0, picco −1,1, nessuna pausa muta oltre 2,5 s, nessuna scheda bianca, nessuna schermata ferma oltre 3 min (controllo rapido OK); soste Q1–Q6 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica finale · L'URSS di Stalin (1924-1939)», nessuna spunta/risposta; copertina col titolo esatto e sigla URSS rispiegata («URSS: Unione delle Repubbliche Socialiste Sovietiche»), nessun riquadro docente prima che parli, riquadro 4:3 con fascia gialla e nome solo lì; piè di pagina «STORIA V · Pagina N»; niente numero di lezione; fondo bianco; max 2 card per slide, card intere con bordo giallo; per ogni argomento scheda titolo, docente, approfondimento (arg. 2, 3, 4, 6), pillola di ripasso («0N · PILLOLA DI RIPASSO») e quiz; glossario; intro «Compiti»; compiti 4.
+NON VERIFICATO: tagli a metà frase, timbro e sincronismo labiale, voce Kore (pronuncia di Holodomor, Komsomol, Stachanov, Molotov-Ribbentrop, nome del docente), bordo giallo con la trascrizione, ramo per ramo della mappa, contenuto di quiz/verifica, dimensione esatta dei caratteri, sottotitoli.
+
+---
+
+RIGA: Storia V · Lez. 12 · L'Europa e il mondo negli anni Trenta · Parti: 2 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 0:20-3:45] MIGLIORIA · l'introduzione del docente sulla copertina dura ~3 min 25 s (copertina dal 0:20, scheda titolo del primo argomento a 3:45): oltre il limite di 3 minuti; la slide degli argomenti non è separata (la lista è già nella copertina).
+- [P1 4:43-6:00] MIGLIORIA · una sola card evidenziata/slide invariata per ~77 s (fermi_oltre_30s); nel foglio 4:17 nessuna card accesa e 6:00 card 1.
+- [P1 28:20, 41:05; P1 28:20 titolo] MIGLIORIA (lieve) · il titolo «La guerra civile spagnola (1936-1939)» va a capo spezzando l'intervallo di date («(1936-» / «1939)») sulla scheda titolo e sulla scheda quiz Q4.
+- [P1 38:39] MIGLIORIA · nella slide «Leggere la carta» la cartina della Spagna è piccola e poco nitida (scritte illeggibili, QR code visibile nell'angolo dell'immagine del docente).
+- [P1 40:18] MIGLIORIA (lieve) · mappa «Come si svolge la guerra civile di Spagna?»: la legenda in alto a destra ha 4 voci (manca «date e sequenze»); titolo preceduto da un quadratino arancione. Mappa per gli altri argomenti non vista (da verificare).
+- [P2 22:41-24:01] MIGLIORIA · slide con due card entrambe spente e docente per ~80 s (fermo 80 s da struttura, confermato a 23:11).
+- [P2 26:57] MIGLIORIA (lieve) · glossario con 9 voci su una sola scheda e definizioni in corpo molto piccolo (≈ sotto i 28 px a 1080p): quasi un muro di testo.
+- [P2 28:25] MIGLIORIA (da verificare) · scheda «Grazie per l'attenzione» vista a 28:25 senza la riga dell'avviso dei diritti (nelle altre lezioni è visibile in questo punto); intro «Compiti» di ~3,5 s non campionata tra 28:25 e 28:40; ripasso finale e mappa finale della lezione non visti.
+VERIFICATO: durate = pagina (P1 2473,8 s; P2 1805,3 s); LUFS −16,5/−16,4, picchi −2,4/−2,6; nessuna pausa muta, nessuna scheda bianca, nessuna schermata ferma oltre 3 min (controllo rapido OK entrambe); soste Q1–Q4 (P1) e Q5, Q6 + VF (P2) sulle schede giuste; nessuna spunta/risposta; copertina col titolo esatto senza riquadro docente fino all'inizio della voce, riquadro 4:3 con fascia gialla e nome solo lì; piè di pagina «STORIA · Pagina N»; niente numero di lezione; fondo bianco; max 2–3 card per slide, card intere; P1: approfondimenti (arg. 2, 3, 4), pillole, mappa dell'argomento 4 costruita a rami, quiz, chiusura «Grazie per l'attenzione» con avviso dei diritti; P2: spiegone dopo la sigla (arg. 1, 3, mappa della guerra di Spagna), approfondimenti, pillola 6, glossario, verifica, compiti 4 con riga finale «Svolgi i compiti… Consegna», sigla finale.
+NON VERIFICATO: tagli a metà frase, timbro e sincronismo, voce Kore (pronuncia di Piłsudski, Salazar, Anschluss, Appeasement, Molotov-Ribbentrop), bordo giallo con trascrizione, spiegone: argomento 2 non visto nei fotogrammi, ramo per ramo delle mappe, contenuto di quiz/verifica, sottotitoli.
+
+---
+
+RIGA: Storia V · Lez. 13 · La seconda guerra mondiale · Parti: 3 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 1:01-3:03 e 1:30] MIGLIORIA · nella copertina con il docente il riquadro è piccolo e senza fascia gialla con il nome (la fascia compare solo dalle slide in poi, 5:05); riquadro non conforme al modello 4:3 con fascia gialla.
+- [P1 3:06] MIGLIORIA · pausa muta di 2,7 s sulla scheda «Di cosa parliamo» (controllo rapido).
+- [P2 1:32] MIGLIORIA · pausa muta di 2,7 s sulla scheda «Di cosa parliamo» (Parte 2).
+- [P1 29:32; P2 7:40, 20:48, 31:46; P3 8:07, 33:40, 47:36] MIGLIORIA · immagini del docente piccole in slide o approfondimenti, con scritte/legende illeggibili (cartine dell'Europa, della Libia, del Pacifico; foto con didascalia minuscola; nella cartina di P1 29:32 è visibile anche un QR code).
+- [P3 53:06-53:54] MIGLIORIA (da verificare) · ripasso finale e mappa finale della Parte 3 non visti: P1 (47:44, 48:29) e P2 (50:55, 51:40-52:27) chiudono con «RIPASSO FINALE» e mappa finale, in P3 dopo il glossario (52:15, «Pagina 3 di 3») si passa alla verifica (53:54); la finestra 52:15–54:04 non è stata campionata.
+- [P3 54:04-54:19] nota · l'intro «Compiti» di ~3,5 s non è stata vista (sigla finale con diritti a 54:04, poi «Domanda 1»); non campionata, non dichiarata mancante.
+VERIFICATO: durate = pagina (P1 2934,1 s; P2 3155,0 s; P3 3344,1 s); LUFS −16,1 in tutte, picchi −1,6/−1,3/−2,0; pause mute solo le due da 2,7 s; nessuna scheda bianca, nessuna schermata ferma oltre 3 min; soste Q1–Q3 (P1), Q4–Q7 (P2), Q8–Q11 + VF (P3) tutte sulla scheda QUIZ/VERIFICA giusta col titolo giusto, nessuna spunta/risposta; copertina col titolo esatto, nessun riquadro docente prima che parli (0:20/0:45); sigle rispiegate (URSS, USA nella copertina e in «Di cosa parliamo» di P2); nome del docente solo nella fascia; piè di pagina «STORIA V · Pagina N»; niente numero di lezione; fondo bianco nelle slide, schede in blu scuro; max 3 card per slide, card intere con bordo giallo; P2 e P3 si aprono con lo spiegone («Ripasso · prima/seconda parte») con immagini e mappe della Parte precedente, subito dopo la sigla; approfondimenti animati e pillole («Pillola di storia / Ripasso») per ogni argomento; mappe del docente costruite ramo per ramo con legenda BES in alto a destra (P1 48:29, P2 51:40–52:27, P3 19:44); glossario in P1 e P3; chiusura di P1 e P2 con «Grazie per l'attenzione» e avviso dei diritti; P3: sigla finale con diritti e compiti 4 (con parole evidenziate) + riga «Svolgi i compiti… Consegna».
+NON VERIFICATO: tagli a metà frase, timbro e sincronismo, voce Kore (pronuncia di Blitzkrieg, Luftwaffe, Barbarossa, Wannsee, Zyklon B, nome del docente), bordo giallo con trascrizione, contenuto di quiz/verifica, dimensione esatta dei caratteri, sottotitoli.
+
+---
+
+RIGA: Storia V · Lez. 14 · La guerra fredda (1945-1961) · Parti: 2 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 18:58] MIGLIORIA · pausa muta di 4,2 s sulla mappa «Qual è il nuovo clima internazionale dopo la guerra?» (oltre 2,5 s)
+- [P1 23:22] MIGLIORIA · slide pag. 7 (Il Bipolarismo): il testo della card esce dal bordo in basso («Stato.» sopra il piè di pagina), sovrapposizione lieve
+- [P1 27:26, 39:38, 41:40] MIGLIORIA · immagini del docente (cartina Europa 1946, divisione Germania) con didascalie interne illeggibili/piccole nel 720p
+- [P2 16:29] MIGLIORIA · pausa muta 2,6 s (sulla scheda «Pillola di ripasso – argomento 5»)
+- [P2 29:19] MIGLIORIA · pausa muta 4,0 s sulla mappa «Qual è la situazione dell'Europa…»
+- [P2 45:24] MIGLIORIA · pausa muta 4,2 s sulla mappa «Come si estende la guerra fredda in Asia?»
+- [P2 47:53] MIGLIORIA · pausa muta 3,4 s sulla scheda «Verifica di sbarramento»
+- [P2 21:40–25:47] MIGLIORIA · argomento 6 (blocco orientale): titolo slide «Tensioni ed evoluzioni negli Anni Cinquanta» e Parole chiave (Maccartismo, Rosenberg, Rollback…) sono dell'argomento 5, non pertinenti alla Destalinizzazione
+- [P2 17:32–19:36] MIGLIORIA · stessa slide (pag. 8, prima card accesa) ferma ~2 min, una card sola oltre 60 s
+- [P2 31:59–34:03] MIGLIORIA · slide pag. 14 ferma ~2:50 con le due card entrambe attenuate (nessuna card accesa)
+- [P2 fine] MIGLIORIA · dopo la Verifica non si vede la sigla finale con avviso dei diritti né l'intro «Compiti» di ~3,5 s: dalla Verifica (47:51) si passa direttamente ai compiti (compiti presenti: 4 + riga «Svolgi i compiti…»)
+VERIFICATO: durata video = pagina (P1 2927, P2 2972); soste Q1-Q3 (P1) e Q4-Q7 + VF (P2) tutte sulla scheda quiz/verifica giusta; nessuna risposta mostrata; LUFS −15,9/−16,0, picco −1,1; nessun nome del docente nel piè di pagina né nelle animazioni; nessun numero di lezione; fondo bianco; schede blu a tutto schermo; riquadro Mazzotti 4:3 con fascia gialla; copertina con titolo esatto, senza riquadro nell'intro; spiegone presente in apertura P2; glossario, ripasso finale, mappe BES con legenda, pillole, approfondimenti presenti; compiti 4 in P2 (0 in P1 = normale); nessuna scheda bianca vuota.
+NON VERIFICATO: tagli a metà frase del docente, sincrono labbra, qualità/pronuncia voci Kore, timbro, contenuto delle domande dei quiz e della verifica, sottotitoli, dispensa/PDF mappe; mappa per ramo (solo fermo immagini); presenza di mappe per tutti gli argomenti (non si può sapere se il docente le ha fatte).
+
+---
+
+RIGA: Storia V · Lez. 15 · La decolonizzazione (1945-1975) · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 fine, dopo 60:53] MIGLIORIA · manca la sigla finale con l'avviso dei diritti: dopo il Riepilogo finale (60:30) c'è l'intro «Compiti» (60:45) e i compiti, ma nessuna sigla finale del kit
+- [P1 40:09] MIGLIORIA · immagine della cartina dell'Africa (arg. 7) troppo grande per la card: nomi dei Paesi tagliati ai bordi (Burundi, Seychelles, «atoriale», «ga»), immagine tagliata
+- [P1 47:55] MIGLIORIA · cartina del Medio Oriente piccola, didascalie del docente illeggibili
+- [P1 9:04, 58:17, 60:30, 60:45, 60:37] MIGLIORIA · schede di Ripasso («RIPASSO» con onda), Riepilogo finale, Compiti e Verifica finale hanno una grafica diversa (sfondo con bagliore, grande scritta) da quiz e «Pillola di storia» (24:36, 29:47, 42:44): stile non uniforme nella stessa lezione
+- [P1 16:50, 37:34] MIGLIORIA · slide «L'indipendenza dell'India» e «L'apartheid in Sudafrica» (etichetta APPROFONDIMENTO) senza riquadro del docente né Parole chiave, con ampio vuoto nella metà inferiore
+- [P1] MIGLIORIA · nel foglio non compare nessuna mappa del docente né mappa finale: se il docente ne ha fatte per questa lezione mancano (non verificabile da qui)
+VERIFICATO: durata video = pagina (3730,9 s = 62 min, una sola Parte); soste Q1-Q10 e VF tutte sulle schede quiz/verifica giuste con titolo dell'argomento; nessuna risposta mostrata; LUFS −16,0, picco −1,7, nessuna pausa muta oltre 2,5 s, nessuna schermata ferma oltre 3 min (copertina 0:34–2:12 con docente che parla); nessun nome del docente nel piè di pagina o nelle animazioni; nessun numero di lezione; fondo bianco; riquadro Mazzotti 4:3 con fascia gialla; copertina con titolo esatto, senza riquadro prima che parli; al massimo 3 card; 10 argomenti con ripasso e quiz; glossario (OCR a 58:14) e riepilogo finale presenti; verifica; compiti 4 + riga «Svolgi i compiti…».
+NON VERIFICATO: tagli a metà frase, sincrono, voci Kore e pronuncia, timbro, contenuti dei quiz/verifica, approfondimenti animati (non visibili nei 24 fotogrammi), sottotitoli, dispensa/mappe PDF.
 
 ---
 
