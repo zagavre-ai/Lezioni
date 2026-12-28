@@ -61,3 +61,33 @@ Nessuno: la lezione dura 53,7 min e sta in una sola Parte.
 - Verifica di sbarramento: 5 domande dal file Excel, test funzionale sulla piattaforma non fatto.
 - Controllo dell'agente separato (§11): vedi sotto.
 - Dispensa non riconfrontata pagina per pagina con il video.
+
+## Correzioni 28/12 (immagini deformate) · consegna `_v2`
+**Difetto (BLOCCANTE, Sara 28/12 21:30):** la copertina `IMG_COPERTINA.png` (1376×768) e gli 8 acquerelli degli approfondimenti erano stirati in un riquadro quasi quadrato, quindi schiacciati (figure strette e alte).
+
+**Cosa ho fatto (solo le 9 scene toccate, resto del video intatto):**
+- Misurato per ogni immagine il rapporto larghezza/altezza del disegno nel video (riquadro bianco della scheda) e confrontato con il file originale `scambio/moda-economia-III-IV-lez05/img/*.png` (ramo `voci-…`). Misura sul contenuto (pixel più scuri di 200/255, stesso criterio su originale e video), a regime, cioè dopo lo zoom lento iniziale.
+- Rifatte le 9 scene (copertina + A1…A8, tempi e dissolvenze identici): nel riquadro bianco della scheda ho rimesso l'immagine originale (alta risoluzione, 1376×768) con le **proporzioni originali, contain, margine bianco, mai stretch né taglio**; stessa animazione di zoom lento (0,86→1 in circa 10 s) e stesse dissolvenze di prima. Grafica, card, testi, piè di pagina: non toccati (riquadro e immagine sono stati sostituiti solo dentro la scheda bianca).
+- Audio **copiato senza toccarlo** (md5 del flusso audio identico al v1); nessuna voce nuova; vtt, timeline e compiti invariati.
+- Ricodificati solo i tratti toccati (9 tratti da 34–78 s tra due fotogrammi chiave, x264 veryfast CRF 19, maxrate 16M, bufsize 32M, livello 4.0 come l'originale), il resto è copia dei pacchetti originali (fotogrammi fuori dai tratti identici all'originale bit a bit: verificato con PSNR 138 dB = identici su 20 istanti campione, e timestamp di tutti i 96.711 pacchetti identici a v1).
+
+**Misure rapporto L/A dell'immagine nel video (originale / prima / dopo, scarto sull'originale):**
+
+| Immagine | originale | prima (v1) | dopo (v2) |
+|---|---|---|---|
+| Copertina | 0,744 | 0,399 (−46,3%) | 0,745 (+0,1%) |
+| A1 livelli del prodotto | 2,163 | 1,191 (−44,9%) | 2,169 (+0,3%) |
+| A2 assortimento | 1,169 | 0,671 (−42,6%) | 1,169 (−0,1%) |
+| A3 stili | 1,747 | 0,974 (−44,2%) | 1,741 (−0,4%) |
+| A4 collezione | 1,310 | 0,755 (−42,4%) | 1,302 (−0,6%) |
+| A5 ciclo di vita | 3,302 | 1,738 (−47,4%) | 3,306 (+0,1%) |
+| A6 marchio | 2,391 | 1,324 (−44,7%) | 2,384 (−0,3%) |
+| A7 brand equity | 1,145 | 0,726 (−36,6%) | 1,146 (+0,0%) |
+| A8 co-branding | 0,906 | 0,545 (−39,8%) | 0,909 (+0,3%) |
+
+Tutte entro il 3% (massimo scarto dopo: 0,6%). Prima: tutte tra −36% e −47%, cioè deformate. Nota: il «L/A» è del contenuto del disegno (il bordo del bianco dell'immagine non si vede), non del file intero; il file intero ha sempre 1,792.
+
+**Verificato:** durata 3223,717 s e 96.711 fotogrammi uguali al v1 (decodifica completa senza errori); 1920×1080, 30 fps; 271 MB (sotto i 400 MB); audio identico bit a bit (−16,7 LUFS, −2,2 dBTP come prima); `controllo_rapido.py` **ESITO OK** su `Economia_Lez5_Parte1_1080p_v2.mp4` (pause mute: nessuna, nome docente nel piè di pagina: nessuno, schede con fasce: nessuna, schermate ferme >3 min: nessuna); foglio dei fotogrammi guardato (`foglio_fotogrammi_Economia_Lez5_Parte1_1080p_v2.jpg`), le tre schede di approfondimento e la copertina in vista sono proporzionate; guardati a occhio anche i 9 fotogrammi a regime (nessun residuo del vecchio disegno ai bordi della scheda); SPS identico all'originale (livello 4.0), quindi la giunzione tra pacchetti originali e nuovi è regolare.
+**Non verificato:** non ho riguardato ogni fotogramma delle dissolvenze (sono 9 fotogrammi all'inizio e alla fine di ogni scena, campionati a occhio solo sulla copertina e A1; nella copertina l'ingresso è una dissolvenza dalla sigla: nei primi 0,3 s il riquadro della sigla è fermo mentre dissolve); l'ascolto del video; non ho rifatto dispensa e PDF delle mappe (le rifà la chat delle dispense dal video finale: le versioni in questa cartella mostrano ancora le immagini deformate); non ho ricontrollato il resto del video (Economia 5 non aveva altri difetti dichiarati in B2: restano i dubbi di B2 sul timbro −7,8/−7,5 dB e le voci A8/P8 con nomi stranieri sbagliati, non toccati qui).
+Nessuna nuova immagine né voce richiesta alla master: gli originali c'erano tutti (9 file 1376×768 in `img/`).
+Script usati, per riproducibilità: `correzioni_28_12/` (fix05.py, assemble.py, misura.py).

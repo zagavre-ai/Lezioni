@@ -1,0 +1,497 @@
+{
+ "materia": "Economia e marketing delle aziende della moda",
+ "titolo": "Prodotto · Parte 1",
+ "durata_s": 3223.72,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Il concetto di prodotto",
+   "inizio_s": 38.698,
+   "quiz_s": 358.678
+  },
+  {
+   "n": 2,
+   "titolo": "Il product mix",
+   "inizio_s": 362.078,
+   "quiz_s": 605.755
+  },
+  {
+   "n": 3,
+   "titolo": "Il prodotto moda",
+   "inizio_s": 609.155,
+   "quiz_s": 990.527
+  },
+  {
+   "n": 4,
+   "titolo": "Sviluppo della collezione e innovazione",
+   "inizio_s": 993.927,
+   "quiz_s": 1490.486
+  },
+  {
+   "n": 5,
+   "titolo": "Il ciclo di vita del prodotto",
+   "inizio_s": 1493.886,
+   "quiz_s": 1816.203
+  },
+  {
+   "n": 6,
+   "titolo": "La marca e i suoi elementi",
+   "inizio_s": 1819.603,
+   "quiz_s": 2397.082
+  },
+  {
+   "n": 7,
+   "titolo": "Brand equity e tipologie di marca",
+   "inizio_s": 2400.482,
+   "quiz_s": 2681.328
+  },
+  {
+   "n": 8,
+   "titolo": "Co-branding e dual branding",
+   "inizio_s": 2684.728,
+   "quiz_s": 2978.344
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Il concetto di prodotto",
+   "items": [
+    {
+     "p": "Quali sono le quattro leve fondamentali del marketing mix?",
+     "a": "Prodotto, prezzo, promozione e distribuzione",
+     "w": [
+      "Prodotto, marca, qualità e design",
+      "Prezzo, marca, garanzia e consegna",
+      "Distribuzione, stile, colore e comfort"
+     ],
+     "ref": "Il prodotto costituisce una delle quattro leve fondamentali delle politiche di marketing mix, insieme a prezzo, distribuzione e promozione."
+    },
+    {
+     "p": "Che cosa descrive il prodotto essenziale?",
+     "a": "L'utilità o beneficio essenziale offerto al consumatore",
+     "w": [
+      "Il vantaggio integrato da design, confezione, marca e qualità",
+      "I servizi come garanzia, assistenza post vendita e consegna",
+      "I beni acquistati frequentemente a basso costo"
+     ],
+     "ref": "Prodotto essenziale: è costituito dall'utilità o beneficio essenziale offerto al consumatore."
+    },
+    {
+     "p": "Quale tra questi è un servizio integrativo del prodotto aumentato?",
+     "a": "L'assistenza post vendita",
+     "w": [
+      "Il colore",
+      "La confezione",
+      "La marca"
+     ],
+     "ref": "Prodotto aumentato: include il beneficio essenziale ed effettivo insieme a servizi integrativi quali garanzia, assistenza post vendita e consegna."
+    },
+    {
+     "p": "Come sono i prodotti grocery?",
+     "a": "Beni di largo consumo poco costosi, acquistati con frequenza e con il minimo sforzo",
+     "w": [
+      "Beni a prezzo elevato, acquistati raramente",
+      "Beni acquistati dopo un confronto tra marche",
+      "Beni che includono servizi come la garanzia"
+     ],
+     "ref": "Prodotti grocery: beni di largo consumo poco costosi, acquistati frequentemente con il minimo sforzo d'acquisto."
+    },
+    {
+     "p": "Che cos'è la funzione supplementare di un prodotto?",
+     "a": "Elementi aggiuntivi che influenzano la decisione d'acquisto, come stile, qualità e colore",
+     "w": [
+      "Il soddisfacimento di un bisogno o di un desiderio",
+      "Il servizio di consegna",
+      "Il prezzo più elevato dei beni non grocery"
+     ],
+     "ref": "La funzione supplementare racchiude elementi aggiuntivi in grado di influenzare la decisione d'acquisto, come lo stile, la qualità, il modello, il colore, l'estetica e il prestigio."
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Il product mix",
+   "items": [
+    {
+     "p": "Che cos'è un item (articolo)?",
+     "a": "Una versione specifica di un prodotto, distinta per esempio per colore o taglia e identificata da un codice",
+     "w": [
+      "Un gruppo di beni accomunati dallo stesso bisogno",
+      "L'insieme di tutti i prodotti dell'impresa",
+      "Il numero medio di varianti di un prodotto"
+     ],
+     "ref": "Un articolo o item rappresenta una versione specifica di un prodotto, distinta per una caratteristica particolare come il colore o la taglia e identificata da un codice numerico o alfanumerico."
+    },
+    {
+     "p": "Che cos'è una linea di prodotti?",
+     "a": "Un gruppo di beni accomunati, per esempio, dallo stesso bisogno, dagli stessi canali distributivi o dallo stesso livello di prezzo",
+     "w": [
+      "Una versione specifica di un prodotto",
+      "L'insieme dei prodotti offerti dall'impresa sul mercato",
+      "Il codice che identifica un articolo"
+     ],
+     "ref": "Una linea di prodotti indica un gruppo di beni accomunati da caratteristiche quali la soddisfazione del medesimo bisogno, l'impiego degli stessi canali distributivi o l'appartenenza allo stesso livello di prezzo."
+    },
+    {
+     "p": "Con quali altri nomi si chiama il product mix?",
+     "a": "Gamma, assortimento o portafoglio prodotti",
+     "w": [
+      "Linea, item o articolo",
+      "Marca, marchio o brand",
+      "Ciclo, stagione o collezione"
+     ],
+     "ref": "Il product mix, chiamato anche gamma, assortimento o portafoglio prodotti, è l'insieme di tutti i prodotti offerti sul mercato da un'impresa."
+    },
+    {
+     "p": "Che cosa misura l'ampiezza del product mix?",
+     "a": "Il numero medio di linee di prodotto offerte dall'impresa",
+     "w": [
+      "Il numero medio di prodotti in ciascuna linea",
+      "Il numero medio di varianti di ogni prodotto",
+      "Il numero di item con lo stesso codice"
+     ],
+     "ref": "Ampiezza: numero medio di linee di prodotto offerte dall'impresa."
+    },
+    {
+     "p": "Che cosa misura la profondità?",
+     "a": "Il numero medio di varianti offerte per ogni singolo prodotto della linea",
+     "w": [
+      "Il numero medio di linee di prodotto",
+      "Il numero medio di prodotti per linea",
+      "Il prezzo medio dei prodotti della linea"
+     ],
+     "ref": "Profondità: numero medio di varianti offerte per ogni singolo prodotto all'interno della linea."
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · Il prodotto moda",
+   "items": [
+    {
+     "p": "Perché si dice che il capo d'abbigliamento ha una natura ibrida?",
+     "a": "Perché unisce funzioni pratiche di copertura e protezione a fattori sociali e personali",
+     "w": [
+      "Perché è prodotto con materiali diversi",
+      "Perché si vende solo a clienti di fasce di prezzo diverse",
+      "Perché dura sempre due stagioni"
+     ],
+     "ref": "Un capo d'abbigliamento possiede una natura ibrida che unisce funzioni pratiche di copertura e protezione a fattori sociali e personali."
+    },
+    {
+     "p": "Da che cosa dipende il successo di una collezione?",
+     "a": "Dalla sinergia tra le capacità creative dello stilista e le capacità dei manager aziendali",
+     "w": [
+      "Soltanto dalla creatività dello stilista",
+      "Soltanto dal prezzo di vendita",
+      "Dal numero di stagioni del ciclo di vita"
+     ],
+     "ref": "Il successo nella realizzazione di una collezione dipende dalla sinergia tra le capacità creative dello stilista e le capacità dei manager aziendali nella gestione degli aspetti commerciali e di marketing."
+    },
+    {
+     "p": "Quale classificazione distingue lo stile formale o classico dallo stile informale o casual?",
+     "a": "La classificazione per tipologia stilistica",
+     "w": [
+      "La classificazione per utilizzatore o funzione d'uso",
+      "La classificazione per occasioni d'uso",
+      "La classificazione per fascia di prezzo"
+     ],
+     "ref": "Classificazione per tipologia stilistica: stile formale o classico e stile informale o casual."
+    },
+    {
+     "p": "Quale linea del gruppo Armani si rivolge a uomini e donne dal gusto classico?",
+     "a": "Giorgio Armani",
+     "w": [
+      "Emporio Armani",
+      "Armani Exchange",
+      "Nessuna: tutte le linee hanno lo stesso target"
+     ],
+     "ref": "Giorgio Armani è rivolta a uomini e donne dal gusto classico che cercano serietà ed eleganza."
+    },
+    {
+     "p": "Quali sono le occasioni d'uso del bene moda?",
+     "a": "Giorno, lavoro, occasioni importanti o eleganti e tempo libero",
+     "w": [
+      "Uomo, donna e bambino",
+      "Esterno, intimo e pratico per lo sport",
+      "Formale, classico e casual"
+     ],
+     "ref": "Classificazione per occasioni d'uso: abbigliamento da giorno, lavoro, occasioni importanti o eleganti e tempo libero."
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Sviluppo della collezione e innovazione",
+   "items": [
+    {
+     "p": "In quale fase del rischio innovativo si individuano i fattori a cui il consumatore dà valore?",
+     "a": "La fase di previsione",
+     "w": [
+      "La fase di progettazione",
+      "La fase di comunicazione",
+      "La fase di prototipazione"
+     ],
+     "ref": "Fase di previsione, legata alla corretta individuazione dei fattori a cui il consumatore attribuisce valore come novità, stile, eleganza e comfort."
+    },
+    {
+     "p": "Che cosa può generare rischio nella fase di progettazione?",
+     "a": "Il contrasto tra i vincoli economici e le esigenze creative degli stilisti",
+     "w": [
+      "La difficoltà di trasmettere le caratteristiche del prodotto",
+      "L'errata individuazione dei fattori di valore",
+      "Il calo delle vendite nella fase di declino"
+     ],
+     "ref": "Fase di progettazione, dovuta al possibile contrasto tra i vincoli economici definiti dal personale commerciale e le esigenze creative degli stilisti."
+    },
+    {
+     "p": "Da chi è guidato il processo creativo e innovativo?",
+     "a": "Dagli stilisti",
+     "w": [
+      "Dai manager delle vendite",
+      "Dall'imprenditore",
+      "Dall'ufficio grafico"
+     ],
+     "ref": "Processo creativo e innovativo, focalizzato sulle componenti estetiche e guidato dagli stilisti."
+    },
+    {
+     "p": "Quali sono le due macro-fasi del percorso complessivo di una collezione?",
+     "a": "Ideazione e industrializzazione",
+     "w": [
+      "Previsione e comunicazione",
+      "Introduzione e declino",
+      "Creazione e distribuzione"
+     ],
+     "ref": "Il percorso complessivo si suddivide nelle due macro-fasi di ideazione e industrializzazione."
+    },
+    {
+     "p": "Che cosa sviluppa il reparto modellistica nella prototipazione?",
+     "a": "La scheda tecnica e il cartamodello",
+     "w": [
+      "Le stampe e le etichette",
+      "Le cartelle colori",
+      "L'analisi delle tendenze"
+     ],
+     "ref": "Prototipazione: il reparto modellistica sviluppa la scheda tecnica e il cartamodello per realizzare il capo campione prototipo."
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz 5 · Il ciclo di vita del prodotto",
+   "items": [
+    {
+     "p": "Che cosa rappresenta il ciclo di vita del prodotto?",
+     "a": "L'andamento tipico delle vendite di un bene nel corso del tempo",
+     "w": [
+      "L'insieme di tutti i prodotti dell'impresa",
+      "La durata della garanzia",
+      "Il numero di stagioni di una collezione"
+     ],
+     "ref": "Il ciclo di vita del prodotto rappresenta l'andamento tipico delle vendite di un bene nel corso del tempo."
+    },
+    {
+     "p": "Quale fase ha vendite modeste, elevati investimenti promozionali e profitti negativi o esigui?",
+     "a": "L'introduzione",
+     "w": [
+      "Lo sviluppo",
+      "La maturità",
+      "Il declino"
+     ],
+     "ref": "Introduzione: ingresso sul mercato, vendite modeste, elevati investimenti promozionali e margini di profitto negativi o esigui."
+    },
+    {
+     "p": "Che cosa caratterizza la maturità?",
+     "a": "Stabilizzazione delle vendite e forte concorrenza di prezzo",
+     "w": [
+      "Vendite in rapido aumento e profitti in crescita",
+      "Rapida riduzione di vendite e profitti",
+      "Vendite modeste e margini negativi"
+     ],
+     "ref": "Maturità, periodo di stabilizzazione delle vendite con forte concorrenza di prezzo."
+    },
+    {
+     "p": "Che cos'è la rivitalizzazione del bene?",
+     "a": "Un intervento di restyling o riposizionamento per non uscire dal mercato nella fase di declino",
+     "w": [
+      "L'uscita dal mercato dopo il declino",
+      "L'aumento degli investimenti promozionali in introduzione",
+      "La creazione di una nuova marca"
+     ],
+     "ref": "Qualora l'impresa decida di non uscire dal mercato durante la fase di declino, è possibile attuare una rivitalizzazione del bene attraverso interventi di restyling o riposizionamento."
+    },
+    {
+     "p": "Quale ciclo è tipico dei prodotti continuativi e basici che non subiscono la stagionalità?",
+     "a": "Il ciclo lungo",
+     "w": [
+      "Il ciclo normale",
+      "Il ciclo breve",
+      "Il ciclo di declino"
+     ],
+     "ref": "Ciclo lungo, tipico dei prodotti continuativi e basici che non subiscono la stagionalità."
+    }
+   ]
+  },
+  "Q6": {
+   "title": "Quiz 6 · La marca e i suoi elementi",
+   "items": [
+    {
+     "p": "Che cos'è la marca?",
+     "a": "Un nome, un termine, un simbolo o un disegno che identifica un prodotto distinguendolo dai concorrenti",
+     "w": [
+      "Un gruppo di prodotti con lo stesso prezzo",
+      "Il valore economico di un'impresa",
+      "Il servizio di assistenza dopo la vendita"
+     ],
+     "ref": "La marca rappresenta un nome, un termine, un simbolo o un disegno in grado di identificare un prodotto distinguendolo dai concorrenti."
+    },
+    {
+     "p": "Quale funzione svolge la marca per i produttori?",
+     "a": "Semplifica la gestione del prodotto e lo tutela legalmente contro la contraffazione",
+     "w": [
+      "Riduce i tempi di scelta del consumatore",
+      "Garantisce un livello di qualità ai clienti",
+      "Fissa il prezzo di vendita"
+     ],
+     "ref": "Funzioni per i produttori: semplifica la gestione del prodotto, garantisce tutela legale contro la contraffazione e sviluppa la brand equity."
+    },
+    {
+     "p": "Che cos'è il logotipo?",
+     "a": "La grafia della marca",
+     "w": [
+      "Il carattere tipografico usato",
+      "Il concept che definisce i valori di fondo",
+      "Il simbolo grafico"
+     ],
+     "ref": "Il logotipo ne caratterizza la grafia; il font è il carattere tipografico."
+    },
+    {
+     "p": "Che cosa sono i simboli astratti?",
+     "a": "Forme geometriche o concettuali prive di un richiamo diretto a oggetti della realtà",
+     "w": [
+      "Immagini riconducibili a elementi naturali, animali o oggetti concreti",
+      "Il nome distintivo della marca",
+      "I colori istituzionali del marchio"
+     ],
+     "ref": "Simboli astratti: forme geometriche o concettuali prive di un richiamo diretto a oggetti della realtà."
+    },
+    {
+     "p": "Che cosa richiama il colore rosso nel marchio?",
+     "a": "Passione ed energia",
+     "w": [
+      "Purezza ed eleganza",
+      "Formalità e prestigio",
+      "Natura e freschezza"
+     ],
+     "ref": "Rosso richiama passione ed energia."
+    }
+   ]
+  },
+  "Q7": {
+   "title": "Quiz 7 · Brand equity e tipologie di marca",
+   "items": [
+    {
+     "p": "Che cos'è la brand equity?",
+     "a": "La capacità del brand di conquistare preferenza, fedeltà e consenso del consumatore",
+     "w": [
+      "La grafia della marca",
+      "Il numero di linee di prodotto",
+      "La garanzia offerta con il prodotto aumentato"
+     ],
+     "ref": "La brand equity indica la capacità del brand di conquistare la preferenza, la fedeltà e il consenso del consumatore."
+    },
+    {
+     "p": "Quale componente della brand equity misura ciò che distingue la marca dai concorrenti?",
+     "a": "La differenziazione",
+     "w": [
+      "La rilevanza",
+      "La conoscenza",
+      "La stima"
+     ],
+     "ref": "Differenziazione: misura gli elementi distintivi per cui la marca si distingue dai concorrenti."
+    },
+    {
+     "p": "Che cosa esprime la stima?",
+     "a": "La considerazione, il rispetto e la fiducia accordati al brand",
+     "w": [
+      "Il grado di notorietà e familiarità",
+      "La capacità di soddisfare i bisogni reali",
+      "Gli elementi distintivi della marca"
+     ],
+     "ref": "Stima: valuta la considerazione, il rispetto e la fiducia accordati al brand."
+    },
+    {
+     "p": "Chi ha ideato, progettato e commercializzato la marca del produttore?",
+     "a": "L'impresa industriale, con la propria etichetta",
+     "w": [
+      "Le catene distributive",
+      "I grossisti",
+      "I dettaglianti"
+     ],
+     "ref": "Marca del produttore: ideata, progettata e commercializzata direttamente dall'impresa industriale con la propria etichetta."
+    },
+    {
+     "p": "Che cos'è la marca commerciale, detta anche private label?",
+     "a": "Una marca applicata da catene distributive, grossisti o dettaglianti sulle proprie collezioni",
+     "w": [
+      "Una marca ideata dall'impresa industriale",
+      "Una marca nata dall'unione di due marchi",
+      "Una marca senza nome e senza simbolo"
+     ],
+     "ref": "Marca commerciale: denominata anche private label, applicata direttamente da catene distributive, grossisti o dettaglianti sulle proprie collezioni di abbigliamento."
+    }
+   ]
+  },
+  "Q8": {
+   "title": "Quiz 8 · Co-branding e dual branding",
+   "items": [
+    {
+     "p": "Che cos'è il co-branding, o dual branding?",
+     "a": "La combinazione di due o più marchi per identificare un unico prodotto",
+     "w": [
+      "La vendita dello stesso prodotto con molti nomi",
+      "L'uscita di un marchio dal mercato",
+      "La copia di un marchio famoso"
+     ],
+     "ref": "Le imprese ricorrono a strategie di co-branding o dual branding, combinando due o più marchi per identificare un unico prodotto."
+    },
+    {
+     "p": "Che cosa permette di sfruttare il co-branding?",
+     "a": "La brand equity reciproca",
+     "w": [
+      "Il ciclo di vita del prodotto",
+      "Il costo delle materie prime",
+      "La stagionalità del mercato"
+     ],
+     "ref": "Tale scelta consente di sfruttare la brand equity reciproca."
+    },
+    {
+     "p": "Quale effetto ha il co-branding sul posizionamento?",
+     "a": "Migliora il posizionamento ed estende i segmenti di mercato",
+     "w": [
+      "Lo riduce a un solo segmento",
+      "Elimina la concorrenza",
+      "Aumenta rischi e investimenti"
+     ],
+     "ref": "Il co-branding consente di migliorare il posizionamento ed estendere il bacino di clienti verso nuovi segmenti."
+    },
+    {
+     "p": "Quale collaborazione ha rivisitato il raincoat, l'impermeabile in nylon nato nel 1965?",
+     "a": "DSquared2 e K-Way",
+     "w": [
+      "Armani e Samsung",
+      "Pinko e Citroën",
+      "Fiat 500 by Gucci"
+     ],
+     "ref": "Collaborazioni tra DSquared2 e K-Way per la rivisitazione del raincoat impermeabile in nylon nato nel 1965."
+    },
+    {
+     "p": "In che anno è stato ideato il celebre coccodrillo di Lacoste?",
+     "a": "1927",
+     "w": [
+      "1945",
+      "1965",
+      "1971"
+     ],
+     "ref": "Lacoste, il cui celebre coccodrillo ideato nel 1927 per il tennista René Lacoste esprime valori di fermezza, stabilità e perseveranza."
+    }
+   ]
+  }
+ }
+}
