@@ -17,10 +17,10 @@ Modello: Gonna (prof nel tondo ripulito, fascia gialla, card intere, mappe BES, 
 | Schermate ferme oltre 3 min | nessuna | nessuna |
 | Scatto jingle quiz (`controllo_jingle`) | 25 su 25 OK (scarto +0,005 s) | 25 su 25 OK (scarto +0,005 s) |
 
-Codifica: x264 veryfast CRF 19, AAC 192k 48 kHz, 30 fps, una sola codifica per Parte (i pezzi intermedi sono in CRF 14). Fotogrammi = durata × 30 (video 2543,53 s e 2416,93 s). Fogli dei fotogrammi guardati da me e da un agente separato leggero (§11): nessun difetto bloccante; le segnalazioni utili sono state corrette (sotto).
+Codifica: x264 veryfast CRF 19, AAC 192k 48 kHz, 30 fps, una sola codifica per Parte (i pezzi intermedi sono in CRF 14). Fotogrammi = durata × 30 (video 2466,03 s e 2339,43 s, misurati sul video finale; la riga precedente «2543,53 s e 2416,93 s» era di una versione vecchia e il 28/12 è stata corretta). Fogli dei fotogrammi guardati da me e da un agente separato leggero (§11): nessun difetto bloccante; le segnalazioni utili sono state corrette (sotto).
 
 ## 2. Divisione in Parti
-Totale circa 82 min (oltre 65), quindi due Parti, confermate dalla master: Parte 1 argomenti 1–5, Parte 2 con lo «spiegone» (ripasso Kore della Parte 1 con immagini e mappe) e argomenti 6–10. **Ogni Parte dura meno di 50 minuti (42,4 e 40,3):** il materiale della prof non basta per di più e non si è allungato né inventato nulla. La Parte 1 chiude con una scheda «Fine della Parte 1» (jingle finale), la Parte 2 con glossario, ripasso finale, mappa finale, verifica di sbarramento, sigla finale con avviso diritti, intro «Compiti» e compiti letti dalla voce Kore.
+Totale circa 82 min (oltre 65), quindi due Parti, confermate dalla master: Parte 1 argomenti 1–5, Parte 2 con lo «spiegone» (ripasso Kore della Parte 1 con immagini e mappe) e argomenti 6–10. **Ogni Parte dura meno di 50 minuti (41,1 e 39,0):** il materiale della prof non basta per di più e non si è allungato né inventato nulla. La Parte 1 chiude con una scheda «Fine della Parte 1» (jingle finale), la Parte 2 con glossario, ripasso finale, mappa finale, verifica di sbarramento, sigla finale con avviso diritti, intro «Compiti» e compiti letti dalla voce Kore.
 
 ## 3. Voce della prof: tagli, timbro, sincronia
 - Audio: filtro bassi 70 Hz, riduzione rumore leggera, −16 LUFS, picco ≤ −1 dBTP. Pause tra due frasi oltre 1,2 s accorciate a 0,6 s (12–27 per tutta la lezione; nessuna pausa originale oltre 2,5 s). Nessun taglio proposto oltre le pause: **non ho tagliato nulla di altro, quindi non c'è nulla da far decidere a Sara.**
@@ -130,3 +130,47 @@ Sulle scene la parte sinistra della slide (card) è sostituita dallo schema; tit
 Ogni argomento ha ora un solo quiz nella timeline (Q1…Q10, 4,0 s). Rigenerati sul video finale: `timeline_ParteN.json`, `scheda_pubblicazione_ParteN.json` (tempi di inizio argomento e quiz), `.vtt` (tutti i tempi spostati di 15,5 s per ogni scheda sostituita; nessuna riga di sottotitoli cadeva dentro le schede), sha256, foglio dei fotogrammi (guardato) e json del controllo rapido. Il quiz vero resta in `quiz_argomenti.json` (invariato) per la pagina.
 **Dispensa.** Le 50 pagine con domande e risposte sono sostituite da 10 pagine «Quiz · 5 domande» (uguali al video, con testo invisibile). Il numero stampato resta quello originale (da una scheda alla successiva ci sono ora 4 numeri in meno di pagine fisiche), quindi i numeri nel piè di pagina hanno dei salti. Controllato: nel PDF non resta nessuna pagina con «Domanda … di 5».
 **Non verificato.** Pronuncia e resto non toccati. Non ho riascoltato le schede nuove a orecchio (solo misurato il jingle). Il PDF delle mappe non cambia.
+
+## 12. Correzioni 28/12 (controllo B2) · video `_v2`
+Ripartito dal video consegnato (Parti 1 e 2 ricomposte dai pezzi, sha256 verificati). Non rifatto il montaggio: toccati solo i punti sotto. Parole della prof, voci Kore, quiz, mappe, durata e tempi (timeline, vtt, scheda) **invariati**.
+
+### Difetto 1 · [BLOCCANTE] Parte 1, 39:05–39:48 (2345–2388,6 s), approfondimento «Prezzo e posizionamento nella moda»: etichette gialle sovrapposte — CORRETTO
+- Prima: «fino a 10 volte la media» (da 2350,1 s) coperta da «fino a 5 volte» (da 2358,5 s), e l'etichetta toccava l'ultima card (bordo giallo) a 2364,8–2388 s.
+- Fatto: le due etichette sono ora **impilate dentro il riquadro dell'immagine** a sinistra (sotto il disegno), una sopra l'altra, senza toccare le card né il piè di pagina. Testo identico, stesso giallo #FFE600, stesso carattere (Bricolage Grotesque ExtraBold), ombra grigia; corpo ridotto del 15% perché «fino a 10 volte la media» entri nel riquadro. Stessi istanti di comparsa (con dissolvenza di 0,1 s). Il pezzo della card sotto le vecchie etichette è stato ricostruito (bordo e ombra della card 3 copiati dal tratto non coperto).
+- Ricodificata solo la finestra 2345,0–2388,6 s (1308 fotogrammi, x264 veryfast CRF 19, High@4.0, 30 fps), compresa tra due fotogrammi chiave; il resto del video è copiato senza ricodifica. Fotogrammi 73981 = durata × 30 (invariato). Dissolvenza finale a nero della scena mantenuta (le etichette sfumano con la scena).
+- Guardati i fotogrammi a 2351, 2362, 2380, 2388,4 e 2388,7 s del video finale: nessuna sovrapposizione.
+
+### Difetto 2 · [BLOCCANTE, dubbio] giunture docente → approfondimento (10): VERIFICATO — frasi intere; in 5 giunture mancava la coda dell'ultima vocale — CORRETTO dove c'era
+Originale della prof trovato nella release `moda-economia-III-IV-lez04` (zip «Lezione 6», video «Lezione 6 - Prezzo e distribuzione.mp4», non modificato).
+**Verifica (sì):** per ognuna delle 10 giunture ho allineato l'audio finale all'originale (correlazione dell'inviluppo 0,94–0,996 e della forma d'onda 0,92–0,998; scarto sub-millisecondo) e ho trascritto (Parakeet) 8 s prima del taglio nel finale e nell'originale: **le ultime parole coincidono in tutte le 10** (…«sarà abbassato», «…prezzo», «…produzione», «…vendita stesso», «…limiti di margine», «…prodotto realizzato», «…dell'impresa stessa», «…franchising stesso», «…private label», «…prodotto stesso»). Le frasi sono quindi intere e **il vtt non è sbagliato**: il tempo di fine dei suoi sottotitoli è solo più lungo (margine di lettura), non indica parole tagliate.
+**Ma l'audio finisce in silenzio digitale a livello di parlato** (nessuna dissolvenza: fino a 20 ms prima del taglio il livello è −19…−25 dB, come nell'originale), mentre nell'originale il suono continua oltre il taglio. Misura della coda mancante (livello RMS su 50 ms dell'originale, riportato al livello del finale):
+| Giuntura (tempo nel finale) | Coda dopo il taglio | Esito |
+|---|---|---|
+| P1 266,4 s («abbassato») | −31,8 / −36,6 / −38,9 dB (decadimento, circa 150 ms) | ripristinata |
+| P1 605,9 s («prezzo») | −38 dB (livello di rumore di fondo) | non toccata |
+| P1 1257,7 s («produzione») | −27 / −33 / −36 dB (circa 250 ms) | ripristinata |
+| P1 1950,5 s («stesso») | −32 / −34 dB (circa 100 ms) | ripristinata |
+| P1 2344,9 s («margine») | −40 dB (rumore di fondo) | non toccata |
+| P2 221,3 s («realizzato») | −41 dB (rumore di fondo) | non toccata |
+| P2 670,5 s («stessa») | **−24 / −25 dB** (circa 100 ms: ultima vocale quasi a livello di parlato, −21…−23 dB prima del taglio) | ripristinata |
+| P2 1151,8 s («stesso») | −42 dB (rumore di fondo) | non toccata |
+| P2 1398,9 s («label») | **−24 dB** (50 ms) poi −39 | ripristinata |
+| P2 1915,2 s («stesso») | −47 dB (rumore di fondo) | non toccata |
+**Correzione (5 giunture ripristinate):** la coda originale (stesso filtro passa-alto a 70 Hz del montaggio, livello adattato al finale per RMS su 150 ms, sfumatura incrociata di 10 ms sull'ultimo tratto del taglio e dissolvenza di 40 ms in coda) è stata **aggiunta nel silenzio** dopo la frase: 100–250 ms di sola voce della prof, senza spostare nulla (la durata e i tempi del video restano identici; nei 150–250 ms c'erano solo rumore di fondo o silenzio, e in un caso un fruscio a −34 dBFS). Verificato: il file differisce dal precedente solo in 5 finestre di 0,11–0,26 s; tutte le altre campionature sono identiche prima della ricodifica AAC. L'audio delle due Parti è stato ricodificato per intero in AAC 192k 48 kHz (una generazione in più, stessa codifica).
+Le 5 giunture non toccate hanno solo il decadimento del rumore di fondo (≤ −38 dB): secondo la regola «solo coda di decay → non toccare» non sono state modificate.
+**Non verificato:** ascolto a orecchio delle 5 giunture ripristinate (misurate e trascritte, non ascoltate); il suono della coda sopra l'inizio dell'approfondimento (la scena cambia nello stesso istante: la coda di 100–250 ms cade sui primi fotogrammi della nuova scena, a livello basso).
+
+### Difetto 3 · [MIGLIORIA segnalata, ma bloccante per coerenza] riga del rapporto con la durata — CORRETTO
+Il §1 diceva «video 2543,53 s e 2416,93 s» (versione precedente alla sostituzione delle schede quiz): ora 2466,03 s e 2339,43 s (= CFG), come misurato e come nel §11. Corretto anche «42,4 e 40,3» → «41,1 e 39,0 min» nel §2.
+
+### Misure del video `_v2` (controllo rapido `controllo_rapido.py`, foglio guardato)
+| | Parte 1 `_v2` | Parte 2 `_v2` |
+|---|---|---|
+| Durata | 2466,03 s (41,10 min) | 2339,43 s (38,99 min) |
+| Fotogrammi | 73981 = durata × 30 | 70183 = durata × 30 (video copiato dalla v1, non ricodificato) |
+| Formato / peso | 1920×1080 30 fps / 138 MB | 1920×1080 30 fps / 139 MB |
+| Volume / picco | −16,4 LUFS / −3,2 dBTP | −16,3 LUFS / −3,0 dBTP |
+| Pause mute oltre 2,5 s | nessuna | nessuna |
+| `controllo_rapido.py` | **ESITO OK** | **ESITO OK** |
+Fogli dei fotogrammi guardati (foglio P1 e P2 `_v2`); `timeline_ParteN_v2.json` e `.vtt` `_v2` identici ai precedenti (tempi invariati), `scheda_pubblicazione_ParteN_v2.json` rigenerata con `scheda_da_timeline.py` sul video `_v2` (identica alla precedente: stessa durata e stessi tempi), sha256 dei pezzi in `…_v2.mp4.sha256`. `compiti.json` invariato (6 compiti, già nel video).
+**Non verificato in questa correzione:** timbro e sincronia labbra (audio del parlato non toccato salvo le 5 code), pronuncia delle voci Kore, dispensa e PDF delle mappe (non modificati: la dispensa contiene ancora la pagina 69 con le due etichette sovrapposte; va sostituita, se la master la ripubblica, con un fotogramma della scena nuova), nessun ascolto a orecchio. `controllo_jingle` non rieseguito (nessun jingle spostato).
