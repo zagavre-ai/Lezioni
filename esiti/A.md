@@ -1,6 +1,6 @@
 # Esiti · Controllo finale A · Mazzotti (28/12/2026)
 
-Aggiornato: 28/12 19:02 UTC · lezioni controllate: 121 · PRONTE 6 · MIGLIORIE 86 · BLOCCANTI 29
+Aggiornato: 28/12 19:21 UTC · lezioni controllate: 127 · PRONTE 6 · MIGLIORIE 90 · BLOCCANTI 31
 
 ## Cosa ho verificato e cosa no
 **Come ho controllato.** Ogni Parte è stata guardata sul video caricato su Vimeo (quello che vedono gli alunni, `CFG.vimeo` della pagina su `gh-pages`), in versione 720p (non il file 1080p del ramo `revisione`). Quindi il peso del file e i 1080p **non** sono stati misurati; i px delle scritte sono letti dal 720p.
@@ -20,6 +20,20 @@ Aggiornato: 28/12 19:02 UTC · lezioni controllate: 121 · PRONTE 6 · MIGLIORIE
 - lezioni sul ramo `revisione-<tag>`: non ho confrontato il file del ramo con quello su Vimeo, solo la durata di Vimeo con la pagina;
 - le **risposte** dei quiz sono controllate solo sui fotogrammi delle schede quiz alle soste, non su tutto il video;
 - mappe «costruite ramo per ramo» solo dove i fotogrammi campione lo mostrano.
+
+## Sintesi per la master (letta dopo aver controllato tutte e 127 le lezioni, 169 Parti)
+**Da leggere con prudenza.** Il controllo è su fotogrammi campione (24 + soste + inizio/coda per Parte) e sui dati automatici, non su ogni secondo. I difetti scritti «da confermare/da verificare» vanno guardati da chi monta.
+
+**Problemi che ricorrono in molte lezioni (sistemici):**
+1. **Sigla finale con l'avviso dei diritti** non vista in molte Parti finali (Psicologia, Scienze umane, Storia, Letteratura, Arte): dopo l'ultimo contenuto si passa a «Compiti». Intro «Compiti» di 3,5 s spesso assente. Non è tra i difetti elencati nel §12: l'ho trattata come miglioria.
+2. **Verifica di sbarramento con le risposte nel video:** Storia III lez. 4 (dom. 2), lez. 9 P2 (dom. 4), lez. 20 P2 (dom. 2); Storia V lez. 18 (P1 e P2, «Risposta corretta» + «Perché») e lez. 21 P2 (4–5 min di domande con risposta evidenziata). Le altre domande non sono state campionate: vanno riviste tutte.
+3. **Compiti**: in alcune lezioni di Letteratura scorrono muti (lez. 7, 16, 25) o non ci sono nel video (13 P2, 18, 19, 20).
+4. **Pause mute sulle mappe** da 5 a 6 s (Letteratura 9, 23; Scienze umane 14; Storia V 6 con 35 pause).
+5. **Testo troppo piccolo nelle pagine antologiche/slide del docente** (Psicologia 3; Letteratura 5, 8 P2, 9; Storia V 6).
+6. **Video Vimeo diverso dalla pagina:** Arte 6 (+173 s), Arte 7 (+138 s), Letteratura 12 (−70 s); Arte 9 scarto di 3 s (probabile arrotondamento). Nelle tre lezioni le soste dei quiz cadono su schede sbagliate: o il video o la pagina è la versione vecchia.
+7. Piè di pagina con la sola materia senza «V»/«III» in alcune lezioni (miglioria).
+8. La sigla della materia mostra «[…·…·…]» tra parentesi quadre: è la sigla del kit, non l'ho contata come difetto.
+9. Picchi audio tra −0,5 e −0,9 dBTP in alcune lezioni: possono venire dalla ricodifica 720p di Vimeo, non dal file consegnato (da misurare sull'originale).
 
 
 ---
@@ -568,6 +582,88 @@ DIFETTI:
 - [P1] MIGLIORIA · nel foglio non compare nessuna mappa del docente né mappa finale: se il docente ne ha fatte per questa lezione mancano (non verificabile da qui)
 VERIFICATO: durata video = pagina (3730,9 s = 62 min, una sola Parte); soste Q1-Q10 e VF tutte sulle schede quiz/verifica giuste con titolo dell'argomento; nessuna risposta mostrata; LUFS −16,0, picco −1,7, nessuna pausa muta oltre 2,5 s, nessuna schermata ferma oltre 3 min (copertina 0:34–2:12 con docente che parla); nessun nome del docente nel piè di pagina o nelle animazioni; nessun numero di lezione; fondo bianco; riquadro Mazzotti 4:3 con fascia gialla; copertina con titolo esatto, senza riquadro prima che parli; al massimo 3 card; 10 argomenti con ripasso e quiz; glossario (OCR a 58:14) e riepilogo finale presenti; verifica; compiti 4 + riga «Svolgi i compiti…».
 NON VERIFICATO: tagli a metà frase, sincrono, voci Kore e pronuncia, timbro, contenuti dei quiz/verifica, approfondimenti animati (non visibili nei 24 fotogrammi), sottotitoli, dispensa/mappe PDF.
+
+---
+
+RIGA: Storia V · Lez. 16 · Gli anni Sessanta tra crisi e progressi · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 fine, dopo 59:40] MIGLIORIA · manca la sigla finale con l'avviso dei diritti: dopo la Verifica finale ci sono la scheda «E ora tocca a te – Compiti», i compiti (4 + riga «Svolgi i compiti…») e il video finisce lì
+- [P1 58:32–59:40] MIGLIORIA · i compiti sono su slide bianche (stile slide), non sulla scheda scura come le altre lezioni; solo la scheda di intro è scura
+- [P1 11:11, 23:38, 38:33, 43:32, 53:29] MIGLIORIA · gli «approfondimenti» visibili sono slide bianche di sole card di testo, senza immagini né animazione: sembrano slide, non inserti animati (40–60 s)
+- [P1 12:01–13:47] MIGLIORIA · approfondimento «Com'era la segregazione?»: schermata quasi identica per ~106 s (una card sola oltre 60 s)
+- [P1 48:30] MIGLIORIA (da verificare) · la mappa «Cosa accade in Medio Oriente negli anni Sessanta?» cade nell'argomento 6 (blocco sovietico da Chruščëv a Brežnev, quiz Q6 a 49:21): l'argomento è diverso dal titolo dell'argomento; controllare che sia la mappa del docente di quell'argomento
+- [P1 41:02] MIGLIORIA · cartina del Vietnam piccola, con didascalie e codice QR del docente illeggibili
+- [P1 55:58] MIGLIORIA · il glossario («Le parole chiave della lezione») mostra solo 2 voci (Great Society, Destalinizzazione): glossario molto scarno rispetto agli argomenti
+VERIFICATO: durata video = pagina (3582 s, una sola Parte); soste Q1-Q7 e VF su schede quiz/verifica giuste con titolo dell'argomento; nessuna risposta mostrata; LUFS −16,0, picco −3,5, nessuna pausa muta, nessuna schermata ferma oltre 3 min (copertina 0:19–2:39 con docente); piè di pagina «STORIA V · Pagina N» senza nome; nome docente solo nella fascia gialla (la fascia riporta «Prof. Giorgio Mazzotti»); nessun numero di lezione; fondo bianco; schede quiz/ripasso blu a tutto schermo; copertina con titolo esatto e senza riquadro prima che parli; max 3 card per slide; 7 argomenti con schema di ripasso e quiz; riepilogo e verifica presenti; compiti presenti.
+NON VERIFICATO: tagli a metà frase, sincrono, voci Kore e pronuncia, timbro, contenuti quiz/verifica, sottotitoli, dispensa/PDF mappe, mappe per ramo; presenza di altre mappe del docente.
+
+---
+
+RIGA: Storia V · Lez. 17 · Le fasi conclusive della guerra fredda (1969-1991) · Parti: 3 · ESITO: MIGLIORIE
+DIFETTI:
+- [P3 fine, da 40:29] MIGLIORIA · ultima Parte senza sigla finale con avviso dei diritti e senza l'intro «Compiti» di ~3,5 s con jingle: dopo il Riepilogo finale (40:29) si passa direttamente a una slide bianca «A casa · Compiti» e il video finisce lì (compiti 4 + riga «Svolgi i compiti…» presenti, ma su slide bianca, non su scheda scura)
+- [P2 0:20–2:07] MIGLIORIA · lo spiegone della Parte 1 è una slide bianca con 3 card di testo (stile slide), non un ripasso animato con immagini e mappe; il titolo su 2 righe («Ripasso: La crisi economica degli anni Settanta») tocca la prima card (sovrapposizione lieve)
+- [P3 0:20–1:30] MIGLIORIA · idem per lo spiegone della Parte 2: slide bianca di card, senza mappe/immagini della Parte (solo un ritratto di Nixon)
+- [P1 12:30, 17:50, 28:20, 34:38, 38:50, 48:43 e simili] MIGLIORIA · gli «approfondimenti» (P1 34:38 «Il Libano e Sabra e Chatila», 48:43 «La rivoluzione iraniana»; P2 31:58 «I desaparecidos»; P3 9:36 «Margaret Thatcher») sono slide di card con l'etichetta APPROFONDIMENTO, non inserti animati con voce narrante
+- [P1 48:43] MIGLIORIA · slide «La rivoluzione iraniana» con contenuto sulla guerra Iran-Iraq (titolo non corrispondente) 
+- [P1 3:08–24:08] MIGLIORIA · titolo dell'argomento 1 nelle slide («Il Medio Oriente e la crisi economica mondiale (Anni '70)») diverso da quello della scheda/ripasso/quiz («La crisi economica degli anni Settanta»)
+- [P1 7:20–22:02, P2 3:33–20:36, P3 14:50–25:19] MIGLIORIA · molte slide restano con la stessa card accesa e la stessa schermata per 100–150 s (struttura.json: P1 fermi di 119, 131, 116, 107 s…; P2 147, 119, 116 s; P3 119, 118, 118 s): card sola oltre 60 s (nessuna oltre 3 min)
+- [P1 26:14 ecc., P2 24:52–29:08, P3 8:00–25:00] MIGLIORIA · metà inferiore delle slide vuota, card e Parole chiave piccole (card su 1–2 righe)
+- [P1 e P2 e P3] MIGLIORIA · la scheda di titolo dell'argomento (blu scuro, 2–3 s) è stata rilevata solo per il primo argomento di ogni Parte (P1 a 3:04, P2 a 2:07, P3 a 1:39); per gli argomenti 2, 3, 5, 7, 8 non risulta né in struttura.json né nel foglio (da verificare)
+- [P1 41:02 e P3 35:47] MIGLIORIA · immagini del docente (Vietnam, Piazza Tienanmen) piccole con didascalie illeggibili
+VERIFICATO: durate video = pagina (P1 3024, P2 2047, P3 2514); soste Q1-Q3, Q4-Q5, Q6-Q8 + VF tutte su scheda quiz/verifica giusta con titolo dell'argomento (a +2 s si vede solo la dissolvenza verso la scheda successiva); nessuna risposta mostrata; LUFS −16,0/−16,0/−16,1, picchi ≤ −1,8; nessuna pausa muta; nessuna schermata ferma oltre 3 min; piè di pagina «STORIA V · Pagina N» senza nome; nome docente solo nella fascia gialla; nessun numero di lezione; fondo bianco; riquadro Mazzotti 4:3 con fascia gialla; copertina P1 con titolo esatto e senza riquadro nell'intro; max 3 card; pillole di ripasso, quiz, glossario, riepilogo finale, verifica finale presenti; mappa del Kippur (P1 24:08) con legenda BES; compiti 4 in P3 (0 in P1 e P2 = normale); ogni Parte dopo la prima si apre con uno spiegone (ma vedi difetti).
+NON VERIFICATO: tagli a metà frase, sincrono, voci Kore e pronuncia, timbro, contenuti quiz/verifica/compiti, mappa costruita ramo per ramo, sottotitoli, dispensa e PDF mappe, immagine ritratto Nixon/Thatcher alta risoluzione (non valutabile al 720p).
+
+---
+
+RIGA: Storia V · Lez. 18 · L'Italia repubblicana · Parti: 2 · ESITO: BLOCCANTE
+DIFETTI:
+- [P1 48:33, 48:48] BLOCCANTE · nel video compaiono slide-quiz con «Risposta corretta · D» e «Risposta corretta · B» (+ riquadro «Perché»), cioè domande e soluzioni mostrate dentro il video (Domanda 4 e 5 di 5 dell'argomento 3); le domande 1 e 2 dello stesso tipo si vedono a 17:47 («Domanda 1 di 5») e 42:53 («Domanda 2 di 5»): quiz duplicato nel video con le risposte rivelate
+- [P2 51:36, 54:07, 56:39] BLOCCANTE · stesso difetto: «Domanda 5 di 5» (51:36) e della Verifica finale («Domanda 2 di 10» 54:07, «Domanda 7 di 10» 56:39) con «Risposta corretta · D / C / C» e il «Perché» mostrati nel video; domande anche a 18:53 e 33:59. La verifica di sbarramento è quindi svelata nel video
+- [P2 fine, da 58:45] MIGLIORIA · mancano la sigla finale con avviso dei diritti e l'intro «Compiti» di ~3,5 s con jingle: dopo la Verifica si passa direttamente ai compiti su scheda scura (4 compiti + riga «Svolgi i compiti…» presenti)
+- [P1 e P2, piè di pagina] MIGLIORIA · il piè di pagina riporta solo «STORIA» (senza «V») e il numero di pagina arriva a 112 nella Parte 2: la materia esatta è «Storia V»
+- [P1 9:24, P2 8:48, 3:46] MIGLIORIA · gli «approfondimenti» sono slide con card (P2 con cartina del confine orientale e card sotto), non inserti animati; la cartina del docente (Venezia Giulia) ha didascalie illeggibili
+- [P1 40:48] MIGLIORIA · mappa «Come nasce la Repubblica italiana?» molto piccola (5 riquadri in un quarto di schermo, legenda in alto a destra minuscola)
+- [P1 5:13–15:41, P1 22:00–40:00, P2] MIGLIORIA · slide con metà inferiore vuota e card su 1–2 righe; struttura.json segnala tratti quasi fermi di 62–69 s in P1 (2:31, 9:35, 11:13): una card sola oltre 60 s
+VERIFICATO: durate = pagina (P1 3013 s, P2 3626 s); soste Q1-Q3 (P1) e Q4-Q6 + VF (P2) su schede quiz/verifica giuste con titolo; LUFS −16,3/−16,4, picchi −1,1/−1,4; nessuna pausa muta, nessuna schermata ferma oltre 3 min; nome docente non nel piè di pagina; nessun numero di lezione; fondo bianco; riquadro Mazzotti 4:3 con fascia gialla; copertina senza riquadro prima che parli; spiegone di P2 presente (3 argomenti, con la mappa «Come nasce la Repubblica italiana?»); schede titolo argomento, pillole, glossario, riepilogo finale presenti; compiti 4 in P2.
+NON VERIFICATO: tagli a metà frase, sincrono, voci Kore e pronuncia, timbro, correttezza delle domande/risposte, mappa ramo per ramo, sottotitoli, dispensa e PDF mappe. Nota: non è certo se le slide-quiz con le risposte siano visibili all'alunno (potrebbero essere un'estensione prevista del player); dal video Vimeo sono comunque presenti con la soluzione.
+
+---
+
+RIGA: Storia V · Lez. 19 · L'Italia dal '68 alla crisi della Prima Repubblica · Parti: 2 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 11:07–12:43] MIGLIORIA (lieve, quasi trascurabile) · struttura.json segna ~96 s quasi fermi (card grande unica sul Sessantotto, il docente parla): oltre 60 s con una card sola. Non lo conto come difetto bloccante né come motivo per non pubblicare
+- [P1 e P2] MIGLIORIA (da verificare) · la scheda blu di titolo dell'argomento (2–5 s) è rilevata solo per il primo argomento di ogni Parte (P1 a 5:21, P2 a 1:43); per gli altri argomenti (P1 2–4, P2 6–8) non risulta né in struttura.json né nel foglio: il titolo compare solo nell'intestazione della slide
+VERIFICATO: durate = pagina (P1 3127 s, P2 3065 s); soste Q1-Q4 (P1) e Q5-Q8 + VF (P2) sulle schede quiz/verifica giuste con titolo; nessuna risposta mostrata nel video; LUFS −16,6/−16,3, picchi −1,8; nessuna pausa muta, nessuna schermata ferma oltre 3 min; piè di pagina «STORIA V · Pagina N» senza nome; nome docente solo nella fascia gialla; nessun numero di lezione; fondo bianco; riquadro Mazzotti 4:3 con fascia gialla; copertina con titolo, senza riquadro prima che parli; schede titolo argomento, approfondimenti animati su scheda scura con immagini, ripassi, glossario, ripasso finale, «Arrivederci»/Grazie in P1; P2 si apre con lo spiegone animato dei 4 argomenti di P1 (con immagini); intro «Compiti» ("Ora tocca a te") e 4 compiti + riga «Svolgi i compiti…» su scheda scura in P2.
+NON VERIFICATO: tagli a metà frase, sincrono, voci Kore e pronuncia, timbro, contenuto quiz/verifica, mappa (nessuna mappa vista nei fotogrammi: non si sa se il docente ne ha fatte), sottotitoli, dispensa e PDF mappe; la sigla finale con avviso dei diritti tra la Verifica (49:01) e i compiti (49:24) non è nel foglio né in estremi.jpg (la finestra finale parte da 49:24): struttura.json mostra il testo dell'avviso nel tratto scuro 47:31–51:05, ma non si può confermare il punto esatto.
+
+---
+
+RIGA: Storia V · Lez. 20 · Gli anni Novanta: il mondo post-bipolare · Parti: 2 · ESITO: MIGLIORIE
+DIFETTI:
+- [P2 fine, da 27:45] MIGLIORIA · dopo la Verifica di sbarramento (27:30) mancano la sigla finale con avviso dei diritti e un'intro «Compiti» di ~3,5 s con jingle (c'è solo un titolo «Compiti» che sfuma in 1–2 s); i 4 esercizi su scheda scura sono presenti, ma la riga «Svolgi i compiti…» è dentro il testo dell'Esercizio 4 e non su una riga a sé; il video finisce lì
+- [P1 54:17] MIGLIORIA · sigla di chiusura «Grazie per l'attenzione»: l'avviso dei diritti è duplicato (due blocchi di testo sovrapposti in basso)
+- [P1 10:11–18:00] MIGLIORIA · slide pag. 5 («Il crollo dell'URSS e il nuovo ordine mondiale»): stessa card accesa («La transizione russa») in tutti i fotogrammi da 10:11 a 16:58 (~7–8 min): una card sola oltre 60 s, schermata della slide praticamente ferma oltre 3 min (il docente si muove nel riquadro); struttura.json segna altri tratti di 60–110 s (ad es. a 36:56, durata 110 s)
+- [P1 e P2, piè di pagina] MIGLIORIA · il piè di pagina riporta solo «STORIA» (nella copertina «STORIA · VIDEOLEZIONE»), senza «V»
+- [P1 53:11] MIGLIORIA · mappa «Come si evolve la Comunità economica europea negli anni Novanta?»: parte dalla card «IN EUROPA»/«trattato di Maastricht (1992)» e si costruisce in pochi secondi, poi subito il ripasso; mappa intera ferma poco; scritte piccole
+- [P2 1:50] MIGLIORIA · nello spiegone, scheda «Ripasso · Argomento 4» quasi vuota: solo una cartina molto piccola a destra, testo illeggibile
+- [P1 e P2] MIGLIORIA (da verificare) · la scheda di titolo dell'argomento è rilevata solo per l'argomento 1 di P1 (4:42); per gli altri argomenti non compare
+VERIFICATO: durate = pagina (P1 3259 s, P2 1766 s); soste Q1-Q4 (P1) e Q5-Q8 + VF (P2) su schede quiz/verifica giuste con titolo; nessuna risposta mostrata; LUFS −16,3/−16,1, picchi −2,9/−2,6; nessuna pausa muta; nome docente solo nella fascia gialla (non nel piè di pagina); nessun numero di lezione; fondo bianco; riquadro Mazzotti 4:3 con fascia gialla; copertina senza riquadro prima che parli; approfondimenti animati su scheda scura con immagini; ripassi; P2 si apre con spiegone animato (4 argomenti di P1, con cartine); glossario («Le parole da ricordare»), ripasso finale, verifica, compiti 4 in P2; «Ci vediamo nella seconda parte» + Grazie in P1.
+NON VERIFICATO: tagli a metà frase, sincrono, voci Kore e pronuncia, timbro, contenuto quiz/verifica/compiti, mappe ramo per ramo, sottotitoli, dispensa e PDF mappe.
+
+---
+
+RIGA: Storia V · Lez. 21 · Il mondo dal 2001 ad oggi · Parti: 2 · ESITO: BLOCCANTE
+DIFETTI:
+- [P2 47:25–52:00, es. 48:54] BLOCCANTE · dopo la sosta della Verifica di sbarramento (47:25) il video continua per ~4–5 min con le 10 domande della verifica (struttura.json: «VERIFICA DI SBARRAMENTO – DOMANDA 8 DI 10») e la risposta giusta già evidenziata in giallo con bordo (es. «Domanda 5 di 10: Che cosa rappresenta l'acronimo BRICS…», opzione C evidenziata = la risposta corretta): verifica svelata dentro il video. Nello stesso fotogramma il testo dell'opzione C si sovrappone («Sudafrica» doppio/sporco)
+- [P2 fine, 50:45–52:08] MIGLIORIA · la sigla finale compare prima dei compiti (50:45, scritta ancora in animazione «GRAZIE PER L'ATTE…»), ma manca un'intro «Compiti» a sé di ~3,5 s: i compiti partono subito su scheda scura (4 compiti + riga «Svolgi i compiti…» presenti)
+- [P1 17:00, 25:00, 41:19–42:30] MIGLIORIA · la scheda blu «QUIZ» resta identica molto a lungo dopo la sosta: Q3 da 41:19 fino a 42:27 e oltre (~70 s, quasi 3 min con «Fine della prima parte»); Q1/Q2 e P2 Q4 (15:24→16:18, ~55 s) analoghi. Schermata uguale oltre 60 s (nessuna pausa muta rilevata)
+- [P1 e P2] MIGLIORIA (da verificare) · scheda di titolo dell'argomento rilevata solo per l'argomento 1 di P1 (2:24); per gli altri non compare
+- [P1 20:37] MIGLIORIA · slide «Medio Oriente e Nord Africa nel XXI secolo» (approfondimento) con etichetta «Argomento 2» fuori posto, card a 2 righe e foto minuscola con ampio vuoto
+- [P2 5:26, 31:31, 40:12] MIGLIORIA · slide di approfondimento con riquadro scuro «Approfondimento · Argomento N» in alto a destra al posto del docente e metà schermo vuota (stile non uniforme con gli inserti animati)
+- [P2 33:41, 14:07] MIGLIORIA · mappe «Come l'Europa e l'Italia affrontano la crisi del 2008?» (3 riquadri) e «Quali sono i nuovi Stati emergenti…» (1 riquadro) visibili solo parzialmente nel foglio; scritte piccole; non confermabile che la mappa completa resti 4 s
+VERIFICATO: durate = pagina (P1 2583 s, P2 3130 s); soste Q1-Q3 (P1) e Q4-Q7 + VF (P2) su schede quiz/verifica giuste con titolo; LUFS −16,0/−16,1, picchi −1,1/−1,8; nessuna pausa muta; nessuna schermata ferma oltre 3 min nei dati automatici; nome docente non nel piè di pagina; nessun numero di lezione; fondo bianco; riquadro Mazzotti 4:3 con fascia gialla; copertina P1 senza riquadro prima che parli; P2 si apre con lo spiegone (schede su argomento 1–3 con immagini); glossario (2 schede), ripasso finale, compiti 4 in P2; «Fine della prima parte» + Grazie in P1.
+NON VERIFICATO: tagli a metà frase, sincrono, voci Kore e pronuncia, timbro, correttezza di domande/risposte (non è chiaro se la risposta evidenziata sia mostrata all'alunno oppure sia la scheda di correzione del player), mappe ramo per ramo, sottotitoli, dispensa e PDF mappe.
 
 ---
 
