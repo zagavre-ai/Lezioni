@@ -67,3 +67,24 @@ Fatto un confronto visivo, a gruppi, tra originali e ridisegni (14 figure, 4 map
 
 ## 12. File consegnati
 Video a pezzi da 90 MB + `.sha256`, `.vtt`, `timeline_Parte1.json`, `scheda_pubblicazione_Parte1.json` (rigenerati sul video finale), `compiti.json`, `quiz_argomenti.json`, `verifica_sbarramento.json`, foglio dei fotogrammi e json del controllo rapido, dispensa, PDF delle mappe, `tabella_pezzi.md`.
+
+## Correzioni 28/12 (v2) · risposte dei quiz e della verifica nel video
+**Difetto BLOCCANTE (controllo C2): risposte mostrate nel video.** Verificato sul video v1: i tre quiz (da 5 domande, 61,2 s l'uno) mostravano a ogni domanda «✓ Risposta corretta: X» con la risposta giusta in verde (visti Q1 a 1408 s, Q3 a 3560 s…), e la verifica di sbarramento (8 domande, 121,2 s) evidenziava la risposta giusta in verde (visto a 3905 s, domanda 8). **Vero.**
+
+**Cosa ho fatto** (modello: Cucina 5, dove quiz e verifica nel video sono una scheda breve e le domande le fa la pagina):
+- Le 3 schede quiz (Q1, Q2, Q3) sono ora una scheda breve blu a tutto schermo, 9 s: «METTITI ALLA PROVA · Quiz · <argomento> · Cinque domande · Per continuare serve almeno l'80% di risposte giuste». Stesso fondo blu animato, stessa intestazione e piè di pagina («Scienza e cultura dell'alimentazione · Pagina N», N = pagina della prima domanda del v1: 40, 76, 110). Dissolvenze di ingresso e uscita agganciate ai fotogrammi originali (nessun salto).
+- Audio delle schede: preso dal video v1 (stessi campioni): il jingle `quiz` resta a +0,5 s dall'inizio scheda come prima (scarto invariato rispetto a v1: +0,030/+0,025/+0,032 s misurati dalla chat; non rimisurato); il suono di «cambio domanda» a +9,1 s è tolto, uscita audio con dissolvenza di 0,3 s.
+- Verifica di sbarramento: tenuta solo la scheda «Verifica di sbarramento» con la voce Kore («Rispondi alle otto domande. Per continuare serve almeno l'ottanta per cento…», 10,5 s, invariata). Tolte le 8 schede domanda con le risposte (121,2 s). Le 8 domande restano in `verifica_sbarramento.json` e le fa la pagina, che si ferma sulla scheda (come in Cucina 5, dove la verifica nel video è solo la scheda introduttiva).
+- Il resto del video è identico al v1: i pezzi non toccati sono copiati senza ricodificare (copia dei pacchetti); sono ricodificate (x264 veryfast CRF 19, stessi parametri) solo 4 finestre di 2–20 s attorno ai tagli. Audio: ricostruito dal v1 con gli stessi campioni e ricodificato AAC 192k, con −0,3 dB per riportare il picco sotto −1 dBTP.
+
+**Misure v2:** durata video 3741,53 s (112 246 fotogrammi = durata × 30, verificato con ffprobe); durata contenitore 3741,59 s (l'audio è 0,056 s più lungo, come nel v1). 1920×1080, 30 fps. Peso 215 MB. Volume −16,6 LUFS, picco −1,2 dBFS (ebur128). `silencedetect −45 dB / 2,5 s`: nessuna pausa. Fotogrammi dei passaggi (dissolvenze) controllati: nessun salto di luminosità (stessa curva del v1).
+
+**Nuovi tempi (soste della pagina)** in `soste_alb-alimentazione-III-IV-lez10-p1.json`: Q1 1386,34 (invariato) · Q2 2402,45 (era 2454,65) · Q3 3451,78 (era 3556,18) · VF 3621,16 (era 3777,76). Ogni tempo = inizio scheda + 1,8 s, verificato con un fotogramma (cade sulla scheda quiz / sulla scheda «Verifica di sbarramento»). **Durata nuova Parte 1: 3741,59 s (62:22), prima 4019,35 s: la pagina (CFG.dur e soste) va aggiornata dalla master.**
+`timeline_Parte1_v2.json`, `scheda_pubblicazione_Parte1_v2.json` (rigenerata con `scheda_da_timeline.py` sul video v2) e `Scienza_alimentazione_Lez10_Parte1_1080p_v2.vtt` (cue spostati; nessun cue perso) sono aggiornati. Con 62 minuti la lezione sta ora sotto i 65: resta una sola Parte senza dover più dividere.
+
+**Cosa NON ho fatto / non ho verificato**
+- **Dispensa A4 e PDF delle mappe non toccati:** la dispensa (133 pagine) contiene ancora le pagine dei quiz con «Risposta corretta» (22 occorrenze) e la numerazione del v1. Non è un difetto segnalato dal controllo; da decidere con la master se rifarla uguale al video v2.
+- Nel video v2 la numerazione «Pagina N» dopo i quiz salta (es. 40 → 45) perché le pagine delle domande tolte non ci sono più: non toccato (miglioria).
+- La scheda breve a +1,8 s (sosta della pagina) mostra la prima riga; la seconda riga compare a +2,2 s.
+- Non rifatti: sincronia labbra, giunzioni del docente, timbro (le parti della prof sono copiate dal v1 senza modifiche), pronuncia.
+- Le migliorie (schermate con solo il tondo, scritte mappe ~30 px, ecc.) non sono state toccate.
