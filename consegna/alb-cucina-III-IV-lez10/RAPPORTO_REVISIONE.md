@@ -4,13 +4,13 @@ Tag `alb-cucina-III-IV-lez10`. Due Parti, taglio dopo l'argomento 3 (decisione d
 ## Misure (da `controllo_rapido.py`, ESITO OK su entrambe)
 | | Parte 1 | Parte 2 |
 |---|---|---|
-| durata | 93,45 min | 57,41 min |
+| durata | 92,38 min | 59,94 min |
 | formato | 1920×1080 30 fps, x264 CRF 19, AAC 192k 48 kHz | idem |
-| peso | 269 MB | 186 MB |
+| peso | 266 MB | 197 MB |
 | volume | −16,3 LUFS | −16,5 LUFS |
-| picco | −3,6 dBTP | −2,5 dBTP |
+| picco | −2,9 dBTP | −3,1 dBTP |
 | pause mute > 2,5 s | nessuna | nessuna |
-| scatto jingle quiz (`quiz.wav`, +0,5 s) | scarti da −0,005 a +0,006 s (Q1–Q3) | idem (Q4–Q5) |
+| scatto jingle quiz (`quiz.wav`, +0,5 s) | scarti da −0,002 a +0,008 s (Q1–Q3) | idem (Q4–Q5) |
 | timbro voce (rapporto >4 kHz / >100 Hz) | −10,3 dB | −10,9 dB |
 Originale: −9,1 dB. Il limite è tra −9 e −20 dB: OK.
 Il picco e il volume sono stati ottenuti con compressore leggero + limitatore sull'intero audio.
@@ -18,10 +18,10 @@ Il picco e il volume sono stati ottenuti con compressore leggero + limitatore su
 ## Struttura
 - Parte 1: sigla, copertina (voce Kore di benvenuto, senza riquadro del docente), argomenti 1–3 (titolo + jingle, docente nel tondo, approfondimenti animati, mappa BES, pillola, quiz da 5 domande).
 - Parte 2: sigla, spiegone (ripasso della Parte 1 con le mappe), argomenti 4–5, glossario, ripasso finale, mappa finale, verifica di sbarramento (20 domande, soglia 80%), sigla finale con avviso dei diritti.
-- **Compiti: assenti.** La docente non ne ha dati; l'intro «Compiti» non c'è. La master ne è informata dalla chat.
+- **Compiti (28/12):** dopo la sigla finale, intro «Compiti» di 3,5 s con jingle, poi i 5 compiti della prof (testo esatto da `mappe/compiti_cucina_tecnologie.json`), uno alla volta con il bordo giallo, letti dalla voce Kore `COMPITI` (voce generata dalla master, trascritta e confrontata), riga finale «Svolgi i compiti qui sotto e premi Consegna…». `compiti.json` è nella consegna. Sullo schermo restano le cifre e «D.Lgs. n. 81/2008», nella voce i numeri in lettere.
 
 ## Da portare a Sara / master (non risolto da me)
-1. **Parte 1 dura 93,5 min** (oltre i 65): il solo materiale della prof sugli argomenti 1–3 è circa 74 min. Divisione solo a fine argomento: l'argomento 2 da solo (circa 45 min) non permette un taglio migliore. Decide la master.
+1. **Parte 1 dura 92,4 min** (oltre i 65): il solo materiale della prof sugli argomenti 1–3 è circa 74 min. Divisione solo a fine argomento: l'argomento 2 da solo (circa 45 min) non permette un taglio migliore. Decide la master.
 2. **Ordine del parlato:** la prof tratta gli argomenti 3 e 4 intrecciati (scorte e punto di riordino dentro il blocco del food cost, esempio del latte). Ho seguito l'ordine del PDF/parlato; il punto di riordino è nella mappa 3 ma il parlato cade in 4.
 3. **Il materiale ha solo 20 domande nel test Excel** (non 22): usate tutte e 20.
 4. **Anomalie del materiale (restano come le dice la prof):** «ghiaccio secco» nella cassetta di primo soccorso; percentuali di bilancio diverse (35/50/15 poi 28-30/35-40/12-15); esempio 2,40 × 100 / 35 = 6,85 (arrotondamenti come dice lei); refuso «ela gestione» (corretto in «e la gestione» nelle slide); «menageriale» nella trascrizione (corretto «manageriale» nei sottotitoli).
@@ -41,17 +41,22 @@ Il picco e il volume sono stati ottenuti con compressore leggero + limitatore su
 - Sottotitoli `.vtt`: **fatti dalla trascrizione automatica** della prof (non con `sub_finale.py`, che richiede un modulo che qui non c'è), solo parlato della prof, 1060 + 452 blocchi; i termini sono presi dalla trascrizione, non tutti ricontrollati sul PDF. Le voci Kore non hanno sottotitoli.
 - Dispensa A4 orizzontale (una pagina per slide, immagine identica al video, strato di testo invisibile) e PDF delle mappe con copertina «MAPPE».
 
-## Difetti noti, NON corretti (visti dal revisore separato)
-- Parte 1 5:50 e Parte 2 27:30: l'ultima card/riga degli «In breve» è tagliata in basso.
-- Parte 2 29:54: slide senza card finché la prof non comincia (vuoto breve da verificare).
-- Parte 2 39:28: refuso «ocoo double boiler» (la «o» dell'elenco del PDF è finita nella parola) da correggere.
-- Card che iniziano con la minuscola perché i punti elenco del PDF sono spezzati in card (Parte 1: 33:05, 48:40, 56:27, 68:08, 83:43, 87:36; Parte 2: 25:07, 32:17, 37:04, 39:28).
-- Quiz/verifica: le opzioni compaiono con tempi proporzionali, da riguardare.
-- `compiti.json` non c'è: la prof non ha dati compiti (da confermare).
+## Correzioni del 28/12
+- **Tagli della prof rifatti:** gli 8 tagli dubbi (forse a metà frase) sono stati sostituiti. Ora ogni taglio cade nel silenzio dopo una frase intera: la frase deve finire con punto, non con puntini, avere almeno 5 parole, non finire con una parola sospesa (articolo, preposizione, congiunzione, «riferimento»…) e la frase dopo non deve continuarla. Cadono 0,25 s dopo la fine della frase e il pezzo dopo riparte 0,15 s prima della frase successiva. Tabella nel file `tabella_tagli.md` (24 tagli, tutti «sì»; l'ultimo è la fine della lezione). Il controllo è **sulla trascrizione automatica**, non riascoltato.
+- Le slide di ogni pezzo sono assegnate **per tempo** (non più per posizione), così non restano schermate vuote (prima: 4 minuti senza card).
+- Schede dei quiz e della verifica in blu scuro a tutto schermo.
+
+## Difetti noti, NON corretti
+- Parte 1, «In breve»: l'ultima card/riga può essere tagliata in basso (visto a 5:50 della versione precedente).
+- Parte 2, «In breve – Le cinque fasi»: l'ultima riga può essere tagliata in basso.
+- Refuso «ocoo double boiler» (la «o» dell'elenco del PDF finisce nella parola).
+- Card che iniziano con la minuscola: i punti elenco del PDF sono spezzati in card.
+- Opzioni dei quiz con tempi proporzionali, non sulla voce.
+- Il pezzo finale dell'argomento 1 può restare su una stessa slide oltre 90 s (barra di avanzamento sotto la card).
 
 ## NON verificato
 - **Sincronia labbra/voce** (0,04 s): non misurata a strumento; il tondo e la voce vengono dagli stessi tagli e sono montati insieme.
-- Controllo di un **agente separato** a tutto campo: vedi nota in fondo.
+- Controllo di un **agente separato**: fatto sulla versione del 27/12 (difetti sopra); sulla versione del 28/12 solo controllo rapido e foglio dei fotogrammi guardati da me.
 - `controllo_finale.py` non lanciato (dipende da percorsi del kit non presenti qui).
 - Tempi di apparizione delle card: ancorati alle frasi del PDF con allineamento al parlato; per circa un terzo delle frasi i tempi sono interpolati (±1 s non garantito).
 - Tempi delle opzioni di risposta dei quiz: proporzionali alle parole, non ai tempi reali della voce.
