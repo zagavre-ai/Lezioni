@@ -1,0 +1,294 @@
+{
+ "materia": "Laboratori tecnologici ed esercitazioni",
+ "titolo": "Pantalone · Parte 2",
+ "durata_s": 2514.66,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "I pantaloni alla turca",
+   "inizio_s": 77.31,
+   "quiz_s": 432.605
+  },
+  {
+   "n": 2,
+   "titolo": "Il pinocchietto e i pantaloni alla Capri",
+   "inizio_s": 436.905,
+   "quiz_s": 911.749
+  },
+  {
+   "n": 3,
+   "titolo": "I bermuda sopra il ginocchio e con le balze",
+   "inizio_s": 916.049,
+   "quiz_s": 1643.497
+  },
+  {
+   "n": 4,
+   "titolo": "Gli shorts e i pantaloncini a portafoglio",
+   "inizio_s": 1647.797,
+   "quiz_s": 2417.729
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · I pantaloni alla turca",
+   "items": [
+    {
+     "p": "A quale altezza si trova di solito l'inforcatura dei pantaloni alla turca?",
+     "a": "Al ginocchio",
+     "w": [
+      "Alla vita",
+      "Alla caviglia",
+      "A metà polpaccio"
+     ]
+    },
+    {
+     "p": "Quanto è alto almeno l'orlo dei pantaloni alla turca, cucito a macchina?",
+     "a": "2 cm",
+     "w": [
+      "5 cm",
+      "1 cm",
+      "4 cm"
+     ]
+    },
+    {
+     "p": "Da quale tracciato si parte per costruire il cartamodello della turca?",
+     "a": "Dalla gonna con piccola svasatura, senza riprese",
+     "w": [
+      "Dal pantalone a zampa di elefante",
+      "Dal pantalone palazzo",
+      "Dalla gonna a tubo con le riprese"
+     ]
+    },
+    {
+     "p": "In quante parti uguali si divide la linea della vita e in quante la larghezza della caviglia?",
+     "a": "In cinque parti la vita e in tre parti la caviglia",
+     "w": [
+      "In tre parti la vita e in cinque parti la caviglia",
+      "In quattro parti la vita e in due la caviglia",
+      "In dieci parti la vita e in cinque la caviglia"
+     ]
+    },
+    {
+     "p": "Fra quali valori è compresa la vestibilità dei pantaloni alla turca?",
+     "a": "Fra 3 e 7 gradi",
+     "w": [
+      "Fra 1 e 2 gradi",
+      "Fra 5 e 9 gradi",
+      "Fra 0 e 1 grado"
+     ]
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · Il pinocchietto e i pantaloni alla Capri",
+   "items": [
+    {
+     "p": "Quanto misura il pantalone pinocchietto? (UA, cioè unità antropometrica, = 21 cm)",
+     "a": "73,5 cm",
+     "w": [
+      "63 cm",
+      "105 cm",
+      "55 cm"
+     ]
+    },
+    {
+     "p": "A che altezza arriva il pinocchietto?",
+     "a": "A metà polpaccio",
+     "w": [
+      "Appena sotto il ginocchio",
+      "Alla caviglia",
+      "Sopra il ginocchio"
+     ]
+    },
+    {
+     "p": "Di quanto si scende dal ginocchio per ottenere la lunghezza del pinocchietto?",
+     "a": "13,5 cm",
+     "w": [
+      "5 cm",
+      "1,5 cm",
+      "15,3 cm"
+     ]
+    },
+    {
+     "p": "Quanto misura la lunghezza totale dei pantaloni alla Capri?",
+     "a": "63 cm",
+     "w": [
+      "73,5 cm",
+      "55 cm",
+      "48 cm"
+     ]
+    },
+    {
+     "p": "Di quanto si rientra il fondo gamba per ottenere la forma affusolata?",
+     "a": "Di 1,5 cm per lato",
+     "w": [
+      "Di 5 cm per lato",
+      "Di 2 cm per lato",
+      "Di 13,5 cm per lato"
+     ]
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · I bermuda sopra il ginocchio e con le balze",
+   "items": [
+    {
+     "p": "Quanto misura la lunghezza totale del bermuda sopra il ginocchio?",
+     "a": "55 cm",
+     "w": [
+      "63 cm",
+      "48 cm",
+      "73,5 cm"
+     ]
+    },
+    {
+     "p": "Che tipo di tasca ha il bermuda sopra il ginocchio?",
+     "a": "Tasca alla francese con interno in fodera",
+     "w": [
+      "Tasca a toppa rotonda",
+      "Tasca a imbuto",
+      "Tasca a filetto senza fodera"
+     ]
+    },
+    {
+     "p": "Di quanto aumenta il fondo gamba del bermuda rispetto al modello base?",
+     "a": "Di 2 cm",
+     "w": [
+      "Di 1,5 cm",
+      "Di 5 cm",
+      "Di 13 cm"
+     ]
+    },
+    {
+     "p": "In quale tessuto è realizzato il bermuda con balze?",
+     "a": "Tessuto jeans",
+     "w": [
+      "Seta a fantasia",
+      "Lino leggero",
+      "Velluto a coste"
+     ]
+    },
+    {
+     "p": "Quanto è alta la seconda frappa del bermuda con balze?",
+     "a": "16 cm",
+     "w": [
+      "17 cm",
+      "13 cm",
+      "20 cm"
+     ]
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · Gli shorts e i pantaloncini a portafoglio",
+   "items": [
+    {
+     "p": "Quanto misura la lunghezza totale degli shorts? (UA, cioè unità antropometrica, x 1,2 + 4 cm)",
+     "a": "29,2 cm",
+     "w": [
+      "48 cm",
+      "55 cm",
+      "63 cm"
+     ]
+    },
+    {
+     "p": "Di quanto si scende dal livello dell'inforcatura per definire la lunghezza degli shorts?",
+     "a": "4 cm",
+     "w": [
+      "1 cm",
+      "12 cm",
+      "10 cm"
+     ]
+    },
+    {
+     "p": "Quanto misura la sovrapposizione del pannello a portafoglio?",
+     "a": "12 cm",
+     "w": [
+      "5 cm",
+      "20 cm",
+      "8 cm"
+     ]
+    },
+    {
+     "p": "Che forma ha il fondo della tasca a toppa dei pantaloncini a portafoglio?",
+     "a": "Arrotondato",
+     "w": [
+      "Quadrato",
+      "A punta",
+      "A triangolo"
+     ]
+    },
+    {
+     "p": "Dove è inserito l'elastico nella cintura del pantaloncino a portafoglio?",
+     "a": "Solo nella parte anteriore",
+     "w": [
+      "Solo nella parte posteriore",
+      "Su tutta la cintura",
+      "Non c'è elastico"
+     ]
+    }
+   ]
+  }
+ },
+ "verifica": {
+  "inizio_s": 2497.657,
+  "soglia_percento": 80,
+  "domande": [
+   {
+    "p": "Secondo il sistema dell'unità antropometrica, qual è la formula corretta per i pantaloni bermuda?",
+    "a": "UA x 3 - 8 cm",
+    "w": [
+     "UA x 3 + 5 cm",
+     "UA x 2 + 6 cm",
+     "UA x 3,5",
+     "UA x 1,2 + 4 cm",
+     "UA x 4"
+    ]
+   },
+   {
+    "p": "Dove si posiziona strategicamente l'inforcatura (il cavallo) nei pantaloni alla turca?",
+    "a": "All'altezza del ginocchio",
+    "w": [
+     "All'altezza del bacino",
+     "5 cm sopra la caviglia",
+     "All'altezza della vita",
+     "A metà coscia",
+     "10 cm sotto l'inguine"
+    ]
+   },
+   {
+    "p": "Di quale materiale è composta la baschina nel modello Bermuda con balze?",
+    "a": "Tessuto jeans",
+    "w": [
+     "Seta a fantasia",
+     "Lino leggero",
+     "Finta pelle elastica",
+     "Jersey di cotone",
+     "Velluto a coste"
+    ]
+   },
+   {
+    "p": "Nel modello di pantaloncini con pannello a portafoglio, qual è l'ampiezza della sovrapposizione del pannello?",
+    "a": "12 cm",
+    "w": [
+     "5 cm",
+     "20 cm",
+     "8 cm",
+     "15 cm",
+     "25 cm"
+    ]
+   },
+   {
+    "p": "Qual è la lunghezza totale standard di un pantalone pinocchietto calcolata per una UA di 21 cm?",
+    "a": "73,5 cm",
+    "w": [
+     "63 cm",
+     "105 cm",
+     "48 cm",
+     "29,2 cm",
+     "55 cm"
+    ]
+   }
+  ]
+ }
+}

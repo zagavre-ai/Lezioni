@@ -1,0 +1,349 @@
+{
+ "materia": "Laboratori tecnologici ed esercitazioni",
+ "titolo": "Pantalone · Parte 1",
+ "durata_s": 2703.12,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "Le lunghezze e il pantalone base",
+   "inizio_s": 181.913,
+   "quiz_s": 869.273
+  },
+  {
+   "n": 2,
+   "titolo": "La zampa di elefante e i pantaloni palazzo",
+   "inizio_s": 873.573,
+   "quiz_s": 1508.92
+  },
+  {
+   "n": 3,
+   "titolo": "I jeans e la tasca a imbuto",
+   "inizio_s": 1513.22,
+   "quiz_s": 2212.231
+  },
+  {
+   "n": 4,
+   "titolo": "I pantaloni da odalisca",
+   "inizio_s": 2216.531,
+   "quiz_s": 2600.828
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz 1 · Le lunghezze e il pantalone base",
+   "items": [
+    {
+     "p": "Su quale statura di riferimento si basa il sistema dell'unità antropometrica (UA, cioè unità antropometrica) per classificare le lunghezze del pantalone?",
+     "a": "Circa 168 cm",
+     "w": [
+      "Circa 160 cm",
+      "Circa 172 cm",
+      "Circa 175 cm"
+     ]
+    },
+    {
+     "p": "Quale formula corrisponde al pantalone pinocchietto? (UA, cioè unità antropometrica)",
+     "a": "UA x 3,5",
+     "w": [
+      "UA x 3 + 5 cm",
+      "UA x 5 - 5 cm",
+      "UA x 3 - 8 cm"
+     ]
+    },
+    {
+     "p": "Quanto misura la lunghezza totale del pantalone base a terra (taglia 42, statura 168 cm)?",
+     "a": "105 cm",
+     "w": [
+      "100 cm",
+      "84 cm",
+      "73,5 cm"
+     ]
+    },
+    {
+     "p": "Quanto deve essere alto il rettangolo della cintura che, ripiegato su se stesso, rinforza il giro vita?",
+     "a": "6 cm",
+     "w": [
+      "3 cm",
+      "4,5 cm",
+      "9 cm"
+     ]
+    },
+    {
+     "p": "Che cosa si fa nella vestibilità +4°?",
+     "a": "Si aggiungono 2 mm per ogni decima parte, per 4 cm in totale",
+     "w": [
+      "Si aggiunge 1 mm per ogni decima parte, per 2 cm in totale",
+      "Si aggiungono 5 mm per ogni decima parte, per 5 cm in totale",
+      "Si aggiunge 1 cm per ogni decima parte, per 10 cm in totale"
+     ]
+    }
+   ]
+  },
+  "Q2": {
+   "title": "Quiz 2 · La zampa di elefante e i pantaloni palazzo",
+   "items": [
+    {
+     "p": "Di quanto si ruota verso l'esterno il cartamodello per ottenere la zampa di elefante?",
+     "a": "4,5 cm",
+     "w": [
+      "4 cm",
+      "2 cm",
+      "6 cm"
+     ]
+    },
+    {
+     "p": "Come si agisce sulla larghezza al ginocchio nella zampa di elefante?",
+     "a": "Si rientra di 1 cm sia sul fianco sia sull'interno gamba",
+     "w": [
+      "Si allarga di 1 cm per lato",
+      "Si rientra di 4,5 cm per lato",
+      "Si lascia invariata"
+     ]
+    },
+    {
+     "p": "Quali finiture ha il girovita dei pantaloni palazzo?",
+     "a": "Paramontura interna e cinque passanti",
+     "w": [
+      "Fascioncino esterno e tre passanti",
+      "Elastico e quattro passanti",
+      "Solo cintura applicata senza passanti"
+     ]
+    },
+    {
+     "p": "Nei pantaloni palazzo, a quale distanza dalla vita si trova il punto di rotazione C sul davanti? (UA, cioè unità antropometrica)",
+     "a": "UA - 11 cm",
+     "w": [
+      "UA - 9 cm",
+      "UA - 5 cm",
+      "UA - 13 cm"
+     ]
+    },
+    {
+     "p": "Di quanto scende la paramontura dal centro nei pantaloni palazzo?",
+     "a": "4 cm",
+     "w": [
+      "2 cm",
+      "6 cm",
+      "9 cm"
+     ]
+    }
+   ]
+  },
+  "Q3": {
+   "title": "Quiz 3 · I jeans e la tasca a imbuto",
+   "items": [
+    {
+     "p": "Quante tasche in tutto presentano i pantaloni jeans?",
+     "a": "Cinque",
+     "w": [
+      "Tre",
+      "Quattro",
+      "Sei"
+     ]
+    },
+    {
+     "p": "Come si definisce la curva dello sprone (baschina) sul dietro dei jeans?",
+     "a": "Si scende di 11 cm sulla linea del cavallo e di 7 cm sulla linea del fianco",
+     "w": [
+      "Si scende di 7 cm sul cavallo e di 11 cm sul fianco",
+      "Si scende di 9 cm sia sul cavallo sia sul fianco",
+      "Si scende di 13,5 cm sul cavallo e di 10 cm sul fianco"
+     ]
+    },
+    {
+     "p": "A che distanza sotto la linea della vita si posiziona il taschino portamonete dei jeans?",
+     "a": "3 cm",
+     "w": [
+      "2 cm",
+      "5 cm",
+      "9 cm"
+     ]
+    },
+    {
+     "p": "Di quanto si rientra sulla linea della vita per delineare l'apertura della tasca a imbuto?",
+     "a": "9 cm",
+     "w": [
+      "7 cm",
+      "5,5 cm",
+      "4 cm"
+     ]
+    },
+    {
+     "p": "Con che cosa sono regolabili i cinturini laterali del pantalone con tasca a imbuto?",
+     "a": "Con il velcro",
+     "w": [
+      "Con bottoni a pressione",
+      "Con un elastico",
+      "Con dei ganci metallici"
+     ]
+    }
+   ]
+  },
+  "Q4": {
+   "title": "Quiz 4 · I pantaloni da odalisca",
+   "items": [
+    {
+     "p": "Che tipo di tessuto richiedono i pantaloni da odalisca?",
+     "a": "Tessuti morbidi con buona caduta, anche trasparenti o semitrasparenti",
+     "w": [
+      "Tessuti rigidi e strutturati come il denim",
+      "Tessuti pesanti e impermeabili",
+      "Tessuti compatti e poco scivolosi"
+     ]
+    },
+    {
+     "p": "Quali elementi si trovano in vita e sul fondo dei pantaloni da odalisca?",
+     "a": "Elastico in vita e cavigliera",
+     "w": [
+      "Cintura rigida e orlo a sottopunto",
+      "Passanti e cerniera invisibile",
+      "Pinces e risvolto"
+     ]
+    },
+    {
+     "p": "Di quanto si distanziano il davanti e il dietro del pantalone base per l'ampiezza dell'odalisca?",
+     "a": "Di 3-5 cm",
+     "w": [
+      "Di 1-2 cm",
+      "Di 10 cm",
+      "Di 15 cm"
+     ]
+    },
+    {
+     "p": "Quali dimensioni ha il drappo laterale dei pantaloni da odalisca?",
+     "a": "Triangolo con base superiore di 140 cm e altezza di circa 70 cm",
+     "w": [
+      "Triangolo con base di 70 cm e altezza di 140 cm",
+      "Rettangolo di 140 cm per 30 cm",
+      "Triangolo con base di 100 cm e altezza di 70 cm"
+     ]
+    },
+    {
+     "p": "Quanto è ampia, almeno, l'apertura sul fondo che facilita l'indosso?",
+     "a": "10 cm",
+     "w": [
+      "3 cm",
+      "5 cm",
+      "20 cm"
+     ]
+    }
+   ]
+  }
+ },
+ "verifica": {
+  "inizio_s": 2686.557,
+  "soglia_percento": 80,
+  "domande": [
+   {
+    "p": "Qual è il valore dell'unità antropometrica (UA, cioè unità antropometrica) per una statura standard di circa 168 cm?",
+    "a": "21 cm",
+    "w": [
+     "18 cm",
+     "25 cm",
+     "15 cm",
+     "30 cm",
+     "23 cm"
+    ]
+   },
+   {
+    "p": "Qual è la formula tecnica per calcolare la lunghezza dei pantaloni a terra?",
+    "a": "UA x 5",
+    "w": [
+     "UA x 4",
+     "UA x 3 + 10 cm",
+     "UA x 5 - 5 cm",
+     "UA x 6",
+     "UA x 2,5"
+    ]
+   },
+   {
+    "p": "Quante tasche totali sono previste nella struttura tecnica del modello classico di pantaloni jeans?",
+    "a": "5",
+    "w": [
+     "4",
+     "6",
+     "3",
+     "2",
+     "7"
+    ]
+   },
+   {
+    "p": "Nella costruzione dei pantaloni a zampa, quale intervento si esegue sul livello del ginocchio per accentuare il contrasto con il fondo?",
+    "a": "Si rientra di 1 cm sia sul lato del fianco che su quello dell'interno gamba",
+    "w": [
+     "Si allarga di 2 cm per lato",
+     "Si mantiene la misura della base standard",
+     "Si rientra di 5 cm solo sul fianco",
+     "Si alza il livello del ginocchio di 3 cm",
+     "Si elimina completamente la svasatura interna"
+    ]
+   },
+   {
+    "p": "Qual è la particolarità costruttiva dei pantaloni Palazzo riguardo alle riprese?",
+    "a": "Le riprese non sono visibili perché il loro volume viene assorbito nell'ampiezza della gamba",
+    "w": [
+     "Presentano quattro pinces sul davanti per lato",
+     "Le riprese sono sostituite da una cintura elastica interna",
+     "Sono presenti solo sul dietro e cucite esternamente",
+     "Vengono eliminate senza alcuna rotazione del cartamodello",
+     "Sono doppie e molto profonde per creare un effetto a sbuffo"
+    ]
+   },
+   {
+    "p": "Quali sono le caratteristiche principali dei tessuti consigliati per i pantaloni da odalisca?",
+    "a": "Buona caduta, morbidezza e talvolta trasparenza",
+    "w": [
+     "Rigidezza, spessore e alta densità",
+     "Impermeabilità e resistenza alle abrasioni",
+     "Pesantezza tipica del denim grezzo",
+     "Finitura ruvida e mancanza di drappeggio",
+     "Elasticità unidirezionale ad alta tensione"
+    ]
+   },
+   {
+    "p": "Nei pantaloni con tasca a imbuto, come sono regolati i cinturini laterali inseriti nel taglio della tasca?",
+    "a": "Con velcro",
+    "w": [
+     "Con fibbie metalliche",
+     "Con bottoni a pressione",
+     "Con asole e bottoni classici",
+     "Con lacci in tessuto da annodare",
+     "Non sono regolabili, sono puramente decorativi"
+    ]
+   },
+   {
+    "p": "Qual è la larghezza tecnica del taschino portamonete nel tracciato dei pantaloni jeans?",
+    "a": "8 cm",
+    "w": [
+     "5 cm",
+     "10 cm",
+     "12 cm",
+     "3 cm",
+     "15 cm"
+    ]
+   },
+   {
+    "p": "Qual è l'altezza finita del fascioncino in vita prevista per il pantalone base?",
+    "a": "3 cm",
+    "w": [
+     "6 cm",
+     "1,5 cm",
+     "5 cm",
+     "10 cm",
+     "4,5 cm"
+    ]
+   },
+   {
+    "p": "Come vengono definiti tecnicamente i componenti che indicano la posizione di tasche, asole e bottoni senza danneggiare il materiale?",
+    "a": "Dime",
+    "w": [
+     "Tracciati",
+     "Sagome",
+     "Pinces",
+     "Risvolti",
+     "Baschine"
+    ]
+   }
+  ]
+ }
+}
