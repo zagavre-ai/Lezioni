@@ -79,3 +79,32 @@ Ascolto delle voci; sincronia labbra/voce a 0,04 s (taglio audio e video con la 
 
 ## Correzione 17/12 · _v2 (30 fps costanti)
 Su richiesta della master: Parte 1 e Parte 2 ricodificate con `-fps_mode cfr -r 30` dal montaggio finale (audio copiato, nessun altro cambiamento). Fotogrammi misurati con ffprobe: Parte 1 = 59932 (durata video 1997,733 s × 30 = 59932; durata del file 1997,745 s), Parte 2 = 76578 (2552,600 s × 30 = 76578; durata del file 2552,620 s). Frame rate medio 30/1 su entrambe (prima 29,997). Controllo rapido rifatto: ESITO OK su entrambe (33,3 e 42,5 min, 92 e 118 MB, −16,1 e −16,2 LUFS). Timeline, scheda, `.vtt`, foglio e json rigenerati/rinominati `_v2`; i file della versione precedente sono stati tolti dalla consegna. La Parte 2 ha quindi una seconda codifica video (non più una sola).
+
+## Mappe inserite 27/12
+Le mappe ritrovate dalla prof (PNG in `mappe/tecnologie/`, ramo `mappe-caputi-27-12`, **non modificati**) sono state ridisegnate in vettoriale con i colori BES (legenda in alto a destra, testo ≥ 34 px, stesse parole e stessa struttura della prof) e inserite nelle Parti già consegnate **alla fine del loro argomento, prima della pillola di ripasso**. Ogni mappa si costruisce riquadro per riquadro con la voce Kore (riquadro in giallo finché la voce parla) e alla fine resta ferma 3,6 s (+ dissolvenze). Voci generate dalla master (`vox/MAPPA_*.wav`), testi su `voci-<tag>`.
+
+| Mappa | Parte | Minuto nel video nuovo | Durata scena | Durata voce | Titolo (domanda, scritto da noi con parole della prof) |
+|---|---|---|---|---|---|
+| 1 | Parte 1 | 14:12 | 56 s | 50 s | Come sono fatti i tessuti a navetta e quali sono le loro caratteristiche? |
+| 2 | Parte 1 | 33:27 | 64 s | 58 s | Quali sono le armature dei tessuti? |
+| — | Parte 1 | durata totale 33.3 → 35.3 min | | | |
+| 3 | Parte 2 | 9:12 | 66 s | 60 s | Come si svolge il processo industriale della tessitura a navetta? |
+| 4 | Parte 2 | 27:50 | 55 s | 49 s | Che cos'è la maglieria e quali sono le sue macchine? |
+| 5 | Parte 2 | 40:52 | 54 s | 48 s | Quali sono i punti maglia e le strutture decorative? |
+| — | Parte 2 | durata totale 42.5 → 45.4 min | | | |
+
+**Come è stato montato.** Il docente non è stato ricodificato: le Parti consegnate sono tagliate ai fotogrammi chiave ai confini di scena e la scena mappa è inserita con copia dei flussi (video e audio originali invariati; solo l'audio è stato rimosso da capo con normalizzazione lineare a −16 LUFS per rientrare nelle norme). Tagli sempre fra due scene, mai dentro una frase del docente. Timeline, `.vtt` (cue delle mappe dal testo delle voci), scheda di pubblicazione rigenerati con i tempi nuovi.
+
+**Controllo rapido (ESITO sul video finale):**
+- Parte 1: OK (-16.4 LUFS, picco -1.9 dBTP, nessuna pausa muta oltre 2,5 s)
+- Parte 2: OK (-16.3 LUFS, picco -2.1 dBTP, nessuna pausa muta oltre 2,5 s)
+Foglio dei fotogrammi guardato per ogni Parte.
+
+**PDF delle mappe:** `Mappe_Tecnologie_Lez4.pdf`, A4 orizzontale, vettoriale, copertina con «MAPPE», materia e titolo, nessun nome del docente.
+
+**Refusi / anomalie / dubbi:** vedi l'appendice qui sotto (`RAPPORTO_MAPPE_27-12.md`). Le espansioni di sigle messe nelle voci per la regola «sigle spiegate» e non presenti nel materiale della prof sono segnalate là e già scritte alla master.
+
+**Non verificato:** ascolto delle voci (pronuncia dei nomi stranieri); confronto «al millesimo» delle mappe da una sessione diversa; i sottotitoli delle mappe sono costruiti dal testo delle voci e non da ASR sul video finale; la dispensa A4 non è stata cambiata (non contiene le mappe, che sono nel PDF a parte); spiegone e mappa finale della lezione non rifatti (nessun ordine in tal senso).
+
+**Segnalazioni del controllo separato (non corrette):** (1) la copertina del PDF mappe di lez02 deriva da quella delle slide consegnate, che ha già un modello bianco con immagine mancante (difetto preesistente, non delle mappe); (2) scritte dei riquadri più fitti stimate a occhio ~32-33 px dal controllore su fotogrammi ridotti, mentre `misure.json` dello strumento non dà avvisi sotto 34 px: da riguardare; (3) la scheda compiti di lez04 Parte 2 è su fondo bianco (consegna del 16/12, non toccata).
+

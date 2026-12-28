@@ -1,7 +1,7 @@
 {
  "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
  "titolo": "Tessitura · Parte I · Video 1 di 2",
- "durata_s": 1997.74,
+ "durata_s": 2117.0,
  "argomenti": [
   {
    "n": 1,
@@ -13,19 +13,19 @@
    "n": 2,
    "titolo": "Verso, cimose, altezza, dritto e rovescio",
    "inizio_s": 488.275,
-   "quiz_s": 890.481
+   "quiz_s": 946.181
   },
   {
    "n": 3,
    "titolo": "Gli intrecci e la messa in carta",
-   "inizio_s": 895.681,
-   "quiz_s": 1280.803
+   "inizio_s": 951.381,
+   "quiz_s": 1336.503
   },
   {
    "n": 4,
    "titolo": "Le armature: tela, saia, raso, e i tessuti composti",
-   "inizio_s": 1286.003,
-   "quiz_s": 1988.503
+   "inizio_s": 1341.703,
+   "quiz_s": 2107.736
   }
  ],
  "quiz": {
@@ -249,5 +249,17 @@
     }
    ]
   }
- }
+ },
+ "mappe": [
+  {
+   "n": 1,
+   "inizio_s": 852.2,
+   "durata_s": 55.7
+  },
+  {
+   "n": 2,
+   "inizio_s": 2007.233,
+   "durata_s": 63.533
+  }
+ ]
 }

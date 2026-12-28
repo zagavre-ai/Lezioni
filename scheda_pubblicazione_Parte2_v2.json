@@ -1,31 +1,31 @@
 {
  "materia": "Tecnologie dei materiali e dei processi produttivi e organizzativi della moda",
  "titolo": "Tessitura · Parte I · Video 2 di 2",
- "durata_s": 2552.62,
+ "durata_s": 2726.6,
  "argomenti": [
   {
    "n": 5,
    "titolo": "Dal progetto al telaio",
    "inizio_s": 49.285,
-   "quiz_s": 586.898
+   "quiz_s": 652.631
   },
   {
    "n": 6,
    "titolo": "I tessuti a maglia: boccole e aghi",
-   "inizio_s": 592.098,
-   "quiz_s": 952.549
+   "inizio_s": 657.831,
+   "quiz_s": 1018.282
   },
   {
    "n": 7,
    "titolo": "Le macchine da maglieria",
-   "inizio_s": 957.749,
-   "quiz_s": 1642.696
+   "inizio_s": 1023.482,
+   "quiz_s": 1763.096
   },
   {
    "n": 8,
    "titolo": "Finezza, punti ed effetti: colore e imbottitura",
-   "inizio_s": 1647.896,
-   "quiz_s": 2379.689
+   "inizio_s": 1768.296,
+   "quiz_s": 2553.622
   }
  ],
  "quiz": {
@@ -249,5 +249,22 @@
     }
    ]
   }
- }
+ },
+ "mappe": [
+  {
+   "n": 1,
+   "inizio_s": 552.767,
+   "durata_s": 65.733
+  },
+  {
+   "n": 2,
+   "inizio_s": 1670.9,
+   "durata_s": 54.667
+  },
+  {
+   "n": 3,
+   "inizio_s": 2452.967,
+   "durata_s": 53.533
+  }
+ ]
 }
