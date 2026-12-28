@@ -16,12 +16,15 @@ def overlay(fn):
     b = io.BytesIO(); c = canvas.Canvas(b, pagesize=(W, H)); fn(c); c.save(); b.seek(0); return PdfReader(b).pages[0]
 # copertina: la pagina della dispensa è resa in immagine (così il vecchio testo «Parte N» non resta nascosto sotto); «Parte N» è coperto e al suo posto va «MAPPE»;
 # lo strato di testo invisibile ha solo materia, titolo e «MAPPE»
-from PIL import ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont
 SC = 3
 img = pdfium.PdfDocument(disp)[0].render(scale=SC).to_pil().convert('RGB')
+if os.environ.get('COVER_IMG'): img = Image.open(os.environ['COVER_IMG']).convert('RGB').resize(img.size)
 px = img.getpixel((int(46 * SC), int(352 * SC)))
-dr = ImageDraw.Draw(img); dr.rectangle([44 * SC, 332 * SC, 190 * SC, 372 * SC], fill=px)
-dr.text((50 * SC, 337 * SC), 'MAPPE', font=ImageFont.truetype(FONT, 26 * SC), fill=(255, 230, 0))
+dr = ImageDraw.Draw(img)
+if not os.environ.get('COVER_IMG'):
+  dr.rectangle([44 * SC, 332 * SC, 190 * SC, 372 * SC], fill=px)
+  dr.text((50 * SC, 337 * SC), 'MAPPE', font=ImageFont.truetype(FONT, 26 * SC), fill=(255, 230, 0))
 titolo = os.environ.get('TITOLO', '')
 def cop(c):
     import tempfile
