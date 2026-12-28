@@ -6,9 +6,13 @@
   {
    "quando": "28/12 13:30",
    "testo": "MAPPE 28/12: testi voci MAPPA_n_... e MAPPA_FINALE caricati su voci-lez01 (testi_voci.json + note di pronuncia in NOTE_PER_LA_MASTER.txt). Servono le voci per poter montare. Intanto preparo le mappe in vettoriale. Scelte mie (dimmi se sbagliate): (1) MAPPA_FINALE = la mappa finale della lezione e' una rassegna delle mappe, voce che legge solo i titoli-domanda; (2) le mappe troppo grandi per 34 px (lez01: 2, 4, 11, 12) le divido in due o tre schermate dello stesso albero, stessa radice, stesse parole; (3) la coda compiti c'e' gia' e coincide col json: non la rifaccio."
+  },
+  {
+   "quando": "28/12 13:53",
+   "testo": "Aggiunta una voce piccola: SPIEGONE_MAPPE su voci-alb-alimentazione-III-IV-lez01 (solo i titoli delle mappe della Parte 1, per lo spiegone della Parte 2). Le altre voci MAPPA_n e MAPPA_FINALE sono gia' sul ramo: aspetto tutto per montare."
   }
  ],
  "domande_sara": [],
  "note": [],
- "aggiornato": "2026-12-28 13:30:33"
+ "aggiornato": "2026-12-28 13:53:07"
 }
