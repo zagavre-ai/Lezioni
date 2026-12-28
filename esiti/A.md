@@ -1,6 +1,6 @@
 # Esiti · Controllo finale A · Mazzotti (28/12/2026)
 
-Aggiornato: 28/12 19:21 UTC · lezioni controllate: 127 · PRONTE 6 · MIGLIORIE 90 · BLOCCANTI 31
+Aggiornato: 28/12 19:23 UTC · lezioni controllate: 127 · PRONTE 6 · MIGLIORIE 90 · BLOCCANTI 31
 
 ## Cosa ho verificato e cosa no
 **Come ho controllato.** Ogni Parte è stata guardata sul video caricato su Vimeo (quello che vedono gli alunni, `CFG.vimeo` della pagina su `gh-pages`), in versione 720p (non il file 1080p del ramo `revisione`). Quindi il peso del file e i 1080p **non** sono stati misurati; i px delle scritte sono letti dal 720p.
