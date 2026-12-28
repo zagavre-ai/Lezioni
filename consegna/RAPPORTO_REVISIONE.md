@@ -21,3 +21,7 @@ Video consegnato: `Letteratura_Lez5_Parte1_1080p_v2.mp4` (a pezzi da 90 MB, con 
 - `controllo_rapido.py` sul video finale: vedi `controllo_rapido_*.json` e `foglio_fotogrammi_*.jpg` (esito riportato in fondo).
 - Fotogrammi = durata × 30: 106796 = 3559,913 × 30 OK. Peso 360 MB (< 400). Audio identico all'originale (copia).
 - NON verificato (non di mia competenza qui): tagli a metà frase, sincronia labiale, timbro, voci Kore (invariati rispetto al video di partenza).
+
+## Esito controllo rapido (sul video finale v2)
+`controllo_rapido.py` arrivato in fondo: **ESITO OK** — LUFS −16,4, picco −1,4 dBTP, nessuna pausa muta, nessun nome del docente nel piè di pagina, nessuna scheda con fasce, nessuna schermata ferma oltre 3 minuti, 1920×1080 30 fps, 359 MB. Foglio dei fotogrammi guardato: le pagine antologiche a 21:00, 23:29, 25:57, 40:47, 43:15, 45:44, 48:12, 50:40, 53:09 ora hanno il testo grande; la scheda delle note a 21:00 mostra le note laterali ingrandite. Restano come prima (migliorie): schede di ripasso bianche, finale senza compiti.
+Nota: a 45:44 la prima riga della schermata in scorrimento è tagliata a metà: è il tratto di testo che scorre (effetto voluto dello scorrimento, non un taglio della card).
