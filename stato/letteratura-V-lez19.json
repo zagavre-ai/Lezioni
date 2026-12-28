@@ -1,27 +1,14 @@
 {
  "tag": "letteratura-V-lez19",
- "parti": {
-  "1": {
-   "stato": "REVISIONATA"
-  }
- },
+ "parti": {},
  "manca": "",
  "serve_master": [
   {
-   "quando": "25/11 21:16",
-   "testo": "LEZ19: il riquadro del docente NON è vuoto nel file sul ramo revisione (Letteratura_Lez19_Parte1_1080p.mp4, sha256 0c7c89ce…ef36c, del 22/11 18:37 UTC). Fotogramma ogni 30 s su tutti i pezzi D: 61 su 61 con il docente; presente anche a 5:46, 13:16, 23:33, 36:53 (foglio riquadro_docente_ogni30s.png sul ramo). Probabile che Sara guardi un'altra copia (Vimeo o versione del 17/11): confrontare l'sha256 del file caricato. Nessun file nuovo consegnato. Restano bianche (non bloccante) le schede di ripasso e il glossario: per farle blu scuro serve il generatore delle schede, qui non c'è. Dimmi se vuoi che le rifaccia e da dove parto."
+   "quando": "28/12 17:35",
+   "testo": "Correzioni 28/12: serve la voce Kore COMPITI (nome COMPITI in testi_voci.json, ramo voci-letteratura-V-lez19): tutti i compiti in fila + riga finale. Appena arriva monto intro Compiti e compiti nel video."
   }
  ],
  "domande_sara": [],
- "note": [
-  {
-   "quando": "25/11 15:45",
-   "testo": "25/11: riquadro docente controllato su tutta la lezione, nessun tratto vuoto; video invariato; controllo rapido ESITO OK"
-  },
-  {
-   "quando": "06/12 00:14",
-   "testo": "06/12 01:13 ora italiana: riquadro docente rimesso in 34 fotogrammi bianchi (confine dei gruppi da 45 s), solo 34 tratti ricodificati, audio identico, durata uguale; t_verifica 3001.067; controllo rapido OK. File Letteratura_Lez19_Parte1_1080p.mp4 sha256 d3aa5b7d"
-  }
- ],
- "aggiornato": "2026-12-06 00:14:52"
+ "note": [],
+ "aggiornato": "2026-12-28 17:35:09"
 }
