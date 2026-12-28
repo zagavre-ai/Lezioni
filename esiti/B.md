@@ -93,3 +93,19 @@ Difetti:
 - [MIGLIORIA] Parte 1, 0:58 — dubbio: Parte 1 dura 47,1 min (sotto i 50), già dichiarato nel rapporto come divisione a fine argomento; solo nota.
 - [MIGLIORIA] Parte 1, 20:49–32:22 — dubbio: pezzo del docente di 11,5 min su un solo argomento; nei fogli ogni 2 min le slide cambiano, ma non misurato lo schermo fermo oltre 90 s (regola Caputi).
 
+### Laboratori tecnologici ed esercitazioni · Lez. 7 · Confezionamento (titolo dal rapporto; la copertina non si vede nei fogli) · 2 Parti · ESITO: BLOCCANTE
+Verificato: info.json (sha256_ok true, pagina e video coincidono, 0,0 s); soste Q1–Q3 (P1) e Q4, Q5, VF (P2) cadono sulle schede giuste; compiti presenti solo nell'ultima Parte (4, letti dalla voce e a schermo); controllo rapido OK in entrambe (−16,2 e −16,1 LUFS, nessuna pausa muta, nessuna fascia, nessun nome nel piè di pagina); fogli ogni 60 s e ogni 15 s in fondo; struttura da timeline (sigla, argomenti 1–5 con titolo, prof, approfondimenti, mappe 1–3 e 5, pillola, quiz; spiegone P2; glossario, ripasso, mappa finale, verifica da 10, sigla finale con diritti, intro Compiti, compiti); schede blu a tutto schermo; fondo bianco; piè di pagina «materia · Pagina N»; nome della prof solo nella fascia gialla; viso nel tondo centrato nei fotogrammi guardati; vtt: voci Kore lette al bordo (approfondimento A1, ripasso finale, compiti) intere e senza il nome della prof.
+Non verificato: tagli a metà frase del docente (il vtt non ha la sua voce; bordi.txt senza testo); copertina (titolo esatto e argomenti: non compare nei fogli); sigla iniziale; «ramo per ramo» delle mappe; scritte delle mappe ≥ 34 px (sul foglio sembrano piccole); pronuncia delle voci; sincronia labbra; timbro; pause tra i fogli; frase finale «Svolgi i compiti…» a schermo; scatto jingle quiz a 0,0 s; card a 40 px.
+Difetti:
+- [BLOCCANTE] Parte 1, 7:00 circa (Q1_2; stessa cosa in tutte le schede quiz) — nel video compare la risposta giusta: opzione in verde e scritta «Risposta giusta: A». Visibile anche a 46:04 (Q3_3).
+- [BLOCCANTE] Parte 2, 44:00, 46:44, 47:29 (quiz e verifica) — stessa cosa: opzione verde e «Risposta giusta: B» sulla scheda Q5_5 e sulle domande 1 e 5 della verifica.
+- [MIGLIORIA] Parte 1 e Parte 2, schede quiz con risposta — la scritta «Risposta giusta: …» sta in basso e si sovrappone al piè di pagina della materia (P1 7:00, 46:04; P2 44:00, 46:44).
+- [MIGLIORIA] Parte 1, 18:24, 20:20, 22:16, 26:09; Parte 2, 9:15, 17:29, 19:33, 21:36, 27:47 — immagini e tabelle del docente tagliate sul bordo (colonne, scritte e bordi cadono fuori): dubbio su «tabelle mai spezzate» e «immagini mai tagliate».
+- [MIGLIORIA] Parte 1, 24:13, 26:09, 22:16; Parte 2, 30:00, 32:00 — card con testo molto piccolo (sembra sotto i 30 px) perché la frase è lunga: dubbio, da misurare.
+- [MIGLIORIA] Parte 1, 28:05, 30:01; Parte 2, 31:00, 28:00 — slide con una sola card e metà schermo vuoto: dubbio sul ritmo (solo 1–2 card per volte, ma non oltre 90 s).
+- [MIGLIORIA] Parte 2, 45:00 — la prima card del ripasso finale è «Ripasso finale, argomento per argomento.» e il titolo della scheda dice lo stesso: riempitivo.
+- [MIGLIORIA] Parte 2, 25:43 e 27:47 — nel rapporto la chat ha già segnalato immagini del docente da rivedere (image44/45: disegno del bottone incompleto, campioni troppo neri): confermato visibile sul foglio.
+- [MIGLIORIA] Parte 1, tempo_01 (min. 2:00–19:00) — il viso della prof ha spesso la stessa posa nei fogli ogni 60 s (copre la mano al viso a 10:00, 12:35): dubbio «docente fermo», non misurato.
+- [MIGLIORIA] Parte 2, 42:11 — mappa 4: scritte interne che sul foglio sembrano sotto i 34 px: dubbio, non misurato.
+- [MIGLIORIA] Parte 1 e 2 — nel rapporto: titoli-domanda delle mappe 2–4 scritti dalla chat e acquerello di copertina con scritta «JUKI» sulla macchina: da far vedere alla master.
+
