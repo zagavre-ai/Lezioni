@@ -169,5 +169,12 @@
   "durata_s": 43.85,
   "bordo_fine": 0.0,
   "trascrizione": "Ripasso finale. Primo argomento. La gastronomia nasce con l'uomo e si evolve dal paleolitico al 900. Secondo, le nostre scelte alimentari dipendono da molti fattori e l'OMS, cioganizzazione mondiale della sanità, dà buone abitudini. Terzo. Le cucine si distinguono in classica, moderna, rivisitata, nazionale, regionale, internazionale, etnica e globale. Quarto. innovative, etiche e dietetiche, dalla molecolare alla vegetariana. Quinto. La legge numero 1 166 del 2016 contro lo spreco alimentare."
+ },
+ "COMPITI": {
+  "r": 0.991,
+  "durata": 75.29,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
