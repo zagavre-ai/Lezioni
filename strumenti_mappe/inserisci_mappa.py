@@ -33,7 +33,14 @@ def trova_dissolvenza(vin, t, finestra=1.6):
     """(inizio, fine) della dissolvenza AP->PIL vicino a t: luminosità che parte dal valore di prima e arriva a quello di dopo."""
     a = max(0, t - finestra); L = luma(vin, a, t + finestra)
     pre, post = L[0], L[-1]
-    if abs(pre - post) < 15: return None
+    if abs(pre - post) < 15:
+        # dissolvenza passando dal nero tra due schede scure: si cerca la buca di luminosità
+        m = min(L)
+        if m > min(pre, post) - 10: return None
+        k = L.index(m); tol = 2.0
+        i0 = max(i for i in range(k) if all(abs(y - pre) <= tol for y in L[:i + 1]))
+        i1 = min(i for i in range(k, len(L)) if all(abs(y - post) <= tol for y in L[i:]))
+        return round(a + i0 / 30, 3), round(a + i1 / 30, 3)
     tol = max(2.0, abs(pre - post) * 0.03)
     i0 = max(i for i, x in enumerate(L) if abs(x - pre) <= tol and all(abs(y - pre) <= tol for y in L[:i + 1]))
     i1 = min(i for i, x in enumerate(L) if abs(x - post) <= tol and all(abs(y - post) <= tol for y in L[i:]))
@@ -123,7 +130,7 @@ def main():
         fv.append(f"[{cv}][{k}:v]xfade=transition=fade:duration={T}:offset={L - T:.3f}[xv{k}]"); cv = f'xv{k}'
         fa.append(f"[{ca}][{k}:a]acrossfade=d={T}:c1=tri:c2=tri[xa{k}]"); ca = f'xa{k}'
         L = L + ds[k] - T
-    fa.append(f"[{ca}]alimiter=limit=0.7:level=false[afin]")
+    fa.append(f"[{ca}]alimiter=limit=0.5:level=false[afin]")
     run(['ffmpeg', '-y'] + inp + ['-filter_complex', ';'.join(fv + fa), '-map', f'[{cv}]', '-map', '[afin]',
          '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-r', '30', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', o.vout])
     print('scritto', o.vout, round(dur(o.vout), 2), 's; attese', round(L, 2))
