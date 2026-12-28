@@ -1,61 +1,14 @@
 {
  "tag": "moda-laboratori-III-IV-lez03",
- "parti": {
-  "1": {
-   "stato": "REVISIONATA"
-  },
-  "2": {
-   "stato": "REVISIONATA"
-  },
-  "3": {
-   "stato": "REVISIONATA"
-  }
- },
+ "parti": {},
  "manca": "",
  "serve_master": [
   {
-   "quando": "15/12 07:26",
-   "testo": "Presa. Materiale: video 67 min (slide PDF lette a voce, 852x480), PDF 64 pagine, xlsx test. NESSUN compito della prof, nessun ramo vecchio da riusare (esistono solo i rami stato). Nome materia dal PDF: «Laboratori tecnologici - Tecnico Sistema Moda» (la tua sigla dice Laboratori tecnologici ed esercitazioni: confermi quale scrivere in fascia e piè di pagina?). Dimensione: 13 modelli di gonna (base a tubo, minigonna, portafoglio, pieghe, contropiega, sirena, jeans, volant, 4 teli, mezza ruota, ruota, pantalone...) = decine di cartamodelli da rifare in vettoriale con controllo al millesimo + 13 mappe da ricavare dal PDF (il PDF è 'NO MAPPE': mappe del docente non presenti, quindi per la regola §6 chiudo gli argomenti con la pillola). Con 2h30 non chiudo tutto a qualità piena: propongo di dividere in Parte 1 (modelli 1-6) e Parte 2 (modelli 7-13), con una seconda chat sulla Parte 2. Dimmi se procedo da sola su tutto o se spezzi."
-  },
-  {
-   "quando": "17/12 08:17",
-   "testo": "voci e immagini da generare: ramo voci-moda-laboratori-III-IV-lez03, scambio/moda-laboratori-III-IV-lez03/testi_voci.json (108 voci, ~2900 parole, tutte le Parti 1 e 2: benvenuto, approfondimenti, pillole, ripassi, glossari, verifica) e immagini.json (12 acquerelli: argomenti 2-13; ne mancano altri 2 per il secondo giro: ruota intera e gonna pantalone). Per l'argomento 1 e la copertina uso il figurino della Gonna del kit. Nome materia: «Laboratori tecnologici ed esercitazioni». Intanto monto con segnaposto."
-  },
-  {
-   "quando": "27/12 14:01",
-   "testo": "Parte 1 consegnata su revisione-moda-laboratori-III-IV-lez03 (controllo rapido OK). Residui nel RAPPORTO: cartamodello vettoriale solo T1 (mancano G1/G2, fianco curvo); T2-T6 senza cartamodello rifatto; voci Kore non ascoltate; 'baschina asimmetrica' da verificare all'ascolto (33:49). Vuoi che corregga i residui prima della Parte 2? Altrimenti proseguo con la Parte 2; servono immagini T14 e T15 e quiz Q7-Q15 li scrivo io."
-  },
-  {
-   "quando": "27/12 14:30",
-   "testo": "Parte 2 in lavorazione. Mi mancano solo 2 acquerelli: IMG_T14_ruota_intera e IMG_T15_pantalone (aggiunti a immagini.json sul ramo voci, push fatto). Le altre voci e immagini ci sono. Monto intanto con segnaposto e li sostituisco appena arrivano."
-  },
-  {
-   "quando": "27/12 15:31",
-   "testo": "Rifatti in vettoriale (figlib) TUTTI i cartamodelli degli argomenti 1-15: 61 figure, con controllo separato (sessioni diverse). SERVONO 61 NUOVE VOCI: sono in testi_voci.json sul ramo voci (nomi FIG_<n>_..., +FIG_1_DIETRO_V2 e FIG_1_DAVANTI_V2 al posto delle vecchie; ~6200 parole). Servono anche i 2 acquerelli T14 e T15 (immagini.json). DURATA: con le figure la Parte 2 (modelli 7-15) arriva a circa 70 minuti: oltre 65 si divide. Divido cosi: Parte 1 = modelli 1-6 (rifaccio, ~55 min), Parte 2 = modelli 7-11 (con spiegone), Parte 3 = modelli 12-15 (con spiegone, glossario finale, ripasso, verifica di sbarramento). Se preferisci un'altra divisione dimmelo. Appena arrivano le voci monto e consegno le 3 Parti."
-  },
-  {
-   "quando": "27/12 22:29",
-   "testo": "CONSEGNATE le 3 Parti sul ramo revisione-moda-laboratori-III-IV-lez03 (Parte 1 rifatta con le figure vettoriali): P1 55,7 min 165 MB, P2 48,5 min 147 MB, P3 29,7 min 99 MB (verifica di sbarramento, glossario, ripasso finale, sigla finale). controllo_rapido ESITO OK su tutte e tre, jingle quiz scarto 0,03 s, -16 LUFS. Rapporti: RAPPORTO_REVISIONE.md (+ per Parte). DA PORTARE A SARA: 1) NESSUN COMPITO e nessuna intro Compiti, come da vostra risposta del 17/12 (il CLAUDE.md li dà obbligatori: confermate). 2) DE = UA-8 = 13 cm lasciato com'è; mezza ruota: schermo 'mezza ruota', voce Kore 'una metà della ruota'. 3) Controllo al millesimo delle 61 figure NON certificabile a 4x (originali 200-800 px, non in scala): misure ricalcolate da sessione separata, confronto a occhio. 4) T15: due punti da ascoltare dove la trascrizione e' sbagliata (taglio dopo 'della ehm' e 'tre centimetri'). 5) Voci Kore non ascoltate da me, sincronia labbra non misurata. Fermo qui, in attesa di APPROVATA/correzioni."
+   "quando": "28/12 09:35",
+   "testo": "Compiti 28/12: testo voce COMPITI caricato in scambio/moda-laboratori-III-IV-lez03/testi_voci.json sul ramo voci-moda-laboratori-III-IV-lez03 (etichette «Compito uno.»…, riga finale in coda; )). Genera vox/COMPITI.wav (un solo audio). Per Cucina 1,6,7,8,9 e Tecnologie 1 le riconsegne sono già sui rami revisione."
   }
  ],
  "domande_sara": [],
- "note": [
-  {
-   "quando": "15/12 07:24",
-   "testo": "avvio 15/12, modello Gonna"
-  },
-  {
-   "quando": "15/12 07:32",
-   "testo": "15/12: scaricato materiale, trascrizione fatta (418 segmenti, 67 min). Mappa argomenti dal minuto: tubo 6:00, piccola svasatura 14:17, grande svasatura ~18:00, portafoglio ~20:00, pieghe 22:43, minigonna 26:37, contropiega 29:27, pannello 34:55, sirena 39:31, jeans 42:39, volant 48:41, 4 teli 53:07, mezza ruota 56:18, ruota intera 59:41. Manca: montaggio. In attesa della risposta della master su materia e divisione in 2 Parti."
-  },
-  {
-   "quando": "17/12 08:30",
-   "testo": "17/12: Parte 1 = argomenti 1-6 (prof 0:00-29:27). Fatto: trascrizione, 277 card dal PDF ancorate al parlato, slide e pezzi della prof con tondo, schede titolo/quiz, scene pillola/approfondimento/glossario/ripasso pronte (segnaposto), cartamodello vettoriale del tubo (dietro e davanti), quiz Parte 1 (30 domande). Aspetto voci e acquerelli dalla master (testi_voci.json 110 voci su voci-moda-laboratori-III-IV-lez03). Manca: voci, montaggio finale, controllo separato, dispensa, sottotitoli, rapporto."
-  },
-  {
-   "quando": "17/12 08:59",
-   "testo": "17/12: bozza completa della Parte 1 montata con segnaposto (37 pezzi, circa 41 min). Aspetto SOLO le voci Kore (110) e gli acquerelli: quando arrivano rendo le scene definitive, codifico, faccio controllo rapido e consegno. Sara, risvegliami quando la master ha caricato vox/ e img/ sul ramo voci-moda-laboratori-III-IV-lez03."
-  }
- ],
- "aggiornato": "2026-12-27 22:29:18"
+ "note": [],
+ "aggiornato": "2026-12-28 09:35:54"
 }
