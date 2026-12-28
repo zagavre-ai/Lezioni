@@ -1,6 +1,6 @@
 # Esiti · Controllo finale A · Mazzotti (28/12/2026)
 
-Aggiornato: 28/12 15:21 UTC · lezioni controllate: 24 · PRONTE 3 · MIGLIORIE 19 · BLOCCANTI 2
+Aggiornato: 28/12 15:31 UTC · lezioni controllate: 30 · PRONTE 6 · MIGLIORIE 22 · BLOCCANTI 2
 
 ## Cosa ho verificato e cosa no
 **Come ho controllato.** Ogni Parte è stata guardata sul video caricato su Vimeo (quello che vedono gli alunni, `CFG.vimeo` della pagina su `gh-pages`), in versione 720p (non il file 1080p del ramo `revisione`). Quindi il peso del file e i 1080p **non** sono stati misurati; i px delle scritte sono letti dal 720p.
@@ -305,3 +305,57 @@ DIFETTI:
 nessuno
 VERIFICATO: durata video = pagina (2873,98 s); 5 soste (Q1-Q4 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica di sbarramento · Dieci domande»); nessuna risposta mostrata; sigla; copertina con titolo esatto, riquadro docente solo quando parla (0:45), intro 2:52 (< 3 min); schede quiz/ripasso/ripasso finale blu scure a tutto schermo; mappa «Che cosa sono i riti, e come si distinguono?» con legenda BES in alto a destra e colori giusti; approfondimenti; intro «Compiti» blu e 4 compiti + «Consegna»; riquadro 4:3 con fascia gialla, viso centrato; slide su fondo bianco; piè di pagina «Scienze umane · Pagina N» senza nome docente; nessun numero di lezione; LUFS −16,3, picco −2,0; nessuna pausa muta; nessuna schermata ferma oltre 3 min.
 NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; la sigla finale con avviso dei diritti (dovrebbe stare tra la sosta VF 45:54 e l'intro Compiti 46:13) non compare nei fotogrammi campionati; glossario (dall'OCR delle schede scure non risulta una scheda «Glossario», e non l'ho visto nel foglio: da controllare); costruzione ramo per ramo della mappa; mappa finale non vista.
+
+---
+
+RIGA: Scienze umane · Lez. 7 · Le grandi religioni del mondo · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 49:58] MIGLIORIA · scheda «Ripasso finale · Argomento per argomento»: nel fotogramma l'ultima riga («Sesto: taoismo, confucianesimo e shintoismo…») è tagliata dal bordo inferiore dello schermo e il settimo argomento non si vede; da confermare se è uno scorrimento animato o un testo che esce dallo schermo
+VERIFICATO: durata video = pagina (3098,32 s); 8 soste (Q1-Q7 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica finale · Verifica di sbarramento»); nessuna risposta mostrata; sigla; copertina con titolo esatto, riquadro docente solo da 0:45; scheda argomenti a 1:30; schede «Lo sapevi?» (blu), pillole di ripasso blu scure, glossario («Le parole della lezione»), mappa «Quali sono le religioni monoteistiche?» con legenda BES in alto a destra; 4 compiti + «Per finire / Svolgi i compiti…»; riquadro 4:3 con fascia gialla, viso centrato; fondo bianco; piè di pagina senza nome docente; nessun numero di lezione; LUFS −16,0, picco −1,9; nessuna pausa muta; nessuna schermata ferma oltre 3 min.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; la sigla finale con avviso dei diritti e l'intro «Compiti» di 3,5 s (tra la verifica 50:13 e il compito 1 a 50:28) non compaiono nei fotogrammi campionati; a +2 s dalle soste Q3-Q6 il fotogramma è nero e a Q7 è bianco (probabile dissolvenza dopo la scheda quiz, ma non determinabile senza il video: se durasse oltre 2,5 s lo avrebbe segnalato il controllo delle pause mute, che è vuoto); mappe del docente per gli altri argomenti non viste (campionamento ogni circa 130 s); testo della mappa visto solo a 720p, circa al limite dei 34 px a 1080p.
+
+---
+
+RIGA: Scienze umane · Lez. 8 · Sistemi economici e politici · Parti: 1 · ESITO: PRONTA
+DIFETTI:
+nessuno
+VERIFICATO: durata video = pagina (2430,53 s); 6 soste (Q1-Q5 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica finale»); nessuna risposta mostrata; sigla; copertina con titolo esatto, riquadro docente solo da 0:45, scheda argomenti con evidenziazione; schede titolo argomento, pillole di ripasso e approfondimenti blu scuri a tutto schermo; mappa «Quali sono le caratteristiche dei sistemi politici non centralizzati?» con legenda BES in alto a destra (vista in costruzione); glossario («I termini della lezione»); ripasso finale; 4 compiti + «Consegna»; riquadro 4:3 con fascia gialla, viso centrato; fondo bianco; piè di pagina senza nome docente; nessun numero di lezione; LUFS −16,0, picco −1,4; nessuna pausa muta; nessuna schermata ferma oltre 3 min.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; la sigla finale con avviso dei diritti (dovrebbe stare tra la verifica 39:05 e il compito 1 a 39:20) e l'intro «Compiti» di 3,5 s non compaiono nei fotogrammi campionati: il compito 1 appare già con l'etichetta «Compiti»; mappe degli altri argomenti non viste; costruzione ramo per ramo della mappa.
+
+---
+
+RIGA: Scienze umane · Lez. 9 · La sociologia: la scienza della società · Parti: 1 · ESITO: PRONTA
+DIFETTI:
+nessuno
+VERIFICATO: durata video = pagina (2267,52 s); 5 soste (Q1-Q4 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica di sbarramento · Verifica finale»); nessuna risposta mostrata; sigla; copertina con titolo esatto, riquadro docente solo da 0:45 (l'elenco argomenti si compone nei primi secondi); pillole di ripasso e ripasso finale blu scuri; mappa dell'argomento 2 e 4 mappe finali («Mappa finale 1 di 4 … 4 di 4», domanda come titolo, legenda BES in alto a destra, colori giusti); approfondimenti; glossario presente (33:51); 4 compiti + «Consegna»; riquadro 4:3 con fascia gialla, viso centrato; fondo bianco; piè di pagina senza nome docente; nessun numero di lezione; LUFS −15,9, picco −1,5; nessuna pausa muta; nessuna schermata ferma oltre 3 min.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; la sigla finale con avviso dei diritti e l'intro «Compiti» di 3,5 s (tra la verifica 36:37 e il compito 1 a 36:52) non compaiono nei fotogrammi campionati; il glossario è visto solo come elenco dei termini a 33:51 (senza definizioni, da come il fotogramma cade nell'animazione); costruzione ramo per ramo delle mappe.
+
+---
+
+RIGA: Scienze umane · Lez. 10 · Gli autori classici della sociologia · Parti: 1 · ESITO: PRONTA
+DIFETTI:
+nessuno
+VERIFICATO: durata video = pagina (3180,78 s); 6 soste (Q1-Q5 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Ora tocca a te · Verifica finale»); nessuna risposta mostrata; sigla; copertina con titolo esatto, riquadro docente solo da 0:45; scheda argomenti a 1:30; pillole di ripasso blu scure; approfondimenti; glossario («13 di 14» visto); 4 compiti (compito 1 di 4 … 4 di 4) + «Svolgi i compiti qui sotto / Premi Consegna»; riquadro 4:3 con fascia gialla, viso centrato; fondo bianco; piè di pagina senza nome docente; nessun numero di lezione; LUFS −16,6, picco −2,0; nessuna pausa muta; nessuna schermata ferma oltre 3 min.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; la sigla finale con avviso dei diritti e l'intro «Compiti» (tra la verifica 51:20 e il compito 1 a 51:35) non compaiono nei fotogrammi campionati; mappe del docente e mappa finale: non ne ho viste (campionamento ogni circa 130 s: potrebbero non esistere).
+
+---
+
+RIGA: Scienze umane · Lez. 11 · Le principali sociologie del Novecento · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 intero] MIGLIORIA · picco audio −0,7 dBTP (limite ≤ −1; il controllo rapido lo segnala come ERRORE, esito «DA CORREGGERE»); il volume integrato è a posto (−16,0 LUFS)
+- [P1 54:26-55:55] MIGLIORIA · i 4 compiti stanno insieme su una sola pagina «I compiti della lezione» con testo piccolo e fitto (stima circa 28 px a 1080p, al limite dei 30 px, da misurare); il bordo giallo li evidenzia uno alla volta, ma non sono uno per schermata come nelle altre lezioni
+- [P1 38:24] MIGLIORIA · slide «Le sociologie comprendenti e l'interazionismo simbolico» (Pagina 27): la terza card scende fino al piè di pagina e ne copre parte della scritta
+- [P1 54:11-54:26] MIGLIORIA · l'intro «Compiti» di circa 3,5 s non si vede: dopo la sigla finale compare subito la pagina dei compiti (da confermare, vedi non verificato)
+VERIFICATO: durata video = pagina (3351,91 s); 6 soste (Q1-Q5 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica finale»); nessuna risposta mostrata; sigla; copertina con titolo esatto, riquadro docente solo da 0:45; scheda argomenti; pillole di ripasso blu scure; approfondimenti (AGIL, sogno americano, Schütz e Garfinkel); glossario («Le parole della lezione»); sigla finale nera con avviso dei diritti (54:11); 4 compiti presenti; riquadro 4:3 con fascia gialla, viso centrato; fondo bianco; piè di pagina senza nome docente; nessun numero di lezione; LUFS −16,0; nessuna pausa muta; nessuna schermata ferma oltre 3 min.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; intro «Compiti» (vedi sopra); mappe del docente e mappa finale: non ne ho viste nei fotogrammi campionati; misura esatta dei caratteri dei compiti.
+
+---
+
+RIGA: Scienze umane · Lez. 12 · Norme, istituzioni, devianze e controllo · Parti: 1 · ESITO: MIGLIORIE
+DIFETTI:
+- [P1 50:56-51:07] MIGLIORIA · sigla finale con l'avviso dei diritti non visibile: la scheda «Verifica di sbarramento» dura 10 s (50:56-51:06) e subito dopo parte l'intro «Compiti» (51:07-51:09), quindi non c'è lo spazio per la sigla di circa 15 s; nelle altre lezioni sta tra la verifica e i compiti (compiti presenti, intro «Compiti» presente)
+- [P1 50:54] MIGLIORIA · «Mappa finale della lezione»: nel fotogramma non si vede la legenda dei colori BES in alto a destra (le altre mappe della lezione ce l'hanno); può essere mappa in costruzione, da confermare
+- [P1 32:25-34:14] MIGLIORIA · slide «Forme moderne di devianza: il cybercrime e il femminicidio» (Pagina 22) con una sola card per circa 109 s
+- [P1 40:06-41:32] MIGLIORIA · slide «Il controllo sociale» (Pagina 26) con una sola card per circa 86 s
+VERIFICATO: durata video = pagina (3154,32 s); 7 soste (Q1-Q6 sulla scheda QUIZ col titolo giusto, VF sulla scheda «Verifica di sbarramento · Verifica finale»); nessuna risposta mostrata; sigla; copertina con titolo esatto, riquadro docente solo da 0:45; pillole di ripasso; mappe «Che cosa sono le norme sociali?» e «Quali sono le principali teorie sociologiche sulla devianza?» con legenda BES; mappa finale; approfondimenti; glossario (49:17); intro «COMPITI» blu e 4 compiti + «Consegna»; riquadro 4:3 con fascia gialla, viso centrato; fondo bianco; piè di pagina senza nome docente; nessun numero di lezione; LUFS −16,2, picco −1,7; nessuna pausa muta; nessuna schermata ferma oltre 3 min.
+NON VERIFICATO: tagli a metà frase, sincrono, timbro, voci Kore e pronuncia, sottotitoli; costruzione ramo per ramo delle mappe; la slide «Forme moderne di devianza» (cybercrime, 33:57) cade nell'argomento 5 «Le teorie sulla devianza», dopo il quiz 4 sulla devianza (29:11): può essere come il docente ha ordinato il discorso, da controllare; gli approfondimenti (16:25, 23:00) sono slide di solo testo senza immagini.
