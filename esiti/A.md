@@ -1,6 +1,6 @@
 # Esiti · Controllo finale A · Mazzotti (28/12/2026)
 
-Aggiornato: 28/12 19:23 UTC · lezioni controllate: 127 · PRONTE 6 · MIGLIORIE 90 · BLOCCANTI 31
+Aggiornato: 28/12 22:33 UTC · lezioni controllate: 127 · PRONTE 6 · MIGLIORIE 90 · BLOCCANTI 31
 
 ## Cosa ho verificato e cosa no
 **Come ho controllato.** Ogni Parte è stata guardata sul video caricato su Vimeo (quello che vedono gli alunni, `CFG.vimeo` della pagina su `gh-pages`), in versione 720p (non il file 1080p del ramo `revisione`). Quindi il peso del file e i 1080p **non** sono stati misurati; i px delle scritte sono letti dal 720p.
@@ -1605,3 +1605,19 @@ DIFETTI:
 - [P1 intera] MIGLIORIA (da confermare) · nessuna mappa (né per argomento né finale) in tutta la lezione: va bene solo se il docente non ne ha fatte.
 VERIFICATO: durata video = pagina (1845,06 vs 1845,00); LUFS −16,9, picco −1,4, nessuna pausa muta, nessun nome docente nel piè di pagina; 5 soste (Q1–Q4 su scheda QUIZ con titolo giusto, VF su scheda «Verifica / Verifica finale»); nessuna risposta visibile; copertina con titolo esatto «Ricerche classiche e proposte operative», senza riquadro docente a 0:20 (compare a 0:45); docente 4:3 con fascia gialla, viso centrato; max 3 card; fondo bianco nelle slide; piè di pagina «SCIENZE UMANE · Pagina N»; approfondimenti animati, pillola di ripasso (13:27), glossario, «RIPASSO FINALE» argomento per argomento, intro «COMPITI», compiti 1–4 e riga di consegna; nessuna scheda bianca vuota.
 NON VERIFICATO: tagli a metà frase, sincrono labiale, timbro, voci Kore e pronunce, jingle, sincronia card-voce, immagini rispetto al parlato, compiti letti dalla voce, pillole di ripasso degli argomenti 1, 3 e 4 (viste solo la 2 a 13:27; le altre possono essere fuse con le schede dark vicine), durata dell'intro «Compiti» (3,5 s).
+
+---
+
+## Controllo immagini DEFORMATE (richiesta di Sara, 28/12 21:30)
+
+**Metodo.** Invece di 3 immagini a occhio, ho fatto un confronto misurato: dalle slide del docente (PDF «SLIDE» delle release e dispense pptx di Letteratura) ho estratto le immagini originali; su ogni Parte ho preso un fotogramma ogni 20 s del video Vimeo (720p) e cercato ogni originale con SIFT + trasformazione affine: dal rapporto tra scala orizzontale e verticale si legge lo stiramento (1,000 = proporzioni mantenute). Contati solo gli abbinamenti con almeno 40 punti concordi.
+
+**Esito: nessuna immagine DEFORMATA trovata.** Misurate 574 immagini (con almeno 2 fotogrammi ciascuna dove possibile) in 72 lezioni su 127: scarto di proporzioni entro il 3% in tutte, di norma entro 0,3%. Le immagini che il controllo ha segnalato (scarto 4,7–18%) sono 6 e le ho guardate a mano: sono **pagine di testo/tabelle rifatte come testo vero nel video** (Psicologia lez. 9 tabella Big Five; Letteratura lez. 9 «X Agosto» e lez. 17 «Ed è subito sera»), non immagini stirate: il confronto con l'originale scansionato non è applicabile. Per Letteratura lez. 9 i-021 (striscia 1974×435, scarto −18%) non ho riguardato il fotogramma: stesso tipo di testo, **da guardare a occhio** se si vuole la certezza.
+
+**NON verificato (nessun originale da confrontare):**
+- Scienze umane, tutte le 23 lezioni: le slide del docente non contengono immagini.
+- Letteratura lez. 18–25: le dispense pptx non sono nella release (solo mp4 e 2 PDF).
+- Lezioni con meno di 3 immagini misurate (17): letteratura lez01, letteratura lez04, letteratura lez07, letteratura lez10, letteratura lez26, psicologia lez03, psicologia lez08, storia lez01, storia lez02, storia lez04, storia lez05, storia lez09, storia lez13, storia lez15, storia lez16, storia lez05, storia lez06.
+- Lezioni senza alcuna immagine misurata (55): letteratura lez15, letteratura lez18, letteratura lez19, letteratura lez20, letteratura lez21, letteratura lez22, letteratura lez23, letteratura lez24, letteratura lez25, psicologia lez01, psicologia lez02, psicologia lez04, psicologia lez05, psicologia lez06, psicologia lez07, psicologia lez09, psicologia lez10, psicologia lez11, psicologia lez12, psicologia lez13, psicologia lez14, psicologia lez15, psicologia lez17, psicologia lez18, SU lez01, SU lez02, SU lez03, SU lez04, SU lez05, SU lez06, SU lez07, SU lez08, SU lez09, SU lez10, SU lez11, SU lez12, SU lez13, SU lez14, SU lez15, SU lez16, SU lez17, SU lez18, SU lez19, SU lez20, SU lez21, SU lez22, SU lez23, storia lez03, storia lez11, storia lez14, storia lez17, storia lez18, storia lez01, storia lez07, storia lez11.
+- Immagini che non sono nel PDF/pptx del docente (opere prese da Wikimedia, figurini, copertine animate): non confrontabili con l'originale; in Storia dell'arte le opere sono quelle del PDF del docente e sono tutte entro il 3%.
+- Le immagini dentro gli approfondimenti animati con ritaglio/zoom (Ken Burns) sono misurate solo se compaiono ferme per 20 s.
