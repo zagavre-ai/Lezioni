@@ -108,3 +108,10 @@ Foglio dei fotogrammi guardato per ogni Parte.
 
 **Segnalazioni del controllo separato (non corrette):** (1) la copertina del PDF mappe di lez02 deriva da quella delle slide consegnate, che ha già un modello bianco con immagine mancante (difetto preesistente, non delle mappe); (2) scritte dei riquadri più fitti stimate a occhio ~32-33 px dal controllore su fotogrammi ridotti, mentre `misure.json` dello strumento non dà avvisi sotto 34 px: da riguardare; (3) la scheda compiti di lez04 Parte 2 è su fondo bianco (consegna del 16/12, non toccata).
 
+
+## Correzioni 28/12
+- **Difetto (BLOCCANTE):** soste dei quiz Q1–Q8 e VF sulle scene sbagliate, perché la pagina è tarata su una versione più corta. Durata pagina vecchia: Parte 1 = 1997,7 s, Parte 2 = 2552,6 s. Durata video finale v2: Parte 1 = 2117,0 s, Parte 2 = 2726,6 s.
+- **Fatto:** pagina non toccata. Scritti `soste_moda-tecnologie-III-lez04-p1.json` (Q1 484,875; Q2 947,981; Q3 1338,303; Q4 2109,536) e `-p2.json` (Q5 654,431; Q6 1020,082; Q7 1764,896; Q8 2555,422; VF 2639,742). Ogni tempo = inizio della scheda blu «Quiz»/«Verifica finale» nella timeline + 1,8 s.
+- **Verifica:** per ognuno dei 9 tempi estratto un fotogramma ffmpeg dal video v2 ricomposto dai pezzi (sha256 uguale a quello consegnato): in ogni fotogramma c'è la scheda blu giusta (titolo dell'argomento corretto; «Verifica finale» per VF).
+- **Timeline/scheda `_v3`:** la timeline e la scheda `_v2` erano già coerenti con il video (durata_s 2117,0 e 2726,6; fine ultima scena 2116,94 / 2726,6); copiate come `_v3` senza altre modifiche. Il video non è stato ricodificato (restano i pezzi `_v2`).
+- **Non verificato:** pause mute e risposte quiz oltre quanto già nel controllo rapido (ESITO OK, nessuna pausa muta); nessun altro bloccante visto.
