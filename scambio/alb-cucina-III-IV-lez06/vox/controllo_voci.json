@@ -192,5 +192,12 @@
   "bordo_fine": 0.0,
   "trascrizione": "Verifica finale. 13 domande su tutta la lezione. Per superarla serve almeno l'80% di risposte giuste.",
   "gruppo": true
+ },
+ "COMPITI": {
+  "r": 0.984,
+  "durata": 78.82,
+  "modello": "gemini-3.8-flash-lite-tts",
+  "bordo_50ms": 0.0,
+  "esito": "OK"
  }
 }
