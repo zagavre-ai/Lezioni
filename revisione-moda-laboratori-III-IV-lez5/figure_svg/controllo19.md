@@ -1,0 +1,7 @@
+# Controllo fig19 (scheda tecnica 859×710) — prima verifica a 4× (mai fatta prima)
+Controllo a 4× su intestazioni (sinistra e destra), 1× su tutto il resto, profilo numerico di righe/colonne, lettura cella per cella.
+Testi verificati: Stagione: S inverno; Linea: classica; Numero modello: 23; N. pezzi: 05; Tipologia umana: donna; Tipologia capo: gonna; Piano taglie: 38/48; Descrizione tecnica; Plat; ☐ Simmetrico; ☐ Asimmetrico; Abbinamento colori; Materiali; Consumo per taglia; taglie 38 40 42 44 46 48; righe: 360 / Tessuto 99 cl. 4 / h 150 / 60 60 62 62 64 64; (vuoto) / Tessuto; 036 / Fodera L5 / h 140 / 24 24 24 26 26 26; Adesivo; 33 / Bottoni CHI mm 16 / N. / 1×6; 60 / Lampo A6 / cm / 18 18 18 18 20 20; B / Etichette comp. / N. / 1×6; B / Etichette logo / N. / 1×6; Ner / Appendino G4 / N. / 1×6; Tr / Coprispalle / cm / 80 80 80 90 90 90. Tutto identico (riportati come sono: «Ner», «Tr», «S inverno», «Etichette comp.»).
+Difetti trovati: (1) «Abbinamento colori» centrato a x=133 invece di 113 (scarto 20 px) → corretto (x=113, ora entro 1 px). (2) tre righe tratteggiate della descrizione (y 145, 195, 246) 1 px più alte → corrette (+0,7). 
+Residui: font slab originale vs Figtree: larghezza dei testi fino a ~4–6 px diversa nelle intestazioni, pesi simili (inchiostro entro ±7%); testo-valore delle intestazioni in bianco attenuato.
+Linee: colonne scarto max 0,5 px; righe entro 1 px (tratteggiate ±0,5 px).
+Esito: rette 1,5 px = SÌ; curve 2 px = n.a.; scritte tutte identiche = SÌ (font diverso, residuo).

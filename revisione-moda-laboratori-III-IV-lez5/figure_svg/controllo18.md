@@ -1,0 +1,7 @@
+# Controllo fig18 (tabella «Scheda modello compilata per la gonna in jeans», 1098×1351)
+Controllo a 4× (strisce 1098 px a coppie originale/SVG) e misura numerica delle linee con `code/lines.py` + lettura cella per cella.
+Testi verificati cella per cella: titolo; «Scheda modello», «Codice modello»; «Descrizione pezzi», «Tessuto/Fodera/Rinforzo/Dime n. pz.»; Davanti (Parte principale 2, Controtasche 2, Interno tasche [Fodera] 2, Bottoniera grande 1, Bottoniera piccola 1); Dietro (Parte principale 2, Baschine 2, Tasche 2); Pezzi di completamento (Cintura 1, Passanti 1); Dime (Posizione tasca dietro 1, Piegatura tasca dietro 1, Cucitura esterna lampo / davanti 1); Totale pezzi 14, 2, 0, 3. Tutto identico, colonne dei valori comprese.
+Difetti trovati: (1) i tre «1» della colonna Dime e i due di Cintura/Passanti erano in grassetto pieno mentre nell'originale sono più leggeri (inchiostro orig. 73–80 vs 92 del bold; i «1» di Bottoniere e tutti i «2» sono invece bold giusti). Corretti: font-weight 400 + contorno 0,55/0,85 px → inchiostro 74 e 84. (2) Nessun altro.
+Residui: font serif/slab originale sostituito da Liberation Serif (forma lettere, larghezze ±2 px); colore intestazione approssimato.
+Linee: 19 orizzontali e 5 verticali, scarto max 0,5 px (orizz.) e 1,0 px (vert.).
+Esito: rette entro 1,5 px = SÌ; curve entro 2 px = n.a. (nessuna curva); scritte tutte presenti e identiche = SÌ (font diverso, residuo).

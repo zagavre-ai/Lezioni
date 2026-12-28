@@ -1,0 +1,1 @@
+I video sono a pezzi da 90 MB: cat Laboratori_Lez5_Parte1_1080p.mp4.parte_* > Laboratori_Lez5_Parte1_1080p.mp4  (idem Parte 2); poi sha256sum -c *.sha256.

@@ -1,0 +1,5 @@
+# fig21 (estratto scheda modello digitalizzata, 742x732)
+Elementi: rect (fondo #91BBB6, intestazione tabella #3D918A, tab RITAGLI), line (griglia tabella misurata con PIL: colonne 10.5/92.5/231.5/314/396.5/532; 20 linee di riga), rect contorno ultima colonna, text per tutte le scritte: titolo, 7 righe di paragrafo (con textLength per coprire la stessa larghezza), intestazione tabella a 2 righe, 19 righe (N., codice, quantità, materiale, significato, anche a 2 righe per le righe 9, 11, 12), Legenda con 5 voci, RITAGLI.
+Scritte identiche, riportate come sono: «Si propone l’esempio…», «ma ci sono casi in cui la quantità possono essere multiple» (grammatica dell'originale, non corretta), «CV5000INTTSCSX/INTTSCDX» ecc. Nessun refuso corretto.
+Parte non disegnabile: in alto a destra, sopra il tab RITAGLI, c'è un lembo di illustrazione raster rosa/viola (ritagliato dall'originale, ~100×5 px): reso con pochi poligoni di colore approssimati, dichiarato come segnaposto.
+Residui: font serif sostituito da Figtree (differenze di larghezza di qualche px nelle celle); titolo in Bricolage con textLength.
