@@ -71,7 +71,7 @@ Difetto segnalato dal controllo B2 (BLOCCANTE): ripasso finale «Tutta la lezion
 - Piè di pagina delle pagine dopo il ripasso scalato di 1 (ora il ripasso occupa le pagine 86 e 87): mappa finale 88, verifica 89, intro «Compiti» 90, compiti 91. Ritoccate solo le cifre, anche durante le dissolvenze.
 - **Dispensa** (`Dispensa_Lez8_Parte1_v2.pdf`, 92 pagine): la pagina del ripasso (pag. 87) è ora due pagine identiche alle due schermate del video (card 1–5 e card 6–7), con strato di testo invisibile; pagine seguenti con le stesse cifre del video.
 - Timeline: `RF` (3357,033, 40,567 s) e `RF2` (3397,6, 16,266 s); scheda rigenerata col tool del kit sul video finale (durata 3512,7 s, argomenti e quiz identici al v1).
-- Ricodificato solo il tratto 56:47,0–fine (da fotogramma chiave; il resto del video è copiato senza ricodifica): x264 veryfast CRF 19, 1920×1080, 30 fps, **105381 fotogrammi = 3512,7 s × 30**, 298 MB.
+- Ricodificato solo il tratto da 56:30,4 (fotogramma chiave) alla fine (il resto del video è copiato senza ricodifica): x264 veryfast CRF 19, 1920×1080, 30 fps, **105381 fotogrammi = 3512,7 s × 30**, 298 MB.
 - **Audio identico al v1 bit per bit** (stesso flusso AAC copiato: md5 uguale): parole del docente, voci Kore, jingle, volume e timbro invariati.
 
 **Verificato** (su fotogrammi del video v2 e sui file consegnati)
