@@ -2,7 +2,12 @@
  "tag": "alb-alimentazione-III-IV-lez05",
  "parti": {},
  "manca": "",
- "serve_master": [],
+ "serve_master": [
+  {
+   "quando": "28/12 18:11",
+   "testo": "MATERIALE MANCANTE lez05: lo zip Lezione.5 (id 922938111) contiene solo il PDF e 3 mappe (2.png, 4.png, 5.png): mancano le mappe 1 e 3 e NON c'è il test Excel per la verifica di sbarramento. Sono in un'altra release/asset? Se no: uso solo le 3 mappe (argomenti senza mappa chiudono con la pillola) e per la verifica mi serve l'Excel o la vostra indicazione. Intanto procedo con trascrizione, tagli e testi voci. Video unito OK (65:00, 1280x720)."
+  }
+ ],
  "domande_sara": [],
  "note": [
   {
@@ -13,5 +18,5 @@
  "materia": "Scienza e cultura dell'alimentazione",
  "lezione": "5",
  "docente": "Caputi",
- "aggiornato": "2026-12-28 18:06:23"
+ "aggiornato": "2026-12-28 18:11:21"
 }
