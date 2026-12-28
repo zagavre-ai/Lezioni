@@ -76,3 +76,18 @@ Difetti minori segnalati e lasciati, da far valutare:
 
 ## File consegnati
 Video a pezzi + `.sha256`, `.vtt`, `timeline_Parte1.json`, `scheda_pubblicazione_Parte1.json`, `compiti.json`, `controllo_rapido_*.json`, foglio fotogrammi, `Dispensa_Sartoria.pdf`, `Mappe_Sartoria.pdf`, `testi_quiz.md`.
+
+## Correzioni 28/12 (video `_v2`)
+Il video consegnato ora è `Laboratori_Lez9_Parte1_1080p_v2.mp4` (a pezzi da 90 MB, sha256 in `.sha256` e `.parti.sha256`). I file `_v2` di sottotitoli, timeline e scheda sono identici ai precedenti nei contenuti: la durata è rimasta **3729,77 s**, 111 893 fotogrammi, audio identico (copiato senza ricodifica).
+
+**Metodo.** Le scene sorgente della lezione non erano più disponibili: ho corretto direttamente sul video. Nelle zone dei quiz (parte sotto il titolo della domanda) ho tenuto il fotogramma subito prima della rivelazione, con dissolvenza verso lo sfondo nella fine di ogni domanda; il titolo della domanda, il contatore, lo sfondo animato e tutto l'audio (voce, jingle quiz a +0,5 s, trans, rintocchi) sono rimasti com'erano. Ricodificate solo le 5 schede (x264 veryfast CRF 19), il resto del video è copiato byte per byte dal precedente. Ogni domanda resta con le opzioni ferme per il tempo in cui prima c'era la rivelazione (circa 4 s nei quiz, 3 s nella verifica): ripiego dichiarato.
+
+| Difetto | Stato |
+|---|---|
+| Quiz argomento 1 (14:14): opzione evidenziata e «Risposta giusta» | **Corretto**: 5 domande senza rivelazione. Verificato: scansione di tutti i fotogrammi della scheda, nessun pixel giallo di evidenziazione; guardati fotogrammi del periodo della rivelazione. |
+| Quiz argomento 2 (34:57) | **Corretto**, stessa verifica. |
+| Quiz argomenti 3 e 4 (46:00, 56:00) | **Corretti**, stessa verifica. |
+| Verifica di sbarramento 59:29 e 59:44 (domande 4 e 5) | **Non era selezione neutra**: in tutte e 9 le domande la verifica accendeva l'opzione giusta (es. domanda 2 «Un taglio sotto il seno…», domanda 4 «Considerando la lunghezza del capo…»). **Corretto per tutte le 9 domande**; verificato come sopra (0 fotogrammi con evidenziazione). |
+| Titolo in copertina | **Verificato**: la copertina porta «Sartoria» (kicker «Laboratori tecnologici ed esercitazioni», «Tecnico Sistema Moda · III e IV anno»). Corrisponde al titolo della lezione nel materiale (`scheda_pubblicazione`: Sartoria); non ho altra fonte per un titolo più lungo. Se Sara ne vuole uno diverso, va cambiato dalla master. |
+
+**Non fatto / residui.** Il rintocco sonoro della rivelazione resta nell'audio (non si tocca l'audio). Le migliorie del controllo (card tagliate, «Parole chiave» vuoto, ecc.) non sono state toccate. Nelle schede della verifica (domande 1 e 5) alcune opzioni lunghe si sfiorano: era già così, non corretto. Parole del docente e voci Kore non toccate.
