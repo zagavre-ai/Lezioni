@@ -61,3 +61,36 @@ Video a pezzi da 90 MB con sha256, `.vtt` sul video finale, `timeline_ParteN.jso
 ## Aggiunta (13/12)
 `verifica.json`: le 10 domande del test Excel della prof, parole identiche (solo spazi a capo uniti); `a` = risposta corretta, `w` = 5 risposte sbagliate; soglia 80%. Nel video le opzioni sono mostrate tutte e 6 con la giusta in posizione alternata.
 Migliorie segnalate dalla master (video non rifatto): etichetta «Terzo compito» nei compiti; testo che esce dal fondo della scheda in glossario e verifica.
+
+---
+# Correzioni 28/12 (consegna `_v2`)
+File: `Chimica_Lez5_Parte1_1080p_v2.mp4.part*` e `Chimica_Lez5_Parte2_1080p_v2.mp4.part*` (pezzi da 90 MB, sha256 nei `.sha256`). I file `_v1` (senza suffisso) sono stati tolti dall'albero (restano nella storia git). Durata, numero di fotogrammi (77895 / 88066), audio (copiato bit per bit dall'originale), timeline, scheda di pubblicazione e `.vtt` sono **identici** a prima: le soste della pagina restano giuste, `timeline_ParteN.json` e `scheda_pubblicazione_ParteN.json` non cambiano e non sono stati rigenerati (stessi tempi, verificato: durata contenitore 2596,656 s e 2935,677 s come prima). Pesi: Parte 1 179 MB, Parte 2 227 MB.
+
+## Metodo (nessun rifacimento del montaggio)
+Sono state ricodificate (x264 veryfast, CRF 19, stessi parametri) solo le scene toccate, a partire dai fotogrammi del video già consegnato; tutto il resto è copia dei pacchetti originali. I tagli cadono sui fotogrammi chiave dell'inizio e fine scena. Il video finale è stato rimontato con timestamp originali: controllo md5 di fotogrammi a campione fuori dalle scene toccate = identici all'originale; decodifica completa senza errori.
+
+## 1) BLOCCANTE — risposte del quiz visibili nel video: **FATTO**
+- Scene rifatte: tutte le schede quiz, tutte le domande: Parte 1 Q1, Q2, Q3 (5 domande ciascuna); Parte 2 Q4, Q5, Q6, Q7 (5 domande ciascuna). In ogni domanda, dal momento della rivelazione in poi (opzione verde con ✓, altre opzioni attenuate, riquadro della spiegazione) le opzioni tornano nello stato neutro, identico a quello prima della risposta: nessun ✓, nessun verde, nessuna spiegazione. Domanda, opzioni, titolo, piè di pagina e sfondo animato sono i fotogrammi originali; le dissolvenze di inizio/fine scena sono rispettate.
+- Misura: nessun fotogramma con pixel verdi di «opzione corretta» in nessuna delle 7 schede (prima ≈ 2800 pixel in ogni fotogramma di rivelazione, ora 0) e controllo visivo a campione dei fogli.
+- La **verifica di sbarramento** (Parte 2, 46:06) non aveva mai la rivelazione (10 domande, nessun verde): non toccata.
+- Stessa durata e **stesso audio**: lo scatto del jingle quiz e le voci non sono stati toccati.
+- ⚠️ **Da decidere alla master:** la voce Kore delle schede quiz dice ancora a voce «La risposta giusta: …» e legge la spiegazione (è nell'audio, che non va toccato per regola di questa correzione). Se anche la voce è un difetto, servono nuovi testi per `testi_voci.json` e nuove voci: segnalato, non fatto.
+
+## 2) BLOCCANTE — acquerelli degli approfondimenti schiacciati (−33%): **FATTO**
+- Scene A1–A7 (Parte 1: A1 fusto, A2 lino, A3 canapa; Parte 2: A4 juta, A5 ramiè, A6 foglia, A7 saggi). L'immagine nel riquadro bianco (660×560 px) è ora ridisegnata «contain»: larghezza 660, altezza 368 (rapporto 1,793 = quello dell'originale 1376×768 = 1,792), centrata, con margine bianco sopra e sotto, né stretch né taglio. Originali presi da `scambio/<tag>/img/` del ramo `voci-<tag>`.
+- Misura del rapporto larghezza/altezza: scarto tra fotogramma e originale **0,1%** (sotto il 3% richiesto) in tutte e 7; scarto medio assoluto di pixel contro la resa «contain» attesa 0,5–0,9 livelli su 255, contro 7–19 con la resa schiacciata. Controllo a metà e a fine di ogni scena (immagine ferma, dissolvenza di entrata compresa).
+- Carte di testo, titolo e voce delle scene: non toccate. Immagini sempre 1376×768 originali: non c'è ingrandimento oltre l'originale (risoluzione limite dell'acquerello, già nota).
+
+## 3) «Da verificare» Parte 1, 31:33 (T2b→map2) «formazione del tessile»: **NON è di questa lezione**
+La voce è nel punto B.md «Chimica · Lez. 10 · Ausiliari», non in Lez. 5. Nella Lez. 5 a 31:33 c'è la slide «La canapa» (card «Nel momento in cui invece andiamo ad analizzare la canapa…», frase finita). Non toccato.
+
+## Controllo rapido (sui video `_v2`)
+- Parte 1: **ESITO OK** (−16,1 LUFS, picco −1,5 dBTP, nessuna pausa muta, nessun nome docente nel piè, nessuna scheda con fasce, nessuna schermata ferma >3 min, titolo 2/2 parole).
+- Parte 2: **DA CORREGGERE** solo per le 6 pause mute di 2,6–3,1 s già note (21:50, 24:00, 24:15, 33:33, 44:27, 47:46), difetto NON bloccante (§12) presente anche in `_v1` e **non corretto** perché richiederebbe di cambiare l'audio e la durata (le soste della pagina). Tutto il resto del controllo OK (−16,1 LUFS, −1,2 dBTP, nessun nome nel piè, nessuna fascia, nessuna schermata ferma). Fogli e json aggiornati in cartella.
+- Foglio di fotogrammi di entrambe le Parti guardato: schede quiz blu a tutto schermo senza risposte; approfondimenti con acquerello a proporzioni corrette.
+
+## Non verificato / non fatto
+- Controllo con un agente separato (§11): non eseguito; eseguiti solo i controlli automatici sopra (verde nei quiz, rapporto immagini, md5, decodifica) più guardare il foglio.
+- Sincronia labbra/voce: i pacchetti video fuori scena sono copie originali con timestamp invariati; l'audio è copiato intero; non rimisurata con strumento.
+- Altre migliorie di B.md (card tagliate in basso nello spiegone e in A4/A5/A6, 5ª opzione della verifica che esce dal fondo, pause mute Parte 2): non toccate (non bloccanti).
+- Residuo: in A5 (21:24 e seguenti) l'ultima card esce dal fondo (come in v1): miglioria non corretta.
