@@ -1,72 +1,14 @@
 {
  "tag": "storia-V-lez04",
- "parti": {
-  "1": {
-   "stato": "REVISIONATA"
-  },
-  "2": {
-   "stato": "REVISIONATA"
-  },
-  "3": {
-   "stato": "REVISIONATA"
-  }
- },
- "manca": "tutto: audio da rifare dall'originale, mappe, slide, voci",
+ "parti": {},
+ "manca": "",
  "serve_master": [
   {
-   "quando": "22/11 18:29",
-   "testo": "Voci: caricato testi_voci.json (22 voci nuove: B4_1-3 benvenuto senza nome, SP2_0-3 e SP3_0-3 spiegoni, AP1-AP11 approfondimenti) sul ramo voci-storia-V-lez04. Le voci del 18/11 (MAP1-6, PI, SC, GL, F3_x) si riusano; B3_x/BEN/FIN/MAPN non servono più. DOMANDE: (1) 5 argomenti su 11 non hanno mappa del prof (2,4,7,8,11): le tolgo e non invento, giusto? La mappa finale della lezione la faccio unendo SOLO le 6 mappe del prof in una panoramica, ok? (2) Durata: circa 125 min di prof + schede = 3 Parti da circa 44 min (sotto i 50): le tengo a 3 Parti da 44-48 min, ok? Procedo così se non rispondi."
-  },
-  {
-   "quando": "23/11 09:32",
-   "testo": "Ritardo: le Parti sono montate con voci vere e controllo_rapido ha trovato 2 difetti (picco 1.0 dBTP e schede mute >2,5 s su schemi e coda mappe). Li correggo e rimonto: consegna stimata alle 11:30 UTC (12:30 italiane), non alle 10:00. Dimmi se preferisci diversamente. Nota: SP3_1 finisce con ampiezza 0,23 nei 50 ms finali (voce tagliata secca): ho messo dissolvenza 30 ms, se vuoi la rifai (SP3_1_R2)."
-  },
-  {
-   "quando": "23/11 13:30",
-   "testo": "Consegnata la lez04 (3 Parti) su revisione-storia-V-lez04, commit dd0dc4f. Vedi RAPPORTO_REVISIONE.md: difetti noti non bloccanti (immagini dei ripassi piccole, Parti 1-2 sotto i 50 min, niente mappa finale, frase finale dei compiti assente, SP3_1 finisce secca). Controllo rapido e agente separato non completati: ti chiedo se vuoi che li rifaccia."
-  },
-  {
-   "quando": "06/12 12:56",
-   "testo": "Lez04 Parte 1, punto 1 (0:16, 21,5 s «docente non visibile»): quel tratto è la COPERTINA con voce Kore di benvenuto (B4_1), da 0:14,6 a 0:37; il prof comincia a parlare a 0:37,0 e lì il riquadro c'è. Il CLAUDE.md §2.3 vieta il riquadro (anche vuoto) nell'introduzione animata, quindi non l'ho aggiunto. Se vuoi comunque il riquadro con il prof visibile in quei 21,5 s, dimmi come: (a) mettere il riquadro con il video del prof già durante la copertina (ma la voce è Kore, il prof non parla), oppure (b) accorciare/togliere la voce di benvenuto e far partire subito l'introduzione del prof. Non ho cambiato nulla finché non rispondi. Non ho altri punti per la Parte 1."
+   "quando": "29/12 00:34",
+   "testo": "storia-V-lez04: il bloccante regge solo per P2. Pillola P2 (37:47-38:02) e quiz Q6 (domande 4-5) trattano guerra navale e armeni, che il docente dice solo in P3 (7:58-10:59 e 12:30-13:59). Il ripasso SP3_3 in P3 li dà per già visti. Le slide di P3 NON sono ripetute: seguono il docente, l'ordine non va cambiato. Proposta: P2 pillola a 3 punti e card 4 ferma fino a 36:31; Q6 a 3 domande (pagina tua); in P3 mini-pillola con voce Kore + domande 4-5; SP3_3 riscritto (voce nuova). Oppure solo P2 + SP3_3 corretto. Oppure lasci così. Decidi tu. Trascrizioni in sv4/t2.json, t3.json."
   }
  ],
  "domande_sara": [],
- "note": [
-  {
-   "quando": "22/11 18:24",
-   "testo": "correzioni 22/11: presa da claude/sharp-rubin-yxwz91"
-  },
-  {
-   "quando": "22/11 18:29",
-   "testo": "22/11 18:50 scaricati video originale, slide, mappe; voci inviate; inizio audio dall'originale"
-  },
-  {
-   "quando": "22/11 20:05",
-   "testo": "22/11 20:05 UTC: pezzi prof rifatti (audio dall'originale), mappe BES fatte, Parte 1 e 2 montate con voci provvisorie, Parte 3 in corso. Mancano: voci vere (domattina), peso <400MB (CRF), sottotitoli, dispensa, controllo agente separato."
-  },
-  {
-   "quando": "23/11 13:30",
-   "testo": "correzioni 22/11 fatte (Parte 1): consegna su revisione-storia-V-lez04. Limiti nel RAPPORTO_REVISIONE.md: controllo_rapido non terminato sul file finale P1/P3, agente separato non eseguito, immagini approfondimenti piccole."
-  },
-  {
-   "quando": "23/11 13:30",
-   "testo": "correzioni 22/11 fatte (Parte 2): consegna su revisione-storia-V-lez04. Limiti nel RAPPORTO_REVISIONE.md: controllo_rapido non terminato sul file finale P1/P3, agente separato non eseguito, immagini approfondimenti piccole."
-  },
-  {
-   "quando": "23/11 13:30",
-   "testo": "correzioni 22/11 fatte (Parte 3): consegna su revisione-storia-V-lez04. Limiti nel RAPPORTO_REVISIONE.md: controllo_rapido non terminato sul file finale P1/P3, agente separato non eseguito, immagini approfondimenti piccole."
-  },
-  {
-   "quando": "06/12 17:00",
-   "testo": "06/12 17:58 italiane: correzioni Banco Parte 1 consegnate (commit 0ba269e): Storia_Lez4_Parte1_1080p_corr_2026-12-06.mp4. Vedi RAPPORTO_CORREZIONI_2026-12-06.md"
-  },
-  {
-   "quando": "06/12 17:00",
-   "testo": "06/12 17:58 italiane: correzioni Banco Parte 2 consegnate (commit 0ba269e): Storia_Lez4_Parte2_1080p_corr_2026-12-06.mp4. Parte 3 non toccata."
-  }
- ],
- "materia": "Storia V",
- "lezione": "Lezione 4 · La prima guerra mondiale",
- "docente": "Prof. Giorgio Mazzotti",
- "aggiornato": "2026-12-06 17:00:19"
+ "note": [],
+ "aggiornato": "2026-12-29 00:34:30"
 }
