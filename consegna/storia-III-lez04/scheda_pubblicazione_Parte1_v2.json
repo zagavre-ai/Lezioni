@@ -1,0 +1,63 @@
+{
+ "materia": "Storia III",
+ "titolo": "Mondi in trasformazione · Parte 1",
+ "durata_s": 3674.52,
+ "argomenti": [
+  {
+   "n": 1,
+   "titolo": "I tre «mondi» del Mediterraneo",
+   "inizio_s": 110.88,
+   "quiz_s": 373.85
+  },
+  {
+   "n": 2,
+   "titolo": "La crisi dell'Impero bizantino",
+   "inizio_s": 450.68,
+   "quiz_s": 893.15
+  },
+  {
+   "n": 3,
+   "titolo": "La frammentazione del mondo islamico",
+   "inizio_s": 969.98,
+   "quiz_s": 1526.44
+  },
+  {
+   "n": 4,
+   "titolo": "L'espansione dell'Europa occidentale",
+   "inizio_s": 1603.28,
+   "quiz_s": 2105.07
+  },
+  {
+   "n": 5,
+   "titolo": "La Reconquista in Spagna",
+   "inizio_s": 2181.91,
+   "quiz_s": 2968.0
+  },
+  {
+   "n": 6,
+   "titolo": "La Spagna multiculturale e la tolleranza",
+   "inizio_s": 3044.84,
+   "quiz_s": 3280.1
+  }
+ ],
+ "quiz": {
+  "Q1": {
+   "title": "Quiz · I tre «mondi» del Mediterraneo"
+  },
+  "Q2": {
+   "title": "Quiz · La crisi dell'Impero bizantino"
+  },
+  "Q3": {
+   "title": "Quiz · La frammentazione del mondo islamico"
+  },
+  "Q4": {
+   "title": "Quiz · L'espansione dell'Europa occidentale"
+  },
+  "Q5": {
+   "title": "Quiz · La Reconquista in Spagna"
+  },
+  "Q6": {
+   "title": "Quiz · La Spagna multiculturale e la tolleranza"
+  }
+ }
+}
