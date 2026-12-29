@@ -10,6 +10,7 @@ Una schermata per pagina, tutta larghezza (277x156 mm su A4 orizzontale), piè d
 materia e «Pagina N», testo invisibile (OCR) sopra ogni schermata, indice cliccabile e segnalibri.
 Nessun nome del docente, nessun numero di lezione.
 """
+import difflib
 import argparse, io, json, os, re, subprocess, sys, glob
 import numpy as np
 from PIL import Image
@@ -27,7 +28,8 @@ SH = SW * (1080 - CROP_BASSO) / 1920   # altezza schermata
 JPG_W = 1920                 # risoluzione del video: non si ingrandisce (sarebbe solo più sfocato)
 BLU, BLU_NOTTE = (0x20/255, 0x60/255, 0xAF/255), (0x0B/255, 0x15/255, 0x30/255)
 
-SALTA = {"SIGLAFIN", "COMPITI_INTRO", "QV"}   # QV = verifica finale: i quiz non vanno in dispensa
+SALTA = {"SIGLAFIN", "COMPITI_INTRO", "QV", "COVER", "D0"}
+ALIAS = {"MAPF": "MAPFIN", "COMP": "COMPITI", "GL": "GLOSS", "RF": "RIPFIN", "SIGLAF": "SIGLAFIN", "CI": "COMPITI_INTRO", "VE": "QV"}   # QV = verifica finale: i quiz non vanno in dispensa
 NOMI = {"T": "Titolo", "D": "Lezione", "A": "Approfondimento", "M": "Mappa", "R": "Ripasso", "Q": "Quiz"}
 EPS_CAMBIO = 5.0     # differenza media (0-255) sulla fascia del titolo = cambio di slide
 FONT_DIR_CAND = ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"]
@@ -118,6 +120,9 @@ def normalizza_timeline(tl, n):
     ris = []
     for q, e in enumerate(tl):
         k, st, x = e[0], float(e[1]), e[2] if len(e) > 2 else None
+        if k.rstrip("0123456789") == "BR":      # stacchi di 1 s tra una scheda e l'altra: mai in dispensa
+            continue
+        k = ALIAS.get(k.rstrip("0123456789"), k) if k.rstrip("0123456789") in ALIAS else k
         if isinstance(x, (int, float)):
             dur = float(x)
         else:
@@ -132,6 +137,19 @@ def contenuto(path):
     im = np.asarray(Image.open(path).convert("L").crop((0, 200, COL_X, 1040)).resize((142, 84)), dtype=np.float32)
     bg = float(np.median(im))
     return np.abs(im - bg) > 25
+
+
+def nitido(fs, tt, start):
+    """Tra gli ultimi 4 fotogrammi di una schermata scarta quelli in dissolvenza (contrasto più basso)."""
+    js = list(range(max(int(start), int(tt) - 3), int(tt) + 1))
+    if len(js) < 2:
+        return tt
+    sd = {}
+    for j in js:
+        sd[j] = float(np.asarray(Image.open(fs[j]).convert("L").crop((0, 200, COL_X, 1040)).resize((192, 112)), dtype=np.float32).std())
+    mx = max(sd.values())
+    buoni = [j for j in js if sd[j] >= 0.93 * mx]
+    return max(buoni)
 
 
 def scegli(tl, fs, copertina=None):
@@ -173,7 +191,7 @@ def scegli(tl, fs, copertina=None):
             t = "D"
         elif t == "T":
             if dur <= 8:
-                scelte.append((a + 2, "T", k))
+                scelte.append((a + max(1.0, min(dur - 1.3, 4.0)), "T", k))
                 continue
             scelte.append((None, "TI", k))     # scheda di titolo in dissolvenza: l'argomento si segna sulla prima pagina
             da = a + 4
@@ -183,7 +201,7 @@ def scegli(tl, fs, copertina=None):
                 continue
             da = a + 4
             t = "D"
-        if k in ("MAPFIN",) or (t == "M" and dur < 90):
+        if k in ("MAPFIN",) or (t == "M" and dur < 90):   # mappa: ultima immagine intera
             scelte.append((max(a, z - 2), t, k)); continue
         # una schermata per slide (l'ultima prima del cambio)
         start = da
@@ -193,9 +211,9 @@ def scegli(tl, fs, copertina=None):
                 fine = i - 1 if i < z else z - 1
                 tt = min(fine, i - 2 if i < z else z - 1)   # 1,2 s prima, fuori dalla dissolvenza
                 if tt - start >= 3:
-                    scelte.append((max(tt, start), t if k not in ("GLOSS", "RIPFIN", "COMPITI", "QV") else k, k))
+                    scelte.append((nitido(fs, max(tt, start), start), t if k not in ("GLOSS", "RIPFIN", "COMPITI", "QV") else k, k))
                     start = i
-                elif i == z and not any(x[2] == k and x[0] >= start for x in scelte):
+                elif i == z and not any(x[2] == k and x[0] is not None and x[0] >= start for x in scelte):
                     scelte.append((max(start, z - 2), t, k))
                 else:
                     start = i if i < z else start
@@ -277,7 +295,7 @@ def card_accesa_come_le_altre(a):
                 x0, x1, y0, y1 = t["x0"], t["x1"], t["y0"], bo["y1"]
                 # rettangolo «vero» della card (come le altre: un poco più grande del bordo blu)
                 X0, X1, Y0, Y1 = x0 - 11, x1 + 11, y0 - 6, y1 + 6
-                ya, yb, xa, xb = max(Y0 - 8, 0), Y1 + 9, max(X0 - 17, 0), X1 + 18
+                ya, yb, xa, xb = max(Y0 - 8, 0), min(Y1 + 9, a.shape[0]), max(X0 - 17, 0), min(X1 + 18, a.shape[1])
                 sub = a[ya:yb, xa:xb]
                 yy, xx = np.mgrid[ya:yb, xa:xb]
                 testo = sub.max(2) < 200     # il testo e le sue sfumature scure restano
@@ -463,7 +481,7 @@ def main():
             ty = "M"
             im = prepara(raw, ty, False); righe = ocr_pagina(ocr, im)
         norm = re.sub(r"[^a-z0-9]", "", testo)
-        if pagine and ty not in ("T", "C") and norm and norm == pagine[-1][4]:
+        if pagine and ty not in ("T", "C") and norm and difflib.SequenceMatcher(None, norm, pagine[-1][4]).ratio() >= 0.93:
             print("   doppione:", k, t); continue
         if ancora and ty not in ("T", "C"):
             ty_ancora, ancora = True, False
@@ -506,7 +524,7 @@ def main():
             voci_mappe.append(("Mappa della lezione" if k == "MAPFIN" else corrente, len(mappe) - 1))
         else:
             dispensa.append(p)
-    pos_disp = {id(p): n - 1 for n, p in enumerate(dispensa)}   # posizione nel corpo (la copertina è la 0)
+    pos_disp = {id(p): max(n - 1, 0) for n, p in enumerate(dispensa)}   # posizione nel corpo (la copertina è la 0)
     voci_disp = [(titolo_di[i], pos_disp[id(pagine[i])]) for i, _ in arg if id(pagine[i]) in pos_disp]
 
     if len(mappe) == 1:
