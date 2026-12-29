@@ -1,0 +1,123 @@
+{
+ "materia": "Laboratori tecnologici ed esercitazioni",
+ "titolo": "Confezionamento · Parte 2",
+ "durata_s": 2964.17,
+ "argomenti": [
+  {
+   "n": 4,
+   "titolo": "I componenti standardizzati",
+   "inizio_s": 88.567,
+   "quiz_s": 1720.2
+  },
+  {
+   "n": 5,
+   "titolo": "Il ciclo di confezione e la qualità",
+   "inizio_s": 1765.2,
+   "quiz_s": 2596.533
+  }
+ ],
+ "quiz": {
+  "Q4": {
+   "title": "Quiz · I componenti standardizzati",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "domanda": "Che cos'è il labbro di una cerniera?",
+     "opzioni": [
+      "La copertura di tessuto che nasconde i dentini",
+      "La fettuccia della cerniera",
+      "Il cursore della cerniera"
+     ],
+     "corretta": 0
+    },
+    {
+     "domanda": "Di quanto è, solitamente, il labbro della cerniera con un labbro?",
+     "opzioni": [
+      "Un centimetro e mezzo",
+      "Zero virgola cinque centimetri",
+      "Tre centimetri"
+     ],
+     "corretta": 0
+    },
+    {
+     "domanda": "Come si ottiene la lunghezza corretta di un'asola?",
+     "opzioni": [
+      "Sommando al diametro del bottone il suo spessore e altri due millimetri",
+      "Sottraendo lo spessore dal diametro",
+      "Con una misura fissa di due centimetri"
+     ],
+     "corretta": 0
+    },
+    {
+     "domanda": "Che cos'è l'orlo O tre?",
+     "opzioni": [
+      "L'orlo a sottopunto, eseguito dal rovescio con macchina a catenella invisibile, punto centotré",
+      "L'orlo bordato",
+      "L'orlo impunturato su piegatura doppia"
+     ],
+     "corretta": 0
+    },
+    {
+     "domanda": "Che cosa è il fascione, detto anche cintura?",
+     "opzioni": [
+      "Il componente applicato a gonne o pantaloni, assemblato in più tempi o con il bordatore",
+      "Il passante della cintura",
+      "La tasca del pantalone"
+     ],
+     "corretta": 0
+    }
+   ]
+  },
+  "Q5": {
+   "title": "Quiz · Il ciclo di confezione e la qualità",
+   "soglia": 0.8,
+   "domande": [
+    {
+     "domanda": "Che cosa raccoglie la scheda del ciclo di confezione?",
+     "opzioni": [
+      "In ordine cronologico le fasi di lavoro, le macchine utilizzate e il tempo occorrente",
+      "Soltanto i materiali del capo",
+      "Il figurino del modello"
+     ],
+     "corretta": 0
+    },
+    {
+     "domanda": "Come deve essere scelto il cucirino?",
+     "opzioni": [
+      "In relazione al tessuto da lavorare e al prodotto da realizzare",
+      "Sempre con il titolo più alto possibile",
+      "Sempre dello stesso colore del tessuto"
+     ],
+     "corretta": 0
+    },
+    {
+     "domanda": "Che cosa si fa se la macchina salta dei punti o i punti non sono regolari?",
+     "opzioni": [
+      "Si sostituisce l'ago",
+      "Si aumenta la lunghezza del punto",
+      "Si cuce più lentamente"
+     ],
+     "corretta": 0
+    },
+    {
+     "domanda": "Che cos'è l'affrancatura?",
+     "opzioni": [
+      "Una cucitura di ritorno a inizio e fine cucitura, con l'apposita leva della macchina",
+      "La lunghezza del punto",
+      "Il taglio dei fili volanti"
+     ],
+     "corretta": 0
+    },
+    {
+     "domanda": "Quando i fili volanti sono un difetto molto grave?",
+     "opzioni": [
+      "Quando sono visibili sul diritto del capo",
+      "Quando sono sul rovescio",
+      "Mai: non incidono sul valore"
+     ],
+     "corretta": 0
+    }
+   ]
+  }
+ }
+}

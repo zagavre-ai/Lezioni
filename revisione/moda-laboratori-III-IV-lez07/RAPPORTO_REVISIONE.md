@@ -1,6 +1,18 @@
 # RAPPORTO_REVISIONE · Laboratori tecnologici ed esercitazioni · «Confezionamento»
 Tag `moda-laboratori-III-IV-lez07` · 2 Parti · 22/12 · modello «Gonna» (prof nel tondo, colonna destra, card intere, schede blu).
 
+## Correzioni 28/12 (consegna `_v2`)
+**Difetto BLOCCANTE segnalato dal controllo B:** nelle schede quiz e nella verifica compariva la risposta giusta (opzione verde, le altre attenuate, scritta «✓ Risposta giusta: X» in basso) a circa 6 s dall'inizio di ogni scheda.
+- **Parte 1:** Q1 (5 domande), Q2 (5), Q3 (5) = 15 schede. **Fatto.**
+- **Parte 2:** Q4 (5), Q5 (5), VER_01…VER_10 = 20 schede. **Fatto.** (Il controllo segnalava 44:00, 46:44, 47:29: stessa cosa, corretta su tutte le domande, non solo quelle.)
+- **Come:** non c'erano più le scene sorgenti del montaggio di questa lezione sul ramo, quindi non ho ri-reso le schede. Su ogni scheda ho preso l'ultimo fotogramma prima della rivelazione (opzioni tutte visibili, nessuna evidenziata) e l'ho rimesso al posto dei fotogrammi con la rivelazione (circa 88 fotogrammi, 2,9 s, per scheda; zona dalle opzioni al piè di pagina), con la correzione della lenta luce di fondo (adattamento polinomiale misurato sul resto del fotogramma) e della dissolvenza finale. Le opzioni restano ferme per gli ultimi 3 s, e il fondo continua a muoversi; non restano né verde, né attenuazione, né «Risposta giusta».
+- **Invariato:** audio (copiato senza ricodifica), durata (Parte 1: 2789,967 s, 83 699 fotogrammi; Parte 2: 2964,167 s, 88 925 fotogrammi), tempi di ogni scheda e del jingle quiz, domande e testi, `timeline_ParteN_v2.json` e `scheda_pubblicazione_ParteN_v2.json` (identici ai precedenti: stessi tempi, durata misurata sul file nuovo). Pagina e soste non toccate: nessun cambio di durata. Parole del docente non toccate.
+- **Codifica:** x264 veryfast CRF 19, AAC 192k 48 kHz copiato dall'originale, 1920×1080, 30 fps. Le due Parti sono state ricodificate per intero (una seconda generazione su tutto il video: differenza media tra fotogrammi fuori dalle schede e originale sotto 1,5 livelli su 255 nei campioni).
+- **Verificato:** (1) `controllo_rapido.py` sulle due Parti `_v2`: **ESITO OK** (foglio guardato; LUFS −16,2/−16,1, picchi −3,1/−3,8 dBTP, nessuna pausa muta, nessuna fascia, nessuna schermata ferma). (2) Fotogrammi = durata × 30 contati sul file nuovo, tempi regolari a 1/30 s. (3) Rilevatore di verde sulle 35 schede a 5 fotogrammi al secondo (tutti i fotogrammi di tutte le schede, zona sotto la domanda): **0 fotogrammi con verde** nelle `_v2`; lo stesso rilevatore sui video vecchi ne trova 210 nella sola Parte 1 (calibrato). (4) Guardati a occhio fotogrammi dopo la vecchia rivelazione di Q1_2, Q3_3, Q5_5, VER_01, VER_02, VER_05, VER_07, VER_10: opzioni tutte uguali, nessuna scritta. (5) Allineamento: campioni a intervalli e ai bordi delle schede, uguali all'originale fuori dalle schede.
+- **NON verificato:** il controllo leggero «di un agente separato» non l'ha fatto un agente separato (non avevo lo strumento): l'ho fatto io, sui rilevatori e sui fotogrammi sopra, non su ogni fotogramma a occhio. Pronuncia, sottotitoli e dispensa non toccati e non ricontrollati. Per le schede il fondo animato è ricostruito, non re-reso: a occhio nudo non ci sono cuciture, ma a ingrandimento forte (±2 livelli di grigio) restano tracce nella fascia tra la domanda e le opzioni.
+- Il `.vtt` non cambia (nessuna voce e nessun tempo cambiato). `compiti.json`, dispense e mappe: invariati.
+- Rimossi dal ramo i pezzi del video v1 e il vecchio foglio/json del controllo rapido (restano nella storia del ramo).
+
 ## 1. Cosa c'è
 | | Parte 1 | Parte 2 |
 |---|---|---|
