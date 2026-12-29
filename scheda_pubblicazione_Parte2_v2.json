@@ -1,0 +1,40 @@
+{
+ "materia": "Storia V",
+ "titolo": "Il mondo dal 2001 ad oggi · Parte 2",
+ "durata_s": 2948.3,
+ "argomenti": [
+  {
+   "n": 4,
+   "titolo": "Un mondo multipolare",
+   "inizio_s": 178.95,
+   "quiz_s": 923.05
+  },
+  {
+   "n": 5,
+   "titolo": "L'Europa tra crisi e secessioni",
+   "inizio_s": 999.88,
+   "quiz_s": 1228.81
+  },
+  {
+   "n": 6,
+   "titolo": "L'Italia nel XXI secolo",
+   "inizio_s": 1305.64,
+   "quiz_s": 2141.84
+  },
+  {
+   "n": 7,
+   "titolo": "Le questioni aperte dell'attualità",
+   "inizio_s": 2218.67,
+   "quiz_s": 2575.44
+  }
+ ],
+ "verifica_sbarramento_s": 2844.0,
+ "soste": {
+  "Q4": 924.85,
+  "Q5": 1230.61,
+  "Q6": 2143.64,
+  "Q7": 2577.24,
+  "VF": 2845.8
+ },
+ "nota": "Ricostruita dalla pagina gh-pages (stops/tappe, tutti prima del taglio, invariati): il ramo revisione originale non esiste. Taglio: 2848,47–3030,30 s del file originale (181,83 s)."
+}
